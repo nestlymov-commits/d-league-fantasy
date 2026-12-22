@@ -306,8 +306,9 @@ def export_outputs(history: dict) -> tuple[int, int]:
             ])
         car = p.get("career")
         if car:
+            distinct_seasons = len({s["season"] for s in p.get("seasons", []) if s.get("season")})
             rows.append([
-                rank_v, name, owner, "生涯平均 (Career)", f"{len(p.get('seasons', []))} 季",
+                rank_v, name, owner, "生涯平均 (Career)", f"{distinct_seasons} 季",
                 car["gp"] if car["gp"] is not None else "",
                 car["gs"] if car["gs"] is not None else "",
                 car["mpg"] if car["mpg"] is not None else "",
@@ -403,7 +404,7 @@ def main() -> None:
             "positions": p.get("positions", ""),
             "currentRank": p.get("rank"),
             "owner": p.get("owner", "FA"),
-            "seasonsCount": len(seasons),
+            "seasonsCount": len({s["season"] for s in seasons if s.get("season")}),
             "seasons": seasons,
             "career": career,
             "fetchedAt": now_tst,

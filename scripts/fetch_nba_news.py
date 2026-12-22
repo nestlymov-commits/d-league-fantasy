@@ -41,22 +41,46 @@ def clean_text(raw: str) -> str:
     return re.sub(r"\s+", " ", txt).strip()
 
 
+INJURY_RE = re.compile(
+    r"\b(?:ruled out|won't play|will not play|out for|out indefinitely|out vs|out against|"
+    r"will miss|to miss|misses|missed|sidelined|surgery|injury|injured|injuries|"
+    r"sprain|sprained|strain|strained|fracture|fractured|concussion|torn|tear|"
+    r"questionable|doubtful|gtd|day-to-day|illness|soreness|swelling|contusion|"
+    r"hamstring|ankle|knee|calf|groin|shoulder|wrist|back spasms|back tightness|lower back|"
+    r"achilles|quad|hip|foot|toe|thumb|finger|elbow|ribs|rib|placed on il|placed on ir)\b",
+    re.I,
+)
+LINEUP_RE = re.compile(
+    r"\b(?:start|starting|starter|lineup|bench|minutes|available|probable|"
+    r"cleared|return|returning|back in the lineup|active|off injury report|"
+    r"double-double|triple-double|career-high|season-high|drops \d+)\b",
+    re.I,
+)
+TX_RE = re.compile(
+    r"\b(?:trade|traded|waived|waiver|signed|signing|contract|10-day|two-way|buyout|recall|recalled|assigned)\b",
+    re.I,
+)
+NON_NBA_URL_RE = re.compile(r"/(?:nfl|wnba|mlb|nhl|college-football|college-basketball|soccer|golf|tennis|mma|boxing)/", re.I)
+NON_NBA_TXT_RE = re.compile(r"\b(?:nfl|steelers|quarterback|touchdown|wnba|college football|heisman|mlb|nhl)\b", re.I)
+
+
 def classify_category(title: str, summary: str) -> str:
-    txt = f"{title} {summary}".lower()
-    if any(k in txt for k in [
-        "out ", "ruled out", "won't play", "will not play", "miss ", "sidelined",
-        "surgery", "injury", "injured", "sprain", "strain", "fracture", "concussion",
-        "questionable", "doubtful", "gtd", "day-to-day", "illness", "soreness", "knee", "ankle", "hamstring", "wrist", "back "
-    ]):
+    txt = f"{title} {summary}"
+    if INJURY_RE.search(txt):
         return "injury"
-    if any(k in txt for k in [
-        "start", "starting", "lineup", "bench", "minutes", "available", "probable",
-        "cleared", "return", "returning", "back in", "active", "off injury report", "double-double", "triple-double", "points", "rebounds"
-    ]):
+    if LINEUP_RE.search(txt):
         return "lineup"
-    if any(k in txt for k in ["trade", "traded", "waived", "signed", "contract", "10-day", "two-way", "buyout"]):
+    if TX_RE.search(txt):
         return "transaction"
     return "news"
+
+
+def is_nba_item(title: str, summary: str, url: str) -> bool:
+    if url and NON_NBA_URL_RE.search(url):
+        return False
+    if NON_NBA_TXT_RE.search(f"{title} {summary}"):
+        return False
+    return True
 
 
 def fetch_url(url: str, timeout: int = 15) -> bytes:
@@ -92,7 +116,7 @@ def parse_rss_feed(source_name: str, url: str, limit: int) -> list[dict]:
                     ts_iso = dt.astimezone(TST).strftime("%m/%d %H:%M")
                 except Exception:
                     ts_iso = pub_raw[:16]
-            if title:
+            if title and is_nba_item(title, desc, link):
                 items.append({
                     "source": source_name,
                     "title": title,
@@ -119,13 +143,24 @@ def load_player_ownership() -> tuple[list[tuple[str, str, int, str]], list[tuple
                 if len(nn) >= 5:
                     rostered.append((nn, p["player"], team["id"], team["name"]))
 
-    fa_path = DATA_DIR / "fa-pool.json"
-    if fa_path.exists():
-        fa_data = json.loads(fa_path.read_text(encoding="utf-8"))
-        for p in fa_data.get("players", []):
+    # Match FA against the full 565+ available NBA pool (fallback to top 75 fa-pool.json)
+    all_nba_path = DATA_DIR / "all-nba-players.json"
+    if all_nba_path.exists():
+        all_data = json.loads(all_nba_path.read_text(encoding="utf-8"))
+        for p in all_data.get("players", []):
+            if not p.get("isAvailable"):
+                continue
             nn = norm_name(p["player"])
             if len(nn) >= 5:
                 fa_players.append((nn, p["player"], p.get("rank")))
+    else:
+        fa_path = DATA_DIR / "fa-pool.json"
+        if fa_path.exists():
+            fa_data = json.loads(fa_path.read_text(encoding="utf-8"))
+            for p in fa_data.get("players", []):
+                nn = norm_name(p["player"])
+                if len(nn) >= 5:
+                    fa_players.append((nn, p["player"], p.get("rank")))
 
     rostered.sort(key=lambda x: -len(x[0]))
     fa_players.sort(key=lambda x: -len(x[0]))

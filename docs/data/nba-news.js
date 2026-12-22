@@ -1,26 +1,15 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 15:24 (TST)",
+  "updatedAt": "2026-12-22 16:22 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 49,
-  "rosteredHits": 28,
-  "faHits": 2,
+  "totalItems": 44,
+  "rosteredHits": 26,
+  "faHits": 6,
   "items": [
-    {
-      "source": "RealGM",
-      "title": "Liberty Promote Epiphanny Prince To Assistant GM",
-      "summary": "The New York Liberty promoted Epiphanny Prince to assistant general manager on Monday. Prince, a two-time All-Star, was hired as director of player and community engagement in 2024. \"In a relatively short period of time, Piph has become an integral part of our",
-      "url": "https://basketball.realgm.com/wiretap/289052/Liberty-Promote-Epiphanny-Prince-To-Assistant-GM",
-      "publishedAt": "12/22 14:31",
-      "ts": 1797921086.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
     {
       "source": "RealGM",
       "title": "Sky Hire Roneeka Hodges As Associate Head Coach",
@@ -129,7 +118,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289046/Austin-Reaves-Jayson-Tatum-Named-NBAs-Players-Of-Week-9",
       "publishedAt": "12/22 05:18",
       "ts": 1797887893.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Austin Reaves",
@@ -258,8 +247,14 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/22 00:52",
       "ts": 1797871954.0,
       "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Dereck Lively II",
+          "status": "fa",
+          "rank": 725
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "RealGM",
@@ -269,8 +264,14 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/22 00:09",
       "ts": 1797869371.0,
       "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 300
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
@@ -290,7 +291,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/",
       "publishedAt": "12/22 00:06",
       "ts": 1797869210.0,
-      "category": "injury",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Cooper Flagg",
@@ -327,8 +328,14 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/21 22:46",
       "ts": 1797864408.0,
       "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 300
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
@@ -337,7 +344,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/",
       "publishedAt": "12/21 21:50",
       "ts": 1797861019.0,
-      "category": "injury",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Mikel Brown Jr.",
@@ -347,17 +354,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Aaron Rodgers may have been right about Steelers; CFP coaching blunders and quarterfinal picks",
-      "summary": "Plus Adam Finkelstein's latest 2027 NBA Mock Draft",
-      "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-steelers-nfl-week-15-cfp-college-football-playoff-quarterfinal-picks/",
-      "publishedAt": "12/21 21:42",
-      "ts": 1797860542.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -373,6 +369,11 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
+        },
+        {
+          "player": "Zeke Nnaji",
+          "status": "fa",
+          "rank": 466
         }
       ],
       "scope": "rostered"
@@ -409,6 +410,11 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
+        },
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 300
         }
       ],
       "scope": "rostered"
@@ -510,8 +516,13 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289033/Karlo-Matkovic-Receiving-Good-Amount-Of-Trade-Interest",
       "publishedAt": "12/21 14:20",
       "ts": 1797834014.0,
-      "category": "lineup",
+      "category": "transaction",
       "matchedPlayers": [
+        {
+          "player": "Karlo Matković",
+          "status": "fa",
+          "rank": 287
+        },
         {
           "player": "Yves Missi",
           "status": "fa",
@@ -550,8 +561,14 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/20 10:34",
       "ts": 1797734077.0,
       "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 300
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
@@ -580,24 +597,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
-      "summary": "Wilson, 30, is coming off her third consecutive MVP season",
-      "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
-      "publishedAt": "12/20 03:10",
-      "ts": 1797707409.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Bam Adebayo",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
@@ -659,7 +658,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.cbssports.com/nba/news/nba-mock-draft-2027-tyran-stokes-quentin-coleman-caleb-holt/",
       "publishedAt": "12/19 02:57",
       "ts": 1797620228.0,
-      "category": "injury",
+      "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
     },
@@ -719,24 +718,6 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "CBS Sports",
-      "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
-      "summary": "Plus uncertainty around Kawhi Leonard and Bucky Irving",
-      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/",
-      "publishedAt": "12/18 21:46",
-      "ts": 1797601603.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kawhi Leonard",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
       "title": "Kings landing spots: Best fits as Sacramento reportedly takes calls on Domantas Sabonis, Zach LaVine, more",
       "summary": "The Sacramento Kings have been open for business since Scott Perry took over as general manager in 2025",
       "url": "https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/",
@@ -787,17 +768,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Today's top games to watch, best bets, odds: 49ers at Chargers NFL Week 15 TNF, Mavericks at 76ers and more",
-      "summary": "Find best bets and props for the biggest games in sports on Thursday from the SportsLine Projection Model and top CBS Sports experts",
-      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-49ers-at-chargers-nfl-week-15-tnf-mavericks-at-76ers-and-more/",
-      "publishedAt": "12/18 04:30",
-      "ts": 1797539419.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",

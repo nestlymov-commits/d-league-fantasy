@@ -20,8 +20,30 @@ CATS = [
 ]
 
 
-def cmp_cat(key: str, lower_better: bool, a_val: float, b_val: float) -> int:
-    if a_val == b_val:
+def exact_cat_val(key: str, st: dict) -> float | None:
+    """Return unrounded fgm/fga or ftm/fta for exact 9-Cat tie-free comparison."""
+    if key == "fgPct":
+        fga = st.get("fga")
+        if fga:
+            return float(st.get("fgm") or 0) / float(fga)
+    elif key == "ftPct":
+        fta = st.get("fta")
+        if fta:
+            return float(st.get("ftm") or 0) / float(fta)
+    v = st.get(key)
+    return float(v) if v is not None else None
+
+
+def cmp_cat(key: str, lower_better: bool, st_a: dict, st_b: dict) -> int:
+    a_val = exact_cat_val(key, st_a)
+    b_val = exact_cat_val(key, st_b)
+    if a_val is None and b_val is None:
+        return 0
+    if a_val is None:
+        return -1
+    if b_val is None:
+        return 1
+    if abs(a_val - b_val) < 1e-12:
         return 0
     if lower_better:
         return 1 if a_val < b_val else -1
@@ -112,10 +134,10 @@ def main() -> None:
             k["nextSeasonCost"] = next_keeper_cost(k["round"])
             if cur_rank is not None:
                 # Expected round value (1-based float): rank 1 -> 1.0, rank 13 -> 2.0
-                actual_round = round(1 + (cur_rank - 1) / 12.0, 1)
-                draft_slot_round = round(k["round"] + (k["pick"] - 1) / 12.0, 1)
-                k["actualRoundValue"] = actual_round
-                k["roundSurplus"] = round(draft_slot_round - actual_round, 1)
+                actual_round_exact = 1.0 + (cur_rank - 1) / 12.0
+                draft_slot_round_exact = k["round"] + (k["pick"] - 1) / 12.0
+                k["actualRoundValue"] = round(actual_round_exact, 1)
+                k["roundSurplus"] = round(draft_slot_round_exact - actual_round_exact, 1)
             else:
                 k["actualRoundValue"] = None
                 k["roundSurplus"] = None
@@ -189,7 +211,7 @@ def main() -> None:
                     continue
                 st_b = week_team_stats[w][opp_id]
                 for key, lower_better in CATS:
-                    c = cmp_cat(key, lower_better, st_a[key], st_b[key])
+                    c = cmp_cat(key, lower_better, st_a, st_b)
                     if c > 0:
                         ap_w += 1
                     elif c < 0:
@@ -268,10 +290,16 @@ def main() -> None:
         wk_num = live.get("week") or current_wk
         a_team = team_by_id.get(live["teamAId"], {})
         b_team = team_by_id.get(live["teamBId"], {})
-        default_headline = (
+        rem_a = int(live.get("gamesRemA") or 0)
+        rem_b = int(live.get("gamesRemB") or 0)
+        rem_note = f"，剩餘出賽場次 {rem_a} vs {rem_b}" if (rem_a > 0 or rem_b > 0) else ""
+        pts_a = live.get("statsA", {}).get("pts", 0)
+        pts_b = live.get("statsB", {}).get("pts", 0)
+        ties_txt = f"-{live['ties']}" if live.get("ties") else ""
+        dynamic_headline = (
             f"#{a_team.get('rank', '?')} {a_team.get('name', '')} 對決 "
-            f"#{b_team.get('rank', '?')} {b_team.get('name', '')}，"
-            f"剩餘出賽場次 {live.get('gamesRemA', 0)} vs {live.get('gamesRemB', 0)}。"
+            f"#{b_team.get('rank', '?')} {b_team.get('name', '')}｜"
+            f"目前比數 {live['scoreA']}-{live['scoreB']}{ties_txt}（得分 {pts_a} vs {pts_b}{rem_note}）。"
         )
         rebuilt_live.append({
             "id": idx,
@@ -282,12 +310,12 @@ def main() -> None:
             "scoreB": live["scoreB"],
             "ties": live["ties"],
             "gamesPlayedA": live.get("gamesPlayedA", 0),
-            "gamesRemA": live.get("gamesRemA", 0),
+            "gamesRemA": rem_a,
             "gamesPlayedB": live.get("gamesPlayedB", 0),
-            "gamesRemB": live.get("gamesRemB", 0),
+            "gamesRemB": rem_b,
             "matchupUrl": f"https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week={wk_num}&mid1={live['teamAId']}&mid2={live['teamBId']}",
-            "tag": old.get("tag") or f"Week {wk_num}",
-            "headline": old.get("headline") or default_headline,
+            "tag": old.get("tag") if old.get("week") == wk_num else f"Week {wk_num}",
+            "headline": dynamic_headline,
             "liveStatsA": live["statsA"],
             "liveStatsB": live["statsB"],
         })
@@ -430,7 +458,7 @@ def main() -> None:
     )
 
     # Print quick summary of Luck & Keeper Surplus for verification
-    print("BUILD_OK! Verified 12 teams x 8 weeks exact match with official standings.")
+    print(f"BUILD_OK! Built 12 teams x {len(completed_weeks_nums)} completed weeks (through Week {max_wk}).")
     print("\n--- Schedule Luck Ranking (Actual W - Expected W) ---")
     for t in sorted(base["teams"], key=lambda x: -x["scheduleLuck"]["luckDelta"]):
         sl = t["scheduleLuck"]

@@ -72,18 +72,20 @@ EXTRACT_MATCHUP_JS = r"""
     return isNaN(n) ? null : n;
   };
 
-  const colIdx = (names) => hdr.findIndex(h => names.some(n => h.toUpperCase() === n || h.toUpperCase().includes(n)));
-  const iFgmA = colIdx(['FGM/A']);
+  // Exact header match after stripping whitespace/icons/asterisks so 'ST' NEVER matches 'AST'!
+  const normHdr = hdr.map(h => h.replace(/[\*\s\uE000-\uF8FF]/g, '').toUpperCase());
+  const colIdx = (names) => normHdr.findIndex(h => names.includes(h));
+  const iFgmA = colIdx(['FGM/A', 'FGMA']);
   const iFg = colIdx(['FG%']);
-  const iFtmA = colIdx(['FTM/A']);
+  const iFtmA = colIdx(['FTM/A', 'FTMA']);
   const iFt = colIdx(['FT%']);
-  const iTpm = colIdx(['3PTM']);
+  const iTpm = colIdx(['3PTM', '3PM']);
   const iPts = colIdx(['PTS']);
   const iReb = colIdx(['REB']);
   const iAst = colIdx(['AST']);
-  const iSt = colIdx(['ST']);
+  const iSt = colIdx(['ST', 'STL']);
   const iBlk = colIdx(['BLK']);
-  const iTo = colIdx(['TO']);
+  const iTo = colIdx(['TO', 'TOV']);
   const iScore = colIdx(['SCORE']);
 
   const extractTeamStats = (r) => {
@@ -134,18 +136,23 @@ EXTRACT_MATCHUP_JS = r"""
     }
   }
 
-  // Compute exact 9-Cat score from statsA vs statsB
+  // Compute exact 9-Cat score using exact fgm/fga & ftm/fta ratios (not 3-decimal rounded values)
+  const exactVal = (st, k) => {
+    if (k === 'fgPct') return st.fga > 0 ? st.fgm / st.fga : st.fgPct;
+    if (k === 'ftPct') return st.fta > 0 ? st.ftm / st.fta : st.ftPct;
+    return st[k];
+  };
   const cats = [
     ['fgPct', false], ['ftPct', false], ['tpm', false], ['pts', false],
     ['reb', false], ['ast', false], ['st', false], ['blk', false], ['to', true],
   ];
   let scoreA = 0, scoreB = 0, ties = 0;
   for (const [k, lowerBetter] of cats) {
-    const a = statsA[k], b = statsB[k];
+    const a = exactVal(statsA, k), b = exactVal(statsB, k);
     if (a == null && b == null) { ties++; continue; }
     if (a == null) { scoreB++; continue; }
     if (b == null) { scoreA++; continue; }
-    if (a === b) { ties++; continue; }
+    if (Math.abs(a - b) < 1e-12) { ties++; continue; }
     const aWins = lowerBetter ? (a < b) : (a > b);
     if (aWins) scoreA++; else scoreB++;
   }

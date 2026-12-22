@@ -571,7 +571,7 @@
           "cumPct": 0.625,
           "rank": 2,
           "expW": 6.18,
-          "apPct": 0.702,
+          "apPct": 0.697,
           "pts": 770
         },
         {
@@ -586,7 +586,7 @@
           "cumPct": 0.656,
           "rank": 1,
           "expW": 3.82,
-          "apPct": 0.434,
+          "apPct": 0.429,
           "pts": 665
         },
         {
@@ -600,8 +600,8 @@
           "cumT": 1,
           "cumPct": 0.676,
           "rank": 1,
-          "expW": 5.55,
-          "apPct": 0.641,
+          "expW": 5.64,
+          "apPct": 0.646,
           "pts": 732
         },
         {
@@ -637,11 +637,11 @@
       ],
       "scheduleLuck": {
         "actualWins": 48.5,
-        "expectedWins": 43.59,
-        "luckDelta": 4.91,
-        "allPlayW": 472,
-        "allPlayL": 305,
-        "allPlayT": 15,
+        "expectedWins": 43.55,
+        "luckDelta": 4.95,
+        "allPlayW": 473,
+        "allPlayL": 307,
+        "allPlayT": 12,
         "allPlayPct": 0.605,
         "truePowerRank": 3
       },
@@ -1128,8 +1128,8 @@
           "cumT": 0,
           "cumPct": 0.444,
           "rank": 8,
-          "expW": 6.45,
-          "apPct": 0.727,
+          "expW": 6.55,
+          "apPct": 0.732,
           "pts": 705
         },
         {
@@ -1158,8 +1158,8 @@
           "cumT": 0,
           "cumPct": 0.611,
           "rank": 3,
-          "expW": 4.27,
-          "apPct": 0.5,
+          "expW": 4.36,
+          "apPct": 0.505,
           "pts": 653
         },
         {
@@ -1218,19 +1218,19 @@
           "cumT": 1,
           "cumPct": 0.632,
           "rank": 2,
-          "expW": 4.18,
-          "apPct": 0.475,
+          "expW": 4.27,
+          "apPct": 0.48,
           "pts": 707
         }
       ],
       "scheduleLuck": {
         "actualWins": 45.5,
-        "expectedWins": 37.5,
-        "luckDelta": 8.0,
-        "allPlayW": 403,
+        "expectedWins": 37.64,
+        "luckDelta": 7.86,
+        "allPlayW": 406,
         "allPlayL": 370,
-        "allPlayT": 19,
-        "allPlayPct": 0.521,
+        "allPlayT": 16,
+        "allPlayPct": 0.523,
         "truePowerRank": 6
       },
       "recent3": {
@@ -1291,7 +1291,7 @@
           "currentRank": 76,
           "preRank": 48,
           "actualRoundValue": 7.2,
-          "roundSurplus": -1.1,
+          "roundSurplus": -1.2,
           "nextSeasonCost": "第 3 輪",
           "yahooId": "10108"
         },
@@ -1304,7 +1304,7 @@
           "currentRank": 21,
           "preRank": 27,
           "actualRoundValue": 2.7,
-          "roundSurplus": 7.1,
+          "roundSurplus": 7.2,
           "nextSeasonCost": "第 6 輪",
           "yahooId": "6698"
         }
@@ -1744,7 +1744,7 @@
           "cumPct": 0.417,
           "rank": 9,
           "expW": 4.82,
-          "apPct": 0.556,
+          "apPct": 0.551,
           "pts": 673
         },
         {
@@ -1788,8 +1788,8 @@
           "cumT": 1,
           "cumPct": 0.522,
           "rank": 6,
-          "expW": 5.64,
-          "apPct": 0.641,
+          "expW": 5.73,
+          "apPct": 0.646,
           "pts": 714
         },
         {
@@ -1833,19 +1833,19 @@
           "cumT": 1,
           "cumPct": 0.59,
           "rank": 3,
-          "expW": 6.0,
-          "apPct": 0.682,
+          "expW": 6.09,
+          "apPct": 0.687,
           "pts": 838
         }
       ],
       "scheduleLuck": {
         "actualWins": 42.5,
-        "expectedWins": 45.09,
-        "luckDelta": -2.59,
-        "allPlayW": 486,
-        "allPlayL": 286,
-        "allPlayT": 20,
-        "allPlayPct": 0.626,
+        "expectedWins": 45.14,
+        "luckDelta": -2.64,
+        "allPlayW": 488,
+        "allPlayL": 287,
+        "allPlayT": 17,
+        "allPlayPct": 0.627,
         "truePowerRank": 1
       },
       "recent3": {
@@ -1919,7 +1919,7 @@
           "currentRank": 123,
           "preRank": 140,
           "actualRoundValue": 11.2,
-          "roundSurplus": -0.3,
+          "roundSurplus": -0.2,
           "nextSeasonCost": "第 9 輪",
           "yahooId": "6751"
         }
@@ -2373,8 +2373,8 @@
           "cumT": 1,
           "cumPct": 0.611,
           "rank": 3,
-          "expW": 5.64,
-          "apPct": 0.631,
+          "expW": 5.73,
+          "apPct": 0.636,
           "pts": 792
         },
         {
@@ -2388,8 +2388,8 @@
           "cumT": 2,
           "cumPct": 0.583,
           "rank": 5,
-          "expW": 6.27,
-          "apPct": 0.707,
+          "expW": 6.36,
+          "apPct": 0.712,
           "pts": 749
         },
         {
@@ -2455,12 +2455,12 @@
       ],
       "scheduleLuck": {
         "actualWins": 42.0,
-        "expectedWins": 43.91,
-        "luckDelta": -1.91,
-        "allPlayW": 478,
+        "expectedWins": 44.0,
+        "luckDelta": -2.0,
+        "allPlayW": 480,
         "allPlayL": 304,
-        "allPlayT": 10,
-        "allPlayPct": 0.61,
+        "allPlayT": 8,
+        "allPlayPct": 0.611,
         "truePowerRank": 2
       },
       "recent3": {
@@ -2521,7 +2521,7 @@
           "currentRank": 27,
           "preRank": 28,
           "actualRoundValue": 3.2,
-          "roundSurplus": 3.0,
+          "roundSurplus": 3.1,
           "nextSeasonCost": "第 3 輪",
           "yahooId": "10285"
         },
@@ -2988,8 +2988,8 @@
           "cumT": 0,
           "cumPct": 0.556,
           "rank": 6,
-          "expW": 5.64,
-          "apPct": 0.641,
+          "expW": 5.73,
+          "apPct": 0.646,
           "pts": 731
         },
         {
@@ -3033,8 +3033,8 @@
           "cumT": 0,
           "cumPct": 0.611,
           "rank": 2,
-          "expW": 5.0,
-          "apPct": 0.566,
+          "expW": 5.09,
+          "apPct": 0.571,
           "pts": 625
         },
         {
@@ -3070,12 +3070,12 @@
       ],
       "scheduleLuck": {
         "actualWins": 40.0,
-        "expectedWins": 41.41,
-        "luckDelta": -1.41,
-        "allPlayW": 451,
+        "expectedWins": 41.5,
+        "luckDelta": -1.5,
+        "allPlayW": 453,
         "allPlayL": 332,
-        "allPlayT": 9,
-        "allPlayPct": 0.575,
+        "allPlayT": 7,
+        "allPlayPct": 0.576,
         "truePowerRank": 4
       },
       "recent3": {
@@ -3149,7 +3149,7 @@
           "currentRank": 72,
           "preRank": 69,
           "actualRoundValue": 6.9,
-          "roundSurplus": 3.3,
+          "roundSurplus": 3.2,
           "nextSeasonCost": "第 9 輪",
           "yahooId": "10467"
         }
@@ -3604,7 +3604,7 @@
           "cumPct": 0.593,
           "rank": 5,
           "expW": 4.64,
-          "apPct": 0.53,
+          "apPct": 0.52,
           "pts": 656
         },
         {
@@ -3685,12 +3685,12 @@
       ],
       "scheduleLuck": {
         "actualWins": 38.0,
-        "expectedWins": 35.23,
-        "luckDelta": 2.77,
+        "expectedWins": 35.14,
+        "luckDelta": 2.86,
         "allPlayW": 380,
-        "allPlayL": 397,
-        "allPlayT": 15,
-        "allPlayPct": 0.489,
+        "allPlayL": 399,
+        "allPlayT": 13,
+        "allPlayPct": 0.488,
         "truePowerRank": 8
       },
       "recent3": {
@@ -4176,8 +4176,8 @@
           "cumT": 0,
           "cumPct": 0.222,
           "rank": 12,
-          "expW": 3.0,
-          "apPct": 0.354,
+          "expW": 3.09,
+          "apPct": 0.359,
           "pts": 566
         },
         {
@@ -4267,7 +4267,7 @@
           "cumPct": 0.479,
           "rank": 7,
           "expW": 5.73,
-          "apPct": 0.641,
+          "apPct": 0.636,
           "pts": 755
         }
       ],
@@ -4275,9 +4275,9 @@
         "actualWins": 34.5,
         "expectedWins": 39.86,
         "luckDelta": -5.36,
-        "allPlayW": 430,
-        "allPlayL": 345,
-        "allPlayT": 17,
+        "allPlayW": 431,
+        "allPlayL": 346,
+        "allPlayT": 15,
         "allPlayPct": 0.554,
         "truePowerRank": 5
       },
@@ -4339,7 +4339,7 @@
           "currentRank": 167,
           "preRank": 86,
           "actualRoundValue": 14.8,
-          "roundSurplus": -5.6,
+          "roundSurplus": -5.7,
           "nextSeasonCost": "第 6 輪",
           "yahooId": "6418"
         }
@@ -4809,7 +4809,7 @@
           "cumPct": 0.458,
           "rank": 9,
           "expW": 3.64,
-          "apPct": 0.409,
+          "apPct": 0.404,
           "pts": 595
         },
         {
@@ -4839,7 +4839,7 @@
           "cumPct": 0.472,
           "rank": 8,
           "expW": 6.36,
-          "apPct": 0.717,
+          "apPct": 0.712,
           "pts": 656
         },
         {
@@ -4869,18 +4869,18 @@
           "cumPct": 0.451,
           "rank": 8,
           "expW": 3.18,
-          "apPct": 0.369,
+          "apPct": 0.364,
           "pts": 626
         }
       ],
       "scheduleLuck": {
         "actualWins": 32.5,
-        "expectedWins": 36.73,
-        "luckDelta": -4.23,
+        "expectedWins": 36.59,
+        "luckDelta": -4.09,
         "allPlayW": 398,
-        "allPlayL": 382,
-        "allPlayT": 12,
-        "allPlayPct": 0.51,
+        "allPlayL": 385,
+        "allPlayT": 9,
+        "allPlayPct": 0.508,
         "truePowerRank": 7
       },
       "recent3": {
@@ -5394,7 +5394,7 @@
           "cumPct": 0.806,
           "rank": 1,
           "expW": 2.82,
-          "apPct": 0.338,
+          "apPct": 0.333,
           "pts": 554
         },
         {
@@ -5490,12 +5490,12 @@
       ],
       "scheduleLuck": {
         "actualWins": 32.5,
-        "expectedWins": 27.36,
-        "luckDelta": 5.14,
+        "expectedWins": 27.32,
+        "luckDelta": 5.18,
         "allPlayW": 296,
-        "allPlayL": 486,
-        "allPlayT": 10,
-        "allPlayPct": 0.38,
+        "allPlayL": 487,
+        "allPlayT": 9,
+        "allPlayPct": 0.379,
         "truePowerRank": 11
       },
       "recent3": {
@@ -6039,7 +6039,7 @@
           "cumPct": 0.417,
           "rank": 10,
           "expW": 2.91,
-          "apPct": 0.333,
+          "apPct": 0.328,
           "pts": 539
         },
         {
@@ -6105,12 +6105,12 @@
       ],
       "scheduleLuck": {
         "actualWins": 30.0,
-        "expectedWins": 28.5,
-        "luckDelta": 1.5,
+        "expectedWins": 28.45,
+        "luckDelta": 1.55,
         "allPlayW": 308,
-        "allPlayL": 473,
-        "allPlayT": 11,
-        "allPlayPct": 0.396,
+        "allPlayL": 474,
+        "allPlayT": 10,
+        "allPlayPct": 0.395,
         "truePowerRank": 9
       },
       "recent3": {
@@ -6171,7 +6171,7 @@
           "currentRank": 69,
           "preRank": 15,
           "actualRoundValue": 6.7,
-          "roundSurplus": -0.3,
+          "roundSurplus": -0.2,
           "nextSeasonCost": "第 3 輪",
           "yahooId": "6562"
         },
@@ -6184,7 +6184,7 @@
           "currentRank": 16,
           "preRank": 6,
           "actualRoundValue": 2.2,
-          "roundSurplus": 7.3,
+          "roundSurplus": 7.2,
           "nextSeasonCost": "第 6 輪",
           "yahooId": "5765"
         }
@@ -7214,8 +7214,8 @@
           "cumT": 1,
           "cumPct": 0.208,
           "rank": 12,
-          "expW": 2.36,
-          "apPct": 0.268,
+          "expW": 2.45,
+          "apPct": 0.273,
           "pts": 486
         },
         {
@@ -7245,7 +7245,7 @@
           "cumPct": 0.231,
           "rank": 12,
           "expW": 3.0,
-          "apPct": 0.348,
+          "apPct": 0.343,
           "pts": 401
         },
         {
@@ -7283,9 +7283,9 @@
         "actualWins": 17.0,
         "expectedWins": 25.0,
         "luckDelta": -8.0,
-        "allPlayW": 268,
-        "allPlayL": 510,
-        "allPlayT": 14,
+        "allPlayW": 269,
+        "allPlayL": 511,
+        "allPlayT": 12,
         "allPlayPct": 0.347,
         "truePowerRank": 12
       },
@@ -7313,7 +7313,7 @@
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=1&mid2=4",
       "tag": "本週焦點戰",
-      "headline": "#3 會長Jason🔩 與 #2 JANE DOE 強強對決！雙方 REB 本季皆保持 8-0 不敗金身，本週必有一隊破功；JANE DOE 握有 +4 場次優勢。",
+      "headline": "#3 會長Jason🔩 對決 #2 JANE DOE｜目前比數 1-8（得分 64 vs 148）。",
       "liveStatsA": {
         "fgm": 24,
         "fga": 65,
@@ -7359,7 +7359,7 @@
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=2&mid2=5",
       "tag": "場次懸殊",
-      "headline": "Ball don’t lie 擁有 +10 場剩餘出賽優勢（39 vs 29）且防守雙項 ST/BLK 皆 7-1；Safe Chess 傷兵偏多，關鍵在保住 FT% 與 TO。",
+      "headline": "#5 Ball don’t lie 對決 #9 Safe Chess｜目前比數 6-3（得分 174 vs 106）。",
       "liveStatsA": {
         "fgm": 57,
         "fga": 115,
@@ -7405,7 +7405,7 @@
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=3&mid2=10",
       "tag": "季後賽外卡追擊",
-      "headline": "上週狂拿 7-2 的 Booker能吧 迎戰第 7 名結束バンド；結束バンド 助攻全聯盟第一（1455）且多 6 場出賽，急需止跌搶回前六。",
+      "headline": "#10 Booker能吧 對決 #7 結束バンド｜目前比數 4-5（得分 95 vs 67）。",
       "liveStatsA": {
         "fgm": 34,
         "fga": 90,
@@ -7451,7 +7451,7 @@
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=6&mid2=7",
       "tag": "補血良機",
-      "headline": "MARS 手握驚人的 +14 場出賽優勢（41 vs 27），外線與 FT% 穩定領先，有望趁機大幅收補勝場拉近季後賽門檻。",
+      "headline": "#11 MARS 對決 #12 一哭二鬧三上優雅｜目前比數 0-8-1（得分 71 vs 98）。",
       "liveStatsA": {
         "fgm": 26,
         "fga": 59,
@@ -7497,7 +7497,7 @@
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=8&mid2=12",
       "tag": "季後賽卡位戰",
-      "headline": "#4 我只有七塊錢 vs #6 鵝城縣長馬邦德！全聯盟三分王（692 顆）大戰 FT% 8-0 不敗王者（.848），場次幾乎持平（38 vs 39）。",
+      "headline": "#4 我只有七塊錢 對決 #6 鵝城縣長馬邦德｜目前比數 3-6（得分 134 vs 145）。",
       "liveStatsA": {
         "fgm": 45,
         "fga": 97,
@@ -7543,7 +7543,7 @@
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=9&mid2=11",
       "tag": "龍頭防衛戰",
-      "headline": "聯盟龍頭 新波瀬輔（PTS、AST 皆 8-0，FG% .494 聯盟第一）迎戰陣容整齊的 謙卑的鐵匠，雙方場次接近（41 vs 40），FT% 與 TO 是破口。",
+      "headline": "#1 新波瀬輔 對決 #8 謙卑的鐵匠｜目前比數 5-4（得分 130 vs 133）。",
       "liveStatsA": {
         "fgm": 47,
         "fga": 114,

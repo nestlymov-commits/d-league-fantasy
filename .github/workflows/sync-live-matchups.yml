@@ -1,6 +1,10 @@
 name: Sync Live Matchups (Game Hours 30m)
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/sync_yahoo_matchups.py"
   schedule:
     # Taiwan Time (UTC+8):
     # 08:00 - 14:30 (UTC 00:00 - 06:30): every 30 minutes during NBA live games & post-game settlement

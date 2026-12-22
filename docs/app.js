@@ -217,10 +217,45 @@
     return `<img class="team-avatar ${extraClass}" src="${esc(team.logo || fallbackSvg)}" alt="${esc(team.name)}" loading="lazy" onerror="this.onerror=null;this.src='${fallbackSvg}';" />`;
   }
 
+  const OUT_STATUSES = new Set(["O", "INJ", "OFS"]);
+  const Q_STATUSES = new Set(["Q", "D", "GTD"]);
+
+  function isOutStatus(s) { return OUT_STATUSES.has(s); }
+  function isQStatus(s) { return Q_STATUSES.has(s); }
+  function isInjuredStatus(s) { return OUT_STATUSES.has(s) || Q_STATUSES.has(s); }
+
   function injurySummary(team) {
-    const out = team.roster.filter((p) => p.status === "O" || p.status === "INJ").length;
-    const q = team.roster.filter((p) => p.status === "Q").length;
-    return { out, q, total: out + q };
+    const out = team.roster.filter((p) => isOutStatus(p.status)).length;
+    const q = team.roster.filter((p) => isQStatus(p.status)).length;
+    const healthyInIl = team.roster.filter((p) => p.slot === "IL" && !isInjuredStatus(p.status)).length;
+    return { out, q, total: out + q, healthyInIl };
+  }
+
+  function exactStatValue(cat, statsObj) {
+    if (!statsObj) return null;
+    if (cat.key === "fgPct" && statsObj.fga > 0) return statsObj.fgm / statsObj.fga;
+    if (cat.key === "ftPct" && statsObj.fta > 0) return statsObj.ftm / statsObj.fta;
+    return statsObj[cat.key];
+  }
+
+  function compareStatObjects(cat, stA, stB) {
+    const aVal = exactStatValue(cat, stA);
+    const bVal = exactStatValue(cat, stB);
+    if (aVal == null && bVal == null) return 0;
+    if (aVal == null) return -1;
+    if (bVal == null) return 1;
+    if (Math.abs(aVal - bVal) < 1e-12) return 0;
+    if (cat.lowerBetter) return aVal < bVal ? 1 : -1;
+    return aVal > bVal ? 1 : -1;
+  }
+
+  function cmpNullable(a, b, mult) {
+    const aNull = a == null || Number.isNaN(a);
+    const bNull = b == null || Number.isNaN(b);
+    if (aNull && bNull) return 0;
+    if (aNull) return 1;
+    if (bNull) return -1;
+    return (a - b) * mult;
   }
 
   function daysUntil(dateStr) {
@@ -242,18 +277,28 @@
   function computeAnalytics(teams) {
     const catStats = {};
     for (const cat of CATS) {
-      const vals = teams.map((t) => t.stats[cat.key]);
+      const vals = teams.map((t) => exactStatValue(cat, t.stats) ?? 0);
       const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
       const variance = vals.reduce((a, b) => a + (b - mean) ** 2, 0) / vals.length;
       const std = Math.sqrt(variance) || 1;
+      let weightedMean = mean;
+      if (cat.key === "fgPct") {
+        const totFgm = teams.reduce((s, t) => s + (t.stats.fgm || 0), 0);
+        const totFga = teams.reduce((s, t) => s + (t.stats.fga || 0), 0);
+        if (totFga > 0) weightedMean = totFgm / totFga;
+      } else if (cat.key === "ftPct") {
+        const totFtm = teams.reduce((s, t) => s + (t.stats.ftm || 0), 0);
+        const totFta = teams.reduce((s, t) => s + (t.stats.fta || 0), 0);
+        if (totFta > 0) weightedMean = totFtm / totFta;
+      }
       const sorted = [...teams].sort((a, b) => {
-        const diff = compareCatValues(cat, a.stats[cat.key], b.stats[cat.key]);
+        const diff = compareStatObjects(cat, a.stats, b.stats);
         if (diff !== 0) return -diff;
         return a.rank - b.rank;
       });
       const rankMap = {};
       sorted.forEach((t, idx) => { rankMap[t.id] = idx + 1; });
-      catStats[cat.key] = { mean, std, rankMap, leader: sorted[0] };
+      catStats[cat.key] = { mean, weightedMean, std, rankMap, leader: sorted[0] };
     }
 
     const allPlay = {};
@@ -265,7 +310,7 @@
         let mw = 0, ml = 0, mt = 0;
         const details = [];
         for (const cat of CATS) {
-          const res = compareCatValues(cat, t.stats[cat.key], opp.stats[cat.key]);
+          const res = compareStatObjects(cat, t.stats, opp.stats);
           if (res > 0) { mw++; details.push({ cat, res: "w" }); }
           else if (res < 0) { ml++; details.push({ cat, res: "l" }); }
           else { mt++; details.push({ cat, res: "t" }); }
@@ -342,7 +387,7 @@
       return `<g opacity="${opacity}"><polyline fill="none" stroke="${color}" stroke-width="${strokeW}" stroke-linejoin="round" stroke-linecap="round" points="${pts}" />${dots}${label}</g>`;
     }).join("");
 
-    return `<svg class="bump-svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Week 1 至 Week 8 排名走勢圖">${gridLines}${yLabels}${cutoffLine}${lines}</svg>`;
+    return `<svg class="bump-svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Week 1 至 Week ${maxWeek} 排名走勢圖">${gridLines}${yLabels}${cutoffLine}${lines}</svg>`;
   }
 
   // ---------- TAB 1: STANDINGS & TRENDS ----------
@@ -399,7 +444,7 @@
           <td class="num"><span class="pill ${sl.truePowerRank <= 6 ? "pill-blue" : "pill-slate"}">#${sl.truePowerRank} (${(sl.allPlayPct * 100).toFixed(0)}%)</span></td>
           <td class="num"><span class="pill ${luckCls}">${sl.luckDelta >= 0 ? "+" : ""}${sl.luckDelta.toFixed(1)}</span></td>
           <td class="num">#${t.waiver} / ${t.moves}</td>
-          <td class="num">${inj.out > 0 ? `<span class="pill pill-red">${inj.out} O</span>` : `<span class="pill pill-green">健康</span>`}</td>
+          <td class="num">${inj.out > 0 ? `<span class="pill pill-red">${inj.out} O${inj.q ? ` · ${inj.q} Q` : ""}</span>` : inj.q > 0 ? `<span class="pill pill-amber">${inj.q} Q</span>` : `<span class="pill pill-green">健康</span>`}</td>
         </tr>`;
 
       if (showCutoffLine && t.rank === 6) {
@@ -442,11 +487,13 @@
       return `<button class="legend-chip ${state.trendFocusId === t.id ? "active" : ""}" data-trend-focus="${t.id}"><span class="legend-dot" style="background:${color}"></span>#${t.rank} ${esc(t.name)}</button>`;
     }).join("");
 
+    const cw = state.data.meta.completedWeeks || Math.max(1, ...teams.map((t) => (t.weeklyHistory || []).length));
+    const r3Start = Math.max(1, cw - 2);
     const streaks = [];
     for (const t of teams) {
       for (const cat of CATS) {
         const r = parseRecord(t.catRecords[cat.key]);
-        if (r.l === 0 && r.w >= 7) streaks.push({ team: t, cat, rec: t.catRecords[cat.key] });
+        if (r.l === 0 && r.w >= Math.max(5, cw - 1)) streaks.push({ team: t, cat, rec: t.catRecords[cat.key] });
       }
     }
 
@@ -469,7 +516,7 @@
     return `
       <section class="kpi-grid">
         <div class="kpi-card" style="--kpi-color:#fbbf24">
-          <div class="kpi-label"><span>🏆 官方戰績龍頭</span><span>Week 8 結算</span></div>
+          <div class="kpi-label"><span>🏆 官方戰績龍頭</span><span>Week ${cw} 結算</span></div>
           <div class="kpi-value">${esc(leader.name)}</div>
           <div class="kpi-meta">${leader.wins}-${leader.losses}-${leader.ties}（勝率 ${(leader.pct * 100).toFixed(1)}%）</div>
         </div>
@@ -479,7 +526,7 @@
           <div class="kpi-meta">期望 ${truePower1.scheduleLuck.expectedWins.toFixed(1)} 勝（All-Play ${(truePower1.scheduleLuck.allPlayPct * 100).toFixed(1)}%）</div>
         </div>
         <div class="kpi-card" style="--kpi-color:#10b981">
-          <div class="kpi-label"><span>🔥 近 3 週最燙（W6–W8）</span><span>近期動能</span></div>
+          <div class="kpi-label"><span>🔥 近 3 週最燙（W${r3Start}–W${cw}）</span><span>近期動能</span></div>
           <div class="kpi-value">${esc(hottest3w.name)}</div>
           <div class="kpi-meta">近三週 ${esc(hottest3w.recent3.record)}（勝率 ${(hottest3w.recent3.pct * 100).toFixed(1)}%）</div>
         </div>
@@ -494,7 +541,7 @@
         <div class="section-head">
           <div>
             <h2 class="section-title">聯盟戰績榜（含近 3 週動能、真實實力與運氣值）</h2>
-            <p class="section-sub">點選欄位標題可排序；「週別實力」係以 Week 1–8 每週獨立 1v11 All-Play 計算，「運氣 Δ」＝實際勝場 − 期望勝場。</p>
+            <p class="section-sub">點選欄位標題可排序；「週別實力」係以 Week 1–${cw} 每週獨立 1v11 All-Play 計算，「運氣 Δ」＝實際勝場 − 期望勝場。</p>
           </div>
           <button class="btn" id="resetStandingsSort">重設排名排序</button>
         </div>
@@ -551,7 +598,7 @@
       <section class="panel" style="margin-top:20px;">
         <div class="section-head">
           <div>
-            <h2 class="section-title">9-Cat 單項霸主與 8-0 不敗金身</h2>
+            <h2 class="section-title">9-Cat 單項霸主與不敗金身（Week 1–${cw}）</h2>
             <p class="section-sub">${streaks.length ? `不敗項目：${streaks.map((s) => `${s.team.name}（${s.cat.label} ${s.rec}）`).join("、")}` : ""}</p>
           </div>
         </div>
@@ -566,7 +613,7 @@
     const cellPair = (cat) => {
       const a = stA[cat.key];
       const b = stB[cat.key];
-      const cmp = compareCatValues(cat, a, b);
+      const cmp = compareStatObjects(cat, stA, stB);
       const clsA = cmp > 0 ? "win-cell" : cmp === 0 ? "tie-cell" : "";
       const clsB = cmp < 0 ? "win-cell" : cmp === 0 ? "tie-cell" : "";
       const subA = cat.key === "fgPct" && stA.fga != null ? `<span class="box-sub">${stA.fgm}/${stA.fga}</span>` : cat.key === "ftPct" && stA.fta != null ? `<span class="box-sub">${stA.ftm}/${stA.fta}</span>` : "";
@@ -610,11 +657,13 @@
       `🍀 賽程天選之王：${luckTop.name}（運氣 +${luckTop.scheduleLuck.luckDelta.toFixed(1)} 勝）`,
       `💀 賽程最大苦主：${luckBot.name}（運氣 ${luckBot.scheduleLuck.luckDelta.toFixed(1)} 勝）`,
       "",
-      `⚔️ 【Week ${meta.currentWeek} 即時比分與剩餘場次】`,
+      `⚔️ 【Week ${meta.currentWeek} 即時比分】`,
       ...week9Matchups.map((m, i) => {
         const a = getTeamById(m.teamAId);
         const b = getTeamById(m.teamBId);
-        return `${i + 1}. ${a.name} ${m.scoreA}-${m.scoreB}${m.ties ? `-${m.ties}` : ""} ${b.name}（剩餘場次 ${m.gamesRemA} vs ${m.gamesRemB}）`;
+        const hasRem = (m.gamesRemA || 0) > 0 || (m.gamesRemB || 0) > 0;
+        const remTxt = hasRem ? `（剩餘場次 ${m.gamesRemA} vs ${m.gamesRemB}）` : "";
+        return `${i + 1}. ${a.name} ${m.scoreA}-${m.scoreB}${m.ties ? `-${m.ties}` : ""} ${b.name}${remTxt}`;
       }),
       "",
       `🔗 Yahoo 聯盟頁：${meta.yahooUrl}`,
@@ -732,7 +781,7 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">${isLiveWeek ? `Week ${wk} 即時對戰看板` : `Week ${wk} 歷史戰況回顧`}</h2>
-          <p class="section-sub">${isLiveWeek ? esc(meta.statusNote) : `已完整收錄 Week 1～Week 8 共 48 場完整 9-Cat 單週盒狀數據（含 FGM/A、FTM/A）。`}</p>
+          <p class="section-sub">${isLiveWeek ? esc(meta.statusNote) : `已完整收錄 Week 1～Week ${meta.completedWeeks || Math.max(1, curWk - 1)} 共 ${(weeklyMatchups || []).length} 場完整 9-Cat 單週盒狀數據（含 FGM/A、FTM/A）。`}</p>
         </div>
         <button class="btn btn-primary" id="copyLineReportBtn">📋 複製 LINE 群組戰報</button>
       </div>
@@ -884,7 +933,7 @@
           </div>
 
           <div style="margin-top:6px;">
-            <div style="font-size:0.8rem;font-weight:700;color:var(--text-muted);margin-bottom:8px;">Week 1～Week 8 逐週戰績與單週期望勝場</div>
+            <div style="font-size:0.8rem;font-weight:700;color:var(--text-muted);margin-bottom:8px;">Week 1～Week ${state.data.meta.completedWeeks || (team.weeklyHistory || []).length} 逐週戰績與單週期望勝場</div>
             <div style="display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;">${weeklyMini}</div>
           </div>
         </section>
@@ -915,7 +964,7 @@
       let wA = 0, wB = 0, ties = 0;
       const rows = CATS.map((cat) => {
         const punted = state.puntedCats.has(cat.key);
-        const cmp = compareCatValues(cat, teamA.stats[cat.key], teamB.stats[cat.key]);
+        const cmp = compareStatObjects(cat, teamA.stats, teamB.stats);
         if (!punted) { if (cmp > 0) wA++; else if (cmp < 0) wB++; else ties++; }
         const rankA = analytics.catStats[cat.key].rankMap[teamA.id];
         const rankB = analytics.catStats[cat.key].rankMap[teamB.id];
@@ -948,7 +997,7 @@
               ${avatarImg(teamA, "team-avatar-lg")}
               <div>
                 <div style="font-weight:800;color:#7dd3fc;">${esc(teamA.name)}</div>
-                <div style="font-size:0.75rem;color:var(--text-muted);">#${teamA.rank}｜實力 #${teamA.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamA).out} O</div>
+                <div style="font-size:0.75rem;color:var(--text-muted);">#${teamA.rank}｜實力 #${teamA.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamA).out} O${injurySummary(teamA).q ? ` · ${injurySummary(teamA).q} Q` : ""}</div>
               </div>
             </div>
             <div style="text-align:center;">
@@ -961,7 +1010,7 @@
               ${avatarImg(teamB, "team-avatar-lg")}
               <div>
                 <div style="font-weight:800;color:#fcd34d;">${esc(teamB.name)}</div>
-                <div style="font-size:0.75rem;color:var(--text-muted);">#${teamB.rank}｜實力 #${teamB.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamB).out} O</div>
+                <div style="font-size:0.75rem;color:var(--text-muted);">#${teamB.rank}｜實力 #${teamB.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamB).out} O${injurySummary(teamB).q ? ` · ${injurySummary(teamB).q} Q` : ""}</div>
               </div>
             </div>
           </div>
@@ -991,7 +1040,7 @@
       const cat = CATS.find((c) => c.key === col);
       if (cat) {
         if (state.heatmapMode === "records") return (parseRecord(a.catRecords[col]).pct - parseRecord(b.catRecords[col]).pct) * mult;
-        return -compareCatValues(cat, a.stats[col], b.stats[col]) * mult;
+        return -compareStatObjects(cat, a.stats, b.stats) * mult;
       }
       return 0;
     });
@@ -1011,8 +1060,8 @@
       return `<tr><td class="align-left"><div class="team-cell"><span class="rank-badge ${t.rank <= 6 ? "playoff" : ""}">${t.rank}</span><button class="team-name-btn" data-inspect-team="${t.id}">${esc(t.name)}</button></div></td>${cells}</tr>`;
     }).join("");
     const avgRow = state.heatmapMode === "totals"
-      ? `<tr style="background:rgba(15,23,42,0.92);font-weight:700;"><td class="align-left" style="color:#fbbf24;">12 隊聯盟平均</td>${CATS.map((cat) => {
-          const m = analytics.catStats[cat.key].mean;
+      ? `<tr style="background:rgba(15,23,42,0.92);font-weight:700;"><td class="align-left" style="color:#fbbf24;">12 隊聯盟平均（命中率加權）</td>${CATS.map((cat) => {
+          const m = analytics.catStats[cat.key].weightedMean;
           return `<td class="num" style="color:#cbd5e1;">${cat.key === "fgPct" || cat.key === "ftPct" ? cat.format(m) : Math.round(m).toLocaleString()}</td>`;
         }).join("")}</tr>` : "";
 
@@ -1095,7 +1144,7 @@
                   ${playerNameLink(p.player, p.yahooId)}
                   ${p.rank ? `<span class="pill pill-slate">#${p.rank}</span>` : ""}
                   ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
-                  ${p.status ? `<span class="pill pill-red">${esc(p.status)}</span>` : ""}
+                  ${isOutStatus(p.status) ? `<span class="pill pill-red">${esc(p.status)}</span>` : isQStatus(p.status) ? `<span class="pill pill-amber">${esc(p.status)}</span>` : p.status ? `<span class="pill pill-slate">${esc(p.status)}</span>` : ""}
                 </div>
                 <div class="trade-stat-mini">${esc(p.nbaTeam)} · ${esc(p.positions)}｜${fmtAvg(a.pts)}分 ${fmtAvg(a.reb)}板 ${fmtAvg(a.ast)}助 ${fmtAvg(a.tpm)}三分${playerExtLinks(p.player)}</div>
               </div>
@@ -1335,7 +1384,28 @@
 
     // ---- SUB-TAB 3: D-LEAGUE RECENT TRANSACTIONS (ADD / DROP / WAIVER / TRADE) ----
     if (state.waiverSubTab === "tx") {
-      const txItems = (trends.transactions || []).filter((tx) => {
+      const leagueTradesAsTx = (state.data.trades || []).map((tr) => {
+        const ta = getTeamById(tr.teamAId);
+        const tb = getTeamById(tr.teamBId);
+        return {
+          type: "trade",
+          timestamp: tr.date,
+          teamId: ta.id,
+          teamName: `${ta.name} ⇄ ${tb.name}`,
+          teams: [
+            { teamId: ta.id, teamName: ta.name },
+            { teamId: tb.id, teamName: tb.name },
+          ],
+          moves: [
+            ...(tr.teamAReceived || []).map((pn) => ({ action: "trade", player: pn, nbaTeam: state.playerTeamMap.get(pn.toLowerCase()) || "", positions: "", status: "", source: `${ta.name} 獲得` })),
+            ...(tr.teamBReceived || []).map((pn) => ({ action: "trade", player: pn, nbaTeam: state.playerTeamMap.get(pn.toLowerCase()) || "", positions: "", status: "", source: `${tb.name} 獲得` })),
+          ],
+        };
+      });
+      const existingHasTrade = (trends.transactions || []).some((tx) => tx.type === "trade");
+      const allTxSource = existingHasTrade ? (trends.transactions || []) : [...(trends.transactions || []), ...leagueTradesAsTx];
+
+      const txItems = allTxSource.filter((tx) => {
         if (state.txTeamId !== "ALL") {
           const tid = Number(state.txTeamId);
           if (tx.teamId !== tid && !(tx.teams || []).some((t) => t.teamId === tid)) return false;
@@ -1489,7 +1559,7 @@
 
     // Filter FA pool
     let filtered = pool.filter((p) => {
-      if (state.waiverHealthyOnly && p.status) return false;
+      if (state.waiverHealthyOnly && isInjuredStatus(p.status)) return false;
       if (state.waiverPos !== "ALL" && !String(p.positions || "").split(",").includes(state.waiverPos)) return false;
       if (q && !(p.player.toLowerCase().includes(q) || p.nbaTeam.toLowerCase().includes(q) || p.positions.toLowerCase().includes(q))) return false;
       const pr = state.waiverPreset;
@@ -1498,16 +1568,16 @@
       if (pr === "ast") return (p.ast || 0) >= 2.8;
       if (pr === "stl") return (p.st || 0) >= 1.1;
       if (pr === "eff") return ((p.fgPct || 0) >= 0.48 || (p.ftPct || 0) >= 0.85) && (p.to ?? 9) <= 1.2;
-      if (pr === "il") return ["O", "INJ", "OFS", "Q"].includes(p.status);
+      if (pr === "il") return isOutStatus(p.status);
       return true;
     });
 
     const mult = state.waiverSort.dir === "asc" ? 1 : -1;
     filtered.sort((a, b) => {
       const col = state.waiverSort.col;
-      if (col === "rank") return ((a.rank ?? 9999) - (b.rank ?? 9999)) * mult;
-      if (col === "pctRos") return ((a.pctRos ?? 0) - (b.pctRos ?? 0)) * mult;
-      return ((a[col] ?? -1) - (b[col] ?? -1)) * mult;
+      if (col === "rank") return cmpNullable(a.rank, b.rank, mult);
+      if (col === "pctRos") return cmpNullable(a.pctRos, b.pctRos, mult);
+      return cmpNullable(a[col], b[col], mult);
     });
 
     const visibleFiltered = filtered.slice(0, state.waiverLimit);
@@ -1581,7 +1651,8 @@
               </thead>
               <tbody>${simRows}</tbody>
             </table>
-          </div>` : ""}
+          </div>
+          ${dropObj?.avg?.pts == null ? `<div style="margin-top:9px;padding:9px 12px;border-radius:10px;background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);font-size:0.78rem;color:#fde68a;">⚠️ 提醒：預計丟掉的 <strong>${esc(dropObj.player)}</strong> 本季尚無出賽數據，下方淨變化為「純增量」參考，建議改選有實際出賽數據的替換對象比對。</div>` : ""}` : ""}
       </section>
 
       <section class="panel">
@@ -1873,15 +1944,13 @@
       return [...list].sort((x, y) => {
         const c = sortObj.col;
         if (c === "slot") return ((slotOrder[x.slot] || 99) - (slotOrder[y.slot] || 99)) * mult;
-        if (c === "rank") return ((x.rank ?? 9999) - (y.rank ?? 9999)) * mult;
+        if (c === "rank") return cmpNullable(x.rank, y.rank, mult);
         if (c === "rise") {
-          const rx = x.preRank != null && x.rank != null ? x.preRank - x.rank : -9999;
-          const ry = y.preRank != null && y.rank != null ? y.preRank - y.rank : -9999;
-          return (rx - ry) * mult;
+          const rx = x.preRank != null && x.rank != null ? x.preRank - x.rank : null;
+          const ry = y.preRank != null && y.rank != null ? y.preRank - y.rank : null;
+          return cmpNullable(rx, ry, mult);
         }
-        const vx = x.avg?.[c] ?? -1;
-        const vy = y.avg?.[c] ?? -1;
-        return (vx - vy) * mult;
+        return cmpNullable(x.avg?.[c], y.avg?.[c], mult);
       });
     }
 
@@ -1890,7 +1959,7 @@
       const isFullPool = state.rosterViewMode === "allnba" || Boolean(query);
       const sourcePool = isFullPool ? fullNbaPlayers : leaguePlayers;
       let filtered = sourcePool.filter((p) => {
-        if (state.rosterFilter === "injured" && !p.status) return false;
+        if (state.rosterFilter === "injured" && !isInjuredStatus(p.status)) return false;
         if (state.rosterFilter === "keeper" && !p.isKeeper) return false;
         if (state.rosterViewMode === "allnba") {
           if (state.allNbaStatusFilter === "owned" && p.isAvailable) return false;
@@ -1943,7 +2012,7 @@
       const team = getTeamById(state.rosterTeamId);
       const inj = injurySummary(team);
       let filtered = team.roster.filter((p) => {
-        if (state.rosterFilter === "injured") return Boolean(p.status);
+        if (state.rosterFilter === "injured") return isInjuredStatus(p.status);
         if (state.rosterFilter === "keeper") return p.isKeeper;
         return true;
       });
@@ -1962,7 +2031,7 @@
               ${avatarImg(team, "team-avatar-lg")}
               <div>
                 <h3 class="section-title">${esc(team.name)} 現役名單與場均數據</h3>
-                <p class="section-sub">#${team.rank}（${team.wins}-${team.losses}-${team.ties}）｜陣中王牌：${topStar ? `${esc(topStar.player)} (#${topStar.rank})` : "—"}｜傷兵 ${inj.out} O / ${inj.q} Q</p>
+                <p class="section-sub">#${team.rank}（${team.wins}-${team.losses}-${team.ties}）｜陣中王牌：${topStar ? `${esc(topStar.player)} (#${topStar.rank})` : "—"}｜傷兵 ${inj.out} O / ${inj.q} Q${inj.healthyInIl ? ` <span class="pill pill-amber" style="margin-left:6px;">⚠️ IL 格有 ${inj.healthyInIl} 位健康球員（將鎖住撿人）</span>` : ""}</p>
               </div>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -2692,7 +2761,11 @@
       render();
     });
     root.querySelectorAll("#waiverPresetChips button").forEach((btn) => {
-      btn.addEventListener("click", () => { state.waiverPreset = btn.dataset.wpreset; render(); });
+      btn.addEventListener("click", () => {
+        state.waiverPreset = btn.dataset.wpreset;
+        if (state.waiverPreset === "il") state.waiverHealthyOnly = false;
+        render();
+      });
     });
     root.querySelectorAll("th[data-wsort]").forEach((th) => {
       th.addEventListener("click", () => {
@@ -2712,7 +2785,19 @@
     });
     const wSearch = document.getElementById("waiverSearchInput");
     if (wSearch) {
+      let composing = false;
+      wSearch.addEventListener("compositionstart", () => { composing = true; });
+      wSearch.addEventListener("compositionend", (e) => {
+        composing = false;
+        state.waiverSearch = e.target.value;
+        state.waiverLimit = 100;
+        const pos = e.target.selectionStart;
+        render();
+        const next = document.getElementById("waiverSearchInput");
+        if (next) { next.focus(); next.setSelectionRange(pos, pos); }
+      });
       wSearch.addEventListener("input", (e) => {
+        if (composing || e.isComposing) return;
         state.waiverSearch = e.target.value;
         state.waiverLimit = 100;
         const pos = e.target.selectionStart;
@@ -2756,7 +2841,19 @@
 
     const searchInput = document.getElementById("playerSearchInput");
     if (searchInput) {
+      let composing = false;
+      searchInput.addEventListener("compositionstart", () => { composing = true; });
+      searchInput.addEventListener("compositionend", (e) => {
+        composing = false;
+        state.playerSearch = e.target.value;
+        state.allPlayersLimit = 100;
+        const pos = e.target.selectionStart;
+        render();
+        const next = document.getElementById("playerSearchInput");
+        if (next) { next.focus(); next.setSelectionRange(pos, pos); }
+      });
       searchInput.addEventListener("input", (e) => {
+        if (composing || e.isComposing) return;
         state.playerSearch = e.target.value;
         state.allPlayersLimit = 100;
         const pos = e.target.selectionStart;

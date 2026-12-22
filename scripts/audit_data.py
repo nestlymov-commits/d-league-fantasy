@@ -1,81 +1,177 @@
-"""Audit data/league-data.json, player-stats.json, fa-pool.json, and nba-news.json for anomalies."""
+"""TONY Automated Data Auditor Gatekeeper for D-League Fantasy Basketball.
+
+Validates:
+  1. Standings conservation (sum(W) == sum(L), each team W+L+T == 9 * completedWeeks)
+  2. Team season 9-Cat mathematical identity (2*FGM + 3PTM + FTM == PTS)
+  3. Live matchups (weekly-history.json): detects AST/ST column collision & PTS math identity
+  4. Roster & FA pool name cleanliness (O/Q/P/D/INJ/OFS/GTD/NA suffix & Yahoo UI noise)
+  5. Full 744-player pool (all-nba-players.json) ownership & yahooId coverage
+  6. Career history (player-career-history.json) distinct season counts & valid team codes
+  7. Sync consistency between data/league-data.json and docs/data/league-data.json
+"""
+from __future__ import annotations
+
 from pathlib import Path
 import json
+import re
+import sys
 
-DATA = Path(__file__).resolve().parent.parent / "data"
-d = json.loads((DATA / "league-data.json").read_text(encoding="utf-8"))
-ps = json.loads((DATA / "player-stats.json").read_text(encoding="utf-8"))
-fa = json.loads((DATA / "fa-pool.json").read_text(encoding="utf-8"))
-nw = json.loads((DATA / "nba-news.json").read_text(encoding="utf-8"))
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+DOCS_DATA = ROOT / "docs" / "data"
 
-print("=== META ===")
-for k, v in d["meta"].items():
-    print(f"  {k}: {v}")
+BAD_SUFFIX_RE = re.compile(r"\s+(OFS|INJ|GTD|NA|O|Q|P|D)$")
 
-print("\n=== TEAMS (12) ===")
-for t in d["teams"]:
-    s = t["stats"]
-    print(f"  #{t['rank']:2} id={t['id']:2} {t['name']:<12} {t['wins']}-{t['losses']}-{t['ties']} moves={t['moves']:2} roster={len(t['roster']):2} pts={s['pts']} fg={s['fgPct']} ft={s['ftPct']}")
 
-print("\n=== ROSTER ANOMALIES ===")
-bad_names = []
-null_ranks = []
-weird_stats = []
-for tid, plist in ps.items():
-    for p in plist:
-        nm = p["player"]
-        if any(ord(c) > 0xE000 for c in nm) or "Note" in nm or "Video" in nm or nm.endswith((" O", " Q", " P", " D", " OFS")) or len(nm) > 35:
-            bad_names.append((tid, nm, p["status"]))
-        if p.get("rank") is None:
-            null_ranks.append((tid, nm))
-        if p.get("pts") is not None and (p["pts"] > 50 or (p.get("fgPct") or 0) > 1.0 or (p.get("ftPct") or 0) > 1.0):
-            weird_stats.append((tid, nm, p["pts"], p["fgPct"], p["ftPct"]))
+def is_bad_name(nm: str) -> bool:
+    return (
+        any(ord(c) > 0xE000 for c in nm)
+        or "Note" in nm
+        or "Video" in nm
+        or bool(BAD_SUFFIX_RE.search(nm))
+        or len(nm) > 40
+    )
 
-print("  bad_names:", len(bad_names), bad_names[:15])
-print("  null_ranks:", len(null_ranks), null_ranks[:15])
-print("  weird_stats:", len(weird_stats), weird_stats[:15])
-print("  sample Team 1 (first 4):")
-for p in ps["1"][:4]:
-    print("   ", p["slot"], "|", p["player"], "| st=", p["status"], "| rk=", p["rank"], "pre=", p["preRank"], "| pts=", p["pts"], "fg=", p["fgPct"], f"({p['fgm']}/{p['fga']})")
 
-print("\n=== KEEPER MATCH CHECK ===")
-for t in d["teams"]:
-    rnames = {p["player"] for p in t["roster"]}
-    for k in t["keepers"]:
-        if k["player"] not in rnames:
-            print(f"  [KEEPER NOT FOUND IN ROSTER] {t['name']} -> {k['player']}")
-        elif k.get("currentRank") is None:
-            print(f"  [KEEPER NULL RANK] {t['name']} -> {k['player']}")
+def main() -> None:
+    strict = "--strict" in sys.argv
+    d = json.loads((DATA / "league-data.json").read_text(encoding="utf-8"))
+    ps = json.loads((DATA / "player-stats.json").read_text(encoding="utf-8"))
+    fa = json.loads((DATA / "fa-pool.json").read_text(encoding="utf-8"))
+    nw = json.loads((DATA / "nba-news.json").read_text(encoding="utf-8"))
+    wh = json.loads((DATA / "weekly-history.json").read_text(encoding="utf-8"))
 
-print("\n=== FA POOL CHECK ===")
-print("  count:", len(fa["players"]), "updatedAt:", fa["updatedAt"])
-fa_bad = [
-    p for p in fa["players"]
-    if any(ord(c) > 0xE000 for c in p["player"])
-    or "Note" in p["player"]
-    or "Video" in p["player"]
-    or p.get("pts") is None
-    or (p.get("fgPct") or 0) > 1
-    or p.get("rank") is None
-]
-print("  fa_bad:", len(fa_bad), [(p["player"], p["status"], p["availability"], p["rank"], p["pts"], p["fgPct"]) for p in fa_bad[:10]])
-print("  sample FA (first 5):")
-for p in fa["players"][:5]:
-    print("   ", p["player"], "| st=", p["status"], "| avail=", p["availability"], "| rk=", p["rank"], "| ros=", p["pctRos"], "| pts=", p["pts"], "fg=", p["fgPct"])
+    print("=== META ===")
+    for k, v in d["meta"].items():
+        print(f"  {k}: {v}")
 
-print("\n=== NEWS CHECK ===")
-print(f"  total={nw['totalItems']} rostered_hits={nw['rosteredHits']} fa_hits={nw['faHits']} updated={nw['updatedAt']}")
+    # 1. Standings & Team 9-Cat math identity
+    teams = d["teams"]
+    cw = int(d["meta"].get("completedWeeks") or 8)
+    sum_w = sum(t["wins"] for t in teams)
+    sum_l = sum(t["losses"] for t in teams)
+    standings_errs = []
+    math_errs = []
+    print(f"\n=== TEAMS ({len(teams)}) | completedWeeks={cw} ===")
+    for t in teams:
+        s = t["stats"]
+        tot = t["wins"] + t["losses"] + t["ties"]
+        if tot != 9 * cw:
+            standings_errs.append(f"{t['name']}: W+L+T={tot} != {9 * cw}")
+        calc_pts = 2 * int(s.get("fgm") or 0) + int(s.get("tpm") or 0) + int(s.get("ftm") or 0)
+        if s.get("fgm") and abs(calc_pts - int(s.get("pts") or 0)) > 2:
+            math_errs.append(f"{t['name']}: 2*fgm+3pm+ftm={calc_pts} != pts={s.get('pts')}")
+        print(f"  #{t['rank']:2} id={t['id']:2} {t['name']:<12} {t['wins']}-{t['losses']}-{t['ties']} moves={t['moves']:2} roster={len(t['roster']):2} pts={s['pts']} fg={s['fgPct']} ft={s['ftPct']}")
 
-# Strict sanity checks (used by GitHub Actions as data quality gate)
-if "--strict" in __import__("sys").argv:
-    assert len(d["teams"]) == 12, "Expected 12 teams"
-    assert len(bad_names) == 0, f"Bad player names detected: {bad_names[:5]}"
-    assert len(weird_stats) == 0, f"Weird roster stats detected: {weird_stats[:5]}"
-    assert len(fa_bad) == 0, f"Bad FA pool entries detected: {fa_bad[:5]}"
-    all_pts = [p["pts"] for pl in ps.values() for p in pl if p.get("pts") is not None]
-    assert sum(all_pts) / max(1, len(all_pts)) > 11.0, "Average roster PTS suspiciously low (possible column shift)"
-    for t in d["teams"]:
+    if sum_w != sum_l:
+        standings_errs.append(f"Sum(W)={sum_w} != Sum(L)={sum_l}")
+    print("  standings_errs:", standings_errs)
+    print("  team_math_errs:", math_errs)
+
+    # 2. Live Matchups (week9Live) sanity check
+    live_matches = wh.get("week9Live", [])
+    live_ast_st_collisions = 0
+    live_math_errs = []
+    for m in live_matches:
+        for side in ("statsA", "statsB"):
+            st = m.get(side) or {}
+            fgm = int(st.get("fgm") or 0)
+            tpm = int(st.get("tpm") or 0)
+            ftm = int(st.get("ftm") or 0)
+            pts = int(st.get("pts") or 0)
+            ast = int(st.get("ast") or 0)
+            stl = int(st.get("st") or 0)
+            if fgm > 0 and abs((2 * fgm + tpm + ftm) - pts) > 1:
+                live_math_errs.append((m.get("teamAId"), m.get("teamBId"), side, 2 * fgm + tpm + ftm, pts))
+            if ast >= 6 and stl == ast:
+                live_ast_st_collisions += 1
+    print(f"\n=== LIVE MATCHUPS ({len(live_matches)}) ===")
+    print(f"  live_math_errs={len(live_math_errs)} ast_eq_st_collisions={live_ast_st_collisions}/12")
+
+    # 3. Roster anomalies
+    bad_names = []
+    weird_stats = []
+    rostered_count = 0
+    for tid, plist in ps.items():
+        rostered_count += len(plist)
+        for p in plist:
+            nm = p["player"]
+            if is_bad_name(nm):
+                bad_names.append((tid, nm, p.get("status")))
+            if p.get("pts") is not None and (p["pts"] > 50 or (p.get("fgPct") or 0) > 1.0 or (p.get("ftPct") or 0) > 1.0):
+                weird_stats.append((tid, nm, p["pts"], p["fgPct"], p["ftPct"]))
+    print("\n=== ROSTER ANOMALIES ===")
+    print(f"  rostered={rostered_count} bad_names={len(bad_names)} weird_stats={len(weird_stats)}")
+
+    # 4. Keeper check (warn only so mid-season Keeper trade/drop never breaks Actions!)
+    print("\n=== KEEPER MATCH CHECK ===")
+    for t in teams:
         rnames = {p["player"] for p in t["roster"]}
         for k in t["keepers"]:
-            assert k["player"] in rnames, f"Keeper {k['player']} missing from {t['name']} roster"
-    print("\nSTRICT_AUDIT_PASSED")
+            if k["player"] not in rnames:
+                print(f"  [WARN: KEEPER NOT IN ROSTER] {t['name']} -> {k['player']} (may have been traded/dropped)")
+
+    # 5. FA pool check
+    fa_bad = [
+        p for p in fa["players"]
+        if is_bad_name(p["player"]) or p.get("pts") is None or (p.get("fgPct") or 0) > 1 or p.get("rank") is None
+    ]
+    print(f"\n=== FA POOL CHECK === count={len(fa['players'])} fa_bad={len(fa_bad)}")
+
+    # 6. Full NBA 744-player pool check
+    all_nba_errs = []
+    all_nba_path = DATA / "all-nba-players.json"
+    if all_nba_path.exists():
+        all_p = json.loads(all_nba_path.read_text(encoding="utf-8"))
+        plist_all = all_p.get("players", [])
+        bad_all = [p["player"] for p in plist_all if is_bad_name(p["player"])]
+        yid_cnt = sum(1 for p in plist_all if p.get("yahooId"))
+        if len(plist_all) < 700:
+            all_nba_errs.append(f"count too low: {len(plist_all)}")
+        if bad_all:
+            all_nba_errs.append(f"bad names: {bad_all[:5]}")
+        if yid_cnt < int(len(plist_all) * 0.95):
+            all_nba_errs.append(f"low yahooId coverage: {yid_cnt}/{len(plist_all)}")
+        print(f"=== ALL NBA POOL === total={len(plist_all)} owned={all_p.get('ownedCount')} yid={yid_cnt} errs={all_nba_errs}")
+
+    # 7. Career history check
+    career_errs = []
+    career_path = DATA / "player-career-history.json"
+    if career_path.exists():
+        ch = json.loads(career_path.read_text(encoding="utf-8"))
+        for rec in ch.get("players", {}).values():
+            seasons = rec.get("seasons", [])
+            distinct = len({s.get("season") for s in seasons if s.get("season")})
+            if rec.get("seasonsCount") != distinct:
+                career_errs.append(f"{rec.get('player')}: seasonsCount={rec.get('seasonsCount')} != distinct={distinct}")
+            for s in seasons:
+                tm = str(s.get("team") or "")
+                if any(c.isdigit() for c in tm):
+                    career_errs.append(f"{rec.get('player')} {s.get('season')}: bad team={tm}")
+        print(f"=== CAREER HISTORY === done={ch.get('completedCount')}/{ch.get('totalPoolCount')} errs={len(career_errs)}")
+
+    # 8. data/ vs docs/data/ sync check
+    docs_ld_path = DOCS_DATA / "league-data.json"
+    sync_ok = docs_ld_path.exists() and (DATA / "league-data.json").read_text(encoding="utf-8") == docs_ld_path.read_text(encoding="utf-8")
+    print(f"=== SYNC CHECK === data==docs/data: {sync_ok}")
+    print(f"=== NEWS CHECK === total={nw['totalItems']} rostered_hits={nw['rosteredHits']} fa_hits={nw['faHits']}")
+
+    if strict:
+        assert len(teams) == 12, "Expected 12 teams"
+        assert not standings_errs, f"Standings conservation error: {standings_errs}"
+        assert not math_errs, f"Team 9-Cat math error: {math_errs}"
+        assert not live_math_errs, f"Live matchup math error: {live_math_errs}"
+        assert live_ast_st_collisions < 4, f"Live matchup AST/ST column collision detected ({live_ast_st_collisions}/12 teams have st==ast)!"
+        assert len(bad_names) == 0, f"Bad player names detected: {bad_names[:5]}"
+        assert len(weird_stats) == 0, f"Weird roster stats detected: {weird_stats[:5]}"
+        assert len(fa_bad) == 0, f"Bad FA pool entries detected: {fa_bad[:5]}"
+        assert not all_nba_errs, f"All NBA pool errors: {all_nba_errs}"
+        assert not career_errs, f"Career history errors: {career_errs[:5]}"
+        assert sync_ok, "data/league-data.json and docs/data/league-data.json are out of sync!"
+        all_pts = [p["pts"] for pl in ps.values() for p in pl if p.get("pts") is not None]
+        assert sum(all_pts) / max(1, len(all_pts)) > 11.0, "Average roster PTS suspiciously low"
+        print("\nSTRICT_AUDIT_PASSED")
+
+
+if __name__ == "__main__":
+    main()
