@@ -190,14 +190,14 @@ def parse_player_cell(cell: dict) -> dict | None:
     prefix = re.sub(r"[\ue000-\uf8ff]", " ", prefix).strip()
 
     status = None
-    # Detect trailing status token (OFS, INJ, GTD, O, Q, P, D) either via span or suffix
+    # Detect trailing status token (OFS, INJ, GTD, NA, O, Q, P, D) either via span or suffix
     for cls, stxt in cell.get("spans", []):
         if "F-injury" in cls or "injury" in cls.lower():
-            if stxt in ("O", "Q", "P", "D", "INJ", "OFS", "GTD"):
+            if stxt in ("O", "Q", "P", "D", "INJ", "OFS", "GTD", "NA"):
                 status = stxt
                 break
     # Strip trailing standalone status from prefix if glued (now cleanly exposed after removing Video Forecast)
-    sm = re.search(r"(?:\s+|(?<=[a-z.]))(OFS|INJ|GTD|O|Q|P|D)$", prefix)
+    sm = re.search(r"(?:\s+|(?<=[a-z.]))(OFS|INJ|GTD|NA|O|Q|P|D)$", prefix)
     if sm:
         if not status:
             status = sm.group(1)

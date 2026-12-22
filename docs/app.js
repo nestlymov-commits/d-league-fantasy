@@ -23,6 +23,7 @@
   const state = {
     data: null,
     news: null,
+    allPlayers: null,
     activeTab: "standings",
     standingsSort: { col: "rank", dir: "asc" },
     trendFilter: "top6", // "top6" | "bubble" | "all"
@@ -48,11 +49,15 @@
     waiverHealthyOnly: false,
     waiverSort: { col: "rank", dir: "asc" },
     waiverSearch: "",
+    waiverScope: "top75", // "top75" | "all"
+    waiverLimit: 100,
     newsFilter: "all", // "all" | "rostered" | "fa" | "injury" | "lineup"
     newsTeamId: "ALL",
-    rosterViewMode: "team", // "team" | "league"
+    rosterViewMode: "team", // "team" | "league" | "allnba"
     rosterTeamId: null,
     rosterFilter: "all", // "all" | "injured" | "keeper"
+    allNbaStatusFilter: "all", // "all" | "owned" | "available"
+    allPlayersLimit: 100,
     rosterSort: { col: "slot", dir: "asc" },
     leaguePlayerSort: { col: "rank", dir: "asc" },
     playerSearch: "",
@@ -1086,7 +1091,13 @@
   // ---------- TAB 4B: WAIVER RADAR & DROP/ADD SIMULATOR ----------
   function renderWaivers() {
     const { teams, faPool } = state.data;
-    const pool = (faPool && faPool.players) || [];
+    const top75Pool = (faPool && faPool.players) || [];
+    const allAvailPool = (state.allPlayers && state.allPlayers.players)
+      ? state.allPlayers.players.filter((p) => p.isAvailable)
+      : top75Pool;
+    const q = state.waiverSearch.trim().toLowerCase();
+    const useFullPool = state.waiverScope === "all" || Boolean(q);
+    const pool = useFullPool ? allAvailPool : top75Pool;
     const team = getTeamById(state.waiverTeamId);
 
     // Droppable order: worst Yahoo rank first
@@ -1094,14 +1105,20 @@
     if (!state.waiverDropPlayer || !team.roster.some((p) => p.player === state.waiverDropPlayer)) {
       state.waiverDropPlayer = droppableRoster[0]?.player || null;
     }
-    if (!state.waiverAddPlayer || !pool.some((p) => p.player === state.waiverAddPlayer)) {
-      const firstHealthy = pool.find((p) => !p.status) || pool[0];
+    if (!state.waiverAddPlayer || !allAvailPool.some((p) => p.player === state.waiverAddPlayer)) {
+      const firstHealthy = top75Pool.find((p) => !p.status) || top75Pool[0] || allAvailPool[0];
       state.waiverAddPlayer = firstHealthy?.player || null;
     }
 
     const dropObj = team.roster.find((p) => p.player === state.waiverDropPlayer);
-    const addRaw = pool.find((p) => p.player === state.waiverAddPlayer);
+    const addRaw = allAvailPool.find((p) => p.player === state.waiverAddPlayer)
+      || top75Pool.find((p) => p.player === state.waiverAddPlayer);
     const addObj = addRaw ? { ...addRaw, avg: addRaw } : null;
+
+    // Select dropdown list: active scope + currently selected player if outside top 75
+    const dropdownPool = state.waiverScope === "all"
+      ? allAvailPool
+      : (addRaw && !top75Pool.some((p) => p.player === addRaw.player) ? [addRaw, ...top75Pool] : top75Pool);
 
     // Weighted team before & after Drop/Add
     const beforeW = sumPlayersWeighted(team.roster);
@@ -1138,7 +1155,6 @@
       : "";
 
     // Filter FA pool
-    const q = state.waiverSearch.trim().toLowerCase();
     let filtered = pool.filter((p) => {
       if (state.waiverHealthyOnly && p.status) return false;
       if (state.waiverPos !== "ALL" && !String(p.positions || "").split(",").includes(state.waiverPos)) return false;
@@ -1149,17 +1165,20 @@
       if (pr === "ast") return (p.ast || 0) >= 2.8;
       if (pr === "stl") return (p.st || 0) >= 1.1;
       if (pr === "eff") return ((p.fgPct || 0) >= 0.48 || (p.ftPct || 0) >= 0.85) && (p.to ?? 9) <= 1.2;
-      if (pr === "il") return p.status === "O" || p.status === "Q";
+      if (pr === "il") return ["O", "INJ", "OFS", "Q"].includes(p.status);
       return true;
     });
 
     const mult = state.waiverSort.dir === "asc" ? 1 : -1;
     filtered.sort((a, b) => {
       const col = state.waiverSort.col;
-      if (col === "rank") return ((a.rank ?? 999) - (b.rank ?? 999)) * mult;
+      if (col === "rank") return ((a.rank ?? 9999) - (b.rank ?? 9999)) * mult;
       if (col === "pctRos") return ((a.pctRos ?? 0) - (b.pctRos ?? 0)) * mult;
       return ((a[col] ?? -1) - (b[col] ?? -1)) * mult;
     });
+
+    const visibleFiltered = filtered.slice(0, state.waiverLimit);
+    const hasMoreWaivers = filtered.length > visibleFiltered.length;
 
     const wArrow = (col) => (state.waiverSort.col === col ? (state.waiverSort.dir === "asc" ? " ▲" : " ▼") : "");
     const presets = [
@@ -1177,9 +1196,9 @@
         <div class="section-head">
           <div>
             <h2 class="section-title">🎯 抓放試算機（Drop vs Add 加權 9-Cat）</h2>
-            <p class="section-sub">每週最多 4 次撿人（Daily - Today）；任選球隊與「丟掉 vs 撿入」對象，精準重算加權 FG%/FT% 與九項淨升級。</p>
+            <p class="section-sub">每週最多 4 次撿人（Daily - Today）；支援從全 NBA ${allAvailPool.length} 位可用 FA/Waiver 任選「丟掉 vs 撿入」，精準重算加權 FG%/FT% 與九項淨升級。</p>
           </div>
-          <span class="pill pill-blue">FA 池更新：${esc(faPool?.updatedAt || "—")}</span>
+          <span class="pill pill-blue">FA 池更新：${esc(state.allPlayers?.updatedAt || faPool?.updatedAt || "—")}</span>
         </div>
 
         <div class="dropadd-bar">
@@ -1196,9 +1215,9 @@
             </select>
           </div>
           <div>
-            <div style="font-size:0.74rem;color:#6ee7b7;margin-bottom:4px;font-weight:700;">3. 預計撿入（FA / Waiver）</div>
+            <div style="font-size:0.74rem;color:#6ee7b7;margin-bottom:4px;font-weight:700;">3. 預計撿入（${state.waiverScope === "all" ? `全 NBA ${allAvailPool.length} 人` : `熱門 Top ${top75Pool.length}`}）</div>
             <select id="waiverAddSelect" class="select-control" style="width:100%;">
-              ${pool.map((p) => `<option value="${esc(p.player)}" ${p.player === state.waiverAddPlayer ? "selected" : ""}>#${p.rank || "—"} ${esc(p.player)} (${esc(p.nbaTeam)} · ${esc(p.availability)}${p.status ? `/${p.status}` : ""})</option>`).join("")}
+              ${dropdownPool.map((p) => `<option value="${esc(p.player)}" ${p.player === state.waiverAddPlayer ? "selected" : ""}>#${p.rank || "—"} ${esc(p.player)} (${esc(p.nbaTeam)} · ${esc(p.availability)}${p.status ? `/${p.status}` : ""})</option>`).join("")}
             </select>
           </div>
         </div>
@@ -1222,11 +1241,15 @@
       <section class="panel">
         <div class="section-head">
           <div>
-            <h2 class="section-title">📡 D-League 熱門 FA / Waiver 雷達（共 ${filtered.length} / ${pool.length} 人）</h2>
-            <p class="section-sub">支援依 9-Cat 需求一鍵篩選；本盟允許直接撿傷兵進 2 格 IL，點「⚡ 試算」可直接帶入上方比對。</p>
+            <h2 class="section-title">📡 D-League FA / Waiver 雷達（符合 ${filtered.length} / ${pool.length} 人）</h2>
+            <p class="section-sub">${q && state.waiverScope !== "all" ? `已自動跨全 NBA ${allAvailPool.length} 位可用球員搜尋；` : ""}支援依 9-Cat 需求一鍵篩選；本盟允許直接撿傷兵進 2 格 IL，點「⚡ 試算」可直接帶入上方比對。</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-            <input id="waiverSearchInput" class="input-control" type="search" placeholder="搜尋 FA 球員 / 隊伍" value="${esc(state.waiverSearch)}" style="min-width:190px;" />
+            <div class="segmented" id="waiverScopeSwitch">
+              <button class="${state.waiverScope === "top75" ? "active" : ""}" data-wscope="top75">熱門 Top ${top75Pool.length}</button>
+              <button class="${state.waiverScope === "all" ? "active" : ""}" data-wscope="all">全可用 FA (${allAvailPool.length})</button>
+            </div>
+            <input id="waiverSearchInput" class="input-control" type="search" placeholder="搜尋全 NBA 可用球員 / 隊伍" value="${esc(state.waiverSearch)}" style="min-width:200px;" />
             <select id="waiverPosSelect" class="select-control">
               ${["ALL", "PG", "SG", "SF", "PF", "C"].map((pos) => `<option value="${pos}" ${state.waiverPos === pos ? "selected" : ""}>位置：${pos === "ALL" ? "全部" : pos}</option>`).join("")}
             </select>
@@ -1262,16 +1285,23 @@
               </tr>
             </thead>
             <tbody>
-              ${filtered.map((p) => {
+              ${visibleFiltered.map((p) => {
                 const availCls = p.availability === "FA" ? "pill-green" : "pill-amber";
-                const stBadge = p.status === "O" || p.status === "OFS" ? `<span class="pill pill-red">${esc(p.status)}</span>` : p.status === "Q" || p.status === "D" ? `<span class="pill pill-amber">${esc(p.status)}</span>` : "";
+                const stBadge = ["O", "INJ", "OFS"].includes(p.status)
+                  ? `<span class="pill pill-red">${esc(p.status)}</span>`
+                  : ["Q", "D", "GTD"].includes(p.status)
+                    ? `<span class="pill pill-amber">${esc(p.status)}</span>`
+                    : p.status === "NA"
+                      ? `<span class="pill pill-slate">NA</span>`
+                      : "";
+                const extraMeta = `${p.gp != null ? ` · ${p.gp}G` : ""}${p.mpg ? ` · ${p.mpg}m` : ""}`;
                 return `
                   <tr>
                     <td class="align-left">
                       <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                         <span>${esc(p.player)}</span>${stBadge}
                       </div>
-                      <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}</div>
+                      <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(extraMeta)}</div>
                     </td>
                     <td class="align-left"><span class="pill ${availCls}">${esc(p.availability)}</span></td>
                     <td class="num"><strong>#${p.rank || "—"}</strong></td>
@@ -1291,6 +1321,11 @@
             </tbody>
           </table>
         </div>
+        ${hasMoreWaivers ? `
+          <div style="display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap;">
+            <button class="btn" id="waiverShowMoreBtn">顯示更多（目前 ${visibleFiltered.length} / ${filtered.length}）</button>
+            <button class="btn" id="waiverShowAllBtn">顯示全部 ${filtered.length} 人</button>
+          </div>` : ""}
       </section>
     `;
   }
@@ -1381,17 +1416,29 @@
     `;
   }
 
-  // ---------- TAB 5: ROSTERS & ALL-LEAGUE PLAYER RANKINGS ----------
+  // ---------- TAB 5: ROSTERS & ALL-LEAGUE / FULL NBA PLAYER RANKINGS ----------
   function renderRosters() {
     const { teams } = state.data;
     const query = state.playerSearch.trim().toLowerCase();
 
-    const allPlayers = [];
+    const leaguePlayers = [];
     for (const t of teams) {
       for (const p of t.roster) {
-        allPlayers.push({ team: t, ...p });
+        leaguePlayers.push({ team: t, isAvailable: false, owner: t.name, ...p });
       }
     }
+
+    const fullNbaPlayers = (state.allPlayers && state.allPlayers.players)
+      ? state.allPlayers.players.map((p) => ({
+          ...p,
+          team: p.teamId ? getTeamById(p.teamId) : null,
+          avg: {
+            fgm: p.fgm, fga: p.fga, fgPct: p.fgPct,
+            ftm: p.ftm, fta: p.fta, ftPct: p.ftPct,
+            tpm: p.tpm, pts: p.pts, reb: p.reb, ast: p.ast, st: p.st, blk: p.blk, to: p.to,
+          },
+        }))
+      : leaguePlayers;
 
     const rArrow = (sortObj, col) => (sortObj.col === col ? (sortObj.dir === "asc" ? " ▲" : " ▼") : "");
 
@@ -1401,7 +1448,7 @@
           <table class="data-table">
             <thead>
               <tr>
-                ${showOwner ? `<th class="align-left">所屬球隊</th>` : `<th class="align-left sortable" data-${sortKeyAttr}="slot">位置${rArrow(sortObj, "slot")}</th>`}
+                ${showOwner ? `<th class="align-left">歸屬 / 狀態</th>` : `<th class="align-left sortable" data-${sortKeyAttr}="slot">位置${rArrow(sortObj, "slot")}</th>`}
                 <th class="align-left">球員</th>
                 <th class="sortable ${sortObj.col === "rank" ? "sorted" : ""}" data-${sortKeyAttr}="rank">Rank${rArrow(sortObj, "rank")}</th>
                 <th class="sortable ${sortObj.col === "rise" ? "sorted" : ""}" data-${sortKeyAttr}="rise">漲幅${rArrow(sortObj, "rise")}</th>
@@ -1422,11 +1469,21 @@
                 const slotCls = p.slot === "IL" ? "slot-il" : p.slot === "BN" ? "slot-bn" : "";
                 const rise = p.preRank != null && p.rank != null ? p.preRank - p.rank : null;
                 const riseBadge = rise == null ? "—" : rise >= 30 ? `<span class="pill pill-green">+${rise}</span>` : rise <= -30 ? `<span class="pill pill-red">${rise}</span>` : `<span style="color:var(--text-muted);">${rise > 0 ? `+${rise}` : rise}</span>`;
-                const statusBadge = p.status === "O" || p.status === "INJ" ? `<span class="pill pill-red">${esc(p.status)}</span>` : p.status === "Q" ? `<span class="pill pill-amber">Q</span>` : "";
+                const statusBadge = ["O", "INJ", "OFS"].includes(p.status)
+                  ? `<span class="pill pill-red">${esc(p.status)}</span>`
+                  : ["Q", "D", "GTD"].includes(p.status)
+                    ? `<span class="pill pill-amber">${esc(p.status)}</span>`
+                    : p.status === "NA"
+                      ? `<span class="pill pill-slate">NA</span>`
+                      : "";
+                const ownerCell = p.team
+                  ? `<button class="team-name-btn" data-roster-team="${p.team.id}" style="font-size:0.8rem;">${esc(p.team.name)}</button>`
+                  : `<button class="btn" style="padding:3px 8px;font-size:0.72rem;border-color:rgba(16,185,129,0.45);color:#6ee7b7;" data-jump-fa="${esc(p.player)}">${esc(p.owner || "FA")} · ⚡試算</button>`;
+                const gpMeta = `${p.gp != null ? ` · ${p.gp}G` : ""}${p.mpg ? ` · ${p.mpg}m` : ""}`;
                 return `
                   <tr>
                     ${showOwner
-                      ? `<td class="align-left"><button class="team-name-btn" data-roster-team="${p.team.id}" style="font-size:0.8rem;">${esc(p.team.name)}</button></td>`
+                      ? `<td class="align-left">${ownerCell}</td>`
                       : `<td class="align-left"><span class="slot-tag ${slotCls}">${esc(p.slot)}</span></td>`}
                     <td class="align-left">
                       <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
@@ -1434,7 +1491,7 @@
                         ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
                         ${statusBadge}
                       </div>
-                      <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}</div>
+                      <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(gpMeta)}</div>
                     </td>
                     <td class="num"><strong style="color:${p.rank && p.rank <= 24 ? "#fbbf24" : p.rank && p.rank <= 60 ? "#34d399" : "inherit"};">${p.rank ? `#${p.rank}` : "—"}</strong></td>
                     <td class="num">${riseBadge}</td>
@@ -1460,10 +1517,10 @@
       return [...list].sort((x, y) => {
         const c = sortObj.col;
         if (c === "slot") return ((slotOrder[x.slot] || 99) - (slotOrder[y.slot] || 99)) * mult;
-        if (c === "rank") return ((x.rank ?? 999) - (y.rank ?? 999)) * mult;
+        if (c === "rank") return ((x.rank ?? 9999) - (y.rank ?? 9999)) * mult;
         if (c === "rise") {
-          const rx = x.preRank != null && x.rank != null ? x.preRank - x.rank : -999;
-          const ry = y.preRank != null && y.rank != null ? y.preRank - y.rank : -999;
+          const rx = x.preRank != null && x.rank != null ? x.preRank - x.rank : -9999;
+          const ry = y.preRank != null && y.rank != null ? y.preRank - y.rank : -9999;
           return (rx - ry) * mult;
         }
         const vx = x.avg?.[c] ?? -1;
@@ -1473,23 +1530,58 @@
     }
 
     let mainBody = "";
-    if (query || state.rosterViewMode === "league") {
-      let filtered = allPlayers.filter((p) => {
+    if (query || state.rosterViewMode === "league" || state.rosterViewMode === "allnba") {
+      const isFullPool = state.rosterViewMode === "allnba" || Boolean(query);
+      const sourcePool = isFullPool ? fullNbaPlayers : leaguePlayers;
+      let filtered = sourcePool.filter((p) => {
         if (state.rosterFilter === "injured" && !p.status) return false;
         if (state.rosterFilter === "keeper" && !p.isKeeper) return false;
+        if (state.rosterViewMode === "allnba") {
+          if (state.allNbaStatusFilter === "owned" && p.isAvailable) return false;
+          if (state.allNbaStatusFilter === "available" && !p.isAvailable) return false;
+        }
         if (!query) return true;
-        return p.player.toLowerCase().includes(query) || p.nbaTeam.toLowerCase().includes(query) || p.positions.toLowerCase().includes(query) || p.team.name.toLowerCase().includes(query);
+        const ownerTxt = p.team ? p.team.name : (p.owner || "FA");
+        return p.player.toLowerCase().includes(query)
+          || p.nbaTeam.toLowerCase().includes(query)
+          || p.positions.toLowerCase().includes(query)
+          || ownerTxt.toLowerCase().includes(query);
       });
       filtered = sortPlayers(filtered, state.leaguePlayerSort);
+      const limit = isFullPool ? state.allPlayersLimit : filtered.length;
+      const visible = filtered.slice(0, limit);
+      const hasMore = filtered.length > visible.length;
+
+      const titleTxt = query
+        ? `全 NBA 球員搜尋：「${esc(state.playerSearch)}」（命中 ${filtered.length} / ${fullNbaPlayers.length} 人）`
+        : state.rosterViewMode === "allnba"
+          ? `Yahoo 全 NBA 完整球員庫（共 ${fullNbaPlayers.length} 人｜符合 ${filtered.length} 人）`
+          : `全聯盟 ${leaguePlayers.length} 位現役球員 9-Cat 排行榜（目前顯示 ${filtered.length} 人）`;
+
+      const statusChipsHtml = state.rosterViewMode === "allnba"
+        ? `
+          <div class="segmented" id="allNbaStatusSwitch">
+            <button class="${state.allNbaStatusFilter === "all" ? "active" : ""}" data-anstatus="all">全部 (${fullNbaPlayers.length})</button>
+            <button class="${state.allNbaStatusFilter === "owned" ? "active" : ""}" data-anstatus="owned">已屬球隊 (${state.allPlayers?.ownedCount ?? leaguePlayers.length})</button>
+            <button class="${state.allNbaStatusFilter === "available" ? "active" : ""}" data-anstatus="available">可用 FA/W (${state.allPlayers?.availableCount ?? 0})</button>
+          </div>`
+        : "";
+
       mainBody = `
         <section class="panel">
           <div class="section-head">
             <div>
-              <h3 class="section-title">${query ? `全聯盟搜尋：「${esc(state.playerSearch)}」（${filtered.length} 人）` : `全聯盟 179 位現役球員 9-Cat 排行榜（目前顯示 ${filtered.length} 人）`}</h3>
-              <p class="section-sub">點「漲幅」欄位可一鍵找出本季最大黑馬／淘寶王（季前排名 − 即時排名）！</p>
+              <h3 class="section-title">${titleTxt}</h3>
+              <p class="section-sub">點「漲幅」找本季最大黑馬；點球隊名稱看該隊陣容，點「FA · ⚡試算」直接跳往抓放試算機！</p>
             </div>
+            ${statusChipsHtml}
           </div>
-          ${filtered.length ? renderPlayerTable(filtered, true, "lsort", state.leaguePlayerSort) : `<p style="color:var(--text-muted);">找不到符合的球員（可能目前位於 FA / Waiver 市場）。</p>`}
+          ${visible.length ? renderPlayerTable(visible, true, "lsort", state.leaguePlayerSort) : `<p style="color:var(--text-muted);">找不到符合條件的 NBA 球員。</p>`}
+          ${hasMore ? `
+            <div style="display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap;">
+              <button class="btn" id="allNbaShowMoreBtn">顯示更多（目前 ${visible.length} / ${filtered.length}）</button>
+              <button class="btn" id="allNbaShowAllBtn">顯示全部 ${filtered.length} 人</button>
+            </div>` : ""}
         </section>`;
     } else {
       const team = getTeamById(state.rosterTeamId);
@@ -1531,15 +1623,16 @@
     return `
       <div class="analytics-toolbar">
         <div>
-          <h2 class="section-title">各隊陣容與全聯盟球員 9-Cat 排行榜</h2>
-          <p class="section-sub">支援全聯盟球員搜尋、依 9-Cat 場均／Yahoo 排名／黑馬漲幅排序與傷兵監控。</p>
+          <h2 class="section-title">各隊陣容與全 NBA 球員總庫</h2>
+          <p class="section-sub">內建 Yahoo 完整 ${fullNbaPlayers.length} 位 NBA 球員 9-Cat 場均、聯盟歸屬與黑馬漲幅，支援全域即時搜尋。</p>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
           <div class="segmented" id="rosterViewSwitch">
             <button class="${state.rosterViewMode === "team" ? "active" : ""}" data-rview="team">分隊名單</button>
-            <button class="${state.rosterViewMode === "league" ? "active" : ""}" data-rview="league">全聯盟 179 人總榜</button>
+            <button class="${state.rosterViewMode === "league" ? "active" : ""}" data-rview="league">聯盟現役 ${leaguePlayers.length} 人</button>
+            <button class="${state.rosterViewMode === "allnba" ? "active" : ""}" data-rview="allnba">全 NBA 總庫 (${fullNbaPlayers.length})</button>
           </div>
-          <input id="playerSearchInput" class="input-control" type="search" placeholder="搜尋球員 / NBA 球隊 / 位置" value="${esc(state.playerSearch)}" style="min-width:210px;" />
+          <input id="playerSearchInput" class="input-control" type="search" placeholder="搜尋全 NBA 球員 / 球隊 / 位置" value="${esc(state.playerSearch)}" style="min-width:220px;" />
           <div class="segmented" id="rosterFilterSwitch">
             <button class="${state.rosterFilter === "all" ? "active" : ""}" data-rfilter="all">全部</button>
             <button class="${state.rosterFilter === "injured" ? "active" : ""}" data-rfilter="injured">傷兵</button>
@@ -2105,7 +2198,26 @@
 
     // Rosters & Player Rankings
     root.querySelectorAll("#rosterViewSwitch button").forEach((btn) => {
-      btn.addEventListener("click", () => { state.rosterViewMode = btn.dataset.rview; render(); });
+      btn.addEventListener("click", () => {
+        state.rosterViewMode = btn.dataset.rview;
+        state.allPlayersLimit = 100;
+        render();
+      });
+    });
+    root.querySelectorAll("#allNbaStatusSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.allNbaStatusFilter = btn.dataset.anstatus;
+        state.allPlayersLimit = 100;
+        render();
+      });
+    });
+    document.getElementById("allNbaShowMoreBtn")?.addEventListener("click", () => {
+      state.allPlayersLimit += 100;
+      render();
+    });
+    document.getElementById("allNbaShowAllBtn")?.addEventListener("click", () => {
+      state.allPlayersLimit = 10000;
+      render();
     });
     root.querySelectorAll("[data-roster-team]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2116,7 +2228,11 @@
       });
     });
     root.querySelectorAll("#rosterFilterSwitch button").forEach((btn) => {
-      btn.addEventListener("click", () => { state.rosterFilter = btn.dataset.rfilter; render(); });
+      btn.addEventListener("click", () => {
+        state.rosterFilter = btn.dataset.rfilter;
+        state.allPlayersLimit = 100;
+        render();
+      });
     });
     root.querySelectorAll("th[data-rsort]").forEach((th) => {
       th.addEventListener("click", () => {
@@ -2144,6 +2260,21 @@
     });
 
     // Waiver Radar events
+    root.querySelectorAll("#waiverScopeSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.waiverScope = btn.dataset.wscope;
+        state.waiverLimit = 100;
+        render();
+      });
+    });
+    document.getElementById("waiverShowMoreBtn")?.addEventListener("click", () => {
+      state.waiverLimit += 100;
+      render();
+    });
+    document.getElementById("waiverShowAllBtn")?.addEventListener("click", () => {
+      state.waiverLimit = 10000;
+      render();
+    });
     document.getElementById("waiverTeamSelect")?.addEventListener("change", (e) => {
       state.waiverTeamId = Number(e.target.value);
       state.waiverDropPlayer = null;
@@ -2188,6 +2319,7 @@
     if (wSearch) {
       wSearch.addEventListener("input", (e) => {
         state.waiverSearch = e.target.value;
+        state.waiverLimit = 100;
         const pos = e.target.selectionStart;
         render();
         const next = document.getElementById("waiverSearchInput");
@@ -2206,9 +2338,11 @@
     root.querySelectorAll("[data-jump-fa]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.waiverAddPlayer = btn.dataset.jumpFa;
+        state.waiverScope = "all";
         state.activeTab = "waivers";
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
+        showToast(`已帶入 ${btn.dataset.jumpFa} 至抓放試算機`);
       });
     });
     // Also allow clicking rostered team badge in News to jump to Rosters tab
@@ -2228,6 +2362,7 @@
     if (searchInput) {
       searchInput.addEventListener("input", (e) => {
         state.playerSearch = e.target.value;
+        state.allPlayersLimit = 100;
         const pos = e.target.selectionStart;
         render();
         const next = document.getElementById("playerSearchInput");
@@ -2254,16 +2389,26 @@
     return { updatedAt: "尚未更新", sources: [], items: [], totalItems: 0, rosteredHits: 0, faHits: 0 };
   }
 
+  async function loadAllPlayers() {
+    try {
+      const resp = await fetch(`./data/all-players.json?t=${Date.now()}`, { cache: "no-store" });
+      if (resp.ok) return await resp.json();
+    } catch {}
+    if (window.__DLEAGUE_ALL_PLAYERS__) return window.__DLEAGUE_ALL_PLAYERS__;
+    return null;
+  }
+
   async function init() {
     document.querySelectorAll("#mainTabs .nav-tab").forEach((btn) => {
       btn.addEventListener("click", () => { state.activeTab = btn.dataset.tab; render(); });
     });
 
     try {
-      const [data, news] = await Promise.all([loadData(), loadNews()]);
+      const [data, news, allPlayers] = await Promise.all([loadData(), loadNews(), loadAllPlayers()]);
       data.teams.sort((a, b) => a.rank - b.rank);
       state.data = data;
       state.news = news;
+      state.allPlayers = allPlayers;
 
       let savedId = null;
       try { savedId = localStorage.getItem(STORAGE_KEY); } catch {}
