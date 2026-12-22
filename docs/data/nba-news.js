@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 23:58 (TST)",
+  "updatedAt": "2026-12-23 01:01 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -142,15 +142,33 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Davion Mitchell: Orchestrates offense with nine assists",
-      "summary": "Mitchell ended with 14 points (6-8 FG, 1-2 3Pt, 1-2 FT), three rebounds and nine assists in 33 minutes during Monday's 128-122 victory over Chicago. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
-      "publishedAt": "12/22 15:47",
-      "ts": 1797925620.0,
+      "title": "Coby White: Fuels victory with fourth-quarter surge",
+      "summary": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "publishedAt": "12/22 16:57",
+      "ts": 1797929820.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Davion Mitchell",
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandon Miller: Adds 14 points in win",
+      "summary": "Miller supplied 14 points (6-12 FG, 2-7 3Pt, 0-1 FT), five rebounds and three assists over 31 minutes during Monday's 107-96 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "publishedAt": "12/22 16:46",
+      "ts": 1797929160.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Miller",
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
@@ -160,72 +178,54 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Klay Thompson: Reaches 3,000 career three-pointers",
-      "summary": "Thompson had 18 points (5-10 FG, 4-8 3Pt, 4-4 FT), one rebound, two assists, one block and five steals in 30 minutes during Monday's 128-122 win over the Bulls. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
-      "publishedAt": "12/22 15:40",
-      "ts": 1797925200.0,
-      "category": "news",
+      "title": "LeBron James: Sniffs double-double in defeat",
+      "summary": "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/22 16:38",
+      "ts": 1797928680.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Klay Thompson",
+          "player": "LeBron James",
           "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Bam Adebayo: Stays aggressive offensively in win",
-      "summary": "Adebayo provided 24 points (8-13 FG, 0-3 3Pt, 8-13 FT), eight rebounds, one block and one steal across 36 minutes during Monday's 128-122 victory over the Bulls. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/bam-adebayo-4153",
-      "publishedAt": "12/22 15:22",
-      "ts": 1797924120.0,
+      "title": "Tyrese Maxey: Shooting woes from downtown in loss",
+      "summary": "Maxey supplied 18 points (5-15 FG, 1-7 3Pt, 7-9 FT), three assists, two blocks and one rebound across 36 minutes during Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
+      "publishedAt": "12/22 16:35",
+      "ts": 1797928500.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Bam Adebayo",
+          "player": "Tyrese Maxey",
           "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 5,
+          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Giannis Antetokounmpo: Scores 24 points before fouling out",
-      "summary": "Antetokounmpo registered 24 points (7-17 FG, 1-2 3Pt, 9-12 FT), nine rebounds, four assists and one block across 29 minutes before fouling out of Monday's 128-122 win over the Bulls. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
-      "publishedAt": "12/22 15:20",
-      "ts": 1797924000.0,
+      "title": "Cedric Coward: Delivers versatile performance in win",
+      "summary": "Coward had 18 points (5-13 FG, 4-7 3Pt, 4-4 FT), nine rebounds, six assists and two steals over 31 minutes during Monday's 102-90 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
+      "publishedAt": "12/22 16:18",
+      "ts": 1797927480.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Giannis Antetokounmpo",
+          "player": "Cedric Coward",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cameron Boozer: Shooting woes in return",
-      "summary": "Boozer (ankle) recorded 11 points (3-9 FG, 0-4 3Pt, 5-6 FT), six rebounds, two assists and one block across 20 minutes off the bench during Monday's 102-90 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
-      "publishedAt": "12/22 15:19",
-      "ts": 1797923940.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cameron Boozer",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
