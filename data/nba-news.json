@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 17:00 (TST)",
+  "updatedAt": "2026-12-22 17:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -193,7 +193,7 @@
         {
           "player": "Alex Caruso",
           "status": "fa",
-          "rank": 117
+          "rank": 118
         }
       ],
       "scope": "rostered"
@@ -245,7 +245,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "fa"
@@ -298,7 +298,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "fa"
@@ -339,7 +339,7 @@
         {
           "player": "Zeke Nnaji",
           "status": "fa",
-          "rank": 466
+          "rank": 467
         }
       ],
       "scope": "rostered"
@@ -380,7 +380,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "rostered"
@@ -487,12 +487,12 @@
         {
           "player": "Karlo Matković",
           "status": "fa",
-          "rank": 287
+          "rank": 284
         },
         {
           "player": "Yves Missi",
           "status": "fa",
-          "rank": 238
+          "rank": 231
         }
       ],
       "scope": "fa"
@@ -531,7 +531,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "fa"

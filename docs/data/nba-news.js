@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 17:00 (TST)",
+  "updatedAt": "2026-12-22 17:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -194,7 +194,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Alex Caruso",
           "status": "fa",
-          "rank": 117
+          "rank": 118
         }
       ],
       "scope": "rostered"
@@ -246,7 +246,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "fa"
@@ -299,7 +299,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "fa"
@@ -340,7 +340,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Zeke Nnaji",
           "status": "fa",
-          "rank": 466
+          "rank": 467
         }
       ],
       "scope": "rostered"
@@ -381,7 +381,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "rostered"
@@ -488,12 +488,12 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Karlo Matković",
           "status": "fa",
-          "rank": 287
+          "rank": 284
         },
         {
           "player": "Yves Missi",
           "status": "fa",
-          "rank": 238
+          "rank": 231
         }
       ],
       "scope": "fa"
@@ -532,7 +532,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 300
+          "rank": 294
         }
       ],
       "scope": "fa"
