@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 9,
     "completedWeeks": 8,
-    "lastUpdated": "2026-12-22 14:35 (TST)",
+    "lastUpdated": "2026-12-22 16:24 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-22 14:35 (TST)",
-    "matchupsUpdatedAt": "2026-12-22 14:35 (TST)"
+    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-22 16:24 (TST)",
+    "matchupsUpdatedAt": "2026-12-22 16:24 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -7326,7 +7326,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 64,
         "reb": 32,
         "ast": 9,
-        "st": 9,
+        "st": 2,
         "blk": 1,
         "to": 9
       },
@@ -7341,7 +7341,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 148,
         "reb": 53,
         "ast": 31,
-        "st": 31,
+        "st": 7,
         "blk": 3,
         "to": 8
       }
@@ -7372,7 +7372,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 174,
         "reb": 58,
         "ast": 21,
-        "st": 21,
+        "st": 9,
         "blk": 14,
         "to": 21
       },
@@ -7387,7 +7387,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 106,
         "reb": 36,
         "ast": 37,
-        "st": 37,
+        "st": 11,
         "blk": 6,
         "to": 12
       }
@@ -7418,7 +7418,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 95,
         "reb": 44,
         "ast": 24,
-        "st": 24,
+        "st": 4,
         "blk": 4,
         "to": 17
       },
@@ -7433,7 +7433,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 67,
         "reb": 18,
         "ast": 34,
-        "st": 34,
+        "st": 7,
         "blk": 2,
         "to": 12
       }
@@ -7444,15 +7444,15 @@ window.__DLEAGUE_DATA__ = {
       "teamAId": 6,
       "teamBId": 7,
       "scoreA": 0,
-      "scoreB": 8,
-      "ties": 1,
+      "scoreB": 7,
+      "ties": 2,
       "gamesPlayedA": 0,
       "gamesRemA": 0,
       "gamesPlayedB": 0,
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=6&mid2=7",
       "tag": "補血良機",
-      "headline": "#11 MARS 對決 #12 一哭二鬧三上優雅｜目前比數 0-8-1（得分 71 vs 98）。",
+      "headline": "#11 MARS 對決 #12 一哭二鬧三上優雅｜目前比數 0-7-2（得分 71 vs 98）。",
       "liveStatsA": {
         "fgm": 26,
         "fga": 59,
@@ -7464,7 +7464,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 71,
         "reb": 24,
         "ast": 15,
-        "st": 15,
+        "st": 5,
         "blk": 1,
         "to": 15
       },
@@ -7479,7 +7479,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 98,
         "reb": 26,
         "ast": 41,
-        "st": 41,
+        "st": 5,
         "blk": 1,
         "to": 11
       }
@@ -7510,7 +7510,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 134,
         "reb": 24,
         "ast": 20,
-        "st": 20,
+        "st": 2,
         "blk": 8,
         "to": 7
       },
@@ -7525,7 +7525,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 145,
         "reb": 46,
         "ast": 34,
-        "st": 34,
+        "st": 16,
         "blk": 4,
         "to": 18
       }
@@ -7535,8 +7535,8 @@ window.__DLEAGUE_DATA__ = {
       "week": 9,
       "teamAId": 9,
       "teamBId": 11,
-      "scoreA": 5,
-      "scoreB": 4,
+      "scoreA": 4,
+      "scoreB": 5,
       "ties": 0,
       "gamesPlayedA": 0,
       "gamesRemA": 0,
@@ -7544,7 +7544,7 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=9&mid2=11",
       "tag": "龍頭防衛戰",
-      "headline": "#1 新波瀬輔 對決 #8 謙卑的鐵匠｜目前比數 5-4（得分 130 vs 133）。",
+      "headline": "#1 新波瀬輔 對決 #8 謙卑的鐵匠｜目前比數 4-5（得分 130 vs 133）。",
       "liveStatsA": {
         "fgm": 47,
         "fga": 114,
@@ -7556,7 +7556,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 130,
         "reb": 64,
         "ast": 43,
-        "st": 43,
+        "st": 7,
         "blk": 5,
         "to": 22
       },
@@ -7571,7 +7571,7 @@ window.__DLEAGUE_DATA__ = {
         "pts": 133,
         "reb": 55,
         "ast": 29,
-        "st": 29,
+        "st": 11,
         "blk": 4,
         "to": 25
       }

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-22 14:35 (TST)",
+  "capturedAt": "2026-12-22 16:24 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -29,7 +29,7 @@
         "pts": 64,
         "reb": 32,
         "ast": 9,
-        "st": 9,
+        "st": 2,
         "blk": 1,
         "to": 9
       },
@@ -44,7 +44,7 @@
         "pts": 148,
         "reb": 53,
         "ast": 31,
-        "st": 31,
+        "st": 7,
         "blk": 3,
         "to": 8
       }
@@ -71,7 +71,7 @@
         "pts": 174,
         "reb": 58,
         "ast": 21,
-        "st": 21,
+        "st": 9,
         "blk": 14,
         "to": 21
       },
@@ -86,7 +86,7 @@
         "pts": 106,
         "reb": 36,
         "ast": 37,
-        "st": 37,
+        "st": 11,
         "blk": 6,
         "to": 12
       }
@@ -113,7 +113,7 @@
         "pts": 95,
         "reb": 44,
         "ast": 24,
-        "st": 24,
+        "st": 4,
         "blk": 4,
         "to": 17
       },
@@ -128,7 +128,7 @@
         "pts": 67,
         "reb": 18,
         "ast": 34,
-        "st": 34,
+        "st": 7,
         "blk": 2,
         "to": 12
       }
@@ -138,8 +138,8 @@
       "teamAId": 6,
       "teamBId": 7,
       "scoreA": 0,
-      "scoreB": 8,
-      "ties": 1,
+      "scoreB": 7,
+      "ties": 2,
       "gamesPlayedA": 0,
       "gamesRemA": 0,
       "gamesPlayedB": 0,
@@ -155,7 +155,7 @@
         "pts": 71,
         "reb": 24,
         "ast": 15,
-        "st": 15,
+        "st": 5,
         "blk": 1,
         "to": 15
       },
@@ -170,7 +170,7 @@
         "pts": 98,
         "reb": 26,
         "ast": 41,
-        "st": 41,
+        "st": 5,
         "blk": 1,
         "to": 11
       }
@@ -197,7 +197,7 @@
         "pts": 134,
         "reb": 24,
         "ast": 20,
-        "st": 20,
+        "st": 2,
         "blk": 8,
         "to": 7
       },
@@ -212,7 +212,7 @@
         "pts": 145,
         "reb": 46,
         "ast": 34,
-        "st": 34,
+        "st": 16,
         "blk": 4,
         "to": 18
       }
@@ -221,8 +221,8 @@
       "week": 9,
       "teamAId": 9,
       "teamBId": 11,
-      "scoreA": 5,
-      "scoreB": 4,
+      "scoreA": 4,
+      "scoreB": 5,
       "ties": 0,
       "gamesPlayedA": 0,
       "gamesRemA": 0,
@@ -239,7 +239,7 @@
         "pts": 130,
         "reb": 64,
         "ast": 43,
-        "st": 43,
+        "st": 7,
         "blk": 5,
         "to": 22
       },
@@ -254,7 +254,7 @@
         "pts": 133,
         "reb": 55,
         "ast": 29,
-        "st": 29,
+        "st": 11,
         "blk": 4,
         "to": 25
       }
@@ -2087,5 +2087,5 @@
     }
   ],
   "currentWeek": 9,
-  "matchupsUpdatedAt": "2026-12-22 14:35 (TST)"
+  "matchupsUpdatedAt": "2026-12-22 16:24 (TST)"
 }
