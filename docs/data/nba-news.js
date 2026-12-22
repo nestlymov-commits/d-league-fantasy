@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 13:39 (TST)",
+  "updatedAt": "2026-12-22 13:46 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 49,
-  "rosteredHits": 22,
-  "faHits": 1,
+  "rosteredHits": 28,
+  "faHits": 2,
   "items": [
     {
       "source": "CBS Sports",
@@ -137,6 +137,12 @@ window.__DLEAGUE_NEWS__ = {
           "teamName": "我只有七塊錢"
         },
         {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
           "player": "Nikola Jokić",
           "status": "rostered",
           "teamId": 10,
@@ -176,8 +182,15 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/22 01:03",
       "ts": 1797872591.0,
       "category": "transaction",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Kyrie Irving",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -220,8 +233,15 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/22 00:06",
       "ts": 1797869210.0,
       "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -289,8 +309,15 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/21 21:38",
       "ts": 1797860309.0,
       "category": "transaction",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -324,6 +351,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Luka Doncic: Nets 39 points with five treys",
+      "summary": "Doncic finished with 39 points (14-31 FG, 5-17 3Pt, 6-8 FT), six rebounds, seven assists and one block over 36 minutes in Monday's 109-108 win over the Pacers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/21 17:42",
+      "ts": 1797846120.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
@@ -396,24 +441,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jeremiah Fears: Rips away six steals",
-      "summary": "Fears tallied 16 points (8-16 FG, 0-2 3Pt, 0-2 FT), three rebounds, five assists, six steals and one block over 36 minutes in Monday's 102-90 loss to the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
-      "publishedAt": "12/21 16:16",
-      "ts": 1797840960.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Jeremiah Fears",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -545,8 +572,14 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/20 04:27",
       "ts": 1797712028.0,
       "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Ajay Mitchell",
+          "status": "fa",
+          "rank": 109
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
@@ -574,8 +607,15 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/19 05:13",
       "ts": 1797628380.0,
       "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Tyrese Haliburton",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
@@ -667,6 +707,12 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
+        },
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -679,8 +725,15 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/18 21:46",
       "ts": 1797601603.0,
       "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Kawhi Leonard",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
@@ -725,8 +778,15 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/18 05:18",
       "ts": 1797542314.0,
       "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Kawhi Leonard",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
