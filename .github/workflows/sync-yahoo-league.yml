@@ -29,6 +29,7 @@ jobs:
         env:
           YAHOO_LEAGUE_ID: "1116"
         run: |
+          python scripts/sync_google_sheet_csv.py
           python scripts/sync_yahoo_matchups.py
           python scripts/sync_yahoo_public.py
           python scripts/fetch_nba_news.py

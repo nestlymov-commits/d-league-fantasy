@@ -26,3 +26,6 @@
 - `reports/`：每週對戰整理、戰報、Power Rankings 與交易分析報告。
 - 進行球員價值、交易或對戰分析時，務必以 **12 隊 H2H 9-Cat**（含 `TO`，且需注意每週 4 次撿人限制與 2 格 IL 規則）為基準，並同時考量 Keeper 與選秀權價值。
 - 讀取即時 Yahoo 聯盟資料時，直接透過內建瀏覽器前往 `https://basketball.fantasysports.yahoo.com/nba/1116` 取得最新資訊。
+- **Google Sheets 權限隔離規範（嚴格遵守）**：
+  - 本專案專屬的 Google Sheet 資料庫 ID 為：`1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA`（位於使用者指定之 Google Drive 目錄下，透過使用者已連線之專屬匿名 Google 帳號存取）。
+  - 本專案**僅允許讀寫上述指定試算表**（或未來使用者明確貼上連結的同目錄試算表），**嚴禁**執行 `gsheets readonly list` 搜尋或存取使用者雲端硬碟中的任何其他檔案。
