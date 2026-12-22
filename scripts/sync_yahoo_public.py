@@ -180,8 +180,13 @@ def parse_player_cell(cell: dict) -> dict | None:
     positions = m.group(2)
 
     prefix = raw[: m.start()].strip()
-    # Clean Yahoo inline note labels & icons
-    prefix = re.sub(r"\b(No new player Notes|New Player Note|Player Note)\b", "", prefix, flags=re.I)
+    # Clean Yahoo inline note labels, video forecast badges & private-use icons FIRST
+    prefix = re.sub(
+        r"\b(No new player Notes|New Player Note|Player Note|Video Forecast)\b",
+        "",
+        prefix,
+        flags=re.I,
+    )
     prefix = re.sub(r"[\ue000-\uf8ff]", " ", prefix).strip()
 
     status = None
@@ -191,7 +196,7 @@ def parse_player_cell(cell: dict) -> dict | None:
             if stxt in ("O", "Q", "P", "D", "INJ", "OFS", "GTD"):
                 status = stxt
                 break
-    # Strip trailing standalone status from prefix if glued
+    # Strip trailing standalone status from prefix if glued (now cleanly exposed after removing Video Forecast)
     sm = re.search(r"(?:\s+|(?<=[a-z.]))(OFS|INJ|GTD|O|Q|P|D)$", prefix)
     if sm:
         if not status:
@@ -199,6 +204,16 @@ def parse_player_cell(cell: dict) -> dict | None:
         prefix = prefix[: sm.start()].strip()
 
     player_name = " ".join(prefix.split())
+    # Expand Yahoo's abbreviated display names on narrow roster views
+    abbr_fixes = {
+        "N. Alexander-Walker": "Nickeil Alexander-Walker",
+        "K. Caldwell-Pope": "Kentavious Caldwell-Pope",
+        "S. Gilgeous-Alexander": "Shai Gilgeous-Alexander",
+        "G. Antetokounmpo": "Giannis Antetokounmpo",
+        "S. Mamukelashvili": "Sandro Mamukelashvili",
+        "K. Towns": "Karl-Anthony Towns",
+    }
+    player_name = abbr_fixes.get(player_name, player_name)
     if not player_name:
         return None
     return {
@@ -332,10 +347,13 @@ def parse_team_roster(tid: int, existing_pct_ros: dict[str, int | None]) -> list
         if hdr_idx is None:
             continue
 
-        # Detect shift between header cells and data cells (Yahoo sometimes adds an extra icon td)
+        # Trim trailing empty cells (Yahoo adds 1 blank cell after TO in roster & FA tables)
         players: list[dict] = []
-        for row in tbl[hdr_idx + 1:]:
-            if len(row) < 10:
+        for raw_row in tbl[hdr_idx + 1:]:
+            row = list(raw_row)
+            while row and not row[-1]["text"]:
+                row.pop()
+            if len(row) < 12:
                 continue
             slot = row[col_map.get("slot", 0)]["text"].strip()
             if slot not in ("PG", "SG", "G", "SF", "PF", "F", "C", "FC", "Util", "BN", "IL"):
@@ -344,8 +362,7 @@ def parse_team_roster(tid: int, existing_pct_ros: dict[str, int | None]) -> list
             if not pinfo:
                 continue
 
-            # Yahoo roster table has an extra narrow icon td between Players and GP -> align from end via stat columns!
-            # The last 11 cells of every Yahoo 9-Cat season-avg table are ALWAYS:
+            # After trimming trailing empty cells, the last 11 cells are ALWAYS:
             # [FGM/A, FG%, FTM/A, FT%, 3PTM, PTS, REB, AST, ST, BLK, TO]
             tail = row[-11:]
             fgm, fga = parse_ratio(tail[0]["text"])
@@ -353,7 +370,7 @@ def parse_team_roster(tid: int, existing_pct_ros: dict[str, int | None]) -> list
             ftm, fta = parse_ratio(tail[2]["text"])
             ft_pct = parse_float(tail[3]["text"])
 
-            # Pre-season & Current rank sit right before %Start and MPG (at -15 and -14)
+            # Pre-season & Current rank sit at -15 and -14 (before %Start=-13 and MPG=-12)
             pre_rank = parse_int(row[-15]["text"]) if len(row) >= 15 else None
             cur_rank = parse_int(row[-14]["text"]) if len(row) >= 14 else None
 
@@ -403,7 +420,10 @@ def parse_fa_pool() -> list[dict]:
             if hdr_idx is None:
                 continue
 
-            for row in tbl[hdr_idx + 1:]:
+            for raw_row in tbl[hdr_idx + 1:]:
+                row = list(raw_row)
+                while row and not row[-1]["text"]:
+                    row.pop()
                 if len(row) < 15:
                     continue
                 pinfo = parse_player_cell(row[col_map["player"]])
@@ -411,7 +431,8 @@ def parse_fa_pool() -> list[dict]:
                     continue
                 seen.add(pinfo["player"])
 
-                # Last 11 cells are always [FGM/A, FG%, FTM/A, FT%, 3PTM, PTS, REB, AST, ST, BLK, TO]
+                # After trimming trailing empty cells, last 11 cells are ALWAYS:
+                # [FGM/A, FG%, FTM/A, FT%, 3PTM, PTS, REB, AST, ST, BLK, TO]
                 tail = row[-11:]
                 fgm, fga = parse_ratio(tail[0]["text"])
                 ftm, fta = parse_ratio(tail[2]["text"])
