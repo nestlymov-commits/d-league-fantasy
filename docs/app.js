@@ -25,6 +25,8 @@
     news: null,
     allPlayers: null,
     trends: null,
+    playerIdMap: new Map(),
+    playerTeamMap: new Map(),
     activeTab: "standings",
     standingsSort: { col: "rank", dir: "asc" },
     trendFilter: "top6", // "top6" | "bubble" | "all"
@@ -105,6 +107,106 @@
 
   function getTeamById(id) {
     return state.data.teams.find((t) => t.id === Number(id)) || state.data.teams[0];
+  }
+
+  const NBA_TEAM_COLORS = {
+    ATL: ["#C8102E", "#FDB927", "#FFFFFF"],
+    BOS: ["#007A33", "#BA9653", "#FFFFFF"],
+    BKN: ["#1E293B", "#94A3B8", "#F8FAFC"],
+    CHA: ["#00788C", "#A1A1A4", "#FFFFFF"],
+    CHI: ["#CE1141", "#334155", "#FFFFFF"],
+    CLE: ["#860038", "#FDBB30", "#FDBB30"],
+    DAL: ["#00538C", "#B8C4CA", "#FFFFFF"],
+    DEN: ["#0E2240", "#FEC524", "#FEC524"],
+    DET: ["#C8102E", "#1D42BA", "#FFFFFF"],
+    GSW: ["#1D428A", "#FFC72C", "#FFC72C"],
+    GS: ["#1D428A", "#FFC72C", "#FFC72C"],
+    HOU: ["#CE1141", "#C4CED4", "#FFFFFF"],
+    IND: ["#002D62", "#FDBB30", "#FDBB30"],
+    LAC: ["#1D428A", "#C8102E", "#FFFFFF"],
+    LAL: ["#552583", "#FDB927", "#FDB927"],
+    MEM: ["#5D76A9", "#1E293B", "#FFFFFF"],
+    MIA: ["#98002E", "#F9A01B", "#FFFFFF"],
+    MIL: ["#00471B", "#EEE1C6", "#EEE1C6"],
+    MIN: ["#0C2340", "#78BE20", "#FFFFFF"],
+    NOP: ["#0C2340", "#B4975A", "#F8FAFC"],
+    NO: ["#0C2340", "#B4975A", "#F8FAFC"],
+    NYK: ["#006BB6", "#F58426", "#FFFFFF"],
+    NY: ["#006BB6", "#F58426", "#FFFFFF"],
+    OKC: ["#007AC1", "#EF3B24", "#FFFFFF"],
+    ORL: ["#0077C0", "#C4CED4", "#FFFFFF"],
+    PHI: ["#006BB6", "#ED174C", "#FFFFFF"],
+    PHX: ["#1D1160", "#E56020", "#F9AD1B"],
+    PHO: ["#1D1160", "#E56020", "#F9AD1B"],
+    POR: ["#E03A3E", "#334155", "#FFFFFF"],
+    SAC: ["#5A2D81", "#94A3B8", "#FFFFFF"],
+    SAS: ["#1F2937", "#C4CED4", "#F8FAFC"],
+    SA: ["#1F2937", "#C4CED4", "#F8FAFC"],
+    TOR: ["#CE1141", "#A1A1A4", "#FFFFFF"],
+    UTA: ["#002B5C", "#F9A01B", "#F9A01B"],
+    WAS: ["#002B5C", "#E31837", "#FFFFFF"],
+    WSH: ["#002B5C", "#E31837", "#FFFFFF"],
+  };
+
+  function playerInitials(name) {
+    const parts = String(name || "?")
+      .replace(/[.'’]/g, "")
+      .split(/\s+/)
+      .filter((w) => w && !["JR", "SR", "II", "III", "IV", "V"].includes(w.toUpperCase()));
+    if (parts.length >= 2) return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    return String(parts[0] || "?").slice(0, 2).toUpperCase();
+  }
+
+  function playerAvatar(name, nbaTeam, size = "md") {
+    const code = String(nbaTeam || state.playerTeamMap.get(String(name || "").toLowerCase()) || "").toUpperCase();
+    const [bg, bd, fg] = NBA_TEAM_COLORS[code] || ["#1e293b", "#475569", "#e2e8f0"];
+    const init = playerInitials(name);
+    return `<span class="player-avatar player-avatar-${size}" style="background:${bg};border-color:${bd};color:${fg};" title="${esc(code || "NBA")}">${esc(init)}</span>`;
+  }
+
+  function resolveYahooId(name, directId) {
+    if (directId) return String(directId);
+    return state.playerIdMap.get(String(name || "").toLowerCase()) || "";
+  }
+
+  function playerYahooUrl(name, directId) {
+    const yid = resolveYahooId(name, directId);
+    if (yid) return `https://sports.yahoo.com/nba/players/${encodeURIComponent(yid)}`;
+    return `https://sports.yahoo.com/search?p=${encodeURIComponent(`${name} NBA`)}`;
+  }
+
+  function playerNameLink(name, directId) {
+    return `<a class="player-link" href="${esc(playerYahooUrl(name, directId))}" target="_blank" rel="noopener noreferrer" title="前往 ${esc(name)} Yahoo 球員數據頁" onclick="event.stopPropagation();">${esc(name)}</a>`;
+  }
+
+  function playerExtLinks(name) {
+    const q = encodeURIComponent(name || "");
+    return `<span class="player-ext-links">· <a href="https://www.nba.com/search?q=${q}" target="_blank" rel="noopener noreferrer" title="在 NBA.com 查看 ${esc(name)}" onclick="event.stopPropagation();">NBA</a> · <a href="https://www.espn.com/search/_/q/${q}" target="_blank" rel="noopener noreferrer" title="在 ESPN 查看 ${esc(name)}" onclick="event.stopPropagation();">ESPN</a></span>`;
+  }
+
+  function rebuildPlayerLookups() {
+    state.playerIdMap = new Map();
+    state.playerTeamMap = new Map();
+    const register = (p) => {
+      if (!p || !p.player) return;
+      const k = p.player.toLowerCase();
+      if (p.yahooId && !state.playerIdMap.has(k)) state.playerIdMap.set(k, String(p.yahooId));
+      if (p.nbaTeam && !state.playerTeamMap.has(k)) state.playerTeamMap.set(k, p.nbaTeam);
+    };
+    if (state.allPlayers?.players) state.allPlayers.players.forEach(register);
+    if (state.data?.teams) {
+      for (const t of state.data.teams) {
+        (t.roster || []).forEach(register);
+        (t.keepers || []).forEach(register);
+      }
+    }
+    if (state.data?.faPool?.players) state.data.faPool.players.forEach(register);
+    if (state.trends) {
+      (state.trends.mostAdded || []).forEach(register);
+      (state.trends.mostDropped || []).forEach(register);
+      (state.trends.mostTraded || []).forEach(register);
+      (state.trends.transactions || []).forEach((tx) => (tx.moves || []).forEach(register));
+    }
   }
 
   function avatarImg(team, extraClass = "") {
@@ -987,14 +1089,15 @@
           <label class="trade-player-row ${checked ? (side === "A" ? "selected-a" : "selected-b") : ""}">
             <div style="display:flex;align-items:center;gap:9px;min-width:0;">
               <input type="checkbox" data-trade-side="${side}" data-trade-player="${esc(p.player)}" ${checked ? "checked" : ""} />
+              ${playerAvatar(p.player, p.nbaTeam, "sm")}
               <div style="min-width:0;">
                 <div style="font-size:0.85rem;font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
-                  <span>${esc(p.player)}</span>
+                  ${playerNameLink(p.player, p.yahooId)}
                   ${p.rank ? `<span class="pill pill-slate">#${p.rank}</span>` : ""}
                   ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
                   ${p.status ? `<span class="pill pill-red">${esc(p.status)}</span>` : ""}
                 </div>
-                <div class="trade-stat-mini">${esc(p.nbaTeam)} · ${esc(p.positions)}｜${fmtAvg(a.pts)}分 ${fmtAvg(a.reb)}板 ${fmtAvg(a.ast)}助 ${fmtAvg(a.tpm)}三分</div>
+                <div class="trade-stat-mini">${esc(p.nbaTeam)} · ${esc(p.positions)}｜${fmtAvg(a.pts)}分 ${fmtAvg(a.reb)}板 ${fmtAvg(a.ast)}助 ${fmtAvg(a.tpm)}三分${playerExtLinks(p.player)}</div>
               </div>
             </div>
             <div class="trade-stat-mini" style="text-align:right;flex-shrink:0;">
@@ -1151,10 +1254,15 @@
           <tr>
             <td class="align-left"><span class="rank-badge ${idx < 3 ? "top3" : ""}">${idx + 1}</span></td>
             <td class="align-left">
-              <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                <span>${esc(p.player)}</span>${stBadge}
+              <div class="player-cell">
+                ${playerAvatar(p.player, p.nbaTeam, "md")}
+                <div>
+                  <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
+                    ${playerNameLink(p.player, p.yahooId)}${stBadge}
+                  </div>
+                  <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank ? ` · Rank #${p.rank}` : ""}${playerExtLinks(p.player)}</div>
+                </div>
               </div>
-              <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank ? ` · Rank #${p.rank}` : ""}</div>
             </td>
             <td class="align-left">${ownerCell}</td>
             <td class="num" style="color:#6ee7b7;font-weight:700;">+${Number(p.adds || 0).toLocaleString()}</td>
@@ -1261,8 +1369,9 @@
               return `
                 <div class="tx-move-row">
                   ${badge}
-                  <strong>${esc(mv.player)}</strong>
-                  <span style="font-size:0.74rem;color:var(--text-muted);">${esc(mv.nbaTeam)}${mv.positions ? ` · ${esc(mv.positions)}` : ""}</span>
+                  ${playerAvatar(mv.player, mv.nbaTeam, "sm")}
+                  ${playerNameLink(mv.player, mv.yahooId)}
+                  <span style="font-size:0.74rem;color:var(--text-muted);">${esc(mv.nbaTeam)}${mv.positions ? ` · ${esc(mv.positions)}` : ""}${playerExtLinks(mv.player)}</span>
                   ${inj}
                   ${srcTag}
                   ${simBtn}
@@ -1535,10 +1644,15 @@
                 return `
                   <tr>
                     <td class="align-left">
-                      <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                        <span>${esc(p.player)}</span>${stBadge}
+                      <div class="player-cell">
+                        ${playerAvatar(p.player, p.nbaTeam, "md")}
+                        <div>
+                          <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
+                            ${playerNameLink(p.player, p.yahooId)}${stBadge}
+                          </div>
+                          <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(extraMeta)}${playerExtLinks(p.player)}</div>
+                        </div>
                       </div>
-                      <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(extraMeta)}</div>
                     </td>
                     <td class="align-left"><span class="pill ${availCls}">${esc(p.availability)}</span></td>
                     <td class="num"><strong>#${p.rank || "—"}</strong></td>
@@ -1723,12 +1837,17 @@
                       ? `<td class="align-left">${ownerCell}</td>`
                       : `<td class="align-left"><span class="slot-tag ${slotCls}">${esc(p.slot)}</span></td>`}
                     <td class="align-left">
-                      <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                        <span>${esc(p.player)}</span>
-                        ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
-                        ${statusBadge}
+                      <div class="player-cell">
+                        ${playerAvatar(p.player, p.nbaTeam, "md")}
+                        <div>
+                          <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
+                            ${playerNameLink(p.player, p.yahooId)}
+                            ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
+                            ${statusBadge}
+                          </div>
+                          <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(gpMeta)}${playerExtLinks(p.player)}</div>
+                        </div>
                       </div>
-                      <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(gpMeta)}</div>
                     </td>
                     <td class="num"><strong style="color:${p.rank && p.rank <= 24 ? "#fbbf24" : p.rank && p.rank <= 60 ? "#34d399" : "inherit"};">${p.rank ? `#${p.rank}` : "—"}</strong></td>
                     <td class="num">${riseBadge}</td>
@@ -1910,7 +2029,15 @@
       return `
         <tr>
           <td class="align-left"><span class="rank-badge ${idx < 3 ? "top3" : ""}">${idx + 1}</span></td>
-          <td class="align-left"><strong>${esc(k.player)}</strong> <span style="font-size:0.73rem;color:var(--text-muted);">(${esc(k.nbaTeam)} · ${esc(k.positions)})</span></td>
+          <td class="align-left">
+            <div class="player-cell">
+              ${playerAvatar(k.player, k.nbaTeam, "sm")}
+              <div>
+                ${playerNameLink(k.player, k.yahooId)}
+                <div style="font-size:0.7rem;color:var(--text-muted);">${esc(k.nbaTeam)} · ${esc(k.positions)}${playerExtLinks(k.player)}</div>
+              </div>
+            </div>
+          </td>
           <td class="align-left">${esc(k.team.name)}</td>
           <td class="num"><span class="pill pill-amber">R${k.round} #${k.pick}</span></td>
           <td class="num"><strong>${k.currentRank ? `#${k.currentRank}` : "—"}</strong></td>
@@ -1927,7 +2054,7 @@
           <span class="pill ${t.keepers.length ? "pill-purple" : "pill-slate"}">${t.keepers.length} 位</span>
         </div>
         ${t.keepers.length
-          ? `<ul class="keeper-list">${t.keepers.map((k) => `<li class="keeper-item"><div><strong>${esc(k.player)}</strong> <span style="color:var(--text-muted);font-size:0.73rem;">(#${k.currentRank || "—"}｜明:${esc(k.nextSeasonCost || "—")})</span></div><span class="pill pill-amber">R${k.round} #${k.pick}</span></li>`).join("")}</ul>`
+          ? `<ul class="keeper-list">${t.keepers.map((k) => `<li class="keeper-item"><div class="player-cell" style="gap:7px;">${playerAvatar(k.player, k.nbaTeam, "sm")}<div>${playerNameLink(k.player, k.yahooId)} <span style="color:var(--text-muted);font-size:0.73rem;">(#${k.currentRank || "—"}｜明:${esc(k.nextSeasonCost || "—")})</span></div></div><span class="pill pill-amber">R${k.round} #${k.pick}</span></li>`).join("")}</ul>`
           : `<p style="font-size:0.76rem;color:var(--text-dim);margin-top:7px;">本季無標記 Keeper</p>`}
       </div>`).join("");
 
@@ -1996,7 +2123,10 @@
     const multiYearHtml = (state.data.multiYearKeepers || []).map((mk) => `
       <div class="rule-box" style="padding:10px 12px;">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:5px;">
-          <strong style="font-size:0.86rem;">${esc(mk.player)}</strong>
+          <div class="player-cell" style="gap:7px;">
+            ${playerAvatar(mk.player, "", "sm")}
+            <strong style="font-size:0.86rem;">${playerNameLink(mk.player)}</strong>
+          </div>
           <span class="pill ${mk.count >= 3 ? "pill-amber" : "pill-purple"}">累計 ${mk.count} 季</span>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:5px;align-items:center;font-size:0.74rem;color:#cbd5e1;">
@@ -2008,7 +2138,7 @@
       ? activeArch.keepers.map((k, idx) => `
           <tr>
             <td class="align-left"><span class="rank-badge">${idx + 1}</span></td>
-            <td class="align-left"><strong>${esc(k.player)}</strong></td>
+            <td class="align-left"><div class="player-cell" style="gap:7px;">${playerAvatar(k.player, "", "sm")}${playerNameLink(k.player)}</div></td>
             <td class="align-left">${esc(k.teamName)}</td>
             <td class="num"><span class="pill pill-amber">R${k.round} #${k.pick}</span></td>
           </tr>`).join("")
@@ -2685,6 +2815,7 @@
       state.news = news;
       state.allPlayers = allPlayers;
       state.trends = trends;
+      rebuildPlayerLookups();
 
       let savedId = null;
       try { savedId = localStorage.getItem(STORAGE_KEY); } catch {}

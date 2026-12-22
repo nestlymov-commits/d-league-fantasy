@@ -166,6 +166,14 @@ def extract_team_id(links: list[str]) -> int | None:
     return None
 
 
+def extract_yahoo_player_id(links: list[str]) -> str | None:
+    for href in links:
+        m = re.search(r"sports\.yahoo\.com/nba/players/(\d+)", href)
+        if m:
+            return m.group(1)
+    return None
+
+
 def parse_player_cell(cell: dict) -> dict | None:
     """Parse Yahoo player cell into {player, nbaTeam, positions, status}."""
     raw = cell["text"]
@@ -218,6 +226,7 @@ def parse_player_cell(cell: dict) -> dict | None:
         return None
     return {
         "player": player_name,
+        "yahooId": extract_yahoo_player_id(cell.get("links", [])),
         "nbaTeam": nba_team,
         "positions": positions,
         "status": status,

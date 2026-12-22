@@ -34,6 +34,13 @@ def main() -> None:
     pstats = json.loads((DATA_DIR / "player-stats.json").read_text(encoding="utf-8"))
     arch_path = DATA_DIR / "historical-seasons.json"
     arch = json.loads(arch_path.read_text(encoding="utf-8")) if arch_path.exists() else {"hallOfFame": [], "archivedSeasons": []}
+    all_nba_path = DATA_DIR / "all-nba-players.json"
+    all_nba_ids: dict[str, str] = {}
+    if all_nba_path.exists():
+        all_nba_raw = json.loads(all_nba_path.read_text(encoding="utf-8"))
+        for ap in all_nba_raw.get("players", []):
+            if ap.get("yahooId"):
+                all_nba_ids[ap["player"].lower()] = str(ap["yahooId"])
 
     # Update metadata accurately (distinguish league sync time vs live matchups sync time)
     current_wk = int(hist.get("currentWeek") or base["meta"].get("currentWeek") or 9)
@@ -51,9 +58,11 @@ def main() -> None:
         fresh_roster = pstats.get(str(tid), [])
         enriched_roster = []
         for p in fresh_roster:
+            yid = p.get("yahooId") or all_nba_ids.get(p["player"].lower())
             enriched_roster.append({
                 "slot": p["slot"],
                 "player": p["player"],
+                "yahooId": yid,
                 "nbaTeam": p["nbaTeam"],
                 "positions": p["positions"],
                 "status": p["status"],
@@ -98,6 +107,7 @@ def main() -> None:
             rp = roster_by_name.get(k["player"])
             cur_rank = rp["rank"] if rp else None
             k["currentRank"] = cur_rank
+            k["yahooId"] = (rp.get("yahooId") if rp else None) or all_nba_ids.get(k["player"].lower())
             k["preRank"] = rp["preRank"] if rp else None
             k["nextSeasonCost"] = next_keeper_cost(k["round"])
             if cur_rank is not None:
@@ -399,7 +409,11 @@ def main() -> None:
 
     fa_path = DATA_DIR / "fa-pool.json"
     if fa_path.exists():
-        base["faPool"] = json.loads(fa_path.read_text(encoding="utf-8"))
+        fa_obj = json.loads(fa_path.read_text(encoding="utf-8"))
+        for fp in fa_obj.get("players", []):
+            if not fp.get("yahooId"):
+                fp["yahooId"] = all_nba_ids.get(fp["player"].lower())
+        base["faPool"] = fa_obj
     else:
         base["faPool"] = {"updatedAt": "", "source": "", "count": 0, "players": []}
 

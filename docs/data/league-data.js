@@ -111,6 +111,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PG",
           "player": "Davion Mitchell",
+          "yahooId": "6551",
           "nbaTeam": "MIA",
           "positions": "PG",
           "status": null,
@@ -137,6 +138,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Deni Avdija",
+          "yahooId": "6401",
           "nbaTeam": "POR",
           "positions": "SG,SF,PF",
           "status": null,
@@ -163,6 +165,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Jamal Murray",
+          "yahooId": "5638",
           "nbaTeam": "DEN",
           "positions": "PG",
           "status": null,
@@ -189,6 +192,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Michael Porter Jr.",
+          "yahooId": "6025",
           "nbaTeam": "NOP",
           "positions": "SG,SF,PF",
           "status": null,
@@ -215,6 +219,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Zion Williamson",
+          "yahooId": "6163",
           "nbaTeam": "NOP",
           "positions": "PF,C",
           "status": null,
@@ -241,6 +246,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Brandon Miller",
+          "yahooId": "10104",
           "nbaTeam": "CHA",
           "positions": "SF,PF",
           "status": null,
@@ -267,6 +273,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Giannis Antetokounmpo",
+          "yahooId": "5185",
           "nbaTeam": "MIA",
           "positions": "PF,C",
           "status": null,
@@ -293,6 +300,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Jarrett Allen",
+          "yahooId": "5835",
           "nbaTeam": "CLE",
           "positions": "C",
           "status": null,
@@ -319,6 +327,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Moussa Diabaté",
+          "yahooId": "6733",
           "nbaTeam": "CHA",
           "positions": "PF,C",
           "status": null,
@@ -345,6 +354,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Bennett Stirtz",
+          "yahooId": "10573",
           "nbaTeam": "OKC",
           "positions": "PG",
           "status": null,
@@ -371,6 +381,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Nikola Vučević",
+          "yahooId": "4897",
           "nbaTeam": "ORL",
           "positions": "C",
           "status": null,
@@ -397,6 +408,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Kyshawn George",
+          "yahooId": "10272",
           "nbaTeam": "WAS",
           "positions": "SG,SF,PF",
           "status": null,
@@ -423,6 +435,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Isaiah Joe",
+          "yahooId": "6441",
           "nbaTeam": "DET",
           "positions": "SG,SF",
           "status": null,
@@ -449,6 +462,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Ty Jerome",
+          "yahooId": "6212",
           "nbaTeam": "MEM",
           "positions": "PG,SG",
           "status": "O",
@@ -475,6 +489,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "CJ McCollum",
+          "yahooId": "5161",
           "nbaTeam": "ATL",
           "positions": "PG,SG",
           "status": "O",
@@ -684,6 +699,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PG",
           "player": "Luka Dončić",
+          "yahooId": "6014",
           "nbaTeam": "LAL",
           "positions": "PG,SG",
           "status": null,
@@ -710,6 +726,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Brandin Podziemski",
+          "yahooId": "10115",
           "nbaTeam": "GSW",
           "positions": "PG,SG",
           "status": null,
@@ -736,6 +753,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Brayden Burries",
+          "yahooId": "10576",
           "nbaTeam": "MIL",
           "positions": "PG,SG",
           "status": null,
@@ -762,6 +780,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Julian Champagnie",
+          "yahooId": "6754",
           "nbaTeam": "SAS",
           "positions": "SF,PF",
           "status": null,
@@ -788,6 +807,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "RJ Barrett",
+          "yahooId": "6165",
           "nbaTeam": "TOR",
           "positions": "SG,SF,PF",
           "status": null,
@@ -814,6 +834,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Aaron Nesmith",
+          "yahooId": "6406",
           "nbaTeam": "IND",
           "positions": "SG,SF",
           "status": null,
@@ -840,6 +861,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Alex Sarr",
+          "yahooId": "10294",
           "nbaTeam": "WAS",
           "positions": "C",
           "status": null,
@@ -866,6 +888,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Rudy Gobert",
+          "yahooId": "5197",
           "nbaTeam": "MIN",
           "positions": "C",
           "status": null,
@@ -892,6 +915,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Bam Adebayo",
+          "yahooId": "5827",
           "nbaTeam": "MIA",
           "positions": "PF,C",
           "status": null,
@@ -918,6 +942,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Jordan Goodwin",
+          "yahooId": "6616",
           "nbaTeam": "PHX",
           "positions": "PG,SG",
           "status": null,
@@ -944,6 +969,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Jrue Holiday",
+          "yahooId": "4622",
           "nbaTeam": "POR",
           "positions": "PG,SG",
           "status": null,
@@ -970,6 +996,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "AJ Dybantsa",
+          "yahooId": "10599",
           "nbaTeam": "WAS",
           "positions": "SF",
           "status": null,
@@ -996,6 +1023,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Stephen Curry",
+          "yahooId": "4612",
           "nbaTeam": "GSW",
           "positions": "PG",
           "status": null,
@@ -1022,6 +1050,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Cameron Boozer",
+          "yahooId": "10592",
           "nbaTeam": "MEM",
           "positions": "PF,C",
           "status": null,
@@ -1048,6 +1077,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Aaron Wiggins",
+          "yahooId": "6597",
           "nbaTeam": "ATL",
           "positions": "SG,SF",
           "status": "O",
@@ -1263,7 +1293,8 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 48,
           "actualRoundValue": 7.2,
           "roundSurplus": -1.1,
-          "nextSeasonCost": "第 3 輪"
+          "nextSeasonCost": "第 3 輪",
+          "yahooId": "10108"
         },
         {
           "player": "Dyson Daniels",
@@ -1275,13 +1306,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 27,
           "actualRoundValue": 2.7,
           "roundSurplus": 7.1,
-          "nextSeasonCost": "第 6 輪"
+          "nextSeasonCost": "第 6 輪",
+          "yahooId": "6698"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "Amen Thompson",
+          "yahooId": "10108",
           "nbaTeam": "HOU",
           "positions": "PG,SG,SF",
           "status": null,
@@ -1308,6 +1341,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Tre Jones",
+          "yahooId": "6433",
           "nbaTeam": "CHI",
           "positions": "PG,SG",
           "status": null,
@@ -1334,6 +1368,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Kevin Durant",
+          "yahooId": "4244",
           "nbaTeam": "HOU",
           "positions": "SG,SF,PF",
           "status": null,
@@ -1360,6 +1395,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Dyson Daniels",
+          "yahooId": "6698",
           "nbaTeam": "ATL",
           "positions": "SG,SF",
           "status": null,
@@ -1386,6 +1422,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Miles Bridges",
+          "yahooId": "6023",
           "nbaTeam": "PHX",
           "positions": "PF",
           "status": null,
@@ -1412,6 +1449,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Julius Randle",
+          "yahooId": "5318",
           "nbaTeam": "BKN",
           "positions": "PF",
           "status": null,
@@ -1438,6 +1476,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Anthony Davis",
+          "yahooId": "5007",
           "nbaTeam": "WAS",
           "positions": "PF,C",
           "status": null,
@@ -1464,6 +1503,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Ivica Zubac",
+          "yahooId": "5663",
           "nbaTeam": "IND",
           "positions": "C",
           "status": null,
@@ -1490,6 +1530,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Christian Braun",
+          "yahooId": "6711",
           "nbaTeam": "DEN",
           "positions": "SG,SF,PF",
           "status": null,
@@ -1516,6 +1557,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Nickeil Alexander-Walker",
+          "yahooId": "6205",
           "nbaTeam": "ATL",
           "positions": "PG,SG",
           "status": null,
@@ -1542,6 +1584,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Keaton Wagler",
+          "yahooId": "10585",
           "nbaTeam": "LAC",
           "positions": "SG",
           "status": null,
@@ -1568,6 +1611,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Mikel Brown Jr.",
+          "yahooId": "10588",
           "nbaTeam": "BKN",
           "positions": "PG",
           "status": "O",
@@ -1594,6 +1638,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Devin Vassell",
+          "yahooId": "6403",
           "nbaTeam": "SAS",
           "positions": "SG,SF",
           "status": "O",
@@ -1620,6 +1665,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Scottie Barnes",
+          "yahooId": "6515",
           "nbaTeam": "TOR",
           "positions": "SF,PF,C",
           "status": "O",
@@ -1646,6 +1692,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Myles Turner",
+          "yahooId": "5471",
           "nbaTeam": "MIL",
           "positions": "C",
           "status": "O",
@@ -1861,7 +1908,8 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 114,
           "actualRoundValue": 8.8,
           "roundSurplus": 0.2,
-          "nextSeasonCost": "第 6 輪"
+          "nextSeasonCost": "第 6 輪",
+          "yahooId": "6018"
         },
         {
           "player": "Collin Gillespie",
@@ -1873,13 +1921,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 140,
           "actualRoundValue": 11.2,
           "roundSurplus": -0.3,
-          "nextSeasonCost": "第 9 輪"
+          "nextSeasonCost": "第 9 輪",
+          "yahooId": "6751"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "LaMelo Ball",
+          "yahooId": "6395",
           "nbaTeam": "MIN",
           "positions": "PG",
           "status": null,
@@ -1906,6 +1956,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Collin Gillespie",
+          "yahooId": "6751",
           "nbaTeam": "PHX",
           "positions": "PG,SG",
           "status": "O",
@@ -1932,6 +1983,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Devin Booker",
+          "yahooId": "5473",
           "nbaTeam": "PHX",
           "positions": "PG,SG",
           "status": null,
@@ -1958,6 +2010,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Paul George",
+          "yahooId": "4725",
           "nbaTeam": "BOS",
           "positions": "SF,PF",
           "status": null,
@@ -1984,6 +2037,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Kelly Oubre Jr.",
+          "yahooId": "5475",
           "nbaTeam": "IND",
           "positions": "SF,PF",
           "status": null,
@@ -2010,6 +2064,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "John Collins",
+          "yahooId": "5832",
           "nbaTeam": "DET",
           "positions": "PF,C",
           "status": null,
@@ -2036,6 +2091,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Wendell Carter Jr.",
+          "yahooId": "6018",
           "nbaTeam": "ORL",
           "positions": "C",
           "status": null,
@@ -2062,6 +2118,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Pascal Siakam",
+          "yahooId": "5658",
           "nbaTeam": "IND",
           "positions": "PF,C",
           "status": null,
@@ -2088,6 +2145,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Victor Wembanyama",
+          "yahooId": "10094",
           "nbaTeam": "SAS",
           "positions": "C",
           "status": "O",
@@ -2114,6 +2172,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Fred VanVleet",
+          "yahooId": "5727",
           "nbaTeam": "HOU",
           "positions": "PG",
           "status": null,
@@ -2140,6 +2199,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Zach LaVine",
+          "yahooId": "5324",
           "nbaTeam": "SAC",
           "positions": "PG,SG,SF",
           "status": null,
@@ -2166,6 +2226,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Kevin Huerter",
+          "yahooId": "6030",
           "nbaTeam": "DET",
           "positions": "SG,SF",
           "status": null,
@@ -2192,6 +2253,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Yaxel Lendeborg",
+          "yahooId": "10571",
           "nbaTeam": "GSW",
           "positions": "SF,PF",
           "status": null,
@@ -2218,6 +2280,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Caleb Wilson",
+          "yahooId": "10595",
           "nbaTeam": "CHI",
           "positions": "PF",
           "status": "O",
@@ -2244,6 +2307,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Jimmy Butler III",
+          "yahooId": "4912",
           "nbaTeam": "GSW",
           "positions": "SF,PF",
           "status": "O",
@@ -2459,7 +2523,8 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 28,
           "actualRoundValue": 3.2,
           "roundSurplus": 3.0,
-          "nextSeasonCost": "第 3 輪"
+          "nextSeasonCost": "第 3 輪",
+          "yahooId": "10285"
         },
         {
           "player": "Derik Queen",
@@ -2471,13 +2536,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 125,
           "actualRoundValue": 13.9,
           "roundSurplus": -3.7,
-          "nextSeasonCost": "第 9 輪"
+          "nextSeasonCost": "第 9 輪",
+          "yahooId": "10444"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "Egor Dëmin",
+          "yahooId": "10445",
           "nbaTeam": "BKN",
           "positions": "PG,SG",
           "status": null,
@@ -2504,6 +2571,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Stephon Castle",
+          "yahooId": "10290",
           "nbaTeam": "SAS",
           "positions": "PG,SG,SF",
           "status": null,
@@ -2530,6 +2598,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Cooper Flagg",
+          "yahooId": "10468",
           "nbaTeam": "DAL",
           "positions": "SG,SF,PF",
           "status": null,
@@ -2556,6 +2625,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Jaylen Brown",
+          "yahooId": "5602",
           "nbaTeam": "PHI",
           "positions": "SG,SF,PF",
           "status": null,
@@ -2582,6 +2652,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "De'Andre Hunter",
+          "yahooId": "6166",
           "nbaTeam": "SAC",
           "positions": "SF,PF",
           "status": null,
@@ -2608,6 +2679,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Derik Queen",
+          "yahooId": "10444",
           "nbaTeam": "NOP",
           "positions": "PF,C",
           "status": null,
@@ -2634,6 +2706,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Walker Kessler",
+          "yahooId": "6712",
           "nbaTeam": "LAL",
           "positions": "C",
           "status": null,
@@ -2660,6 +2733,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Donovan Clingan",
+          "yahooId": "10285",
           "nbaTeam": "POR",
           "positions": "C",
           "status": null,
@@ -2686,6 +2760,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Jaden McDaniels",
+          "yahooId": "6420",
           "nbaTeam": "MIN",
           "positions": "SF",
           "status": null,
@@ -2712,6 +2787,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Norman Powell",
+          "yahooId": "5506",
           "nbaTeam": "CHI",
           "positions": "SG,SF",
           "status": null,
@@ -2738,6 +2814,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Khaman Maluach",
+          "yahooId": "10447",
           "nbaTeam": "PHX",
           "positions": "C",
           "status": null,
@@ -2764,6 +2841,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Kingston Flemings",
+          "yahooId": "10574",
           "nbaTeam": "ATL",
           "positions": "PG",
           "status": null,
@@ -2790,6 +2868,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Jusuf Nurkić",
+          "yahooId": "5327",
           "nbaTeam": "UTA",
           "positions": "C",
           "status": null,
@@ -2816,6 +2895,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Jalen Brunson",
+          "yahooId": "6044",
           "nbaTeam": "NYK",
           "positions": "PG",
           "status": "O",
@@ -2842,6 +2922,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Darryn Peterson",
+          "yahooId": "10590",
           "nbaTeam": "UTA",
           "positions": "PG,SG",
           "status": "O",
@@ -3057,7 +3138,8 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 46,
           "actualRoundValue": 9.2,
           "roundSurplus": -3.0,
-          "nextSeasonCost": "第 3 輪"
+          "nextSeasonCost": "第 3 輪",
+          "yahooId": "10100"
         },
         {
           "player": "Dylan Harper",
@@ -3069,13 +3151,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 69,
           "actualRoundValue": 6.9,
           "roundSurplus": 3.3,
-          "nextSeasonCost": "第 9 輪"
+          "nextSeasonCost": "第 9 輪",
+          "yahooId": "10467"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "Dylan Harper",
+          "yahooId": "10467",
           "nbaTeam": "SAS",
           "positions": "PG,SG,SF",
           "status": null,
@@ -3102,6 +3186,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Grayson Allen",
+          "yahooId": "6032",
           "nbaTeam": "CHA",
           "positions": "SG,SF",
           "status": null,
@@ -3128,6 +3213,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Darius Acuff Jr.",
+          "yahooId": "10582",
           "nbaTeam": "SAC",
           "positions": "PG",
           "status": null,
@@ -3154,6 +3240,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Klay Thompson",
+          "yahooId": "4892",
           "nbaTeam": "MIA",
           "positions": "SG,SF",
           "status": null,
@@ -3180,6 +3267,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Tari Eason",
+          "yahooId": "6707",
           "nbaTeam": "HOU",
           "positions": "SG,SF,PF",
           "status": null,
@@ -3206,6 +3294,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Brandon Ingram",
+          "yahooId": "5601",
           "nbaTeam": "LAC",
           "positions": "SG,SF,PF",
           "status": null,
@@ -3232,6 +3321,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Karl-Anthony Towns",
+          "yahooId": "5432",
           "nbaTeam": "NYK",
           "positions": "PF,C",
           "status": null,
@@ -3258,6 +3348,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Jabari Smith Jr.",
+          "yahooId": "6693",
           "nbaTeam": "HOU",
           "positions": "PF,C",
           "status": "Q",
@@ -3284,6 +3375,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Matas Buzelis",
+          "yahooId": "10265",
           "nbaTeam": "CHI",
           "positions": "SF,PF",
           "status": null,
@@ -3310,6 +3402,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Jeremiah Fears",
+          "yahooId": "10440",
           "nbaTeam": "NOP",
           "positions": "PG,SG",
           "status": null,
@@ -3336,6 +3429,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Keyonte George",
+          "yahooId": "10100",
           "nbaTeam": "UTA",
           "positions": "PG,SG",
           "status": null,
@@ -3362,6 +3456,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Jared McCain",
+          "yahooId": "10276",
           "nbaTeam": "OKC",
           "positions": "PG,SG",
           "status": null,
@@ -3388,6 +3483,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Kyrie Irving",
+          "yahooId": "4840",
           "nbaTeam": "DAL",
           "positions": "PG,SG",
           "status": "O",
@@ -3414,6 +3510,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Kawhi Leonard",
+          "yahooId": "4896",
           "nbaTeam": "TOR",
           "positions": "SG,SF,PF",
           "status": "O",
@@ -3440,6 +3537,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Chet Holmgren",
+          "yahooId": "6692",
           "nbaTeam": "OKC",
           "positions": "PF,C",
           "status": "O",
@@ -3649,6 +3747,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PG",
           "player": "Ja Morant",
+          "yahooId": "6164",
           "nbaTeam": "POR",
           "positions": "PG",
           "status": "O",
@@ -3675,6 +3774,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "James Harden",
+          "yahooId": "4563",
           "nbaTeam": "CLE",
           "positions": "PG,SG",
           "status": null,
@@ -3701,6 +3801,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Ryan Rollins",
+          "yahooId": "6734",
           "nbaTeam": "MIL",
           "positions": "PG,SG",
           "status": null,
@@ -3727,6 +3828,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Quentin Grimes",
+          "yahooId": "6567",
           "nbaTeam": "LAL",
           "positions": "SG,SF",
           "status": null,
@@ -3753,6 +3855,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Dillon Brooks",
+          "yahooId": "5858",
           "nbaTeam": "PHX",
           "positions": "SF,PF",
           "status": "O",
@@ -3779,6 +3882,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Brice Sensabaugh",
+          "yahooId": "10122",
           "nbaTeam": "UTA",
           "positions": "SG,SF,PF",
           "status": null,
@@ -3805,6 +3909,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Day'Ron Sharpe",
+          "yahooId": "6571",
           "nbaTeam": "BKN",
           "positions": "C",
           "status": "O",
@@ -3831,6 +3936,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Nikola Jokić",
+          "yahooId": "5352",
           "nbaTeam": "DEN",
           "positions": "C",
           "status": null,
@@ -3857,6 +3963,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Trey Murphy III",
+          "yahooId": "6559",
           "nbaTeam": "BKN",
           "positions": "SG,SF",
           "status": "O",
@@ -3883,6 +3990,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Tyler Herro",
+          "yahooId": "6175",
           "nbaTeam": "MIL",
           "positions": "PG,SG",
           "status": "O",
@@ -3909,6 +4017,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Ryan Conwell",
+          "yahooId": "10622",
           "nbaTeam": "MIA",
           "positions": "SG",
           "status": null,
@@ -3935,6 +4044,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Daniss Jenkins",
+          "yahooId": "10316",
           "nbaTeam": "DET",
           "positions": "PG,SG",
           "status": null,
@@ -3961,6 +4071,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Onyeka Okongwu",
+          "yahooId": "6398",
           "nbaTeam": "ATL",
           "positions": "C",
           "status": null,
@@ -3987,6 +4098,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Franz Wagner",
+          "yahooId": "6550",
           "nbaTeam": "ORL",
           "positions": "SF,PF",
           "status": "O",
@@ -4013,6 +4125,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Jalen Smith",
+          "yahooId": "6402",
           "nbaTeam": "CHI",
           "positions": "PF,C",
           "status": "O",
@@ -4228,13 +4341,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 86,
           "actualRoundValue": 14.8,
           "roundSurplus": -5.6,
-          "nextSeasonCost": "第 6 輪"
+          "nextSeasonCost": "第 6 輪",
+          "yahooId": "6418"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "Cam Spencer",
+          "yahooId": "10327",
           "nbaTeam": "MEM",
           "positions": "PG,SG",
           "status": null,
@@ -4261,6 +4376,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Ayo Dosunmu",
+          "yahooId": "6580",
           "nbaTeam": "MIN",
           "positions": "PG,SG",
           "status": null,
@@ -4287,6 +4403,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Shai Gilgeous-Alexander",
+          "yahooId": "6022",
           "nbaTeam": "OKC",
           "positions": "PG",
           "status": null,
@@ -4313,6 +4430,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Cedric Coward",
+          "yahooId": "10465",
           "nbaTeam": "MEM",
           "positions": "SG,SF",
           "status": null,
@@ -4339,6 +4457,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Domantas Sabonis",
+          "yahooId": "5642",
           "nbaTeam": "SAC",
           "positions": "PF,C",
           "status": null,
@@ -4365,6 +4484,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Jonathan Kuminga",
+          "yahooId": "6549",
           "nbaTeam": "MIN",
           "positions": "SF,PF",
           "status": null,
@@ -4391,6 +4511,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Evan Mobley",
+          "yahooId": "6514",
           "nbaTeam": "CLE",
           "positions": "PF,C",
           "status": null,
@@ -4417,6 +4538,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Zach Edey",
+          "yahooId": "10287",
           "nbaTeam": "MEM",
           "positions": "C",
           "status": null,
@@ -4443,6 +4565,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Desmond Bane",
+          "yahooId": "6422",
           "nbaTeam": "ORL",
           "positions": "SG,SF",
           "status": null,
@@ -4469,6 +4592,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Matisse Thybulle",
+          "yahooId": "6208",
           "nbaTeam": "LAL",
           "positions": "SG,SF",
           "status": null,
@@ -4495,6 +4619,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Cameron Johnson",
+          "yahooId": "6173",
           "nbaTeam": "DEN",
           "positions": "SF,PF",
           "status": null,
@@ -4521,6 +4646,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Payton Pritchard",
+          "yahooId": "6418",
           "nbaTeam": "BOS",
           "positions": "PG",
           "status": null,
@@ -4547,6 +4673,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Isaiah Hartenstein",
+          "yahooId": "5856",
           "nbaTeam": "OKC",
           "positions": "C",
           "status": null,
@@ -4573,6 +4700,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Paul Reed",
+          "yahooId": "6450",
           "nbaTeam": "DET",
           "positions": "PF,C",
           "status": null,
@@ -4599,6 +4727,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Damian Lillard",
+          "yahooId": "5012",
           "nbaTeam": "POR",
           "positions": "PG",
           "status": "O",
@@ -4814,7 +4943,8 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 8,
           "actualRoundValue": 2.2,
           "roundSurplus": -0.6,
-          "nextSeasonCost": "不可保留"
+          "nextSeasonCost": "不可保留",
+          "yahooId": "6413"
         },
         {
           "player": "Jalen Duren",
@@ -4826,13 +4956,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 37,
           "actualRoundValue": 7.3,
           "roundSurplus": -3.7,
-          "nextSeasonCost": "第 1 輪"
+          "nextSeasonCost": "第 1 輪",
+          "yahooId": "6703"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "Tyrese Maxey",
+          "yahooId": "6413",
           "nbaTeam": "PHI",
           "positions": "PG",
           "status": null,
@@ -4859,6 +4991,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Andrew Nembhard",
+          "yahooId": "6721",
           "nbaTeam": "IND",
           "positions": "PG,SG",
           "status": null,
@@ -4885,6 +5018,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Andrew Wiggins",
+          "yahooId": "5292",
           "nbaTeam": "MIA",
           "positions": "SG,SF,PF",
           "status": null,
@@ -4911,6 +5045,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Mikal Bridges",
+          "yahooId": "6021",
           "nbaTeam": "NYK",
           "positions": "SF,PF",
           "status": null,
@@ -4937,6 +5072,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Tristan da Silva",
+          "yahooId": "10275",
           "nbaTeam": "ORL",
           "positions": "SF,PF",
           "status": null,
@@ -4963,6 +5099,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Austin Reaves",
+          "yahooId": "6606",
           "nbaTeam": "LAL",
           "positions": "PG,SG,SF",
           "status": null,
@@ -4989,6 +5126,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Kel'el Ware",
+          "yahooId": "10274",
           "nbaTeam": "MIL",
           "positions": "C",
           "status": null,
@@ -5015,6 +5153,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Jaxson Hayes",
+          "yahooId": "6170",
           "nbaTeam": "UTA",
           "positions": "C",
           "status": null,
@@ -5041,6 +5180,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Josh Hart",
+          "yahooId": "5843",
           "nbaTeam": "NYK",
           "positions": "SG,SF,PF",
           "status": null,
@@ -5067,6 +5207,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Precious Achiuwa",
+          "yahooId": "6412",
           "nbaTeam": "SAC",
           "positions": "PF,C",
           "status": null,
@@ -5093,6 +5234,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "De'Aaron Fox",
+          "yahooId": "5767",
           "nbaTeam": "SAS",
           "positions": "PG",
           "status": "O",
@@ -5119,6 +5261,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Jalen Duren",
+          "yahooId": "6703",
           "nbaTeam": "DET",
           "positions": "C",
           "status": "O",
@@ -5145,6 +5288,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Aday Mara",
+          "yahooId": "10579",
           "nbaTeam": "OKC",
           "positions": "C",
           "status": null,
@@ -5171,6 +5315,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Jalen Williams",
+          "yahooId": "6702",
           "nbaTeam": "OKC",
           "positions": "SF,PF",
           "status": "O",
@@ -5197,6 +5342,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Jaime Jaquez Jr.",
+          "yahooId": "10092",
           "nbaTeam": "MIL",
           "positions": "SG,SF,PF",
           "status": "O",
@@ -5412,7 +5558,8 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 17,
           "actualRoundValue": 2.1,
           "roundSurplus": 3.9,
-          "nextSeasonCost": "第 3 輪"
+          "nextSeasonCost": "第 3 輪",
+          "yahooId": "6404"
         },
         {
           "player": "Kon Knueppel",
@@ -5424,13 +5571,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 89,
           "actualRoundValue": 42.2,
           "roundSurplus": -32.2,
-          "nextSeasonCost": "第 9 輪"
+          "nextSeasonCost": "第 9 輪",
+          "yahooId": "10450"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "Anthony Black",
+          "yahooId": "10095",
           "nbaTeam": "ORL",
           "positions": "PG,SG,SF",
           "status": null,
@@ -5457,6 +5606,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Donovan Mitchell",
+          "yahooId": "5826",
           "nbaTeam": "CLE",
           "positions": "PG,SG",
           "status": null,
@@ -5483,6 +5633,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Jalen Green",
+          "yahooId": "6513",
           "nbaTeam": "NOP",
           "positions": "SG,SF",
           "status": null,
@@ -5509,6 +5660,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Ace Bailey",
+          "yahooId": "10462",
           "nbaTeam": "UTA",
           "positions": "SF,PF",
           "status": null,
@@ -5535,6 +5687,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Toumani Camara",
+          "yahooId": "10065",
           "nbaTeam": "POR",
           "positions": "SF,PF",
           "status": null,
@@ -5561,6 +5714,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Collin Murray-Boyles",
+          "yahooId": "10443",
           "nbaTeam": "TOR",
           "positions": "PF,C",
           "status": null,
@@ -5587,6 +5741,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Naz Reid",
+          "yahooId": "6253",
           "nbaTeam": "CHA",
           "positions": "PF,C",
           "status": null,
@@ -5613,6 +5768,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Neemias Queta",
+          "yahooId": "6581",
           "nbaTeam": "BOS",
           "positions": "C",
           "status": "Q",
@@ -5639,6 +5795,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Maxime Raynaud",
+          "yahooId": "10496",
           "nbaTeam": "SAC",
           "positions": "C",
           "status": null,
@@ -5665,6 +5822,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Scoot Henderson",
+          "yahooId": "10048",
           "nbaTeam": "POR",
           "positions": "PG",
           "status": null,
@@ -5691,6 +5849,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Tyrese Haliburton",
+          "yahooId": "6404",
           "nbaTeam": "IND",
           "positions": "PG,SG",
           "status": "O",
@@ -5717,6 +5876,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Derrick White",
+          "yahooId": "5842",
           "nbaTeam": "BOS",
           "positions": "PG,SG",
           "status": null,
@@ -5743,6 +5903,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Alperen Şengün",
+          "yahooId": "6558",
           "nbaTeam": "HOU",
           "positions": "PF,C",
           "status": null,
@@ -5769,6 +5930,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Kon Knueppel",
+          "yahooId": "10450",
           "nbaTeam": "CHA",
           "positions": "SG,SF",
           "status": "O",
@@ -5795,6 +5957,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Paolo Banchero",
+          "yahooId": "6691",
           "nbaTeam": "ORL",
           "positions": "PF",
           "status": "O",
@@ -6010,7 +6173,8 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 15,
           "actualRoundValue": 6.7,
           "roundSurplus": -0.3,
-          "nextSeasonCost": "第 3 輪"
+          "nextSeasonCost": "第 3 輪",
+          "yahooId": "6562"
         },
         {
           "player": "Jayson Tatum",
@@ -6022,13 +6186,15 @@ window.__DLEAGUE_DATA__ = {
           "preRank": 6,
           "actualRoundValue": 2.2,
           "roundSurplus": 7.3,
-          "nextSeasonCost": "第 6 輪"
+          "nextSeasonCost": "第 6 輪",
+          "yahooId": "5765"
         }
       ],
       "roster": [
         {
           "slot": "PG",
           "player": "Darius Garland",
+          "yahooId": "6167",
           "nbaTeam": "LAC",
           "positions": "PG",
           "status": "O",
@@ -6055,6 +6221,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Coby White",
+          "yahooId": "6169",
           "nbaTeam": "CHA",
           "positions": "PG,SG",
           "status": null,
@@ -6081,6 +6248,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Kevin Porter Jr.",
+          "yahooId": "6218",
           "nbaTeam": "ORL",
           "positions": "PG,SG",
           "status": null,
@@ -6107,6 +6275,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Zaccharie Risacher",
+          "yahooId": "10296",
           "nbaTeam": "DAL",
           "positions": "SF,PF",
           "status": null,
@@ -6133,6 +6302,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "Jayson Tatum",
+          "yahooId": "5765",
           "nbaTeam": "BOS",
           "positions": "SF,PF",
           "status": null,
@@ -6159,6 +6329,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Duncan Robinson",
+          "yahooId": "6073",
           "nbaTeam": "DET",
           "positions": "SG,SF",
           "status": null,
@@ -6185,6 +6356,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Aaron Gordon",
+          "yahooId": "5295",
           "nbaTeam": "LAC",
           "positions": "PF,C",
           "status": null,
@@ -6211,6 +6383,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Dominick Barlow",
+          "yahooId": "6791",
           "nbaTeam": "PHI",
           "positions": "PF,C",
           "status": null,
@@ -6237,6 +6410,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Jaren Jackson Jr.",
+          "yahooId": "6015",
           "nbaTeam": "UTA",
           "positions": "PF,C",
           "status": null,
@@ -6263,6 +6437,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "OG Anunoby",
+          "yahooId": "5836",
           "nbaTeam": "NYK",
           "positions": "SF,PF",
           "status": null,
@@ -6289,6 +6464,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "VJ Edgecombe",
+          "yahooId": "10454",
           "nbaTeam": "PHI",
           "positions": "PG,SG",
           "status": null,
@@ -6315,6 +6491,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Daniel Gafford",
+          "yahooId": "6226",
           "nbaTeam": "DAL",
           "positions": "C",
           "status": null,
@@ -6341,6 +6518,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Trae Young",
+          "yahooId": "6016",
           "nbaTeam": "WAS",
           "positions": "PG",
           "status": null,
@@ -6367,6 +6545,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Jalen Johnson",
+          "yahooId": "6562",
           "nbaTeam": "ATL",
           "positions": "SF,PF",
           "status": "O",
@@ -6393,6 +6572,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Anthony Edwards",
+          "yahooId": "6355",
           "nbaTeam": "MIN",
           "positions": "PG,SG",
           "status": "O",
@@ -6602,6 +6782,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PG",
           "player": "Josh Giddey",
+          "yahooId": "6548",
           "nbaTeam": "CHI",
           "positions": "PG,SG",
           "status": null,
@@ -6628,6 +6809,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SG",
           "player": "Jalen Suggs",
+          "yahooId": "6516",
           "nbaTeam": "ORL",
           "positions": "PG,SG",
           "status": null,
@@ -6654,6 +6836,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "G",
           "player": "Ja'Kobe Walter",
+          "yahooId": "10278",
           "nbaTeam": "TOR",
           "positions": "PG,SG",
           "status": null,
@@ -6680,6 +6863,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "SF",
           "player": "Rui Hachimura",
+          "yahooId": "6171",
           "nbaTeam": "DEN",
           "positions": "SF,PF",
           "status": null,
@@ -6706,6 +6890,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "PF",
           "player": "LeBron James",
+          "yahooId": "3704",
           "nbaTeam": "PHI",
           "positions": "SF,PF",
           "status": null,
@@ -6732,6 +6917,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "F",
           "player": "Ausar Thompson",
+          "yahooId": "10096",
           "nbaTeam": "DET",
           "positions": "SG,SF,PF",
           "status": null,
@@ -6758,6 +6944,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Joel Embiid",
+          "yahooId": "5294",
           "nbaTeam": "PHI",
           "positions": "C",
           "status": "O",
@@ -6784,6 +6971,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "C",
           "player": "Jakob Poeltl",
+          "yahooId": "5640",
           "nbaTeam": "TOR",
           "positions": "C",
           "status": "Q",
@@ -6810,6 +6998,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "FC",
           "player": "Keegan Murray",
+          "yahooId": "6694",
           "nbaTeam": "SAC",
           "positions": "SF,PF",
           "status": "O",
@@ -6836,6 +7025,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Immanuel Quickley",
+          "yahooId": "6417",
           "nbaTeam": "TOR",
           "positions": "PG,SG",
           "status": null,
@@ -6862,6 +7052,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "Util",
           "player": "Dejounte Murray",
+          "yahooId": "5660",
           "nbaTeam": "PHX",
           "positions": "PG,SG",
           "status": null,
@@ -6888,6 +7079,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "Lauri Markkanen",
+          "yahooId": "5769",
           "nbaTeam": "UTA",
           "positions": "SF,PF",
           "status": null,
@@ -6914,6 +7106,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "BN",
           "player": "P.J. Washington",
+          "yahooId": "6174",
           "nbaTeam": "DAL",
           "positions": "PF,C",
           "status": "O",
@@ -6940,6 +7133,7 @@ window.__DLEAGUE_DATA__ = {
         {
           "slot": "IL",
           "player": "Cade Cunningham",
+          "yahooId": "6512",
           "nbaTeam": "DET",
           "positions": "PG,SG",
           "status": "O",
@@ -10041,7 +10235,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 0.5,
         "blk": 0.5,
-        "to": 0.0
+        "to": 0.0,
+        "yahooId": "6632"
       },
       {
         "player": "Brook Lopez",
@@ -10063,7 +10258,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.7,
         "st": 0.5,
         "blk": 0.9,
-        "to": 1.1
+        "to": 1.1,
+        "yahooId": "4472"
       },
       {
         "player": "Saddiq Bey",
@@ -10085,7 +10281,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.4,
         "st": 0.9,
         "blk": 0.3,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "6411"
       },
       {
         "player": "Ajay Mitchell",
@@ -10107,7 +10304,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 4.0,
         "st": 1.0,
         "blk": 0.3,
-        "to": 1.7
+        "to": 1.7,
+        "yahooId": "10304"
       },
       {
         "player": "De'Anthony Melton",
@@ -10129,7 +10327,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 3.2,
         "st": 1.5,
         "blk": 0.6,
-        "to": 1.9
+        "to": 1.9,
+        "yahooId": "6057"
       },
       {
         "player": "Alex Caruso",
@@ -10151,7 +10350,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.8,
         "st": 1.2,
         "blk": 0.6,
-        "to": 1.4
+        "to": 1.4,
+        "yahooId": "5754"
       },
       {
         "player": "Bones Hyland",
@@ -10173,7 +10373,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 3.5,
         "st": 0.9,
         "blk": 0.3,
-        "to": 1.4
+        "to": 1.4,
+        "yahooId": "6568"
       },
       {
         "player": "Derrick Jones Jr.",
@@ -10195,7 +10396,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.1,
         "st": 1.1,
         "blk": 0.8,
-        "to": 1.1
+        "to": 1.1,
+        "yahooId": "5747"
       },
       {
         "player": "Caleb Martin",
@@ -10217,7 +10419,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.9,
         "st": 1.3,
         "blk": 0.2,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "6275"
       },
       {
         "player": "Buddy Hield",
@@ -10239,7 +10442,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.1,
         "st": 0.8,
         "blk": 0.2,
-        "to": 1.2
+        "to": 1.2,
+        "yahooId": "5637"
       },
       {
         "player": "Tobias Harris",
@@ -10261,7 +10465,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 1.7,
         "blk": 0.3,
-        "to": 2.0
+        "to": 2.0,
+        "yahooId": "4901"
       },
       {
         "player": "Robert Williams III",
@@ -10283,7 +10488,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.0,
         "st": 0.6,
         "blk": 1.1,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "6038"
       },
       {
         "player": "Quenton Jackson",
@@ -10305,7 +10511,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.6,
         "st": 1.5,
         "blk": 0.2,
-        "to": 1.2
+        "to": 1.2,
+        "yahooId": "6776"
       },
       {
         "player": "Reed Sheppard",
@@ -10327,7 +10534,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.4,
         "st": 1.3,
         "blk": 0.3,
-        "to": 0.9
+        "to": 0.9,
+        "yahooId": "10288"
       },
       {
         "player": "Meleek Thomas",
@@ -10349,7 +10557,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.6,
         "st": 1.1,
         "blk": 0.2,
-        "to": 1.1
+        "to": 1.1,
+        "yahooId": "10617"
       },
       {
         "player": "Sam Merrill",
@@ -10371,7 +10580,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.2,
         "st": 1.1,
         "blk": 0.3,
-        "to": 0.5
+        "to": 0.5,
+        "yahooId": "6452"
       },
       {
         "player": "Pelle Larsson",
@@ -10393,7 +10603,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 3.1,
         "st": 1.1,
         "blk": 0.1,
-        "to": 1.9
+        "to": 1.9,
+        "yahooId": "10312"
       },
       {
         "player": "Mo Bamba",
@@ -10415,7 +10626,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.9,
         "st": 0.3,
         "blk": 1.4,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "6017"
       },
       {
         "player": "Kris Dunn",
@@ -10437,7 +10649,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 3.6,
         "st": 1.6,
         "blk": 0.4,
-        "to": 1.5
+        "to": 1.5,
+        "yahooId": "5636"
       },
       {
         "player": "Charles Bassey",
@@ -10459,7 +10672,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.2,
         "st": 0.5,
         "blk": 0.8,
-        "to": 1.3
+        "to": 1.3,
+        "yahooId": "6595"
       },
       {
         "player": "Nolan Traore",
@@ -10481,7 +10695,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.7,
         "st": 1.1,
         "blk": 0.4,
-        "to": 1.4
+        "to": 1.4,
+        "yahooId": "10455"
       },
       {
         "player": "Cason Wallace",
@@ -10503,7 +10718,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 2.3,
         "blk": 0.0,
-        "to": 1.0
+        "to": 1.0,
+        "yahooId": "10107"
       },
       {
         "player": "Peyton Watson",
@@ -10525,7 +10741,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.0,
         "st": 0.9,
         "blk": 1.4,
-        "to": 1.6
+        "to": 1.6,
+        "yahooId": "6720"
       },
       {
         "player": "Ziaire Williams",
@@ -10547,7 +10764,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.5,
         "st": 1.0,
         "blk": 0.2,
-        "to": 0.6
+        "to": 0.6,
+        "yahooId": "6552"
       },
       {
         "player": "Sam Hauser",
@@ -10569,7 +10787,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.4,
         "st": 0.6,
         "blk": 0.2,
-        "to": 0.2
+        "to": 0.2,
+        "yahooId": "6619"
       },
       {
         "player": "Jake LaRavia",
@@ -10591,7 +10810,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.0,
         "st": 1.3,
         "blk": 0.5,
-        "to": 0.9
+        "to": 0.9,
+        "yahooId": "6709"
       },
       {
         "player": "Landry Shamet",
@@ -10613,7 +10833,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.9,
         "st": 0.6,
         "blk": 0.1,
-        "to": 0.9
+        "to": 0.9,
+        "yahooId": "6037"
       },
       {
         "player": "Naji Marshall",
@@ -10635,7 +10856,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.9,
         "st": 1.6,
         "blk": 0.1,
-        "to": 1.5
+        "to": 1.5,
+        "yahooId": "6499"
       },
       {
         "player": "Isaiah Jackson",
@@ -10657,7 +10879,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.5,
         "st": 1.1,
         "blk": 0.8,
-        "to": 1.0
+        "to": 1.0,
+        "yahooId": "6564"
       },
       {
         "player": "Nic Claxton",
@@ -10679,7 +10902,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.2,
         "st": 0.5,
         "blk": 0.9,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "6219"
       },
       {
         "player": "Ryan Kalkbrenner",
@@ -10701,7 +10925,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 0.4,
         "blk": 1.2,
-        "to": 1.0
+        "to": 1.0,
+        "yahooId": "10476"
       },
       {
         "player": "Dean Wade",
@@ -10723,7 +10948,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.8,
         "st": 1.1,
         "blk": 0.5,
-        "to": 0.4
+        "to": 0.4,
+        "yahooId": "6256"
       },
       {
         "player": "Joan Beringer",
@@ -10745,7 +10971,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.6,
         "st": 0.6,
         "blk": 1.4,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "10460"
       },
       {
         "player": "Kenrich Williams",
@@ -10767,7 +10994,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.6,
         "st": 0.8,
         "blk": 0.3,
-        "to": 0.5
+        "to": 0.5,
+        "yahooId": "6076"
       },
       {
         "player": "Leaky Black",
@@ -10789,7 +11017,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 1.3,
         "blk": 0.6,
-        "to": 0.2
+        "to": 0.2,
+        "yahooId": "10152"
       },
       {
         "player": "Jaylen Wells",
@@ -10811,7 +11040,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.2,
         "st": 0.7,
         "blk": 0.2,
-        "to": 0.6
+        "to": 0.6,
+        "yahooId": "10340"
       },
       {
         "player": "Mike Conley",
@@ -10833,7 +11063,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.7,
         "st": 0.9,
         "blk": 0.1,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "4246"
       },
       {
         "player": "Jordan Poole",
@@ -10855,7 +11086,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.5,
         "st": 0.6,
         "blk": 0.2,
-        "to": 1.3
+        "to": 1.3,
+        "yahooId": "6216"
       },
       {
         "player": "Obi Toppin",
@@ -10877,7 +11109,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.5,
         "st": 0.4,
         "blk": 0.2,
-        "to": 1.0
+        "to": 1.0,
+        "yahooId": "6400"
       },
       {
         "player": "Jerami Grant",
@@ -10899,7 +11132,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.8,
         "st": 0.4,
         "blk": 0.8,
-        "to": 1.0
+        "to": 1.0,
+        "yahooId": "5350"
       },
       {
         "player": "Luguentz Dort",
@@ -10921,7 +11155,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 1.3,
         "blk": 0.2,
-        "to": 0.9
+        "to": 0.9,
+        "yahooId": "6254"
       },
       {
         "player": "Baylor Scheierman",
@@ -10943,7 +11178,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.6,
         "st": 0.9,
         "blk": 0.0,
-        "to": 1.1
+        "to": 1.1,
+        "yahooId": "10277"
       },
       {
         "player": "Isaiah Stewart",
@@ -10965,7 +11201,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.6,
         "st": 0.2,
         "blk": 1.0,
-        "to": 1.2
+        "to": 1.2,
+        "yahooId": "6408"
       },
       {
         "player": "T.J. McConnell",
@@ -10987,7 +11224,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 4.4,
         "st": 1.2,
         "blk": 0.2,
-        "to": 1.3
+        "to": 1.3,
+        "yahooId": "5582"
       },
       {
         "player": "Bilal Coulibaly",
@@ -11009,7 +11247,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.8,
         "st": 0.9,
         "blk": 0.8,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "10099"
       },
       {
         "player": "Goga Bitadze",
@@ -11031,7 +11270,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.9,
         "st": 0.3,
         "blk": 1.1,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "6206"
       },
       {
         "player": "Sandro Mamukelashvili",
@@ -11053,7 +11293,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.5,
         "st": 0.7,
         "blk": 0.5,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "6596"
       },
       {
         "player": "Sidy Cissoko",
@@ -11075,7 +11316,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.8,
         "st": 0.8,
         "blk": 0.4,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "10051"
       },
       {
         "player": "Danny Wolf",
@@ -11097,7 +11339,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.1,
         "st": 0.4,
         "blk": 0.4,
-        "to": 1.6
+        "to": 1.6,
+        "yahooId": "10456"
       },
       {
         "player": "Bryce McGowens",
@@ -11119,7 +11362,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.2,
         "st": 0.9,
         "blk": 0.2,
-        "to": 0.6
+        "to": 0.6,
+        "yahooId": "6730"
       },
       {
         "player": "Kentavious Caldwell-Pope",
@@ -11141,7 +11385,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.5,
         "st": 0.8,
         "blk": 0.3,
-        "to": 0.6
+        "to": 0.6,
+        "yahooId": "5159"
       },
       {
         "player": "Jamison Battle",
@@ -11163,7 +11408,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.5,
         "st": 0.5,
         "blk": 0.0,
-        "to": 0.5
+        "to": 0.5,
+        "yahooId": "10391"
       },
       {
         "player": "Javonte Green",
@@ -11185,7 +11431,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.4,
         "st": 0.9,
         "blk": 0.2,
-        "to": 0.2
+        "to": 0.2,
+        "yahooId": "6269"
       },
       {
         "player": "Jalen Slawson",
@@ -11207,7 +11454,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.5,
         "st": 0.8,
         "blk": 0.8,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "10089"
       },
       {
         "player": "Patrick Williams",
@@ -11229,7 +11477,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.6,
         "st": 0.8,
         "blk": 0.6,
-        "to": 1.1
+        "to": 1.1,
+        "yahooId": "6396"
       },
       {
         "player": "Allen Graves",
@@ -11251,7 +11500,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.8,
         "st": 0.8,
         "blk": 0.3,
-        "to": 0.3
+        "to": 0.3,
+        "yahooId": "10570"
       },
       {
         "player": "Javon Small",
@@ -11273,7 +11523,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 4.4,
         "st": 0.5,
         "blk": 0.1,
-        "to": 1.4
+        "to": 1.4,
+        "yahooId": "10494"
       },
       {
         "player": "Isaac Okoro",
@@ -11295,7 +11546,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.9,
         "st": 0.9,
         "blk": 0.4,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "6397"
       },
       {
         "player": "Max Strus",
@@ -11317,7 +11569,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.8,
         "st": 0.7,
         "blk": 0.0,
-        "to": 1.1
+        "to": 1.1,
+        "yahooId": "6267"
       },
       {
         "player": "Jamal Shead",
@@ -11339,7 +11592,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 6.0,
         "st": 0.9,
         "blk": 0.3,
-        "to": 1.6
+        "to": 1.6,
+        "yahooId": "10333"
       },
       {
         "player": "Bobby Portis Jr.",
@@ -11361,7 +11615,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.1,
         "st": 0.6,
         "blk": 0.4,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "5482"
       },
       {
         "player": "Noah Clowney",
@@ -11383,7 +11638,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 0.4,
         "blk": 0.7,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "10121"
       },
       {
         "player": "Terrence Shannon Jr.",
@@ -11405,7 +11661,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 3.0,
         "st": 0.5,
         "blk": 0.0,
-        "to": 1.7
+        "to": 1.7,
+        "yahooId": "10280"
       },
       {
         "player": "Moritz Wagner",
@@ -11427,7 +11684,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.5,
         "st": 0.7,
         "blk": 0.1,
-        "to": 1.1
+        "to": 1.1,
+        "yahooId": "6036"
       },
       {
         "player": "Corey Kispert",
@@ -11449,7 +11707,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 0.2,
         "blk": 0.1,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "6557"
       },
       {
         "player": "Miles McBride",
@@ -11471,7 +11730,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.0,
         "st": 0.7,
         "blk": 0.3,
-        "to": 0.3
+        "to": 0.3,
+        "yahooId": "6578"
       },
       {
         "player": "Trevon Brazile",
@@ -11493,7 +11753,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.3,
         "st": 0.4,
         "blk": 0.6,
-        "to": 0.5
+        "to": 0.5,
+        "yahooId": "10607"
       },
       {
         "player": "Yves Missi",
@@ -11515,7 +11776,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.2,
         "st": 0.4,
         "blk": 1.1,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "10289"
       },
       {
         "player": "Kris Murray",
@@ -11537,7 +11799,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.3,
         "st": 1.0,
         "blk": 0.5,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "10119"
       },
       {
         "player": "Mitchell Robinson",
@@ -11559,7 +11822,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.9,
         "st": 0.7,
         "blk": 1.2,
-        "to": 0.9
+        "to": 0.9,
+        "yahooId": "6047"
       },
       {
         "player": "Draymond Green",
@@ -11581,7 +11845,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 6.0,
         "st": 0.9,
         "blk": 0.7,
-        "to": 2.7
+        "to": 2.7,
+        "yahooId": "5069"
       },
       {
         "player": "Al Horford",
@@ -11603,7 +11868,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.9,
         "st": 0.3,
         "blk": 1.0,
-        "to": 0.5
+        "to": 0.5,
+        "yahooId": "4245"
       },
       {
         "player": "Grant Williams",
@@ -11625,7 +11891,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 0.8,
         "st": 0.5,
         "blk": 0.6,
-        "to": 0.6
+        "to": 0.6,
+        "yahooId": "6210"
       },
       {
         "player": "Cam Thomas",
@@ -11647,7 +11914,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 2.8,
         "st": 0.3,
         "blk": 0.1,
-        "to": 0.7
+        "to": 0.7,
+        "yahooId": "6569"
       },
       {
         "player": "Trey Lyles",
@@ -11669,7 +11937,8 @@ window.__DLEAGUE_DATA__ = {
         "ast": 1.2,
         "st": 0.4,
         "blk": 0.4,
-        "to": 0.8
+        "to": 0.8,
+        "yahooId": "5472"
       }
     ]
   }

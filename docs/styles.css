@@ -274,6 +274,44 @@ html, body {
   flex-shrink: 0;
 }
 .team-avatar-lg { width: 40px; height: 40px; }
+.player-cell { display: flex; align-items: center; gap: 9px; min-width: 0; }
+.player-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  font-family: var(--font-num);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+  user-select: none;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+.player-avatar-sm { width: 24px; height: 24px; font-size: 0.64rem; }
+.player-avatar-md { width: 30px; height: 30px; font-size: 0.72rem; }
+.player-link {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  transition: color 0.14s ease;
+}
+.player-link:hover { color: #fbbf24; text-decoration: underline; }
+.player-ext-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+  color: var(--text-dim);
+}
+.player-ext-links a {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.66rem;
+  opacity: 0.85;
+}
+.player-ext-links a:hover { color: #fbbf24; opacity: 1; text-decoration: underline; }
 .team-name-btn {
   appearance: none;
   background: none;

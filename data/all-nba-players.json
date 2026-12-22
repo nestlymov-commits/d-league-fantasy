@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 14:36 (TST)",
+  "updatedAt": "2026-12-22 15:24 (TST)",
   "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL)",
   "totalCount": 744,
   "ownedCount": 179,
@@ -7,6 +7,7 @@
   "players": [
     {
       "player": "Victor Wembanyama",
+      "yahooId": "10094",
       "nbaTeam": "SAS",
       "positions": "C",
       "status": "O",
@@ -37,6 +38,7 @@
     },
     {
       "player": "Luka Dončić",
+      "yahooId": "6014",
       "nbaTeam": "LAL",
       "positions": "PG,SG",
       "status": null,
@@ -67,6 +69,7 @@
     },
     {
       "player": "Cooper Flagg",
+      "yahooId": "10468",
       "nbaTeam": "DAL",
       "positions": "SG,SF,PF",
       "status": null,
@@ -97,6 +100,7 @@
     },
     {
       "player": "Stephen Curry",
+      "yahooId": "4612",
       "nbaTeam": "GSW",
       "positions": "PG",
       "status": null,
@@ -127,6 +131,7 @@
     },
     {
       "player": "Jamal Murray",
+      "yahooId": "5638",
       "nbaTeam": "DEN",
       "positions": "PG",
       "status": null,
@@ -157,6 +162,7 @@
     },
     {
       "player": "Nikola Jokić",
+      "yahooId": "5352",
       "nbaTeam": "DEN",
       "positions": "C",
       "status": null,
@@ -187,6 +193,7 @@
     },
     {
       "player": "Anthony Davis",
+      "yahooId": "5007",
       "nbaTeam": "WAS",
       "positions": "PF,C",
       "status": null,
@@ -217,6 +224,7 @@
     },
     {
       "player": "Anthony Edwards",
+      "yahooId": "6355",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
       "status": "O",
@@ -247,6 +255,7 @@
     },
     {
       "player": "Kawhi Leonard",
+      "yahooId": "4896",
       "nbaTeam": "TOR",
       "positions": "SG,SF,PF",
       "status": "O",
@@ -277,6 +286,7 @@
     },
     {
       "player": "Chet Holmgren",
+      "yahooId": "6692",
       "nbaTeam": "OKC",
       "positions": "PF,C",
       "status": "O",
@@ -307,6 +317,7 @@
     },
     {
       "player": "Karl-Anthony Towns",
+      "yahooId": "5432",
       "nbaTeam": "NYK",
       "positions": "PF,C",
       "status": null,
@@ -337,6 +348,7 @@
     },
     {
       "player": "Scottie Barnes",
+      "yahooId": "6515",
       "nbaTeam": "TOR",
       "positions": "SF,PF,C",
       "status": "O",
@@ -367,6 +379,7 @@
     },
     {
       "player": "Shai Gilgeous-Alexander",
+      "yahooId": "6022",
       "nbaTeam": "OKC",
       "positions": "PG",
       "status": null,
@@ -397,6 +410,7 @@
     },
     {
       "player": "Tyrese Haliburton",
+      "yahooId": "6404",
       "nbaTeam": "IND",
       "positions": "PG,SG",
       "status": "O",
@@ -427,6 +441,7 @@
     },
     {
       "player": "Tyrese Maxey",
+      "yahooId": "6413",
       "nbaTeam": "PHI",
       "positions": "PG",
       "status": null,
@@ -457,6 +472,7 @@
     },
     {
       "player": "Jayson Tatum",
+      "yahooId": "5765",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
       "status": null,
@@ -487,6 +503,7 @@
     },
     {
       "player": "Cade Cunningham",
+      "yahooId": "6512",
       "nbaTeam": "DET",
       "positions": "PG,SG",
       "status": "O",
@@ -517,6 +534,7 @@
     },
     {
       "player": "Bam Adebayo",
+      "yahooId": "5827",
       "nbaTeam": "MIA",
       "positions": "PF,C",
       "status": null,
@@ -547,6 +565,7 @@
     },
     {
       "player": "Giannis Antetokounmpo",
+      "yahooId": "5185",
       "nbaTeam": "MIA",
       "positions": "PF,C",
       "status": null,
@@ -577,6 +596,7 @@
     },
     {
       "player": "Alperen Şengün",
+      "yahooId": "6558",
       "nbaTeam": "HOU",
       "positions": "PF,C",
       "status": null,
@@ -607,6 +627,7 @@
     },
     {
       "player": "Dyson Daniels",
+      "yahooId": "6698",
       "nbaTeam": "ATL",
       "positions": "SG,SF",
       "status": null,
@@ -637,6 +658,7 @@
     },
     {
       "player": "Jaden McDaniels",
+      "yahooId": "6420",
       "nbaTeam": "MIN",
       "positions": "SF",
       "status": null,
@@ -667,6 +689,7 @@
     },
     {
       "player": "Donovan Mitchell",
+      "yahooId": "5826",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
       "status": null,
@@ -697,6 +720,7 @@
     },
     {
       "player": "Austin Reaves",
+      "yahooId": "6606",
       "nbaTeam": "LAL",
       "positions": "PG,SG,SF",
       "status": null,
@@ -727,6 +751,7 @@
     },
     {
       "player": "Franz Wagner",
+      "yahooId": "6550",
       "nbaTeam": "ORL",
       "positions": "SF,PF",
       "status": "O",
@@ -757,6 +782,7 @@
     },
     {
       "player": "Walker Kessler",
+      "yahooId": "6712",
       "nbaTeam": "LAL",
       "positions": "C",
       "status": null,
@@ -787,6 +813,7 @@
     },
     {
       "player": "Donovan Clingan",
+      "yahooId": "10285",
       "nbaTeam": "POR",
       "positions": "C",
       "status": null,
@@ -817,6 +844,7 @@
     },
     {
       "player": "Paul George",
+      "yahooId": "4725",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
       "status": null,
@@ -847,6 +875,7 @@
     },
     {
       "player": "Cedric Coward",
+      "yahooId": "10465",
       "nbaTeam": "MEM",
       "positions": "SG,SF",
       "status": null,
@@ -877,6 +906,7 @@
     },
     {
       "player": "Ausar Thompson",
+      "yahooId": "10096",
       "nbaTeam": "DET",
       "positions": "SG,SF,PF",
       "status": null,
@@ -907,6 +937,7 @@
     },
     {
       "player": "Trey Murphy III",
+      "yahooId": "6559",
       "nbaTeam": "BKN",
       "positions": "SG,SF",
       "status": "O",
@@ -937,6 +968,7 @@
     },
     {
       "player": "Ayo Dosunmu",
+      "yahooId": "6580",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
       "status": null,
@@ -967,6 +999,7 @@
     },
     {
       "player": "Zion Williamson",
+      "yahooId": "6163",
       "nbaTeam": "NOP",
       "positions": "PF,C",
       "status": null,
@@ -997,6 +1030,7 @@
     },
     {
       "player": "Joel Embiid",
+      "yahooId": "5294",
       "nbaTeam": "PHI",
       "positions": "C",
       "status": "O",
@@ -1027,6 +1061,7 @@
     },
     {
       "player": "Kyrie Irving",
+      "yahooId": "4840",
       "nbaTeam": "DAL",
       "positions": "PG,SG",
       "status": "O",
@@ -1057,6 +1092,7 @@
     },
     {
       "player": "James Harden",
+      "yahooId": "4563",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
       "status": null,
@@ -1087,6 +1123,7 @@
     },
     {
       "player": "Kevin Durant",
+      "yahooId": "4244",
       "nbaTeam": "HOU",
       "positions": "SG,SF,PF",
       "status": null,
@@ -1117,6 +1154,7 @@
     },
     {
       "player": "VJ Edgecombe",
+      "yahooId": "10454",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
       "status": null,
@@ -1147,6 +1185,7 @@
     },
     {
       "player": "Desmond Bane",
+      "yahooId": "6422",
       "nbaTeam": "ORL",
       "positions": "SG,SF",
       "status": null,
@@ -1177,6 +1216,7 @@
     },
     {
       "player": "Devin Booker",
+      "yahooId": "5473",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
       "status": null,
@@ -1207,6 +1247,7 @@
     },
     {
       "player": "LeBron James",
+      "yahooId": "3704",
       "nbaTeam": "PHI",
       "positions": "SF,PF",
       "status": null,
@@ -1237,6 +1278,7 @@
     },
     {
       "player": "Onyeka Okongwu",
+      "yahooId": "6398",
       "nbaTeam": "ATL",
       "positions": "C",
       "status": null,
@@ -1267,6 +1309,7 @@
     },
     {
       "player": "Cameron Boozer",
+      "yahooId": "10592",
       "nbaTeam": "MEM",
       "positions": "PF,C",
       "status": null,
@@ -1297,6 +1340,7 @@
     },
     {
       "player": "Zach LaVine",
+      "yahooId": "5324",
       "nbaTeam": "SAC",
       "positions": "PG,SG,SF",
       "status": null,
@@ -1327,6 +1371,7 @@
     },
     {
       "player": "Devin Vassell",
+      "yahooId": "6403",
       "nbaTeam": "SAS",
       "positions": "SG,SF",
       "status": "O",
@@ -1357,6 +1402,7 @@
     },
     {
       "player": "Fred VanVleet",
+      "yahooId": "5727",
       "nbaTeam": "HOU",
       "positions": "PG",
       "status": null,
@@ -1387,6 +1433,7 @@
     },
     {
       "player": "Miles Bridges",
+      "yahooId": "6023",
       "nbaTeam": "PHX",
       "positions": "PF",
       "status": null,
@@ -1417,6 +1464,7 @@
     },
     {
       "player": "Michael Porter Jr.",
+      "yahooId": "6025",
       "nbaTeam": "NOP",
       "positions": "SG,SF,PF",
       "status": null,
@@ -1447,6 +1495,7 @@
     },
     {
       "player": "OG Anunoby",
+      "yahooId": "5836",
       "nbaTeam": "NYK",
       "positions": "SF,PF",
       "status": null,
@@ -1477,6 +1526,7 @@
     },
     {
       "player": "Day'Ron Sharpe",
+      "yahooId": "6571",
       "nbaTeam": "BKN",
       "positions": "C",
       "status": "O",
@@ -1507,6 +1557,7 @@
     },
     {
       "player": "Ty Jerome",
+      "yahooId": "6212",
       "nbaTeam": "MEM",
       "positions": "PG,SG",
       "status": "O",
@@ -1537,6 +1588,7 @@
     },
     {
       "player": "Cam Spencer",
+      "yahooId": "10327",
       "nbaTeam": "MEM",
       "positions": "PG,SG",
       "status": null,
@@ -1567,6 +1619,7 @@
     },
     {
       "player": "Kyshawn George",
+      "yahooId": "10272",
       "nbaTeam": "WAS",
       "positions": "SG,SF,PF",
       "status": null,
@@ -1597,6 +1650,7 @@
     },
     {
       "player": "Davion Mitchell",
+      "yahooId": "6551",
       "nbaTeam": "MIA",
       "positions": "PG",
       "status": null,
@@ -1627,6 +1681,7 @@
     },
     {
       "player": "Paolo Banchero",
+      "yahooId": "6691",
       "nbaTeam": "ORL",
       "positions": "PF",
       "status": "O",
@@ -1657,6 +1712,7 @@
     },
     {
       "player": "Nickeil Alexander-Walker",
+      "yahooId": "6205",
       "nbaTeam": "ATL",
       "positions": "PG,SG",
       "status": null,
@@ -1687,6 +1743,7 @@
     },
     {
       "player": "Moussa Diabaté",
+      "yahooId": "6733",
       "nbaTeam": "CHA",
       "positions": "PF,C",
       "status": null,
@@ -1717,6 +1774,7 @@
     },
     {
       "player": "Jabari Smith Jr.",
+      "yahooId": "6693",
       "nbaTeam": "HOU",
       "positions": "PF,C",
       "status": "Q",
@@ -1747,6 +1805,7 @@
     },
     {
       "player": "Christian Braun",
+      "yahooId": "6711",
       "nbaTeam": "DEN",
       "positions": "SG,SF,PF",
       "status": null,
@@ -1777,6 +1836,7 @@
     },
     {
       "player": "Jalen Smith",
+      "yahooId": "6402",
       "nbaTeam": "CHI",
       "positions": "PF,C",
       "status": "O",
@@ -1807,6 +1867,7 @@
     },
     {
       "player": "Stephon Castle",
+      "yahooId": "10290",
       "nbaTeam": "SAS",
       "positions": "PG,SG,SF",
       "status": null,
@@ -1837,6 +1898,7 @@
     },
     {
       "player": "LaMelo Ball",
+      "yahooId": "6395",
       "nbaTeam": "MIN",
       "positions": "PG",
       "status": null,
@@ -1867,6 +1929,7 @@
     },
     {
       "player": "Trae Young",
+      "yahooId": "6016",
       "nbaTeam": "WAS",
       "positions": "PG",
       "status": null,
@@ -1897,6 +1960,7 @@
     },
     {
       "player": "Pascal Siakam",
+      "yahooId": "5658",
       "nbaTeam": "IND",
       "positions": "PF,C",
       "status": null,
@@ -1927,6 +1991,7 @@
     },
     {
       "player": "Collin Murray-Boyles",
+      "yahooId": "10443",
       "nbaTeam": "TOR",
       "positions": "PF,C",
       "status": null,
@@ -1957,6 +2022,7 @@
     },
     {
       "player": "Derrick White",
+      "yahooId": "5842",
       "nbaTeam": "BOS",
       "positions": "PG,SG",
       "status": null,
@@ -1987,6 +2053,7 @@
     },
     {
       "player": "Damian Lillard",
+      "yahooId": "5012",
       "nbaTeam": "POR",
       "positions": "PG",
       "status": "O",
@@ -2017,6 +2084,7 @@
     },
     {
       "player": "Immanuel Quickley",
+      "yahooId": "6417",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
       "status": null,
@@ -2047,6 +2115,7 @@
     },
     {
       "player": "Jalen Johnson",
+      "yahooId": "6562",
       "nbaTeam": "ATL",
       "positions": "SF,PF",
       "status": "O",
@@ -2077,6 +2146,7 @@
     },
     {
       "player": "Daniel Gafford",
+      "yahooId": "6226",
       "nbaTeam": "DAL",
       "positions": "C",
       "status": null,
@@ -2107,6 +2177,7 @@
     },
     {
       "player": "Jarrett Allen",
+      "yahooId": "5835",
       "nbaTeam": "CLE",
       "positions": "C",
       "status": null,
@@ -2137,6 +2208,7 @@
     },
     {
       "player": "Dylan Harper",
+      "yahooId": "10467",
       "nbaTeam": "SAS",
       "positions": "PG,SG,SF",
       "status": null,
@@ -2167,6 +2239,7 @@
     },
     {
       "player": "Caleb Wilson",
+      "yahooId": "10595",
       "nbaTeam": "CHI",
       "positions": "PF",
       "status": "O",
@@ -2197,6 +2270,7 @@
     },
     {
       "player": "Duncan Robinson",
+      "yahooId": "6073",
       "nbaTeam": "DET",
       "positions": "SG,SF",
       "status": null,
@@ -2227,6 +2301,7 @@
     },
     {
       "player": "Matisse Thybulle",
+      "yahooId": "6208",
       "nbaTeam": "LAL",
       "positions": "SG,SF",
       "status": null,
@@ -2257,6 +2332,7 @@
     },
     {
       "player": "Amen Thompson",
+      "yahooId": "10108",
       "nbaTeam": "HOU",
       "positions": "PG,SG,SF",
       "status": null,
@@ -2287,6 +2363,7 @@
     },
     {
       "player": "Jalen Duren",
+      "yahooId": "6703",
       "nbaTeam": "DET",
       "positions": "C",
       "status": "O",
@@ -2317,6 +2394,7 @@
     },
     {
       "player": "Jalen Brunson",
+      "yahooId": "6044",
       "nbaTeam": "NYK",
       "positions": "PG",
       "status": "O",
@@ -2347,6 +2425,7 @@
     },
     {
       "player": "Paul Reed",
+      "yahooId": "6450",
       "nbaTeam": "DET",
       "positions": "PF,C",
       "status": null,
@@ -2377,6 +2456,7 @@
     },
     {
       "player": "Ace Bailey",
+      "yahooId": "10462",
       "nbaTeam": "UTA",
       "positions": "SF,PF",
       "status": null,
@@ -2407,6 +2487,7 @@
     },
     {
       "player": "Tyler Herro",
+      "yahooId": "6175",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
       "status": "O",
@@ -2437,6 +2518,7 @@
     },
     {
       "player": "Isaiah Hartenstein",
+      "yahooId": "5856",
       "nbaTeam": "OKC",
       "positions": "C",
       "status": null,
@@ -2467,6 +2549,7 @@
     },
     {
       "player": "Isaiah Joe",
+      "yahooId": "6441",
       "nbaTeam": "DET",
       "positions": "SG,SF",
       "status": null,
@@ -2497,6 +2580,7 @@
     },
     {
       "player": "Tari Eason",
+      "yahooId": "6707",
       "nbaTeam": "HOU",
       "positions": "SG,SF,PF",
       "status": null,
@@ -2527,6 +2611,7 @@
     },
     {
       "player": "Yaxel Lendeborg",
+      "yahooId": "10571",
       "nbaTeam": "GSW",
       "positions": "SF,PF",
       "status": null,
@@ -2557,6 +2642,7 @@
     },
     {
       "player": "Darius Acuff Jr.",
+      "yahooId": "10582",
       "nbaTeam": "SAC",
       "positions": "PG",
       "status": null,
@@ -2587,6 +2673,7 @@
     },
     {
       "player": "Domantas Sabonis",
+      "yahooId": "5642",
       "nbaTeam": "SAC",
       "positions": "PF,C",
       "status": null,
@@ -2617,6 +2704,7 @@
     },
     {
       "player": "Kel'el Ware",
+      "yahooId": "10274",
       "nbaTeam": "MIL",
       "positions": "C",
       "status": null,
@@ -2647,6 +2735,7 @@
     },
     {
       "player": "Myles Turner",
+      "yahooId": "5471",
       "nbaTeam": "MIL",
       "positions": "C",
       "status": "O",
@@ -2677,6 +2766,7 @@
     },
     {
       "player": "Julius Randle",
+      "yahooId": "5318",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": null,
@@ -2707,6 +2797,7 @@
     },
     {
       "player": "Grayson Allen",
+      "yahooId": "6032",
       "nbaTeam": "CHA",
       "positions": "SG,SF",
       "status": null,
@@ -2737,6 +2828,7 @@
     },
     {
       "player": "Justin Champagnie",
+      "yahooId": "6632",
       "nbaTeam": "WAS",
       "positions": "SF,PF",
       "status": "O",
@@ -2767,6 +2859,7 @@
     },
     {
       "player": "P.J. Washington",
+      "yahooId": "6174",
       "nbaTeam": "DAL",
       "positions": "PF,C",
       "status": "O",
@@ -2797,6 +2890,7 @@
     },
     {
       "player": "Jrue Holiday",
+      "yahooId": "4622",
       "nbaTeam": "POR",
       "positions": "PG,SG",
       "status": null,
@@ -2827,6 +2921,7 @@
     },
     {
       "player": "Wendell Carter Jr.",
+      "yahooId": "6018",
       "nbaTeam": "ORL",
       "positions": "C",
       "status": null,
@@ -2857,6 +2952,7 @@
     },
     {
       "player": "Ja Morant",
+      "yahooId": "6164",
       "nbaTeam": "POR",
       "positions": "PG",
       "status": "O",
@@ -2887,6 +2983,7 @@
     },
     {
       "player": "Jaylen Brown",
+      "yahooId": "5602",
       "nbaTeam": "PHI",
       "positions": "SG,SF,PF",
       "status": null,
@@ -2917,6 +3014,7 @@
     },
     {
       "player": "Daniss Jenkins",
+      "yahooId": "10316",
       "nbaTeam": "DET",
       "positions": "PG,SG",
       "status": null,
@@ -2947,6 +3045,7 @@
     },
     {
       "player": "Keyonte George",
+      "yahooId": "10100",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
       "status": null,
@@ -2977,6 +3076,7 @@
     },
     {
       "player": "Matas Buzelis",
+      "yahooId": "10265",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
       "status": null,
@@ -3007,6 +3107,7 @@
     },
     {
       "player": "Anthony Black",
+      "yahooId": "10095",
       "nbaTeam": "ORL",
       "positions": "PG,SG,SF",
       "status": null,
@@ -3037,6 +3138,7 @@
     },
     {
       "player": "Lauri Markkanen",
+      "yahooId": "5769",
       "nbaTeam": "UTA",
       "positions": "SF,PF",
       "status": null,
@@ -3067,6 +3169,7 @@
     },
     {
       "player": "Deni Avdija",
+      "yahooId": "6401",
       "nbaTeam": "POR",
       "positions": "SG,SF,PF",
       "status": null,
@@ -3097,6 +3200,7 @@
     },
     {
       "player": "Alex Sarr",
+      "yahooId": "10294",
       "nbaTeam": "WAS",
       "positions": "C",
       "status": null,
@@ -3127,6 +3231,7 @@
     },
     {
       "player": "Brandin Podziemski",
+      "yahooId": "10115",
       "nbaTeam": "GSW",
       "positions": "PG,SG",
       "status": null,
@@ -3157,6 +3262,7 @@
     },
     {
       "player": "Brook Lopez",
+      "yahooId": "4472",
       "nbaTeam": "LAC",
       "positions": "C",
       "status": null,
@@ -3187,6 +3293,7 @@
     },
     {
       "player": "Darryn Peterson",
+      "yahooId": "10590",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
       "status": "O",
@@ -3217,6 +3324,7 @@
     },
     {
       "player": "Saddiq Bey",
+      "yahooId": "6411",
       "nbaTeam": "NOP",
       "positions": "SF,PF",
       "status": null,
@@ -3247,6 +3355,7 @@
     },
     {
       "player": "Ajay Mitchell",
+      "yahooId": "10304",
       "nbaTeam": "OKC",
       "positions": "PG,SG,SF",
       "status": "OFS",
@@ -3277,6 +3386,7 @@
     },
     {
       "player": "Kelly Oubre Jr.",
+      "yahooId": "5475",
       "nbaTeam": "IND",
       "positions": "SF,PF",
       "status": null,
@@ -3307,6 +3417,7 @@
     },
     {
       "player": "CJ McCollum",
+      "yahooId": "5161",
       "nbaTeam": "ATL",
       "positions": "PG,SG",
       "status": "O",
@@ -3337,6 +3448,7 @@
     },
     {
       "player": "Toumani Camara",
+      "yahooId": "10065",
       "nbaTeam": "POR",
       "positions": "SF,PF",
       "status": null,
@@ -3367,6 +3479,7 @@
     },
     {
       "player": "Julian Champagnie",
+      "yahooId": "6754",
       "nbaTeam": "SAS",
       "positions": "SF,PF",
       "status": null,
@@ -3397,6 +3510,7 @@
     },
     {
       "player": "De'Anthony Melton",
+      "yahooId": "6057",
       "nbaTeam": "GSW",
       "positions": "PG,SG",
       "status": "O",
@@ -3427,6 +3541,7 @@
     },
     {
       "player": "Jakob Poeltl",
+      "yahooId": "5640",
       "nbaTeam": "TOR",
       "positions": "C",
       "status": "Q",
@@ -3457,6 +3572,7 @@
     },
     {
       "player": "Coby White",
+      "yahooId": "6169",
       "nbaTeam": "CHA",
       "positions": "PG,SG",
       "status": null,
@@ -3487,6 +3603,7 @@
     },
     {
       "player": "Alex Caruso",
+      "yahooId": "5754",
       "nbaTeam": "OKC",
       "positions": "SG,SF",
       "status": "O",
@@ -3517,6 +3634,7 @@
     },
     {
       "player": "Dominick Barlow",
+      "yahooId": "6791",
       "nbaTeam": "PHI",
       "positions": "PF,C",
       "status": null,
@@ -3547,6 +3665,7 @@
     },
     {
       "player": "Klay Thompson",
+      "yahooId": "4892",
       "nbaTeam": "MIA",
       "positions": "SG,SF",
       "status": null,
@@ -3577,6 +3696,7 @@
     },
     {
       "player": "Jalen Williams",
+      "yahooId": "6702",
       "nbaTeam": "OKC",
       "positions": "SF,PF",
       "status": "O",
@@ -3607,6 +3727,7 @@
     },
     {
       "player": "Josh Hart",
+      "yahooId": "5843",
       "nbaTeam": "NYK",
       "positions": "SG,SF,PF",
       "status": null,
@@ -3637,6 +3758,7 @@
     },
     {
       "player": "Evan Mobley",
+      "yahooId": "6514",
       "nbaTeam": "CLE",
       "positions": "PF,C",
       "status": null,
@@ -3667,6 +3789,7 @@
     },
     {
       "player": "Collin Gillespie",
+      "yahooId": "6751",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
       "status": "O",
@@ -3697,6 +3820,7 @@
     },
     {
       "player": "Bones Hyland",
+      "yahooId": "6568",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
       "status": "O",
@@ -3727,6 +3851,7 @@
     },
     {
       "player": "Brandon Miller",
+      "yahooId": "10104",
       "nbaTeam": "CHA",
       "positions": "SF,PF",
       "status": null,
@@ -3757,6 +3882,7 @@
     },
     {
       "player": "Derrick Jones Jr.",
+      "yahooId": "5747",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
       "status": null,
@@ -3787,6 +3913,7 @@
     },
     {
       "player": "Cameron Johnson",
+      "yahooId": "6173",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
       "status": null,
@@ -3817,6 +3944,7 @@
     },
     {
       "player": "Caleb Martin",
+      "yahooId": "6275",
       "nbaTeam": "DAL",
       "positions": "SF,PF",
       "status": null,
@@ -3847,6 +3975,7 @@
     },
     {
       "player": "Brandon Ingram",
+      "yahooId": "5601",
       "nbaTeam": "LAC",
       "positions": "SG,SF,PF",
       "status": null,
@@ -3877,6 +4006,7 @@
     },
     {
       "player": "Rui Hachimura",
+      "yahooId": "6171",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
       "status": null,
@@ -3907,6 +4037,7 @@
     },
     {
       "player": "Jordan Goodwin",
+      "yahooId": "6616",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
       "status": null,
@@ -3937,6 +4068,7 @@
     },
     {
       "player": "Mikal Bridges",
+      "yahooId": "6021",
       "nbaTeam": "NYK",
       "positions": "SF,PF",
       "status": null,
@@ -3967,6 +4099,7 @@
     },
     {
       "player": "Buddy Hield",
+      "yahooId": "5637",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
       "status": null,
@@ -3997,6 +4130,7 @@
     },
     {
       "player": "Zach Edey",
+      "yahooId": "10287",
       "nbaTeam": "MEM",
       "positions": "C",
       "status": null,
@@ -4027,6 +4161,7 @@
     },
     {
       "player": "Tobias Harris",
+      "yahooId": "4901",
       "nbaTeam": "SAS",
       "positions": "PF",
       "status": null,
@@ -4057,6 +4192,7 @@
     },
     {
       "player": "Jaxson Hayes",
+      "yahooId": "6170",
       "nbaTeam": "UTA",
       "positions": "C",
       "status": null,
@@ -4087,6 +4223,7 @@
     },
     {
       "player": "De'Aaron Fox",
+      "yahooId": "5767",
       "nbaTeam": "SAS",
       "positions": "PG",
       "status": "O",
@@ -4117,6 +4254,7 @@
     },
     {
       "player": "Jusuf Nurkić",
+      "yahooId": "5327",
       "nbaTeam": "UTA",
       "positions": "C",
       "status": null,
@@ -4128,7 +4266,7 @@
       "availability": "Ball don’t lie",
       "rank": 138,
       "preRank": 83,
-      "pctRos": 73,
+      "pctRos": 72,
       "gp": 11,
       "mpg": "21:27",
       "fgm": 2.9,
@@ -4147,6 +4285,7 @@
     },
     {
       "player": "Robert Williams III",
+      "yahooId": "6038",
       "nbaTeam": "POR",
       "positions": "C",
       "status": "Q",
@@ -4177,6 +4316,7 @@
     },
     {
       "player": "Quenton Jackson",
+      "yahooId": "6776",
       "nbaTeam": "IND",
       "positions": "PG,SG",
       "status": "O",
@@ -4207,6 +4347,7 @@
     },
     {
       "player": "Darius Garland",
+      "yahooId": "6167",
       "nbaTeam": "LAC",
       "positions": "PG",
       "status": "O",
@@ -4237,6 +4378,7 @@
     },
     {
       "player": "Reed Sheppard",
+      "yahooId": "10288",
       "nbaTeam": "HOU",
       "positions": "PG,SG",
       "status": null,
@@ -4267,6 +4409,7 @@
     },
     {
       "player": "Tristan da Silva",
+      "yahooId": "10275",
       "nbaTeam": "ORL",
       "positions": "SF,PF",
       "status": null,
@@ -4297,6 +4440,7 @@
     },
     {
       "player": "Meleek Thomas",
+      "yahooId": "10617",
       "nbaTeam": "CLE",
       "positions": "SG",
       "status": null,
@@ -4327,6 +4471,7 @@
     },
     {
       "player": "Norman Powell",
+      "yahooId": "5506",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
       "status": null,
@@ -4357,6 +4502,7 @@
     },
     {
       "player": "Tre Jones",
+      "yahooId": "6433",
       "nbaTeam": "CHI",
       "positions": "PG,SG",
       "status": null,
@@ -4387,6 +4533,7 @@
     },
     {
       "player": "Sam Merrill",
+      "yahooId": "6452",
       "nbaTeam": "CLE",
       "positions": "SG,SF",
       "status": null,
@@ -4417,6 +4564,7 @@
     },
     {
       "player": "John Collins",
+      "yahooId": "5832",
       "nbaTeam": "DET",
       "positions": "PF,C",
       "status": null,
@@ -4447,6 +4595,7 @@
     },
     {
       "player": "Aday Mara",
+      "yahooId": "10579",
       "nbaTeam": "OKC",
       "positions": "C",
       "status": null,
@@ -4477,6 +4626,7 @@
     },
     {
       "player": "Ivica Zubac",
+      "yahooId": "5663",
       "nbaTeam": "IND",
       "positions": "C",
       "status": null,
@@ -4507,6 +4657,7 @@
     },
     {
       "player": "Ryan Rollins",
+      "yahooId": "6734",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
       "status": null,
@@ -4537,6 +4688,7 @@
     },
     {
       "player": "Pelle Larsson",
+      "yahooId": "10312",
       "nbaTeam": "MIA",
       "positions": "SG,SF",
       "status": null,
@@ -4567,6 +4719,7 @@
     },
     {
       "player": "Mo Bamba",
+      "yahooId": "6017",
       "nbaTeam": "UTA",
       "positions": "C",
       "status": null,
@@ -4597,6 +4750,7 @@
     },
     {
       "player": "Ja'Kobe Walter",
+      "yahooId": "10278",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
       "status": null,
@@ -4627,6 +4781,7 @@
     },
     {
       "player": "Dillon Brooks",
+      "yahooId": "5858",
       "nbaTeam": "PHX",
       "positions": "SF,PF",
       "status": "O",
@@ -4657,6 +4812,7 @@
     },
     {
       "player": "Derik Queen",
+      "yahooId": "10444",
       "nbaTeam": "NOP",
       "positions": "PF,C",
       "status": null,
@@ -4687,6 +4843,7 @@
     },
     {
       "player": "Andrew Nembhard",
+      "yahooId": "6721",
       "nbaTeam": "IND",
       "positions": "PG,SG",
       "status": null,
@@ -4717,6 +4874,7 @@
     },
     {
       "player": "Kris Dunn",
+      "yahooId": "5636",
       "nbaTeam": "DEN",
       "positions": "PG,SG",
       "status": null,
@@ -4747,6 +4905,7 @@
     },
     {
       "player": "Zaccharie Risacher",
+      "yahooId": "10296",
       "nbaTeam": "DAL",
       "positions": "SF,PF",
       "status": null,
@@ -4777,6 +4936,7 @@
     },
     {
       "player": "Aaron Wiggins",
+      "yahooId": "6597",
       "nbaTeam": "ATL",
       "positions": "SG,SF",
       "status": "O",
@@ -4807,6 +4967,7 @@
     },
     {
       "player": "Charles Bassey",
+      "yahooId": "6595",
       "nbaTeam": "GSW",
       "positions": "C",
       "status": null,
@@ -4837,6 +4998,7 @@
     },
     {
       "player": "Nolan Traore",
+      "yahooId": "10455",
       "nbaTeam": "BKN",
       "positions": "PG",
       "status": "O",
@@ -4867,6 +5029,7 @@
     },
     {
       "player": "Jeremiah Fears",
+      "yahooId": "10440",
       "nbaTeam": "NOP",
       "positions": "PG,SG",
       "status": null,
@@ -4897,6 +5060,7 @@
     },
     {
       "player": "Cason Wallace",
+      "yahooId": "10107",
       "nbaTeam": "OKC",
       "positions": "PG,SG,SF",
       "status": "O",
@@ -4927,6 +5091,7 @@
     },
     {
       "player": "Naz Reid",
+      "yahooId": "6253",
       "nbaTeam": "CHA",
       "positions": "PF,C",
       "status": null,
@@ -4957,6 +5122,7 @@
     },
     {
       "player": "Peyton Watson",
+      "yahooId": "6720",
       "nbaTeam": "CLE",
       "positions": "SF,PF",
       "status": "O",
@@ -4987,6 +5153,7 @@
     },
     {
       "player": "Payton Pritchard",
+      "yahooId": "6418",
       "nbaTeam": "BOS",
       "positions": "PG",
       "status": null,
@@ -5017,6 +5184,7 @@
     },
     {
       "player": "Ziaire Williams",
+      "yahooId": "6552",
       "nbaTeam": "LAL",
       "positions": "SG,SF",
       "status": null,
@@ -5047,6 +5215,7 @@
     },
     {
       "player": "Brayden Burries",
+      "yahooId": "10576",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
       "status": null,
@@ -5077,6 +5246,7 @@
     },
     {
       "player": "Dejounte Murray",
+      "yahooId": "5660",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
       "status": null,
@@ -5107,6 +5277,7 @@
     },
     {
       "player": "Mikel Brown Jr.",
+      "yahooId": "10588",
       "nbaTeam": "BKN",
       "positions": "PG",
       "status": "O",
@@ -5137,6 +5308,7 @@
     },
     {
       "player": "Neemias Queta",
+      "yahooId": "6581",
       "nbaTeam": "BOS",
       "positions": "C",
       "status": "Q",
@@ -5167,6 +5339,7 @@
     },
     {
       "player": "Jalen Suggs",
+      "yahooId": "6516",
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
@@ -5197,6 +5370,7 @@
     },
     {
       "player": "Sam Hauser",
+      "yahooId": "6619",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
       "status": null,
@@ -5227,6 +5401,7 @@
     },
     {
       "player": "Jared McCain",
+      "yahooId": "10276",
       "nbaTeam": "OKC",
       "positions": "PG,SG",
       "status": null,
@@ -5257,6 +5432,7 @@
     },
     {
       "player": "Jake LaRavia",
+      "yahooId": "6709",
       "nbaTeam": "LAL",
       "positions": "SF,PF",
       "status": null,
@@ -5287,6 +5463,7 @@
     },
     {
       "player": "Landry Shamet",
+      "yahooId": "6037",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
       "status": "O",
@@ -5317,6 +5494,7 @@
     },
     {
       "player": "Kevin Huerter",
+      "yahooId": "6030",
       "nbaTeam": "DET",
       "positions": "SG,SF",
       "status": null,
@@ -5347,6 +5525,7 @@
     },
     {
       "player": "Quentin Grimes",
+      "yahooId": "6567",
       "nbaTeam": "LAL",
       "positions": "SG,SF",
       "status": null,
@@ -5377,6 +5556,7 @@
     },
     {
       "player": "Josh Giddey",
+      "yahooId": "6548",
       "nbaTeam": "CHI",
       "positions": "PG,SG",
       "status": null,
@@ -5407,6 +5587,7 @@
     },
     {
       "player": "Naji Marshall",
+      "yahooId": "6499",
       "nbaTeam": "DAL",
       "positions": "SG,SF,PF",
       "status": "Q",
@@ -5437,6 +5618,7 @@
     },
     {
       "player": "Aaron Gordon",
+      "yahooId": "5295",
       "nbaTeam": "LAC",
       "positions": "PF,C",
       "status": null,
@@ -5467,6 +5649,7 @@
     },
     {
       "player": "AJ Dybantsa",
+      "yahooId": "10599",
       "nbaTeam": "WAS",
       "positions": "SF",
       "status": null,
@@ -5497,6 +5680,7 @@
     },
     {
       "player": "Jaren Jackson Jr.",
+      "yahooId": "6015",
       "nbaTeam": "UTA",
       "positions": "PF,C",
       "status": null,
@@ -5527,6 +5711,7 @@
     },
     {
       "player": "Isaiah Jackson",
+      "yahooId": "6564",
       "nbaTeam": "LAC",
       "positions": "C",
       "status": "O",
@@ -5557,6 +5742,7 @@
     },
     {
       "player": "Nic Claxton",
+      "yahooId": "6219",
       "nbaTeam": "CHI",
       "positions": "C",
       "status": null,
@@ -5587,6 +5773,7 @@
     },
     {
       "player": "Brice Sensabaugh",
+      "yahooId": "10122",
       "nbaTeam": "UTA",
       "positions": "SG,SF,PF",
       "status": null,
@@ -5617,6 +5804,7 @@
     },
     {
       "player": "Ryan Kalkbrenner",
+      "yahooId": "10476",
       "nbaTeam": "CHA",
       "positions": "C",
       "status": null,
@@ -5647,6 +5835,7 @@
     },
     {
       "player": "Dean Wade",
+      "yahooId": "6256",
       "nbaTeam": "PHI",
       "positions": "SF,PF",
       "status": null,
@@ -5677,6 +5866,7 @@
     },
     {
       "player": "Precious Achiuwa",
+      "yahooId": "6412",
       "nbaTeam": "SAC",
       "positions": "PF,C",
       "status": null,
@@ -5707,6 +5897,7 @@
     },
     {
       "player": "Jaime Jaquez Jr.",
+      "yahooId": "10092",
       "nbaTeam": "MIL",
       "positions": "SG,SF,PF",
       "status": "O",
@@ -5737,6 +5928,7 @@
     },
     {
       "player": "Bennett Stirtz",
+      "yahooId": "10573",
       "nbaTeam": "OKC",
       "positions": "PG",
       "status": null,
@@ -5767,6 +5959,7 @@
     },
     {
       "player": "Joan Beringer",
+      "yahooId": "10460",
       "nbaTeam": "MIN",
       "positions": "PF,C",
       "status": "O",
@@ -5797,6 +5990,7 @@
     },
     {
       "player": "Kenrich Williams",
+      "yahooId": "6076",
       "nbaTeam": "OKC",
       "positions": "PF,C",
       "status": null,
@@ -5827,6 +6021,7 @@
     },
     {
       "player": "Leaky Black",
+      "yahooId": "10152",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
       "status": null,
@@ -5857,6 +6052,7 @@
     },
     {
       "player": "Jaylen Wells",
+      "yahooId": "10340",
       "nbaTeam": "MEM",
       "positions": "SG,SF",
       "status": "O",
@@ -5887,6 +6083,7 @@
     },
     {
       "player": "Mike Conley",
+      "yahooId": "4246",
       "nbaTeam": "BOS",
       "positions": "PG",
       "status": null,
@@ -5917,6 +6114,7 @@
     },
     {
       "player": "Khaman Maluach",
+      "yahooId": "10447",
       "nbaTeam": "PHX",
       "positions": "C",
       "status": null,
@@ -5947,6 +6145,7 @@
     },
     {
       "player": "Jonathan Kuminga",
+      "yahooId": "6549",
       "nbaTeam": "MIN",
       "positions": "SF,PF",
       "status": null,
@@ -5977,6 +6176,7 @@
     },
     {
       "player": "Jordan Poole",
+      "yahooId": "6216",
       "nbaTeam": "BKN",
       "positions": "PG,SG",
       "status": null,
@@ -6007,6 +6207,7 @@
     },
     {
       "player": "Obi Toppin",
+      "yahooId": "6400",
       "nbaTeam": "IND",
       "positions": "SF,PF",
       "status": null,
@@ -6037,6 +6238,7 @@
     },
     {
       "player": "De'Andre Hunter",
+      "yahooId": "6166",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
       "status": null,
@@ -6067,6 +6269,7 @@
     },
     {
       "player": "Aaron Nesmith",
+      "yahooId": "6406",
       "nbaTeam": "IND",
       "positions": "SG,SF",
       "status": null,
@@ -6097,6 +6300,7 @@
     },
     {
       "player": "Keegan Murray",
+      "yahooId": "6694",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
       "status": "O",
@@ -6127,6 +6331,7 @@
     },
     {
       "player": "Jerami Grant",
+      "yahooId": "5350",
       "nbaTeam": "MEM",
       "positions": "SF,PF",
       "status": null,
@@ -6157,6 +6362,7 @@
     },
     {
       "player": "Luguentz Dort",
+      "yahooId": "6254",
       "nbaTeam": "ATL",
       "positions": "SG,SF",
       "status": null,
@@ -6187,6 +6393,7 @@
     },
     {
       "player": "Andrew Wiggins",
+      "yahooId": "5292",
       "nbaTeam": "MIA",
       "positions": "SG,SF,PF",
       "status": null,
@@ -6217,6 +6424,7 @@
     },
     {
       "player": "Baylor Scheierman",
+      "yahooId": "10277",
       "nbaTeam": "BOS",
       "positions": "SG,SF",
       "status": null,
@@ -6247,6 +6455,7 @@
     },
     {
       "player": "Isaiah Stewart",
+      "yahooId": "6408",
       "nbaTeam": "MEM",
       "positions": "PF,C",
       "status": null,
@@ -6277,6 +6486,7 @@
     },
     {
       "player": "T.J. McConnell",
+      "yahooId": "5582",
       "nbaTeam": "IND",
       "positions": "PG",
       "status": "O",
@@ -6307,6 +6517,7 @@
     },
     {
       "player": "Bilal Coulibaly",
+      "yahooId": "10099",
       "nbaTeam": "WAS",
       "positions": "SG,SF",
       "status": null,
@@ -6337,6 +6548,7 @@
     },
     {
       "player": "Goga Bitadze",
+      "yahooId": "6206",
       "nbaTeam": "ORL",
       "positions": "C",
       "status": "OFS",
@@ -6367,6 +6579,7 @@
     },
     {
       "player": "RJ Barrett",
+      "yahooId": "6165",
       "nbaTeam": "TOR",
       "positions": "SG,SF,PF",
       "status": null,
@@ -6397,6 +6610,7 @@
     },
     {
       "player": "Sandro Mamukelashvili",
+      "yahooId": "6596",
       "nbaTeam": "LAL",
       "positions": "PF,C",
       "status": null,
@@ -6427,6 +6641,7 @@
     },
     {
       "player": "Sidy Cissoko",
+      "yahooId": "10051",
       "nbaTeam": "POR",
       "positions": "SF,PF",
       "status": null,
@@ -6457,6 +6672,7 @@
     },
     {
       "player": "Danny Wolf",
+      "yahooId": "10456",
       "nbaTeam": "BKN",
       "positions": "PF,C",
       "status": null,
@@ -6487,6 +6703,7 @@
     },
     {
       "player": "Bryce McGowens",
+      "yahooId": "6730",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
       "status": null,
@@ -6517,6 +6734,7 @@
     },
     {
       "player": "Kentavious Caldwell-Pope",
+      "yahooId": "5159",
       "nbaTeam": "PHI",
       "positions": "SG,SF",
       "status": null,
@@ -6547,6 +6765,7 @@
     },
     {
       "player": "Jamison Battle",
+      "yahooId": "10391",
       "nbaTeam": "TOR",
       "positions": "SF,PF",
       "status": null,
@@ -6577,6 +6796,7 @@
     },
     {
       "player": "Javonte Green",
+      "yahooId": "6269",
       "nbaTeam": "DET",
       "positions": "SG,SF",
       "status": null,
@@ -6607,6 +6827,7 @@
     },
     {
       "player": "Jalen Slawson",
+      "yahooId": "10089",
       "nbaTeam": "IND",
       "positions": "SF,PF",
       "status": null,
@@ -6637,6 +6858,7 @@
     },
     {
       "player": "Patrick Williams",
+      "yahooId": "6396",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
       "status": null,
@@ -6667,6 +6889,7 @@
     },
     {
       "player": "Allen Graves",
+      "yahooId": "10570",
       "nbaTeam": "TOR",
       "positions": "PF",
       "status": null,
@@ -6697,6 +6920,7 @@
     },
     {
       "player": "Jalen Green",
+      "yahooId": "6513",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
       "status": null,
@@ -6727,6 +6951,7 @@
     },
     {
       "player": "Javon Small",
+      "yahooId": "10494",
       "nbaTeam": "MEM",
       "positions": "PG,SG",
       "status": null,
@@ -6757,6 +6982,7 @@
     },
     {
       "player": "Isaac Okoro",
+      "yahooId": "6397",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
       "status": null,
@@ -6787,6 +7013,7 @@
     },
     {
       "player": "Max Strus",
+      "yahooId": "6267",
       "nbaTeam": "LAC",
       "positions": "SF,PF",
       "status": null,
@@ -6817,6 +7044,7 @@
     },
     {
       "player": "Jamal Shead",
+      "yahooId": "10333",
       "nbaTeam": "TOR",
       "positions": "PG",
       "status": null,
@@ -6847,6 +7075,7 @@
     },
     {
       "player": "Bobby Portis Jr.",
+      "yahooId": "5482",
       "nbaTeam": "MIA",
       "positions": "PF,C",
       "status": null,
@@ -6877,6 +7106,7 @@
     },
     {
       "player": "Noah Clowney",
+      "yahooId": "10121",
       "nbaTeam": "BKN",
       "positions": "PF,C",
       "status": null,
@@ -6907,6 +7137,7 @@
     },
     {
       "player": "Egor Dëmin",
+      "yahooId": "10445",
       "nbaTeam": "BKN",
       "positions": "PG,SG",
       "status": null,
@@ -6918,7 +7149,7 @@
       "availability": "Ball don’t lie",
       "rank": 231,
       "preRank": 166,
-      "pctRos": 20,
+      "pctRos": 21,
       "gp": 21,
       "mpg": "22:22",
       "fgm": 3.3,
@@ -6937,6 +7168,7 @@
     },
     {
       "player": "Kingston Flemings",
+      "yahooId": "10574",
       "nbaTeam": "ATL",
       "positions": "PG",
       "status": null,
@@ -6967,6 +7199,7 @@
     },
     {
       "player": "Terrence Shannon Jr.",
+      "yahooId": "10280",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
       "status": null,
@@ -6997,6 +7230,7 @@
     },
     {
       "player": "Moritz Wagner",
+      "yahooId": "6036",
       "nbaTeam": "BKN",
       "positions": "C",
       "status": null,
@@ -7027,6 +7261,7 @@
     },
     {
       "player": "Corey Kispert",
+      "yahooId": "6557",
       "nbaTeam": "ATL",
       "positions": "SG,SF",
       "status": null,
@@ -7057,6 +7292,7 @@
     },
     {
       "player": "Miles McBride",
+      "yahooId": "6578",
       "nbaTeam": "NYK",
       "positions": "PG,SG",
       "status": "O",
@@ -7087,6 +7323,7 @@
     },
     {
       "player": "Trevon Brazile",
+      "yahooId": "10607",
       "nbaTeam": "DEN",
       "positions": "PF",
       "status": "O",
@@ -7117,6 +7354,7 @@
     },
     {
       "player": "Yves Missi",
+      "yahooId": "10289",
       "nbaTeam": "NOP",
       "positions": "C",
       "status": null,
@@ -7147,6 +7385,7 @@
     },
     {
       "player": "Kris Murray",
+      "yahooId": "10119",
       "nbaTeam": "MEM",
       "positions": "SG,SF",
       "status": null,
@@ -7177,6 +7416,7 @@
     },
     {
       "player": "Mitchell Robinson",
+      "yahooId": "6047",
       "nbaTeam": "BOS",
       "positions": "C",
       "status": null,
@@ -7207,6 +7447,7 @@
     },
     {
       "player": "Draymond Green",
+      "yahooId": "5069",
       "nbaTeam": "GSW",
       "positions": "PF,C",
       "status": "Q",
@@ -7237,6 +7478,7 @@
     },
     {
       "player": "Al Horford",
+      "yahooId": "4245",
       "nbaTeam": "GSW",
       "positions": "PF,C",
       "status": "Q",
@@ -7267,6 +7509,7 @@
     },
     {
       "player": "Grant Williams",
+      "yahooId": "6210",
       "nbaTeam": "CHA",
       "positions": "PF,C",
       "status": null,
@@ -7297,6 +7540,7 @@
     },
     {
       "player": "Keaton Wagler",
+      "yahooId": "10585",
       "nbaTeam": "LAC",
       "positions": "SG",
       "status": null,
@@ -7327,6 +7571,7 @@
     },
     {
       "player": "Cam Thomas",
+      "yahooId": "6569",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
       "status": null,
@@ -7357,6 +7602,7 @@
     },
     {
       "player": "Trey Lyles",
+      "yahooId": "5472",
       "nbaTeam": "MIN",
       "positions": "PF",
       "status": null,
@@ -7387,6 +7633,7 @@
     },
     {
       "player": "Keldon Johnson",
+      "yahooId": "6217",
       "nbaTeam": "SAS",
       "positions": "SF,PF",
       "status": "O",
@@ -7417,6 +7664,7 @@
     },
     {
       "player": "Santi Aldama",
+      "yahooId": "6572",
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": null,
@@ -7447,6 +7695,7 @@
     },
     {
       "player": "Ryan Conwell",
+      "yahooId": "10622",
       "nbaTeam": "MIA",
       "positions": "SG",
       "status": null,
@@ -7477,6 +7726,7 @@
     },
     {
       "player": "Anfernee Simons",
+      "yahooId": "6035",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
       "status": null,
@@ -7507,6 +7757,7 @@
     },
     {
       "player": "Kevin Porter Jr.",
+      "yahooId": "6218",
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
@@ -7537,6 +7788,7 @@
     },
     {
       "player": "Julian Strawther",
+      "yahooId": "10112",
       "nbaTeam": "DEN",
       "positions": "SG,SF",
       "status": null,
@@ -7567,6 +7819,7 @@
     },
     {
       "player": "Kyle Kuzma",
+      "yahooId": "5840",
       "nbaTeam": "MIL",
       "positions": "SF,PF",
       "status": "O",
@@ -7597,6 +7850,7 @@
     },
     {
       "player": "Will Richard",
+      "yahooId": "10485",
       "nbaTeam": "GSW",
       "positions": "SG,SF",
       "status": null,
@@ -7627,6 +7881,7 @@
     },
     {
       "player": "Walter Clayton Jr.",
+      "yahooId": "10461",
       "nbaTeam": "DAL",
       "positions": "PG,SG",
       "status": null,
@@ -7657,6 +7912,7 @@
     },
     {
       "player": "Clint Capela",
+      "yahooId": "5336",
       "nbaTeam": "HOU",
       "positions": "C",
       "status": null,
@@ -7687,6 +7943,7 @@
     },
     {
       "player": "Christian Anderson Jr.",
+      "yahooId": "10575",
       "nbaTeam": "CHA",
       "positions": "PG",
       "status": null,
@@ -7717,6 +7974,7 @@
     },
     {
       "player": "Trendon Watford",
+      "yahooId": "6604",
       "nbaTeam": "NOP",
       "positions": "PF",
       "status": null,
@@ -7747,6 +8005,7 @@
     },
     {
       "player": "Jaylin Sellers",
+      "yahooId": "10636",
       "nbaTeam": "CHI",
       "positions": "SG",
       "status": null,
@@ -7777,6 +8036,7 @@
     },
     {
       "player": "Norchad Omier",
+      "yahooId": "10526",
       "nbaTeam": "CLE",
       "positions": "PF,C",
       "status": null,
@@ -7807,6 +8067,7 @@
     },
     {
       "player": "Ronald Holland II",
+      "yahooId": "10263",
       "nbaTeam": "DET",
       "positions": "SF,PF",
       "status": null,
@@ -7837,6 +8098,7 @@
     },
     {
       "player": "Thomas Bryant",
+      "yahooId": "5855",
       "nbaTeam": "CLE",
       "positions": "C",
       "status": null,
@@ -7867,6 +8129,7 @@
     },
     {
       "player": "Grant Nelson",
+      "yahooId": "10561",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": null,
@@ -7897,6 +8160,7 @@
     },
     {
       "player": "Mario Hezonja",
+      "yahooId": "5465",
       "nbaTeam": "CLE",
       "positions": "SF,PF",
       "status": null,
@@ -7927,6 +8191,7 @@
     },
     {
       "player": "Pete Nance",
+      "yahooId": "10168",
       "nbaTeam": "MIL",
       "positions": "SF,PF",
       "status": null,
@@ -7957,6 +8222,7 @@
     },
     {
       "player": "Tidjane Salaün",
+      "yahooId": "10295",
       "nbaTeam": "CHA",
       "positions": "PF,C",
       "status": null,
@@ -7987,6 +8253,7 @@
     },
     {
       "player": "DeMar DeRozan",
+      "yahooId": "4614",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
       "status": null,
@@ -8017,6 +8284,7 @@
     },
     {
       "player": "Brandon Williams",
+      "yahooId": "6679",
       "nbaTeam": "GSW",
       "positions": "PG",
       "status": null,
@@ -8047,6 +8315,7 @@
     },
     {
       "player": "Maxime Raynaud",
+      "yahooId": "10496",
       "nbaTeam": "SAC",
       "positions": "C",
       "status": null,
@@ -8077,6 +8346,7 @@
     },
     {
       "player": "Gui Santos",
+      "yahooId": "6745",
       "nbaTeam": "GSW",
       "positions": "SF,PF",
       "status": null,
@@ -8107,6 +8377,7 @@
     },
     {
       "player": "Taylor Hendricks",
+      "yahooId": "10110",
       "nbaTeam": "MEM",
       "positions": "PF,C",
       "status": null,
@@ -8137,6 +8408,7 @@
     },
     {
       "player": "Ousmane Dieng",
+      "yahooId": "6701",
       "nbaTeam": "MIL",
       "positions": "SF,PF",
       "status": null,
@@ -8167,6 +8439,7 @@
     },
     {
       "player": "Jordan Walsh",
+      "yahooId": "10075",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
       "status": null,
@@ -8197,6 +8470,7 @@
     },
     {
       "player": "Adem Bona",
+      "yahooId": "10335",
       "nbaTeam": "PHI",
       "positions": "C",
       "status": null,
@@ -8227,6 +8501,7 @@
     },
     {
       "player": "Marvin Bagley III",
+      "yahooId": "5959",
       "nbaTeam": "DEN",
       "positions": "PF,C",
       "status": null,
@@ -8257,6 +8532,7 @@
     },
     {
       "player": "Ryan Dunn",
+      "yahooId": "10292",
       "nbaTeam": "PHX",
       "positions": "SF,PF",
       "status": null,
@@ -8287,6 +8563,7 @@
     },
     {
       "player": "Jevon Carter",
+      "yahooId": "6043",
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
@@ -8317,6 +8594,7 @@
     },
     {
       "player": "Emanuel Sharp",
+      "yahooId": "10632",
       "nbaTeam": "SAC",
       "positions": "SG",
       "status": null,
@@ -8347,6 +8625,7 @@
     },
     {
       "player": "Leonard Miller",
+      "yahooId": "10050",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
       "status": null,
@@ -8377,6 +8656,7 @@
     },
     {
       "player": "Kasparas Jakučionis",
+      "yahooId": "10452",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
       "status": null,
@@ -8407,6 +8687,7 @@
     },
     {
       "player": "Jay Huff",
+      "yahooId": "6617",
       "nbaTeam": "IND",
       "positions": "C",
       "status": null,
@@ -8437,6 +8718,7 @@
     },
     {
       "player": "Morez Johnson Jr.",
+      "yahooId": "10572",
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": null,
@@ -8467,6 +8749,7 @@
     },
     {
       "player": "DeAndre Jordan",
+      "yahooId": "4497",
       "nbaTeam": "NOP",
       "positions": "C",
       "status": null,
@@ -8497,6 +8780,7 @@
     },
     {
       "player": "Rudy Gobert",
+      "yahooId": "5197",
       "nbaTeam": "MIN",
       "positions": "C",
       "status": null,
@@ -8527,6 +8811,7 @@
     },
     {
       "player": "Oso Ighodaro",
+      "yahooId": "10313",
       "nbaTeam": "PHX",
       "positions": "C",
       "status": null,
@@ -8557,6 +8842,7 @@
     },
     {
       "player": "Kobe Sanders",
+      "yahooId": "10470",
       "nbaTeam": "LAC",
       "positions": "SG,SF",
       "status": null,
@@ -8587,6 +8873,7 @@
     },
     {
       "player": "Karlo Matković",
+      "yahooId": "6742",
       "nbaTeam": "NOP",
       "positions": "PF,C",
       "status": "O",
@@ -8617,6 +8904,7 @@
     },
     {
       "player": "Larry Nance Jr.",
+      "yahooId": "5487",
       "nbaTeam": "IND",
       "positions": "PF,C",
       "status": null,
@@ -8647,6 +8935,7 @@
     },
     {
       "player": "Trayce Jackson-Davis",
+      "yahooId": "10080",
       "nbaTeam": "TOR",
       "positions": "C",
       "status": "O",
@@ -8677,6 +8966,7 @@
     },
     {
       "player": "Nikola Jović",
+      "yahooId": "6717",
       "nbaTeam": "MIA",
       "positions": "PF,C",
       "status": null,
@@ -8707,6 +8997,7 @@
     },
     {
       "player": "Andre Drummond",
+      "yahooId": "5015",
       "nbaTeam": "NYK",
       "positions": "C",
       "status": null,
@@ -8737,6 +9028,7 @@
     },
     {
       "player": "Jordan Hawkins",
+      "yahooId": "10098",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
       "status": null,
@@ -8767,6 +9059,7 @@
     },
     {
       "player": "Gary Payton II",
+      "yahooId": "5739",
       "nbaTeam": "GSW",
       "positions": "SG,SF",
       "status": "Q",
@@ -8797,6 +9090,7 @@
     },
     {
       "player": "Tyrese Proctor",
+      "yahooId": "10472",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
       "status": null,
@@ -8827,6 +9121,7 @@
     },
     {
       "player": "Luke Kennard",
+      "yahooId": "5825",
       "nbaTeam": "PHX",
       "positions": "SG,SF",
       "status": null,
@@ -8857,6 +9152,7 @@
     },
     {
       "player": "Zuby Ejiofor",
+      "yahooId": "10596",
       "nbaTeam": "ATL",
       "positions": "PF",
       "status": null,
@@ -8887,6 +9183,7 @@
     },
     {
       "player": "Scoot Henderson",
+      "yahooId": "10048",
       "nbaTeam": "POR",
       "positions": "PG",
       "status": null,
@@ -8917,6 +9214,7 @@
     },
     {
       "player": "Craig Porter Jr.",
+      "yahooId": "10145",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
       "status": null,
@@ -8947,6 +9245,7 @@
     },
     {
       "player": "Gradey Dick",
+      "yahooId": "10101",
       "nbaTeam": "LAC",
       "positions": "SG,SF",
       "status": null,
@@ -8977,6 +9276,7 @@
     },
     {
       "player": "Gary Trent Jr.",
+      "yahooId": "6048",
       "nbaTeam": "MIL",
       "positions": "SG,SF",
       "status": null,
@@ -9007,6 +9307,7 @@
     },
     {
       "player": "Jock Landale",
+      "yahooId": "6614",
       "nbaTeam": "ATL",
       "positions": "C",
       "status": null,
@@ -9037,6 +9338,7 @@
     },
     {
       "player": "Svi Mykhailiuk",
+      "yahooId": "6058",
       "nbaTeam": "UTA",
       "positions": "SG,SF",
       "status": null,
@@ -9067,6 +9369,7 @@
     },
     {
       "player": "Keon Ellis",
+      "yahooId": "6753",
       "nbaTeam": "BKN",
       "positions": "SG,SF",
       "status": null,
@@ -9097,6 +9400,7 @@
     },
     {
       "player": "Herbert Jones",
+      "yahooId": "6577",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
       "status": null,
@@ -9127,6 +9431,7 @@
     },
     {
       "player": "Luke Kornet",
+      "yahooId": "5903",
       "nbaTeam": "SAS",
       "positions": "C",
       "status": null,
@@ -9157,6 +9462,7 @@
     },
     {
       "player": "Cormac Ryan",
+      "yahooId": "10412",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
       "status": null,
@@ -9187,6 +9493,7 @@
     },
     {
       "player": "Tyler Kolek",
+      "yahooId": "10314",
       "nbaTeam": "NYK",
       "positions": "PG,SG",
       "status": null,
@@ -9217,6 +9524,7 @@
     },
     {
       "player": "Max Christie",
+      "yahooId": "6725",
       "nbaTeam": "DAL",
       "positions": "SG,SF",
       "status": null,
@@ -9247,6 +9555,7 @@
     },
     {
       "player": "Royce O'Neale",
+      "yahooId": "5905",
       "nbaTeam": "CHA",
       "positions": "SF,PF",
       "status": null,
@@ -9277,6 +9586,7 @@
     },
     {
       "player": "Collin Sexton",
+      "yahooId": "6019",
       "nbaTeam": "LAL",
       "positions": "PG,SG",
       "status": null,
@@ -9307,6 +9617,7 @@
     },
     {
       "player": "Marcus Smart",
+      "yahooId": "5317",
       "nbaTeam": "HOU",
       "positions": "PG,SG",
       "status": null,
@@ -9337,6 +9648,7 @@
     },
     {
       "player": "Baba Miller",
+      "yahooId": "10623",
       "nbaTeam": "LAC",
       "positions": "PF",
       "status": null,
@@ -9367,6 +9679,7 @@
     },
     {
       "player": "Nikola Vučević",
+      "yahooId": "4897",
       "nbaTeam": "ORL",
       "positions": "C",
       "status": null,
@@ -9397,6 +9710,7 @@
     },
     {
       "player": "Luka Garza",
+      "yahooId": "6594",
       "nbaTeam": "BOS",
       "positions": "C",
       "status": null,
@@ -9427,6 +9741,7 @@
     },
     {
       "player": "AJ Green",
+      "yahooId": "6755",
       "nbaTeam": "MIL",
       "positions": "PG,SG,SF",
       "status": null,
@@ -9457,6 +9772,7 @@
     },
     {
       "player": "Jordan McLaughlin",
+      "yahooId": "6133",
       "nbaTeam": "SAS",
       "positions": "PG,SG",
       "status": null,
@@ -9487,6 +9803,7 @@
     },
     {
       "player": "Malik Monk",
+      "yahooId": "5824",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
       "status": null,
@@ -9517,6 +9834,7 @@
     },
     {
       "player": "Braden Smith",
+      "yahooId": "10624",
       "nbaTeam": "IND",
       "positions": "PG",
       "status": "O",
@@ -9547,6 +9865,7 @@
     },
     {
       "player": "Jonathan Mogbo",
+      "yahooId": "10330",
       "nbaTeam": "SAC",
       "positions": "PF,C",
       "status": null,
@@ -9577,6 +9896,7 @@
     },
     {
       "player": "Jabari Walker",
+      "yahooId": "6747",
       "nbaTeam": "PHI",
       "positions": "PF",
       "status": null,
@@ -9607,6 +9927,7 @@
     },
     {
       "player": "Jase Richardson",
+      "yahooId": "10453",
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
@@ -9637,6 +9958,7 @@
     },
     {
       "player": "Jaylen Clark",
+      "yahooId": "10086",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
       "status": null,
@@ -9667,6 +9989,7 @@
     },
     {
       "player": "Zyon Pullin",
+      "yahooId": "10344",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
       "status": null,
@@ -9697,6 +10020,7 @@
     },
     {
       "player": "Dennis Schröder",
+      "yahooId": "5187",
       "nbaTeam": "CHA",
       "positions": "PG,SG",
       "status": null,
@@ -9727,6 +10051,7 @@
     },
     {
       "player": "Steven Adams",
+      "yahooId": "5163",
       "nbaTeam": "HOU",
       "positions": "C",
       "status": "Q",
@@ -9757,6 +10082,7 @@
     },
     {
       "player": "Ja'Kobi Gillespie",
+      "yahooId": "10603",
       "nbaTeam": "SAS",
       "positions": "PG",
       "status": null,
@@ -9787,6 +10113,7 @@
     },
     {
       "player": "Tre Johnson",
+      "yahooId": "10448",
       "nbaTeam": "WAS",
       "positions": "PG,SG,SF",
       "status": "Q",
@@ -9817,6 +10144,7 @@
     },
     {
       "player": "Bub Carrington",
+      "yahooId": "10273",
       "nbaTeam": "WAS",
       "positions": "PG,SG",
       "status": null,
@@ -9847,6 +10175,7 @@
     },
     {
       "player": "Jaylon Tyson",
+      "yahooId": "10279",
       "nbaTeam": "CLE",
       "positions": "SG,SF,PF",
       "status": null,
@@ -9877,6 +10206,7 @@
     },
     {
       "player": "Nate Ament",
+      "yahooId": "10581",
       "nbaTeam": "MIL",
       "positions": "SF",
       "status": null,
@@ -9907,6 +10237,7 @@
     },
     {
       "player": "Carter Bryant",
+      "yahooId": "10466",
       "nbaTeam": "SAS",
       "positions": "SF,PF",
       "status": null,
@@ -9937,6 +10268,7 @@
     },
     {
       "player": "Josh Green",
+      "yahooId": "6410",
       "nbaTeam": "UTA",
       "positions": "SG,SF",
       "status": "O",
@@ -9967,6 +10299,7 @@
     },
     {
       "player": "Jarred Vanderbilt",
+      "yahooId": "6052",
       "nbaTeam": "LAL",
       "positions": "PF,C",
       "status": null,
@@ -9997,6 +10330,7 @@
     },
     {
       "player": "GG Jackson",
+      "yahooId": "10070",
       "nbaTeam": "MEM",
       "positions": "SF,PF,C",
       "status": "O",
@@ -10027,6 +10361,7 @@
     },
     {
       "player": "Spencer Jones",
+      "yahooId": "10393",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
       "status": null,
@@ -10057,6 +10392,7 @@
     },
     {
       "player": "LJ Cryer",
+      "yahooId": "10544",
       "nbaTeam": "GSW",
       "positions": "PG",
       "status": null,
@@ -10087,6 +10423,7 @@
     },
     {
       "player": "Bogdan Bogdanović",
+      "yahooId": "5338",
       "nbaTeam": "HOU",
       "positions": "PG,SG,SF",
       "status": null,
@@ -10117,6 +10454,7 @@
     },
     {
       "player": "Adou Thiero",
+      "yahooId": "10488",
       "nbaTeam": "LAL",
       "positions": "SF,PF",
       "status": "O",
@@ -10147,6 +10485,7 @@
     },
     {
       "player": "Noa Essengue",
+      "yahooId": "10442",
       "nbaTeam": "CHI",
       "positions": "PF",
       "status": null,
@@ -10177,6 +10516,7 @@
     },
     {
       "player": "Graham Ike",
+      "yahooId": "10659",
       "nbaTeam": "GSW",
       "positions": "PF",
       "status": null,
@@ -10207,6 +10547,7 @@
     },
     {
       "player": "Alijah Martin",
+      "yahooId": "10490",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
       "status": null,
@@ -10237,6 +10578,7 @@
     },
     {
       "player": "Deandre Ayton",
+      "yahooId": "5958",
       "nbaTeam": "WAS",
       "positions": "C",
       "status": null,
@@ -10267,6 +10609,7 @@
     },
     {
       "player": "Tobe Awaka",
+      "yahooId": "10635",
       "nbaTeam": "CHI",
       "positions": "PF",
       "status": null,
@@ -10297,6 +10640,7 @@
     },
     {
       "player": "Josh Okogie",
+      "yahooId": "6031",
       "nbaTeam": "UTA",
       "positions": "SG,SF",
       "status": null,
@@ -10327,6 +10671,7 @@
     },
     {
       "player": "Malachi Smith",
+      "yahooId": "10252",
       "nbaTeam": "TOR",
       "positions": "SG",
       "status": null,
@@ -10357,6 +10702,7 @@
     },
     {
       "player": "Scotty Pippen Jr.",
+      "yahooId": "6757",
       "nbaTeam": "MEM",
       "positions": "PG",
       "status": null,
@@ -10387,6 +10733,7 @@
     },
     {
       "player": "Hugo González",
+      "yahooId": "10459",
       "nbaTeam": "BOS",
       "positions": "SG,SF",
       "status": null,
@@ -10417,6 +10764,7 @@
     },
     {
       "player": "James Wiseman",
+      "yahooId": "6356",
       "nbaTeam": "NYK",
       "positions": "C",
       "status": null,
@@ -10447,6 +10795,7 @@
     },
     {
       "player": "Dylan Cardwell",
+      "yahooId": "10510",
       "nbaTeam": "SAC",
       "positions": "PF,C",
       "status": null,
@@ -10477,6 +10826,7 @@
     },
     {
       "player": "Jamaree Bouyea",
+      "yahooId": "6800",
       "nbaTeam": "PHX",
       "positions": "PG",
       "status": null,
@@ -10507,6 +10857,7 @@
     },
     {
       "player": "Jose Alvarado",
+      "yahooId": "6613",
       "nbaTeam": "NYK",
       "positions": "PG",
       "status": null,
@@ -10537,6 +10888,7 @@
     },
     {
       "player": "Micah Peavy",
+      "yahooId": "10497",
       "nbaTeam": "OKC",
       "positions": "SF,PF",
       "status": null,
@@ -10567,6 +10919,7 @@
     },
     {
       "player": "Jordan Clarkson",
+      "yahooId": "5357",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
       "status": "O",
@@ -10597,6 +10950,7 @@
     },
     {
       "player": "Jayson Kent",
+      "yahooId": "10563",
       "nbaTeam": "POR",
       "positions": "SF",
       "status": null,
@@ -10627,6 +10981,7 @@
     },
     {
       "player": "Hannes Steinbach",
+      "yahooId": "10577",
       "nbaTeam": "CHA",
       "positions": "PF",
       "status": null,
@@ -10657,6 +11012,7 @@
     },
     {
       "player": "Jarace Walker",
+      "yahooId": "10103",
       "nbaTeam": "IND",
       "positions": "SF,PF",
       "status": null,
@@ -10687,6 +11043,7 @@
     },
     {
       "player": "Zack Austin",
+      "yahooId": "10538",
       "nbaTeam": "CLE",
       "positions": "SG",
       "status": null,
@@ -10717,6 +11074,7 @@
     },
     {
       "player": "Oscar Tshiebwe",
+      "yahooId": "10127",
       "nbaTeam": "HOU",
       "positions": "PF,C",
       "status": null,
@@ -10747,6 +11105,7 @@
     },
     {
       "player": "Zach Collins",
+      "yahooId": "5823",
       "nbaTeam": "CHI",
       "positions": "C",
       "status": null,
@@ -10777,6 +11136,7 @@
     },
     {
       "player": "Georges Niang",
+      "yahooId": "5681",
       "nbaTeam": "GSW",
       "positions": "PF",
       "status": null,
@@ -10807,6 +11167,7 @@
     },
     {
       "player": "RayJ Dennis",
+      "yahooId": "10416",
       "nbaTeam": "ATL",
       "positions": "PG",
       "status": null,
@@ -10837,6 +11198,7 @@
     },
     {
       "player": "Jahmai Mashack",
+      "yahooId": "10491",
       "nbaTeam": "MEM",
       "positions": "PG,SG,SF",
       "status": null,
@@ -10867,6 +11229,7 @@
     },
     {
       "player": "Sion James",
+      "yahooId": "10498",
       "nbaTeam": "CHA",
       "positions": "SG,SF",
       "status": null,
@@ -10897,6 +11260,7 @@
     },
     {
       "player": "Dru Smith",
+      "yahooId": "6652",
       "nbaTeam": "MIA",
       "positions": "PG,SG",
       "status": null,
@@ -10927,6 +11291,7 @@
     },
     {
       "player": "Elijah Harkless",
+      "yahooId": "10423",
       "nbaTeam": "DET",
       "positions": "PG,SG",
       "status": null,
@@ -10957,6 +11322,7 @@
     },
     {
       "player": "Myron Gardner",
+      "yahooId": "10517",
       "nbaTeam": "MIA",
       "positions": "SG,SF",
       "status": null,
@@ -10987,6 +11353,7 @@
     },
     {
       "player": "Simone Fontecchio",
+      "yahooId": "6766",
       "nbaTeam": "MIA",
       "positions": "SF,PF",
       "status": null,
@@ -11017,6 +11384,7 @@
     },
     {
       "player": "Chaney Johnson",
+      "yahooId": "10527",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": null,
@@ -11047,6 +11415,7 @@
     },
     {
       "player": "Chaz Lanier",
+      "yahooId": "10486",
       "nbaTeam": "DET",
       "positions": "SG",
       "status": null,
@@ -11077,6 +11446,7 @@
     },
     {
       "player": "Ben Saraf",
+      "yahooId": "10458",
       "nbaTeam": "BKN",
       "positions": "SG",
       "status": null,
@@ -11107,6 +11477,7 @@
     },
     {
       "player": "Olivier-Maxence Prosper",
+      "yahooId": "10116",
       "nbaTeam": "MEM",
       "positions": "SF,PF,C",
       "status": null,
@@ -11137,6 +11508,7 @@
     },
     {
       "player": "Micah Potter",
+      "yahooId": "6655",
       "nbaTeam": "POR",
       "positions": "PF,C",
       "status": null,
@@ -11167,6 +11539,7 @@
     },
     {
       "player": "Caris LeVert",
+      "yahooId": "5651",
       "nbaTeam": "MIL",
       "positions": "SG,SF",
       "status": "O",
@@ -11197,6 +11570,7 @@
     },
     {
       "player": "Josh Minott",
+      "yahooId": "6735",
       "nbaTeam": "BKN",
       "positions": "SF,PF",
       "status": null,
@@ -11227,6 +11601,7 @@
     },
     {
       "player": "Nique Clifford",
+      "yahooId": "10469",
       "nbaTeam": "OKC",
       "positions": "SG,SF",
       "status": null,
@@ -11257,6 +11632,7 @@
     },
     {
       "player": "Mohamed Diawara",
+      "yahooId": "10471",
       "nbaTeam": "NYK",
       "positions": "PF",
       "status": "O",
@@ -11287,6 +11663,7 @@
     },
     {
       "player": "Jaylin Williams",
+      "yahooId": "6724",
       "nbaTeam": "OKC",
       "positions": "PF,C",
       "status": "Q",
@@ -11317,6 +11694,7 @@
     },
     {
       "player": "Sergio De Larrea",
+      "yahooId": "10586",
       "nbaTeam": "DAL",
       "positions": "PG",
       "status": "O",
@@ -11347,6 +11725,7 @@
     },
     {
       "player": "Ryan Nembhard",
+      "yahooId": "10511",
       "nbaTeam": "DEN",
       "positions": "PG",
       "status": null,
@@ -11377,6 +11756,7 @@
     },
     {
       "player": "Bennedict Mathurin",
+      "yahooId": "6696",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
       "status": "O",
@@ -11407,6 +11787,7 @@
     },
     {
       "player": "Will Riley",
+      "yahooId": "10449",
       "nbaTeam": "WAS",
       "positions": "SF,PF",
       "status": "Q",
@@ -11437,6 +11818,7 @@
     },
     {
       "player": "Y. Konan Niederhäuser",
+      "yahooId": "10441",
       "nbaTeam": "LAC",
       "positions": "C",
       "status": null,
@@ -11467,6 +11849,7 @@
     },
     {
       "player": "Dailyn Swain",
+      "yahooId": "10580",
       "nbaTeam": "CHI",
       "positions": "SF",
       "status": null,
@@ -11497,6 +11880,7 @@
     },
     {
       "player": "Quinten Post",
+      "yahooId": "10308",
       "nbaTeam": "MEM",
       "positions": "C",
       "status": "O",
@@ -11527,6 +11911,7 @@
     },
     {
       "player": "Nate Bittle",
+      "yahooId": "10677",
       "nbaTeam": "TOR",
       "positions": "C",
       "status": null,
@@ -11557,6 +11942,7 @@
     },
     {
       "player": "Isaiah Collier",
+      "yahooId": "10282",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
       "status": null,
@@ -11587,6 +11973,7 @@
     },
     {
       "player": "Cam Whitmore",
+      "yahooId": "10118",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
       "status": null,
@@ -11617,6 +12004,7 @@
     },
     {
       "player": "Khris Middleton",
+      "yahooId": "5073",
       "nbaTeam": "WAS",
       "positions": "SF,PF",
       "status": null,
@@ -11647,6 +12035,7 @@
     },
     {
       "player": "Jalen Pickett",
+      "yahooId": "10074",
       "nbaTeam": "LAC",
       "positions": "PG,SG",
       "status": null,
@@ -11677,6 +12066,7 @@
     },
     {
       "player": "Blake Wesley",
+      "yahooId": "6715",
       "nbaTeam": "IND",
       "positions": "PG,SG",
       "status": null,
@@ -11707,6 +12097,7 @@
     },
     {
       "player": "Pacôme Dadiet",
+      "yahooId": "10297",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
       "status": null,
@@ -11737,6 +12128,7 @@
     },
     {
       "player": "Tarris Reed Jr.",
+      "yahooId": "10593",
       "nbaTeam": "SAS",
       "positions": "C",
       "status": null,
@@ -11767,6 +12159,7 @@
     },
     {
       "player": "Ron Harper Jr.",
+      "yahooId": "6761",
       "nbaTeam": "BOS",
       "positions": "SF",
       "status": null,
@@ -11797,6 +12190,7 @@
     },
     {
       "player": "Tyus Jones",
+      "yahooId": "5484",
       "nbaTeam": "DEN",
       "positions": "PG",
       "status": null,
@@ -11827,6 +12221,7 @@
     },
     {
       "player": "Tacko Fall",
+      "yahooId": "6268",
       "nbaTeam": "PHI",
       "positions": "C",
       "status": null,
@@ -11857,6 +12252,7 @@
     },
     {
       "player": "Malevy Leons",
+      "yahooId": "10411",
       "nbaTeam": "GSW",
       "positions": "PF",
       "status": null,
@@ -11887,6 +12283,7 @@
     },
     {
       "player": "Tolu Smith",
+      "yahooId": "10418",
       "nbaTeam": "DET",
       "positions": "C",
       "status": null,
@@ -11917,6 +12314,7 @@
     },
     {
       "player": "Ebuka Okorie",
+      "yahooId": "10578",
       "nbaTeam": "DET",
       "positions": "PG",
       "status": null,
@@ -11947,6 +12345,7 @@
     },
     {
       "player": "Jaron Pierre Jr.",
+      "yahooId": "10613",
       "nbaTeam": "NOP",
       "positions": "SG",
       "status": null,
@@ -11977,6 +12376,7 @@
     },
     {
       "player": "Josh Dix",
+      "yahooId": "10616",
       "nbaTeam": "OKC",
       "positions": "SG",
       "status": null,
@@ -12007,6 +12407,7 @@
     },
     {
       "player": "Kobe Brown",
+      "yahooId": "10117",
       "nbaTeam": "IND",
       "positions": "SF,PF",
       "status": null,
@@ -12037,6 +12438,7 @@
     },
     {
       "player": "Harrison Barnes",
+      "yahooId": "5013",
       "nbaTeam": "SAS",
       "positions": "PF",
       "status": null,
@@ -12067,6 +12469,7 @@
     },
     {
       "player": "Kevon Looney",
+      "yahooId": "5490",
       "nbaTeam": "LAL",
       "positions": "PF,C",
       "status": null,
@@ -12097,6 +12500,7 @@
     },
     {
       "player": "Rayan Rupert",
+      "yahooId": "10064",
       "nbaTeam": "PHI",
       "positions": "SG,SF",
       "status": "O",
@@ -12127,6 +12531,7 @@
     },
     {
       "player": "Mason Plumlee",
+      "yahooId": "5192",
       "nbaTeam": "SAC",
       "positions": "C",
       "status": "NA",
@@ -12157,6 +12562,7 @@
     },
     {
       "player": "Asa Newell",
+      "yahooId": "10451",
       "nbaTeam": "ATL",
       "positions": "PF,C",
       "status": "O",
@@ -12187,6 +12593,7 @@
     },
     {
       "player": "Yang Hansen",
+      "yahooId": "10464",
       "nbaTeam": "POR",
       "positions": "C",
       "status": null,
@@ -12217,6 +12624,7 @@
     },
     {
       "player": "Terance Mann",
+      "yahooId": "6236",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
       "status": null,
@@ -12247,6 +12655,7 @@
     },
     {
       "player": "Dalton Knecht",
+      "yahooId": "10291",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
       "status": null,
@@ -12277,6 +12686,7 @@
     },
     {
       "player": "Bryce Hopkins",
+      "yahooId": "10618",
       "nbaTeam": "DEN",
       "positions": "SF",
       "status": null,
@@ -12307,6 +12717,7 @@
     },
     {
       "player": "Vít Krejčí",
+      "yahooId": "6429",
       "nbaTeam": "POR",
       "positions": "SG,SF",
       "status": "O",
@@ -12337,6 +12748,7 @@
     },
     {
       "player": "Julian Reese",
+      "yahooId": "10559",
       "nbaTeam": "NOP",
       "positions": "C",
       "status": null,
@@ -12367,6 +12779,7 @@
     },
     {
       "player": "Tim Hardaway Jr.",
+      "yahooId": "5194",
       "nbaTeam": "MIA",
       "positions": "SG,SF",
       "status": null,
@@ -12397,6 +12810,7 @@
     },
     {
       "player": "Taurean Prince",
+      "yahooId": "5643",
       "nbaTeam": "DET",
       "positions": "SF,PF",
       "status": "O",
@@ -12427,6 +12841,7 @@
     },
     {
       "player": "Nick Martinelli",
+      "yahooId": "10604",
       "nbaTeam": "LAC",
       "positions": "SF",
       "status": null,
@@ -12457,6 +12872,7 @@
     },
     {
       "player": "Gabe Vincent",
+      "yahooId": "6353",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
       "status": null,
@@ -12487,6 +12903,7 @@
     },
     {
       "player": "Isaiah Crawford",
+      "yahooId": "10320",
       "nbaTeam": "HOU",
       "positions": "SF,PF",
       "status": null,
@@ -12517,6 +12934,7 @@
     },
     {
       "player": "Chris Youngblood",
+      "yahooId": "10536",
       "nbaTeam": "POR",
       "positions": "SG",
       "status": null,
@@ -12547,6 +12965,7 @@
     },
     {
       "player": "Jamal Cain",
+      "yahooId": "6801",
       "nbaTeam": "ORL",
       "positions": "SG,SF",
       "status": null,
@@ -12577,6 +12996,7 @@
     },
     {
       "player": "Ernest Udeh Jr.",
+      "yahooId": "10639",
       "nbaTeam": "CLE",
       "positions": "C",
       "status": null,
@@ -12607,6 +13027,7 @@
     },
     {
       "player": "Pat Spencer",
+      "yahooId": "6772",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
       "status": null,
@@ -12637,6 +13058,7 @@
     },
     {
       "player": "Justin Edwards",
+      "yahooId": "10310",
       "nbaTeam": "PHI",
       "positions": "SF,PF",
       "status": null,
@@ -12667,6 +13089,7 @@
     },
     {
       "player": "Dorian Finney-Smith",
+      "yahooId": "5693",
       "nbaTeam": "ATL",
       "positions": "SF,PF",
       "status": null,
@@ -12697,6 +13120,7 @@
     },
     {
       "player": "Marcus Sasser",
+      "yahooId": "10114",
       "nbaTeam": "DAL",
       "positions": "PG",
       "status": null,
@@ -12727,6 +13151,7 @@
     },
     {
       "player": "Labaron Philon Jr.",
+      "yahooId": "10598",
       "nbaTeam": "PHI",
       "positions": "PG",
       "status": null,
@@ -12757,6 +13182,7 @@
     },
     {
       "player": "Karim Lopez",
+      "yahooId": "10591",
       "nbaTeam": "MEM",
       "positions": "SF",
       "status": "O",
@@ -12787,6 +13213,7 @@
     },
     {
       "player": "Ben Sheppard",
+      "yahooId": "10113",
       "nbaTeam": "IND",
       "positions": "SG,SF",
       "status": "O",
@@ -12817,6 +13244,7 @@
     },
     {
       "player": "Kyle Filipowski",
+      "yahooId": "10315",
       "nbaTeam": "UTA",
       "positions": "PF,C",
       "status": null,
@@ -12847,6 +13275,7 @@
     },
     {
       "player": "Duop Reath",
+      "yahooId": "10164",
       "nbaTeam": "PHX",
       "positions": "PF,C",
       "status": null,
@@ -12877,6 +13306,7 @@
     },
     {
       "player": "Dalen Terry",
+      "yahooId": "6708",
       "nbaTeam": "OKC",
       "positions": "SG,SF",
       "status": "NA",
@@ -12907,6 +13337,7 @@
     },
     {
       "player": "Daeqwon Plowden",
+      "yahooId": "6786",
       "nbaTeam": "SAC",
       "positions": "SG,SF",
       "status": null,
@@ -12937,6 +13368,7 @@
     },
     {
       "player": "Brooks Barnhizer",
+      "yahooId": "10478",
       "nbaTeam": "OKC",
       "positions": "SF,PF",
       "status": null,
@@ -12967,6 +13399,7 @@
     },
     {
       "player": "Drew Peterson",
+      "yahooId": "10206",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
       "status": null,
@@ -12997,6 +13430,7 @@
     },
     {
       "player": "Tre Mann",
+      "yahooId": "6560",
       "nbaTeam": "WAS",
       "positions": "PG,SG",
       "status": null,
@@ -13027,6 +13461,7 @@
     },
     {
       "player": "Tristan Enaruna",
+      "yahooId": "10392",
       "nbaTeam": "CLE",
       "positions": "SF",
       "status": "NA",
@@ -13057,6 +13492,7 @@
     },
     {
       "player": "Koa Peat",
+      "yahooId": "10584",
       "nbaTeam": "PHX",
       "positions": "PF",
       "status": "O",
@@ -13087,6 +13523,7 @@
     },
     {
       "player": "John Tonje",
+      "yahooId": "10493",
       "nbaTeam": "POR",
       "positions": "SG",
       "status": null,
@@ -13117,6 +13554,7 @@
     },
     {
       "player": "Branden Carlson",
+      "yahooId": "10342",
       "nbaTeam": "POR",
       "positions": "C",
       "status": null,
@@ -13147,6 +13585,7 @@
     },
     {
       "player": "Malik Dia",
+      "yahooId": "10648",
       "nbaTeam": "NOP",
       "positions": "PF",
       "status": null,
@@ -13177,6 +13616,7 @@
     },
     {
       "player": "Chris Cenac Jr.",
+      "yahooId": "10589",
       "nbaTeam": "BOS",
       "positions": "PF",
       "status": null,
@@ -13207,6 +13647,7 @@
     },
     {
       "player": "PJ Hall",
+      "yahooId": "10329",
       "nbaTeam": "CHA",
       "positions": "C",
       "status": null,
@@ -13237,6 +13678,7 @@
     },
     {
       "player": "Carson Cooper",
+      "yahooId": "10638",
       "nbaTeam": "LAL",
       "positions": "C",
       "status": null,
@@ -13267,6 +13709,7 @@
     },
     {
       "player": "Nick Richards",
+      "yahooId": "6434",
       "nbaTeam": "MIA",
       "positions": "C",
       "status": null,
@@ -13297,6 +13740,7 @@
     },
     {
       "player": "Alex Morales",
+      "yahooId": "10169",
       "nbaTeam": "ORL",
       "positions": "SG",
       "status": null,
@@ -13327,6 +13771,7 @@
     },
     {
       "player": "Moussa Cisse",
+      "yahooId": "10524",
       "nbaTeam": "DAL",
       "positions": "C",
       "status": null,
@@ -13357,6 +13802,7 @@
     },
     {
       "player": "Kyle Anderson",
+      "yahooId": "5341",
       "nbaTeam": "TOR",
       "positions": "SF,PF",
       "status": null,
@@ -13387,6 +13833,7 @@
     },
     {
       "player": "Tobi Lawal",
+      "yahooId": "10601",
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": null,
@@ -13417,6 +13864,7 @@
     },
     {
       "player": "Bruce Thornton",
+      "yahooId": "10602",
       "nbaTeam": "HOU",
       "positions": "PG",
       "status": null,
@@ -13447,6 +13895,7 @@
     },
     {
       "player": "Isaac Jones",
+      "yahooId": "10341",
       "nbaTeam": "DET",
       "positions": "PF,C",
       "status": null,
@@ -13477,6 +13926,7 @@
     },
     {
       "player": "Colin Castleton",
+      "yahooId": "10147",
       "nbaTeam": "ORL",
       "positions": "PF,C",
       "status": null,
@@ -13507,6 +13957,7 @@
     },
     {
       "player": "Jericho Sims",
+      "yahooId": "6600",
       "nbaTeam": "MIL",
       "positions": "PF,C",
       "status": null,
@@ -13537,6 +13988,7 @@
     },
     {
       "player": "Bogoljub Marković",
+      "yahooId": "10477",
       "nbaTeam": "MIL",
       "positions": "PF",
       "status": null,
@@ -13567,6 +14019,7 @@
     },
     {
       "player": "Jaden Bradley",
+      "yahooId": "10621",
       "nbaTeam": "TOR",
       "positions": "PG",
       "status": null,
@@ -13597,6 +14050,7 @@
     },
     {
       "player": "Tony Bradley",
+      "yahooId": "5841",
       "nbaTeam": "UTA",
       "positions": "C",
       "status": "NA",
@@ -13627,6 +14081,7 @@
     },
     {
       "player": "Dillon Mitchell",
+      "yahooId": "10615",
       "nbaTeam": "BOS",
       "positions": "SF",
       "status": null,
@@ -13657,6 +14112,7 @@
     },
     {
       "player": "Cameron Carr",
+      "yahooId": "10597",
       "nbaTeam": "LAL",
       "positions": "SG",
       "status": null,
@@ -13687,6 +14143,7 @@
     },
     {
       "player": "Riley Minix",
+      "yahooId": "10367",
       "nbaTeam": "CLE",
       "positions": "SF",
       "status": "NA",
@@ -13717,6 +14174,7 @@
     },
     {
       "player": "Jaden Hardy",
+      "yahooId": "6727",
       "nbaTeam": "LAL",
       "positions": "PG,SG,SF",
       "status": null,
@@ -13747,6 +14205,7 @@
     },
     {
       "player": "Johni Broome",
+      "yahooId": "10474",
       "nbaTeam": "MIN",
       "positions": "C",
       "status": null,
@@ -13777,6 +14236,7 @@
     },
     {
       "player": "Rasheer Fleming",
+      "yahooId": "10495",
       "nbaTeam": "PHX",
       "positions": "PF,C",
       "status": null,
@@ -13807,6 +14267,7 @@
     },
     {
       "player": "DaRon Holmes II",
+      "yahooId": "10286",
       "nbaTeam": "DEN",
       "positions": "PF,C",
       "status": null,
@@ -13837,6 +14298,7 @@
     },
     {
       "player": "Nikola Topić",
+      "yahooId": "10301",
       "nbaTeam": "OKC",
       "positions": "PG",
       "status": null,
@@ -13867,6 +14329,7 @@
     },
     {
       "player": "Felix Okpara",
+      "yahooId": "10608",
       "nbaTeam": "WAS",
       "positions": "C",
       "status": null,
@@ -13897,6 +14360,7 @@
     },
     {
       "player": "Jalen Wilson",
+      "yahooId": "10077",
       "nbaTeam": "ATL",
       "positions": "SF,PF",
       "status": null,
@@ -13927,6 +14391,7 @@
     },
     {
       "player": "Cam Christie",
+      "yahooId": "10337",
       "nbaTeam": "LAC",
       "positions": "SG,SF",
       "status": null,
@@ -13957,6 +14422,7 @@
     },
     {
       "player": "Zeke Nnaji",
+      "yahooId": "6414",
       "nbaTeam": "LAC",
       "positions": "PF,C",
       "status": null,
@@ -13987,6 +14453,7 @@
     },
     {
       "player": "Jett Howard",
+      "yahooId": "10106",
       "nbaTeam": "DAL",
       "positions": "SG,SF",
       "status": "O",
@@ -14017,6 +14484,7 @@
     },
     {
       "player": "Johnny Furphy",
+      "yahooId": "10305",
       "nbaTeam": "IND",
       "positions": "SG,SF",
       "status": null,
@@ -14047,6 +14515,7 @@
     },
     {
       "player": "Liam McNeeley",
+      "yahooId": "10446",
       "nbaTeam": "CHA",
       "positions": "SF",
       "status": null,
@@ -14077,6 +14546,7 @@
     },
     {
       "player": "Alpha Diallo",
+      "yahooId": "10644",
       "nbaTeam": "DEN",
       "positions": "SF",
       "status": null,
@@ -14107,6 +14577,7 @@
     },
     {
       "player": "Jonas Aidoo",
+      "yahooId": "10672",
       "nbaTeam": "UTA",
       "positions": "C",
       "status": null,
@@ -14137,6 +14608,7 @@
     },
     {
       "player": "Lawson Lovering",
+      "yahooId": "10528",
       "nbaTeam": "MEM",
       "positions": "C",
       "status": "NA",
@@ -14167,6 +14639,7 @@
     },
     {
       "player": "Bronny James",
+      "yahooId": "10339",
       "nbaTeam": "LAL",
       "positions": "PG,SG",
       "status": null,
@@ -14197,6 +14670,7 @@
     },
     {
       "player": "John Ukomadu",
+      "yahooId": "10685",
       "nbaTeam": "WAS",
       "positions": "SF",
       "status": null,
@@ -14227,6 +14701,7 @@
     },
     {
       "player": "Maliq Brown",
+      "yahooId": "10612",
       "nbaTeam": "SAS",
       "positions": "PF",
       "status": null,
@@ -14257,6 +14732,7 @@
     },
     {
       "player": "Tyler Bilodeau",
+      "yahooId": "10605",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": null,
@@ -14287,6 +14763,7 @@
     },
     {
       "player": "Anthony Gill",
+      "yahooId": "6471",
       "nbaTeam": "WAS",
       "positions": "PF,C",
       "status": null,
@@ -14317,6 +14794,7 @@
     },
     {
       "player": "Chris Mañon",
+      "yahooId": "10516",
       "nbaTeam": "LAL",
       "positions": "SG,SF",
       "status": null,
@@ -14347,6 +14825,7 @@
     },
     {
       "player": "Alex Karaban",
+      "yahooId": "10583",
       "nbaTeam": "SAC",
       "positions": "SF",
       "status": null,
@@ -14377,6 +14856,7 @@
     },
     {
       "player": "David Jones Garcia",
+      "yahooId": "10372",
       "nbaTeam": "SAS",
       "positions": "SG",
       "status": null,
@@ -14407,6 +14887,7 @@
     },
     {
       "player": "Reece Beekman",
+      "yahooId": "10332",
       "nbaTeam": "WAS",
       "positions": "PG",
       "status": "NA",
@@ -14437,6 +14918,7 @@
     },
     {
       "player": "Harrison Ingram",
+      "yahooId": "10336",
       "nbaTeam": "UTA",
       "positions": "SF",
       "status": null,
@@ -14467,6 +14949,7 @@
     },
     {
       "player": "Jaden Akins",
+      "yahooId": "10676",
       "nbaTeam": "NYK",
       "positions": "SG",
       "status": null,
@@ -14497,6 +14980,7 @@
     },
     {
       "player": "Kobe Bufkin",
+      "yahooId": "10105",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
       "status": null,
@@ -14527,6 +15011,7 @@
     },
     {
       "player": "Drew Timme",
+      "yahooId": "10141",
       "nbaTeam": "PHX",
       "positions": "PF,C",
       "status": null,
@@ -14557,6 +15042,7 @@
     },
     {
       "player": "Caleb Love",
+      "yahooId": "10508",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
       "status": null,
@@ -14587,6 +15073,7 @@
     },
     {
       "player": "Tyler Nickel",
+      "yahooId": "10625",
       "nbaTeam": "NYK",
       "positions": "SF",
       "status": null,
@@ -14617,6 +15104,7 @@
     },
     {
       "player": "Keshad Johnson",
+      "yahooId": "10311",
       "nbaTeam": "MIA",
       "positions": "SF,PF",
       "status": null,
@@ -14647,6 +15135,7 @@
     },
     {
       "player": "Devin Carter",
+      "yahooId": "10293",
       "nbaTeam": "BOS",
       "positions": "PG,SG",
       "status": null,
@@ -14677,6 +15166,7 @@
     },
     {
       "player": "Cody Williams",
+      "yahooId": "10283",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
       "status": null,
@@ -14707,6 +15197,7 @@
     },
     {
       "player": "AJ Johnson",
+      "yahooId": "10300",
       "nbaTeam": "NOP",
       "positions": "PG,SG",
       "status": null,
@@ -14737,6 +15228,7 @@
     },
     {
       "player": "Drake Powell",
+      "yahooId": "10457",
       "nbaTeam": "BKN",
       "positions": "PG,SG",
       "status": null,
@@ -14767,6 +15259,7 @@
     },
     {
       "player": "Jae'Sean Tate",
+      "yahooId": "6463",
       "nbaTeam": "HOU",
       "positions": "SG,SF,PF",
       "status": null,
@@ -14797,6 +15290,7 @@
     },
     {
       "player": "Isaiah Evans",
+      "yahooId": "10631",
       "nbaTeam": "MIN",
       "positions": "SG",
       "status": null,
@@ -14827,6 +15321,7 @@
     },
     {
       "player": "Rocco Zikarsky",
+      "yahooId": "10480",
       "nbaTeam": "MIN",
       "positions": "C",
       "status": null,
@@ -14857,6 +15352,7 @@
     },
     {
       "player": "Kon Knueppel",
+      "yahooId": "10450",
       "nbaTeam": "CHA",
       "positions": "SG,SF",
       "status": "O",
@@ -14887,6 +15383,7 @@
     },
     {
       "player": "Tre Donaldson",
+      "yahooId": "10600",
       "nbaTeam": "MIA",
       "positions": "PG",
       "status": null,
@@ -14917,6 +15414,7 @@
     },
     {
       "player": "Amari Williams",
+      "yahooId": "10473",
       "nbaTeam": "BOS",
       "positions": "C",
       "status": null,
@@ -14947,6 +15445,7 @@
     },
     {
       "player": "Khalifa Diop",
+      "yahooId": "6729",
       "nbaTeam": "CLE",
       "positions": "C",
       "status": null,
@@ -14977,6 +15476,7 @@
     },
     {
       "player": "Joshua Jefferson",
+      "yahooId": "10587",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": null,
@@ -15007,6 +15507,7 @@
     },
     {
       "player": "Adam Flagler",
+      "yahooId": "10244",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
       "status": "NA",
@@ -15037,6 +15538,7 @@
     },
     {
       "player": "Dane Goodwin",
+      "yahooId": "10250",
       "nbaTeam": "DEN",
       "positions": "SG",
       "status": "NA",
@@ -15067,6 +15569,7 @@
     },
     {
       "player": "Jake Stephens",
+      "yahooId": "10251",
       "nbaTeam": "MIL",
       "positions": "C",
       "status": "NA",
@@ -15097,6 +15600,7 @@
     },
     {
       "player": "Haywood Highsmith",
+      "yahooId": "6155",
       "nbaTeam": "PHX",
       "positions": "SF,PF",
       "status": "NA",
@@ -15127,6 +15631,7 @@
     },
     {
       "player": "Tyler Smith",
+      "yahooId": "10262",
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": "NA",
@@ -15157,6 +15662,7 @@
     },
     {
       "player": "Malik Williams",
+      "yahooId": "10268",
       "nbaTeam": "SAS",
       "positions": "C",
       "status": "NA",
@@ -15187,6 +15693,7 @@
     },
     {
       "player": "Rob Dillingham",
+      "yahooId": "10281",
       "nbaTeam": "CHA",
       "positions": "PG,SG",
       "status": "NA",
@@ -15217,6 +15724,7 @@
     },
     {
       "player": "Kelly Olynyk",
+      "yahooId": "5164",
       "nbaTeam": "SAS",
       "positions": "PF,C",
       "status": "NA",
@@ -15247,6 +15755,7 @@
     },
     {
       "player": "Dillon Jones",
+      "yahooId": "10284",
       "nbaTeam": "PHI",
       "positions": "SF",
       "status": "NA",
@@ -15277,6 +15786,7 @@
     },
     {
       "player": "Kevin McCullar Jr.",
+      "yahooId": "10303",
       "nbaTeam": "TOR",
       "positions": "SF,PF",
       "status": "NA",
@@ -15307,6 +15817,7 @@
     },
     {
       "player": "Blake Hinson",
+      "yahooId": "10307",
       "nbaTeam": "UTA",
       "positions": "PF,C",
       "status": "NA",
@@ -15337,6 +15848,7 @@
     },
     {
       "player": "Jalen Bridges",
+      "yahooId": "10309",
       "nbaTeam": "CHI",
       "positions": "SF",
       "status": "NA",
@@ -15367,6 +15879,7 @@
     },
     {
       "player": "Ariel Hukporti",
+      "yahooId": "10317",
       "nbaTeam": "PHI",
       "positions": "C",
       "status": "OFS",
@@ -15397,6 +15910,7 @@
     },
     {
       "player": "Tristen Newton",
+      "yahooId": "10318",
       "nbaTeam": "SAC",
       "positions": "SG,SF",
       "status": "NA",
@@ -15427,6 +15941,7 @@
     },
     {
       "player": "Cody Martin",
+      "yahooId": "6224",
       "nbaTeam": "IND",
       "positions": "SG,SF",
       "status": "NA",
@@ -15457,6 +15972,7 @@
     },
     {
       "player": "KJ Simpson",
+      "yahooId": "10323",
       "nbaTeam": "DEN",
       "positions": "PG,SG",
       "status": "NA",
@@ -15487,6 +16003,7 @@
     },
     {
       "player": "Enrique Freeman",
+      "yahooId": "10324",
       "nbaTeam": "MIN",
       "positions": "PF",
       "status": "NA",
@@ -15517,6 +16034,7 @@
     },
     {
       "player": "N'Faly Dante",
+      "yahooId": "10328",
       "nbaTeam": "NYK",
       "positions": "C",
       "status": "NA",
@@ -15547,6 +16065,7 @@
     },
     {
       "player": "Bobi Klintman",
+      "yahooId": "10331",
       "nbaTeam": "DET",
       "positions": "PF",
       "status": "NA",
@@ -15577,6 +16096,7 @@
     },
     {
       "player": "Antonio Reeves",
+      "yahooId": "10338",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
       "status": "NA",
@@ -15607,6 +16127,7 @@
     },
     {
       "player": "John Konchar",
+      "yahooId": "6255",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
       "status": "NA",
@@ -15637,6 +16158,7 @@
     },
     {
       "player": "Garrison Mathews",
+      "yahooId": "6259",
       "nbaTeam": "IND",
       "positions": "SG,SF",
       "status": "NA",
@@ -15667,6 +16189,7 @@
     },
     {
       "player": "Seth Curry",
+      "yahooId": "5245",
       "nbaTeam": "GSW",
       "positions": "PG,SG",
       "status": "NA",
@@ -15697,6 +16220,7 @@
     },
     {
       "player": "DaQuan Jeffries",
+      "yahooId": "6276",
       "nbaTeam": "SAC",
       "positions": "SG,SF",
       "status": "NA",
@@ -15727,6 +16251,7 @@
     },
     {
       "player": "Isaiah Stevens",
+      "yahooId": "10383",
       "nbaTeam": "CHI",
       "positions": "PG",
       "status": "NA",
@@ -15757,6 +16282,7 @@
     },
     {
       "player": "Trey Alexander",
+      "yahooId": "10385",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
       "status": "NA",
@@ -15787,6 +16313,7 @@
     },
     {
       "player": "Jeff Green",
+      "yahooId": "4247",
       "nbaTeam": "HOU",
       "positions": "PF,C",
       "status": "NA",
@@ -15817,6 +16344,7 @@
     },
     {
       "player": "Jamarion Sharp",
+      "yahooId": "10394",
       "nbaTeam": "TOR",
       "positions": "C",
       "status": "NA",
@@ -15847,6 +16375,7 @@
     },
     {
       "player": "Trentyn Flowers",
+      "yahooId": "10395",
       "nbaTeam": "CHI",
       "positions": "SF",
       "status": "NA",
@@ -15877,6 +16406,7 @@
     },
     {
       "player": "Nae'Qwan Tomlin",
+      "yahooId": "10397",
       "nbaTeam": "CLE",
       "positions": "SF,PF",
       "status": "O",
@@ -15907,6 +16437,7 @@
     },
     {
       "player": "Gabe McGlothan",
+      "yahooId": "10400",
       "nbaTeam": "BOS",
       "positions": "PF",
       "status": "NA",
@@ -15937,6 +16468,7 @@
     },
     {
       "player": "Jahmir Young",
+      "yahooId": "10402",
       "nbaTeam": "MIA",
       "positions": "PG",
       "status": "NA",
@@ -15967,6 +16499,7 @@
     },
     {
       "player": "Kylor Kelley",
+      "yahooId": "10404",
       "nbaTeam": "MIA",
       "positions": "C",
       "status": "NA",
@@ -15997,6 +16530,7 @@
     },
     {
       "player": "Emanuel Miller",
+      "yahooId": "10410",
       "nbaTeam": "DEN",
       "positions": "SF",
       "status": "NA",
@@ -16027,6 +16561,7 @@
     },
     {
       "player": "Amir Coffey",
+      "yahooId": "6315",
       "nbaTeam": "PHX",
       "positions": "SG,SF",
       "status": "NA",
@@ -16057,6 +16592,7 @@
     },
     {
       "player": "Yuki Kawamura",
+      "yahooId": "10415",
       "nbaTeam": "LAC",
       "positions": "PG",
       "status": "NA",
@@ -16087,6 +16623,7 @@
     },
     {
       "player": "Josh Oduro",
+      "yahooId": "10425",
       "nbaTeam": "NOP",
       "positions": "PF",
       "status": "NA",
@@ -16117,6 +16654,7 @@
     },
     {
       "player": "Phillip Wheeler",
+      "yahooId": "10436",
       "nbaTeam": "PHX",
       "positions": "PF",
       "status": "NA",
@@ -16147,6 +16685,7 @@
     },
     {
       "player": "Elfrid Payton",
+      "yahooId": "5321",
       "nbaTeam": "SAC",
       "positions": "PG",
       "status": "NA",
@@ -16177,6 +16716,7 @@
     },
     {
       "player": "Doug McDermott",
+      "yahooId": "5322",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
       "status": "NA",
@@ -16207,6 +16747,7 @@
     },
     {
       "player": "Dario Šarić",
+      "yahooId": "5323",
       "nbaTeam": "DET",
       "positions": "PF,C",
       "status": "NA",
@@ -16237,6 +16778,7 @@
     },
     {
       "player": "Gary Harris",
+      "yahooId": "5330",
       "nbaTeam": "DET",
       "positions": "SG,SF",
       "status": "NA",
@@ -16267,6 +16809,7 @@
     },
     {
       "player": "Thomas Sorber",
+      "yahooId": "10463",
       "nbaTeam": "OKC",
       "positions": "C",
       "status": "O",
@@ -16297,6 +16840,7 @@
     },
     {
       "player": "Koby Brea",
+      "yahooId": "10475",
       "nbaTeam": "PHX",
       "positions": "SG",
       "status": "NA",
@@ -16327,6 +16871,7 @@
     },
     {
       "player": "Dwight Powell",
+      "yahooId": "5356",
       "nbaTeam": "DAL",
       "positions": "C",
       "status": "NA",
@@ -16357,6 +16902,7 @@
     },
     {
       "player": "Noah Penda",
+      "yahooId": "10479",
       "nbaTeam": "ORL",
       "positions": "SF,PF",
       "status": "O",
@@ -16387,6 +16933,7 @@
     },
     {
       "player": "Lachlan Olbrich",
+      "yahooId": "10482",
       "nbaTeam": "CHI",
       "positions": "PF,C",
       "status": "NA",
@@ -16417,6 +16964,7 @@
     },
     {
       "player": "T. Antetokounmpo",
+      "yahooId": "5362",
       "nbaTeam": "MIL",
       "positions": "PF",
       "status": "NA",
@@ -16447,6 +16995,7 @@
     },
     {
       "player": "Max Shulga",
+      "yahooId": "10483",
       "nbaTeam": "BOS",
       "positions": "SG",
       "status": "NA",
@@ -16477,6 +17026,7 @@
     },
     {
       "player": "Alex Toohey",
+      "yahooId": "10484",
       "nbaTeam": "GSW",
       "positions": "PF",
       "status": "NA",
@@ -16507,6 +17057,7 @@
     },
     {
       "player": "Kam Jones",
+      "yahooId": "10487",
       "nbaTeam": "MIL",
       "positions": "PG,SG,SF",
       "status": null,
@@ -16537,6 +17088,7 @@
     },
     {
       "player": "Jamir Watkins",
+      "yahooId": "10489",
       "nbaTeam": "WAS",
       "positions": "SG,SF",
       "status": "O",
@@ -16567,6 +17119,7 @@
     },
     {
       "player": "Taelon Peter",
+      "yahooId": "10492",
       "nbaTeam": "SAS",
       "positions": "PG,SG",
       "status": "NA",
@@ -16597,6 +17150,7 @@
     },
     {
       "player": "Killian Hayes",
+      "yahooId": "6399",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
       "status": "NA",
@@ -16627,6 +17181,7 @@
     },
     {
       "player": "Hunter Sallis",
+      "yahooId": "10499",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
       "status": "NA",
@@ -16657,6 +17212,7 @@
     },
     {
       "player": "Mark Sears",
+      "yahooId": "10500",
       "nbaTeam": "MIL",
       "positions": "PG",
       "status": "NA",
@@ -16687,6 +17243,7 @@
     },
     {
       "player": "Hunter Dickinson",
+      "yahooId": "10501",
       "nbaTeam": "NOP",
       "positions": "C",
       "status": "NA",
@@ -16717,6 +17274,7 @@
     },
     {
       "player": "Cole Anthony",
+      "yahooId": "6407",
       "nbaTeam": "PHX",
       "positions": "PG",
       "status": "NA",
@@ -16747,6 +17305,7 @@
     },
     {
       "player": "Miles Kelly",
+      "yahooId": "10504",
       "nbaTeam": "GSW",
       "positions": "SG",
       "status": "NA",
@@ -16777,6 +17336,7 @@
     },
     {
       "player": "Vladislav Goldin",
+      "yahooId": "10505",
       "nbaTeam": "MIA",
       "positions": "C",
       "status": null,
@@ -16807,6 +17367,7 @@
     },
     {
       "player": "Chucky Hepburn",
+      "yahooId": "10506",
       "nbaTeam": "TOR",
       "positions": "PG",
       "status": "NA",
@@ -16837,6 +17398,7 @@
     },
     {
       "player": "Tamar Bates",
+      "yahooId": "10509",
       "nbaTeam": "UTA",
       "positions": "SG",
       "status": "NA",
@@ -16867,6 +17429,7 @@
     },
     {
       "player": "CJ Huntley",
+      "yahooId": "10512",
       "nbaTeam": "PHX",
       "positions": "SF,PF",
       "status": "NA",
@@ -16897,6 +17460,7 @@
     },
     {
       "player": "Joe Ingles",
+      "yahooId": "5393",
       "nbaTeam": "MIN",
       "positions": "SF,PF",
       "status": "NA",
@@ -16927,6 +17491,7 @@
     },
     {
       "player": "Curtis Jones",
+      "yahooId": "10515",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
       "status": "NA",
@@ -16957,6 +17522,7 @@
     },
     {
       "player": "Arthur Kaluma",
+      "yahooId": "10519",
       "nbaTeam": "LAL",
       "positions": "PF",
       "status": null,
@@ -16987,6 +17553,7 @@
     },
     {
       "player": "R.J. Davis",
+      "yahooId": "10520",
       "nbaTeam": "SAS",
       "positions": "PG",
       "status": "NA",
@@ -17017,6 +17584,7 @@
     },
     {
       "player": "Xavier Tillman",
+      "yahooId": "6427",
       "nbaTeam": "CHA",
       "positions": "PF,C",
       "status": "NA",
@@ -17047,6 +17615,7 @@
     },
     {
       "player": "Tyler Burton",
+      "yahooId": "10529",
       "nbaTeam": "GSW",
       "positions": "PF",
       "status": "NA",
@@ -17077,6 +17646,7 @@
     },
     {
       "player": "Keshon Gilbert",
+      "yahooId": "10530",
       "nbaTeam": "ATL",
       "positions": "SG",
       "status": "NA",
@@ -17107,6 +17677,7 @@
     },
     {
       "player": "John Poulakidas",
+      "yahooId": "10532",
       "nbaTeam": "DAL",
       "positions": "SG,SF",
       "status": "NA",
@@ -17137,6 +17708,7 @@
     },
     {
       "player": "Jahmyl Telfort",
+      "yahooId": "10533",
       "nbaTeam": "LAC",
       "positions": "SF",
       "status": "NA",
@@ -17167,6 +17739,7 @@
     },
     {
       "player": "Russell Westbrook",
+      "yahooId": "4390",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
       "status": "NA",
@@ -17197,6 +17770,7 @@
     },
     {
       "player": "Kevin Love",
+      "yahooId": "4391",
       "nbaTeam": "UTA",
       "positions": "PF,C",
       "status": "NA",
@@ -17227,6 +17801,7 @@
     },
     {
       "player": "Igor Milicic",
+      "yahooId": "10537",
       "nbaTeam": "NYK",
       "positions": "SF",
       "status": "NA",
@@ -17257,6 +17832,7 @@
     },
     {
       "player": "KJ Martin",
+      "yahooId": "6444",
       "nbaTeam": "MIN",
       "positions": "SF",
       "status": "NA",
@@ -17287,6 +17863,7 @@
     },
     {
       "player": "Brice Williams",
+      "yahooId": "10543",
       "nbaTeam": "DET",
       "positions": "SG",
       "status": "NA",
@@ -17317,6 +17894,7 @@
     },
     {
       "player": "Dain Dainja",
+      "yahooId": "10545",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": "NA",
@@ -17347,6 +17925,7 @@
     },
     {
       "player": "Gabe Madsen",
+      "yahooId": "10550",
       "nbaTeam": "MIA",
       "positions": "SF",
       "status": "NA",
@@ -17377,6 +17956,7 @@
     },
     {
       "player": "Deivon Smith",
+      "yahooId": "10552",
       "nbaTeam": "GSW",
       "positions": "PG",
       "status": "NA",
@@ -17407,6 +17987,7 @@
     },
     {
       "player": "D'Angelo Russell",
+      "yahooId": "5433",
       "nbaTeam": "MEM",
       "positions": "PG,SG",
       "status": "NA",
@@ -17437,6 +18018,7 @@
     },
     {
       "player": "Kadary Richmond",
+      "yahooId": "10554",
       "nbaTeam": "CLE",
       "positions": "SF,PF",
       "status": "NA",
@@ -17467,6 +18049,7 @@
     },
     {
       "player": "Steve Settle",
+      "yahooId": "10555",
       "nbaTeam": "WAS",
       "positions": "SF",
       "status": "NA",
@@ -17497,6 +18080,7 @@
     },
     {
       "player": "Darius Brown",
+      "yahooId": "10556",
       "nbaTeam": "CLE",
       "positions": "SG",
       "status": "NA",
@@ -17527,6 +18111,7 @@
     },
     {
       "player": "Sean Pedulla",
+      "yahooId": "10560",
       "nbaTeam": "SAC",
       "positions": "PG",
       "status": null,
@@ -17557,6 +18142,7 @@
     },
     {
       "player": "Payton Sandfort",
+      "yahooId": "10562",
       "nbaTeam": "OKC",
       "positions": "SF",
       "status": "NA",
@@ -17587,6 +18173,7 @@
     },
     {
       "player": "Andersson Garcia",
+      "yahooId": "10564",
       "nbaTeam": "UTA",
       "positions": "SF,PF",
       "status": "NA",
@@ -17617,6 +18204,7 @@
     },
     {
       "player": "Bez Mbeng",
+      "yahooId": "10565",
       "nbaTeam": "MIA",
       "positions": "PG,SG",
       "status": "NA",
@@ -17647,6 +18235,7 @@
     },
     {
       "player": "Adama Bal",
+      "yahooId": "10566",
       "nbaTeam": "MEM",
       "positions": "SF",
       "status": "NA",
@@ -17677,6 +18266,7 @@
     },
     {
       "player": "Toby Okani",
+      "yahooId": "10567",
       "nbaTeam": "MEM",
       "positions": "PF",
       "status": "NA",
@@ -17707,6 +18297,7 @@
     },
     {
       "player": "Tyreke Key",
+      "yahooId": "10568",
       "nbaTeam": "TOR",
       "positions": "PG",
       "status": null,
@@ -17737,6 +18328,7 @@
     },
     {
       "player": "Hayden Gray",
+      "yahooId": "10569",
       "nbaTeam": "BOS",
       "positions": "SG",
       "status": "NA",
@@ -17767,6 +18359,7 @@
     },
     {
       "player": "Kristaps Porziņģis",
+      "yahooId": "5464",
       "nbaTeam": "GSW",
       "positions": "C",
       "status": "O",
@@ -17797,6 +18390,7 @@
     },
     {
       "player": "Cameron Payne",
+      "yahooId": "5474",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
       "status": "NA",
@@ -17827,6 +18421,7 @@
     },
     {
       "player": "Jayden Quaintance",
+      "yahooId": "10594",
       "nbaTeam": "SAS",
       "positions": "PF",
       "status": "O",
@@ -17857,6 +18452,7 @@
     },
     {
       "player": "Jack Kayil",
+      "yahooId": "10606",
       "nbaTeam": "HOU",
       "positions": "PG",
       "status": "NA",
@@ -17887,6 +18483,7 @@
     },
     {
       "player": "Ömer Yurtseven",
+      "yahooId": "6511",
       "nbaTeam": "GSW",
       "positions": "C",
       "status": "NA",
@@ -17917,6 +18514,7 @@
     },
     {
       "player": "Izaiyah Nelson",
+      "yahooId": "10609",
       "nbaTeam": "ORL",
       "positions": "PF",
       "status": "O",
@@ -17947,6 +18545,7 @@
     },
     {
       "player": "Ugonna Onyenso",
+      "yahooId": "10610",
       "nbaTeam": "DET",
       "positions": "C",
       "status": null,
@@ -17977,6 +18576,7 @@
     },
     {
       "player": "Otega Oweh",
+      "yahooId": "10611",
       "nbaTeam": "OKC",
       "positions": "SG",
       "status": "NA",
@@ -18007,6 +18607,7 @@
     },
     {
       "player": "Eric Gordon",
+      "yahooId": "4469",
       "nbaTeam": "MEM",
       "positions": "SG,SF",
       "status": "NA",
@@ -18037,6 +18638,7 @@
     },
     {
       "player": "Malique Lewis",
+      "yahooId": "10614",
       "nbaTeam": "WAS",
       "positions": "PF",
       "status": "NA",
@@ -18067,6 +18669,7 @@
     },
     {
       "player": "Lajae Jones",
+      "yahooId": "10619",
       "nbaTeam": "GSW",
       "positions": "SF",
       "status": "NA",
@@ -18097,6 +18700,7 @@
     },
     {
       "player": "AK Okereke",
+      "yahooId": "10620",
       "nbaTeam": "LAL",
       "positions": "PF",
       "status": "NA",
@@ -18127,6 +18731,7 @@
     },
     {
       "player": "Pat Connaughton",
+      "yahooId": "5501",
       "nbaTeam": "CHA",
       "positions": "SG,SF",
       "status": "NA",
@@ -18157,6 +18762,7 @@
     },
     {
       "player": "Henri Veesaar",
+      "yahooId": "10626",
       "nbaTeam": "ATL",
       "positions": "C",
       "status": "OFS",
@@ -18187,6 +18793,7 @@
     },
     {
       "player": "Vsevolod Ishchenko",
+      "yahooId": "10627",
       "nbaTeam": "CHI",
       "positions": "SG",
       "status": "NA",
@@ -18217,6 +18824,7 @@
     },
     {
       "player": "Richie Saunders",
+      "yahooId": "10628",
       "nbaTeam": "MEM",
       "positions": "SG",
       "status": "O",
@@ -18247,6 +18855,7 @@
     },
     {
       "player": "Trey Kaufman-Renn",
+      "yahooId": "10629",
       "nbaTeam": "MIN",
       "positions": "PF",
       "status": "NA",
@@ -18277,6 +18886,7 @@
     },
     {
       "player": "Nicolas Batum",
+      "yahooId": "4487",
       "nbaTeam": "LAC",
       "positions": "SF,PF",
       "status": "NA",
@@ -18307,6 +18917,7 @@
     },
     {
       "player": "Quadir Copeland",
+      "yahooId": "10633",
       "nbaTeam": "HOU",
       "positions": "PG",
       "status": null,
@@ -18337,6 +18948,7 @@
     },
     {
       "player": "Peter Suder",
+      "yahooId": "10634",
       "nbaTeam": "CHI",
       "positions": "SG",
       "status": "NA",
@@ -18367,6 +18979,7 @@
     },
     {
       "player": "Rafael Castro",
+      "yahooId": "10637",
       "nbaTeam": "ATL",
       "positions": "C",
       "status": null,
@@ -18397,6 +19010,7 @@
     },
     {
       "player": "Michael Ajayi",
+      "yahooId": "10640",
       "nbaTeam": "CHA",
       "positions": "PF",
       "status": null,
@@ -18427,6 +19041,7 @@
     },
     {
       "player": "Kylan Boswell",
+      "yahooId": "10641",
       "nbaTeam": "CHA",
       "positions": "PG",
       "status": null,
@@ -18457,6 +19072,7 @@
     },
     {
       "player": "Terrell Brown Jr",
+      "yahooId": "10645",
       "nbaTeam": "UTA",
       "positions": "PG",
       "status": "NA",
@@ -18487,6 +19103,7 @@
     },
     {
       "player": "Kobe Stewart",
+      "yahooId": "10646",
       "nbaTeam": "CHA",
       "positions": "SG",
       "status": "NA",
@@ -18517,6 +19134,7 @@
     },
     {
       "player": "Trey Townsend",
+      "yahooId": "10649",
       "nbaTeam": "CHA",
       "positions": "PF",
       "status": "NA",
@@ -18547,6 +19165,7 @@
     },
     {
       "player": "Moses Moody",
+      "yahooId": "6556",
       "nbaTeam": "GSW",
       "positions": "SG,SF,PF",
       "status": "O",
@@ -18577,6 +19196,7 @@
     },
     {
       "player": "Chance McMillian",
+      "yahooId": "10654",
       "nbaTeam": "GSW",
       "positions": "PG",
       "status": "NA",
@@ -18607,6 +19227,7 @@
     },
     {
       "player": "Sean McNeil",
+      "yahooId": "10656",
       "nbaTeam": "CLE",
       "positions": "SG",
       "status": "NA",
@@ -18637,6 +19258,7 @@
     },
     {
       "player": "Jayden Nunn",
+      "yahooId": "10658",
       "nbaTeam": "SAS",
       "positions": "SG",
       "status": "NA",
@@ -18667,6 +19289,7 @@
     },
     {
       "player": "Boopie Miller",
+      "yahooId": "10663",
       "nbaTeam": "DEN",
       "positions": "PG",
       "status": "NA",
@@ -18697,6 +19320,7 @@
     },
     {
       "player": "Justin Harmon",
+      "yahooId": "10665",
       "nbaTeam": "UTA",
       "positions": "SG",
       "status": "NA",
@@ -18727,6 +19351,7 @@
     },
     {
       "player": "Ibrahima Diallo",
+      "yahooId": "10666",
       "nbaTeam": "UTA",
       "positions": "C",
       "status": "NA",
@@ -18757,6 +19382,7 @@
     },
     {
       "player": "Rashaun Agee",
+      "yahooId": "10667",
       "nbaTeam": "CLE",
       "positions": "PF",
       "status": "NA",
@@ -18787,6 +19413,7 @@
     },
     {
       "player": "Tyrone Marshall",
+      "yahooId": "10668",
       "nbaTeam": "SAC",
       "positions": "SF",
       "status": "NA",
@@ -18817,6 +19444,7 @@
     },
     {
       "player": "Nimari Burnett",
+      "yahooId": "10669",
       "nbaTeam": "TOR",
       "positions": "SG",
       "status": "NA",
@@ -18847,6 +19475,7 @@
     },
     {
       "player": "J. Robinson-Earl",
+      "yahooId": "6574",
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": "NA",
@@ -18877,6 +19506,7 @@
     },
     {
       "player": "Ian Schieffelin",
+      "yahooId": "10670",
       "nbaTeam": "MIA",
       "positions": "PF",
       "status": "NA",
@@ -18907,6 +19537,7 @@
     },
     {
       "player": "Jaelen House",
+      "yahooId": "10671",
       "nbaTeam": "UTA",
       "positions": "PG",
       "status": "NA",
@@ -18937,6 +19568,7 @@
     },
     {
       "player": "Marquel Sutton",
+      "yahooId": "10673",
       "nbaTeam": "CHI",
       "positions": "PF",
       "status": "NA",
@@ -18967,6 +19599,7 @@
     },
     {
       "player": "Fletcher Loyer",
+      "yahooId": "10674",
       "nbaTeam": "LAC",
       "positions": "SG",
       "status": "NA",
@@ -18997,6 +19630,7 @@
     },
     {
       "player": "William Kyle",
+      "yahooId": "10675",
       "nbaTeam": "LAL",
       "positions": "C",
       "status": "NA",
@@ -19027,6 +19661,7 @@
     },
     {
       "player": "J'Vonne Hadley",
+      "yahooId": "10678",
       "nbaTeam": "MIA",
       "positions": "SF",
       "status": "NA",
@@ -19057,6 +19692,7 @@
     },
     {
       "player": "Isaiah Livers",
+      "yahooId": "6584",
       "nbaTeam": "PHX",
       "positions": "SF,PF",
       "status": "NA",
@@ -19087,6 +19723,7 @@
     },
     {
       "player": "Coleman Hawkins",
+      "yahooId": "10681",
       "nbaTeam": "DEN",
       "positions": "PF",
       "status": "NA",
@@ -19117,6 +19754,7 @@
     },
     {
       "player": "Robert McCray",
+      "yahooId": "10682",
       "nbaTeam": "OKC",
       "positions": "SG",
       "status": "NA",
@@ -19147,6 +19785,7 @@
     },
     {
       "player": "Andrew Holifield",
+      "yahooId": "10683",
       "nbaTeam": "OKC",
       "positions": "PF",
       "status": "NA",
@@ -19177,6 +19816,7 @@
     },
     {
       "player": "Dalano Banton",
+      "yahooId": "6588",
       "nbaTeam": "BOS",
       "positions": "PG,SG",
       "status": "NA",
@@ -19207,6 +19847,7 @@
     },
     {
       "player": "Christoph Tilly",
+      "yahooId": "10684",
       "nbaTeam": "OKC",
       "positions": "C",
       "status": "NA",
@@ -19237,6 +19878,7 @@
     },
     {
       "player": "Sharife Cooper",
+      "yahooId": "6590",
       "nbaTeam": "WAS",
       "positions": "PG",
       "status": "NA",
@@ -19267,6 +19909,7 @@
     },
     {
       "player": "Rienk Mast",
+      "yahooId": "10686",
       "nbaTeam": "IND",
       "positions": "C",
       "status": "NA",
@@ -19297,6 +19940,7 @@
     },
     {
       "player": "Keba Keita",
+      "yahooId": "10687",
       "nbaTeam": "IND",
       "positions": "C",
       "status": "NA",
@@ -19327,6 +19971,7 @@
     },
     {
       "player": "Tucker DeVries",
+      "yahooId": "10688",
       "nbaTeam": "BOS",
       "positions": "PF",
       "status": "NA",
@@ -19357,6 +20002,7 @@
     },
     {
       "player": "Wyatt Fricks",
+      "yahooId": "10689",
       "nbaTeam": "CHA",
       "positions": "PF",
       "status": "NA",
@@ -19387,6 +20033,7 @@
     },
     {
       "player": "Brandon Boston",
+      "yahooId": "6593",
       "nbaTeam": "CHI",
       "positions": "SG",
       "status": "NA",
@@ -19417,6 +20064,7 @@
     },
     {
       "player": "Ben Humrichous",
+      "yahooId": "10690",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": "NA",
@@ -19447,6 +20095,7 @@
     },
     {
       "player": "Milos Uzan",
+      "yahooId": "10692",
       "nbaTeam": "BOS",
       "positions": "PG",
       "status": "NA",
@@ -19477,6 +20126,7 @@
     },
     {
       "player": "Anthony Pritchard",
+      "yahooId": "10695",
       "nbaTeam": "OKC",
       "positions": "PG",
       "status": "NA",
@@ -19507,6 +20157,7 @@
     },
     {
       "player": "Mohamed Wague",
+      "yahooId": "10698",
       "nbaTeam": "UTA",
       "positions": "C",
       "status": "NA",
@@ -19537,6 +20188,7 @@
     },
     {
       "player": "A.J. Lawson",
+      "yahooId": "6603",
       "nbaTeam": "TOR",
       "positions": "SG,SF",
       "status": "NA",
@@ -19567,6 +20219,7 @@
     },
     {
       "player": "Tyson Degenhart",
+      "yahooId": "10699",
       "nbaTeam": "TOR",
       "positions": "SF",
       "status": "NA",
@@ -19597,6 +20250,7 @@
     },
     {
       "player": "Jaxson Robinson",
+      "yahooId": "10700",
       "nbaTeam": "CLE",
       "positions": "SG",
       "status": "NA",
@@ -19627,6 +20281,7 @@
     },
     {
       "player": "Noam Yaacov",
+      "yahooId": "10701",
       "nbaTeam": "CLE",
       "positions": "PG",
       "status": "NA",
@@ -19657,6 +20312,7 @@
     },
     {
       "player": "Jalon Moore",
+      "yahooId": "10702",
       "nbaTeam": "NOP",
       "positions": "SF",
       "status": "NA",
@@ -19687,6 +20343,7 @@
     },
     {
       "player": "Viktor Lakhin",
+      "yahooId": "10703",
       "nbaTeam": "SAC",
       "positions": "PF",
       "status": "NA",
@@ -19717,6 +20374,7 @@
     },
     {
       "player": "Zach Cleveland",
+      "yahooId": "10706",
       "nbaTeam": "MEM",
       "positions": "SF",
       "status": "NA",
@@ -19747,6 +20405,7 @@
     },
     {
       "player": "Jorge Diaz Graham",
+      "yahooId": "10707",
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": "NA",
@@ -19777,6 +20436,7 @@
     },
     {
       "player": "DeJon Jarreau",
+      "yahooId": "6621",
       "nbaTeam": "MEM",
       "positions": "SG",
       "status": "NA",
@@ -19807,6 +20467,7 @@
     },
     {
       "player": "Ben Simmons",
+      "yahooId": "5600",
       "nbaTeam": "SAC",
       "positions": "PG",
       "status": "OFS",
@@ -19837,6 +20498,7 @@
     },
     {
       "player": "Mac McClung",
+      "yahooId": "6628",
       "nbaTeam": "CHI",
       "positions": "PG,SG",
       "status": "NA",
@@ -19867,6 +20529,7 @@
     },
     {
       "player": "Ethan Thompson",
+      "yahooId": "6637",
       "nbaTeam": "IND",
       "positions": "PG,SG",
       "status": "NA",
@@ -19897,6 +20560,7 @@
     },
     {
       "player": "James Johnson",
+      "yahooId": "4621",
       "nbaTeam": "IND",
       "positions": "PF",
       "status": "NA",
@@ -19927,6 +20591,7 @@
     },
     {
       "player": "Guerschon Yabusele",
+      "yahooId": "5647",
       "nbaTeam": "CHI",
       "positions": "PF,C",
       "status": "NA",
@@ -19957,6 +20622,7 @@
     },
     {
       "player": "Olivier Sarr",
+      "yahooId": "6673",
       "nbaTeam": "CLE",
       "positions": "C",
       "status": "NA",
@@ -19987,6 +20653,7 @@
     },
     {
       "player": "Taj Gibson",
+      "yahooId": "4631",
       "nbaTeam": "MEM",
       "positions": "C",
       "status": "NA",
@@ -20017,6 +20684,7 @@
     },
     {
       "player": "Skal Labissière",
+      "yahooId": "5659",
       "nbaTeam": "WAS",
       "positions": "C",
       "status": "NA",
@@ -20047,6 +20715,7 @@
     },
     {
       "player": "Lindy Waters III",
+      "yahooId": "6687",
       "nbaTeam": "SAS",
       "positions": "SG,SF",
       "status": "NA",
@@ -20077,6 +20746,7 @@
     },
     {
       "player": "Jaden Ivey",
+      "yahooId": "6695",
       "nbaTeam": "CHI",
       "positions": "PG,SG",
       "status": "NA",
@@ -20107,6 +20777,7 @@
     },
     {
       "player": "Shaedon Sharpe",
+      "yahooId": "6697",
       "nbaTeam": "POR",
       "positions": "PG,SG",
       "status": "O",
@@ -20137,6 +20808,7 @@
     },
     {
       "player": "Jeremy Sochan",
+      "yahooId": "6699",
       "nbaTeam": "POR",
       "positions": "PF,C",
       "status": "NA",
@@ -20167,6 +20839,7 @@
     },
     {
       "player": "Ochai Agbaji",
+      "yahooId": "6704",
       "nbaTeam": "OKC",
       "positions": "SG,SF",
       "status": "NA",
@@ -20197,6 +20870,7 @@
     },
     {
       "player": "Mark Williams",
+      "yahooId": "6705",
       "nbaTeam": "PHX",
       "positions": "C",
       "status": "O",
@@ -20227,6 +20901,7 @@
     },
     {
       "player": "Malaki Branham",
+      "yahooId": "6710",
       "nbaTeam": "ORL",
       "positions": "SG,SF",
       "status": "NA",
@@ -20257,6 +20932,7 @@
     },
     {
       "player": "David Roddy",
+      "yahooId": "6713",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
       "status": "NA",
@@ -20287,6 +20963,7 @@
     },
     {
       "player": "MarJon Beauchamp",
+      "yahooId": "6714",
       "nbaTeam": "PHI",
       "positions": "SG,SF",
       "status": "NA",
@@ -20317,6 +20994,7 @@
     },
     {
       "player": "Wendell Moore Jr.",
+      "yahooId": "6716",
       "nbaTeam": "DET",
       "positions": "SG,SF",
       "status": "NA",
@@ -20347,6 +21025,7 @@
     },
     {
       "player": "Patrick Baldwin Jr.",
+      "yahooId": "6718",
       "nbaTeam": "SAC",
       "positions": "PF",
       "status": "NA",
@@ -20377,6 +21056,7 @@
     },
     {
       "player": "TyTy Washington Jr.",
+      "yahooId": "6719",
       "nbaTeam": "LAC",
       "positions": "PG,SG",
       "status": "NA",
@@ -20407,6 +21087,7 @@
     },
     {
       "player": "Caleb Houstan",
+      "yahooId": "6722",
       "nbaTeam": "POR",
       "positions": "SF",
       "status": "NA",
@@ -20437,6 +21118,7 @@
     },
     {
       "player": "Christian Koloko",
+      "yahooId": "6723",
       "nbaTeam": "NOP",
       "positions": "C",
       "status": "NA",
@@ -20467,6 +21149,7 @@
     },
     {
       "player": "Kennedy Chandler",
+      "yahooId": "6728",
       "nbaTeam": "PHX",
       "positions": "PG",
       "status": "NA",
@@ -20497,6 +21180,7 @@
     },
     {
       "player": "Garrett Temple",
+      "yahooId": "4682",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
       "status": "NA",
@@ -20527,6 +21211,7 @@
     },
     {
       "player": "E.J. Liddell",
+      "yahooId": "6731",
       "nbaTeam": "BKN",
       "positions": "PF,C",
       "status": "NA",
@@ -20557,6 +21242,7 @@
     },
     {
       "player": "Trevor Keels",
+      "yahooId": "6732",
       "nbaTeam": "WAS",
       "positions": "SG",
       "status": "NA",
@@ -20587,6 +21273,7 @@
     },
     {
       "player": "Vince Williams Jr.",
+      "yahooId": "6737",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
       "status": "NA",
@@ -20617,6 +21304,7 @@
     },
     {
       "player": "Tyrese Martin",
+      "yahooId": "6741",
       "nbaTeam": "PHI",
       "positions": "SG,SF",
       "status": "NA",
@@ -20647,6 +21335,7 @@
     },
     {
       "player": "JD Davison",
+      "yahooId": "6743",
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": "NA",
@@ -20677,6 +21366,7 @@
     },
     {
       "player": "Luke Travers",
+      "yahooId": "6746",
       "nbaTeam": "CLE",
       "positions": "SF",
       "status": "NA",
@@ -20707,6 +21397,7 @@
     },
     {
       "player": "Alondes Williams",
+      "yahooId": "6749",
       "nbaTeam": "WAS",
       "positions": "SG,SF",
       "status": "NA",
@@ -20737,6 +21428,7 @@
     },
     {
       "player": "Lester Quiñones",
+      "yahooId": "6750",
       "nbaTeam": "MIA",
       "positions": "SG",
       "status": "NA",
@@ -20767,6 +21459,7 @@
     },
     {
       "player": "Buddy Boeheim",
+      "yahooId": "6752",
       "nbaTeam": "OKC",
       "positions": "SF",
       "status": "NA",
@@ -20797,6 +21490,7 @@
     },
     {
       "player": "Johnny Juzang",
+      "yahooId": "6762",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
       "status": "NA",
@@ -20827,6 +21521,7 @@
     },
     {
       "player": "Mouhamadou Gueye",
+      "yahooId": "6773",
       "nbaTeam": "CHA",
       "positions": "PF",
       "status": "NA",
@@ -20857,6 +21552,7 @@
     },
     {
       "player": "Stanley Umude",
+      "yahooId": "6782",
       "nbaTeam": "SAS",
       "positions": "SG",
       "status": "NA",
@@ -20887,6 +21583,7 @@
     },
     {
       "player": "John Butler",
+      "yahooId": "6784",
       "nbaTeam": "MIL",
       "positions": "C",
       "status": "NA",
@@ -20917,6 +21614,7 @@
     },
     {
       "player": "Tyson Etienne",
+      "yahooId": "6785",
       "nbaTeam": "BKN",
       "positions": "PG",
       "status": "NA",
@@ -20947,6 +21645,7 @@
     },
     {
       "player": "Markelle Fultz",
+      "yahooId": "5763",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
       "status": "NA",
@@ -20977,6 +21676,7 @@
     },
     {
       "player": "Lonzo Ball",
+      "yahooId": "5764",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
       "status": "NA",
@@ -21007,6 +21707,7 @@
     },
     {
       "player": "Jonathan Isaac",
+      "yahooId": "5768",
       "nbaTeam": "ORL",
       "positions": "PF,C",
       "status": "O",
@@ -21037,6 +21738,7 @@
     },
     {
       "player": "Lucas Williamson",
+      "yahooId": "6797",
       "nbaTeam": "MEM",
       "positions": "SG",
       "status": "NA",
@@ -21067,6 +21769,7 @@
     },
     {
       "player": "Cole Swider",
+      "yahooId": "6799",
       "nbaTeam": "LAL",
       "positions": "SF",
       "status": "NA",
@@ -21097,6 +21800,7 @@
     },
     {
       "player": "Orlando Robinson",
+      "yahooId": "6802",
       "nbaTeam": "CHI",
       "positions": "C",
       "status": "NA",
@@ -21127,6 +21831,7 @@
     },
     {
       "player": "Nate Williams",
+      "yahooId": "6806",
       "nbaTeam": "GSW",
       "positions": "SF",
       "status": "NA",
@@ -21157,6 +21862,7 @@
     },
     {
       "player": "Jon Elmore",
+      "yahooId": "6817",
       "nbaTeam": "SAS",
       "positions": "PG",
       "status": "NA",
@@ -21187,6 +21893,7 @@
     },
     {
       "player": "Monté Morris",
+      "yahooId": "5864",
       "nbaTeam": "IND",
       "positions": "PG,SG",
       "status": "NA",
@@ -21217,6 +21924,7 @@
     },
     {
       "player": "Maxi Kleber",
+      "yahooId": "5892",
       "nbaTeam": "LAL",
       "positions": "PF,C",
       "status": "NA",
@@ -21247,6 +21955,7 @@
     },
     {
       "player": "Chris Boucher",
+      "yahooId": "5894",
       "nbaTeam": "UTA",
       "positions": "PF,C",
       "status": "NA",
@@ -21277,6 +21986,7 @@
     },
     {
       "player": "Nigel Hayes-Davis",
+      "yahooId": "5908",
       "nbaTeam": "MIL",
       "positions": "PF",
       "status": "NA",
@@ -21307,6 +22017,7 @@
     },
     {
       "player": "Jonas Valančiūnas",
+      "yahooId": "4886",
       "nbaTeam": "DEN",
       "positions": "C",
       "status": "NA",
@@ -21337,6 +22048,7 @@
     },
     {
       "player": "Bismack Biyombo",
+      "yahooId": "4888",
       "nbaTeam": "SAS",
       "positions": "C",
       "status": "NA",
@@ -21367,6 +22079,7 @@
     },
     {
       "player": "Jimmy Butler III",
+      "yahooId": "4912",
       "nbaTeam": "GSW",
       "positions": "SF,PF",
       "status": "O",
@@ -21397,6 +22110,7 @@
     },
     {
       "player": "Keaton Wallace",
+      "yahooId": "10053",
       "nbaTeam": "ATL",
       "positions": "PG",
       "status": "NA",
@@ -21427,6 +22141,7 @@
     },
     {
       "player": "Hunter Tyson",
+      "yahooId": "10067",
       "nbaTeam": "BKN",
       "positions": "PF",
       "status": "NA",
@@ -21457,6 +22172,7 @@
     },
     {
       "player": "Mouhamed Gueye",
+      "yahooId": "10069",
       "nbaTeam": "ATL",
       "positions": "PF,C",
       "status": "O",
@@ -21487,6 +22203,7 @@
     },
     {
       "player": "Seth Lundy",
+      "yahooId": "10073",
       "nbaTeam": "DAL",
       "positions": "SF",
       "status": "NA",
@@ -21517,6 +22234,7 @@
     },
     {
       "player": "Tristan Vukcevic",
+      "yahooId": "10078",
       "nbaTeam": "WAS",
       "positions": "C",
       "status": "O",
@@ -21547,6 +22265,7 @@
     },
     {
       "player": "Andre Jackson Jr.",
+      "yahooId": "10082",
       "nbaTeam": "TOR",
       "positions": "SG,SF",
       "status": "NA",
@@ -21577,6 +22296,7 @@
     },
     {
       "player": "Julian Phillips",
+      "yahooId": "10083",
       "nbaTeam": "HOU",
       "positions": "SF,PF",
       "status": null,
@@ -21607,6 +22327,7 @@
     },
     {
       "player": "Jordan Miller",
+      "yahooId": "10084",
       "nbaTeam": "LAC",
       "positions": "SG,SF",
       "status": "O",
@@ -21637,6 +22358,7 @@
     },
     {
       "player": "Tarik Biberovic",
+      "yahooId": "10085",
       "nbaTeam": "DAL",
       "positions": "SF",
       "status": "O",
@@ -21667,6 +22389,7 @@
     },
     {
       "player": "Colby Jones",
+      "yahooId": "10087",
       "nbaTeam": "DET",
       "positions": "SG,SF",
       "status": "NA",
@@ -21697,6 +22420,7 @@
     },
     {
       "player": "Chris Livingston",
+      "yahooId": "10088",
       "nbaTeam": "WAS",
       "positions": "SF",
       "status": "NA",
@@ -21727,6 +22451,7 @@
     },
     {
       "player": "Dereck Lively II",
+      "yahooId": "10097",
       "nbaTeam": "DAL",
       "positions": "C",
       "status": "O",
@@ -21757,6 +22482,7 @@
     },
     {
       "player": "Dariq Whitehead",
+      "yahooId": "10111",
       "nbaTeam": "MEM",
       "positions": "PF",
       "status": "NA",
@@ -21787,6 +22513,7 @@
     },
     {
       "player": "Kevin Knox",
+      "yahooId": "6020",
       "nbaTeam": "ORL",
       "positions": "SF",
       "status": "NA",
@@ -21817,6 +22544,7 @@
     },
     {
       "player": "Nick Smith Jr.",
+      "yahooId": "10120",
       "nbaTeam": "LAL",
       "positions": "PG,SG",
       "status": "NA",
@@ -21847,6 +22575,7 @@
     },
     {
       "player": "Zhaire Smith",
+      "yahooId": "6027",
       "nbaTeam": "OKC",
       "positions": "SG",
       "status": "NA",
@@ -21877,6 +22606,7 @@
     },
     {
       "player": "Donte DiVincenzo",
+      "yahooId": "6028",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
       "status": "O",
@@ -21907,6 +22637,7 @@
     },
     {
       "player": "Lonnie Walker",
+      "yahooId": "6029",
       "nbaTeam": "DEN",
       "positions": "SG",
       "status": "NA",
@@ -21937,6 +22668,7 @@
     },
     {
       "player": "Bradley Beal",
+      "yahooId": "5009",
       "nbaTeam": "LAC",
       "positions": "SG,SF",
       "status": "O",
@@ -21967,6 +22699,7 @@
     },
     {
       "player": "Jacob Toppin",
+      "yahooId": "10129",
       "nbaTeam": "ATL",
       "positions": "SF",
       "status": "NA",
@@ -21997,6 +22730,7 @@
     },
     {
       "player": "Aaron Holiday",
+      "yahooId": "6034",
       "nbaTeam": "HOU",
       "positions": "PG",
       "status": "NA",
@@ -22027,6 +22761,7 @@
     },
     {
       "player": "Jaylen Martin",
+      "yahooId": "10134",
       "nbaTeam": "POR",
       "positions": "SG",
       "status": "NA",
@@ -22057,6 +22792,7 @@
     },
     {
       "player": "Bruce Brown",
+      "yahooId": "6053",
       "nbaTeam": "NYK",
       "positions": "PG,SG",
       "status": "NA",
@@ -22087,6 +22823,7 @@
     },
     {
       "player": "Alex Antetokounmpo",
+      "yahooId": "10160",
       "nbaTeam": "MIL",
       "positions": "SF,PF",
       "status": "NA",
@@ -22117,6 +22854,7 @@
     },
     {
       "player": "Javonte Cooke",
+      "yahooId": "10161",
       "nbaTeam": "POR",
       "positions": "SG",
       "status": "NA",
@@ -22147,6 +22885,7 @@
     },
     {
       "player": "Taylor Funk",
+      "yahooId": "10197",
       "nbaTeam": "UTA",
       "positions": "PF",
       "status": "NA",
@@ -22177,6 +22916,7 @@
     },
     {
       "player": "Tosan Evbuomwan",
+      "yahooId": "10199",
       "nbaTeam": "CHA",
       "positions": "SF,PF",
       "status": "NA",
@@ -22207,6 +22947,7 @@
     },
     {
       "player": "Drew Eubanks",
+      "yahooId": "6109",
       "nbaTeam": "NYK",
       "positions": "C",
       "status": "NA",
@@ -22237,6 +22978,7 @@
     },
     {
       "player": "Jarkel Joiner",
+      "yahooId": "10207",
       "nbaTeam": "CHA",
       "positions": "PG",
       "status": "NA",
@@ -22267,6 +23009,7 @@
     },
     {
       "player": "Trey Jemison III",
+      "yahooId": "10220",
       "nbaTeam": "TOR",
       "positions": "PF,C",
       "status": "NA",
@@ -22297,6 +23040,7 @@
     },
     {
       "player": "Liam Robbins",
+      "yahooId": "10227",
       "nbaTeam": "NYK",
       "positions": "C",
       "status": "NA",

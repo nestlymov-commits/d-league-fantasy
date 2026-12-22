@@ -29,6 +29,7 @@ from sync_yahoo_public import (
     DATA_DIR,
     TST,
     extract_tables,
+    extract_yahoo_player_id,
     fetch_html,
     parse_int,
 )
@@ -151,8 +152,10 @@ def fetch_buzz_board(sort_key: str, player_lookup: dict[str, dict], limit: int =
         pct_start = parse_int(row[i_start]["text"])
 
         match = player_lookup.get(pinfo["player"].lower())
+        yid = extract_yahoo_player_id(row[i_player].get("links", [])) or (match.get("yahooId") if match else None)
         items.append({
             **pinfo,
+            "yahooId": yid,
             "pctRos": pct_ros,
             "pctStart": pct_start,
             "adds": adds,
@@ -237,10 +240,11 @@ def fetch_league_transactions(max_pages: int = 2) -> list[dict]:
             blocks = re.findall(r'<div[^>]*class="[^"]*Pbot-xs[^"]*"[^>]*>(.*?)</div>', tds[1], re.S)
             moves: list[dict] = []
             for idx, blk in enumerate(blocks):
-                pm = re.search(r'<a[^>]*href="https://sports\.yahoo\.com/nba/players/\d+"[^>]*>(.*?)</a>', blk, re.S)
+                pm = re.search(r'<a[^>]*href="https://sports\.yahoo\.com/nba/players/(\d+)"[^>]*>(.*?)</a>', blk, re.S)
                 if not pm:
                     continue
-                pname = clean_html_text(pm.group(1))
+                yid = pm.group(1)
+                pname = clean_html_text(pm.group(2))
                 pos_m = re.search(r'class="[^"]*F-position[^"]*"[^>]*>(.*?)</span>', blk, re.S)
                 pos_txt = clean_html_text(pos_m.group(1)) if pos_m else ""
                 nba_team, positions = "", ""
@@ -255,6 +259,7 @@ def fetch_league_transactions(max_pages: int = 2) -> list[dict]:
                 moves.append({
                     "action": act,  # "add" | "drop" | "trade"
                     "player": pname,
+                    "yahooId": yid,
                     "nbaTeam": nba_team,
                     "positions": positions,
                     "status": status,
