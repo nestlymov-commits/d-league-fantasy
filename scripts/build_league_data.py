@@ -403,7 +403,18 @@ def main() -> None:
                 "a": "不行。本盟採「嚴格對應制」，手中沒有該輪選秀籤即喪失保留資格；但若透過交易取得兩支第 9 輪籤，即可同時保留兩名需付第 9 輪代價的球員。",
             },
         ],
-        "hallOfFame": arch.get("hallOfFame", []),
+        "hallOfFame": [
+            (
+                {
+                    **row,
+                    "champion": f"賽季進行中（Week {current_wk}）",
+                    "regSeasonNo1": f"進行中（目前 {base['teams'][0]['name']} 領先）",
+                }
+                if row.get("season") == "2026–27"
+                else row
+            )
+            for row in arch.get("hallOfFame", [])
+        ],
     }
 
     # Build multi-year Keeper lineage across 24-25, 25-26, 26-27

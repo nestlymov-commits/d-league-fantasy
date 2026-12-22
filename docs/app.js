@@ -849,7 +849,7 @@
       const catItems = CATS.map((cat) => {
         const info = analytics.catStats[cat.key];
         const rank = info.rankMap[team.id];
-        const rawZ = (team.stats[cat.key] - info.mean) / info.std;
+        const rawZ = ((exactStatValue(cat, team.stats) ?? 0) - info.mean) / info.std;
         const z = cat.lowerBetter ? -rawZ : rawZ;
         return { cat, rank, z, val: team.stats[cat.key], rec: team.catRecords[cat.key] };
       });
@@ -1259,6 +1259,10 @@
     };
     const tSum = trends.summary || {};
 
+    const existingHasTrade = (trends.transactions || []).some((tx) => tx.type === "trade");
+    const extraTradeCount = existingHasTrade ? 0 : (state.data.trades || []).length;
+    const totalTxBadgeCount = (tSum.transactionsCount || (trends.transactions || []).length) + extraTradeCount;
+
     const topToolbar = `
       <div class="analytics-toolbar" style="margin-bottom:14px;">
         <div>
@@ -1268,7 +1272,7 @@
         <div class="segmented" id="waiverSubTabSwitch">
           <button class="${state.waiverSubTab === "radar" ? "active" : ""}" data-wtab="radar">🎯 抓放試算 & FA 池</button>
           <button class="${state.waiverSubTab === "trends" ? "active" : ""}" data-wtab="trends">🔥 全球 Trends (${tSum.hotFaCount || 0} 熱 FA)</button>
-          <button class="${state.waiverSubTab === "tx" ? "active" : ""}" data-wtab="tx">📋 本盟異動 (${tSum.transactionsCount || 0})</button>
+          <button class="${state.waiverSubTab === "tx" ? "active" : ""}" data-wtab="tx">📋 本盟異動 (${totalTxBadgeCount})</button>
         </div>
       </div>`;
 
@@ -1384,6 +1388,12 @@
 
     // ---- SUB-TAB 3: D-LEAGUE RECENT TRANSACTIONS (ADD / DROP / WAIVER / TRADE) ----
     if (state.waiverSubTab === "tx") {
+      const parseTradePlayerLabel = (raw) => {
+        const m = String(raw || "").match(/^(.+?)\s*\(([A-Z]{2,3})\s*-\s*([A-Z,]+)\)\s*$/);
+        if (m) return { player: m[1].trim(), nbaTeam: m[2], positions: m[3] };
+        const clean = String(raw || "").trim();
+        return { player: clean, nbaTeam: state.playerTeamMap.get(clean.toLowerCase()) || "", positions: "" };
+      };
       const leagueTradesAsTx = (state.data.trades || []).map((tr) => {
         const ta = getTeamById(tr.teamAId);
         const tb = getTeamById(tr.teamBId);
@@ -1397,12 +1407,17 @@
             { teamId: tb.id, teamName: tb.name },
           ],
           moves: [
-            ...(tr.teamAReceived || []).map((pn) => ({ action: "trade", player: pn, nbaTeam: state.playerTeamMap.get(pn.toLowerCase()) || "", positions: "", status: "", source: `${ta.name} 獲得` })),
-            ...(tr.teamBReceived || []).map((pn) => ({ action: "trade", player: pn, nbaTeam: state.playerTeamMap.get(pn.toLowerCase()) || "", positions: "", status: "", source: `${tb.name} 獲得` })),
+            ...(tr.teamAReceived || []).map((pn) => {
+              const info = parseTradePlayerLabel(pn);
+              return { action: "trade", ...info, status: "", source: `${ta.name} 獲得` };
+            }),
+            ...(tr.teamBReceived || []).map((pn) => {
+              const info = parseTradePlayerLabel(pn);
+              return { action: "trade", ...info, status: "", source: `${tb.name} 獲得` };
+            }),
           ],
         };
       });
-      const existingHasTrade = (trends.transactions || []).some((tx) => tx.type === "trade");
       const allTxSource = existingHasTrade ? (trends.transactions || []) : [...(trends.transactions || []), ...leagueTradesAsTx];
 
       const txItems = allTxSource.filter((tx) => {
@@ -1431,7 +1446,13 @@
                 : mv.action === "drop"
                   ? `<span class="pill pill-red">－ 釋出</span>`
                   : `<span class="pill pill-purple">⇄ 交易</span>`;
-              const inj = mv.status ? `<span class="pill ${["O", "INJ", "OFS"].includes(mv.status) ? "pill-red" : "pill-amber"}">${esc(mv.status)}</span>` : "";
+              const inj = isOutStatus(mv.status)
+                ? `<span class="pill pill-red">${esc(mv.status)}</span>`
+                : isQStatus(mv.status)
+                  ? `<span class="pill pill-amber">${esc(mv.status)}</span>`
+                  : mv.status
+                    ? `<span class="pill pill-slate">${esc(mv.status)}</span>`
+                    : "";
               const srcTag = mv.source ? `<span style="font-size:0.72rem;color:var(--text-dim);">(${esc(mv.source)})</span>` : "";
               const simBtn = mv.action === "drop" && availSet.has(mv.player)
                 ? `<button class="btn" style="padding:2px 7px;font-size:0.7rem;border-color:rgba(16,185,129,0.4);color:#6ee7b7;" data-jump-fa="${esc(mv.player)}">⚡ 撿漏試算</button>`
@@ -1559,7 +1580,7 @@
 
     // Filter FA pool
     let filtered = pool.filter((p) => {
-      if (state.waiverHealthyOnly && isInjuredStatus(p.status)) return false;
+      if (state.waiverHealthyOnly && (isInjuredStatus(p.status) || p.status === "NA")) return false;
       if (state.waiverPos !== "ALL" && !String(p.positions || "").split(",").includes(state.waiverPos)) return false;
       if (q && !(p.player.toLowerCase().includes(q) || p.nbaTeam.toLowerCase().includes(q) || p.positions.toLowerCase().includes(q))) return false;
       const pr = state.waiverPreset;
@@ -1652,7 +1673,7 @@
               <tbody>${simRows}</tbody>
             </table>
           </div>
-          ${dropObj?.avg?.pts == null ? `<div style="margin-top:9px;padding:9px 12px;border-radius:10px;background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);font-size:0.78rem;color:#fde68a;">⚠️ 提醒：預計丟掉的 <strong>${esc(dropObj.player)}</strong> 本季尚無出賽數據，下方淨變化為「純增量」參考，建議改選有實際出賽數據的替換對象比對。</div>` : ""}` : ""}
+          ${(dropObj?.avg?.pts == null || addObj?.avg?.pts == null) ? `<div style="margin-top:9px;padding:9px 12px;border-radius:10px;background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);font-size:0.78rem;color:#fde68a;">⚠️ 提醒：${dropObj?.avg?.pts == null ? `丟掉的 <strong>${esc(dropObj.player)}</strong>` : ""}${dropObj?.avg?.pts == null && addObj?.avg?.pts == null ? " 與 " : ""}${addObj?.avg?.pts == null ? `撿入的 <strong>${esc(addObj.player)}</strong>` : ""} 本季尚無出賽數據，下方淨變化僅供參考。</div>` : ""}` : ""}
       </section>
 
       <section class="panel">

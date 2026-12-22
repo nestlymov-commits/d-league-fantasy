@@ -50,6 +50,7 @@ def main() -> None:
     cw = int(d["meta"].get("completedWeeks") or 8)
     sum_w = sum(t["wins"] for t in teams)
     sum_l = sum(t["losses"] for t in teams)
+    sum_t = sum(t["ties"] for t in teams)
     standings_errs = []
     math_errs = []
     print(f"\n=== TEAMS ({len(teams)}) | completedWeeks={cw} ===")
@@ -65,6 +66,8 @@ def main() -> None:
 
     if sum_w != sum_l:
         standings_errs.append(f"Sum(W)={sum_w} != Sum(L)={sum_l}")
+    if sum_t % 2 != 0:
+        standings_errs.append(f"Sum(T)={sum_t} is odd (must be even)")
     print("  standings_errs:", standings_errs)
     print("  team_math_errs:", math_errs)
 
@@ -73,6 +76,9 @@ def main() -> None:
     live_ast_st_collisions = 0
     live_math_errs = []
     for m in live_matches:
+        sc_sum = int(m.get("scoreA") or 0) + int(m.get("scoreB") or 0) + int(m.get("ties") or 0)
+        if sc_sum != 9:
+            live_math_errs.append(("score_sum!=9", m.get("teamAId"), m.get("teamBId"), sc_sum))
         for side in ("statsA", "statsB"):
             st = m.get(side) or {}
             fgm = int(st.get("fgm") or 0)
@@ -160,6 +166,7 @@ def main() -> None:
         assert len(teams) == 12, "Expected 12 teams"
         assert not standings_errs, f"Standings conservation error: {standings_errs}"
         assert not math_errs, f"Team 9-Cat math error: {math_errs}"
+        assert len(live_matches) == 6, f"Expected 6 live matchups, got {len(live_matches)}"
         assert not live_math_errs, f"Live matchup math error: {live_math_errs}"
         assert live_ast_st_collisions < 4, f"Live matchup AST/ST column collision detected ({live_ast_st_collisions}/12 teams have st==ast)!"
         assert len(bad_names) == 0, f"Bad player names detected: {bad_names[:5]}"

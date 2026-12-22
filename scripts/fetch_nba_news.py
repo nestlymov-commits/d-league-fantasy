@@ -29,10 +29,11 @@ TST = timezone(timedelta(hours=8))
 
 
 def norm_name(s: str) -> str:
-    """Normalize player name (strip accents, punctuation, lowercase) for reliable matching."""
+    """Normalize player name (strip possessives, accents, punctuation, lowercase) for reliable matching."""
     nfkd = unicodedata.normalize("NFKD", s or "")
     ascii_only = "".join(ch for ch in nfkd if not unicodedata.combining(ch))
-    return re.sub(r"[^a-z0-9 ]+", "", ascii_only.lower()).strip()
+    ascii_only = re.sub(r"['’]s\b", "", ascii_only, flags=re.I)
+    return re.sub(r"[^a-z0-9 ]+", " ", ascii_only.lower()).strip()
 
 
 def clean_text(raw: str) -> str:
@@ -51,27 +52,35 @@ INJURY_RE = re.compile(
     re.I,
 )
 LINEUP_RE = re.compile(
-    r"\b(?:start|starting|starter|lineup|bench|minutes|available|probable|"
-    r"cleared|return|returning|back in the lineup|active|off injury report|"
-    r"double-double|triple-double|career-high|season-high|drops \d+)\b",
+    r"\b(?:starting lineup|in the starting|will start|expected to start|gets the start|"
+    r"coming off the bench|minutes restriction|cleared to play|cleared for|available to play|"
+    r"probable to play|back in the lineup|off injury report|double-double|triple-double|"
+    r"career-high|season-high|drops \d+)\b",
     re.I,
 )
 TX_RE = re.compile(
     r"\b(?:trade|traded|waived|waiver|signed|signing|contract|10-day|two-way|buyout|recall|recalled|assigned)\b",
     re.I,
 )
-NON_NBA_URL_RE = re.compile(r"/(?:nfl|wnba|mlb|nhl|college-football|college-basketball|soccer|golf|tennis|mma|boxing)/", re.I)
-NON_NBA_TXT_RE = re.compile(r"\b(?:nfl|steelers|quarterback|touchdown|wnba|college football|heisman|mlb|nhl)\b", re.I)
+NON_NBA_URL_RE = re.compile(
+    r"/(?:nfl|wnba|mlb|nhl|college-football|college-basketball|soccer|golf|tennis|mma|boxing|betting)/",
+    re.I,
+)
+NON_NBA_TXT_RE = re.compile(
+    r"\b(?:nfl|steelers|patriots|chiefs|quarterback|touchdown|mnf|wnba|chicago sky|new york liberty|"
+    r"las vegas aces|indiana fever|minnesota lynx|seattle storm|college football|cfp|heisman|mlb|nhl)\b",
+    re.I,
+)
 
 
 def classify_category(title: str, summary: str) -> str:
     txt = f"{title} {summary}"
     if INJURY_RE.search(txt):
         return "injury"
-    if LINEUP_RE.search(txt):
-        return "lineup"
     if TX_RE.search(txt):
         return "transaction"
+    if LINEUP_RE.search(txt):
+        return "lineup"
     return "news"
 
 
