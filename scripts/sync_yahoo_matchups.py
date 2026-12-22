@@ -110,7 +110,7 @@ EXTRACT_MATCHUP_JS = r"""
   const statsA = extractTeamStats(dataRows[0]);
   const statsB = extractTeamStats(dataRows[1]);
 
-  // Extract Games Played / Remaining markers like "6/42 (36 Rem)" or "0/33"
+  // Extract Games Played / Remaining markers (e.g. "6/42 (36 Rem)" or "6 / 42" in header)
   const remMatches = Array.from(bodyText.matchAll(/(\d+)\s*\/\s*(\d+)\s*\((\d+)\s*Rem\)/gi));
   let gpA = 0, remA = 0, gpB = 0, remB = 0;
   if (remMatches.length >= 2) {
@@ -123,6 +123,14 @@ EXTRACT_MATCHUP_JS = r"""
     if (simpleMatches.length >= 2) {
       remA = parseInt(simpleMatches[0][1], 10);
       remB = parseInt(simpleMatches[1][1], 10);
+    } else {
+      const gpMatches = Array.from(bodyText.matchAll(/Games\s*Played[^0-9]*(\d+)\s*\/\s*(\d+)/gi));
+      if (gpMatches.length >= 2) {
+        gpA = parseInt(gpMatches[0][1], 10);
+        remA = Math.max(0, parseInt(gpMatches[0][2], 10) - gpA);
+        gpB = parseInt(gpMatches[1][1], 10);
+        remB = Math.max(0, parseInt(gpMatches[1][2], 10) - gpB);
+      }
     }
   }
 

@@ -525,14 +525,30 @@
       cardsHtml = week9Matchups.map((m) => {
         const a = getTeamById(m.teamAId);
         const b = getTeamById(m.teamBId);
-        const totalGames = Math.max(1, m.gamesRemA + m.gamesRemB);
-        const pctA = Math.round((m.gamesRemA / totalGames) * 100);
-        const diff = m.gamesRemA - m.gamesRemB;
-        const diffBadge = diff === 0
-          ? `<span class="pill pill-slate">剩餘場次相同</span>`
-          : diff > 0
-            ? `<span class="pill pill-blue">${esc(a.name)} +${diff} 場</span>`
-            : `<span class="pill pill-amber">${esc(b.name)} +${Math.abs(diff)} 場</span>`;
+        const hasRem = (m.gamesRemA || 0) > 0 || (m.gamesRemB || 0) > 0;
+        const totalGames = Math.max(1, (m.gamesRemA || 0) + (m.gamesRemB || 0));
+        const pctA = Math.round(((m.gamesRemA || 0) / totalGames) * 100);
+        const diff = (m.gamesRemA || 0) - (m.gamesRemB || 0);
+        const diffBadge = !hasRem
+          ? `<span class="pill pill-slate">即時同步：${esc(String(meta.matchupsUpdatedAt || meta.lastUpdated || "").replace(/^2026-/, "").replace(" (TST)", ""))}</span>`
+          : diff === 0
+            ? `<span class="pill pill-slate">剩餘場次相同</span>`
+            : diff > 0
+              ? `<span class="pill pill-blue">${esc(a.name)} +${diff} 場</span>`
+              : `<span class="pill pill-amber">${esc(b.name)} +${Math.abs(diff)} 場</span>`;
+
+        const remBlock = hasRem
+          ? `<div class="games-bar-block">
+              <div class="games-bar-labels">
+                <span style="color:#7dd3fc">剩餘出賽：<strong>${m.gamesRemA}</strong> 場</span>
+                <span style="color:#fcd34d">剩餘出賽：<strong>${m.gamesRemB}</strong> 場</span>
+              </div>
+              <div class="games-bar-track">
+                <div class="games-bar-a" style="width:${pctA}%"></div>
+                <div class="games-bar-b" style="width:${100 - pctA}%"></div>
+              </div>
+            </div>`
+          : "";
 
         return `
           <article class="matchup-card">
@@ -546,8 +562,8 @@
                 <div class="matchup-team-rec">#${a.rank} · ${a.wins}-${a.losses}-${a.ties}</div>
               </div>
               <div class="matchup-score-box">
-                <div class="matchup-score-num">${m.scoreA} - ${m.scoreB}${m.ties ? `-${m.ties}` : ""}</div>
-                <div class="matchup-score-sub">即時 9-Cat 比分</div>
+                <div class="matchup-score-num"><span style="color:#38bdf8">${m.scoreA}</span> - <span style="color:#fbbf24">${m.scoreB}</span></div>
+                <div class="matchup-score-sub">即時 9-Cat${m.ties ? `｜${m.ties} 平` : ""}</div>
               </div>
               <div class="matchup-team right">
                 <div class="matchup-team-head">${avatarImg(b)}<span class="matchup-team-name">${esc(b.name)}</span></div>
@@ -555,17 +571,7 @@
               </div>
             </div>
             ${buildBoxScoreTable(a, b, m.liveStatsA, m.liveStatsB)}
-            <div class="games-bar-block">
-              <div class="games-bar-labels">
-                <span style="color:#7dd3fc">剩餘出賽：<strong>${m.gamesRemA}</strong> 場</span>
-                <span style="color:#fcd34d">剩餘出賽：<strong>${m.gamesRemB}</strong> 場</span>
-              </div>
-              <div class="games-bar-track">
-                <div class="games-bar-a" style="width:${pctA}%"></div>
-                <div class="games-bar-b" style="width:${100 - pctA}%"></div>
-              </div>
-            </div>
-            <p class="matchup-headline">${esc(m.headline)}</p>
+            ${remBlock}
             <div class="matchup-actions">
               <button class="btn" data-compare-pair="${a.id},${b.id}">⚔️ 1v1 季數據比較</button>
               <a class="btn" href="${esc(m.matchupUrl)}" target="_blank" rel="noopener noreferrer">Yahoo 對戰頁 ↗</a>
@@ -593,8 +599,8 @@
                 <div class="matchup-team-head">${avatarImg(a)}<span class="matchup-team-name">${esc(a.name)}</span></div>
               </div>
               <div class="matchup-score-box">
-                <div class="matchup-score-num">${m.scoreA} - ${m.scoreB}${m.ties ? `-${m.ties}` : ""}</div>
-                <div class="matchup-score-sub">最終比項</div>
+                <div class="matchup-score-num"><span style="color:#38bdf8">${m.scoreA}</span> - <span style="color:#fbbf24">${m.scoreB}</span></div>
+                <div class="matchup-score-sub">最終 9-Cat${m.ties ? `｜${m.ties} 平` : ""}</div>
               </div>
               <div class="matchup-team right">
                 <div class="matchup-team-head">${avatarImg(b)}<span class="matchup-team-name">${esc(b.name)}</span></div>
@@ -2232,7 +2238,7 @@
 
   async function loadData() {
     try {
-      const resp = await fetch("./data/league-data.json", { cache: "no-cache" });
+      const resp = await fetch(`./data/league-data.json?t=${Date.now()}`, { cache: "no-store" });
       if (resp.ok) return await resp.json();
     } catch {}
     if (window.__DLEAGUE_DATA__) return window.__DLEAGUE_DATA__;
@@ -2241,7 +2247,7 @@
 
   async function loadNews() {
     try {
-      const resp = await fetch("./data/nba-news.json", { cache: "no-cache" });
+      const resp = await fetch(`./data/nba-news.json?t=${Date.now()}`, { cache: "no-store" });
       if (resp.ok) return await resp.json();
     } catch {}
     if (window.__DLEAGUE_NEWS__) return window.__DLEAGUE_NEWS__;
