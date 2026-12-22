@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 14:36 (TST)",
+  "updatedAt": "2026-12-22 15:24 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,46 @@
   "rosteredHits": 28,
   "faHits": 2,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Liberty Promote Epiphanny Prince To Assistant GM",
+      "summary": "The New York Liberty promoted Epiphanny Prince to assistant general manager on Monday. Prince, a two-time All-Star, was hired as director of player and community engagement in 2024. \"In a relatively short period of time, Piph has become an integral part of our",
+      "url": "https://basketball.realgm.com/wiretap/289052/Liberty-Promote-Epiphanny-Prince-To-Assistant-GM",
+      "publishedAt": "12/22 14:31",
+      "ts": 1797921086.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "RealGM",
+      "title": "Sky Hire Roneeka Hodges As Associate Head Coach",
+      "summary": "The Chicago Sky hired Roneeka Hodges as an associate head coach under Tyler Marsh, the team announced on Monday. \"Roneeka's coaching philosophy, proven record, and ability to contribute to a winning culture will have a big influence on the Sky,\" Marsh said in ",
+      "url": "https://basketball.realgm.com/wiretap/289051/Sky-Hire-Roneeka-Hodges-As-Associate-Head-Coach",
+      "publishedAt": "12/22 14:27",
+      "ts": 1797920847.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "RealGM",
+      "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
+      "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
+      "url": "https://basketball.realgm.com/wiretap/289050/Jalen-Brunson-Day-To-Day-After-Getting-Cortisone-Shot-In-Wrist",
+      "publishedAt": "12/22 14:22",
+      "ts": 1797920559.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Josh Hart Says 'Trades Will Happen' If Knicks Don't Improve Following Loss To Cavs",
@@ -487,46 +527,6 @@
       "publishedAt": "12/21 14:13",
       "ts": 1797833606.0,
       "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "Johnny Furphy Makes Return To Pacers Lineup",
-      "summary": "The Indiana Pacers finally got some good injury news. Wing Johnny Furphy made his return to the lineup after recovering from a torn ACL he suffered last season on February 8. Furphy had spent the last couple of weeks playing for Noblesville Boom of the G Leagu",
-      "url": "https://basketball.realgm.com/wiretap/289031/Johnny-Furphy-Makes-Return-To-Pacers-Lineup",
-      "publishedAt": "12/21 11:30",
-      "ts": 1797823816.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "Cameron Boozer Nearing Return From Ankle Sprain",
-      "summary": "Memphis Grizzlies rookie Cameron Boozer is now day-to-day and closing in on a return from a right ankle sprain, coach Tuomas Iisalo said on Sunday. The No. 3 overall pick has not played since Nov. 21. Boozer was listed as doubtful for Sunday's game against the",
-      "url": "https://basketball.realgm.com/wiretap/289030/Cameron-Boozer-Nearing-Return-From-Ankle-Sprain",
-      "publishedAt": "12/21 11:05",
-      "ts": 1797822308.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cameron Boozer",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Taylor Jenkins Calls Cap Circumvention Penalties For Bucks 'A Difficult Day'",
-      "summary": "Milwaukee Bucks coach Taylor Jenkins called Sunday a difficult day for the franchise after the NBA punished the team for salary cap circumvention tied to Gary Trent Jr.'s contract. Jenkins addressed his players Sunday morning and told fans the organization is ",
-      "url": "https://basketball.realgm.com/wiretap/289029/Taylor-Jenkins-Calls-Cap-Circumvention-Penalties-For-Bucks-A-Difficult-Day",
-      "publishedAt": "12/21 11:02",
-      "ts": 1797822157.0,
-      "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
     },
