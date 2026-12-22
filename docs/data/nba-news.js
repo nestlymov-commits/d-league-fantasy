@@ -1,15 +1,50 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 21:13 (TST)",
+  "updatedAt": "2026-12-22 22:16 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 28,
-  "faHits": 5,
+  "totalItems": 38,
+  "rosteredHits": 26,
+  "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+      "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
+      "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+      "publishedAt": "12/22 22:04",
+      "ts": 1797948268.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Kevin Durant",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Gary Trent Jr. Drawing Sympathy Around NBA After Bucks Penalties",
+      "summary": "People around the NBA have sympathy for Gary Trent Jr. after the league voided the final three seasons of his contract with the Milwaukee Bucks, ESPN's Brian Windhorst said. \"And so here's the thing, as I've talked to people in the league over the last couple ",
+      "url": "https://basketball.realgm.com/wiretap/289072/Gary-Trent-Jr-Drawing-Sympathy-Around-NBA-After-Bucks-Penalties",
+      "publishedAt": "12/22 20:21",
+      "ts": 1797942074.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 294
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Josh Hart Expects Knicks Trades If Current Roster Doesn't Turn It Around",
@@ -150,24 +185,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
-      "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
-      "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
-      "publishedAt": "12/22 06:30",
-      "ts": 1797892234.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -472,29 +489,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "NBPA President Fred VanVleet Calls Gary Trent Jr. Contract Ruling A 'Slippery Slope'",
-      "summary": "National Basketball Players Association president Fred VanVleet defended Milwaukee Bucks wing Gary Trent Jr. on Sunday, calling the NBA's decision to rework his contract \"a slippery slope.\" The league cut Trent's deal as part of its salary cap circumvention ru",
-      "url": "https://basketball.realgm.com/wiretap/289034/NBPA-President-Fred-VanVleet-Calls-Gary-Trent-Jr-Contract-Ruling-A-Slippery-Slope",
-      "publishedAt": "12/21 20:22",
-      "ts": 1797855762.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Fred VanVleet",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        },
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 294
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "The Bucks were mismanaged long before they were caught cheating, and now they need an organizational overhaul",
       "summary": "Milwaukee is reportedly 'evaluating its basketball leadership structure' amid Jon Horst's suspension",
@@ -653,30 +647,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Kings landing spots: Best fits as Sacramento reportedly takes calls on Domantas Sabonis, Zach LaVine, more",
-      "summary": "The Sacramento Kings have been open for business since Scott Perry took over as general manager in 2025",
-      "url": "https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/",
-      "publishedAt": "12/18 07:29",
-      "ts": 1797550193.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Domantas Sabonis",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        },
-        {
-          "player": "Zach LaVine",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
