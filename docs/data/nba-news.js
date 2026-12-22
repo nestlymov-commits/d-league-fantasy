@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 17:54 (TST)",
+  "updatedAt": "2026-12-22 17:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
