@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 10:50 (TST)",
+  "updatedAt": "2026-12-22 12:02 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -357,53 +357,89 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Karl-Anthony Towns: Double-doubles in loss",
-      "summary": "Towns racked up 22 points (8-12 FG, 2-4 3Pt, 4-5 FT), 19 rebounds, six assists, one block and four turnovers across 36 minutes in Monday's 107-100 loss to the Cavaliers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
-      "publishedAt": "12/21 14:45",
-      "ts": 1797835500.0,
+      "title": "Pelle Larsson: Double-doubles in win",
+      "summary": "Larsson totaled 20 points (8-13 FG, 2-5 3Pt, 2-5 FT), 10 rebounds and two assists over 33 minutes in Monday's 128-122 win over the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/pelle-larsson-6013",
+      "publishedAt": "12/21 15:41",
+      "ts": 1797838860.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jaylen Wells: Doubtful to return",
-      "summary": "Wells is doubtful to return to Monday's game in New Orleans due to a neck injury. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaylen-wells-6305",
-      "publishedAt": "12/21 14:33",
-      "ts": 1797834780.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jaylen Wells",
+          "player": "Pelle Larsson",
           "status": "fa",
-          "rank": 196
+          "rank": 152
         }
       ],
       "scope": "fa"
     },
     {
       "source": "Rotowire",
-      "title": "Ja Morant: Won't return Monday",
-      "summary": "Morant (nose) won't return to Monday's game versus the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
-      "publishedAt": "12/21 14:28",
-      "ts": 1797834480.0,
+      "title": "Josh Giddey: Triple-doubles with two stocks",
+      "summary": "Giddey recorded 14 points (6-11 FG, 2-5 3Pt), 10 rebounds, 14 assists, one steal and one block over 35 minutes in Monday's 128-122 loss to the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
+      "publishedAt": "12/21 15:34",
+      "ts": 1797838440.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Ja Morant",
+          "player": "Josh Giddey",
           "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "OG Anunoby: Average outing in loss",
+      "summary": "Anunoby chipped in 15 points (6-15 FG, 3-9 3Pt), five rebounds and three assists over 34 minutes during Monday's 107-100 loss to the Cavaliers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
+      "publishedAt": "12/21 15:17",
+      "ts": 1797837420.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "OG Anunoby",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Naz Reid: Collects ninth double-double of season",
+      "summary": "Reid compiled 17 points (6-18 FG, 2-7 3Pt, 3-6 FT), 16 rebounds, three assists, one steal and two blocks across 37 minutes during Monday's 107-96 win over the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
+      "publishedAt": "12/21 15:07",
+      "ts": 1797836820.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Naz Reid",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jaylen Brown: Scores 25 points with two stocks",
+      "summary": "Brown registered 25 points (9-19 FG, 1-4 3Pt, 6-11 FT), three rebounds, two assists, one steal and one block over 32 minutes in Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "12/21 14:58",
+      "ts": 1797836280.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -426,24 +462,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "fa"
     },
     {
-      "source": "Rotowire",
-      "title": "Ja Morant: Questionable to return",
-      "summary": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
-      "publishedAt": "12/21 14:14",
-      "ts": 1797833640.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Ja Morant",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Bucks To Maintain Clear Boundaries Between Coaching Staff, Front Office",
       "summary": "Milwaukee Bucks head coach Taylor Jenkins will not be gaining more influence within the organization following the suspension of general manager Jon Horst , according to Marc Stein of The Stein Line. The team wants to maintain a clear line between the front of",
@@ -453,24 +471,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Matisse Thybulle: Will play Monday",
-      "summary": "Thybulle (knee) will play Monday against the Pacers, Dan Woike of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/matisse-thybulle-4802",
-      "publishedAt": "12/21 13:55",
-      "ts": 1797832500.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Matisse Thybulle",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
