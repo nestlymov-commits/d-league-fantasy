@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 22:16 (TST)",
+  "updatedAt": "2026-12-22 23:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,83 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 26,
   "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
+      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
+      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
+      "publishedAt": "12/22 23:45",
+      "ts": 1797954327.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Mikal Bridges",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        },
+        {
+          "player": "OG Anunoby",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        },
+        {
+          "player": "Josh Hart",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Arizona State-Washington, Pistons-Thunder on Tuesday",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-arizona-state-washington-pistons-thunder-tuesday/",
+      "publishedAt": "12/22 23:36",
+      "ts": 1797953806.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
+      "summary": "Gordon was flipped to the Clippers last week in a blockbuster deal that he said caught him 'off guard'",
+      "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
+      "publishedAt": "12/22 23:33",
+      "ts": 1797953631.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Aaron Gordon On Being Traded By Nuggets: Of Course You Take It Personally",
+      "summary": "Aaron Gordon made his LA Clippers debut on Monday night. As fate had it, Gordon's debut game for LA came against his former team, the Denver Nuggets. After his new team fell to his old team, Gordon was asked about the trade. \"Of course you take it personally. ",
+      "url": "https://basketball.realgm.com/wiretap/289073/Aaron-Gordon-On-Being-Traded-By-Nuggets-Of-Course-You-Take-It-Personally",
+      "publishedAt": "12/22 23:13",
+      "ts": 1797952435.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
@@ -64,6 +141,96 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Davion Mitchell: Orchestrates offense with nine assists",
+      "summary": "Mitchell ended with 14 points (6-8 FG, 1-2 3Pt, 1-2 FT), three rebounds and nine assists in 33 minutes during Monday's 128-122 victory over Chicago. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
+      "publishedAt": "12/22 15:47",
+      "ts": 1797925620.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Davion Mitchell",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Klay Thompson: Reaches 3,000 career three-pointers",
+      "summary": "Thompson had 18 points (5-10 FG, 4-8 3Pt, 4-4 FT), one rebound, two assists, one block and five steals in 30 minutes during Monday's 128-122 win over the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
+      "publishedAt": "12/22 15:40",
+      "ts": 1797925200.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Klay Thompson",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Bam Adebayo: Stays aggressive offensively in win",
+      "summary": "Adebayo provided 24 points (8-13 FG, 0-3 3Pt, 8-13 FT), eight rebounds, one block and one steal across 36 minutes during Monday's 128-122 victory over the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/bam-adebayo-4153",
+      "publishedAt": "12/22 15:22",
+      "ts": 1797924120.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Bam Adebayo",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Giannis Antetokounmpo: Scores 24 points before fouling out",
+      "summary": "Antetokounmpo registered 24 points (7-17 FG, 1-2 3Pt, 9-12 FT), nine rebounds, four assists and one block across 29 minutes before fouling out of Monday's 128-122 win over the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
+      "publishedAt": "12/22 15:20",
+      "ts": 1797924000.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cameron Boozer: Shooting woes in return",
+      "summary": "Boozer (ankle) recorded 11 points (3-9 FG, 0-4 3Pt, 5-6 FT), six rebounds, two assists and one block across 20 minutes off the bench during Monday's 102-90 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
+      "publishedAt": "12/22 15:19",
+      "ts": 1797923940.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Cameron Boozer",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
       "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
@@ -95,96 +262,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Donovan Clingan: Logs 13/8 line in loss",
-      "summary": "Clingan closed with 13 points (5-6 FG, 3-7 FT), eight rebounds, one block and one steal across 21 minutes during Monday's 112-95 loss to Brooklyn. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "publishedAt": "12/22 12:13",
-      "ts": 1797912780.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Ingram: Held to six points",
-      "summary": "Ingram totaled six points (1-6 FG, 1-3 3Pt, 3-3 FT), three rebounds and one steal over 24 minutes during Monday's 126-88 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-      "publishedAt": "12/22 12:13",
-      "ts": 1797912780.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Ingram",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Deni Avdija: Poor outing in defeat",
-      "summary": "Avdija recorded 12 points (5-20 FG, 0-8 3Pt, 2-7 FT), six rebounds, six assists and one steal in 32 minutes during Monday's 112-95 loss to the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
-      "publishedAt": "12/22 12:10",
-      "ts": 1797912600.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Deni Avdija",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jamal Murray: Limited workload in blowout",
-      "summary": "Murray ended Monday's 126-88 win over the Clippers with 15 points (6-14 FG, 1-5 3Pt, 2-2 FT), three rebounds, five assists and one block over 26 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-      "publishedAt": "12/22 12:09",
-      "ts": 1797912540.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jamal Murray",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Nikola Jokic: Double-double in blowout win",
-      "summary": "Jokic racked up 13 points (6-10 FG, 1-2 3Pt), eight rebounds, 12 assists and two steals in 29 minutes during Monday's 126-88 victory over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
-      "publishedAt": "12/22 12:06",
-      "ts": 1797912360.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Nikola Jokić",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
@@ -449,29 +526,6 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "RealGM",
-      "title": "Aaron Gordon Set For Clippers Debut Against Nuggets On Monday",
-      "summary": "The Denver Nuggets are set to visit the LA Clippers on Monday. When the Nuggets get to LA, a familiar face will be on the court against them. Aaron Gordon is set to make his Clippers debut against his former team. The Nuggets traded Gordon and Zeke Nnaji, alon",
-      "url": "https://basketball.realgm.com/wiretap/289036/Aaron-Gordon-Set-For-Clippers-Debut-Against-Nuggets-On-Monday",
-      "publishedAt": "12/21 21:38",
-      "ts": 1797860309.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        },
-        {
-          "player": "Zeke Nnaji",
-          "status": "fa",
-          "rank": 467
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
       "title": "Sixers Won't Trade Joel Embiid Due To Bond With Franchise, Fans",
       "summary": "The Philadelphia 76ers will not trade Joel Embiid, a source closely connected to the franchise insists to Marc Stein of The Stein Line . The source pointed to the relationship Embiid has built with the organization and its fans over more than 12 seasons since ",
       "url": "https://basketball.realgm.com/wiretap/289035/Sixers-Wont-Trade-Joel-Embiid-Due-To-Bond-With-Franchise-Fans",
@@ -647,53 +701,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA expansion: Explaining new draft, roster-building proposals as votes on Las Vegas, Seattle franchises near",
-      "summary": "A vote welcoming Las Vegas into the NBA is expected next week, with Seattle to follow in 2027",
-      "url": "https://www.cbssports.com/nba/news/nba-expansion-draft-roster-building-proposals-las-vegas-seattle/",
-      "publishedAt": "12/18 07:04",
-      "ts": 1797548667.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Kawhi Leonard injury update: Raptors star undergoes knee surgery, return to court unclear",
-      "summary": "Leonard has played in only two games since returning to Toronto",
-      "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/",
-      "publishedAt": "12/18 05:18",
-      "ts": 1797542314.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kawhi Leonard",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history",
-      "summary": "Dončić outscored the Timberwolves by himself in the opening frame on Wednesday",
-      "url": "https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/",
-      "publishedAt": "12/18 02:34",
-      "ts": 1797532463.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
