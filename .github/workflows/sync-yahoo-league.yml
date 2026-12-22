@@ -37,6 +37,7 @@ jobs:
           python scripts/sync_yahoo_matchups.py
           python scripts/sync_yahoo_public.py
           python scripts/sync_all_nba_players.py
+          python scripts/sync_yahoo_trends.py
           python scripts/fetch_nba_news.py
           python scripts/audit_data.py --strict
 

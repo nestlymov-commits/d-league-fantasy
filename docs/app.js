@@ -24,6 +24,7 @@
     data: null,
     news: null,
     allPlayers: null,
+    trends: null,
     activeTab: "standings",
     standingsSort: { col: "rank", dir: "asc" },
     trendFilter: "top6", // "top6" | "bubble" | "all"
@@ -51,6 +52,11 @@
     waiverSearch: "",
     waiverScope: "top75", // "top75" | "all"
     waiverLimit: 100,
+    waiverSubTab: "radar", // "radar" | "trends" | "tx"
+    trendBoard: "added", // "added" | "dropped" | "traded"
+    trendAvailFilter: "all", // "all" | "available" | "owned"
+    txTeamId: "ALL",
+    txTypeFilter: "all", // "all" | "add" | "drop" | "trade"
     newsFilter: "all", // "all" | "rostered" | "fa" | "injury" | "lineup"
     newsTeamId: "ALL",
     rosterViewMode: "team", // "team" | "league" | "allnba"
@@ -1088,9 +1094,227 @@
     `;
   }
 
-  // ---------- TAB 4B: WAIVER RADAR & DROP/ADD SIMULATOR ----------
+  // ---------- TAB 4B: WAIVER RADAR, YAHOO TRENDS & LEAGUE TRANSACTIONS ----------
   function renderWaivers() {
     const { teams, faPool } = state.data;
+    const trends = state.trends || {
+      updatedAt: "尚未更新",
+      summary: { mostAddedCount: 0, mostDroppedCount: 0, mostTradedCount: 0, hotFaCount: 0, dropAlertCount: 0, transactionsCount: 0 },
+      mostAdded: [],
+      mostDropped: [],
+      mostTraded: [],
+      transactions: [],
+    };
+    const tSum = trends.summary || {};
+
+    const topToolbar = `
+      <div class="analytics-toolbar" style="margin-bottom:14px;">
+        <div>
+          <h2 class="section-title">🎯 抓放雷達・Yahoo 全球 Trends・本盟異動</h2>
+          <p class="section-sub">整合加權 9-Cat 抓放試算、Yahoo 全球狂撿／狂丟趨勢（交叉比對本盟 FA），以及 D-League 近期 Add / Drop 紀錄。</p>
+        </div>
+        <div class="segmented" id="waiverSubTabSwitch">
+          <button class="${state.waiverSubTab === "radar" ? "active" : ""}" data-wtab="radar">🎯 抓放試算 & FA 池</button>
+          <button class="${state.waiverSubTab === "trends" ? "active" : ""}" data-wtab="trends">🔥 全球 Trends (${tSum.hotFaCount || 0} 熱 FA)</button>
+          <button class="${state.waiverSubTab === "tx" ? "active" : ""}" data-wtab="tx">📋 本盟異動 (${tSum.transactionsCount || 0})</button>
+        </div>
+      </div>`;
+
+    // ---- SUB-TAB 2: YAHOO GLOBAL TRENDS (MOST ADDED / DROPPED / TRADED) ----
+    if (state.waiverSubTab === "trends") {
+      const boardMap = {
+        added: { list: trends.mostAdded || [], title: "📈 Yahoo 全球狂撿飆升 Top 50（Most Added）", desc: "全球 Yahoo 玩家近期最多人 Add 的球員，綠色按鈕代表本盟目前還是 FA，點一下立刻進試算機！" },
+        dropped: { list: trends.mostDropped || [], title: "📉 Yahoo 全球狂丟跳水 Top 50（Most Dropped）", desc: "全球玩家近期大量釋出的球員；若標示本盟球隊名稱，建議檢查是否因傷報銷或輪換縮水需要止損。" },
+        traded: { list: trends.mostTraded || [], title: "🔁 Yahoo 全球交易熱度 Top 50（Most Traded）", desc: "全球玩家近期最頻繁出現在交易包裹中的球員，可作為交易市場熱度參考。" },
+      };
+      const curBoard = boardMap[state.trendBoard] || boardMap.added;
+      const filteredTrends = curBoard.list.filter((p) => {
+        if (state.trendAvailFilter === "available") return p.isAvailable;
+        if (state.trendAvailFilter === "owned") return !p.isAvailable;
+        return true;
+      });
+
+      const trendRows = filteredTrends.map((p, idx) => {
+        const stBadge = ["O", "INJ", "OFS"].includes(p.status)
+          ? `<span class="pill pill-red">${esc(p.status)}</span>`
+          : ["Q", "D", "GTD"].includes(p.status)
+            ? `<span class="pill pill-amber">${esc(p.status)}</span>`
+            : p.status === "NA"
+              ? `<span class="pill pill-slate">NA</span>`
+              : "";
+        const ownerCell = p.isAvailable
+          ? `<button class="btn" style="padding:3px 9px;font-size:0.72rem;border-color:rgba(16,185,129,0.45);color:#6ee7b7;" data-jump-fa="${esc(p.player)}">${esc(p.owner || "FA")} · ⚡試算</button>`
+          : `<button class="team-name-btn" data-roster-team="${p.teamId}" style="font-size:0.8rem;color:#7dd3fc;">🏀 ${esc(p.owner)}</button>`;
+        const netCls = p.netAdds > 0 ? "delta-pos" : p.netAdds < 0 ? "delta-neg" : "delta-zero";
+        const netTxt = p.netAdds > 0 ? `+${p.netAdds.toLocaleString()}` : p.netAdds.toLocaleString();
+        return `
+          <tr>
+            <td class="align-left"><span class="rank-badge ${idx < 3 ? "top3" : ""}">${idx + 1}</span></td>
+            <td class="align-left">
+              <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
+                <span>${esc(p.player)}</span>${stBadge}
+              </div>
+              <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank ? ` · Rank #${p.rank}` : ""}</div>
+            </td>
+            <td class="align-left">${ownerCell}</td>
+            <td class="num" style="color:#6ee7b7;font-weight:700;">+${Number(p.adds || 0).toLocaleString()}</td>
+            <td class="num" style="color:#fda4af;font-weight:700;">-${Number(p.drops || 0).toLocaleString()}</td>
+            <td class="num">${Number(p.trades || 0).toLocaleString()}</td>
+            <td class="num"><span class="${netCls}">${netTxt}</span></td>
+            <td class="num">${p.pctRos != null ? `${p.pctRos}%` : "—"} <span style="color:var(--text-dim);font-size:0.72rem;">/ ${p.pctStart != null ? `${p.pctStart}%` : "—"}</span></td>
+            <td class="num">${fmtPct(p.fgPct)}</td>
+            <td class="num">${fmtAvg(p.tpm)}</td>
+            <td class="num"><strong>${fmtAvg(p.pts)}</strong></td>
+            <td class="num">${fmtAvg(p.reb)}</td>
+            <td class="num">${fmtAvg(p.ast)}</td>
+            <td class="num">${fmtAvg(p.st)}</td>
+            <td class="num">${fmtAvg(p.blk)}</td>
+          </tr>`;
+      }).join("");
+
+      return `
+        ${topToolbar}
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">${curBoard.title}</h3>
+              <p class="section-sub">${curBoard.desc}</p>
+            </div>
+            <span class="pill pill-blue">趨勢同步：${esc(trends.updatedAt || "—")}</span>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+            <div class="segmented" id="trendBoardSwitch">
+              <button class="${state.trendBoard === "added" ? "active" : ""}" data-tboard="added">📈 狂撿飆升 (${(trends.mostAdded || []).length})</button>
+              <button class="${state.trendBoard === "dropped" ? "active" : ""}" data-tboard="dropped">📉 狂丟跳水 (${(trends.mostDropped || []).length})</button>
+              <button class="${state.trendBoard === "traded" ? "active" : ""}" data-tboard="traded">🔁 交易熱度 (${(trends.mostTraded || []).length})</button>
+            </div>
+            <div class="segmented" id="trendAvailSwitch">
+              <button class="${state.trendAvailFilter === "all" ? "active" : ""}" data-tavail="all">全部 (${curBoard.list.length})</button>
+              <button class="${state.trendAvailFilter === "available" ? "active" : ""}" data-tavail="available">🟢 只看本盟 FA (${curBoard.list.filter((p) => p.isAvailable).length})</button>
+              <button class="${state.trendAvailFilter === "owned" ? "active" : ""}" data-tavail="owned">🏀 本盟有人持有 (${curBoard.list.filter((p) => !p.isAvailable).length})</button>
+            </div>
+          </div>
+
+          ${filteredTrends.length ? `
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th class="align-left">#</th>
+                    <th class="align-left">球員</th>
+                    <th class="align-left">D-League 歸屬</th>
+                    <th>Adds</th>
+                    <th>Drops</th>
+                    <th>Trades</th>
+                    <th>淨增減</th>
+                    <th>Ros% / Start%</th>
+                    <th>FG%</th>
+                    <th>3PTM</th>
+                    <th>PTS</th>
+                    <th>REB</th>
+                    <th>AST</th>
+                    <th>ST</th>
+                    <th>BLK</th>
+                  </tr>
+                </thead>
+                <tbody>${trendRows}</tbody>
+              </table>
+            </div>` : `<p style="color:var(--text-muted);text-align:center;padding:18px 0;">目前篩選條件下沒有符合的趨勢球員。</p>`}
+        </section>
+      `;
+    }
+
+    // ---- SUB-TAB 3: D-LEAGUE RECENT TRANSACTIONS (ADD / DROP / WAIVER / TRADE) ----
+    if (state.waiverSubTab === "tx") {
+      const txItems = (trends.transactions || []).filter((tx) => {
+        if (state.txTeamId !== "ALL") {
+          const tid = Number(state.txTeamId);
+          if (tx.teamId !== tid && !(tx.teams || []).some((t) => t.teamId === tid)) return false;
+        }
+        if (state.txTypeFilter === "add") return tx.moves.some((m) => m.action === "add");
+        if (state.txTypeFilter === "drop") return tx.moves.some((m) => m.action === "drop");
+        if (state.txTypeFilter === "trade") return tx.type === "trade";
+        return true;
+      });
+
+      const availSet = new Set(
+        ((state.allPlayers && state.allPlayers.players) || [])
+          .filter((p) => p.isAvailable)
+          .map((p) => p.player)
+      );
+
+      const txCardsHtml = txItems.length
+        ? txItems.map((tx) => {
+            const tm = tx.teamId ? getTeamById(tx.teamId) : null;
+            const movesHtml = (tx.moves || []).map((mv) => {
+              const badge = mv.action === "add"
+                ? `<span class="pill pill-green">＋ 撿入</span>`
+                : mv.action === "drop"
+                  ? `<span class="pill pill-red">－ 釋出</span>`
+                  : `<span class="pill pill-purple">⇄ 交易</span>`;
+              const inj = mv.status ? `<span class="pill ${["O", "INJ", "OFS"].includes(mv.status) ? "pill-red" : "pill-amber"}">${esc(mv.status)}</span>` : "";
+              const srcTag = mv.source ? `<span style="font-size:0.72rem;color:var(--text-dim);">(${esc(mv.source)})</span>` : "";
+              const simBtn = mv.action === "drop" && availSet.has(mv.player)
+                ? `<button class="btn" style="padding:2px 7px;font-size:0.7rem;border-color:rgba(16,185,129,0.4);color:#6ee7b7;" data-jump-fa="${esc(mv.player)}">⚡ 撿漏試算</button>`
+                : "";
+              return `
+                <div class="tx-move-row">
+                  ${badge}
+                  <strong>${esc(mv.player)}</strong>
+                  <span style="font-size:0.74rem;color:var(--text-muted);">${esc(mv.nbaTeam)}${mv.positions ? ` · ${esc(mv.positions)}` : ""}</span>
+                  ${inj}
+                  ${srcTag}
+                  ${simBtn}
+                </div>`;
+            }).join("");
+
+            return `
+              <div class="tx-card">
+                <div class="tx-moves">${movesHtml}</div>
+                <div class="tx-meta">
+                  <div style="display:flex;align-items:center;gap:7px;">
+                    ${tm ? avatarImg(tm) : ""}
+                    ${tx.teamId
+                      ? `<button class="team-name-btn" data-roster-team="${tx.teamId}" style="font-size:0.84rem;">${esc(tx.teamName)}</button>`
+                      : `<strong style="font-size:0.84rem;">${esc(tx.teamName)}</strong>`}
+                  </div>
+                  <span style="font-size:0.72rem;color:var(--text-dim);font-family:var(--font-num);">${esc(tx.timestamp)}</span>
+                </div>
+              </div>`;
+          }).join("")
+        : `<p style="color:var(--text-muted);text-align:center;padding:18px 0;">目前篩選條件下沒有聯盟異動紀錄。</p>`;
+
+      return `
+        ${topToolbar}
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">📋 D-League 近期 Add / Drop / Waiver 異動紀錄（顯示 ${txItems.length} 筆）</h3>
+              <p class="section-sub">同步自 Yahoo 聯盟 Transactions 頁面；若盟友剛釋出的球員目前在 FA／Waiver 市場，可直接點「⚡ 撿漏試算」！</p>
+            </div>
+            <span class="pill pill-blue">異動同步：${esc(trends.updatedAt || "—")}</span>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+            <div class="segmented" id="txTypeSwitch">
+              <button class="${state.txTypeFilter === "all" ? "active" : ""}" data-txtype="all">全部異動</button>
+              <button class="${state.txTypeFilter === "add" ? "active" : ""}" data-txtype="add">＋ 撿人</button>
+              <button class="${state.txTypeFilter === "drop" ? "active" : ""}" data-txtype="drop">－ 釋出</button>
+              <button class="${state.txTypeFilter === "trade" ? "active" : ""}" data-txtype="trade">⇄ 交易</button>
+            </div>
+            <select id="txTeamSelect" class="select-control">
+              <option value="ALL" ${state.txTeamId === "ALL" ? "selected" : ""}>全部球隊（12 隊）</option>
+              ${teams.map((t) => `<option value="${t.id}" ${String(state.txTeamId) === String(t.id) ? "selected" : ""}>#${t.rank} ${esc(t.name)}（本季 ${t.moves} 次異動）</option>`).join("")}
+            </select>
+          </div>
+
+          <div class="tx-list">${txCardsHtml}</div>
+        </section>
+      `;
+    }
+
+    // ---- SUB-TAB 1: DROP/ADD SIMULATOR & FA RADAR ----
     const top75Pool = (faPool && faPool.players) || [];
     const allAvailPool = (state.allPlayers && state.allPlayers.players)
       ? state.allPlayers.players.filter((p) => p.isAvailable)
@@ -1192,6 +1416,19 @@
     ];
 
     return `
+      ${topToolbar}
+      <section class="panel" style="padding:12px 16px;margin-bottom:16px;background:linear-gradient(135deg,rgba(16,185,129,0.08),rgba(245,158,11,0.07));border-color:rgba(16,185,129,0.28);">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <div style="font-size:0.83rem;">
+            <strong style="color:#6ee7b7;">🔥 Yahoo 市場即時快報：</strong>
+            全球狂撿榜中有 <strong style="color:#fbbf24;">${tSum.hotFaCount || 0} 位</strong> 在本盟仍是 FA、狂丟榜中有 <strong style="color:#fda4af;">${tSum.dropAlertCount || 0} 位</strong> 為本盟現役球員，另有近期 <strong style="color:#7dd3fc;">${tSum.transactionsCount || 0} 筆</strong> D-League 抓放紀錄。
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn" style="padding:5px 10px;font-size:0.75rem;" data-wtab-jump="trends">看全球狂撿 FA ↗</button>
+            <button class="btn" style="padding:5px 10px;font-size:0.75rem;" data-wtab-jump="tx">看盟友近期異動 ↗</button>
+          </div>
+        </div>
+      </section>
       <section class="panel">
         <div class="section-head">
           <div>
@@ -2259,7 +2496,35 @@
       });
     });
 
-    // Waiver Radar events
+    // Waiver Radar, Yahoo Trends & League Transactions events
+    root.querySelectorAll("#waiverSubTabSwitch button, [data-wtab-jump]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.waiverSubTab = btn.dataset.wtab || btn.dataset.wtabJump;
+        render();
+      });
+    });
+    root.querySelectorAll("#trendBoardSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.trendBoard = btn.dataset.tboard;
+        render();
+      });
+    });
+    root.querySelectorAll("#trendAvailSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.trendAvailFilter = btn.dataset.tavail;
+        render();
+      });
+    });
+    root.querySelectorAll("#txTypeSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.txTypeFilter = btn.dataset.txtype;
+        render();
+      });
+    });
+    document.getElementById("txTeamSelect")?.addEventListener("change", (e) => {
+      state.txTeamId = e.target.value;
+      render();
+    });
     root.querySelectorAll("#waiverScopeSwitch button").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.waiverScope = btn.dataset.wscope;
@@ -2339,14 +2604,15 @@
       btn.addEventListener("click", () => {
         state.waiverAddPlayer = btn.dataset.jumpFa;
         state.waiverScope = "all";
+        state.waiverSubTab = "radar";
         state.activeTab = "waivers";
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
         showToast(`已帶入 ${btn.dataset.jumpFa} 至抓放試算機`);
       });
     });
-    // Also allow clicking rostered team badge in News to jump to Rosters tab
-    if (state.activeTab === "news") {
+    // Also allow clicking rostered team badge in News / Waivers(Trends & Tx) to jump to Rosters tab
+    if (state.activeTab === "news" || state.activeTab === "waivers") {
       root.querySelectorAll("[data-roster-team]").forEach((btn) => {
         btn.addEventListener("click", () => {
           state.rosterTeamId = Number(btn.dataset.rosterTeam);
@@ -2398,17 +2664,27 @@
     return null;
   }
 
+  async function loadTrends() {
+    try {
+      const resp = await fetch(`./data/trends.json?t=${Date.now()}`, { cache: "no-store" });
+      if (resp.ok) return await resp.json();
+    } catch {}
+    if (window.__DLEAGUE_TRENDS__) return window.__DLEAGUE_TRENDS__;
+    return null;
+  }
+
   async function init() {
     document.querySelectorAll("#mainTabs .nav-tab").forEach((btn) => {
       btn.addEventListener("click", () => { state.activeTab = btn.dataset.tab; render(); });
     });
 
     try {
-      const [data, news, allPlayers] = await Promise.all([loadData(), loadNews(), loadAllPlayers()]);
+      const [data, news, allPlayers, trends] = await Promise.all([loadData(), loadNews(), loadAllPlayers(), loadTrends()]);
       data.teams.sort((a, b) => a.rank - b.rank);
       state.data = data;
       state.news = news;
       state.allPlayers = allPlayers;
+      state.trends = trends;
 
       let savedId = null;
       try { savedId = localStorage.getItem(STORAGE_KEY); } catch {}
