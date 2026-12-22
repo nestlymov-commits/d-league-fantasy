@@ -1,15 +1,66 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 06:50 (TST)",
+  "updatedAt": "2026-12-23 07:48 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 24,
-  "faHits": 6,
+  "rosteredHits": 23,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
+      "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
+      "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell",
+      "publishedAt": "12/23 07:03",
+      "ts": 1797980627.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
+          "player": "Ajay Mitchell",
+          "status": "fa",
+          "rank": 109
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Washington-Arizona State, Pistons-Thunder on Tuesday",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
+      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-washington-arizona-state-pistons-thunder-tuesday/",
+      "publishedAt": "12/23 07:01",
+      "ts": 1797980467.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "RealGM",
+      "title": "Bucks Part Ways With Jon Horst, Begin Search For New GM",
+      "summary": "The Milwaukee Bucks have fired general manager Jon Horst, who was suspended in the NBA's salary cap circumvention case involving Gary Trent Jr., sources told ESPN. The team is starting a full search for a new general manager immediately. Horst spent 18 years w",
+      "url": "https://basketball.realgm.com/wiretap/289077/Bucks-Part-Ways-With-Jon-Horst-Begin-Search-For-New-GM",
+      "publishedAt": "12/23 06:53",
+      "ts": 1797980011.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 294
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA approves Las Vegas expansion team: What to know about 31st team, from expansion draft to where fees go",
@@ -38,6 +89,17 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Las Vegas Officially Approved As NBA's 31st Team, Will Begin Play In 2029-30",
+      "summary": "The NBA Board of Governors voted unanimously to award an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and Bill Laurie, the league announced on Tuesday. The franchise becomes the NBA's 31st team and will begin play in the 2029-30",
+      "url": "https://basketball.realgm.com/wiretap/289076/Las-Vegas-Officially-Approved-As-NBAs-31st-Team-Will-Begin-Play-In-2029-30",
+      "publishedAt": "12/23 06:30",
+      "ts": 1797978631.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -172,17 +234,6 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "CBS Sports",
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Arizona State-Washington, Pistons-Thunder on Tuesday",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-arizona-state-washington-pistons-thunder-tuesday/",
-      "publishedAt": "12/22 23:36",
-      "ts": 1797953806.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
       "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
       "summary": "Gordon was flipped to the Clippers last week in a blockbuster deal that he said caught him 'off guard'",
       "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
@@ -290,37 +341,50 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Trey Murphy: Removed from injury report",
-      "summary": "Murphy (rest) is off the injury report for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-      "publishedAt": "12/22 10:22",
-      "ts": 1797906120.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Mikel Brown: Omitted from injury report",
-      "summary": "Brown (back/rest) isn't listed on the injury report for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/mikel-brown-6929",
-      "publishedAt": "12/22 10:22",
-      "ts": 1797906120.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Day'Ron Sharpe: Iffy for Wednesday",
-      "summary": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
-      "publishedAt": "12/22 10:19",
-      "ts": 1797905940.0,
+      "title": "Cedric Coward: Iffy for Wednesday",
+      "summary": "Coward (neck) is questionable for Wednesday's game against the Raptors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
+      "publishedAt": "12/22 11:09",
+      "ts": 1797908940.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Day'Ron Sharpe",
+          "player": "Cedric Coward",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Bones Hyland: Questionable for Wednesday",
+      "summary": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/bones-hyland-5397",
+      "publishedAt": "12/22 11:00",
+      "ts": 1797908400.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Bones Hyland",
+          "status": "fa",
+          "rank": 128
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Tyler Herro: Iffy for Wednesday",
+      "summary": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
+      "publishedAt": "12/22 10:55",
+      "ts": 1797908100.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Tyler Herro",
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
@@ -330,39 +394,31 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "LeBron James: Ruled out for Wednesday",
-      "summary": "James (back) won't play in Wednesday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/22 10:14",
-      "ts": 1797905640.0,
+      "title": "Nate Ament: Questionable for Wednesday",
+      "summary": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/nate-ament-6965",
+      "publishedAt": "12/22 10:49",
+      "ts": 1797907740.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
+          "player": "Nate Ament",
+          "status": "fa",
+          "rank": 331
         }
       ],
-      "scope": "rostered"
+      "scope": "fa"
     },
     {
       "source": "Rotowire",
-      "title": "Jalen Brunson: Questionable for Wednesday",
-      "summary": "Brunson (wrist) is questionable for Wednesday's game against the Jazz, Ian Begley of SportsNet New York reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/22 10:12",
-      "ts": 1797905520.0,
+      "title": "Trey Murphy: Removed from injury report",
+      "summary": "Murphy (rest) is off the injury report for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+      "publishedAt": "12/22 10:22",
+      "ts": 1797906120.0,
       "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -518,40 +574,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Dereck Lively II Cleared For Scrimmages After Year-Long Absence",
-      "summary": "Dallas Mavericks center Dereck Lively II has been cleared for full-contact practices and scrimmages. Lively has not played in a game since Nov. 21, 2025 when he suffered a right foot injury that eventually required surgery. Lively will continue advancing throu",
-      "url": "https://basketball.realgm.com/wiretap/289039/Dereck-Lively-II-Cleared-For-Scrimmages-After-Year-Long-Absence",
-      "publishedAt": "12/22 00:52",
-      "ts": 1797871954.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Dereck Lively II",
-          "status": "fa",
-          "rank": 725
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Bucks' Gary Trent Jr. Side Deal Was Open Secret Built On Flawed Promise",
-      "summary": "Word of the Milwaukee Bucks' side deal with Gary Trent Jr. spread through the team's locker room and around the NBA last season, a Bucks source and an executive from another team told ESPN. The arrangement eventually led the NBA to find the Bucks guilty of sal",
-      "url": "https://basketball.realgm.com/wiretap/289038/Bucks-Gary-Trent-Jr-Side-Deal-Was-Open-Secret-Built-On-Flawed-Promise",
-      "publishedAt": "12/22 00:09",
-      "ts": 1797869371.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 294
-        }
-      ],
-      "scope": "fa"
-    },
-    {
       "source": "CBS Sports",
       "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
       "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
@@ -565,24 +587,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Bucks' Lillard, Turner, Trent Moves Followed Five-Minute Giannis Antetokounmpo Meeting",
-      "summary": "A conversation of less than five minutes with Giannis Antetokounmpo in late May 2025 persuaded the Milwaukee Bucks to make sweeping moves to keep their superstar, several sources who saw it told ESPN. Antetokounmpo was later traded to the Miami Heat in the 202",
-      "url": "https://basketball.realgm.com/wiretap/289037/Bucks-Lillard-Turner-Trent-Moves-Followed-Five-Minute-Giannis-Antetokounmpo-Meeting",
-      "publishedAt": "12/21 23:59",
-      "ts": 1797868783.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Giannis Antetokounmpo",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
