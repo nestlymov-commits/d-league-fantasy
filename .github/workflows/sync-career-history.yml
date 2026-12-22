@@ -1,0 +1,49 @@
+name: Backfill NBA Career Season History (Incremental)
+
+on:
+  schedule:
+    # Runs hourly at :40 UTC (fetches 60 remaining players/run until all 744 are completed, then becomes a <2s no-op)
+    - cron: "40 * * * *"
+  workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "Number of pending players to fetch in this run"
+        required: false
+        default: "80"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dleague-data-push
+  cancel-in-progress: false
+
+jobs:
+  backfill-career:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch next batch of NBA career season stats
+        run: |
+          BATCH="${{ github.event.inputs.batch_size || '60' }}"
+          python scripts/sync_career_history.py --batch-size "$BATCH"
+
+      - name: Commit & push updated career history
+        run: |
+          git config user.name "d-league-bot"
+          git config user.email "d-league-bot@users.noreply.github.com"
+          git add data/espn-id-cache.json data/player-career-history.json data/player-career-history.csv docs/data/career-history.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: backfill NBA player career season history batch"
+            git pull --rebase origin main
+            git push
+          else
+            echo "All 744 players career history already complete."
+          fi
