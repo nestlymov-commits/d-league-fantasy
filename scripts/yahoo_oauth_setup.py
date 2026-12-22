@@ -44,7 +44,13 @@ def main() -> None:
     except Exception:
         pass
 
-    code = input("\n2. 登入並點選「同意」後，請貼上畫面顯示的驗證碼 (Code): ").strip()
+    raw_code = input("\n2. 登入並點選「同意」後，請貼上驗證碼 (Code) 或整串跳轉後的網址: ").strip()
+    if "code=" in raw_code:
+        parsed = urllib.parse.urlparse(raw_code)
+        qs = urllib.parse.parse_qs(parsed.query)
+        code = (qs.get("code") or [raw_code])[0].strip()
+    else:
+        code = raw_code
 
     basic = base64.b64encode(f"{client_id}:{client_secret}".encode("utf-8")).decode("ascii")
     body = urllib.parse.urlencode({

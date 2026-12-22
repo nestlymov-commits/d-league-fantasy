@@ -62,11 +62,14 @@ def refresh_access_token() -> str:
             "Run `python scripts/yahoo_oauth_setup.py` locally first, then add them to GitHub Secrets."
         )
     basic = base64.b64encode(f"{cid}:{csec}".encode("utf-8")).decode("ascii")
-    body = urllib.parse.urlencode({
+    payload = {
         "grant_type": "refresh_token",
-        "redirect_uri": "oob",
         "refresh_token": rtok,
-    }).encode("utf-8")
+    }
+    redir = os.environ.get("YAHOO_REDIRECT_URI", "").strip()
+    if redir:
+        payload["redirect_uri"] = redir
+    body = urllib.parse.urlencode(payload).encode("utf-8")
     req = urllib.request.Request(
         TOKEN_URL,
         data=body,
