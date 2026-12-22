@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 03:06 (TST)",
+  "updatedAt": "2026-12-23 03:58 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -213,6 +213,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Caleb Wilson: Doubtful for Wednesday",
+      "summary": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "publishedAt": "12/22 19:54",
+      "ts": 1797940440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Caleb Wilson",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Smith: Ruled out for Wednesday",
+      "summary": "Smith (left calf strain) is out for Wednesday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169",
+      "publishedAt": "12/22 19:51",
+      "ts": 1797940260.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Smith",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jabari Smith: Ruled out for Wednesday",
       "summary": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
@@ -254,42 +290,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Miller: Adds 14 points in win",
-      "summary": "Miller supplied 14 points (6-12 FG, 2-7 3Pt, 0-1 FT), five rebounds and three assists over 31 minutes during Monday's 107-96 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
-      "publishedAt": "12/22 16:46",
-      "ts": 1797929160.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Miller",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Sniffs double-double in defeat",
-      "summary": "James amassed 21 points (8-16 FG, 5-10 3Pt), nine assists, five rebounds and one steal over 34 minutes during Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/22 16:38",
-      "ts": 1797928680.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
