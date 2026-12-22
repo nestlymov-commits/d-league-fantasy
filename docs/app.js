@@ -174,14 +174,15 @@
     return { catStats, allPlay };
   }
 
-  // ---------- BUMP CHART (WEEK 1–8 RANK TRAJECTORY) ----------
+  // ---------- BUMP CHART (DYNAMIC WEEKLY RANK TRAJECTORY) ----------
   function buildBumpChartSvg(teams) {
     const w = 680, h = 330;
     const padL = 42, padR = 132, padT = 26, padB = 30;
     const plotW = w - padL - padR;
     const plotH = h - padT - padB;
-    const weeks = [1, 2, 3, 4, 5, 6, 7, 8];
-    const xOf = (wk) => padL + ((wk - 1) / 7) * plotW;
+    const maxWeek = Math.max(8, ...teams.map((t) => (t.weeklyHistory || []).length));
+    const weeks = Array.from({ length: maxWeek }, (_, i) => i + 1);
+    const xOf = (wk) => padL + ((wk - 1) / Math.max(1, maxWeek - 1)) * plotW;
     const yOf = (rk) => padT + ((rk - 1) / 11) * plotH;
 
     const visibleTeams = teams.filter((t) => {
@@ -410,7 +411,7 @@
         <div class="panel" style="margin-bottom:0;">
           <div class="section-head">
             <div>
-              <h3 class="section-title">📈 Week 1–8 排名走勢圖</h3>
+              <h3 class="section-title">📈 Week 1–${state.data.meta.completedWeeks || 8} 排名走勢圖</h3>
               <p class="section-sub">點下方球隊膠囊可高亮單一球隊軌跡（滑鼠移到圓點看當週比分）。</p>
             </div>
             <div class="segmented" id="trendFilterSwitch">
@@ -510,11 +511,13 @@
 
   function renderMatchups() {
     const { week9Matchups, weeklyMatchups, meta } = state.data;
+    const curWk = meta.currentWeek || 9;
+    if (!state.matchupWeek || state.matchupWeek > curWk) state.matchupWeek = curWk;
     const wk = state.matchupWeek;
-    const isLiveWeek = wk === meta.currentWeek;
+    const isLiveWeek = wk === curWk;
 
-    const weekChips = [9, 8, 7, 6, 5, 4, 3, 2, 1].map((w) =>
-      `<button class="week-chip ${wk === w ? "active" : ""} ${w === meta.currentWeek ? "live" : ""}" data-mweek="${w}">Week ${w}</button>`
+    const weekChips = Array.from({ length: curWk }, (_, i) => curWk - i).map((w) =>
+      `<button class="week-chip ${wk === w ? "active" : ""} ${w === curWk ? "live" : ""}" data-mweek="${w}">Week ${w}</button>`
     ).join("");
 
     let cardsHtml = "";
@@ -1905,9 +1908,10 @@
 
     document.getElementById("seasonPill").textContent = state.data.meta.season;
     document.getElementById("weekPill").textContent = `Week ${state.data.meta.currentWeek}`;
-    document.getElementById("updateBadge").textContent = `更新：${state.data.meta.lastUpdated}`;
+    const updShort = String(state.data.meta.lastUpdated || "").replace(/^2026-/, "").replace(" (TST)", "");
+    document.getElementById("updateBadge").textContent = `台灣時間同步：${updShort}`;
     document.getElementById("yahooLeagueLink").href = state.data.meta.yahooUrl;
-    document.getElementById("footerMeta").textContent = `Yahoo 戰績結算：${state.data.meta.yahooTimestamp}｜即時數據更新：${state.data.meta.lastUpdated}`;
+    document.getElementById("footerMeta").textContent = `聯盟資料同步：${state.data.meta.lastUpdated}｜對戰比分同步：${state.data.meta.matchupsUpdatedAt || state.data.meta.lastUpdated}`;
 
     document.querySelectorAll("#mainTabs .nav-tab").forEach((btn) => {
       const isAct = btn.dataset.tab === state.activeTab;
@@ -2266,6 +2270,7 @@
 
       state.rosterTeamId = data.teams[0].id;
       state.waiverTeamId = state.selectedTeamId;
+      state.matchupWeek = data.meta.currentWeek || 9;
       state.h2hTeamAId = data.week9Matchups[0]?.teamAId ?? data.teams[0].id;
       state.h2hTeamBId = data.week9Matchups[0]?.teamBId ?? data.teams[1].id;
       state.tradeTeamAId = data.teams[0].id;

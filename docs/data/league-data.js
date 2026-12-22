@@ -11,7 +11,8 @@ window.__DLEAGUE_DATA__ = {
     "completedWeeks": 8,
     "lastUpdated": "2026-12-22 13:46 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 9 進行中（已更新 12/22 即時 9-Cat 比分與全聯盟 179 位球員場均數據）"
+    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-22 13:38 (TST)",
+    "matchupsUpdatedAt": "2026-12-22 13:38 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -7107,6 +7108,7 @@ window.__DLEAGUE_DATA__ = {
   "week9Matchups": [
     {
       "id": 1,
+      "week": 9,
       "teamAId": 1,
       "teamBId": 4,
       "scoreA": 2,
@@ -7152,6 +7154,7 @@ window.__DLEAGUE_DATA__ = {
     },
     {
       "id": 2,
+      "week": 9,
       "teamAId": 2,
       "teamBId": 5,
       "scoreA": 4,
@@ -7197,6 +7200,7 @@ window.__DLEAGUE_DATA__ = {
     },
     {
       "id": 3,
+      "week": 9,
       "teamAId": 3,
       "teamBId": 10,
       "scoreA": 6,
@@ -7242,6 +7246,7 @@ window.__DLEAGUE_DATA__ = {
     },
     {
       "id": 4,
+      "week": 9,
       "teamAId": 6,
       "teamBId": 7,
       "scoreA": 0,
@@ -7287,6 +7292,7 @@ window.__DLEAGUE_DATA__ = {
     },
     {
       "id": 5,
+      "week": 9,
       "teamAId": 8,
       "teamBId": 12,
       "scoreA": 3,
@@ -7332,6 +7338,7 @@ window.__DLEAGUE_DATA__ = {
     },
     {
       "id": 6,
+      "week": 9,
       "teamAId": 9,
       "teamBId": 11,
       "scoreA": 3,

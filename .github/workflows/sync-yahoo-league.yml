@@ -2,7 +2,7 @@ name: Sync Yahoo Fantasy D-League Data
 
 on:
   schedule:
-    - cron: "0 */3 * * *" # Every 3 hours (zero secrets required!)
+    - cron: "0 */3 * * *" # Every 3 hours (100% zero-secret public sync!)
   workflow_dispatch:
 
 permissions:
@@ -20,10 +20,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync public Yahoo D-League standings, 9-Cat stats, rosters & FA pool
+      - name: Install Playwright Chromium for live matchups
+        run: |
+          pip install --quiet playwright
+          playwright install chromium
+
+      - name: Sync live matchups, standings, 9-Cat stats, rosters, FA pool & NBA news
         env:
           YAHOO_LEAGUE_ID: "1116"
         run: |
+          python scripts/sync_yahoo_matchups.py
           python scripts/sync_yahoo_public.py
           python scripts/fetch_nba_news.py
           python scripts/audit_data.py --strict
@@ -34,7 +40,7 @@ jobs:
           git config user.email "d-league-bot@users.noreply.github.com"
           git add data/ docs/data/
           if ! git diff --cached --quiet; then
-            git commit -m "chore: auto-sync D-League standings, rosters, FA pool & NBA news"
+            git commit -m "chore: auto-sync D-League live matchups, standings, rosters, FA pool & NBA news"
             git push
           else
             echo "No league data changes."

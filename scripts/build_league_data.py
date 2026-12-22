@@ -35,17 +35,16 @@ def main() -> None:
     arch_path = DATA_DIR / "historical-seasons.json"
     arch = json.loads(arch_path.read_text(encoding="utf-8")) if arch_path.exists() else {"hallOfFame": [], "archivedSeasons": []}
 
-    # Update metadata
-    base["meta"]["lastUpdated"] = hist["capturedAt"]
-    base["meta"]["yahooTimestamp"] = hist["standingsTimestamp"]
-    base["meta"]["statusNote"] = "Week 9 進行中（已更新 12/22 即時 9-Cat 比分與全聯盟 179 位球員場均數據）"
+    # Update metadata accurately (distinguish league sync time vs live matchups sync time)
+    current_wk = int(hist.get("currentWeek") or base["meta"].get("currentWeek") or 9)
+    base["meta"]["currentWeek"] = current_wk
+    base["meta"]["lastUpdated"] = hist.get("capturedAt") or base["meta"].get("lastUpdated", "")
+    matchups_ts = hist.get("matchupsUpdatedAt") or hist.get("capturedAt") or base["meta"]["lastUpdated"]
+    base["meta"]["matchupsUpdatedAt"] = matchups_ts
+    base["meta"]["yahooTimestamp"] = hist.get("standingsTimestamp", base["meta"].get("yahooTimestamp", ""))
+    base["meta"]["statusNote"] = f"Week {current_wk} 進行中｜對戰比分同步：{matchups_ts}"
 
-    # Update moves & enrich rosters with season averages, ranks, and keeper tags
     team_by_id = {t["id"]: t for t in base["teams"]}
-    for tid_str, moves in hist.get("movesUpdates", {}).items():
-        tid = int(tid_str)
-        if tid in team_by_id:
-            team_by_id[tid]["moves"] = moves
 
     for tid, team in team_by_id.items():
         keeper_names = {k["player"] for k in team.get("keepers", [])}
@@ -249,20 +248,42 @@ def main() -> None:
     for idx, t in enumerate(ap_order):
         t["scheduleLuck"]["truePowerRank"] = idx + 1
 
-    # Merge Week 9 Live stats into week9Matchups
-    live_map = {(m["teamAId"], m["teamBId"]): m for m in hist["week9Live"]}
-    for m in base["week9Matchups"]:
-        live = live_map.get((m["teamAId"], m["teamBId"]))
-        if live:
-            m["scoreA"] = live["scoreA"]
-            m["scoreB"] = live["scoreB"]
-            m["ties"] = live["ties"]
-            m["gamesPlayedA"] = live["gamesPlayedA"]
-            m["gamesRemA"] = live["gamesRemA"]
-            m["gamesPlayedB"] = live["gamesPlayedB"]
-            m["gamesRemB"] = live["gamesRemB"]
-            m["liveStatsA"] = live["statsA"]
-            m["liveStatsB"] = live["statsB"]
+    # Merge current week live stats into week9Matchups (supports dynamic week rollover to Week 10+!)
+    live_list = hist.get("week9Live", [])
+    existing_meta_map = {(m["teamAId"], m["teamBId"]): m for m in base.get("week9Matchups", [])}
+    rebuilt_live = []
+    for idx, live in enumerate(live_list, start=1):
+        pair = (live["teamAId"], live["teamBId"])
+        old = existing_meta_map.get(pair) or {}
+        wk_num = live.get("week") or current_wk
+        a_team = team_by_id.get(live["teamAId"], {})
+        b_team = team_by_id.get(live["teamBId"], {})
+        default_headline = (
+            f"#{a_team.get('rank', '?')} {a_team.get('name', '')} 對決 "
+            f"#{b_team.get('rank', '?')} {b_team.get('name', '')}，"
+            f"剩餘出賽場次 {live.get('gamesRemA', 0)} vs {live.get('gamesRemB', 0)}。"
+        )
+        rebuilt_live.append({
+            "id": idx,
+            "week": wk_num,
+            "teamAId": live["teamAId"],
+            "teamBId": live["teamBId"],
+            "scoreA": live["scoreA"],
+            "scoreB": live["scoreB"],
+            "ties": live["ties"],
+            "gamesPlayedA": live.get("gamesPlayedA", 0),
+            "gamesRemA": live.get("gamesRemA", 0),
+            "gamesPlayedB": live.get("gamesPlayedB", 0),
+            "gamesRemB": live.get("gamesRemB", 0),
+            "matchupUrl": f"https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week={wk_num}&mid1={live['teamAId']}&mid2={live['teamBId']}",
+            "tag": old.get("tag") or f"Week {wk_num}",
+            "headline": old.get("headline") or default_headline,
+            "liveStatsA": live["statsA"],
+            "liveStatsB": live["statsB"],
+        })
+    if rebuilt_live:
+        base["week9Matchups"] = rebuilt_live
+    base["meta"]["completedWeeks"] = max_wk
 
     # Add historical matchups archive & latest 2026-27 league bylaws (from Notion)
     base["weeklyMatchups"] = weeks_data
