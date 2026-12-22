@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22 18:57 (TST)",
+  "updatedAt": "2026-12-22 19:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 27,
+  "rosteredHits": 26,
   "faHits": 6,
   "items": [
     {
@@ -44,6 +44,89 @@
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Austin Reaves: Struggles with shooting efficiency",
+      "summary": "Reaves racked up 16 points (5-16 FG, 0-5 3Pt, 6-8 FT), two rebounds and six assists over 37 minutes during Monday's 109-108 win over Indiana. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
+      "publishedAt": "12/22 11:54",
+      "ts": 1797911640.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Austin Reaves",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Pascal Siakam: Delivers another 20-point performance",
+      "summary": "Siakam finished Monday's 109-108 loss to the Lakers with 22 points (9-18 FG, 2-6 3Pt, 2-3 FT), five rebounds, two assists and one block over 36 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "publishedAt": "12/22 11:49",
+      "ts": 1797911340.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Pascal Siakam",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Desmond Bane: Scores team-high 30 points in rout",
+      "summary": "Bane closed Monday's 136-103 victory over the Kings with 30 points (9-13 FG, 7-9 3Pt, 5-5 FT), two rebounds, two assists and two steals across 27 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
+      "publishedAt": "12/22 11:49",
+      "ts": 1797911340.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Desmond Bane",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Domantas Sabonis: Result limited by blowout",
+      "summary": "Sabonis contributed nine points (4-6 FG, 1-1 FT), nine rebounds, two assists and one steal across 22 minutes during Monday's 136-103 loss to Orlando. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+      "publishedAt": "12/22 11:47",
+      "ts": 1797911220.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Domantas Sabonis",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Darius Acuff: Logs 17 points in blowout loss",
+      "summary": "Acuff recorded 17 points (7-19 FG, 2-5 3Pt, 1-2 FT), one rebound, six assists, one block and one steal across 29 minutes during Monday's 136-103 loss to the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
+      "publishedAt": "12/22 11:39",
+      "ts": 1797910740.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -381,96 +464,6 @@
           "player": "Gary Trent Jr.",
           "status": "fa",
           "rank": 294
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Luka Doncic: Nets 39 points with five treys",
-      "summary": "Doncic finished with 39 points (14-31 FG, 5-17 3Pt, 6-8 FT), six rebounds, seven assists and one block over 36 minutes in Monday's 109-108 win over the Pacers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/21 17:42",
-      "ts": 1797846120.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Dylan Harper: Scores 30 points with seven dimes",
-      "summary": "Harper had 30 points (11-21 FG, 2-4 3Pt, 6-6 FT), five rebounds, seven assists and one steal over 32 minutes during Monday's 118-103 victory over Milwaukee. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
-      "publishedAt": "12/21 16:38",
-      "ts": 1797842280.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Dylan Harper",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ryan Rollins: Scores 20 points with six assists",
-      "summary": "Rollins notched 20 points (8-17 FG, 2-7 3Pt, 2-2 FT), three rebounds, six assists and three steals over 33 minutes during Monday's 118-103 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ryan-rollins-5668",
-      "publishedAt": "12/21 16:34",
-      "ts": 1797842040.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Ryan Rollins",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LaMelo Ball: Nets 39 points with six treys",
-      "summary": "Ball posted 39 points (16-29 FG, 6-10 3Pt, 1-2 FT), four rebounds, seven assists, one block and one steal over 35 minutes during Monday's 119-113 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
-      "publishedAt": "12/21 16:28",
-      "ts": 1797841680.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LaMelo Ball",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Devin Booker: Erupts for 40 points in win",
-      "summary": "Booker closed with 40 points (10-29 FG, 3-10 3Pt, 17-18 FT), four rebounds, seven assists and one steal across 37 minutes during Monday's 119-113 victory over Minnesota. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
-      "publishedAt": "12/21 16:22",
-      "ts": 1797841320.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Devin Booker",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
