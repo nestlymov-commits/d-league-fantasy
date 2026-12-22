@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22 12:02 (TST)",
+  "updatedAt": "2026-12-22 13:01 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 49,
-  "rosteredHits": 27,
-  "faHits": 3,
+  "rosteredHits": 28,
+  "faHits": 2,
   "items": [
     {
       "source": "CBS Sports",
@@ -356,89 +356,90 @@
     },
     {
       "source": "Rotowire",
-      "title": "Pelle Larsson: Double-doubles in win",
-      "summary": "Larsson totaled 20 points (8-13 FG, 2-5 3Pt, 2-5 FT), 10 rebounds and two assists over 33 minutes in Monday's 128-122 win over the Bulls. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/pelle-larsson-6013",
-      "publishedAt": "12/21 15:41",
-      "ts": 1797838860.0,
+      "title": "Dylan Harper: Scores 30 points with seven dimes",
+      "summary": "Harper had 30 points (11-21 FG, 2-4 3Pt, 6-6 FT), five rebounds, seven assists and one steal over 32 minutes during Monday's 118-103 victory over Milwaukee. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
+      "publishedAt": "12/21 16:38",
+      "ts": 1797842280.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Pelle Larsson",
-          "status": "fa",
-          "rank": 152
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Josh Giddey: Triple-doubles with two stocks",
-      "summary": "Giddey recorded 14 points (6-11 FG, 2-5 3Pt), 10 rebounds, 14 assists, one steal and one block over 35 minutes in Monday's 128-122 loss to the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
-      "publishedAt": "12/21 15:34",
-      "ts": 1797838440.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Josh Giddey",
+          "player": "Dylan Harper",
           "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "OG Anunoby: Average outing in loss",
-      "summary": "Anunoby chipped in 15 points (6-15 FG, 3-9 3Pt), five rebounds and three assists over 34 minutes during Monday's 107-100 loss to the Cavaliers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
-      "publishedAt": "12/21 15:17",
-      "ts": 1797837420.0,
+      "title": "Ryan Rollins: Scores 20 points with six assists",
+      "summary": "Rollins notched 20 points (8-17 FG, 2-7 3Pt, 2-2 FT), three rebounds, six assists and three steals over 33 minutes during Monday's 118-103 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ryan-rollins-5668",
+      "publishedAt": "12/21 16:34",
+      "ts": 1797842040.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "OG Anunoby",
+          "player": "Ryan Rollins",
           "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
+          "teamId": 10,
+          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Naz Reid: Collects ninth double-double of season",
-      "summary": "Reid compiled 17 points (6-18 FG, 2-7 3Pt, 3-6 FT), 16 rebounds, three assists, one steal and two blocks across 37 minutes during Monday's 107-96 win over the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
-      "publishedAt": "12/21 15:07",
-      "ts": 1797836820.0,
+      "title": "LaMelo Ball: Nets 39 points with six treys",
+      "summary": "Ball posted 39 points (16-29 FG, 6-10 3Pt, 1-2 FT), four rebounds, seven assists, one block and one steal over 35 minutes during Monday's 119-113 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
+      "publishedAt": "12/21 16:28",
+      "ts": 1797841680.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Naz Reid",
+          "player": "LaMelo Ball",
           "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Jaylen Brown: Scores 25 points with two stocks",
-      "summary": "Brown registered 25 points (9-19 FG, 1-4 3Pt, 6-11 FT), three rebounds, two assists, one steal and one block over 32 minutes in Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
-      "publishedAt": "12/21 14:58",
-      "ts": 1797836280.0,
+      "title": "Devin Booker: Erupts for 40 points in win",
+      "summary": "Booker closed with 40 points (10-29 FG, 3-10 3Pt, 17-18 FT), four rebounds, seven assists and one steal across 37 minutes during Monday's 119-113 victory over Minnesota. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+      "publishedAt": "12/21 16:22",
+      "ts": 1797841320.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Jaylen Brown",
+          "player": "Devin Booker",
           "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jeremiah Fears: Rips away six steals",
+      "summary": "Fears tallied 16 points (8-16 FG, 0-2 3Pt, 0-2 FT), three rebounds, five assists, six steals and one block over 36 minutes in Monday's 102-90 loss to the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
+      "publishedAt": "12/21 16:16",
+      "ts": 1797840960.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Jeremiah Fears",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
