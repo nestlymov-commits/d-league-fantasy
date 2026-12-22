@@ -2,7 +2,7 @@ name: Sync Yahoo Fantasy D-League Data
 
 on:
   schedule:
-    - cron: "0 */3 * * *" # Every 3 hours
+    - cron: "0 */3 * * *" # Every 3 hours (zero secrets required!)
   workflow_dispatch:
 
 permissions:
@@ -20,15 +20,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync Yahoo Fantasy API (Standings, Live Matchups, Rosters, FA Pool)
+      - name: Sync public Yahoo D-League standings, 9-Cat stats, rosters & FA pool
         env:
-          YAHOO_CLIENT_ID: ${{ secrets.YAHOO_CLIENT_ID }}
-          YAHOO_CLIENT_SECRET: ${{ secrets.YAHOO_CLIENT_SECRET }}
-          YAHOO_REFRESH_TOKEN: ${{ secrets.YAHOO_REFRESH_TOKEN }}
-          YAHOO_REDIRECT_URI: ${{ secrets.YAHOO_REDIRECT_URI }}
           YAHOO_LEAGUE_ID: "1116"
         run: |
-          python scripts/sync_yahoo_api.py
+          python scripts/sync_yahoo_public.py
           python scripts/fetch_nba_news.py
 
       - name: Commit & push updated league data
@@ -37,8 +33,8 @@ jobs:
           git config user.email "d-league-bot@users.noreply.github.com"
           git add data/ docs/data/
           if ! git diff --cached --quiet; then
-            git commit -m "chore: auto-sync Yahoo Fantasy D-League data & FA pool"
+            git commit -m "chore: auto-sync D-League standings, rosters, FA pool & NBA news"
             git push
           else
-            echo "No Yahoo league changes."
+            echo "No league data changes."
           fi
