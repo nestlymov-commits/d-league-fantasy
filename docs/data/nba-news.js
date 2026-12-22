@@ -1,15 +1,26 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 04:55 (TST)",
+  "updatedAt": "2026-12-23 05:43 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 26,
+  "rosteredHits": 25,
   "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA Hater Report: Going full Grinch with everything I despise about the league I cover",
+      "summary": "Just in time for the holidays, Brad Botkin is as cuddly as a cactus",
+      "url": "https://www.cbssports.com/nba/news/nba-hater-report-full-grinch/",
+      "publishedAt": "12/23 04:34",
+      "ts": 1797971646.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "CBS Sports",
       "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
@@ -683,36 +694,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA rumors: Joel Embiid dismisses trade rumblings; Cavs insist they won't move Donovan Mitchell, Evan Mobley",
-      "summary": "We're just under two months from the deadline, but the trade market is already heating up",
-      "url": "https://www.cbssports.com/nba/news/nba-rumors-joel-embiid-trade-cavaliers-donovan-mitchell-evan-mobley/",
-      "publishedAt": "12/19 00:05",
-      "ts": 1797609933.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Mitchell",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        },
-        {
-          "player": "Evan Mobley",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        },
-        {
-          "player": "Joel Embiid",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
