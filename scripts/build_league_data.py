@@ -111,12 +111,15 @@ def main() -> None:
                 k["actualRoundValue"] = None
                 k["roundSurplus"] = None
 
-    # Build weekly stats lookup from Weeks 1..8 (exact 48 matchups)
+    # Build weekly stats lookup from all completed weeks
     weeks_data = hist["weeks1to8"]
-    week_team_stats = {w: {} for w in range(1, 9)}
-    week_team_results = {w: {} for w in range(1, 9)}
+    completed_weeks_nums = sorted({m["week"] for m in weeks_data})
+    max_wk = max(completed_weeks_nums) if completed_weeks_nums else 8
+    recent_start = max(1, max_wk - 2)
+    week_team_stats = {w: {} for w in completed_weeks_nums}
+    week_team_results = {w: {} for w in completed_weeks_nums}
 
-    # Also accumulate exact shooting volume (fgm/fga, ftm/fta) across Weeks 1..8
+    # Also accumulate exact shooting volume (fgm/fga, ftm/fta) across completed weeks
     vol = {tid: {"fgm": 0, "fga": 0, "ftm": 0, "fta": 0} for tid in team_by_id}
 
     for m in weeks_data:
@@ -128,10 +131,10 @@ def main() -> None:
         week_team_results[w][b_id] = {"oppId": a_id, "w": m["scoreB"], "l": m["scoreA"], "t": m["ties"]}
 
         for tid, st in ((a_id, m["statsA"]), (b_id, m["statsB"])):
-            vol[tid]["fgm"] += st["fgm"]
-            vol[tid]["fga"] += st["fga"]
-            vol[tid]["ftm"] += st["ftm"]
-            vol[tid]["fta"] += st["fta"]
+            vol[tid]["fgm"] += int(st.get("fgm") or 0)
+            vol[tid]["fga"] += int(st.get("fga") or 0)
+            vol[tid]["ftm"] += int(st.get("ftm") or 0)
+            vol[tid]["fta"] += int(st.get("fta") or 0)
 
     for tid, team in team_by_id.items():
         team["stats"]["fgm"] = vol[tid]["fgm"]
@@ -139,21 +142,20 @@ def main() -> None:
         team["stats"]["ftm"] = vol[tid]["ftm"]
         team["stats"]["fta"] = vol[tid]["fta"]
 
-    # Compute Week-by-Week Cumulative Standings (Rank 1..12 each week),
-    # True Week-by-Week All-Play (Expected Wins & Schedule Luck), and Last 3 Weeks Form (Weeks 6..8)
+    # Compute Week-by-Week Cumulative Standings, Schedule Luck, and Last 3 Weeks Form
     cum = {tid: {"w": 0, "l": 0, "t": 0} for tid in team_by_id}
     weekly_history = {tid: [] for tid in team_by_id}
     allplay_totals = {tid: {"expW": 0.0, "expL": 0.0, "expT": 0.0, "apW": 0, "apL": 0, "apT": 0} for tid in team_by_id}
     recent3 = {tid: {"w": 0, "l": 0, "t": 0} for tid in team_by_id}
 
-    for w in range(1, 9):
+    for w in completed_weeks_nums:
         # 1. Update cumulative actual W-L-T
         for tid in team_by_id:
             r = week_team_results[w][tid]
             cum[tid]["w"] += r["w"]
             cum[tid]["l"] += r["l"]
             cum[tid]["t"] += r["t"]
-            if w >= 6:
+            if w >= recent_start:
                 recent3[tid]["w"] += r["w"]
                 recent3[tid]["l"] += r["l"]
                 recent3[tid]["t"] += r["t"]
@@ -213,15 +215,14 @@ def main() -> None:
                 "pts": st_a["pts"],
             })
 
-    # Verify Week 8 cumulative matches official standings
+    # Compute Schedule Luck & Last 3 Weeks form (warn instead of crashing if Yahoo standings lag mid-rollover)
     for tid, team in team_by_id.items():
-        assert cum[tid]["w"] == team["wins"], f"Wins mismatch for {team['name']}: {cum[tid]['w']} vs {team['wins']}"
-        assert cum[tid]["l"] == team["losses"], f"Losses mismatch for {team['name']}: {cum[tid]['l']} vs {team['losses']}"
-        assert cum[tid]["t"] == team["ties"], f"Ties mismatch for {team['name']}: {cum[tid]['t']} vs {team['ties']}"
+        if (cum[tid]["w"], cum[tid]["l"], cum[tid]["t"]) != (team["wins"], team["losses"], team["ties"]):
+            print(f"[WARN] Cumulative history ({cum[tid]['w']}-{cum[tid]['l']}-{cum[tid]['t']}) differs from Yahoo standings ({team['wins']}-{team['losses']}-{team['ties']}) for {team['name']}")
 
         ap = allplay_totals[tid]
         exp_pts = ap["expW"] + 0.5 * ap["expT"]
-        act_pts = team["wins"] + 0.5 * team["ties"]
+        act_pts = cum[tid]["w"] + 0.5 * cum[tid]["t"]
         r3 = recent3[tid]
         r3_tot = r3["w"] + r3["l"] + r3["t"]
 
