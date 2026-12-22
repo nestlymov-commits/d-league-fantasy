@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: dleague-data-push
+  cancel-in-progress: false
+
 jobs:
   update-news:
     runs-on: ubuntu-latest
@@ -30,6 +34,7 @@ jobs:
           git add data/nba-news.json docs/data/nba-news.json docs/data/nba-news.js
           if ! git diff --cached --quiet; then
             git commit -m "chore: auto-update NBA player news"
+            git pull --rebase origin main
             git push
           else
             echo "No news changes."

@@ -1,0 +1,55 @@
+name: Sync Live Matchups (Game Hours 30m)
+
+on:
+  schedule:
+    # Taiwan Time (UTC+8):
+    # 08:00 - 14:30 (UTC 00:00 - 06:30): every 30 minutes during NBA live games & post-game settlement
+    - cron: "*/30 0-6 * * *"
+    # 02:00 & 05:00 (UTC 18:00, 21:00): weekend / early tip-off NBA games
+    - cron: "0 18,21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dleague-data-push
+  cancel-in-progress: false
+
+jobs:
+  sync-live-matchups:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install --quiet playwright
+          playwright install chromium
+
+      - name: Sync 6 live matchups & rebuild league bundle
+        env:
+          YAHOO_LEAGUE_ID: "1116"
+        run: |
+          python scripts/sync_yahoo_matchups.py
+          python scripts/build_league_data.py
+          python scripts/audit_data.py --strict
+
+      - name: Commit & push updated live matchups
+        run: |
+          git config user.name "d-league-bot"
+          git config user.email "d-league-bot@users.noreply.github.com"
+          git add data/weekly-history.json data/league-data.json docs/data/league-data.json docs/data/league-data.js
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-sync D-League live matchups"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No live matchup changes."
+          fi

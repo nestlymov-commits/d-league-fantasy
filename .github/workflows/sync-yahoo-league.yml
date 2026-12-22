@@ -2,11 +2,15 @@ name: Sync Yahoo Fantasy D-League Data
 
 on:
   schedule:
-    - cron: "0 */3 * * *" # Every 3 hours (100% zero-secret public sync!)
+    - cron: "10 */3 * * *" # Every 3 hours at :10 UTC (offset from live matchups & hourly news)
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: dleague-data-push
+  cancel-in-progress: false
 
 jobs:
   sync-yahoo:
@@ -43,6 +47,7 @@ jobs:
           git add data/ docs/data/
           if ! git diff --cached --quiet; then
             git commit -m "chore: auto-sync D-League live matchups, standings, rosters, FA pool & NBA news"
+            git pull --rebase origin main
             git push
           else
             echo "No league data changes."
