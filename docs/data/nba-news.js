@@ -1,26 +1,15 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 16:22 (TST)",
+  "updatedAt": "2026-12-22 16:31 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 44,
-  "rosteredHits": 26,
+  "totalItems": 40,
+  "rosteredHits": 27,
   "faHits": 6,
   "items": [
-    {
-      "source": "RealGM",
-      "title": "Sky Hire Roneeka Hodges As Associate Head Coach",
-      "summary": "The Chicago Sky hired Roneeka Hodges as an associate head coach under Tyler Marsh, the team announced on Monday. \"Roneeka's coaching philosophy, proven record, and ability to contribute to a winning culture will have a big influence on the Sky,\" Marsh said in ",
-      "url": "https://basketball.realgm.com/wiretap/289051/Sky-Hire-Roneeka-Hodges-As-Associate-Head-Coach",
-      "publishedAt": "12/22 14:27",
-      "ts": 1797920847.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
     {
       "source": "RealGM",
       "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
@@ -46,7 +35,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289049/Josh-Hart-Says-Trades-Will-Happen-If-Knicks-Dont-Improve-Following-Loss-To-Cavs",
       "publishedAt": "12/22 14:08",
       "ts": 1797919690.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Josh Hart",
@@ -82,7 +71,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289048/LeBron-James-In-Good-Standing-With-Nike-Discussing-Exit-From-Futures-League",
       "publishedAt": "12/22 06:29",
       "ts": 1797892161.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "LeBron James",
@@ -134,17 +123,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Today's top games to watch, best bets, odds: Patriots vs. Chiefs on MNF, Kings vs. Magic and more",
-      "summary": "Find best bets and props for the biggest games in sports on Monday from the SportsLine Projection Model and top CBS Sports experts",
-      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-patriots-vs-chiefs-on-mnf-kings-vs-magic-and-more/",
-      "publishedAt": "12/22 04:30",
-      "ts": 1797885018.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -275,17 +253,6 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "CBS Sports",
-      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks on December 21",
-      "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-      "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-on-december-21/",
-      "publishedAt": "12/22 00:07",
-      "ts": 1797869274.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
       "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
       "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
       "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/",
@@ -309,7 +276,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289037/Bucks-Lillard-Turner-Trent-Moves-Followed-Five-Minute-Giannis-Antetokounmpo-Meeting",
       "publishedAt": "12/21 23:59",
       "ts": 1797868783.0,
-      "category": "lineup",
+      "category": "transaction",
       "matchedPlayers": [
         {
           "player": "Giannis Antetokounmpo",
@@ -426,7 +393,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
       "publishedAt": "12/21 17:42",
       "ts": 1797846120.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Luka Dončić",
@@ -444,7 +411,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
       "publishedAt": "12/21 16:38",
       "ts": 1797842280.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Dylan Harper",
@@ -462,7 +429,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.rotowire.com//basketball/player/ryan-rollins-5668",
       "publishedAt": "12/21 16:34",
       "ts": 1797842040.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Ryan Rollins",
@@ -480,7 +447,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
       "publishedAt": "12/21 16:28",
       "ts": 1797841680.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "LaMelo Ball",
@@ -498,7 +465,7 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
       "publishedAt": "12/21 16:22",
       "ts": 1797841320.0,
-      "category": "lineup",
+      "category": "news",
       "matchedPlayers": [
         {
           "player": "Devin Booker",
@@ -615,17 +582,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Today's top games to watch, best bets, odds: No. 9 Indiana at No. 8 BYU in CFP, Warriors at Raptors and more",
-      "summary": "Find best bets and props for the biggest games in sports on Friday from the SportsLine Projection Model and top CBS Sports experts",
-      "url": "https://www.cbssports.com/betting/news/todays-top-games-to-watch-best-bets-odds-no-9-indiana-at-no-8-byu-in-cfp-warriors-at-raptors-and-more/",
-      "publishedAt": "12/19 04:30",
-      "ts": 1797625811.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -777,8 +733,15 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/18 02:34",
       "ts": 1797532463.0,
       "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
     }
   ]
 };
