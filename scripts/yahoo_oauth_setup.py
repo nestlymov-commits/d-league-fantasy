@@ -34,6 +34,7 @@ def main() -> None:
         "client_id": client_id,
         "redirect_uri": redirect_uri,
         "response_type": "code",
+        "scope": "fspt-r",
         "language": "zh-hant-tw",
     })
     url = f"{AUTH_URL}?{params}"
