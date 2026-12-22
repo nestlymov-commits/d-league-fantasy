@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 13:59 (TST)",
+  "updatedAt": "2026-12-22 14:36 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,24 @@
   "rosteredHits": 28,
   "faHits": 2,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Josh Hart Says 'Trades Will Happen' If Knicks Don't Improve Following Loss To Cavs",
+      "summary": "Josh Hart said that the New York Knicks will need to make moves if they don't start winning following their 107-100 loss to the Cleveland Cavaliers on Monday night. \"Right now, we're underachieving,\" Hart said. \"And when you're in those positions, you know cha",
+      "url": "https://basketball.realgm.com/wiretap/289049/Josh-Hart-Says-Trades-Will-Happen-If-Knicks-Dont-Improve-Following-Loss-To-Cavs",
+      "publishedAt": "12/22 14:08",
+      "ts": 1797919690.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Josh Hart",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
@@ -511,24 +529,6 @@
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "Joel Embiid To Be Reevaluated In One Week With Ankle Injury",
-      "summary": "Joel Embiid will miss Monday's game for the Philadelphia 76ers against the Charlotte Hornets with a left ankle sprain and bone bruise, a league source told ESPN's Kris Rhim. Embiid will be reevaluated in one week. Embiid rolled his left ankle in the first quar",
-      "url": "https://basketball.realgm.com/wiretap/289028/Joel-Embiid-To-Be-Reevaluated-In-One-Week-With-Ankle-Injury",
-      "publishedAt": "12/21 06:18",
-      "ts": 1797805114.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Joel Embiid",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",

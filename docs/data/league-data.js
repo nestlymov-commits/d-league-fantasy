@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 9,
     "completedWeeks": 8,
-    "lastUpdated": "2026-12-22 13:58 (TST)",
+    "lastUpdated": "2026-12-22 14:35 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-22 13:57 (TST)",
-    "matchupsUpdatedAt": "2026-12-22 13:57 (TST)"
+    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-22 14:35 (TST)",
+    "matchupsUpdatedAt": "2026-12-22 14:35 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -10017,7 +10017,7 @@ window.__DLEAGUE_DATA__ = {
     }
   ],
   "faPool": {
-    "updatedAt": "2026-12-22 13:58 (TST)",
+    "updatedAt": "2026-12-22 14:35 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -11282,7 +11282,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 226,
-        "pctRos": 12,
+        "pctRos": 11,
         "fgm": 2.6,
         "fga": 5.9,
         "fgPct": 0.446,
