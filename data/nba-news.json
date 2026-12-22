@@ -1,14 +1,32 @@
 {
-  "updatedAt": "2026-12-23 01:54 (TST)",
+  "updatedAt": "2026-12-23 02:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 26,
+  "rosteredHits": 27,
   "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+      "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+      "publishedAt": "12/23 02:14",
+      "ts": 1797963278.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Josh Hart",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
@@ -667,17 +685,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "2027 NBA Mock Draft: Tyran Stokes maintains No. 1 spot, Illinois phenom Quentin Coleman jumps to No. 2",
-      "summary": "One consistent about the 2027 NBA Draft has been Kansas star Tyran Stokes' place at the top. The money of college basketball and revamped lottery odds have made the rest of the draft tricky to project",
-      "url": "https://www.cbssports.com/nba/news/nba-mock-draft-2027-tyran-stokes-quentin-coleman-caleb-holt/",
-      "publishedAt": "12/19 02:57",
-      "ts": 1797620228.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",
