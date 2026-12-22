@@ -1,0 +1,53 @@
+{
+  "league": {
+    "name": "D-League",
+    "platform": "Yahoo Fantasy Basketball",
+    "league_id": "1116",
+    "url": "https://basketball.fantasysports.yahoo.com/nba/1116",
+    "custom_url": "https://basketball.fantasysports.yahoo.com/league/doggytw",
+    "season": "2026-27",
+    "public": true
+  },
+  "user": {
+    "team_name": null,
+    "is_commissioner": null
+  },
+  "settings": {
+    "scoring_type": "Head-to-Head - Categories",
+    "num_teams": 12,
+    "categories": ["FG%", "FT%", "3PTM", "PTS", "REB", "AST", "ST", "BLK", "TO"],
+    "roster_positions": [
+      "PG", "SG", "G", "SF", "PF", "F", "C", "C", "FC", "Util", "Util",
+      "BN", "BN", "IL", "IL"
+    ],
+    "max_acquisitions_per_week": 4,
+    "weekly_deadline": "Daily - Today",
+    "waiver_type": "Continual rolling list",
+    "waiver_time_days": 1,
+    "allow_injured_direct_to_il": true,
+    "trade_deadline": "2027-03-18",
+    "trade_review": "League Votes",
+    "trade_reject_days": 1,
+    "allow_draft_pick_trades": true,
+    "keeper_enabled": true,
+    "playoff_teams": 6,
+    "playoff_weeks": [21, 22, 23],
+    "playoff_end_date": "2027-04-11",
+    "playoff_reseeding": true,
+    "playoff_tiebreaker": "Higher seed wins"
+  },
+  "teams": [
+    "新波瀬輔",
+    "JANE DOE",
+    "Ball don’t lie",
+    "會長Jason🔩",
+    "我只有七塊錢",
+    "鵝城縣長馬邦德",
+    "結束バンド",
+    "Safe Chess",
+    "謙卑的鐵匠",
+    "MARS",
+    "Booker能吧",
+    "一哭二鬧三上優雅"
+  ]
+}

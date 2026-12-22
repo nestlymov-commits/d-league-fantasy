@@ -1,0 +1,167 @@
+{
+  "hallOfFame": [
+    {
+      "season": "2026–27",
+      "leagueId": "1116",
+      "url": "https://basketball.fantasysports.yahoo.com/nba/1116",
+      "champion": "賽季進行中（Week 9）",
+      "runnerUp": "—",
+      "thirdPlace": "—",
+      "regSeasonNo1": "進行中（目前 新波瀬輔 領先）",
+      "note": "季後賽將於 Week 21–23 開打"
+    },
+    {
+      "season": "2025–26",
+      "leagueId": "13607",
+      "url": "https://basketball.fantasysports.yahoo.com/2025/nba/13607",
+      "champion": "Booker能吧",
+      "runnerUp": "會長",
+      "thirdPlace": "Ball don’t lie",
+      "regSeasonNo1": "Less Salt (113-74-2)",
+      "note": "第 4 種子 Booker能吧 季後賽逆襲奪冠；全聯盟共保留 15 位 Keeper"
+    },
+    {
+      "season": "2024–25",
+      "leagueId": "2235",
+      "url": "https://basketball.fantasysports.yahoo.com/2024/nba/2235",
+      "champion": "結束バンド",
+      "runnerUp": "鈴北伍金郎",
+      "thirdPlace": "會長",
+      "regSeasonNo1": "結束バンド (112-65-3)",
+      "note": "Keeper 制度元年（共 18 位 Keeper）；結束バンド 例行賽與季後賽雙冠"
+    },
+    {
+      "season": "2023–24",
+      "leagueId": "7902",
+      "url": "https://basketball.fantasysports.yahoo.com/2023/nba/7902",
+      "champion": "Chief",
+      "runnerUp": "Ball don’t lie",
+      "thirdPlace": "YJ",
+      "regSeasonNo1": "Ball don’t lie (145-104-3)",
+      "note": "純重抽賽季（尚未啟用 Keeper 制度）；第 2 種子 Chief 奪冠"
+    },
+    {
+      "season": "2022–23",
+      "leagueId": "121619",
+      "url": "https://basketball.fantasysports.yahoo.com/league/doggytw/2022",
+      "champion": "新波瀬輔",
+      "runnerUp": "阿笠洗象🐘",
+      "thirdPlace": "傑尼龜頭痛",
+      "regSeasonNo1": "（詳情需登入檢視）",
+      "note": "來自 Yahoo All-Time 公開頒獎台紀錄"
+    }
+  ],
+  "archivedSeasons": [
+    {
+      "season": "2025–26",
+      "leagueId": "13607",
+      "url": "https://basketball.fantasysports.yahoo.com/2025/nba/13607",
+      "draftUrl": "https://basketball.fantasysports.yahoo.com/2025/nba/13607/draftresults",
+      "champion": "Booker能吧",
+      "runnerUp": "會長",
+      "thirdPlace": "Ball don’t lie",
+      "regSeasonNo1": "Less Salt (113-74-2)",
+      "finalStandings": [
+        { "rank": 1, "teamName": "Booker能吧", "record": "110-78-1", "winPct": ".585", "playoffSeed": 4 },
+        { "rank": 2, "teamName": "會長", "record": "113-75-1", "winPct": ".601", "playoffSeed": 2 },
+        { "rank": 3, "teamName": "Ball don’t lie", "record": "110-78-1", "winPct": ".585", "playoffSeed": 3 },
+        { "rank": 4, "teamName": "Less Salt", "record": "113-74-2", "winPct": ".603", "playoffSeed": 1 },
+        { "rank": 5, "teamName": "鵝城縣長馬邦德", "record": "104-84-1", "winPct": ".553", "playoffSeed": 5 },
+        { "rank": 6, "teamName": "MARS", "record": "99-87-3", "winPct": ".532", "playoffSeed": 6 },
+        { "rank": 7, "teamName": "新波瀬輔", "record": "98-88-3", "winPct": ".526", "playoffSeed": null },
+        { "rank": 8, "teamName": "一哭二鬧三上優雅", "record": "93-93-3", "winPct": ".500", "playoffSeed": null },
+        { "rank": 9, "teamName": "JANE DOE", "record": "87-101-1", "winPct": ".463", "playoffSeed": null },
+        { "rank": 10, "teamName": "結束バンド", "record": "67-118-4", "winPct": ".365", "playoffSeed": null },
+        { "rank": 11, "teamName": "我只有七塊錢", "record": "58-131-0", "winPct": ".307", "playoffSeed": null },
+        { "rank": 12, "teamName": "謙卑的鐵匠", "record": "72-117-0", "winPct": ".381", "playoffSeed": null }
+      ],
+      "keepers": [
+        { "teamName": "Booker能吧", "player": "Tyler Herro", "round": 5, "pick": 3 },
+        { "teamName": "鵝城縣長馬邦德", "player": "Kawhi Leonard", "round": 5, "pick": 10 },
+        { "teamName": "Ball don’t lie", "player": "Josh Giddey", "round": 5, "pick": 12 },
+        { "teamName": "新波瀬輔", "player": "Ausar Thompson", "round": 9, "pick": 2 },
+        { "teamName": "我只有七塊錢", "player": "Cam Thomas", "round": 9, "pick": 7 },
+        { "teamName": "會長", "player": "Amen Thompson", "round": 9, "pick": 8 },
+        { "teamName": "MARS", "player": "Jalen Johnson", "round": 9, "pick": 11 },
+        { "teamName": "結束バンド", "player": "Josh Hart", "round": 9, "pick": 12 },
+        { "teamName": "結束バンド", "player": "Bennedict Mathurin", "round": 10, "pick": 1 },
+        { "teamName": "MARS", "player": "Cooper Flagg", "round": 10, "pick": 2 },
+        { "teamName": "鵝城縣長馬邦德", "player": "Kel'el Ware", "round": 10, "pick": 3 },
+        { "teamName": "會長", "player": "Dyson Daniels", "round": 10, "pick": 5 },
+        { "teamName": "新波瀬輔", "player": "Shaedon Sharpe", "round": 10, "pick": 11 },
+        { "teamName": "謙卑的鐵匠", "player": "Payton Pritchard", "round": 10, "pick": 12 },
+        { "teamName": "謙卑的鐵匠", "player": "Ace Bailey", "round": 11, "pick": 1 }
+      ]
+    },
+    {
+      "season": "2024–25",
+      "leagueId": "2235",
+      "url": "https://basketball.fantasysports.yahoo.com/2024/nba/2235",
+      "draftUrl": "https://basketball.fantasysports.yahoo.com/2024/nba/2235/draftresults",
+      "champion": "結束バンド",
+      "runnerUp": "鈴北伍金郎",
+      "thirdPlace": "會長",
+      "regSeasonNo1": "結束バンド (112-65-3)",
+      "finalStandings": [
+        { "rank": 1, "teamName": "結束バンド", "record": "112-65-3", "winPct": ".631", "playoffSeed": 1 },
+        { "rank": 2, "teamName": "鈴北伍金郎", "record": "106-72-2", "winPct": ".594", "playoffSeed": 3 },
+        { "rank": 3, "teamName": "會長", "record": "107-71-2", "winPct": ".600", "playoffSeed": 2 },
+        { "rank": 4, "teamName": "我只有七塊錢", "record": "105-75-0", "winPct": ".583", "playoffSeed": 4 },
+        { "rank": 5, "teamName": "鵝城縣長馬邦德", "record": "94-83-3", "winPct": ".531", "playoffSeed": 6 },
+        { "rank": 6, "teamName": "milet最高", "record": "96-81-3", "winPct": ".542", "playoffSeed": 5 },
+        { "rank": 7, "teamName": "Ball don’t lie", "record": "75-103-2", "winPct": ".422", "playoffSeed": null },
+        { "rank": 8, "teamName": "Booker能吧", "record": "71-105-4", "winPct": ".406", "playoffSeed": null },
+        { "rank": 9, "teamName": "一哭二鬧三上優雅", "record": "79-100-1", "winPct": ".442", "playoffSeed": null },
+        { "rank": 10, "teamName": "QB", "record": "85-91-4", "winPct": ".483", "playoffSeed": null },
+        { "rank": 11, "teamName": "新波瀬輔", "record": "71-107-2", "winPct": ".400", "playoffSeed": null },
+        { "rank": 12, "teamName": "GoLALGo", "record": "65-113-2", "winPct": ".367", "playoffSeed": null }
+      ],
+      "keepers": [
+        { "teamName": "結束バンド", "player": "Victor Wembanyama", "round": 1, "pick": 4 },
+        { "teamName": "Booker能吧", "player": "Scottie Barnes", "round": 1, "pick": 9 },
+        { "teamName": "QB", "player": "Anthony Edwards", "round": 1, "pick": 11 },
+        { "teamName": "Booker能吧", "player": "Jalen Duren", "round": 4, "pick": 4 },
+        { "teamName": "鵝城縣長馬邦德", "player": "Ja Morant", "round": 4, "pick": 7 },
+        { "teamName": "一哭二鬧三上優雅", "player": "Michael Porter Jr.", "round": 4, "pick": 10 },
+        { "teamName": "鈴北伍金郎", "player": "Franz Wagner", "round": 4, "pick": 12 },
+        { "teamName": "鵝城縣長馬邦德", "player": "Immanuel Quickley", "round": 7, "pick": 6 },
+        { "teamName": "會長", "player": "Miles Bridges", "round": 7, "pick": 7 },
+        { "teamName": "Ball don’t lie", "player": "Isaiah Hartenstein", "round": 10, "pick": 1 },
+        { "teamName": "QB", "player": "Keyonte George", "round": 10, "pick": 2 },
+        { "teamName": "GoLALGo", "player": "Coby White", "round": 10, "pick": 3 },
+        { "teamName": "milet最高", "player": "Donte DiVincenzo", "round": 10, "pick": 5 },
+        { "teamName": "會長", "player": "Jalen Suggs", "round": 10, "pick": 6 },
+        { "teamName": "我只有七塊錢", "player": "Dereck Lively II", "round": 10, "pick": 8 },
+        { "teamName": "一哭二鬧三上優雅", "player": "Cam Thomas", "round": 10, "pick": 10 },
+        { "teamName": "新波瀬輔", "player": "Jalen Johnson", "round": 10, "pick": 11 },
+        { "teamName": "新波瀬輔", "player": "Bogdan Bogdanović", "round": 11, "pick": 2 }
+      ]
+    },
+    {
+      "season": "2023–24",
+      "leagueId": "7902",
+      "url": "https://basketball.fantasysports.yahoo.com/2023/nba/7902",
+      "draftUrl": "https://basketball.fantasysports.yahoo.com/2023/nba/7902/draftresults",
+      "champion": "Chief",
+      "runnerUp": "Ball don’t lie",
+      "thirdPlace": "YJ",
+      "regSeasonNo1": "Ball don’t lie (145-104-3)",
+      "keepersNote": "本季為純重抽選秀，Keeper 制度自 2024–25 賽季正式啟用。",
+      "finalStandings": [
+        { "rank": 1, "teamName": "Chief", "record": "140-109-3", "winPct": ".562", "playoffSeed": 2 },
+        { "rank": 2, "teamName": "Ball don’t lie", "record": "145-104-3", "winPct": ".581", "playoffSeed": 1 },
+        { "rank": 3, "teamName": "YJ", "record": "136-111-5", "winPct": ".550", "playoffSeed": 3 },
+        { "rank": 4, "teamName": "提提姆姆", "record": "131-119-2", "winPct": ".524", "playoffSeed": 5 },
+        { "rank": 5, "teamName": "Booker能吧", "record": "127-123-2", "winPct": ".508", "playoffSeed": 6 },
+        { "rank": 6, "teamName": "ChisatofuckTakina Volume 2", "record": "134-116-2", "winPct": ".536", "playoffSeed": 4 },
+        { "rank": 7, "teamName": "鈴北伍金郎", "record": "102-148-2", "winPct": ".409", "playoffSeed": null },
+        { "rank": 8, "teamName": "一哭二鬧三上優雅", "record": "114-134-4", "winPct": ".460", "playoffSeed": null },
+        { "rank": 9, "teamName": "鵝城縣長馬邦德", "record": "125-125-2", "winPct": ".500", "playoffSeed": null },
+        { "rank": 10, "teamName": "我只有七塊錢", "record": "119-130-3", "winPct": ".478", "playoffSeed": null },
+        { "rank": 11, "teamName": "祝你生日快樂", "record": "117-131-4", "winPct": ".472", "playoffSeed": null },
+        { "rank": 12, "teamName": "新波瀬輔", "record": "105-145-2", "winPct": ".421", "playoffSeed": null }
+      ],
+      "keepers": []
+    }
+  ]
+}

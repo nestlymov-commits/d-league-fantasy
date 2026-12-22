@@ -1,0 +1,15 @@
+# Secrets & local OAuth tokens (NEVER commit!)
+.env
+.env.*
+yahoo_token.json
+secrets/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
