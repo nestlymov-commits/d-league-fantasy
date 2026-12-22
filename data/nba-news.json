@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23 03:58 (TST)",
+  "updatedAt": "2026-12-23 04:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 27,
+  "totalItems": 38,
+  "rosteredHits": 26,
   "faHits": 6,
   "items": [
     {
@@ -177,6 +177,42 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Victor Wembanyama: Available for Wednesday",
+      "summary": "Wembanyama (rest) is not on the injury report and will be available for Wednesday's game in Brooklyn, per Raul Dominguez Jr. of the Associated Press. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "12/22 20:38",
+      "ts": 1797943080.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephen Curry: Won't play Tuesday",
+      "summary": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/22 20:22",
+      "ts": 1797942120.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Gary Trent Jr. Drawing Sympathy Around NBA After Bucks Penalties",
       "summary": "People around the NBA have sympathy for Gary Trent Jr. after the league voided the final three seasons of his contract with the Milwaukee Bucks, ESPN's Brian Windhorst said. \"And so here's the thing, as I've talked to people in the league over the last couple ",
@@ -257,42 +293,6 @@
       "category": "injury",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "VJ Edgecombe: Contributes across multiple categories",
-      "summary": "Edgecombe finished with nine points (4-8 FG, 0-2 3Pt, 1-2 FT), seven rebounds, five assists and two steals over 37 minutes during Monday's 107-96 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "publishedAt": "12/22 17:03",
-      "ts": 1797930180.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "VJ Edgecombe",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Coby White: Fuels victory with fourth-quarter surge",
-      "summary": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
-      "publishedAt": "12/22 16:57",
-      "ts": 1797929820.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Coby White",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -712,30 +712,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "What's next for Nuggets, Clippers after Aaron Gordon trade? Why several more deals could be on the horizon",
-      "summary": "Denver is in position to further reshape its roster around Nikola Jokić while the Clippers work to rebuild",
-      "url": "https://www.cbssports.com/nba/news/nuggets-clippers-aaron-gordon-trade-whats-next/",
-      "publishedAt": "12/18 23:28",
-      "ts": 1797607739.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Nikola Jokić",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        },
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
