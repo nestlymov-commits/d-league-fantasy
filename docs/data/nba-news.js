@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-22 13:01 (TST)",
+  "updatedAt": "2026-12-22 13:39 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 49,
-  "rosteredHits": 28,
-  "faHits": 2,
+  "rosteredHits": 22,
+  "faHits": 1,
   "items": [
     {
       "source": "CBS Sports",
@@ -137,12 +137,6 @@ window.__DLEAGUE_NEWS__ = {
           "teamName": "我只有七塊錢"
         },
         {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        },
-        {
           "player": "Nikola Jokić",
           "status": "rostered",
           "teamId": 10,
@@ -182,15 +176,8 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/22 01:03",
       "ts": 1797872591.0,
       "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Kyrie Irving",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -233,15 +220,8 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/22 00:06",
       "ts": 1797869210.0,
       "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -309,15 +289,8 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/21 21:38",
       "ts": 1797860309.0,
       "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -572,14 +545,8 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/20 04:27",
       "ts": 1797712028.0,
       "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Ajay Mitchell",
-          "status": "fa",
-          "rank": 109
-        }
-      ],
-      "scope": "fa"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -607,15 +574,8 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/19 05:13",
       "ts": 1797628380.0,
       "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Tyrese Haliburton",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -707,12 +667,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        },
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -725,15 +679,8 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/18 21:46",
       "ts": 1797601603.0,
       "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kawhi Leonard",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -778,15 +725,8 @@ window.__DLEAGUE_NEWS__ = {
       "publishedAt": "12/18 05:18",
       "ts": 1797542314.0,
       "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kawhi Leonard",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
