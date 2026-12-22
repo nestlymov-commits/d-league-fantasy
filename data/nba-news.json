@@ -1,14 +1,43 @@
 {
-  "updatedAt": "2026-12-23 05:50 (TST)",
+  "updatedAt": "2026-12-23 06:50 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
-  "rosteredHits": 25,
+  "totalItems": 39,
+  "rosteredHits": 24,
   "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA approves Las Vegas expansion team: What to know about 31st team, from expansion draft to where fees go",
+      "summary": "Las Vegas is getting a team and Seattle is still on the clock, so what does that mean for everyone else?",
+      "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
+      "publishedAt": "12/23 06:40",
+      "ts": 1797979214.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
+      "summary": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
+      "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
+      "publishedAt": "12/23 06:38",
+      "ts": 1797979115.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA Hater Report: Going full Grinch with everything I despise about the league I cover",
@@ -188,42 +217,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Victor Wembanyama: Available for Wednesday",
-      "summary": "Wembanyama (rest) is not on the injury report and will be available for Wednesday's game in Brooklyn, per Raul Dominguez Jr. of the Associated Press. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/22 20:38",
-      "ts": 1797943080.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Won't play Tuesday",
-      "summary": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/22 20:22",
-      "ts": 1797942120.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Gary Trent Jr. Drawing Sympathy Around NBA After Bucks Penalties",
       "summary": "People around the NBA have sympathy for Gary Trent Jr. after the league voided the final three seasons of his contract with the Milwaukee Bucks, ESPN's Brian Windhorst said. \"And so here's the thing, as I've talked to people in the league over the last couple ",
@@ -259,53 +252,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Caleb Wilson: Doubtful for Wednesday",
-      "summary": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
-      "publishedAt": "12/22 19:54",
-      "ts": 1797940440.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Caleb Wilson",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Smith: Ruled out for Wednesday",
-      "summary": "Smith (left calf strain) is out for Wednesday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169",
-      "publishedAt": "12/22 19:51",
-      "ts": 1797940260.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Smith",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jabari Smith: Ruled out for Wednesday",
-      "summary": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
-      "publishedAt": "12/22 17:28",
-      "ts": 1797931680.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
       "source": "RealGM",
       "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
       "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
@@ -337,6 +283,82 @@
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Trey Murphy: Removed from injury report",
+      "summary": "Murphy (rest) is off the injury report for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+      "publishedAt": "12/22 10:22",
+      "ts": 1797906120.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Mikel Brown: Omitted from injury report",
+      "summary": "Brown (back/rest) isn't listed on the injury report for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/mikel-brown-6929",
+      "publishedAt": "12/22 10:22",
+      "ts": 1797906120.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Day'Ron Sharpe: Iffy for Wednesday",
+      "summary": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
+      "publishedAt": "12/22 10:19",
+      "ts": 1797905940.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Day'Ron Sharpe",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LeBron James: Ruled out for Wednesday",
+      "summary": "James (back) won't play in Wednesday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/22 10:14",
+      "ts": 1797905640.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Brunson: Questionable for Wednesday",
+      "summary": "Brunson (wrist) is questionable for Wednesday's game against the Jazz, Ian Begley of SportsNet New York reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/22 10:12",
+      "ts": 1797905520.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -669,30 +691,6 @@
           "status": "rostered",
           "teamId": 3,
           "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "The Nuggets are making moves for Nikola Jokić. Will the Warriors do the same for Stephen Curry?",
-      "summary": "Golden State has way more capital to offer than Denver, and Curry is worth the risk of losing it",
-      "url": "https://www.cbssports.com/nba/news/warriors-trade-rumors-nba-stephen-curry-nuggets-nikola-jokic/",
-      "publishedAt": "12/19 03:47",
-      "ts": 1797623255.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        },
-        {
-          "player": "Nikola Jokić",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
