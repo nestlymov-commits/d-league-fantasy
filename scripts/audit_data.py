@@ -164,7 +164,7 @@ def main() -> None:
     for req_key in ("meta", "settings", "teams", "week9Matchups", "weeklyMatchups", "leagueLore", "faPool"):
         if req_key not in d:
             contract_errs.append(f"league-data missing key: {req_key}")
-    for fname in ("league-data.js", "nba-news.js", "all-players.js", "trends.js", "nba-schedule.js", "player-analytics.js"):
+    for fname in ("league-data.js", "nba-news.js", "all-players.js", "trends.js", "nba-schedule.js", "player-analytics.js", "pregame-status.js"):
         fp = DOCS_DATA / fname
         if not fp.exists() or fp.stat().st_size < 100:
             contract_errs.append(f"docs/data/{fname} missing or empty")
@@ -193,6 +193,15 @@ def main() -> None:
             contract_errs.append(f"player-analytics non-numeric yahooId: {bad_yid[:5]}")
         if not docs_pa_path.exists() or json.loads(docs_pa_path.read_text(encoding="utf-8")).get("updatedAt") != pa.get("updatedAt"):
             contract_errs.append("player-analytics.json out of sync with docs/data/")
+
+    pg_path = DATA / "pregame-status.json"
+    docs_pg_path = DOCS_DATA / "pregame-status.json"
+    if pg_path.exists():
+        pg = json.loads(pg_path.read_text(encoding="utf-8"))
+        if not isinstance(pg.get("injuries"), list) or not isinstance(pg.get("hoverByPlayer"), dict):
+            contract_errs.append("pregame-status.json missing injuries/hoverByPlayer")
+        if not docs_pg_path.exists() or json.loads(docs_pg_path.read_text(encoding="utf-8")).get("updatedAt") != pg.get("updatedAt"):
+            contract_errs.append("pregame-status.json out of sync with docs/data/")
 
     # 9. Time-series anti-regression guard (compare against git HEAD snapshot when available)
     regression_errs = []

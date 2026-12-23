@@ -27,19 +27,24 @@
     trends: null,
     schedule: null,
     playerAnalytics: null,
+    pregame: null,
     playerIdMap: new Map(),
     playerTeamMap: new Map(),
-    activeTab: "standings",
+    activeTab: "today", // "today" | "league" | "market" | "analytics" | "keepers"
+    leagueSubTab: "standings", // "standings" | "matchups"
+    marketSubTab: "waivers", // "waivers" | "rosters"
+    focusTeamId: null, // null = neutral league-wide; saved locally only
     standingsSort: { col: "rank", dir: "asc" },
     trendFilter: "top6", // "top6" | "bubble" | "all"
     trendFocusId: null,
     matchupWeek: 9,
-    analyticsMode: "profile", // "profile" | "h2h" | "heatmap"
+    analyticsMode: "profile", // "profile" | "h2h" | "heatmap" | "zscore" | "trade"
     selectedTeamId: null,
     rememberTeam: false,
     h2hTeamAId: null,
     h2hTeamBId: null,
     puntedCats: new Set(),
+    tradePuntCats: new Set(),
     zPuntCats: new Set(),
     zScope: "all", // "all" | "owned" | "available"
     zMinGpFilter: true, // default exclude GP < 8 micro-samples
@@ -184,8 +189,89 @@
     return `https://sports.yahoo.com/search?p=${encodeURIComponent(`${name} NBA`)}`;
   }
 
+  function helpTip(text) {
+    return `<span class="help-tip" tabindex="0" data-tip="${esc(text)}" aria-label="${esc(text)}">?</span>`;
+  }
+
+  function playerNewsDot(name) {
+    const info = state.pregame?.hoverByPlayer?.[String(name || "").toLowerCase()];
+    if (!info || (!info.pregame && !(info.news && info.news.length))) return "";
+    let cls = "news-dot-blue";
+    if (info.pregame) {
+      const st = String(info.pregame.status || "").toLowerCase();
+      if (st.includes("out") || st.includes("susp")) cls = "news-dot-red";
+      else if (st.includes("prob")) cls = "news-dot-green";
+      else cls = "news-dot-amber";
+    } else if (info.news?.[0]?.category === "injury") {
+      cls = "news-dot-red";
+    } else if (info.news?.[0]?.category === "lineup") {
+      cls = "news-dot-green";
+    }
+    return `<button type="button" class="news-dot-btn" data-hover-player="${esc(name)}" aria-label="查看 ${esc(name)} 最新動態" onclick="event.stopPropagation();"><span class="news-dot ${cls}"></span></button>`;
+  }
+
   function playerNameLink(name, directId) {
-    return `<a class="player-link" href="${esc(playerYahooUrl(name, directId))}" target="_blank" rel="noopener noreferrer" title="前往 ${esc(name)} Yahoo 球員數據頁" onclick="event.stopPropagation();">${esc(name)}</a>`;
+    return `<a class="player-link" href="${esc(playerYahooUrl(name, directId))}" target="_blank" rel="noopener noreferrer" title="前往 ${esc(name)} Yahoo 球員數據頁" onclick="event.stopPropagation();">${esc(name)}</a>${playerNewsDot(name)}`;
+  }
+
+  let _popoverHideTimer = null;
+  function hidePlayerPopover() {
+    const pop = document.getElementById("playerPopover");
+    if (pop) { pop.hidden = true; pop.innerHTML = ""; }
+  }
+
+  function showPlayerPopover(anchorEl, playerName) {
+    clearTimeout(_popoverHideTimer);
+    const pop = document.getElementById("playerPopover");
+    const info = state.pregame?.hoverByPlayer?.[String(playerName || "").toLowerCase()];
+    if (!pop || !info) return;
+
+    const nbaTeam = state.playerTeamMap.get(String(playerName || "").toLowerCase()) || "";
+    const pg = info.pregame;
+    const pgHtml = pg
+      ? `<div style="padding:8px 10px;border-radius:9px;background:rgba(244,63,94,0.1);border:1px solid rgba(244,63,94,0.3);margin-bottom:8px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;flex-wrap:wrap;">
+            <span class="pill ${String(pg.status).toLowerCase().includes("out") ? "pill-red" : "pill-amber"}">賽前狀態：${esc(pg.status)}</span>
+            ${pg.playingToday ? `<span class="pill pill-green">🔥 今日有賽</span>` : ""}
+            <span style="font-size:0.68rem;color:var(--text-dim);font-family:var(--font-num);">${esc(pg.updatedAt || "")}</span>
+          </div>
+          ${pg.comment ? `<div style="color:#e2e8f0;font-size:0.76rem;">${esc(pg.comment)}</div>` : ""}
+        </div>`
+      : "";
+
+    const newsHtml = (info.news || []).length
+      ? info.news.map((n) => `
+          <div style="padding-top:6px;border-top:1px solid rgba(148,163,184,0.12);margin-top:6px;">
+            <div style="display:flex;justify-content:space-between;gap:6px;font-size:0.68rem;color:var(--text-dim);margin-bottom:2px;">
+              <span>${esc(n.source)}</span><span>${esc(n.publishedAt)}</span>
+            </div>
+            <div style="font-weight:700;font-size:0.78rem;margin-bottom:2px;">
+              ${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" style="color:#7dd3fc;text-decoration:none;">${esc(n.title)} ↗</a>` : esc(n.title)}
+            </div>
+            ${n.summary ? `<div style="color:var(--text-muted);font-size:0.73rem;">${esc(n.summary.slice(0, 140))}${n.summary.length > 140 ? "…" : ""}</div>` : ""}
+          </div>`).join("")
+      : "";
+
+    pop.innerHTML = `
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+        <div class="player-cell" style="gap:7px;">
+          ${playerAvatar(playerName, nbaTeam, "sm")}
+          <strong style="font-size:0.86rem;">${esc(playerName)}</strong>
+        </div>
+        <button type="button" class="btn" style="padding:2px 7px;font-size:0.68rem;" id="closePopBtn">✕</button>
+      </div>
+      ${pgHtml}${newsHtml}`;
+
+    pop.hidden = false;
+    const rect = anchorEl.getBoundingClientRect();
+    const popW = pop.offsetWidth || 350;
+    const popH = pop.offsetHeight || 200;
+    let left = Math.min(window.innerWidth - popW - 12, Math.max(12, rect.left - 20));
+    let top = rect.bottom + 8;
+    if (top + popH > window.innerHeight - 12) top = Math.max(12, rect.top - popH - 8);
+    pop.style.left = `${left}px`;
+    pop.style.top = `${top}px`;
+    document.getElementById("closePopBtn")?.addEventListener("click", hidePlayerPopover);
   }
 
   function playerExtLinks(name, directId) {
@@ -530,6 +616,170 @@
     }).join("");
 
     return `<svg class="bump-svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Week 1 至 Week ${maxWeek} 排名走勢圖">${gridLines}${yLabels}${cutoffLine}${lines}</svg>`;
+  }
+
+  // ---------- TAB 0: DAILY GM HUB ("☀️ 今日戰情") ----------
+  function renderTodayHub(analytics) {
+    const { teams, week9Matchups, meta } = state.data;
+    const pg = state.pregame || { updatedAt: "尚未同步", slateDateEst: "", gamesCount: 0, isLightNight: false, playingTeams: [], games: [], injuries: [] };
+    const sched = state.schedule;
+    const focusTeam = state.focusTeamId ? getTeamById(state.focusTeamId) : null;
+    const playingSet = new Set(pg.playingTeams || []);
+
+    // 1. Healthy players sitting in IL slots (locks Yahoo Add/Drop!)
+    const ilAlerts = [];
+    for (const t of teams) {
+      if (focusTeam && t.id !== focusTeam.id) continue;
+      for (const p of t.roster) {
+        if (p.slot === "IL" && !isInjuredStatus(p.status)) {
+          ilAlerts.push({ team: t, player: p });
+        }
+      }
+    }
+
+    // 2. Pre-game injuries (prioritize playing today & D-League rostered; strict focusTeam filter without cross-team fallback)
+    const relevantInj = (pg.injuries || []).filter((x) => {
+      if (focusTeam) return x.teamId === focusTeam.id;
+      return x.playingToday && !x.isAvailable;
+    });
+    const shownInj = (focusTeam
+      ? relevantInj
+      : (relevantInj.length ? relevantInj : (pg.injuries || []).filter((x) => !x.isAvailable))
+    ).slice(0, 10);
+
+    const gamesChips = (pg.games || []).map((g) => {
+      const scoreOrTime = g.state === "pre"
+        ? esc(g.tipoffTst.replace(/^\d+\/\d+\s+/, ""))
+        : `${esc(g.awayScore ?? "")}-${esc(g.homeScore ?? "")} ${esc(g.detail)}`;
+      return `<span class="slate-pill"><strong>${esc(g.away)} @ ${esc(g.home)}</strong><span style="color:var(--text-muted);">${scoreOrTime}</span></span>`;
+    }).join("");
+
+    const injRowsHtml = shownInj.length
+      ? shownInj.map((x) => {
+          const stCls = String(x.status).toLowerCase().includes("out") ? "pill-red" : String(x.status).toLowerCase().includes("prob") ? "pill-green" : "pill-amber";
+          return `
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:8px 10px;border-radius:10px;background:rgba(15,23,42,0.75);border:1px solid var(--border);flex-wrap:wrap;">
+              <div style="flex:1;min-width:220px;">
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
+                  ${playerAvatar(x.player, x.nbaTeam, "sm")}
+                  ${playerNameLink(x.player, x.yahooId)}
+                  <span class="pill ${stCls}">${esc(x.status)}</span>
+                  ${x.playingToday ? `<span class="pill pill-green">🔥 今日有賽</span>` : ""}
+                  ${x.teamId ? `<button class="team-name-btn" data-roster-team="${x.teamId}" style="font-size:0.75rem;color:#7dd3fc;">🏀 ${esc(x.owner)}</button>` : `<span class="pill pill-slate">FA</span>`}
+                </div>
+                ${x.comment ? `<div style="font-size:0.74rem;color:var(--text-muted);">${esc(x.comment)}</div>` : ""}
+              </div>
+              <span style="font-size:0.69rem;color:var(--text-dim);font-family:var(--font-num);white-space:nowrap;">${esc(x.updatedAt)} TST</span>
+            </div>`;
+        }).join("")
+      : `<p style="font-size:0.8rem;color:#6ee7b7;">🎉 ${focusTeam ? `${esc(focusTeam.name)} ` : ""}今日賽前傷兵名單無重大缺陣更新！</p>`;
+
+    // 3. Compact Week Live Matchups with 2 tightest categories highlighted
+    const tightestTwo = (stA, stB) => {
+      if (!stA || !stB) return [];
+      const diffs = [];
+      for (const cat of CATS) {
+        const a = exactStatValue(cat, stA);
+        const b = exactStatValue(cat, stB);
+        if (a == null || b == null) continue;
+        const absDiff = Math.abs(a - b);
+        const normScale = cat.key === "fgPct" || cat.key === "ftPct" ? absDiff / 0.015 : cat.key === "pts" ? absDiff / 15 : cat.key === "reb" ? absDiff / 6 : cat.key === "ast" ? absDiff / 5 : absDiff / 2.2;
+        const labelVal = absDiff < 1e-9 ? "平手" : (cat.key === "fgPct" || cat.key === "ftPct") ? `差 ${(absDiff * 100).toFixed(1)}%` : `差 ${Math.round(absDiff)}`;
+        diffs.push({ label: `${cat.label} ${labelVal}`, score: normScale });
+      }
+      diffs.sort((x, y) => x.score - y.score);
+      return diffs.slice(0, 2);
+    };
+
+    const miniMatchups = (week9Matchups || []).map((m) => {
+      const a = getTeamById(m.teamAId);
+      const b = getTeamById(m.teamBId);
+      const isFocused = focusTeam && (a.id === focusTeam.id || b.id === focusTeam.id);
+      const tight = tightestTwo(m.liveStatsA, m.liveStatsB);
+      return `
+        <div class="daily-matchup-mini ${isFocused ? "focused-team" : ""}">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <div style="display:flex;align-items:center;gap:6px;min-width:0;">
+              ${avatarImg(a)}<strong style="font-size:0.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(a.name)}</strong>
+            </div>
+            <span class="pill pill-blue" style="font-family:var(--font-num);font-weight:800;">${m.scoreA} - ${m.scoreB}${m.ties ? ` - ${m.ties}` : ""}</span>
+            <div style="display:flex;align-items:center;gap:6px;min-width:0;">
+              <strong style="font-size:0.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(b.name)}</strong>${avatarImg(b)}
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              ${tight.map((t) => `<span class="pill pill-amber" style="font-size:0.68rem;">🔥 ${esc(t.label)}</span>`).join("")}
+            </div>
+            <button class="btn" style="padding:2px 8px;font-size:0.69rem;" data-open-matchups="1">看 9-Cat 細節 →</button>
+          </div>
+        </div>`;
+    }).join("");
+
+    // 4. Today's Top Streaming FA (boost players whose NBA team plays on current slate!)
+    const streamers = [...((sched && sched.streamingTargets) || [])]
+      .sort((a, b) => ((playingSet.has(b.nbaTeam) ? 1 : 0) - (playingSet.has(a.nbaTeam) ? 1 : 0)) || b.streamScore - a.streamScore)
+      .slice(0, 6);
+
+    const streamMini = streamers.map((p) => `
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:rgba(15,23,42,0.78);border:1px solid var(--border);flex-wrap:wrap;">
+        <div class="player-cell">
+          ${playerAvatar(p.player, p.nbaTeam, "sm")}
+          <div>
+            <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:0.83rem;">
+              ${playerNameLink(p.player, p.yahooId)}
+              ${playingSet.has(p.nbaTeam) ? `<span class="pill pill-green">🔥 今日有賽</span>` : ""}
+              <span class="pill ${p.availability === "FA" ? "pill-green" : "pill-amber"}">${esc(p.availability || "FA")}</span>
+            </div>
+            <div style="font-size:0.69rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}｜剩 ${p.remGames} 場（輕賽日 ${p.remLightGames}）｜${fmtAvg(p.pts)}分 ${fmtAvg(p.tpm)}三分 ${fmtAvg(p.reb)}板 ${fmtAvg(p.ast)}助${playerExtLinks(p.player, p.yahooId)}</div>
+          </div>
+        </div>
+        <button class="btn" style="padding:4px 9px;font-size:0.72rem;" data-jump-fa="${esc(p.player)}">⚡ 試算</button>
+      </div>`).join("");
+
+    return `
+      <section class="daily-alert-strip">
+        <div class="section-head" style="margin-bottom:8px;">
+          <div>
+            <h2 class="section-title">🚨 今日賽前出賽與傷兵速報${focusTeam ? `（已聚焦：${esc(focusTeam.name)}）` : ""}</h2>
+            <p class="section-sub">賽前黃金時段（06:00–11:30）每 20 分鐘自動更新｜賽程日 ${esc(pg.slateDateEst || "—")} 共 <strong>${pg.gamesCount}</strong> 場 NBA 比賽${pg.isLightNight ? ` <span class="pill pill-amber">⭐ 今日輕賽日（先發不卡位）</span>` : ""}｜滑鼠移至球員旁的彩色小點可即時看動態氣泡！</p>
+          </div>
+          <span class="pill pill-blue">賽前同步：${esc(pg.updatedAt)}</span>
+        </div>
+        ${ilAlerts.length ? `
+          <div style="padding:9px 12px;border-radius:10px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.45);margin-bottom:10px;font-size:0.8rem;color:#fde68a;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+            <div>⚠️ <strong>IL 格健康球員警示（Yahoo 將鎖住撿人）</strong>：${ilAlerts.map((a) => `<button class="team-name-btn" data-roster-team="${a.team.id}" style="color:#fbbf24;font-size:0.8rem;margin:0 4px;">${esc(a.team.name)}（${esc(a.player.player)}）</button>`).join("、")}</div>
+          </div>` : ""}
+        ${gamesChips ? `<div class="slate-chips" style="margin-bottom:12px;">${gamesChips}</div>` : ""}
+        <div style="display:flex;flex-direction:column;gap:7px;">${injRowsHtml}</div>
+      </section>
+
+      <div class="two-col-grid" style="margin-bottom:20px;">
+        <section class="panel" style="margin-bottom:0;">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">⚔️ Week ${meta.currentWeek} 即時比分焦點（標註咬最緊 2 項）</h3>
+              <p class="section-sub">一眼找出本週最關鍵的翻盤項目，決定今天該補哪一類球員。</p>
+            </div>
+            <button class="btn" data-open-matchups="1">完整對戰看板 →</button>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">${miniMatchups}</div>
+        </section>
+
+        <section class="panel" style="margin-bottom:0;">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">⭐ 今日／本週最佳 Streaming FA Top 6</h3>
+              <p class="section-sub">優先排序「今日有賽＋本週剩餘場數多＋輕賽日」的健康可用球員（每週上限 4 次撿人）。</p>
+            </div>
+            <button class="btn" data-open-schedule="1">完整賽程與季後賽 →</button>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">${streamMini || `<p style="color:var(--text-muted);">目前無推薦 Streaming 名單。</p>`}</div>
+        </section>
+      </div>
+
+      ${renderNews()}
+    `;
   }
 
   // ---------- TAB 1: STANDINGS & TRENDS ----------
@@ -976,12 +1226,17 @@
           <p class="section-sub">中立全聯盟分析：單隊九項診斷、逐週表現、1v11 模擬、1v1 捉對廝殺（支援 Punt 模擬）與 12×9 熱力矩陣。</p>
         </div>
         <div class="segmented" id="analyticsModeSwitch">
-          <button class="${state.analyticsMode === "profile" ? "active" : ""}" data-amode="profile">單隊診斷 & 1v11 模擬</button>
-          <button class="${state.analyticsMode === "h2h" ? "active" : ""}" data-amode="h2h">1v1 捉對比較</button>
-          <button class="${state.analyticsMode === "heatmap" ? "active" : ""}" data-amode="heatmap">全聯盟 12×9 熱力圖</button>
-          <button class="${state.analyticsMode === "zscore" ? "active" : ""}" data-amode="zscore">🧮 Z-Score & Punt 排行</button>
+          <button class="${state.analyticsMode === "profile" ? "active" : ""}" data-amode="profile">📊 單隊診斷 & 1v11</button>
+          <button class="${state.analyticsMode === "h2h" ? "active" : ""}" data-amode="h2h">⚔️ 1v1 捉對</button>
+          <button class="${state.analyticsMode === "heatmap" ? "active" : ""}" data-amode="heatmap">🔥 12×9 熱力圖</button>
+          <button class="${state.analyticsMode === "zscore" ? "active" : ""}" data-amode="zscore">🧮 Z-Score & Punt</button>
+          <button class="${state.analyticsMode === "trade" ? "active" : ""}" data-amode="trade">⚖️ 交易試算機</button>
         </div>
       </div>`;
+
+    if (state.analyticsMode === "trade") {
+      return `${modeBar}${renderTradeCalculator()}`;
+    }
 
     if (state.analyticsMode === "zscore") {
       const pa = state.playerAnalytics || { zPlayers: [], baselinePoolSize: 180, updatedAt: "—" };
@@ -1029,7 +1284,7 @@
         const stBadge = isOutStatus(p.status) ? `<span class="pill pill-red">${esc(p.status)}</span>` : isQStatus(p.status) ? `<span class="pill pill-amber">${esc(p.status)}</span>` : "";
         return `
           <tr>
-            <td class="align-left"><span class="rank-badge ${p.puntRank <= 12 ? "top3" : p.puntRank <= 36 ? "playoff" : ""}">${p.puntRank}</span></td>
+            <td class="align-left"><span class="rank-badge ${p.puntRank <= 12 ? "top3" : p.puntRank <= 36 ? "playoff" : ""}">${p.puntRank}</span> <span style="font-size:0.67rem;color:var(--text-dim);">R${Math.ceil(p.puntRank / 12)}</span></td>
             <td class="align-left">
               <div class="player-cell">
                 ${playerAvatar(p.player, p.nbaTeam, "sm")}
@@ -1057,7 +1312,7 @@
         <section class="panel">
           <div class="section-head">
             <div>
-              <h3 class="section-title">🧮 全聯盟 9-Cat 加權 Z-Score & 動態 Punt 價值排行（共 ${filtered.length} 人）</h3>
+              <h3 class="section-title">🧮 全聯盟 9-Cat 加權 Z-Score & 動態 Punt 價值排行（共 ${filtered.length} 人）${helpTip("Z-Score 代表該球員在 9 大比項比聯盟平均強幾個標準差（正值越高越強，0 代表聯盟平均；約 +6 以上為第 1 輪神獸、+2～+5 為第 2～4 輪主力）。點選下方 Punt 可排除你放棄的項目並即時重算全聯盟排名！")}</h3>
               <p class="section-sub">以 Top ${pa.baselinePoolSize || 180} 現役球員為基準（FG%/FT% 依出手量加權、TO 反轉）；點下方比項即可即時模擬 Punt 後全聯盟與 FA 價值大洗牌！</p>
             </div>
             <span class="pill pill-blue">運算同步：${esc(pa.updatedAt || "—")}</span>
@@ -1436,13 +1691,25 @@
       return `<span class="${cls}">${txt}</span>`;
     };
 
+    let aWinCats = 0, aLoseCats = 0, aEvenCats = 0;
+    const aGainHighlights = [], aLossHighlights = [];
+
     const resultRows = CATS.map((cat) => {
+      const punted = state.tradePuntCats.has(cat.key);
       const aNet = (rosterAAfter[cat.key] != null && rosterABefore[cat.key] != null) ? rosterAAfter[cat.key] - rosterABefore[cat.key] : null;
       const bNet = (rosterBAfter[cat.key] != null && rosterBBefore[cat.key] != null) ? rosterBAfter[cat.key] - rosterBBefore[cat.key] : null;
+      if (!punted && aNet != null && Math.abs(aNet) >= 0.0005) {
+        const goodA = cat.lowerBetter ? aNet < 0 : aNet > 0;
+        const txt = (cat.key === "fgPct" || cat.key === "ftPct") ? `${aNet > 0 ? "+" : ""}${(aNet * 100).toFixed(2)}%` : `${aNet > 0 ? "+" : ""}${aNet.toFixed(1)}`;
+        if (goodA) { aWinCats++; aGainHighlights.push(`${cat.label} ${txt}`); }
+        else { aLoseCats++; aLossHighlights.push(`${cat.label} ${txt}`); }
+      } else if (!punted) {
+        aEvenCats++;
+      }
       const pkgAVal = cat.key === "fgPct" || cat.key === "ftPct" ? fmtPct(pkgA[cat.key]) : fmtAvg(pkgA[cat.key]);
       const pkgBVal = cat.key === "fgPct" || cat.key === "ftPct" ? fmtPct(pkgB[cat.key]) : fmtAvg(pkgB[cat.key]);
       return `
-        <tr>
+        <tr style="${punted ? "opacity:0.35;text-decoration:line-through;" : ""}">
           <td class="align-left"><strong>${cat.label}${cat.lowerBetter ? " ↓" : ""}</strong></td>
           <td class="num">${pkgAVal}</td>
           <td class="num">${pkgBVal}</td>
@@ -1451,16 +1718,44 @@
         </tr>`;
     }).join("");
 
+    const tradePuntBar = `
+      <div class="punt-bar" style="margin-bottom:12px;">
+        <span style="font-size:0.76rem;color:var(--text-muted);font-weight:700;">套用 Punt 策略（忽略放棄比項）：</span>
+        ${CATS.map((c) => `<button class="punt-chip ${state.tradePuntCats.has(c.key) ? "punted" : ""}" data-tpunt-cat="${c.key}">${c.label}</button>`).join("")}
+        ${state.tradePuntCats.size ? `<button class="btn" id="clearTradePuntBtn" style="padding:3px 9px;font-size:0.72rem;">重設</button>` : ""}
+      </div>`;
+
+    const verdictCls = aWinCats > aLoseCats ? "" : aWinCats < aLoseCats ? "verdict-neg" : "verdict-even";
+    const tradeVerdictHtml = hasSelection ? `
+      <div class="verdict-banner ${verdictCls}">
+        <div>
+          <div style="font-size:0.9rem;font-weight:800;margin-bottom:3px;">
+            📋 一句話判讀（以 ${esc(teamA.name)} 視角${state.tradePuntCats.size ? `｜已排除 ${state.tradePuntCats.size} 項 Punt` : ""}）：
+            <span style="color:${aWinCats > aLoseCats ? "#34d399" : aWinCats < aLoseCats ? "#fb7185" : "#fbbf24"};">淨勝 ${aWinCats} 項 / 虧 ${aLoseCats} 項${aEvenCats ? ` / 平 ${aEvenCats} 項` : ""}</span>
+          </div>
+          <div style="font-size:0.76rem;color:#cbd5e1;">
+            ${aGainHighlights.length ? `🟢 強化：${aGainHighlights.slice(0, 4).join("、")}` : ""}${aGainHighlights.length && aLossHighlights.length ? "　｜　" : ""}${aLossHighlights.length ? `🔴 讓出：${aLossHighlights.slice(0, 4).join("、")}` : ""}
+          </div>
+        </div>
+        <span class="pill ${aWinCats > aLoseCats ? "pill-green" : aWinCats < aLoseCats ? "pill-red" : "pill-amber"}">${aWinCats > aLoseCats ? "數據偏向 " + esc(teamA.name) : aWinCats < aLoseCats ? "數據偏向 " + esc(teamB.name) : "雙方五五波"}</span>
+      </div>` : "";
+
     const unevenWarning = sendAPlayers.length !== sendBPlayers.length && sendAPlayers.length > 0 && sendBPlayers.length > 0
       ? `<div style="margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);font-size:0.8rem;color:#fde68a;">
           ⚠️ 提醒：這是一筆 <strong>${sendAPlayers.length} 換 ${sendBPlayers.length}</strong> 的不等量交易！人數減少方將多出 ${Math.abs(sendAPlayers.length - sendBPlayers.length)} 個名單空間（可撿 FA 補場次），人數增加方則需裁掉 ${Math.abs(sendAPlayers.length - sendBPlayers.length)} 人；評估總量數據時請將這格替補價值納入考量。
         </div>` : "";
 
+    const missingStatPlayers = [...sendAPlayers, ...sendBPlayers].filter((p) => p.avg?.pts == null);
+    const missingStatsWarning = missingStatPlayers.length
+      ? `<div style="margin-top:10px;padding:10px 12px;border-radius:10px;background:rgba(244,63,94,0.1);border:1px solid rgba(244,63,94,0.35);font-size:0.8rem;color:#fecdd3;">
+          ⚠️ 數據缺漏提醒：<strong>${missingStatPlayers.map((p) => esc(p.player)).join("、")}</strong> 本季尚未出賽或暫無場均統計，以上加權試算與勝敗判讀未計入其預期產出，請自行斟酌傷癒回歸價值。
+        </div>` : "";
+
     return `
       <div class="section-head">
         <div>
-          <h2 class="section-title">⚖️ 加權 9-Cat 交易試算機（含 FGM/A・FTM/A 精準計算）</h2>
-          <p class="section-sub">勾選任兩隊想交換的球員（支援 1 換 1、2 換 1、3 換 2），系統會依真實出手量加權重算兩隊交易前後的命中率與九大比項增減。</p>
+          <h2 class="section-title">⚖️ 加權 9-Cat 交易試算機${helpTip("命中率不是直接把兩位球員 FG% 平均，而是用每位球員真實場均出手數（FGM/FGA、FTM/FTA）加權重算交易前後的整隊命中率！")}</h2>
+          <p class="section-sub">勾選任兩隊想交換的球員（支援 1 換 1、2 換 1、3 換 2），系統會給出一句話勝敗判讀並支援套用 Punt 策略。</p>
         </div>
         <button class="btn" id="clearTradeBtn">清除所有勾選</button>
       </div>
@@ -1492,6 +1787,8 @@
               : "請先在上方兩側名單勾選欲交易的球員。"}</p>
           </div>
         </div>
+        ${tradePuntBar}
+        ${tradeVerdictHtml}
         ${hasSelection ? `
           <div class="table-wrap">
             <table class="data-table">
@@ -1507,7 +1804,8 @@
               <tbody>${resultRows}</tbody>
             </table>
           </div>
-          ${unevenWarning}`
+          ${unevenWarning}
+          ${missingStatsWarning}`
         : `<p style="color:var(--text-muted);font-size:0.86rem;">從上方勾選球員後，這裡會即時算出兩隊加權 FG%、FT% 與其餘 7 項的場均變化。</p>`}
       </section>
     `;
@@ -1737,7 +2035,7 @@
                 ${playerAvatar(p.player, p.nbaTeam, "md")}
                 <div>
                   <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                    ${playerNameLink(p.player, p.yahooId)}${stBadge}${(p.gp || 0) < minGp ? `<span class="pill pill-slate" title="出賽場數較少，小樣本僅供參考">${p.gp}G小樣本</span>` : ""}
+                    ${playerNameLink(p.player, p.yahooId)}${stBadge}
                   </div>
                   <div style="font-size:0.7rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank ? ` · Rank #${p.rank}` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
                 </div>
@@ -1987,11 +2285,19 @@
       return `<span class="${cls}">${txt}</span>`;
     };
 
+    let wWinCats = 0, wLoseCats = 0;
+    const wGains = [], wLosses = [];
     const simRows = dropObj && addObj
       ? CATS.map((cat) => {
           const dv = dropObj.avg?.[cat.key];
           const av = addObj.avg?.[cat.key];
           const net = afterW[cat.key] != null && beforeW[cat.key] != null ? afterW[cat.key] - beforeW[cat.key] : null;
+          if (net != null && Math.abs(net) >= 0.0005) {
+            const good = cat.lowerBetter ? net < 0 : net > 0;
+            const txt = (cat.key === "fgPct" || cat.key === "ftPct") ? `${net > 0 ? "+" : ""}${(net * 100).toFixed(2)}%` : `${net > 0 ? "+" : ""}${net.toFixed(1)}`;
+            if (good) { wWinCats++; wGains.push(`${cat.label} ${txt}`); }
+            else { wLoseCats++; wLosses.push(`${cat.label} ${txt}`); }
+          }
           const dTxt = cat.key === "fgPct" || cat.key === "ftPct" ? fmtPct(dv) : fmtAvg(dv);
           const aTxt = cat.key === "fgPct" || cat.key === "ftPct" ? fmtPct(av) : fmtAvg(av);
           return `
@@ -2003,6 +2309,19 @@
             </tr>`;
         }).join("")
       : "";
+    const waiverVerdictHtml = dropObj && addObj ? `
+      <div class="verdict-banner ${wWinCats > wLoseCats ? "" : wWinCats < wLoseCats ? "verdict-neg" : "verdict-even"}">
+        <div>
+          <div style="font-size:0.88rem;font-weight:800;margin-bottom:2px;">
+            📋 換人一句話判讀：丟 <strong>${esc(dropObj.player)}</strong> 換 <strong>${esc(addObj.player)}</strong> →
+            <span style="color:${wWinCats > wLoseCats ? "#34d399" : wWinCats < wLoseCats ? "#fb7185" : "#fbbf24"};">淨升級 ${wWinCats} 項 / 下降 ${wLoseCats} 項</span>
+          </div>
+          <div style="font-size:0.75rem;color:#cbd5e1;">
+            ${wGains.length ? `🟢 提升：${wGains.slice(0, 4).join("、")}` : ""}${wGains.length && wLosses.length ? "　｜　" : ""}${wLosses.length ? `🔴 犧牲：${wLosses.slice(0, 4).join("、")}` : ""}
+          </div>
+        </div>
+        <span class="pill ${wWinCats > wLoseCats ? "pill-green" : wWinCats < wLoseCats ? "pill-red" : "pill-amber"}">${wWinCats >= 5 ? "✅ 整體淨賺" : wWinCats <= 3 ? "⚠️ 僅適特定補項" : "⚖️ 依本週需求取捨"}</span>
+      </div>` : "";
 
     // Filter FA pool
     let filtered = pool.filter((p) => {
@@ -2058,7 +2377,7 @@
       <section class="panel">
         <div class="section-head">
           <div>
-            <h2 class="section-title">🎯 抓放試算機（Drop vs Add 加權 9-Cat）</h2>
+            <h2 class="section-title">🎯 抓放試算機（Drop vs Add 加權 9-Cat）${helpTip("將陣中預計丟掉的球員移除、換入目標 FA 後，以整隊真實出手量加權重算 FG%/FT% 與其餘 7 項場均淨變化。")}</h2>
             <p class="section-sub">每週最多 4 次撿人（Daily - Today）；支援從全 NBA ${allAvailPool.length} 位可用 FA/Waiver 任選「丟掉 vs 撿入」，精準重算加權 FG%/FT% 與九項淨升級。</p>
           </div>
           <span class="pill pill-blue">FA 池更新：${esc(state.allPlayers?.updatedAt || faPool?.updatedAt || "—")}</span>
@@ -2085,6 +2404,7 @@
           </div>
         </div>
 
+        ${waiverVerdictHtml}
         ${simRows ? `
           <div class="table-wrap">
             <table class="data-table">
@@ -2973,20 +3293,95 @@
       btn.setAttribute("aria-selected", String(isAct));
     });
 
-    if (state.activeTab === "standings") root.innerHTML = renderStandings(analytics);
-    else if (state.activeTab === "matchups") root.innerHTML = renderMatchups();
-    else if (state.activeTab === "analytics") root.innerHTML = renderAnalytics(analytics);
-    else if (state.activeTab === "trade") root.innerHTML = renderTradeCalculator();
-    else if (state.activeTab === "waivers") root.innerHTML = renderWaivers();
-    else if (state.activeTab === "news") root.innerHTML = renderNews();
-    else if (state.activeTab === "rosters") root.innerHTML = renderRosters();
-    else if (state.activeTab === "keepers") root.innerHTML = renderKeepersAndRules();
+    if (state.activeTab === "today") {
+      root.innerHTML = renderTodayHub(analytics);
+    } else if (state.activeTab === "league") {
+      const subBar = `
+        <div class="subtab-bar">
+          <div class="segmented" id="leagueSubSwitch">
+            <button class="${state.leagueSubTab === "standings" ? "active" : ""}" data-lsub="standings">🏆 戰績榜、走勢與運氣榜</button>
+            <button class="${state.leagueSubTab === "matchups" ? "active" : ""}" data-lsub="matchups">⚔️ 本週即時對戰 & 歷史對戰</button>
+          </div>
+        </div>`;
+      root.innerHTML = subBar + (state.leagueSubTab === "matchups" ? renderMatchups() : renderStandings(analytics));
+    } else if (state.activeTab === "market") {
+      const subBar = `
+        <div class="subtab-bar">
+          <div class="segmented" id="marketSubSwitch">
+            <button class="${state.marketSubTab === "waivers" ? "active" : ""}" data-msub="waivers">🎯 抓放試算・賽程季後賽・Trends・異動</button>
+            <button class="${state.marketSubTab === "rosters" ? "active" : ""}" data-msub="rosters">🏀 各隊陣容・744 人總庫・低買高賣</button>
+          </div>
+        </div>`;
+      root.innerHTML = subBar + (state.marketSubTab === "rosters" ? renderRosters() : renderWaivers());
+    } else if (state.activeTab === "analytics") {
+      root.innerHTML = renderAnalytics(analytics);
+    } else if (state.activeTab === "keepers") {
+      root.innerHTML = renderKeepersAndRules();
+    }
 
+    hidePlayerPopover();
     bindDynamicEvents();
   }
 
   function bindDynamicEvents() {
     const root = document.getElementById("appRoot");
+
+    // Option A Sub-Tab switches & Daily Hub quick links
+    root.querySelectorAll("#leagueSubSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => { state.leagueSubTab = btn.dataset.lsub; render(); });
+    });
+    root.querySelectorAll("#marketSubSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => { state.marketSubTab = btn.dataset.msub; render(); });
+    });
+    root.querySelectorAll("[data-open-matchups]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.matchupWeek = state.data?.meta?.currentWeek || 9;
+        state.activeTab = "league";
+        state.leagueSubTab = "matchups";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+    root.querySelectorAll("[data-open-schedule]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.activeTab = "market";
+        state.marketSubTab = "waivers";
+        state.waiverSubTab = "schedule";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    // Trade Calculator Punt chips
+    root.querySelectorAll("[data-tpunt-cat]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const k = btn.dataset.tpuntCat;
+        if (state.tradePuntCats.has(k)) {
+          state.tradePuntCats.delete(k);
+        } else {
+          if (state.tradePuntCats.size >= CATS.length - 1) {
+            showToast("至少需保留 1 項比項進行判讀");
+            return;
+          }
+          state.tradePuntCats.add(k);
+        }
+        render();
+      });
+    });
+    document.getElementById("clearTradePuntBtn")?.addEventListener("click", () => {
+      state.tradePuntCats.clear();
+      render();
+    });
+
+    // Player News Hover & Click Popover (desktop hover + mobile tap)
+    root.querySelectorAll("[data-hover-player]").forEach((btn) => {
+      btn.addEventListener("mouseenter", () => showPlayerPopover(btn, btn.dataset.hoverPlayer));
+      btn.addEventListener("mouseleave", () => { _popoverHideTimer = setTimeout(hidePlayerPopover, 260); });
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showPlayerPopover(btn, btn.dataset.hoverPlayer);
+      });
+    });
 
     // Career History Modal buttons (available across all tabs)
     root.querySelectorAll("[data-career-id]").forEach((btn) => {
@@ -3158,16 +3553,19 @@
 
     document.getElementById("profileTeamSelect")?.addEventListener("change", (e) => {
       state.selectedTeamId = Number(e.target.value);
-      if (state.rememberTeam) { try { localStorage.setItem(STORAGE_KEY, String(state.selectedTeamId)); } catch {} }
+      if (state.rememberTeam) applyFocusTeam(state.selectedTeamId, true);
       render();
     });
 
     document.getElementById("rememberTeamChk")?.addEventListener("change", (e) => {
-      state.rememberTeam = e.target.checked;
-      try {
-        if (state.rememberTeam) { localStorage.setItem(STORAGE_KEY, String(state.selectedTeamId)); showToast("已僅於你的瀏覽器記住常用視角"); }
-        else { localStorage.removeItem(STORAGE_KEY); showToast("已清除本機隊伍記憶"); }
-      } catch {}
+      if (e.target.checked) {
+        applyFocusTeam(state.selectedTeamId, true);
+        showToast("已僅於你的瀏覽器記住常用視角");
+      } else {
+        applyFocusTeam(null, true);
+        showToast("已清除本機隊伍記憶");
+      }
+      render();
     });
 
     document.getElementById("h2hSelectA")?.addEventListener("change", (e) => { state.h2hTeamAId = Number(e.target.value); render(); });
@@ -3251,11 +3649,12 @@
     // Unified single listener for jumping to any team's Roster tab from anywhere on the site
     root.querySelectorAll("[data-roster-team]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const switchingTab = state.activeTab !== "rosters";
+        const switchingTab = state.activeTab !== "market" || state.marketSubTab !== "rosters";
         state.rosterTeamId = Number(btn.dataset.rosterTeam);
         state.rosterViewMode = "team";
         state.playerSearch = "";
-        state.activeTab = "rosters";
+        state.activeTab = "market";
+        state.marketSubTab = "rosters";
         render();
         if (switchingTab) window.scrollTo({ top: 0, behavior: "smooth" });
       });
@@ -3417,7 +3816,8 @@
         state.waiverAddPlayer = btn.dataset.jumpFa;
         state.waiverScope = "all";
         state.waiverSubTab = "radar";
-        state.activeTab = "waivers";
+        state.activeTab = "market";
+        state.marketSubTab = "waivers";
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
         showToast(`已帶入 ${btn.dataset.jumpFa} 至抓放試算機`);
@@ -3503,6 +3903,135 @@
     return null;
   }
 
+  async function loadPregame() {
+    try {
+      const resp = await fetch(`./data/pregame-status.json?t=${Date.now()}`, { cache: "no-store" });
+      if (resp.ok) return await resp.json();
+    } catch {}
+    if (window.__DLEAGUE_PREGAME__) return window.__DLEAGUE_PREGAME__;
+    return null;
+  }
+
+  function applyFocusTeam(teamIdOrNull, persist = false) {
+    state.focusTeamId = teamIdOrNull;
+    const sel = document.getElementById("globalTeamFocus");
+    if (sel) sel.value = teamIdOrNull ? String(teamIdOrNull) : "ALL";
+    if (teamIdOrNull) {
+      const changedTradeA = state.tradeTeamAId !== teamIdOrNull;
+      state.selectedTeamId = teamIdOrNull;
+      state.waiverTeamId = teamIdOrNull;
+      state.waiverDropPlayer = null;
+      state.rosterTeamId = teamIdOrNull;
+      state.newsTeamId = String(teamIdOrNull);
+      state.tradeTeamAId = teamIdOrNull;
+      if (changedTradeA) state.tradeSendA.clear();
+      if (state.tradeTeamBId === teamIdOrNull) {
+        const alt = (state.data?.teams || []).find((t) => t.id !== teamIdOrNull);
+        if (alt) {
+          state.tradeTeamBId = alt.id;
+          state.tradeSendB.clear();
+        }
+      }
+      state.rememberTeam = true;
+      if (persist) { try { localStorage.setItem(STORAGE_KEY, String(teamIdOrNull)); } catch {} }
+    } else {
+      state.newsTeamId = "ALL";
+      state.rememberTeam = false;
+      if (persist) { try { localStorage.removeItem(STORAGE_KEY); } catch {} }
+    }
+  }
+
+  function setupGlobalSearch() {
+    const input = document.getElementById("globalPlayerSearch");
+    const drop = document.getElementById("globalSearchDropdown");
+    if (!input || !drop) return;
+
+    const renderDrop = (rawQ) => {
+      const q = String(rawQ || "").trim().toLowerCase();
+      if (!q) { drop.hidden = true; drop.innerHTML = ""; return; }
+      const list = (state.allPlayers && state.allPlayers.players) || [];
+      const playingSet = new Set(state.pregame?.playingTeams || []);
+      const zById = new Map(((state.playerAnalytics && state.playerAnalytics.zPlayers) || []).map((x) => [String(x.yahooId || x.player), x]));
+      const hits = list.filter((p) =>
+        p.player.toLowerCase().includes(q)
+        || (p.nbaTeam || "").toLowerCase().includes(q)
+        || (p.owner || "").toLowerCase().includes(q)
+      ).slice(0, 8);
+
+      if (!hits.length) {
+        drop.innerHTML = `<div style="padding:10px;text-align:center;color:var(--text-muted);font-size:0.8rem;">找不到「${esc(rawQ)}」</div>`;
+        drop.hidden = false;
+        return;
+      }
+
+      drop.innerHTML = hits.map((p) => {
+        const zp = zById.get(String(p.yahooId || p.player));
+        const hasCar = p.yahooId && state.playerAnalytics?.careerByYahooId?.[String(p.yahooId)]?.seasons?.length;
+        return `
+          <div class="gs-item">
+            <div class="player-cell">
+              ${playerAvatar(p.player, p.nbaTeam, "sm")}
+              <div>
+                <div style="font-size:0.82rem;font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                  ${playerNameLink(p.player, p.yahooId)}
+                  ${playingSet.has(p.nbaTeam) ? `<span class="pill pill-green" style="font-size:0.64rem;">今日賽</span>` : ""}
+                  ${p.status ? `<span class="pill ${isOutStatus(p.status) ? "pill-red" : isQStatus(p.status) ? "pill-amber" : "pill-slate"}" style="font-size:0.64rem;">${esc(p.status)}</span>` : ""}
+                </div>
+                <div style="font-size:0.69rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank || "—"}${zp?.zTotal != null ? ` · Z ${zp.zTotal > 0 ? "+" : ""}${zp.zTotal.toFixed(1)}` : ""}｜${fmtAvg(p.pts)}分 ${fmtAvg(p.reb)}板 ${fmtAvg(p.ast)}助</div>
+              </div>
+            </div>
+            <div style="display:flex;gap:5px;flex-shrink:0;">
+              ${hasCar ? `<button type="button" class="btn" style="padding:3px 7px;font-size:0.68rem;" data-gs-career="${esc(p.yahooId)}" data-gs-name="${esc(p.player)}">📈</button>` : ""}
+              ${p.isAvailable
+                ? `<button type="button" class="btn" style="padding:3px 8px;font-size:0.69rem;color:#6ee7b7;border-color:rgba(16,185,129,0.4);" data-gs-fa="${esc(p.player)}">FA·試算</button>`
+                : `<button type="button" class="btn" style="padding:3px 8px;font-size:0.69rem;color:#7dd3fc;" data-gs-team="${p.teamId}">${esc(p.owner)}</button>`}
+            </div>
+          </div>`;
+      }).join("");
+      drop.hidden = false;
+
+      drop.querySelectorAll("[data-hover-player]").forEach((btn) => {
+        btn.addEventListener("mouseenter", () => showPlayerPopover(btn, btn.dataset.hoverPlayer));
+        btn.addEventListener("mouseleave", () => { _popoverHideTimer = setTimeout(hidePlayerPopover, 260); });
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          showPlayerPopover(btn, btn.dataset.hoverPlayer);
+        });
+      });
+      drop.querySelectorAll("[data-gs-career]").forEach((b) => {
+        b.addEventListener("click", () => { drop.hidden = true; openCareerModal(b.dataset.gsCareer, b.dataset.gsName); });
+      });
+      drop.querySelectorAll("[data-gs-fa]").forEach((b) => {
+        b.addEventListener("click", () => {
+          drop.hidden = true; input.value = "";
+          state.waiverAddPlayer = b.dataset.gsFa;
+          state.waiverScope = "all"; state.waiverSubTab = "radar";
+          state.activeTab = "market"; state.marketSubTab = "waivers";
+          render(); window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+      drop.querySelectorAll("[data-gs-team]").forEach((b) => {
+        b.addEventListener("click", () => {
+          drop.hidden = true; input.value = "";
+          state.rosterTeamId = Number(b.dataset.gsTeam);
+          state.rosterViewMode = "team"; state.playerSearch = "";
+          state.activeTab = "market"; state.marketSubTab = "rosters";
+          render(); window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    };
+
+    let gsComp = false;
+    input.addEventListener("compositionstart", () => { gsComp = true; });
+    input.addEventListener("compositionend", (e) => { gsComp = false; renderDrop(e.target.value); });
+    input.addEventListener("input", (e) => { if (!gsComp && !e.isComposing) renderDrop(e.target.value); });
+    input.addEventListener("focus", (e) => { if (e.target.value.trim()) renderDrop(e.target.value); });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".global-search-wrap")) drop.hidden = true;
+      if (!e.target.closest("#playerPopover") && !e.target.closest("[data-hover-player]")) hidePlayerPopover();
+    });
+  }
+
   async function init() {
     document.querySelectorAll("#mainTabs .nav-tab").forEach((btn) => {
       btn.addEventListener("click", () => { state.activeTab = btn.dataset.tab; render(); });
@@ -3510,11 +4039,18 @@
     document.getElementById("careerModal")?.addEventListener("click", (e) => {
       if (e.target.id === "careerModal") closeCareerModal();
     });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeCareerModal(); });
+    const popEl = document.getElementById("playerPopover");
+    if (popEl) {
+      popEl.addEventListener("mouseenter", () => clearTimeout(_popoverHideTimer));
+      popEl.addEventListener("mouseleave", () => { _popoverHideTimer = setTimeout(hidePlayerPopover, 180); });
+    }
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") { closeCareerModal(); hidePlayerPopover(); }
+    });
 
     try {
-      const [data, news, allPlayers, trends, schedule, playerAnalytics] = await Promise.all([
-        loadData(), loadNews(), loadAllPlayers(), loadTrends(), loadSchedule(), loadPlayerAnalytics(),
+      const [data, news, allPlayers, trends, schedule, playerAnalytics, pregame] = await Promise.all([
+        loadData(), loadNews(), loadAllPlayers(), loadTrends(), loadSchedule(), loadPlayerAnalytics(), loadPregame(),
       ]);
       data.teams.sort((a, b) => a.rank - b.rank);
       state.data = data;
@@ -3523,24 +4059,38 @@
       state.trends = trends;
       state.schedule = schedule;
       state.playerAnalytics = playerAnalytics;
+      state.pregame = pregame;
       rebuildPlayerLookups();
+
+      // Populate top-bar local-only focus team selector (remains neutral by default!)
+      const focusSel = document.getElementById("globalTeamFocus");
+      if (focusSel) {
+        focusSel.innerHTML = `<option value="ALL">🎯 全聯盟中立</option>`
+          + data.teams.map((t) => `<option value="${t.id}">🎯 聚焦：#${t.rank} ${esc(t.name)}</option>`).join("");
+        focusSel.addEventListener("change", (e) => {
+          const val = e.target.value;
+          applyFocusTeam(val === "ALL" ? null : Number(val), true);
+          render();
+          showToast(val === "ALL" ? "已切換為全聯盟公開中立視角" : "已於本機切換焦點球隊視角（不影響他人）");
+        });
+      }
+      setupGlobalSearch();
 
       let savedId = null;
       try { savedId = localStorage.getItem(STORAGE_KEY); } catch {}
       if (savedId && data.teams.some((t) => t.id === Number(savedId))) {
-        state.selectedTeamId = Number(savedId);
-        state.rememberTeam = true;
+        applyFocusTeam(Number(savedId), false);
       } else {
         state.selectedTeamId = data.teams[0].id;
+        state.rosterTeamId = data.teams[0].id;
+        state.waiverTeamId = data.teams[0].id;
+        state.tradeTeamAId = data.teams[0].id;
       }
 
-      state.rosterTeamId = data.teams[0].id;
-      state.waiverTeamId = state.selectedTeamId;
       state.matchupWeek = data.meta.currentWeek || 9;
       state.h2hTeamAId = data.week9Matchups[0]?.teamAId ?? data.teams[0].id;
       state.h2hTeamBId = data.week9Matchups[0]?.teamBId ?? data.teams[1].id;
-      state.tradeTeamAId = data.teams[0].id;
-      state.tradeTeamBId = data.teams[1].id;
+      state.tradeTeamBId = data.teams.find((t) => t.id !== state.tradeTeamAId)?.id ?? data.teams[1].id;
 
       render();
     } catch (err) {

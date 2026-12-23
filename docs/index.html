@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>D-League Fantasy Basketball｜2026–27 聯盟官網與 9-Cat 分析室</title>
-  <meta name="description" content="Yahoo Fantasy Basketball D-League（2026–27 賽季）12 隊 H2H 9-Cat 官方戰績榜、排名走勢、賽程運氣指數、每週即時對戰、9-Cat 模擬、加權交易試算機與 Keeper 價值排行。" />
+  <title>D-League Fantasy Basketball｜2026–27 聯盟官網與 GM 戰情室</title>
+  <meta name="description" content="Yahoo Fantasy Basketball D-League（2026–27 賽季）12 隊 H2H 9-Cat 今日 GM 戰情室、賽前傷兵速報、即時對戰、9-Cat Punt Z-Score、加權交易與抓放試算機、Keeper 規章與名人堂。" />
   <meta name="theme-color" content="#0b0f17" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,43 +37,41 @@
             <span class="season-pill" id="seasonPill">2026–27</span>
             <span class="week-pill" id="weekPill">Week 9</span>
           </div>
-          <p class="brand-sub">Yahoo Fantasy Basketball · 12 隊 H2H 9-Cat 聯盟中心與數據分析室</p>
+          <p class="brand-sub">Yahoo Fantasy Basketball · 12 隊 H2H 9-Cat 聯盟中心</p>
         </div>
       </div>
 
-      <div class="header-meta">
+      <div class="header-tools">
+        <div class="global-search-wrap">
+          <input id="globalPlayerSearch" class="input-control global-search-input" type="search" placeholder="🔍 搜尋全 NBA 744 位球員..." autocomplete="off" aria-label="全域搜尋 NBA 球員" />
+          <div class="global-search-dropdown" id="globalSearchDropdown" hidden></div>
+        </div>
+        <select id="globalTeamFocus" class="select-control focus-select" title="僅存於你的本機瀏覽器，不影響他人公開中立視角" aria-label="檢視視角">
+          <option value="ALL">🎯 全聯盟中立</option>
+        </select>
         <div class="update-badge" id="updateBadge">資料載入中…</div>
         <a class="yahoo-btn" id="yahooLeagueLink" href="https://basketball.fantasysports.yahoo.com/nba/1116" target="_blank" rel="noopener noreferrer">
-          前往 Yahoo 聯盟 ↗
+          Yahoo ↗
         </a>
       </div>
     </div>
 
     <nav class="nav-bar" aria-label="主導覽列">
       <div class="container nav-inner" id="mainTabs" role="tablist">
-        <button class="nav-tab active" data-tab="standings" role="tab" aria-selected="true">
-          <span class="tab-icon">🏆</span> 戰績與走勢
+        <button class="nav-tab active" data-tab="today" role="tab" aria-selected="true">
+          <span class="tab-icon">☀️</span> 今日戰情
         </button>
-        <button class="nav-tab" data-tab="matchups" role="tab" aria-selected="false">
-          <span class="tab-icon">⚔️</span> 對戰與即時比分
+        <button class="nav-tab" data-tab="league" role="tab" aria-selected="false">
+          <span class="tab-icon">🏆</span> 戰績與對戰
+        </button>
+        <button class="nav-tab" data-tab="market" role="tab" aria-selected="false">
+          <span class="tab-icon">🎯</span> 市場與陣容
         </button>
         <button class="nav-tab" data-tab="analytics" role="tab" aria-selected="false">
-          <span class="tab-icon">📊</span> 9-Cat 分析室
-        </button>
-        <button class="nav-tab" data-tab="trade" role="tab" aria-selected="false">
-          <span class="tab-icon">⚖️</span> 交易試算機
-        </button>
-        <button class="nav-tab" data-tab="waivers" role="tab" aria-selected="false">
-          <span class="tab-icon">🎯</span> 抓放雷達
-        </button>
-        <button class="nav-tab" data-tab="news" role="tab" aria-selected="false">
-          <span class="tab-icon">📰</span> NBA 動態
-        </button>
-        <button class="nav-tab" data-tab="rosters" role="tab" aria-selected="false">
-          <span class="tab-icon">🏀</span> 陣容與球員榜
+          <span class="tab-icon">📊</span> 策略分析室
         </button>
         <button class="nav-tab" data-tab="keepers" role="tab" aria-selected="false">
-          <span class="tab-icon">📜</span> Keeper・規則・名人堂
+          <span class="tab-icon">📜</span> 聯盟檔案
         </button>
       </div>
     </nav>
@@ -85,12 +83,13 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>D-League Fantasy Basketball（League ID: 1116）｜全站採公開中立視角，個人常用隊伍記憶僅存於本機瀏覽器。</p>
+      <p>D-League Fantasy Basketball（League ID: 1116）｜全站採公開中立視角，檢視隊伍設定僅存於個人本機瀏覽器。</p>
       <p class="footer-note" id="footerMeta"></p>
     </div>
   </footer>
 
   <div class="modal-backdrop" id="careerModal" hidden></div>
+  <div class="player-popover" id="playerPopover" hidden role="tooltip"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="./data/league-data.js"></script>
@@ -99,6 +98,7 @@
   <script src="./data/trends.js"></script>
   <script src="./data/nba-schedule.js"></script>
   <script src="./data/player-analytics.js"></script>
+  <script src="./data/pregame-status.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

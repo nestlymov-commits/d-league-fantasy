@@ -1,7 +1,8 @@
-"""TONY Automated Playwright E2E Smoke Test for D-League Static Website (docs/).
+"""TONY Automated Playwright E2E Smoke Test for D-League Static Website (Option A 5-Tab Hub).
 
 Serves docs/ on an ephemeral local HTTP port, launches headless Chromium via Playwright,
-navigates across all 8 main tabs and key sub-views, and asserts:
+navigates across all 5 main tabs, all sub-tabs, global search, hover popover, career modal,
+and interactive Punt/Calculator flows, asserting:
   - 0 uncaught page errors (ReferenceError, TypeError, etc.)
   - 0 browser console errors
   - 0 broken rendered tokens ('NaN', 'undefined', '載入資料失敗')
@@ -23,14 +24,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 
 TABS = [
-    ("standings", "戰績與走勢"),
-    ("matchups", "對戰與即時比分"),
-    ("analytics", "9-Cat 分析室"),
-    ("trade", "交易試算機"),
-    ("waivers", "抓放雷達"),
-    ("news", "NBA 動態"),
-    ("rosters", "陣容與球員榜"),
-    ("keepers", "Keeper・規則・名人堂"),
+    ("today", "今日戰情"),
+    ("league", "戰績與對戰"),
+    ("market", "市場與陣容"),
+    ("analytics", "策略分析室"),
+    ("keepers", "聯盟檔案"),
 ]
 
 
@@ -79,14 +77,79 @@ def main() -> None:
                     content_errors.append(f"[{label}] contains standalone NaN")
                 print(f"  [OK] {label} (chars={len(body_txt)})")
 
+            # Test global 744-player search dropdown
+            page.fill("#globalPlayerSearch", "Curry")
+            page.wait_for_timeout(200)
+            gs_txt = page.inner_text("#globalSearchDropdown")
+            if "Stephen Curry" not in gs_txt:
+                content_errors.append("[globalSearch] failed to match Stephen Curry")
+            else:
+                print(f"  [OK] globalSearch (chars={len(gs_txt)})")
+            page.fill("#globalPlayerSearch", "")
+            page.wait_for_timeout(120)
+
+            # Test local-only focus team selector switching & reset to neutral
+            page.select_option("#globalTeamFocus", index=1)
+            page.wait_for_timeout(200)
+            check_view("focusTeam:selected")
+            page.select_option("#globalTeamFocus", "ALL")
+            page.wait_for_timeout(180)
+            check_view("focusTeam:reset_ALL")
+
             for tab_id, tab_name in TABS:
                 page.click(f'#mainTabs button[data-tab="{tab_id}"]')
                 page.wait_for_timeout(250)
                 check_view(f"tab:{tab_id} ({tab_name})")
 
-                # Exercise sub-tabs & key interactive flows
-                if tab_id == "analytics":
-                    for sub in ("h2h", "heatmap", "zscore", "profile"):
+                if tab_id == "today":
+                    dot = page.locator("[data-hover-player]").first
+                    if dot.count() > 0:
+                        dot.click()
+                        page.wait_for_timeout(150)
+                        pop_txt = page.inner_text("#playerPopover")
+                        if len(pop_txt.strip()) < 10:
+                            content_errors.append("[playerPopover] failed to render")
+                        else:
+                            print(f"  [OK] playerPopover (chars={len(pop_txt)})")
+                        page.keyboard.press("Escape")
+                elif tab_id == "league":
+                    for sub in ("matchups", "standings"):
+                        btn = page.locator(f'#leagueSubSwitch button[data-lsub="{sub}"]')
+                        if btn.count() > 0:
+                            btn.click()
+                            page.wait_for_timeout(200)
+                            check_view(f"league:{sub}")
+                elif tab_id == "market":
+                    for sub in ("trends", "tx", "schedule", "radar"):
+                        btn = page.locator(f'#waiverSubTabSwitch button[data-wtab="{sub}"]')
+                        if btn.count() > 0:
+                            btn.click()
+                            page.wait_for_timeout(200)
+                            check_view(f"market:waivers:{sub}")
+                    r_btn = page.locator('#marketSubSwitch button[data-msub="rosters"]')
+                    if r_btn.count() > 0:
+                        r_btn.click()
+                        page.wait_for_timeout(200)
+                        for rsub in ("league", "allnba", "buylow", "team"):
+                            rb = page.locator(f'#rosterViewSwitch button[data-rview="{rsub}"]')
+                            if rb.count() > 0:
+                                rb.click()
+                                page.wait_for_timeout(200)
+                                check_view(f"market:rosters:{rsub}")
+                                if rsub == "buylow":
+                                    cbtn = page.locator("[data-career-id]").first
+                                    if cbtn.count() > 0:
+                                        cbtn.click()
+                                        page.wait_for_timeout(200)
+                                        modal_txt = page.inner_text("#careerModal")
+                                        if "NBA 生涯歷季" not in modal_txt or re.search(r"\bNaN\b", modal_txt):
+                                            content_errors.append("[careerModal] failed to render cleanly")
+                                        else:
+                                            print(f"  [OK] careerModal (chars={len(modal_txt)})")
+                                        page.click("#closeCareerModalBtn")
+                                        page.wait_for_timeout(100)
+                elif tab_id == "analytics":
+                    for sub in ("h2h", "heatmap", "zscore", "trade", "profile"):
                         btn = page.locator(f'#analyticsModeSwitch button[data-amode="{sub}"]')
                         if btn.count() > 0:
                             btn.click()
@@ -98,43 +161,24 @@ def main() -> None:
                                     punt_btn.click()
                                     page.wait_for_timeout(150)
                                     check_view("analytics:zscore:punt_ftPct")
-                elif tab_id == "waivers":
-                    for sub in ("trends", "tx", "schedule", "radar"):
-                        btn = page.locator(f'#waiverSubTabSwitch button[data-wtab="{sub}"]')
-                        if btn.count() > 0:
-                            btn.click()
-                            page.wait_for_timeout(200)
-                            check_view(f"waivers:{sub}")
-                            if sub == "schedule":
-                                nxt = page.locator('#schedWeekSwitch button[data-sweek="next"]')
-                                if nxt.count() > 0:
-                                    nxt.click()
-                                    page.wait_for_timeout(150)
-                                    check_view("waivers:schedule:next")
-                elif tab_id == "rosters":
-                    for sub in ("league", "allnba", "buylow", "team"):
-                        btn = page.locator(f'#rosterViewSwitch button[data-rview="{sub}"]')
-                        if btn.count() > 0:
-                            btn.click()
-                            page.wait_for_timeout(200)
-                            check_view(f"rosters:{sub}")
-                            if sub == "buylow":
-                                sh = page.locator('#regModeSwitch button[data-regmode="sell_high"]')
-                                if sh.count() > 0:
-                                    sh.click()
-                                    page.wait_for_timeout(150)
-                                    check_view("rosters:buylow:sell_high")
-                                cbtn = page.locator('[data-career-id]').first
-                                if cbtn.count() > 0:
-                                    cbtn.click()
-                                    page.wait_for_timeout(200)
-                                    modal_txt = page.inner_text("#careerModal")
-                                    if "NBA 生涯歷季" not in modal_txt or re.search(r"\bNaN\b", modal_txt):
-                                        content_errors.append("[careerModal] failed to render cleanly")
+                            elif sub == "trade":
+                                chk_a = page.locator('input[data-trade-side="A"]').first
+                                chk_b = page.locator('input[data-trade-side="B"]').first
+                                if chk_a.count() > 0 and chk_b.count() > 0:
+                                    chk_a.check()
+                                    page.wait_for_timeout(120)
+                                    chk_b.check()
+                                    page.wait_for_timeout(180)
+                                    verdict_el = page.locator(".verdict-banner").first
+                                    if verdict_el.count() == 0 or "一句話判讀" not in verdict_el.inner_text():
+                                        content_errors.append("[analytics:trade] verdict banner failed to render")
                                     else:
-                                        print(f"  [OK] careerModal (chars={len(modal_txt)})")
-                                    page.click("#closeCareerModalBtn")
-                                    page.wait_for_timeout(100)
+                                        check_view("analytics:trade:verdict")
+                                    tpunt = page.locator('[data-tpunt-cat="to"]')
+                                    if tpunt.count() > 0:
+                                        tpunt.click()
+                                        page.wait_for_timeout(150)
+                                        check_view("analytics:trade:punt_to")
 
             browser.close()
     finally:
