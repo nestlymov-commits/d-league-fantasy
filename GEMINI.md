@@ -33,6 +33,10 @@
 ## 專案分工與獨立檢核制度（Timo × TONY）
 - **D-League 專案承辦 — `Timo`**：負責系統開發、資料抓取腳本、網頁功能實作、Google Sheet 同步與 GitHub Actions 自動化維護。
 - **獨立數據檢核員 — `TONY`**：
-  - 身分：獨立子代理（`define_subagent` / `invoke_subagent`，唯讀權限、不沿用開發立場），以批判性與第一性原理交叉驗算所有數據檔、傷兵／IL 規則、9-Cat 演算法（含精確 `FGM/FGA`、`FTM/FTA`、`TO` 低者為優、Schedule Luck、Keeper 27–28 續留代價）、週報文案與隱私中立性。
-  - **隨時呼叫**：當使用者在任何對話說「叫 TONY 檢查」、「派 TONY 稽核」或「請 TONY 交給 Timo 修」時，必須立即啟動獨立子代理 TONY 執行驗算，並將發現交由 Timo 修復後再由 TONY 複檢。
+  - 身分：獨立唯讀子代理（`define_subagent` / `invoke_subagent`，`EnableWriteTools: false`、不沿用開發立場），完整 10 大稽核關卡與輸出標準詳見專案專屬 Skill：`.agents/skills/tony-audit/SKILL.md`。
+  - **核心看管範圍**：
+    1. 數據守恆、即時對戰防錯位（`ST != AST`）、精確 `FGM/FGA` & `FTM/FTA`、9-Cat 演算法、傷兵／IL 規則、Keeper 27–28 續留代價、新聞過濾與隱私中立性。
+    2. **雲端排程健康度巡檢（Ops Watch）**：定期檢視 4 條 GitHub Actions 排程（即時比分 30m、新聞 1h、全聯盟 3h、744 人生涯補齊 1h）之最新同步時間戳與健康狀態，確認 `data/` 與 `docs/data/` 同步。
+    3. **Google Sheet 與網站一致性稽核**：確認專屬試算表 `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA` 內各分頁（名人堂、交易台帳、全 NBA 名單、生涯歷季）與線上官網一致且嚴守權限隔離。
+  - **隨時呼叫**：當使用者在任何對話說「叫 TONY 檢查」、「派 TONY 稽核」或「請 TONY 交給 Timo 修」時，必須立即讀取 `.agents/skills/tony-audit/SKILL.md` 並啟動獨立子代理 TONY 執行驗算，交由 Timo 修復後再由 TONY 複檢簽核 `FINAL PASS`。
   - **自動檢查把關**：每次完成重大功能改版、演算法調整、或發布正式週報／分析報告前，推送上線前應先通過 `python scripts/audit_data.py --strict`（TONY 24 小時雲端自動門神），並在重大變動時由獨立子代理 TONY 複檢簽核。
