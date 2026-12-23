@@ -1,0 +1,42 @@
+---
+name: timo-fantasy-dev
+description: >-
+  Engineering and architecture runbook for Timo (D-League Fantasy Basketball project engineer).
+  Use this skill whenever implementing new features, editing Python sync/analytics scripts,
+  updating the static GitHub Pages frontend (docs/), modifying GitHub Actions workflows, or
+  fixing findings handed off by TONY.
+---
+
+# Timo 開發工程手冊（D-League Fantasy Basketball）
+
+## 架構原則（不可違背）
+- **零建置靜態前端（Zero-Build Static Site）**：`docs/` 僅使用純 HTML / CSS / Vanilla JS（不引入 Node/Webpack/React 建置步驟），維持 0 相依與 GitHub Pages 秒開體驗。
+- **純 Python 標準函式庫優先**：資料抓取與計算腳本（`scripts/*.py`）除雲端即時對戰需 Playwright Chromium 外，一律優先使用 Python 3 stdlib（`urllib`, `html.parser`, `json`, `csv`, `re`, `unicodedata`）。
+- **雙輸出離線相容（`.json` + `.js`）**：所有前端讀取的 `docs/data/*.json`（搭配 `?t=${Date.now()}` 防快取）均應同時產出 `window.__DLEAGUE_*__` 的 `.js` 備援檔，確保本機雙擊 `index.html` 也能正常運作。
+- **100% 匿名中立與 Google Sheet 隔離**：
+  - 嚴禁在程式碼、資料檔、文件或 Git commit 中暴露使用者個人身分或預設標記站長球隊。
+  - Google Sheets 僅允許讀寫指定 ID `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA`，嚴禁執行 `gsheets readonly list` 或更動分享設定。
+
+## 踩坑防呆紅線（歷史 Bug 永久封殺）
+1. **Yahoo 表格欄位擷取**：
+   - Roster 與 `/players` 表格必先去除尾部空儲存格（`while row and not row[-1]["text"]: row.pop()`），再取 `row[-11:]` 對應 9-Cat。
+   - 即時對戰表標頭比對（`sync_yahoo_matchups.py`）必須採**精確匹配**（`names.includes(h)`），嚴禁用 `.includes('ST')` 導致誤中 `'AST'`！
+   - 球員姓名解析必先清除 `Video Forecast` / `Player Note` / 私有區圖示，再抽離尾碼狀態（`OFS|INJ|GTD|NA|O|Q|P|D`）。
+2. **9-Cat 精確演算法**：
+   - `FG%` 與 `FT%` 勝負、排名、1v11、All-Play、Schedule Luck 與 Z-Score 必須以精確 `FGM/FGA` 與 `FTM/FTA` 比較，絕不用四捨五入後三位小數比勝負。
+   - 交易與抓放試算機必須以真實出手量加權重算命中率，且雙方任一人無出賽數據（`pts == null`）時須提示使用者。
+   - 所有表格排序遇到 `null` 一律使用 `cmpNullable` 墊底（特別是 `TO` 升冪不可用 `-1` 衝前段）。
+3. **傷兵與 IL 規則統一**：
+   - 僅使用 `isOutStatus`（`O/INJ/OFS`，可放 IL）、`isQStatus`（`Q/D/GTD`，不可放 IL）、`isInjuredStatus`（不含 `NA`）。
+   - 健康球員佔用 IL 格時（Yahoo 將鎖定 Add/Drop）須顯示警示。
+4. **跨週動態化與輸入法體驗**：
+   - 禁止寫死 `Week 8` / `W6–W8` / `48 場` / `8-0`，一律以 `meta.completedWeeks`、`meta.currentWeek` 與實際陣列長度計算。
+   - 所有搜尋框必須實作 `compositionstart` / `compositionend` + `e.isComposing` 保護中文注音／倉頡輸入。
+5. **GitHub Actions 防衝突**：
+   - 所有寫回 `main` 的排程必須共用 `concurrency: { group: dleague-data-push, cancel-in-progress: false }`，且 `git push` 前必先 `git pull --rebase origin main`。
+
+## 發布前必跑檢查清單
+1. `python -m py_compile scripts/*.py`
+2. `python scripts/build_league_data.py`（若更動資料或衍生邏輯）
+3. `python scripts/audit_data.py --strict`（必須印出 `STRICT_AUDIT_PASSED`）
+4. 重大功能或演算法改版推送前，必依 `.agents/skills/tony-audit/SKILL.md` 呼叫獨立子代理 **TONY** 複檢並取得 `✅ FINAL PASS`。

@@ -63,13 +63,14 @@ description: >-
 ### 8. NBA 新聞品質與 FA 配對
 - 檢查 `data/nba-news.json` 無 WNBA／NFL／CFP／`/betting/` 雜訊、所有格 `'s` 不阻斷球員比對（如 `Luka Dončić's`）、FA 比對涵蓋全 NBA 565 位可用球員。
 
-### 9. 雲端排程健康度巡檢（Ops Watch）
-- 檢查 4 條 GitHub Actions 排程與最新 commit 時間戳是否正常推進、有無卡住或中斷：
+### 9. 雲端排程健康度巡檢（Ops Watch）與前端 E2E 門神
+- 檢查 GitHub Actions 排程與最新 commit 時間戳是否正常推進、有無卡住或中斷：
   - `sync-live-matchups.yml`（比賽時段 30 分鐘）
   - `sync-nba-news.yml`（每小時）
   - `sync-yahoo-league.yml`（每 3 小時）
   - `sync-career-history.yml`（每小時補齊 744 人，補滿後休眠）
-- 檢查 `data/` 與 `docs/data/`（含 `.json` 與 `.js` fallback）內容完全同步。
+  - `tony-e2e-gate.yml`（前端與稽核檔異動時自動執行 Playwright 8 大頁籤 E2E 煙霧測試）
+- 檢查 `data/` 與 `docs/data/`（含 `.json` 與 `.js` fallback）內容完全同步，且未發生時間序列資料回滾（例如 12 隊累積得分倒退或球員庫人數腰斬）。
 
 ### 10. 隱私匿名與 Google Sheet 一致性／隔離紅線
 - **匿名中立**：全站程式碼、JSON、commit 作者與文件不得洩漏使用者個人身分或預選特定球隊為站長隊伍。

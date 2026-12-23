@@ -14,6 +14,7 @@ from __future__ import annotations
 from pathlib import Path
 import json
 import re
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -156,10 +157,65 @@ def main() -> None:
                     career_errs.append(f"{rec.get('player')} {s.get('season')}: bad team={tm}")
         print(f"=== CAREER HISTORY === done={ch.get('completedCount')}/{ch.get('totalPoolCount')} errs={len(career_errs)}")
 
-    # 8. data/ vs docs/data/ sync check
+    # 8. data/ vs docs/data/ sync check & Data Contract (.js fallbacks + schema keys + new analytics/schedule files)
     docs_ld_path = DOCS_DATA / "league-data.json"
     sync_ok = docs_ld_path.exists() and (DATA / "league-data.json").read_text(encoding="utf-8") == docs_ld_path.read_text(encoding="utf-8")
-    print(f"=== SYNC CHECK === data==docs/data: {sync_ok}")
+    contract_errs = []
+    for req_key in ("meta", "settings", "teams", "week9Matchups", "weeklyMatchups", "leagueLore", "faPool"):
+        if req_key not in d:
+            contract_errs.append(f"league-data missing key: {req_key}")
+    for fname in ("league-data.js", "nba-news.js", "all-players.js", "trends.js", "nba-schedule.js", "player-analytics.js"):
+        fp = DOCS_DATA / fname
+        if not fp.exists() or fp.stat().st_size < 100:
+            contract_errs.append(f"docs/data/{fname} missing or empty")
+
+    # Verify cross-folder JSON sync & quality for nba-schedule.json and player-analytics.json
+    sched_path = DATA / "nba-schedule.json"
+    docs_sched_path = DOCS_DATA / "nba-schedule.json"
+    if sched_path.exists():
+        sc = json.loads(sched_path.read_text(encoding="utf-8"))
+        if len(sc.get("currentWeekGrid", {}).get("teams", [])) != 30:
+            contract_errs.append("nba-schedule currentWeekGrid teams != 30")
+        if len(sc.get("playoffs", {}).get("dleagueTeams", [])) != 12:
+            contract_errs.append("nba-schedule playoffs dleagueTeams != 12")
+        if not docs_sched_path.exists() or json.loads(docs_sched_path.read_text(encoding="utf-8")).get("updatedAt") != sc.get("updatedAt"):
+            contract_errs.append("nba-schedule.json out of sync with docs/data/")
+
+    pa_path = DATA / "player-analytics.json"
+    docs_pa_path = DOCS_DATA / "player-analytics.json"
+    if pa_path.exists():
+        pa = json.loads(pa_path.read_text(encoding="utf-8"))
+        zp = pa.get("zPlayers", [])
+        if len(zp) < 700:
+            contract_errs.append(f"player-analytics zPlayers count too low: {len(zp)}")
+        bad_yid = [x["player"] for x in zp if x.get("yahooId") is not None and not str(x["yahooId"]).isdigit()]
+        if bad_yid:
+            contract_errs.append(f"player-analytics non-numeric yahooId: {bad_yid[:5]}")
+        if not docs_pa_path.exists() or json.loads(docs_pa_path.read_text(encoding="utf-8")).get("updatedAt") != pa.get("updatedAt"):
+            contract_errs.append("player-analytics.json out of sync with docs/data/")
+
+    # 9. Time-series anti-regression guard (compare against git HEAD snapshot when available)
+    regression_errs = []
+    try:
+        prev_raw = subprocess.check_output(
+            ["git", "show", "HEAD:data/league-data.json"],
+            cwd=str(ROOT),
+            stderr=subprocess.DEVNULL,
+            text=True,
+            encoding="utf-8",
+        )
+        prev_ld = json.loads(prev_raw)
+        if prev_ld.get("meta", {}).get("season") == d.get("meta", {}).get("season"):
+            prev_pts = {t["id"]: int(t.get("stats", {}).get("pts") or 0) for t in prev_ld.get("teams", [])}
+            for t in teams:
+                cur_p = int(t.get("stats", {}).get("pts") or 0)
+                old_p = prev_pts.get(t["id"], 0)
+                if old_p > 0 and cur_p < old_p - 5:
+                    regression_errs.append(f"{t['name']} season PTS dropped: {old_p} -> {cur_p}")
+    except Exception:
+        pass
+
+    print(f"=== SYNC & CONTRACT === data==docs/data: {sync_ok} contract_errs={contract_errs} regression_errs={regression_errs}")
     print(f"=== NEWS CHECK === total={nw['totalItems']} rostered_hits={nw['rosteredHits']} fa_hits={nw['faHits']}")
 
     if strict:
@@ -174,6 +230,8 @@ def main() -> None:
         assert len(fa_bad) == 0, f"Bad FA pool entries detected: {fa_bad[:5]}"
         assert not all_nba_errs, f"All NBA pool errors: {all_nba_errs}"
         assert not career_errs, f"Career history errors: {career_errs[:5]}"
+        assert not contract_errs, f"Data contract errors: {contract_errs}"
+        assert not regression_errs, f"Time-series regression errors: {regression_errs}"
         assert sync_ok, "data/league-data.json and docs/data/league-data.json are out of sync!"
         all_pts = [p["pts"] for pl in ps.values() for p in pl if p.get("pts") is not None]
         assert sum(all_pts) / max(1, len(all_pts)) > 11.0, "Average roster PTS suspiciously low"
