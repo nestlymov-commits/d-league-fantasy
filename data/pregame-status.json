@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 22:53 (TST)",
+  "updatedAt": "2026-12-23 23:54 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -206,9 +206,41 @@
     "totalInjuries": 117,
     "playingTodayInjuries": 117,
     "playingTodayRostered": 44,
-    "hoverIndexedPlayers": 132
+    "hoverIndexedPlayers": 134
   },
   "injuries": [
+    {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "nbaTeam": "GSW",
+      "positions": "PG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 4,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/23 23:01",
+      "ts": 1798038060.0,
+      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
+    },
+    {
+      "player": "Jakob Poeltl",
+      "yahooId": "5640",
+      "nbaTeam": "TOR",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 119,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/23 23:00",
+      "ts": 1798038000.0,
+      "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
+    },
     {
       "player": "Domantas Sabonis",
       "yahooId": "5642",
@@ -354,22 +386,6 @@
       "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
     },
     {
-      "player": "Jakob Poeltl",
-      "yahooId": "5640",
-      "nbaTeam": "TOR",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 119,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 06:42",
-      "ts": 1797979320.0,
-      "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
-    },
-    {
       "player": "Day'Ron Sharpe",
       "yahooId": "6571",
       "nbaTeam": "BKN",
@@ -480,22 +496,6 @@
       "updatedAt": "12/23 04:41",
       "ts": 1797972060.0,
       "comment": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 04:21",
-      "ts": 1797970860.0,
-      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
     },
     {
       "player": "Caleb Wilson",
@@ -914,6 +914,38 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Al Horford",
+      "yahooId": "4245",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 246,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/23 23:01",
+      "ts": 1798038060.0,
+      "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
+    },
+    {
+      "player": "Jaylin Williams",
+      "yahooId": "6724",
+      "nbaTeam": "OKC",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 382,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/23 23:01",
+      "ts": 1798038060.0,
+      "comment": "Williams (back) is out for Tuesday's game against the Pistons."
+    },
+    {
       "player": "De'Anthony Melton",
       "yahooId": "6057",
       "nbaTeam": "GSW",
@@ -1072,22 +1104,6 @@
       "updatedAt": "12/23 08:05",
       "ts": 1797984300.0,
       "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-    },
-    {
-      "player": "Jaylin Williams",
-      "yahooId": "6724",
-      "nbaTeam": "OKC",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 382,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 07:17",
-      "ts": 1797981420.0,
-      "comment": "Williams (back) is out for Tuesday's game against the Pistons."
     },
     {
       "player": "Jaylen Wells",
@@ -1328,22 +1344,6 @@
       "updatedAt": "12/23 04:43",
       "ts": 1797972180.0,
       "comment": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors."
-    },
-    {
-      "player": "Al Horford",
-      "yahooId": "4245",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 246,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 04:24",
-      "ts": 1797971040.0,
-      "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
     },
     {
       "player": "Draymond Green",
@@ -2083,6 +2083,26 @@
     }
   ],
   "hoverByPlayer": {
+    "stephen curry": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/23 23:01",
+        "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
+      },
+      "news": []
+    },
+    "jakob poeltl": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/23 23:00",
+        "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
+      },
+      "news": []
+    },
     "domantas sabonis": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2170,16 +2190,6 @@
         "playingToday": true,
         "updatedAt": "12/23 06:51",
         "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
-      },
-      "news": []
-    },
-    "jakob poeltl": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 06:42",
-        "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
       },
       "news": []
     },
@@ -2284,16 +2294,6 @@
         "playingToday": true,
         "updatedAt": "12/23 04:41",
         "comment": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers."
-      },
-      "news": []
-    },
-    "stephen curry": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 04:21",
-        "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
       },
       "news": []
     },
@@ -2434,16 +2434,7 @@
         "updatedAt": "12/19 08:26",
         "comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "CBS Sports",
-          "publishedAt": "12/19 05:13",
-          "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-          "summary": "Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan",
-          "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/"
-        }
-      ]
+      "news": []
     },
     "kawhi leonard": {
       "pregame": {
@@ -2575,6 +2566,26 @@
       },
       "news": []
     },
+    "al horford": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/23 23:01",
+        "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
+      },
+      "news": []
+    },
+    "jaylin williams": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/23 23:01",
+        "comment": "Williams (back) is out for Tuesday's game against the Pistons."
+      },
+      "news": []
+    },
     "de'anthony melton": {
       "pregame": {
         "status": "Out",
@@ -2672,16 +2683,6 @@
         "playingToday": true,
         "updatedAt": "12/23 08:05",
         "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-      },
-      "news": []
-    },
-    "jaylin williams": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 07:17",
-        "comment": "Williams (back) is out for Tuesday's game against the Pistons."
       },
       "news": []
     },
@@ -2835,16 +2836,6 @@
       },
       "news": []
     },
-    "al horford": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 04:24",
-        "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
-      },
-      "news": []
-    },
     "draymond green": {
       "pregame": {
         "status": "Out",
@@ -2981,14 +2972,6 @@
           "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
           "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
           "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
-        },
-        {
-          "category": "injury",
-          "source": "CBS Sports",
-          "publishedAt": "12/20 04:27",
-          "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
-          "summary": "Mitchell tore the ACL and MCL in his left knee during the Thunder's loss to the Hornets Friday night",
-          "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/"
         }
       ]
     },
@@ -3322,6 +3305,71 @@
       },
       "news": []
     },
+    "brice sensabaugh": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/23 22:27",
+          "title": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
+          "summary": "In a recent episode of The Zach Lowe Show, the show's eponymous said that Utah Jazz wing Brice Sensabaugh is drawing interest from rival teams. Lowe indicated that Utah has set a high asking price for Sensabaugh. \"Teams are calling them about Sensabaugh now. H",
+          "url": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams"
+        }
+      ]
+    },
+    "anthony davis": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:30",
+          "title": "Anthony Davis: Controls glass in double-double",
+          "summary": "Davis produced 15 points (6-8 FG, 1-1 3Pt, 2-2 FT), 16 rebounds, one assist and three blocks over 33 minutes during Tuesday's 109-102 win over the Raptors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
+    },
+    "kyshawn george": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:27",
+          "title": "Kyshawn George: Leads Washington with 23 points",
+          "summary": "George racked up 23 points (8-16 FG, 2-6 3Pt, 5-5 FT), five rebounds, three assists, one block and one steal in 37 minutes during Tuesday's 109-102 win over Toronto. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
+        }
+      ]
+    },
+    "trae young": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:24",
+          "title": "Trae Young: Playmaking offsets modest scoring",
+          "summary": "Young recorded 12 points (4-9 FG, 1-5 3Pt, 3-5 FT), four rebounds, 11 assists and one steal in 34 minutes during Tuesday's 109-102 victory over the Raptors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
+        }
+      ]
+    },
+    "collin murray-boyles": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:21",
+          "title": "Collin Murray-Boyles: Dominates both ends in double-double",
+          "summary": "Murray-Boyles accumulated 22 points (10-19 FG, 1-1 3Pt, 1-2 FT), 11 rebounds, four assists, two blocks and four steals in 35 minutes during Tuesday's 109-102 loss to the Wizards. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585"
+        }
+      ]
+    },
     "rudy gobert": {
       "pregame": null,
       "news": [
@@ -3458,66 +3506,6 @@
         }
       ]
     },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/22 18:37",
-          "title": "Cooper Flagg: Sniffs triple-double in win",
-          "summary": "Flagg amassed 29 points (9-17 FG, 3-7 3Pt, 8-9 FT), eight rebounds, seven assists, one steal and two blocks in 37 minutes during Tuesday's 128-118 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 00:06",
-          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
-          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
-        }
-      ]
-    },
-    "brandin podziemski": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/22 18:28",
-          "title": "Brandin Podziemski: Notches first double-double of season",
-          "summary": "Podziemski racked up 29 points (9-14 FG, 7-9 3Pt, 4-5 FT), four rebounds, 11 assists and one steal across 33 minutes during Tuesday's 128-118 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
-        }
-      ]
-    },
-    "shai gilgeous-alexander": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/22 16:02",
-          "title": "Shai Gilgeous-Alexander: Pours in 31 points with full line",
-          "summary": "Gilgeous-Alexander finished Tuesday's 127-117 loss to Detroit with 31 points (10-27 FG, 1-3 3Pt, 10-10 FT), two rebounds, four assists, three steals and two blocks across 36 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387"
-        }
-      ]
-    },
-    "ausar thompson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/22 15:54",
-          "title": "Ausar Thompson: Dishes career-high 13 assists in win",
-          "summary": "Thompson tallied 12 points (4-7 FG, 4-4 FT), five rebounds, 13 assists, two steals and one block across 31 minutes during Tuesday's 127-117 win over the Thunder. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932"
-        }
-      ]
-    },
     "austin reaves": {
       "pregame": null,
       "news": [
@@ -3541,6 +3529,19 @@
           "title": "Austin Reaves, Jayson Tatum Named NBA's Players Of Week 9",
           "summary": "Austin Reaves and Jayson Tatum have been named the NBA's Players of the Week for Week 9. Reaves averaged 32.0 points, 5.8 rebounds and 7.5 assists as the Los Angeles Lakers went 4-0. Reaves has never previously won Player of the Week. Tatum averaged 35.3 point",
           "url": "https://basketball.realgm.com/wiretap/289046/Austin-Reaves-Jayson-Tatum-Named-NBAs-Players-Of-Week-9"
+        }
+      ]
+    },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/22 00:06",
+          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
+          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
+          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
         }
       ]
     },

@@ -1,15 +1,33 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 22:18 (TST)",
+  "updatedAt": "2026-12-23 23:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 40,
+  "totalItems": 37,
   "rosteredHits": 25,
-  "faHits": 6,
+  "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
+      "summary": "In a recent episode of The Zach Lowe Show, the show's eponymous said that Utah Jazz wing Brice Sensabaugh is drawing interest from rival teams. Lowe indicated that Utah has set a high asking price for Sensabaugh. \"Teams are calling them about Sensabaugh now. H",
+      "url": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams",
+      "publishedAt": "12/23 22:27",
+      "ts": 1798036060.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Brice Sensabaugh",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Bucks Interim Front Office To Be Led By Committee With Owners Having Final Say",
@@ -20,6 +38,89 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Knicks mock trade deadline: Four potential deals for reigning champions, including reunion with an old friend",
+      "summary": "Amid a disappointing title defense, the Knicks appear poised for a major shakeup at the deadline",
+      "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/",
+      "publishedAt": "12/23 21:45",
+      "ts": 1798033539.0,
+      "category": "transaction",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Controls glass in double-double",
+      "summary": "Davis produced 15 points (6-8 FG, 1-1 3Pt, 2-2 FT), 16 rebounds, one assist and three blocks over 33 minutes during Tuesday's 109-102 win over the Raptors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/23 15:30",
+      "ts": 1798011000.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kyshawn George: Leads Washington with 23 points",
+      "summary": "George racked up 23 points (8-16 FG, 2-6 3Pt, 5-5 FT), five rebounds, three assists, one block and one steal in 37 minutes during Tuesday's 109-102 win over Toronto. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "publishedAt": "12/23 15:27",
+      "ts": 1798010820.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Kyshawn George",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Trae Young: Playmaking offsets modest scoring",
+      "summary": "Young recorded 12 points (4-9 FG, 1-5 3Pt, 3-5 FT), four rebounds, 11 assists and one steal in 34 minutes during Tuesday's 109-102 victory over the Raptors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trae-young-4369",
+      "publishedAt": "12/23 15:24",
+      "ts": 1798010640.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Trae Young",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Collin Murray-Boyles: Dominates both ends in double-double",
+      "summary": "Murray-Boyles accumulated 22 points (10-19 FG, 1-1 3Pt, 1-2 FT), 11 rebounds, four assists, two blocks and four steals in 35 minutes during Tuesday's 109-102 loss to the Wizards. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
+      "publishedAt": "12/23 15:21",
+      "ts": 1798010460.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Collin Murray-Boyles",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -125,17 +226,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Washington-Arizona State, Pistons-Thunder on Tuesday",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-      "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-washington-arizona-state-pistons-thunder-tuesday/",
-      "publishedAt": "12/23 07:01",
-      "ts": 1797980467.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -397,78 +487,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Cooper Flagg: Sniffs triple-double in win",
-      "summary": "Flagg amassed 29 points (9-17 FG, 3-7 3Pt, 8-9 FT), eight rebounds, seven assists, one steal and two blocks in 37 minutes during Tuesday's 128-118 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "publishedAt": "12/22 18:37",
-      "ts": 1797935820.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandin Podziemski: Notches first double-double of season",
-      "summary": "Podziemski racked up 29 points (9-14 FG, 7-9 3Pt, 4-5 FT), four rebounds, 11 assists and one steal across 33 minutes during Tuesday's 128-118 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
-      "publishedAt": "12/22 18:28",
-      "ts": 1797935280.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Brandin Podziemski",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Shai Gilgeous-Alexander: Pours in 31 points with full line",
-      "summary": "Gilgeous-Alexander finished Tuesday's 127-117 loss to Detroit with 31 points (10-27 FG, 1-3 3Pt, 10-10 FT), two rebounds, four assists, three steals and two blocks across 36 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
-      "publishedAt": "12/22 16:02",
-      "ts": 1797926520.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Shai Gilgeous-Alexander",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ausar Thompson: Dishes career-high 13 assists in win",
-      "summary": "Thompson tallied 12 points (4-7 FG, 4-4 FT), five rebounds, 13 assists, two steals and one block across 31 minutes during Tuesday's 127-117 win over the Thunder. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
-      "publishedAt": "12/22 15:54",
-      "ts": 1797926040.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Ausar Thompson",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
       "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
@@ -565,17 +583,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Lakers Warn Charter Of Potential Lawsuit Over Spectrum SportsNet Deal",
-      "summary": "The Los Angeles Lakers have sent a litigation hold to Charter Communications, Spectrum SportsNet and other related parties, signaling a possible lawsuit over the team's local TV rights. The move escalates a dispute that began when Charter said it plans to shut",
-      "url": "https://basketball.realgm.com/wiretap/289044/Lakers-Warn-Charter-Of-Potential-Lawsuit-Over-Spectrum-SportsNet-Deal",
-      "publishedAt": "12/22 01:56",
-      "ts": 1797875806.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
       "source": "CBS Sports",
       "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
       "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
@@ -655,52 +662,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Knicks trade rumors: Everyone (except Brunson, Towns) reportedly 'up for grabs' amid sluggish title defense",
-      "summary": "The Knicks have lost seven of 10 and may be willing to break up their championship core",
-      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-mikal-bridges-josh-hart-og-anunoby-championship-defense/",
-      "publishedAt": "12/20 05:25",
-      "ts": 1797715517.0,
-      "category": "transaction",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
-      "summary": "Mitchell tore the ACL and MCL in his left knee during the Thunder's loss to the Hornets Friday night",
-      "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/",
-      "publishedAt": "12/20 04:27",
-      "ts": 1797712028.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Ajay Mitchell",
-          "status": "fa",
-          "rank": 107
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-      "summary": "Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan",
-      "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
-      "publishedAt": "12/19 05:13",
-      "ts": 1797628380.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Tyrese Haliburton",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
