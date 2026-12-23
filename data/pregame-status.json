@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 23:54 (TST)",
+  "updatedAt": "2026-12-24 00:49 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -203,12 +203,44 @@
     }
   ],
   "summary": {
-    "totalInjuries": 117,
-    "playingTodayInjuries": 117,
-    "playingTodayRostered": 44,
-    "hoverIndexedPlayers": 134
+    "totalInjuries": 118,
+    "playingTodayInjuries": 118,
+    "playingTodayRostered": 43,
+    "hoverIndexedPlayers": 135
   },
   "injuries": [
+    {
+      "player": "Caleb Wilson",
+      "yahooId": "10595",
+      "nbaTeam": "CHI",
+      "positions": "PF",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 75,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 00:27",
+      "ts": 1798043220.0,
+      "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
+    },
+    {
+      "player": "Franz Wagner",
+      "yahooId": "6550",
+      "nbaTeam": "ORL",
+      "positions": "SF,PF",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 25,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 00:18",
+      "ts": 1798042680.0,
+      "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
+    },
     {
       "player": "Stephen Curry",
       "yahooId": "4612",
@@ -386,22 +418,6 @@
       "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
     },
     {
-      "player": "Day'Ron Sharpe",
-      "yahooId": "6571",
-      "nbaTeam": "BKN",
-      "positions": "C",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 49,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:18",
-      "ts": 1797977880.0,
-      "comment": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs."
-    },
-    {
       "player": "LeBron James",
       "yahooId": "3704",
       "nbaTeam": "PHI",
@@ -498,22 +514,6 @@
       "comment": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers."
     },
     {
-      "player": "Caleb Wilson",
-      "yahooId": "10595",
-      "nbaTeam": "CHI",
-      "positions": "PF",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 75,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 03:54",
-      "ts": 1797969240.0,
-      "comment": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat."
-    },
-    {
       "player": "Jalen Smith",
       "yahooId": "6402",
       "nbaTeam": "CHI",
@@ -592,22 +592,6 @@
       "updatedAt": "12/22 00:20",
       "ts": 1797870000.0,
       "comment": "Banchero (ankle) has been ruled out for Monday's game against the Kings."
-    },
-    {
-      "player": "Franz Wagner",
-      "yahooId": "6550",
-      "nbaTeam": "ORL",
-      "positions": "SF,PF",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 25,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/22 00:18",
-      "ts": 1797869880.0,
-      "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento."
     },
     {
       "player": "Anthony Edwards",
@@ -912,6 +896,54 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Amari Williams",
+      "yahooId": "10473",
+      "nbaTeam": "BOS",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 499,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 00:32",
+      "ts": 1798043520.0,
+      "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports."
+    },
+    {
+      "player": "Patrick Williams",
+      "yahooId": "6396",
+      "nbaTeam": "CHI",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 212,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 00:27",
+      "ts": 1798043220.0,
+      "comment": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami."
+    },
+    {
+      "player": "Noa Essengue",
+      "yahooId": "10442",
+      "nbaTeam": "CHI",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 341,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 00:24",
+      "ts": 1798043040.0,
+      "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat."
     },
     {
       "player": "Al Horford",
@@ -1360,22 +1392,6 @@
       "updatedAt": "12/23 04:23",
       "ts": 1797970980.0,
       "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks."
-    },
-    {
-      "player": "Noa Essengue",
-      "yahooId": "10442",
-      "nbaTeam": "CHI",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 341,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 04:08",
-      "ts": 1797970080.0,
-      "comment": "Essengue (hip) is questionable for Wednesday's game against Miami."
     },
     {
       "player": "Josh Green",
@@ -2083,6 +2099,26 @@
     }
   ],
   "hoverByPlayer": {
+    "caleb wilson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 00:27",
+        "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
+      },
+      "news": []
+    },
+    "franz wagner": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 00:18",
+        "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
+      },
+      "news": []
+    },
     "stephen curry": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2193,16 +2229,6 @@
       },
       "news": []
     },
-    "day'ron sharpe": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:18",
-        "comment": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs."
-      },
-      "news": []
-    },
     "lebron james": {
       "pregame": {
         "status": "Out",
@@ -2297,16 +2323,6 @@
       },
       "news": []
     },
-    "caleb wilson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 03:54",
-        "comment": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat."
-      },
-      "news": []
-    },
     "jalen smith": {
       "pregame": {
         "status": "Out",
@@ -2365,16 +2381,6 @@
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
-    },
-    "franz wagner": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/22 00:18",
-        "comment": "Wagner (ankle) has been ruled out for Monday's game against Sacramento."
-      },
-      "news": []
     },
     "anthony edwards": {
       "pregame": {
@@ -2563,6 +2569,36 @@
         "playingToday": true,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "amari williams": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 00:32",
+        "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports."
+      },
+      "news": []
+    },
+    "patrick williams": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 00:27",
+        "comment": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami."
+      },
+      "news": []
+    },
+    "noa essengue": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 00:24",
+        "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat."
       },
       "news": []
     },
@@ -2843,16 +2879,6 @@
         "playingToday": true,
         "updatedAt": "12/23 04:23",
         "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks."
-      },
-      "news": []
-    },
-    "noa essengue": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 04:08",
-        "comment": "Essengue (hip) is questionable for Wednesday's game against Miami."
       },
       "news": []
     },
