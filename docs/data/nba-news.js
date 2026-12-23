@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 21:15 (TST)",
+  "updatedAt": "2026-12-23 22:18 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,17 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 25,
   "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Bucks Interim Front Office To Be Led By Committee With Owners Having Final Say",
+      "summary": "The Milwaukee Bucks have begun a search for new head of basketball operations after firing general manager Jon Horst. In the interim, the Bucks front office will be led by a committee, with the teams co-owners Wes Edens and Jimmy Haslam having final say on any",
+      "url": "https://basketball.realgm.com/wiretap/289082/Bucks-Interim-Front-Office-To-Be-Led-By-Committee-With-Owners-Having-Final-Say",
+      "publishedAt": "12/23 21:51",
+      "ts": 1798033902.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
@@ -560,17 +571,6 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289044/Lakers-Warn-Charter-Of-Potential-Lawsuit-Over-Spectrum-SportsNet-Deal",
       "publishedAt": "12/22 01:56",
       "ts": 1797875806.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "NBA Net Rating (Week 9): Hornets, Suns Make Biggest Gains",
-      "summary": "The Charlotte Hornets posted the biggest gain in Net Rating over the past week, improving from -8.0 to -5.4 and climbing from No. 28 to No. 24. The Phoenix Suns also improved from -2.9 to -0.9. The Memphis Grizzlies had the steepest drop, falling from +7.5 to ",
-      "url": "https://basketball.realgm.com/wiretap/289043/NBA-Net-Rating-Week-9-Hornets-Suns-Make-Biggest-Gains",
-      "publishedAt": "12/22 01:30",
-      "ts": 1797874207.0,
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
