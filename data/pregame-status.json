@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 06:30 (TST)",
+  "updatedAt": "2026-12-24 07:16 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -203,12 +203,28 @@
     }
   ],
   "summary": {
-    "totalInjuries": 123,
-    "playingTodayInjuries": 123,
-    "playingTodayRostered": 47,
-    "hoverIndexedPlayers": 138
+    "totalInjuries": 119,
+    "playingTodayInjuries": 119,
+    "playingTodayRostered": 45,
+    "hoverIndexedPlayers": 135
   },
   "injuries": [
+    {
+      "player": "Anthony Davis",
+      "yahooId": "5007",
+      "nbaTeam": "WAS",
+      "positions": "PF,C",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 6,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 07:01",
+      "ts": 1798066860.0,
+      "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
+    },
     {
       "player": "Charles Bassey",
       "yahooId": "6595",
@@ -336,22 +352,6 @@
       "updatedAt": "12/24 01:51",
       "ts": 1798048260.0,
       "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
-    },
-    {
-      "player": "Anthony Davis",
-      "yahooId": "5007",
-      "nbaTeam": "WAS",
-      "positions": "PF,C",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 6,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 01:34",
-      "ts": 1798047240.0,
-      "comment": "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
     },
     {
       "player": "Miles Bridges",
@@ -530,22 +530,6 @@
       "comment": "James (back) won't play in Wednesday's game against the Rockets."
     },
     {
-      "player": "Jalen Brunson",
-      "yahooId": "6044",
-      "nbaTeam": "NYK",
-      "positions": "PG",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 79,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:11",
-      "ts": 1797977460.0,
-      "comment": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz."
-    },
-    {
       "player": "Moussa Diabaté",
       "yahooId": "6733",
       "nbaTeam": "CHA",
@@ -576,22 +560,6 @@
       "updatedAt": "12/23 05:02",
       "ts": 1797973320.0,
       "comment": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site."
-    },
-    {
-      "player": "Tari Eason",
-      "yahooId": "6707",
-      "nbaTeam": "HOU",
-      "positions": "SG,SF,PF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 87,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 04:41",
-      "ts": 1797972060.0,
-      "comment": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers."
     },
     {
       "player": "Jalen Smith",
@@ -1186,22 +1154,6 @@
       "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
     },
     {
-      "player": "Rayan Rupert",
-      "yahooId": "10064",
-      "nbaTeam": "PHI",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 407,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 01:06",
-      "ts": 1798045560.0,
-      "comment": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston."
-    },
-    {
       "player": "Amari Williams",
       "yahooId": "10473",
       "nbaTeam": "BOS",
@@ -1488,22 +1440,6 @@
       "updatedAt": "12/23 06:07",
       "ts": 1797977220.0,
       "comment": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
-    },
-    {
-      "player": "Marcus Smart",
-      "yahooId": "5317",
-      "nbaTeam": "HOU",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 313,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 04:51",
-      "ts": 1797972660.0,
-      "comment": "Smart (back) is questionable for Wednesday's game against the 76ers."
     },
     {
       "player": "Josh Green",
@@ -2179,6 +2115,16 @@
     }
   ],
   "hoverByPlayer": {
+    "anthony davis": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 07:01",
+        "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
+      },
+      "news": []
+    },
     "charles bassey": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2255,16 +2201,7 @@
         "updatedAt": "12/24 02:36",
         "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 18:36",
-          "title": "Jalen Duren: Ruled out for Wednesday",
-          "summary": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703"
-        }
-      ]
+      "news": []
     },
     "ja morant": {
       "pregame": {
@@ -2283,16 +2220,6 @@
         "playingToday": true,
         "updatedAt": "12/24 01:51",
         "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
-      },
-      "news": []
-    },
-    "anthony davis": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 01:34",
-        "comment": "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
       },
       "news": []
     },
@@ -2423,33 +2350,6 @@
         }
       ]
     },
-    "jalen brunson": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:11",
-        "comment": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/23 07:03",
-          "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
-          "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
-          "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/22 14:22",
-          "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
-          "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
-          "url": "https://basketball.realgm.com/wiretap/289050/Jalen-Brunson-Day-To-Day-After-Getting-Cortisone-Shot-In-Wrist"
-        }
-      ]
-    },
     "moussa diabaté": {
       "pregame": {
         "status": "Out",
@@ -2467,16 +2367,6 @@
         "playingToday": true,
         "updatedAt": "12/23 05:02",
         "comment": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site."
-      },
-      "news": []
-    },
-    "tari eason": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 04:41",
-        "comment": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers."
       },
       "news": []
     },
@@ -2877,16 +2767,6 @@
       },
       "news": []
     },
-    "rayan rupert": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 01:06",
-        "comment": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston."
-      },
-      "news": []
-    },
     "amari williams": {
       "pregame": {
         "status": "Out",
@@ -3064,16 +2944,6 @@
         "playingToday": true,
         "updatedAt": "12/23 06:07",
         "comment": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
-      },
-      "news": []
-    },
-    "marcus smart": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 04:51",
-        "comment": "Smart (back) is questionable for Wednesday's game against the 76ers."
       },
       "news": []
     },
@@ -3576,6 +3446,27 @@
           "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
           "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
           "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert"
+        }
+      ]
+    },
+    "jalen brunson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 10:40",
+          "title": "Jalen Brunson: Available to play",
+          "summary": "Brunson (wrist) is available for Wednesday's game against the Jazz, Kristian Winfield of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/23 07:03",
+          "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
+          "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
+          "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
         }
       ]
     },
