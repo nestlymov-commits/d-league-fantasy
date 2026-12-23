@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 00:49 (TST)",
+  "updatedAt": "2026-12-24 02:49 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -203,12 +203,76 @@
     }
   ],
   "summary": {
-    "totalInjuries": 118,
-    "playingTodayInjuries": 118,
-    "playingTodayRostered": 43,
-    "hoverIndexedPlayers": 135
+    "totalInjuries": 122,
+    "playingTodayInjuries": 122,
+    "playingTodayRostered": 46,
+    "hoverIndexedPlayers": 137
   },
   "injuries": [
+    {
+      "player": "Ja Morant",
+      "yahooId": "6164",
+      "nbaTeam": "POR",
+      "positions": "PG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 109,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 02:19",
+      "ts": 1798049940.0,
+      "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
+    },
+    {
+      "player": "Zion Williamson",
+      "yahooId": "6163",
+      "nbaTeam": "NOP",
+      "positions": "PF,C",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 31,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 01:51",
+      "ts": 1798048260.0,
+      "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
+    },
+    {
+      "player": "Anthony Davis",
+      "yahooId": "5007",
+      "nbaTeam": "WAS",
+      "positions": "PF,C",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 6,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 01:34",
+      "ts": 1798047240.0,
+      "comment": "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
+    },
+    {
+      "player": "Miles Bridges",
+      "yahooId": "6023",
+      "nbaTeam": "PHX",
+      "positions": "PF",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 40,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 01:16",
+      "ts": 1798046160.0,
+      "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
+    },
     {
       "player": "Caleb Wilson",
       "yahooId": "10595",
@@ -448,22 +512,6 @@
       "updatedAt": "12/23 06:11",
       "ts": 1797977460.0,
       "comment": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz."
-    },
-    {
-      "player": "Ja Morant",
-      "yahooId": "6164",
-      "nbaTeam": "POR",
-      "positions": "PG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 109,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:09",
-      "ts": 1797977340.0,
-      "comment": "Morant (nose) is doubtful for Wednesday's game against the Celtics."
     },
     {
       "player": "Moussa Diabaté",
@@ -898,6 +946,86 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Karlo Matković",
+      "yahooId": "6742",
+      "nbaTeam": "NOP",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 283,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 01:46",
+      "ts": 1798047960.0,
+      "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
+    },
+    {
+      "player": "Jaylon Tyson",
+      "yahooId": "10279",
+      "nbaTeam": "CLE",
+      "positions": "SG,SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 329,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 01:26",
+      "ts": 1798046760.0,
+      "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
+    },
+    {
+      "player": "Jase Richardson",
+      "yahooId": "10453",
+      "nbaTeam": "ORL",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 316,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 01:24",
+      "ts": 1798046640.0,
+      "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
+    },
+    {
+      "player": "Terrence Shannon Jr.",
+      "yahooId": "10280",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 239,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 01:14",
+      "ts": 1798046040.0,
+      "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+    },
+    {
+      "player": "Rayan Rupert",
+      "yahooId": "10064",
+      "nbaTeam": "PHI",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 407,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 01:06",
+      "ts": 1798045560.0,
+      "comment": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston."
+    },
+    {
       "player": "Amari Williams",
       "yahooId": "10473",
       "nbaTeam": "BOS",
@@ -1170,22 +1298,6 @@
       "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
     },
     {
-      "player": "Terrence Shannon Jr.",
-      "yahooId": "10280",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 239,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 07:06",
-      "ts": 1797980760.0,
-      "comment": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks."
-    },
-    {
       "player": "Bones Hyland",
       "yahooId": "6568",
       "nbaTeam": "MIN",
@@ -1232,22 +1344,6 @@
       "updatedAt": "12/23 06:48",
       "ts": 1797979680.0,
       "comment": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm."
-    },
-    {
-      "player": "Karlo Matković",
-      "yahooId": "6742",
-      "nbaTeam": "NOP",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 283,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 06:34",
-      "ts": 1797978840.0,
-      "comment": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder."
     },
     {
       "player": "Miles McBride",
@@ -1312,38 +1408,6 @@
       "updatedAt": "12/23 06:07",
       "ts": 1797977220.0,
       "comment": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
-    },
-    {
-      "player": "Rayan Rupert",
-      "yahooId": "10064",
-      "nbaTeam": "PHI",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 407,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:07",
-      "ts": 1797977220.0,
-      "comment": "Rupert (personal) is doubtful to play Wednesday against the Rockets."
-    },
-    {
-      "player": "Jaylon Tyson",
-      "yahooId": "10279",
-      "nbaTeam": "CLE",
-      "positions": "SG,SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 329,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:04",
-      "ts": 1797977040.0,
-      "comment": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards."
     },
     {
       "player": "Marcus Smart",
@@ -2099,6 +2163,64 @@
     }
   ],
   "hoverByPlayer": {
+    "ja morant": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 02:19",
+        "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
+      },
+      "news": []
+    },
+    "zion williamson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 01:51",
+        "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 17:51",
+          "title": "Zion Williamson: Out due to personal reasons",
+          "summary": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
+        }
+      ]
+    },
+    "anthony davis": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 01:34",
+        "comment": "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 17:34",
+          "title": "Anthony Davis: Iffy to face Cleveland",
+          "summary": "Davis (back) is listed as questionable for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
+    },
+    "miles bridges": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 01:16",
+        "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
+      },
+      "news": []
+    },
     "caleb wilson": {
       "pregame": {
         "status": "Out",
@@ -2107,7 +2229,16 @@
         "updatedAt": "12/24 00:27",
         "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 16:28",
+          "title": "Caleb Wilson: Ruled out Wednesday",
+          "summary": "Wilson (hand) has been ruled out for Wednesday's game against Miami. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926"
+        }
+      ]
     },
     "franz wagner": {
       "pregame": {
@@ -2283,16 +2414,6 @@
         }
       ]
     },
-    "ja morant": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:09",
-        "comment": "Morant (nose) is doubtful for Wednesday's game against the Celtics."
-      },
-      "news": []
-    },
     "moussa diabaté": {
       "pregame": {
         "status": "Out",
@@ -2390,7 +2511,16 @@
         "updatedAt": "12/21 06:56",
         "comment": "Edwards (knee) has been ruled out for Monday's game against the Suns."
       },
-      "news": []
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 00:01",
+          "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
+          "summary": "The Timberwolves forward spoke with CBS Sports about his development, winning without Ant and more",
+          "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/"
+        }
+      ]
     },
     "joel embiid": {
       "pregame": {
@@ -2572,6 +2702,56 @@
       },
       "news": []
     },
+    "karlo matković": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 01:46",
+        "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
+      },
+      "news": []
+    },
+    "jaylon tyson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 01:26",
+        "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
+      },
+      "news": []
+    },
+    "jase richardson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 01:24",
+        "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
+      },
+      "news": []
+    },
+    "terrence shannon jr.": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 01:14",
+        "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+      },
+      "news": []
+    },
+    "rayan rupert": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 01:06",
+        "comment": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston."
+      },
+      "news": []
+    },
     "amari williams": {
       "pregame": {
         "status": "Out",
@@ -2742,16 +2922,6 @@
       },
       "news": []
     },
-    "terrence shannon jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 07:06",
-        "comment": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks."
-      },
-      "news": []
-    },
     "bones hyland": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2779,16 +2949,6 @@
         "playingToday": true,
         "updatedAt": "12/23 06:48",
         "comment": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm."
-      },
-      "news": []
-    },
-    "karlo matković": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 06:34",
-        "comment": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder."
       },
       "news": []
     },
@@ -2829,26 +2989,6 @@
         "playingToday": true,
         "updatedAt": "12/23 06:07",
         "comment": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
-      },
-      "news": []
-    },
-    "rayan rupert": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:07",
-        "comment": "Rupert (personal) is doubtful to play Wednesday against the Rockets."
-      },
-      "news": []
-    },
-    "jaylon tyson": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:04",
-        "comment": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards."
       },
       "news": []
     },
@@ -3331,6 +3471,19 @@
       },
       "news": []
     },
+    "jaden mcdaniels": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 00:01",
+          "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
+          "summary": "The Timberwolves forward spoke with CBS Sports about his development, winning without Ant and more",
+          "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/"
+        }
+      ]
+    },
     "brice sensabaugh": {
       "pregame": null,
       "news": [
@@ -3344,55 +3497,29 @@
         }
       ]
     },
-    "anthony davis": {
+    "alex sarr": {
       "pregame": null,
       "news": [
         {
-          "category": "lineup",
+          "category": "transaction",
           "source": "Rotowire",
-          "publishedAt": "12/23 15:30",
-          "title": "Anthony Davis: Controls glass in double-double",
-          "summary": "Davis produced 15 points (6-8 FG, 1-1 3Pt, 2-2 FT), 16 rebounds, one assist and three blocks over 33 minutes during Tuesday's 109-102 win over the Raptors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+          "publishedAt": "12/23 16:51",
+          "title": "Alex Sarr: Offers valuable two-way production",
+          "summary": "Sarr finished Tuesday's 109-102 win over the Raptors with 12 points (5-9 FG, 2-2 3Pt, 0-2 FT), five rebounds, one assist and two blocks over 27 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240"
         }
       ]
     },
-    "kyshawn george": {
+    "day'ron sharpe": {
       "pregame": null,
       "news": [
         {
-          "category": "news",
+          "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/23 15:27",
-          "title": "Kyshawn George: Leads Washington with 23 points",
-          "summary": "George racked up 23 points (8-16 FG, 2-6 3Pt, 5-5 FT), five rebounds, three assists, one block and one steal in 37 minutes during Tuesday's 109-102 win over Toronto. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
-        }
-      ]
-    },
-    "trae young": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 15:24",
-          "title": "Trae Young: Playmaking offsets modest scoring",
-          "summary": "Young recorded 12 points (4-9 FG, 1-5 3Pt, 3-5 FT), four rebounds, 11 assists and one steal in 34 minutes during Tuesday's 109-102 victory over the Raptors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
-        }
-      ]
-    },
-    "collin murray-boyles": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/23 15:21",
-          "title": "Collin Murray-Boyles: Dominates both ends in double-double",
-          "summary": "Murray-Boyles accumulated 22 points (10-19 FG, 1-1 3Pt, 1-2 FT), 11 rebounds, four assists, two blocks and four steals in 35 minutes during Tuesday's 109-102 loss to the Wizards. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585"
+          "publishedAt": "12/23 16:36",
+          "title": "Day'Ron Sharpe: Available Wednesday",
+          "summary": "Sharpe (hip) is available for Wednesday's game against the Spurs, Brian Lewis of the New York Post reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418"
         }
       ]
     },
@@ -3406,19 +3533,6 @@
           "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
           "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
           "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert"
-        }
-      ]
-    },
-    "yaxel lendeborg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 11:52",
-          "title": "Yaxel Lendeborg: Dishes out six assists",
-          "summary": "Lendeborg closed with 13 points (6-19 FG, 1-3 3Pt), four rebounds, six assists, one block and one steal over 33 minutes during Tuesday's 128-118 loss to the Mavericks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562"
         }
       ]
     },
