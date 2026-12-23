@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 04:40 (TST)",
+  "updatedAt": "2026-12-24 05:44 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -203,12 +203,44 @@
     }
   ],
   "summary": {
-    "totalInjuries": 124,
-    "playingTodayInjuries": 124,
+    "totalInjuries": 123,
+    "playingTodayInjuries": 123,
     "playingTodayRostered": 47,
-    "hoverIndexedPlayers": 137
+    "hoverIndexedPlayers": 138
   },
   "injuries": [
+    {
+      "player": "Charles Bassey",
+      "yahooId": "6595",
+      "nbaTeam": "GSW",
+      "positions": "C",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 175,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 05:03",
+      "ts": 1798059780.0,
+      "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers."
+    },
+    {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "nbaTeam": "GSW",
+      "positions": "PG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 4,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 04:50",
+      "ts": 1798059000.0,
+      "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
+    },
     {
       "player": "Kelly Oubre Jr.",
       "yahooId": "5475",
@@ -368,38 +400,6 @@
       "updatedAt": "12/24 00:18",
       "ts": 1798042680.0,
       "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 23:01",
-      "ts": 1798038060.0,
-      "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
-    },
-    {
-      "player": "Domantas Sabonis",
-      "yahooId": "5642",
-      "nbaTeam": "SAC",
-      "positions": "PF,C",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 86,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 09:21",
-      "ts": 1797988860.0,
-      "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas."
     },
     {
       "player": "Keegan Murray",
@@ -962,6 +962,102 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Leaky Black",
+      "yahooId": "10152",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 205,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 05:22",
+      "ts": 1798060920.0,
+      "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
+    },
+    {
+      "player": "Tarik Biberovic",
+      "yahooId": "10085",
+      "nbaTeam": "DAL",
+      "positions": "SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 722,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 05:08",
+      "ts": 1798060080.0,
+      "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
+    },
+    {
+      "player": "Jett Howard",
+      "yahooId": "10106",
+      "nbaTeam": "DAL",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 468,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 05:07",
+      "ts": 1798060020.0,
+      "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
+    },
+    {
+      "player": "Naji Marshall",
+      "yahooId": "6499",
+      "nbaTeam": "DAL",
+      "positions": "SG,SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 199,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 04:56",
+      "ts": 1798059360.0,
+      "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings."
+    },
+    {
+      "player": "De'Anthony Melton",
+      "yahooId": "6057",
+      "nbaTeam": "GSW",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 116,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 04:54",
+      "ts": 1798059240.0,
+      "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
+    },
+    {
+      "player": "Draymond Green",
+      "yahooId": "5069",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 244,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 04:52",
+      "ts": 1798059120.0,
+      "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers"
+    },
+    {
       "player": "Jaylin Williams",
       "yahooId": "6724",
       "nbaTeam": "OKC",
@@ -1152,70 +1248,6 @@
       "updatedAt": "12/24 00:24",
       "ts": 1798043040.0,
       "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat."
-    },
-    {
-      "player": "Al Horford",
-      "yahooId": "4245",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 246,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 23:01",
-      "ts": 1798038060.0,
-      "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
-    },
-    {
-      "player": "De'Anthony Melton",
-      "yahooId": "6057",
-      "nbaTeam": "GSW",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 116,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 10:39",
-      "ts": 1797993540.0,
-      "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks."
-    },
-    {
-      "player": "Leaky Black",
-      "yahooId": "10152",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 205,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 09:25",
-      "ts": 1797989100.0,
-      "comment": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas."
-    },
-    {
-      "player": "Daeqwon Plowden",
-      "yahooId": "6786",
-      "nbaTeam": "SAC",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 455,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 09:20",
-      "ts": 1797988800.0,
-      "comment": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness."
     },
     {
       "player": "Isaiah Jackson",
@@ -1474,38 +1506,6 @@
       "comment": "Smart (back) is questionable for Wednesday's game against the 76ers."
     },
     {
-      "player": "Tarik Biberovic",
-      "yahooId": "10085",
-      "nbaTeam": "DAL",
-      "positions": "SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 722,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 04:43",
-      "ts": 1797972180.0,
-      "comment": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors."
-    },
-    {
-      "player": "Draymond Green",
-      "yahooId": "5069",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 244,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 04:23",
-      "ts": 1797970980.0,
-      "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks."
-    },
-    {
       "player": "Josh Green",
       "yahooId": "6410",
       "nbaTeam": "UTA",
@@ -1536,22 +1536,6 @@
       "updatedAt": "12/23 00:11",
       "ts": 1797955860.0,
       "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
-    },
-    {
-      "player": "Jett Howard",
-      "yahooId": "10106",
-      "nbaTeam": "DAL",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 468,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/22 08:36",
-      "ts": 1797899760.0,
-      "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
     },
     {
       "player": "Trayce Jackson-Davis",
@@ -2195,6 +2179,35 @@
     }
   ],
   "hoverByPlayer": {
+    "charles bassey": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 05:03",
+        "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers."
+      },
+      "news": []
+    },
+    "stephen curry": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 04:50",
+        "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 20:51",
+          "title": "Stephen Curry: Questionable Wednesday",
+          "summary": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+        }
+      ]
+    },
     "kelly oubre jr.": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2271,16 +2284,7 @@
         "updatedAt": "12/24 01:51",
         "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 17:51",
-          "title": "Zion Williamson: Out due to personal reasons",
-          "summary": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
-        }
-      ]
+      "news": []
     },
     "anthony davis": {
       "pregame": {
@@ -2290,16 +2294,7 @@
         "updatedAt": "12/24 01:34",
         "comment": "Davis (back) is listed as questionable for Wednesday's game against Cleveland."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 17:34",
-          "title": "Anthony Davis: Iffy to face Cleveland",
-          "summary": "Davis (back) is listed as questionable for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
-        }
-      ]
+      "news": []
     },
     "miles bridges": {
       "pregame": {
@@ -2328,26 +2323,6 @@
         "playingToday": true,
         "updatedAt": "12/24 00:18",
         "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
-      },
-      "news": []
-    },
-    "stephen curry": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 23:01",
-        "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
-      },
-      "news": []
-    },
-    "domantas sabonis": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 09:21",
-        "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas."
       },
       "news": []
     },
@@ -2753,6 +2728,66 @@
       },
       "news": []
     },
+    "leaky black": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 05:22",
+        "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
+      },
+      "news": []
+    },
+    "tarik biberovic": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 05:08",
+        "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
+    "jett howard": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 05:07",
+        "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
+    "naji marshall": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 04:56",
+        "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
+    "de'anthony melton": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 04:54",
+        "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
+      },
+      "news": []
+    },
+    "draymond green": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 04:52",
+        "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers"
+      },
+      "news": []
+    },
     "jaylin williams": {
       "pregame": {
         "status": "Out",
@@ -2879,46 +2914,6 @@
         "playingToday": true,
         "updatedAt": "12/24 00:24",
         "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat."
-      },
-      "news": []
-    },
-    "al horford": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 23:01",
-        "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
-      },
-      "news": []
-    },
-    "de'anthony melton": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 10:39",
-        "comment": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks."
-      },
-      "news": []
-    },
-    "leaky black": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 09:25",
-        "comment": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas."
-      },
-      "news": []
-    },
-    "daeqwon plowden": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 09:20",
-        "comment": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness."
       },
       "news": []
     },
@@ -3082,26 +3077,6 @@
       },
       "news": []
     },
-    "tarik biberovic": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 04:43",
-        "comment": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors."
-      },
-      "news": []
-    },
-    "draymond green": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 04:23",
-        "comment": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks."
-      },
-      "news": []
-    },
     "josh green": {
       "pregame": {
         "status": "Out",
@@ -3119,16 +3094,6 @@
         "playingToday": true,
         "updatedAt": "12/23 00:11",
         "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
-      },
-      "news": []
-    },
-    "jett howard": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/22 08:36",
-        "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
       },
       "news": []
     },
@@ -3541,6 +3506,40 @@
       },
       "news": []
     },
+    "austin reaves": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/22 05:18",
+          "title": "Austin Reaves, Jayson Tatum Named NBA's Players Of Week 9",
+          "summary": "Austin Reaves and Jayson Tatum have been named the NBA's Players of the Week for Week 9. Reaves averaged 32.0 points, 5.8 rebounds and 7.5 assists as the Los Angeles Lakers went 4-0. Reaves has never previously won Player of the Week. Tatum averaged 35.3 point",
+          "url": "https://basketball.realgm.com/wiretap/289046/Austin-Reaves-Jayson-Tatum-Named-NBAs-Players-Of-Week-9"
+        }
+      ]
+    },
+    "luka dončić": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
+        }
+      ]
+    },
     "jaden mcdaniels": {
       "pregame": null,
       "news": [
@@ -3577,6 +3576,19 @@
           "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
           "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
           "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert"
+        }
+      ]
+    },
+    "domantas sabonis": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 09:20",
+          "title": "Domantas Sabonis: Available Wednesday",
+          "summary": "Sabonis (thigh) is available for Wednesday's game against the Mavericks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
         }
       ]
     },
@@ -3687,19 +3699,6 @@
           "title": "Aaron Gordon On Being Traded By Nuggets: Of Course You Take It Personally",
           "summary": "Aaron Gordon made his LA Clippers debut on Monday night. As fate had it, Gordon's debut game for LA came against his former team, the Denver Nuggets. After his new team fell to his old team, Gordon was asked about the trade. \"Of course you take it personally. ",
           "url": "https://basketball.realgm.com/wiretap/289073/Aaron-Gordon-On-Being-Traded-By-Nuggets-Of-Course-You-Take-It-Personally"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 05:18",
-          "title": "Austin Reaves, Jayson Tatum Named NBA's Players Of Week 9",
-          "summary": "Austin Reaves and Jayson Tatum have been named the NBA's Players of the Week for Week 9. Reaves averaged 32.0 points, 5.8 rebounds and 7.5 assists as the Los Angeles Lakers went 4-0. Reaves has never previously won Player of the Week. Tatum averaged 35.3 point",
-          "url": "https://basketball.realgm.com/wiretap/289046/Austin-Reaves-Jayson-Tatum-Named-NBAs-Players-Of-Week-9"
         }
       ]
     },

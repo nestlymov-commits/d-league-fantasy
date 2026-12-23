@@ -1,15 +1,50 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 04:54 (TST)",
+  "updatedAt": "2026-12-24 05:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 25,
-  "faHits": 6,
+  "rosteredHits": 26,
+  "faHits": 5,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+      "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/",
+      "publishedAt": "12/24 05:00",
+      "ts": 1798059644.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Austin Reaves",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        },
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
+      "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
+      "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
+      "publishedAt": "12/24 04:13",
+      "ts": 1798056813.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "CBS Sports",
       "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
@@ -146,24 +181,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Zion Williamson: Out due to personal reasons",
-      "summary": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-      "publishedAt": "12/23 17:51",
-      "ts": 1798019460.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Zion Williamson",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
       "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
@@ -206,6 +223,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Domantas Sabonis: Available Wednesday",
+      "summary": "Sabonis (thigh) is available for Wednesday's game against the Mavericks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+      "publishedAt": "12/23 09:20",
+      "ts": 1797988800.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Domantas Sabonis",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
@@ -657,34 +692,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "The Bucks were mismanaged long before they were caught cheating, and now they need an organizational overhaul",
-      "summary": "Milwaukee is reportedly 'evaluating its basketball leadership structure' amid Jon Horst's suspension",
-      "url": "https://www.cbssports.com/nba/news/bucks-gary-trent-jr-salary-cap-circumvention-jon-horst-mismanagement/",
-      "publishedAt": "12/20 22:45",
-      "ts": 1797777910.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
-      "summary": "General manager Jon Horst has also been suspended until next summer and Trent's agency was fined $750,000",
-      "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
-      "publishedAt": "12/20 10:34",
-      "ts": 1797734077.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 292
-        }
-      ],
-      "scope": "fa"
     }
   ]
 };
