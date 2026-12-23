@@ -1,15 +1,32 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 09:07 (TST)",
+  "updatedAt": "2026-12-23 09:21 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
+  "totalItems": 39,
   "rosteredHits": 25,
-  "faHits": 5,
+  "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
+      "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
+      "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
+      "publishedAt": "12/23 08:07",
+      "ts": 1797984479.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 294
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
