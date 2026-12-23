@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 03:05 (TST)",
+  "updatedAt": "2026-12-24 03:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 26,
-  "faHits": 5,
+  "rosteredHits": 25,
+  "faHits": 6,
   "items": [
     {
       "source": "CBS Sports",
@@ -76,6 +76,41 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Alex Caruso: Out Wednesday",
+      "summary": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
+      "publishedAt": "12/23 19:33",
+      "ts": 1798025580.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Alex Caruso",
+          "status": "fa",
+          "rank": 118
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Tyler Herro: Ruled out Wednesday",
+      "summary": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
+      "publishedAt": "12/23 19:08",
+      "ts": 1798024080.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Tyler Herro",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jalen Duren: Ruled out for Wednesday",
       "summary": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
@@ -124,42 +159,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alex Sarr: Offers valuable two-way production",
-      "summary": "Sarr finished Tuesday's 109-102 win over the Raptors with 12 points (5-9 FG, 2-2 3Pt, 0-2 FT), five rebounds, one assist and two blocks over 27 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
-      "publishedAt": "12/23 16:51",
-      "ts": 1798015860.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Alex Sarr",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Day'Ron Sharpe: Available Wednesday",
-      "summary": "Sharpe (hip) is available for Wednesday's game against the Spurs, Brian Lewis of the New York Post reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
-      "publishedAt": "12/23 16:36",
-      "ts": 1798014960.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Day'Ron Sharpe",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
