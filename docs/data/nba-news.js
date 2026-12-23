@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 17:00 (TST)",
+  "updatedAt": "2026-12-23 17:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -69,7 +69,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 294
+          "rank": 292
         }
       ],
       "scope": "fa"
@@ -92,7 +92,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Ajay Mitchell",
           "status": "fa",
-          "rank": 109
+          "rank": 107
         }
       ],
       "scope": "rostered"
@@ -120,7 +120,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 294
+          "rank": 292
         }
       ],
       "scope": "fa"
@@ -344,7 +344,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 294
+          "rank": 292
         }
       ],
       "scope": "fa"
@@ -605,7 +605,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 294
+          "rank": 292
         }
       ],
       "scope": "fa"
@@ -651,7 +651,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 294
+          "rank": 292
         }
       ],
       "scope": "fa"
@@ -679,7 +679,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Ajay Mitchell",
           "status": "fa",
-          "rank": 109
+          "rank": 107
         }
       ],
       "scope": "fa"

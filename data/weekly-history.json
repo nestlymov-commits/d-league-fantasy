@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-23 15:06 (TST)",
+  "capturedAt": "2026-12-23 17:55 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -24,7 +24,7 @@
         "fgPct": 0.411,
         "ftm": 13,
         "fta": 16,
-        "ftPct": 0.812,
+        "ftPct": 0.813,
         "tpm": 6,
         "pts": 79,
         "reb": 48,
@@ -2087,5 +2087,5 @@
     }
   ],
   "currentWeek": 9,
-  "matchupsUpdatedAt": "2026-12-23 15:06 (TST)"
+  "matchupsUpdatedAt": "2026-12-23 17:54 (TST)"
 }
