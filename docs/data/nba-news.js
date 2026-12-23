@@ -1,15 +1,26 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 06:51 (TST)",
+  "updatedAt": "2026-12-24 07:49 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
-  "rosteredHits": 26,
+  "totalItems": 37,
+  "rosteredHits": 25,
   "faHits": 5,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
+      "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
+      "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
+      "publishedAt": "12/24 07:21",
+      "ts": 1798068093.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
@@ -33,17 +44,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
-      "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
-      "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
-      "publishedAt": "12/24 04:13",
-      "ts": 1798056813.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -110,59 +110,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "nba"
     },
     {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Questionable Wednesday",
-      "summary": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/23 20:51",
-      "ts": 1798030260.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alex Caruso: Out Wednesday",
-      "summary": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
-      "publishedAt": "12/23 19:33",
-      "ts": 1798025580.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Alex Caruso",
-          "status": "fa",
-          "rank": 118
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Tyler Herro: Ruled out Wednesday",
-      "summary": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-      "publishedAt": "12/23 19:08",
-      "ts": 1798024080.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Tyler Herro",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
       "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
@@ -211,6 +158,77 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Ryan Kalkbrenner: Starting Wednesday",
+      "summary": "Kalkbrenner will start Wednesday against the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ryan-kalkbrenner-6567",
+      "publishedAt": "12/23 11:38",
+      "ts": 1797997080.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Ryan Kalkbrenner",
+          "status": "fa",
+          "rank": 176
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Neemias Queta: Available Wednesday",
+      "summary": "Queta (knee) is available for Wednesday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/neemias-queta-5333",
+      "publishedAt": "12/23 11:28",
+      "ts": 1797996480.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Neemias Queta",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Tari Eason: Available to play",
+      "summary": "Eason (toe) is available for Wednesday's matchup with Philadelphia, Will Guillory of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tari-eason-5704",
+      "publishedAt": "12/23 11:06",
+      "ts": 1797995160.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Tari Eason",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Ruled out for Wednesday",
+      "summary": "Davis (back) has been ruled out for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/23 11:02",
+      "ts": 1797994920.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jalen Brunson: Available to play",
       "summary": "Brunson (wrist) is available for Wednesday's game against the Jazz, Kristian Winfield of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
@@ -223,24 +241,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Domantas Sabonis: Available Wednesday",
-      "summary": "Sabonis (thigh) is available for Wednesday's game against the Mavericks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
-      "publishedAt": "12/23 09:20",
-      "ts": 1797988800.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Domantas Sabonis",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
@@ -674,24 +674,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
-      "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
-      "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/",
-      "publishedAt": "12/21 21:50",
-      "ts": 1797861019.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Mikel Brown Jr.",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
