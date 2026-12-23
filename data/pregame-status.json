@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 07:16 (TST)",
+  "updatedAt": "2026-12-24 07:52 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -203,12 +203,28 @@
     }
   ],
   "summary": {
-    "totalInjuries": 119,
-    "playingTodayInjuries": 119,
-    "playingTodayRostered": 45,
-    "hoverIndexedPlayers": 135
+    "totalInjuries": 117,
+    "playingTodayInjuries": 117,
+    "playingTodayRostered": 44,
+    "hoverIndexedPlayers": 134
   },
   "injuries": [
+    {
+      "player": "Jakob Poeltl",
+      "yahooId": "5640",
+      "nbaTeam": "TOR",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 119,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 07:39",
+      "ts": 1798069140.0,
+      "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
+    },
     {
       "player": "Anthony Davis",
       "yahooId": "5007",
@@ -288,22 +304,6 @@
       "updatedAt": "12/24 03:07",
       "ts": 1798052820.0,
       "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
-    },
-    {
-      "player": "Jakob Poeltl",
-      "yahooId": "5640",
-      "nbaTeam": "TOR",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 119,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 02:54",
-      "ts": 1798052040.0,
-      "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
     },
     {
       "player": "Jalen Duren",
@@ -544,22 +544,6 @@
       "updatedAt": "12/23 06:05",
       "ts": 1797977100.0,
       "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
-    },
-    {
-      "player": "Neemias Queta",
-      "yahooId": "6581",
-      "nbaTeam": "BOS",
-      "positions": "C",
-      "owner": "Booker能吧",
-      "teamId": 3,
-      "isAvailable": false,
-      "rank": 177,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 05:02",
-      "ts": 1797973320.0,
-      "comment": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site."
     },
     {
       "player": "Jalen Smith",
@@ -930,6 +914,54 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Tobi Lawal",
+      "yahooId": "10601",
+      "nbaTeam": "DAL",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 450,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 07:36",
+      "ts": 1798068960.0,
+      "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
+    },
+    {
+      "player": "Patrick Williams",
+      "yahooId": "6396",
+      "nbaTeam": "CHI",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 212,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 07:20",
+      "ts": 1798068000.0,
+      "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
+    },
+    {
+      "player": "Noa Essengue",
+      "yahooId": "10442",
+      "nbaTeam": "CHI",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 341,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 07:19",
+      "ts": 1798067940.0,
+      "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
+    },
+    {
       "player": "Leaky Black",
       "yahooId": "10152",
       "nbaTeam": "SAC",
@@ -1170,38 +1202,6 @@
       "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports."
     },
     {
-      "player": "Patrick Williams",
-      "yahooId": "6396",
-      "nbaTeam": "CHI",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 212,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 00:27",
-      "ts": 1798043220.0,
-      "comment": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami."
-    },
-    {
-      "player": "Noa Essengue",
-      "yahooId": "10442",
-      "nbaTeam": "CHI",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 341,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 00:24",
-      "ts": 1798043040.0,
-      "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat."
-    },
-    {
       "player": "Isaiah Jackson",
       "yahooId": "6564",
       "nbaTeam": "LAC",
@@ -1408,38 +1408,6 @@
       "updatedAt": "12/23 06:18",
       "ts": 1797977880.0,
       "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
-    },
-    {
-      "player": "Robert Williams III",
-      "yahooId": "6038",
-      "nbaTeam": "POR",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 180,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:10",
-      "ts": 1797977400.0,
-      "comment": "Williams (knee) is questionable for Wednesday's game in Boston."
-    },
-    {
-      "player": "Peyton Watson",
-      "yahooId": "6720",
-      "nbaTeam": "CLE",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 169,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:07",
-      "ts": 1797977220.0,
-      "comment": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
     },
     {
       "player": "Josh Green",
@@ -2115,6 +2083,16 @@
     }
   ],
   "hoverByPlayer": {
+    "jakob poeltl": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 07:39",
+        "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
+      },
+      "news": []
+    },
     "anthony davis": {
       "pregame": {
         "status": "Out",
@@ -2123,7 +2101,16 @@
         "updatedAt": "12/24 07:01",
         "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 11:02",
+          "title": "Anthony Davis: Ruled out for Wednesday",
+          "summary": "Davis (back) has been ruled out for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
     },
     "charles bassey": {
       "pregame": {
@@ -2143,16 +2130,7 @@
         "updatedAt": "12/24 04:50",
         "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 20:51",
-          "title": "Stephen Curry: Questionable Wednesday",
-          "summary": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
-        }
-      ]
+      "news": []
     },
     "kelly oubre jr.": {
       "pregame": {
@@ -2171,25 +2149,6 @@
         "playingToday": true,
         "updatedAt": "12/24 03:07",
         "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 19:08",
-          "title": "Tyler Herro: Ruled out Wednesday",
-          "summary": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780"
-        }
-      ]
-    },
-    "jakob poeltl": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 02:54",
-        "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
       },
       "news": []
     },
@@ -2357,16 +2316,6 @@
         "playingToday": true,
         "updatedAt": "12/23 06:05",
         "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
-      },
-      "news": []
-    },
-    "neemias queta": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 05:02",
-        "comment": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site."
       },
       "news": []
     },
@@ -2618,6 +2567,36 @@
       },
       "news": []
     },
+    "tobi lawal": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 07:36",
+        "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
+    "patrick williams": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 07:20",
+        "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
+      },
+      "news": []
+    },
+    "noa essengue": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 07:19",
+        "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
+      },
+      "news": []
+    },
     "leaky black": {
       "pregame": {
         "status": "Out",
@@ -2696,16 +2675,7 @@
         "updatedAt": "12/24 03:33",
         "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 19:33",
-          "title": "Alex Caruso: Out Wednesday",
-          "summary": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
-        }
-      ]
+      "news": []
     },
     "jaylen wells": {
       "pregame": {
@@ -2774,26 +2744,6 @@
         "playingToday": true,
         "updatedAt": "12/24 00:32",
         "comment": "Williams (teeth) will not play Wednesday against Portland following wisdom teeth extraction, John Karalis of Boston Sports Journal reports."
-      },
-      "news": []
-    },
-    "patrick williams": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 00:27",
-        "comment": "Williams (hamstring) has been downgraded to questionable for Wednesday's game at Miami."
-      },
-      "news": []
-    },
-    "noa essengue": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 00:24",
-        "comment": "Essengue (hip) has been downgraded to doubtful for Wednesday's game against the Heat."
       },
       "news": []
     },
@@ -2924,26 +2874,6 @@
         "playingToday": true,
         "updatedAt": "12/23 06:18",
         "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
-      },
-      "news": []
-    },
-    "robert williams iii": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:10",
-        "comment": "Williams (knee) is questionable for Wednesday's game in Boston."
-      },
-      "news": []
-    },
-    "peyton watson": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:07",
-        "comment": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
       },
       "news": []
     },
@@ -3449,6 +3379,45 @@
         }
       ]
     },
+    "ryan kalkbrenner": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/23 11:38",
+          "title": "Ryan Kalkbrenner: Starting Wednesday",
+          "summary": "Kalkbrenner will start Wednesday against the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ryan-kalkbrenner-6567"
+        }
+      ]
+    },
+    "neemias queta": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 11:28",
+          "title": "Neemias Queta: Available Wednesday",
+          "summary": "Queta (knee) is available for Wednesday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/neemias-queta-5333"
+        }
+      ]
+    },
+    "tari eason": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 11:06",
+          "title": "Tari Eason: Available to play",
+          "summary": "Eason (toe) is available for Wednesday's matchup with Philadelphia, Will Guillory of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/tari-eason-5704"
+        }
+      ]
+    },
     "jalen brunson": {
       "pregame": null,
       "news": [
@@ -3467,19 +3436,6 @@
           "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
           "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
           "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
-        }
-      ]
-    },
-    "domantas sabonis": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 09:20",
-          "title": "Domantas Sabonis: Available Wednesday",
-          "summary": "Sabonis (thigh) is available for Wednesday's game against the Mavericks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
         }
       ]
     },
@@ -3616,19 +3572,6 @@
           "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
           "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
           "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
-        }
-      ]
-    },
-    "mikel brown jr.": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/21 21:50",
-          "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
-          "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
-          "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/"
         }
       ]
     }
