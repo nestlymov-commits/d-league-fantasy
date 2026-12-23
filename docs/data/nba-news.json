@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 15:07 (TST)",
+  "updatedAt": "2026-12-23 15:22 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,24 @@
   "rosteredHits": 25,
   "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
+      "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
+      "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert",
+      "publishedAt": "12/23 15:03",
+      "ts": 1798009397.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Rudy Gobert",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Duke Basketball's Jersey Patch Deal Worth Over $10M Per Year",
@@ -555,36 +573,6 @@
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
-      "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama rem",
-      "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5",
-      "publishedAt": "12/22 01:17",
-      "ts": 1797873438.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        },
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        },
-        {
-          "player": "Nikola Jokić",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
