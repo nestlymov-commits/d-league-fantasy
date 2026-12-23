@@ -1,15 +1,44 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 13:58 (TST)",
+  "updatedAt": "2026-12-23 15:07 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 26,
+  "rosteredHits": 25,
   "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Duke Basketball's Jersey Patch Deal Worth Over $10M Per Year",
+      "summary": "Duke men's basketball's jersey patch deal with artificial intelligence startup Serval is worth more than $10 million per year over the next five years, according to ESPN. It is the most lucrative deal of its kind in college basketball. Serval was founded by fo",
+      "url": "https://basketball.realgm.com/wiretap/289080/Duke-Basketballs-Jersey-Patch-Deal-Worth-Over-$10M-Per-Year",
+      "publishedAt": "12/23 14:15",
+      "ts": 1798006525.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "RealGM",
+      "title": "LeBron James Out Wednesday Versus Rockets Due To Lower Back Management",
+      "summary": "LeBron James will miss the Philadelphia 76ers' matchup against the Houston Rockets on Wednesday as he continues to manage his lower back. The Sixers, who have lost five out of their last six games, are 5-1 without James on the season. The team are already with",
+      "url": "https://basketball.realgm.com/wiretap/289079/LeBron-James-Out-Wednesday-Versus-Rockets-Due-To-Lower-Back-Management",
+      "publishedAt": "12/23 14:06",
+      "ts": 1798006017.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
@@ -322,6 +351,42 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Cooper Flagg: Sniffs triple-double in win",
+      "summary": "Flagg amassed 29 points (9-17 FG, 3-7 3Pt, 8-9 FT), eight rebounds, seven assists, one steal and two blocks in 37 minutes during Tuesday's 128-118 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "publishedAt": "12/22 18:37",
+      "ts": 1797935820.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandin Podziemski: Notches first double-double of season",
+      "summary": "Podziemski racked up 29 points (9-14 FG, 7-9 3Pt, 4-5 FT), four rebounds, 11 assists and one steal across 33 minutes during Tuesday's 128-118 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
+      "publishedAt": "12/22 18:28",
+      "ts": 1797935280.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Brandin Podziemski",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Shai Gilgeous-Alexander: Pours in 31 points with full line",
       "summary": "Gilgeous-Alexander finished Tuesday's 127-117 loss to Detroit with 31 points (10-27 FG, 1-3 3Pt, 10-10 FT), two rebounds, four assists, three steals and two blocks across 36 minutes. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
@@ -375,24 +440,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "AJ Dybantsa: Scores 23 points with diverse line",
-      "summary": "Dybantsa recorded 23 points (9-15 FG, 1-4 3Pt, 4-6 FT), six rebounds, five assists, one steal and one block across 35 minutes during Tuesday's 109-102 win over Toronto. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
-      "publishedAt": "12/22 15:07",
-      "ts": 1797923220.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "AJ Dybantsa",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
       "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
@@ -424,24 +471,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Domantas Sabonis: Iffy for Wednesday",
-      "summary": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
-      "publishedAt": "12/22 13:22",
-      "ts": 1797916920.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Domantas Sabonis",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
@@ -554,47 +583,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Dyson Daniels Called 'The Alex Caruso Of The East'",
-      "summary": "An Eastern Conference assistant coach compared Atlanta Hawks guard Dyson Daniels to one of the league's top defensive role players, calling him \"the Alex Caruso of the East.\" Daniels leads the NBA in steals for the second time, averaging 2.9 per game. \"He's th",
-      "url": "https://basketball.realgm.com/wiretap/289041/Dyson-Daniels-Called-The-Alex-Caruso-Of-The-East",
-      "publishedAt": "12/22 01:05",
-      "ts": 1797872746.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Dyson Daniels",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
-        {
-          "player": "Alex Caruso",
-          "status": "fa",
-          "rank": 118
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Executives Eye Pistons, Raptors As Possible Kyrie Irving Trade Destinations",
-      "summary": "Executives around the NBA have pointed to the Detroit Pistons and Toronto Raptors as possible landing spots for Kyrie Irving. The Miami Heat were previously linked to Irving as well. Most executives believe the Dallas Mavericks are not planning to trade Irving",
-      "url": "https://basketball.realgm.com/wiretap/289040/Executives-Eye-Pistons-Raptors-As-Possible-Kyrie-Irving-Trade-Destinations",
-      "publishedAt": "12/22 01:03",
-      "ts": 1797872591.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Kyrie Irving",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"

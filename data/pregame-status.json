@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 14:59 (TST)",
+  "updatedAt": "2026-12-23 15:07 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -206,7 +206,7 @@
     "totalInjuries": 117,
     "playingTodayInjuries": 117,
     "playingTodayRostered": 44,
-    "hoverIndexedPlayers": 134
+    "hoverIndexedPlayers": 133
   },
   "injuries": [
     {
@@ -2091,16 +2091,7 @@
         "updatedAt": "12/23 09:21",
         "comment": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/22 13:22",
-          "title": "Domantas Sabonis: Iffy for Wednesday",
-          "summary": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
-        }
-      ]
+      "news": []
     },
     "keegan murray": {
       "pregame": {
@@ -2212,20 +2203,20 @@
       },
       "news": [
         {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/23 14:06",
+          "title": "LeBron James Out Wednesday Versus Rockets Due To Lower Back Management",
+          "summary": "LeBron James will miss the Philadelphia 76ers' matchup against the Houston Rockets on Wednesday as he continues to manage his lower back. The Sixers, who have lost five out of their last six games, are 5-1 without James on the season. The team are already with",
+          "url": "https://basketball.realgm.com/wiretap/289079/LeBron-James-Out-Wednesday-Versus-Rockets-Due-To-Lower-Back-Management"
+        },
+        {
           "category": "news",
           "source": "CBS Sports",
           "publishedAt": "12/23 06:38",
           "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
           "summary": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
           "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/23 01:01",
-          "title": "LeBron James to back away from youth basketball league after Kevin Durant Nike drama, per report",
-          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
     },
@@ -2354,16 +2345,7 @@
         "updatedAt": "12/22 01:13",
         "comment": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Christian Clark of The Athletic reports."
       },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/22 01:03",
-          "title": "Executives Eye Pistons, Raptors As Possible Kyrie Irving Trade Destinations",
-          "summary": "Executives around the NBA have pointed to the Detroit Pistons and Toronto Raptors as possible landing spots for Kyrie Irving. The Miami Heat were previously linked to Irving as well. Most executives believe the Dallas Mavericks are not planning to trade Irving",
-          "url": "https://basketball.realgm.com/wiretap/289040/Executives-Eye-Pistons-Raptors-As-Possible-Kyrie-Irving-Trade-Destinations"
-        }
-      ]
+      "news": []
     },
     "paolo banchero": {
       "pregame": {
@@ -2921,16 +2903,7 @@
         "updatedAt": "12/22 07:08",
         "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
       },
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 01:05",
-          "title": "Dyson Daniels Called 'The Alex Caruso Of The East'",
-          "summary": "An Eastern Conference assistant coach compared Atlanta Hawks guard Dyson Daniels to one of the league's top defensive role players, calling him \"the Alex Caruso of the East.\" Daniels leads the NBA in steals for the second time, averaging 2.9 per game. \"He's th",
-          "url": "https://basketball.realgm.com/wiretap/289041/Dyson-Daniels-Called-The-Alex-Caruso-Of-The-East"
-        }
-      ]
+      "news": []
     },
     "trayce jackson-davis": {
       "pregame": {
@@ -3459,6 +3432,40 @@
         }
       ]
     },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/22 18:37",
+          "title": "Cooper Flagg: Sniffs triple-double in win",
+          "summary": "Flagg amassed 29 points (9-17 FG, 3-7 3Pt, 8-9 FT), eight rebounds, seven assists, one steal and two blocks in 37 minutes during Tuesday's 128-118 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/22 01:17",
+          "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
+          "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama rem",
+          "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5"
+        }
+      ]
+    },
+    "brandin podziemski": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/22 18:28",
+          "title": "Brandin Podziemski: Notches first double-double of season",
+          "summary": "Podziemski racked up 29 points (9-14 FG, 7-9 3Pt, 4-5 FT), four rebounds, 11 assists and one steal across 33 minutes during Tuesday's 128-118 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
+        }
+      ]
+    },
     "shai gilgeous-alexander": {
       "pregame": null,
       "news": [
@@ -3495,19 +3502,6 @@
           "title": "Immanuel Quickley: Drops 40-piece in road defeat",
           "summary": "Quickley dropped 40 points (10-26 FG, 4-11 3Pt, 16-16 FT), three rebounds, six assists and two steals across 35 minutes during Tuesday's 109-102 loss to Washington. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
-        }
-      ]
-    },
-    "aj dybantsa": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/22 15:07",
-          "title": "AJ Dybantsa: Scores 23 points with diverse line",
-          "summary": "Dybantsa recorded 23 points (9-15 FG, 1-4 3Pt, 4-6 FT), six rebounds, five assists, one steal and one block across 35 minutes during Tuesday's 109-102 win over Toronto. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925"
         }
       ]
     },
@@ -3550,27 +3544,6 @@
         }
       ]
     },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 01:17",
-          "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
-          "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama rem",
-          "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 00:06",
-          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
-          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
-        }
-      ]
-    },
     "nikola jokić": {
       "pregame": null,
       "news": [
@@ -3581,19 +3554,6 @@
           "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
           "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama rem",
           "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5"
-        }
-      ]
-    },
-    "dyson daniels": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 01:05",
-          "title": "Dyson Daniels Called 'The Alex Caruso Of The East'",
-          "summary": "An Eastern Conference assistant coach compared Atlanta Hawks guard Dyson Daniels to one of the league's top defensive role players, calling him \"the Alex Caruso of the East.\" Daniels leads the NBA in steals for the second time, averaging 2.9 per game. \"He's th",
-          "url": "https://basketball.realgm.com/wiretap/289041/Dyson-Daniels-Called-The-Alex-Caruso-Of-The-East"
         }
       ]
     },
