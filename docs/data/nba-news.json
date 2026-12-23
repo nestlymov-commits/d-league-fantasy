@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 05:51 (TST)",
+  "updatedAt": "2026-12-24 06:51 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -162,24 +162,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Jalen Duren: Ruled out for Wednesday",
-      "summary": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
-      "publishedAt": "12/23 18:36",
-      "ts": 1798022160.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Duren",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
       "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
@@ -222,6 +204,24 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Brunson: Available to play",
+      "summary": "Brunson (wrist) is available for Wednesday's game against the Jazz, Kristian Winfield of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/23 10:40",
+      "ts": 1797993600.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
