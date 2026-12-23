@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 09:21 (TST)",
+  "updatedAt": "2026-12-23 10:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -358,6 +358,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Domantas Sabonis: Iffy for Wednesday",
+      "summary": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+      "publishedAt": "12/22 13:22",
+      "ts": 1797916920.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Domantas Sabonis",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Darius Garland: Fades injury report",
       "summary": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
@@ -424,24 +442,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cedric Coward: Iffy for Wednesday",
-      "summary": "Coward (neck) is questionable for Wednesday's game against the Raptors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
-      "publishedAt": "12/22 11:09",
-      "ts": 1797908940.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cedric Coward",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
