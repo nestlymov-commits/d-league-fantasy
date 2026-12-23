@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 03:54 (TST)",
+  "updatedAt": "2026-12-24 04:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -76,6 +76,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Stephen Curry: Questionable Wednesday",
+      "summary": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/23 20:51",
+      "ts": 1798030260.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Alex Caruso: Out Wednesday",
       "summary": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
@@ -141,24 +159,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Anthony Davis: Iffy to face Cleveland",
-      "summary": "Davis (back) is listed as questionable for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/23 17:34",
-      "ts": 1798018440.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
