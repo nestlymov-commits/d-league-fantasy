@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23 10:59 (TST)",
+  "updatedAt": "2026-12-23 12:01 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 25,
+  "totalItems": 40,
+  "rosteredHits": 26,
   "faHits": 6,
   "items": [
     {
@@ -320,6 +320,60 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Ausar Thompson: Dishes career-high 13 assists in win",
+      "summary": "Thompson tallied 12 points (4-7 FG, 4-4 FT), five rebounds, 13 assists, two steals and one block across 31 minutes during Tuesday's 127-117 win over the Thunder. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
+      "publishedAt": "12/22 15:54",
+      "ts": 1797926040.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Ausar Thompson",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Drops 40-piece in road defeat",
+      "summary": "Quickley dropped 40 points (10-26 FG, 4-11 3Pt, 16-16 FT), three rebounds, six assists and two steals across 35 minutes during Tuesday's 109-102 loss to Washington. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "12/22 15:16",
+      "ts": 1797923760.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Immanuel Quickley",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "AJ Dybantsa: Scores 23 points with diverse line",
+      "summary": "Dybantsa recorded 23 points (9-15 FG, 1-4 3Pt, 4-6 FT), six rebounds, five assists, one steal and one block across 35 minutes during Tuesday's 109-102 win over Toronto. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
+      "publishedAt": "12/22 15:07",
+      "ts": 1797923220.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "AJ Dybantsa",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
       "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
@@ -387,60 +441,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Miles Bridges: Questionable vs. Indiana",
-      "summary": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/miles-bridges-4383",
-      "publishedAt": "12/22 12:27",
-      "ts": 1797913620.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Miles Bridges",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Gillespie: Questionable for Wednesday",
-      "summary": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732",
-      "publishedAt": "12/22 12:19",
-      "ts": 1797913140.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Collin Gillespie",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ivica Zubac: Questionable for Wednesday",
-      "summary": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ivica-zubac-3888",
-      "publishedAt": "12/22 12:04",
-      "ts": 1797912240.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Ivica Zubac",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -706,6 +706,24 @@
         }
       ],
       "scope": "fa"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
+      "summary": "Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan",
+      "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
+      "publishedAt": "12/19 05:13",
+      "ts": 1797628380.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Tyrese Haliburton",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
     }
   ]
 }
