@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-23 07:48 (TST)",
+  "updatedAt": "2026-12-23 09:07 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 23,
-  "faHits": 7,
+  "totalItems": 38,
+  "rosteredHits": 25,
+  "faHits": 5,
   "items": [
     {
       "source": "RealGM",
@@ -341,6 +341,78 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Darius Garland: Fades injury report",
+      "summary": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/22 13:05",
+      "ts": 1797915900.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Darius Garland",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Miles Bridges: Questionable vs. Indiana",
+      "summary": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/miles-bridges-4383",
+      "publishedAt": "12/22 12:27",
+      "ts": 1797913620.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Miles Bridges",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Collin Gillespie: Questionable for Wednesday",
+      "summary": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732",
+      "publishedAt": "12/22 12:19",
+      "ts": 1797913140.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Collin Gillespie",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Ivica Zubac: Questionable for Wednesday",
+      "summary": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ivica-zubac-3888",
+      "publishedAt": "12/22 12:04",
+      "ts": 1797912240.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Ivica Zubac",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Cedric Coward: Iffy for Wednesday",
       "summary": "Coward (neck) is questionable for Wednesday's game against the Raptors. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
@@ -356,69 +428,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Bones Hyland: Questionable for Wednesday",
-      "summary": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/bones-hyland-5397",
-      "publishedAt": "12/22 11:00",
-      "ts": 1797908400.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Bones Hyland",
-          "status": "fa",
-          "rank": 128
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Tyler Herro: Iffy for Wednesday",
-      "summary": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-      "publishedAt": "12/22 10:55",
-      "ts": 1797908100.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Tyler Herro",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Nate Ament: Questionable for Wednesday",
-      "summary": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nate-ament-6965",
-      "publishedAt": "12/22 10:49",
-      "ts": 1797907740.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Nate Ament",
-          "status": "fa",
-          "rank": 331
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Trey Murphy: Removed from injury report",
-      "summary": "Murphy (rest) is off the injury report for Wednesday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-      "publishedAt": "12/22 10:22",
-      "ts": 1797906120.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -681,24 +690,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-      "summary": "Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan",
-      "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/",
-      "publishedAt": "12/19 05:13",
-      "ts": 1797628380.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Tyrese Haliburton",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
