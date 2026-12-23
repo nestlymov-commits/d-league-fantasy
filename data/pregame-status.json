@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 02:56 (TST)",
+  "updatedAt": "2026-12-24 04:40 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -203,12 +203,60 @@
     }
   ],
   "summary": {
-    "totalInjuries": 122,
-    "playingTodayInjuries": 122,
-    "playingTodayRostered": 46,
+    "totalInjuries": 124,
+    "playingTodayInjuries": 124,
+    "playingTodayRostered": 47,
     "hoverIndexedPlayers": 137
   },
   "injuries": [
+    {
+      "player": "Kelly Oubre Jr.",
+      "yahooId": "5475",
+      "nbaTeam": "IND",
+      "positions": "SF,PF",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 104,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 03:18",
+      "ts": 1798053480.0,
+      "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns."
+    },
+    {
+      "player": "Tyler Herro",
+      "yahooId": "6175",
+      "nbaTeam": "MIL",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 85,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 03:07",
+      "ts": 1798052820.0,
+      "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
+    },
+    {
+      "player": "Jakob Poeltl",
+      "yahooId": "5640",
+      "nbaTeam": "TOR",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 119,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 02:54",
+      "ts": 1798052040.0,
+      "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
+    },
     {
       "player": "Jalen Duren",
       "yahooId": "6703",
@@ -338,22 +386,6 @@
       "comment": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
     },
     {
-      "player": "Jakob Poeltl",
-      "yahooId": "5640",
-      "nbaTeam": "TOR",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 119,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 23:00",
-      "ts": 1798038000.0,
-      "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
-    },
-    {
       "player": "Domantas Sabonis",
       "yahooId": "5642",
       "nbaTeam": "SAC",
@@ -464,22 +496,6 @@
       "updatedAt": "12/23 07:08",
       "ts": 1797980880.0,
       "comment": "Coward (neck) is questionable for Wednesday's game against the Raptors."
-    },
-    {
-      "player": "Tyler Herro",
-      "yahooId": "6175",
-      "nbaTeam": "MIL",
-      "positions": "PG,SG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 85,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 06:55",
-      "ts": 1797980100.0,
-      "comment": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -946,6 +962,70 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Jaylin Williams",
+      "yahooId": "6724",
+      "nbaTeam": "OKC",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 382,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 03:35",
+      "ts": 1798054500.0,
+      "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com."
+    },
+    {
+      "player": "Alex Caruso",
+      "yahooId": "5754",
+      "nbaTeam": "OKC",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 118,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 03:33",
+      "ts": 1798054380.0,
+      "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
+    },
+    {
+      "player": "Jaylen Wells",
+      "yahooId": "10340",
+      "nbaTeam": "MEM",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 193,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 03:04",
+      "ts": 1798052640.0,
+      "comment": "Wells (neck) is now questionable for Wednesday's game against Toronto."
+    },
+    {
+      "player": "Jamison Battle",
+      "yahooId": "10391",
+      "nbaTeam": "TOR",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 211,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 02:57",
+      "ts": 1798052220.0,
+      "comment": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports."
+    },
+    {
       "player": "Karlo Matković",
       "yahooId": "6742",
       "nbaTeam": "NOP",
@@ -1088,22 +1168,6 @@
       "updatedAt": "12/23 23:01",
       "ts": 1798038060.0,
       "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
-    },
-    {
-      "player": "Jaylin Williams",
-      "yahooId": "6724",
-      "nbaTeam": "OKC",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 382,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 23:01",
-      "ts": 1798038060.0,
-      "comment": "Williams (back) is out for Tuesday's game against the Pistons."
     },
     {
       "player": "De'Anthony Melton",
@@ -1264,22 +1328,6 @@
       "updatedAt": "12/23 08:05",
       "ts": 1797984300.0,
       "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-    },
-    {
-      "player": "Jaylen Wells",
-      "yahooId": "10340",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 193,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 07:11",
-      "ts": 1797981060.0,
-      "comment": "Wells (neck) is doubtful for Wednesday's game against the Raptors."
     },
     {
       "player": "Quinten Post",
@@ -1504,22 +1552,6 @@
       "updatedAt": "12/22 08:36",
       "ts": 1797899760.0,
       "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
-    },
-    {
-      "player": "Alex Caruso",
-      "yahooId": "5754",
-      "nbaTeam": "OKC",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 118,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/22 07:08",
-      "ts": 1797894480.0,
-      "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
     },
     {
       "player": "Trayce Jackson-Davis",
@@ -2163,6 +2195,45 @@
     }
   ],
   "hoverByPlayer": {
+    "kelly oubre jr.": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 03:18",
+        "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns."
+      },
+      "news": []
+    },
+    "tyler herro": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 03:07",
+        "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 19:08",
+          "title": "Tyler Herro: Ruled out Wednesday",
+          "summary": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780"
+        }
+      ]
+    },
+    "jakob poeltl": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 02:54",
+        "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
+      },
+      "news": []
+    },
     "jalen duren": {
       "pregame": {
         "status": "Out",
@@ -2270,16 +2341,6 @@
       },
       "news": []
     },
-    "jakob poeltl": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 23:00",
-        "comment": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
-      },
-      "news": []
-    },
     "domantas sabonis": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2347,16 +2408,6 @@
         "playingToday": true,
         "updatedAt": "12/23 07:08",
         "comment": "Coward (neck) is questionable for Wednesday's game against the Raptors."
-      },
-      "news": []
-    },
-    "tyler herro": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 06:55",
-        "comment": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves."
       },
       "news": []
     },
@@ -2702,6 +2753,55 @@
       },
       "news": []
     },
+    "jaylin williams": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 03:35",
+        "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com."
+      },
+      "news": []
+    },
+    "alex caruso": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 03:33",
+        "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 19:33",
+          "title": "Alex Caruso: Out Wednesday",
+          "summary": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
+        }
+      ]
+    },
+    "jaylen wells": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 03:04",
+        "comment": "Wells (neck) is now questionable for Wednesday's game against Toronto."
+      },
+      "news": []
+    },
+    "jamison battle": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 02:57",
+        "comment": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports."
+      },
+      "news": []
+    },
     "karlo matković": {
       "pregame": {
         "status": "Out",
@@ -2789,16 +2889,6 @@
         "playingToday": true,
         "updatedAt": "12/23 23:01",
         "comment": "Horford (back) is out for Tuesday's game against the Mavericks."
-      },
-      "news": []
-    },
-    "jaylin williams": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 23:01",
-        "comment": "Williams (back) is out for Tuesday's game against the Pistons."
       },
       "news": []
     },
@@ -2899,16 +2989,6 @@
         "playingToday": true,
         "updatedAt": "12/23 08:05",
         "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-      },
-      "news": []
-    },
-    "jaylen wells": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 07:11",
-        "comment": "Wells (neck) is doubtful for Wednesday's game against the Raptors."
       },
       "news": []
     },
@@ -3049,16 +3129,6 @@
         "playingToday": true,
         "updatedAt": "12/22 08:36",
         "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
-      },
-      "news": []
-    },
-    "alex caruso": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/22 07:08",
-        "comment": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
       },
       "news": []
     },
@@ -3494,32 +3564,6 @@
           "title": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
           "summary": "In a recent episode of The Zach Lowe Show, the show's eponymous said that Utah Jazz wing Brice Sensabaugh is drawing interest from rival teams. Lowe indicated that Utah has set a high asking price for Sensabaugh. \"Teams are calling them about Sensabaugh now. H",
           "url": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams"
-        }
-      ]
-    },
-    "alex sarr": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "Rotowire",
-          "publishedAt": "12/23 16:51",
-          "title": "Alex Sarr: Offers valuable two-way production",
-          "summary": "Sarr finished Tuesday's 109-102 win over the Raptors with 12 points (5-9 FG, 2-2 3Pt, 0-2 FT), five rebounds, one assist and two blocks over 27 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240"
-        }
-      ]
-    },
-    "day'ron sharpe": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 16:36",
-          "title": "Day'Ron Sharpe: Available Wednesday",
-          "summary": "Sharpe (hip) is available for Wednesday's game against the Spurs, Brian Lewis of the New York Post reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418"
         }
       ]
     },
