@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 01:00 (TST)",
+  "updatedAt": "2026-12-24 01:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -75,6 +75,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Zion Williamson: Out due to personal reasons",
+      "summary": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+      "publishedAt": "12/23 17:51",
+      "ts": 1798019460.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Zion Williamson",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Iffy to face Cleveland",
+      "summary": "Davis (back) is listed as questionable for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/23 17:34",
+      "ts": 1798018440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Alex Sarr: Offers valuable two-way production",
       "summary": "Sarr finished Tuesday's 109-102 win over the Raptors with 12 points (5-9 FG, 2-2 3Pt, 0-2 FT), five rebounds, one assist and two blocks over 27 minutes. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
@@ -123,42 +159,6 @@
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Franz Wagner: Progressing well in recovery",
-      "summary": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/franz-wagner-5370",
-      "publishedAt": "12/23 16:19",
-      "ts": 1798013940.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Franz Wagner",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Anthony Davis: Controls glass in double-double",
-      "summary": "Davis produced 15 points (6-8 FG, 1-1 3Pt, 2-2 FT), 16 rebounds, one assist and three blocks over 33 minutes during Tuesday's 109-102 win over the Raptors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/23 15:30",
-      "ts": 1798011000.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
