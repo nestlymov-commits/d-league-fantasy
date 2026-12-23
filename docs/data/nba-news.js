@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 01:55 (TST)",
+  "updatedAt": "2026-12-24 02:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 37,
+  "totalItems": 38,
   "rosteredHits": 26,
-  "faHits": 4,
+  "faHits": 5,
   "items": [
     {
       "source": "CBS Sports",
@@ -73,6 +73,24 @@ window.__DLEAGUE_NEWS__ = {
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Duren: Ruled out for Wednesday",
+      "summary": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
+      "publishedAt": "12/23 18:36",
+      "ts": 1798022160.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Duren",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "Rotowire",
@@ -142,24 +160,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Caleb Wilson: Ruled out Wednesday",
-      "summary": "Wilson (hand) has been ruled out for Wednesday's game against Miami. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
-      "publishedAt": "12/23 16:28",
-      "ts": 1798014480.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Caleb Wilson",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -669,6 +669,23 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
+      "summary": "General manager Jon Horst has also been suspended until next summer and Trent's agency was fined $750,000",
+      "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+      "publishedAt": "12/20 10:34",
+      "ts": 1797734077.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 292
+        }
+      ],
+      "scope": "fa"
     }
   ]
 };

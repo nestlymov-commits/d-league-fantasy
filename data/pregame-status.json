@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 02:49 (TST)",
+  "updatedAt": "2026-12-24 02:56 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -209,6 +209,22 @@
     "hoverIndexedPlayers": 137
   },
   "injuries": [
+    {
+      "player": "Jalen Duren",
+      "yahooId": "6703",
+      "nbaTeam": "DET",
+      "positions": "C",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 81,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 02:36",
+      "ts": 1798050960.0,
+      "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
+    },
     {
       "player": "Ja Morant",
       "yahooId": "6164",
@@ -592,22 +608,6 @@
       "updatedAt": "12/23 01:27",
       "ts": 1797960420.0,
       "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports."
-    },
-    {
-      "player": "Jalen Duren",
-      "yahooId": "6703",
-      "nbaTeam": "DET",
-      "positions": "C",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 81,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/22 07:09",
-      "ts": 1797894540.0,
-      "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder."
     },
     {
       "player": "Kyrie Irving",
@@ -2163,6 +2163,25 @@
     }
   ],
   "hoverByPlayer": {
+    "jalen duren": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 02:36",
+        "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 18:36",
+          "title": "Jalen Duren: Ruled out for Wednesday",
+          "summary": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703"
+        }
+      ]
+    },
     "ja morant": {
       "pregame": {
         "status": "Out",
@@ -2229,16 +2248,7 @@
         "updatedAt": "12/24 00:27",
         "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 16:28",
-          "title": "Caleb Wilson: Ruled out Wednesday",
-          "summary": "Wilson (hand) has been ruled out for Wednesday's game against Miami. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926"
-        }
-      ]
+      "news": []
     },
     "franz wagner": {
       "pregame": {
@@ -2461,16 +2471,6 @@
         "playingToday": true,
         "updatedAt": "12/23 01:27",
         "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports."
-      },
-      "news": []
-    },
-    "jalen duren": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/22 07:09",
-        "comment": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder."
       },
       "news": []
     },
