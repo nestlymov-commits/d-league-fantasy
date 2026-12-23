@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 15:07 (TST)",
+  "updatedAt": "2026-12-23 16:54 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -206,7 +206,7 @@
     "totalInjuries": 117,
     "playingTodayInjuries": 117,
     "playingTodayRostered": 44,
-    "hoverIndexedPlayers": 133
+    "hoverIndexedPlayers": 132
   },
   "injuries": [
     {
@@ -3322,6 +3322,19 @@
       },
       "news": []
     },
+    "rudy gobert": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/23 15:03",
+          "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
+          "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
+          "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert"
+        }
+      ]
+    },
     "gary trent jr.": {
       "pregame": null,
       "news": [
@@ -3445,11 +3458,11 @@
         },
         {
           "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 01:17",
-          "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
-          "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama rem",
-          "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5"
+          "source": "CBS Sports",
+          "publishedAt": "12/22 00:06",
+          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
+          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
+          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
         }
       ]
     },
@@ -3528,32 +3541,6 @@
           "title": "Austin Reaves, Jayson Tatum Named NBA's Players Of Week 9",
           "summary": "Austin Reaves and Jayson Tatum have been named the NBA's Players of the Week for Week 9. Reaves averaged 32.0 points, 5.8 rebounds and 7.5 assists as the Los Angeles Lakers went 4-0. Reaves has never previously won Player of the Week. Tatum averaged 35.3 point",
           "url": "https://basketball.realgm.com/wiretap/289046/Austin-Reaves-Jayson-Tatum-Named-NBAs-Players-Of-Week-9"
-        }
-      ]
-    },
-    "victor wembanyama": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 01:17",
-          "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
-          "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama rem",
-          "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5"
-        }
-      ]
-    },
-    "nikola jokić": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 01:17",
-          "title": "NBA PER (Week 9): Cooper Flagg Jumps From No. 11 To No. 5",
-          "summary": "Cooper Flagg made the biggest move in PER over the past week, climbing from 24.5 to 26.1 and moving up from No. 11 to No. 5. Nikola Jokic had the steepest drop among the leaders, falling from 25.1 to 24.0 and sliding from No. 8 to No. 14. Victor Wembanyama rem",
-          "url": "https://basketball.realgm.com/wiretap/289042/NBA-PER-Week-9-Cooper-Flagg-Jumps-From-No-11-To-No-5"
         }
       ]
     },
