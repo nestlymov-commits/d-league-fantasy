@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 9,
     "completedWeeks": 8,
-    "lastUpdated": "2026-12-23 12:38 (TST)",
+    "lastUpdated": "2026-12-23 13:37 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-23 12:38 (TST)",
-    "matchupsUpdatedAt": "2026-12-23 12:38 (TST)"
+    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-23 13:37 (TST)",
+    "matchupsUpdatedAt": "2026-12-23 13:37 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -7314,7 +7314,7 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=1&mid2=4",
       "tag": "本週焦點戰",
-      "headline": "#3 會長Jason🔩 對決 #2 JANE DOE｜目前比數 2-7（得分 79 vs 202）。",
+      "headline": "#3 會長Jason🔩 對決 #2 JANE DOE｜目前比數 2-7（得分 79 vs 209）。",
       "liveStatsA": {
         "fgm": 0,
         "fga": 0,
@@ -7333,17 +7333,17 @@ window.__DLEAGUE_DATA__ = {
       "liveStatsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.438,
+        "fgPct": 0.445,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.714,
-        "tpm": 25,
-        "pts": 202,
-        "reb": 70,
-        "ast": 47,
+        "ftPct": 0.712,
+        "tpm": 26,
+        "pts": 209,
+        "reb": 72,
+        "ast": 49,
         "st": 10,
         "blk": 6,
-        "to": 16
+        "to": 17
       }
     },
     {
@@ -7360,21 +7360,21 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=2&mid2=5",
       "tag": "場次懸殊",
-      "headline": "#5 Ball don’t lie 對決 #9 Safe Chess｜目前比數 6-3（得分 185 vs 122）。",
+      "headline": "#5 Ball don’t lie 對決 #9 Safe Chess｜目前比數 6-3（得分 197 vs 122）。",
       "liveStatsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.504,
+        "fgPct": 0.5,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.727,
-        "tpm": 15,
-        "pts": 185,
-        "reb": 62,
-        "ast": 22,
-        "st": 9,
+        "ftPct": 0.743,
+        "tpm": 17,
+        "pts": 197,
+        "reb": 65,
+        "ast": 26,
+        "st": 10,
         "blk": 16,
-        "to": 22
+        "to": 25
       },
       "liveStatsB": {
         "fgm": 0,
@@ -7406,7 +7406,7 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=3&mid2=10",
       "tag": "季後賽外卡追擊",
-      "headline": "#10 Booker能吧 對決 #7 結束バンド｜目前比數 5-4（得分 117 vs 93）。",
+      "headline": "#10 Booker能吧 對決 #7 結束バンド｜目前比數 5-4（得分 117 vs 101）。",
       "liveStatsA": {
         "fgm": 0,
         "fga": 0,
@@ -7425,17 +7425,17 @@ window.__DLEAGUE_DATA__ = {
       "liveStatsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.479,
+        "fgPct": 0.5,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.769,
+        "ftPct": 0.8,
         "tpm": 13,
-        "pts": 93,
-        "reb": 29,
-        "ast": 41,
+        "pts": 101,
+        "reb": 34,
+        "ast": 42,
         "st": 7,
         "blk": 3,
-        "to": 13
+        "to": 14
       }
     },
     {
@@ -7443,8 +7443,8 @@ window.__DLEAGUE_DATA__ = {
       "week": 9,
       "teamAId": 6,
       "teamBId": 7,
-      "scoreA": 2,
-      "scoreB": 6,
+      "scoreA": 3,
+      "scoreB": 5,
       "ties": 1,
       "gamesPlayedA": 0,
       "gamesRemA": 0,
@@ -7452,20 +7452,20 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=9&mid1=6&mid2=7",
       "tag": "補血良機",
-      "headline": "#11 MARS 對決 #12 一哭二鬧三上優雅｜目前比數 2-6-1（得分 121 vs 155）。",
+      "headline": "#11 MARS 對決 #12 一哭二鬧三上優雅｜目前比數 3-5-1（得分 132 vs 155）。",
       "liveStatsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.511,
+        "fgPct": 0.505,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.739,
-        "tpm": 14,
-        "pts": 121,
-        "reb": 41,
-        "ast": 34,
-        "st": 7,
-        "blk": 2,
+        "ftPct": 0.778,
+        "tpm": 15,
+        "pts": 132,
+        "reb": 46,
+        "ast": 36,
+        "st": 9,
+        "blk": 3,
         "to": 24
       },
       "liveStatsB": {
