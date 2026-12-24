@@ -1,14 +1,25 @@
 {
-  "updatedAt": "2026-12-24 13:59 (TST)",
+  "updatedAt": "2026-12-24 15:08 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 37,
-  "rosteredHits": 25,
+  "rosteredHits": 23,
   "faHits": 4,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Tom Hovasse Joins Mercury Coaching Staff",
+      "summary": "Tom Hovasse is set to join the Phoenix Mercury coaching staff under Nate Tibbetts, sources told ESPN. Hovasse previously coached Japan's men's and women's national teams from 2017 through 2026. Hovasse also worked with the Mercury as an assistant during the 20",
+      "url": "https://basketball.realgm.com/wiretap/289088/Tom-Hovasse-Joins-Mercury-Coaching-Staff",
+      "publishedAt": "12/24 14:15",
+      "ts": 1798092904.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "Spectrum SportsNet Files Preemptive Lawsuit Against Lakers Over TV Rights Deal",
@@ -139,6 +150,53 @@
     },
     {
       "source": "Rotowire",
+      "title": "Stephen Curry: Drops 32 points with 10 boards in loss",
+      "summary": "Curry finished Wednesday's 114-109 loss to the Clippers with 32 points (8-22 FG, 5-17 3Pt, 11-11 FT), 10 rebounds, three assists, two steals and one block across 31 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/23 18:32",
+      "ts": 1798021920.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Darius Acuff: Records seventh double-double of season",
+      "summary": "Acuff notched 28 points (10-24 FG, 6-13 3Pt, 2-2 FT), three rebounds, 11 assists and one block across 42 minutes during Wednesday's 117-111 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
+      "publishedAt": "12/23 18:14",
+      "ts": 1798020840.0,
+      "category": "lineup",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cooper Flagg: Dishes out career-high 15 assists",
+      "summary": "Flagg compiled 39 points (9-18 FG, 2-6 3Pt, 19-23 FT), seven rebounds, 15 assists, one steal and one block across 38 minutes during Wednesday's 117-111 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "publishedAt": "12/23 18:06",
+      "ts": 1798020360.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jamal Murray: Explodes for 39 points with eight triples",
       "summary": "Murray posted 39 points (12-16 FG, 8-12 3Pt, 7-7 FT), seven rebounds, seven assists and one block across 30 minutes during Wednesday's 132-110 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
@@ -169,60 +227,6 @@
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Devin Booker: Scores game-high 26 points in defeat",
-      "summary": "Booker finished Wednesday's 111-82 loss to the Pacers with 26 points (7-20 FG, 2-4 3Pt, 10-11 FT), two rebounds, one assist and one steal across 28 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
-      "publishedAt": "12/23 17:44",
-      "ts": 1798019040.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Devin Booker",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "VJ Edgecombe: Shooting slump continues",
-      "summary": "Edgecombe registered seven points (3-14 FG, 1-5 3Pt), one rebound, three assists and two steals in 29 minutes during Wednesday's 124-97 loss to the Rockets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "publishedAt": "12/23 17:34",
-      "ts": 1798018440.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "VJ Edgecombe",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Paul George: Surpasses 20-point mark again",
-      "summary": "George finished Wednesday's 107-104 overtime victory over the Trail Blazers with 21 points (8-22 FG, 3-12 3Pt, 2-2 FT), three rebounds, one assist and two steals across 43 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
-      "publishedAt": "12/23 17:29",
-      "ts": 1798018140.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Paul George",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -587,24 +591,6 @@
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Josh Hart Says 'Trades Will Happen' If Knicks Don't Improve Following Loss To Cavs",
-      "summary": "Josh Hart said that the New York Knicks will need to make moves if they don't start winning following their 107-100 loss to the Cleveland Cavaliers on Monday night. \"Right now, we're underachieving,\" Hart said. \"And when you're in those positions, you know cha",
-      "url": "https://basketball.realgm.com/wiretap/289049/Josh-Hart-Says-Trades-Will-Happen-If-Knicks-Dont-Improve-Following-Loss-To-Cavs",
-      "publishedAt": "12/22 14:08",
-      "ts": 1797919690.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"

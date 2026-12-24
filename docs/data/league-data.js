@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 9,
     "completedWeeks": 8,
-    "lastUpdated": "2026-12-24 14:39 (TST)",
+    "lastUpdated": "2026-12-24 15:07 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-24 14:39 (TST)",
-    "matchupsUpdatedAt": "2026-12-24 14:39 (TST)"
+    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-24 15:07 (TST)",
+    "matchupsUpdatedAt": "2026-12-24 15:07 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -702,7 +702,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6014",
           "nbaTeam": "LAL",
           "positions": "PG,SG",
-          "status": null,
+          "status": "Q",
           "isKeeper": false,
           "rank": 2,
           "preRank": 3,
@@ -10211,7 +10211,7 @@ window.__DLEAGUE_DATA__ = {
     }
   ],
   "faPool": {
-    "updatedAt": "2026-12-24 11:55 (TST)",
+    "updatedAt": "2026-12-24 15:07 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -10453,7 +10453,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "W (Dec 25)",
         "rank": 129,
-        "pctRos": 5,
+        "pctRos": 4,
         "fgm": 4.0,
         "fga": 6.1,
         "fgPct": 0.657,
@@ -10476,7 +10476,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 134,
-        "pctRos": 16,
+        "pctRos": 17,
         "fgm": 2.3,
         "fga": 5.2,
         "fgPct": 0.44,
@@ -10683,7 +10683,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 169,
-        "pctRos": 45,
+        "pctRos": 46,
         "fgm": 4.3,
         "fga": 10.0,
         "fgPct": 0.428,
@@ -11626,7 +11626,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 233,
-        "pctRos": 2,
+        "pctRos": 1,
         "fgm": 1.6,
         "fga": 3.0,
         "fgPct": 0.532,

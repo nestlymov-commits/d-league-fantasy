@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 14:44 (TST)",
+  "updatedAt": "2026-12-24 15:08 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -99,7 +99,7 @@
       "yahooId": "6014",
       "nbaTeam": "LAL",
       "positions": "PG,SG",
-      "status": "",
+      "status": "Q",
       "owner": "JANE DOE",
       "teamId": 4,
       "isAvailable": false,
@@ -11535,7 +11535,7 @@
       "zRank": 288
     },
     {
-      "player": "Christian Anderson Jr.",
+      "player": "Christian Anderson",
       "yahooId": "10575",
       "nbaTeam": "CHA",
       "positions": "PG",

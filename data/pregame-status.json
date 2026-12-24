@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 15:00 (TST)",
+  "updatedAt": "2026-12-24 15:08 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -419,7 +419,7 @@
     "totalInjuries": 108,
     "playingTodayInjuries": 29,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 125,
+    "hoverIndexedPlayers": 123,
     "lastNightGames": 15
   },
   "injuries": [
@@ -3333,6 +3333,40 @@
         }
       ]
     },
+    "stephen curry": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/23 18:32",
+          "title": "Stephen Curry: Drops 32 points with 10 boards in loss",
+          "summary": "Curry finished Wednesday's 114-109 loss to the Clippers with 32 points (8-22 FG, 5-17 3Pt, 11-11 FT), 10 rebounds, three assists, two steals and one block across 31 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+        }
+      ]
+    },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/23 18:06",
+          "title": "Cooper Flagg: Dishes out career-high 15 assists",
+          "summary": "Flagg compiled 39 points (9-18 FG, 2-6 3Pt, 19-23 FT), seven rebounds, 15 assists, one steal and one block across 38 minutes during Wednesday's 117-111 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/22 00:06",
+          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
+          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
+          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
+        }
+      ]
+    },
     "jamal murray": {
       "pregame": null,
       "news": [
@@ -3343,45 +3377,6 @@
           "title": "Jamal Murray: Explodes for 39 points with eight triples",
           "summary": "Murray posted 39 points (12-16 FG, 8-12 3Pt, 7-7 FT), seven rebounds, seven assists and one block across 30 minutes during Wednesday's 132-110 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882"
-        }
-      ]
-    },
-    "devin booker": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 17:44",
-          "title": "Devin Booker: Scores game-high 26 points in defeat",
-          "summary": "Booker finished Wednesday's 111-82 loss to the Pacers with 26 points (7-20 FG, 2-4 3Pt, 10-11 FT), two rebounds, one assist and one steal across 28 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/devin-booker-3711"
-        }
-      ]
-    },
-    "vj edgecombe": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 17:34",
-          "title": "VJ Edgecombe: Shooting slump continues",
-          "summary": "Edgecombe registered seven points (3-14 FG, 1-5 3Pt), one rebound, three assists and two steals in 29 minutes during Wednesday's 124-97 loss to the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550"
-        }
-      ]
-    },
-    "paul george": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 17:29",
-          "title": "Paul George: Surpasses 20-point mark again",
-          "summary": "George finished Wednesday's 107-104 overtime victory over the Trail Blazers with 21 points (8-22 FG, 3-12 3Pt, 2-2 FT), three rebounds, one assist and two steals across 43 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/paul-george-3114"
         }
       ]
     },
@@ -3526,19 +3521,6 @@
           "title": "Aaron Gordon On Being Traded By Nuggets: Of Course You Take It Personally",
           "summary": "Aaron Gordon made his LA Clippers debut on Monday night. As fate had it, Gordon's debut game for LA came against his former team, the Denver Nuggets. After his new team fell to his old team, Gordon was asked about the trade. \"Of course you take it personally. ",
           "url": "https://basketball.realgm.com/wiretap/289073/Aaron-Gordon-On-Being-Traded-By-Nuggets-Of-Course-You-Take-It-Personally"
-        }
-      ]
-    },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 00:06",
-          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
-          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
         }
       ]
     },
