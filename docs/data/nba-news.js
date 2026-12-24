@@ -1,15 +1,26 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 12:02 (TST)",
+  "updatedAt": "2026-12-24 13:04 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 37,
-  "rosteredHits": 26,
+  "rosteredHits": 25,
   "faHits": 4,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Spectrum SportsNet Files Preemptive Lawsuit Against Lakers Over TV Rights Deal",
+      "summary": "Spectrum SportsNet sued the Los Angeles Lakers in federal court on Wednesday, The Athletic reported. The network wants a judge to rule that it cannot be forced to keep operating after this season and that the Lakers have no claim against its parent company, Ch",
+      "url": "https://basketball.realgm.com/wiretap/289087/Spectrum-SportsNet-Files-Preemptive-Lawsuit-Against-Lakers-Over-TV-Rights-Deal",
+      "publishedAt": "12/24 11:32",
+      "ts": 1798083174.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "LeBron James Divesting From Futures League, Staying With Nike",
@@ -129,90 +140,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Giannis Antetokounmpo: Scores 28 points with nine rebounds",
-      "summary": "Antetokounmpo recorded 28 points (12-18 FG, 2-4 3Pt, 2-2 FT), nine rebounds, three assists, one block and two steals in 25 minutes during Wednesday's 143-110 loss to the Bulls. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
-      "publishedAt": "12/23 15:53",
-      "ts": 1798012380.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Giannis Antetokounmpo",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jayson Tatum: Nets 26 points in overtime win",
-      "summary": "Tatum tallied 26 points (9-27 FG, 2-10 3Pt, 6-9 FT), six rebounds, four assists, one steal and one block over 41 minutes in Wednesday's 107-104 overtime win over the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-      "publishedAt": "12/23 15:39",
-      "ts": 1798011540.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jayson Tatum",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Deni Avdija: Bounces back with near triple-double",
-      "summary": "Avdija finished Wednesday's 107-104 overtime loss to Boston with 27 points (9-21 FG, 1-7 3Pt, 8-8 FT), 12 rebounds, nine assists, two steals and one block across 44 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
-      "publishedAt": "12/23 15:37",
-      "ts": 1798011420.0,
+      "title": "Jalen Suggs: Flirts with triple-double Wednesday",
+      "summary": "Suggs totaled 15 points (4-10 FG, 3-8 3Pt, 4-5 FT), seven rebounds, nine assists and one steal over 35 minutes during Wednesday's 129-114 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
+      "publishedAt": "12/23 17:00",
+      "ts": 1798016400.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Deni Avdija",
+          "player": "Jalen Suggs",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Brandon Miller: Cooks for 35 points in win",
-      "summary": "Miller notched 35 points (13-21 FG, 4-7 3Pt, 5-5 FT), three rebounds, three assists and two steals across 39 minutes during Wednesday's 129-114 win over the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
-      "publishedAt": "12/23 15:30",
-      "ts": 1798011000.0,
-      "category": "news",
+      "title": "Naz Reid: Drains season-high six triples",
+      "summary": "Reid amassed 23 points (8-14 FG, 6-9 3Pt, 1-3 FT), nine rebounds, four assists, two blocks and one steal in 36 minutes during Wednesday's 129-114 win over the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
+      "publishedAt": "12/23 16:44",
+      "ts": 1798015440.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Brandon Miller",
+          "player": "Naz Reid",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 3,
+          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Desmond Bane: Nets 28 points with four treys",
-      "summary": "Bane registered 28 points (8-17 FG, 4-11 3Pt, 8-9 FT), three rebounds and four assists over 39 minutes in Wednesday's 129-114 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-      "publishedAt": "12/23 15:29",
-      "ts": 1798010940.0,
+      "title": "Nickeil Alexander-Walker: Strong showing in win Wednesday",
+      "summary": "Alexander-Walker notched 19 points (6-15 FG, 1-6 3Pt, 6-7 FT), two rebounds, five assists, one block and two steals across 32 minutes during Wednesday's 129-102 victory over the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
+      "publishedAt": "12/23 16:37",
+      "ts": 1798015020.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Desmond Bane",
+          "player": "Nickeil Alexander-Walker",
           "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Onyeka Okongwu: Efficient scoring display Wednesday",
+      "summary": "Okongwu notched 21 points (7-11 FG, 3-5 3Pt, 4-6 FT), five rebounds, two assists, one block and one steal over 26 minutes during Wednesday's 129-102 victory over the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
+      "publishedAt": "12/23 16:32",
+      "ts": 1798014720.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Onyeka Okongwu",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jaylen Brown: Shooting struggles continue Wednesday",
+      "summary": "Brown registered 20 points (6-17 FG, 2-6 3Pt, 6-8 FT), five rebounds, six assists, two steals and one block across 31 minutes during Wednesday's 124-97 loss to Houston. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "12/23 16:25",
+      "ts": 1798014300.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -595,24 +606,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "LeBron James In Good Standing With Nike, Discussing Exit From Futures League",
-      "summary": "Nike and LeBron James are in active communication over his investment in Futures League, including James being required to dissolve his stake, sources said. James remains a Nike athlete in good standing. The talks follow Nike's decision to terminate Kevin Dura",
-      "url": "https://basketball.realgm.com/wiretap/289048/LeBron-James-In-Good-Standing-With-Nike-Discussing-Exit-From-Futures-League",
-      "publishedAt": "12/22 06:29",
-      "ts": 1797892161.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
