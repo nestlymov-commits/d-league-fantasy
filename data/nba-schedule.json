@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 09:04 (TST)",
+  "updatedAt": "2026-12-24 11:56 (TST)",
   "todayEst": "2026-12-23",
   "currentWeek": 9,
   "source": "ESPN Public 2026-27 NBA Official Regular Season Schedule",
@@ -1571,10 +1571,10 @@
         "teamName": "Booker能吧",
         "rank": 10,
         "activeCount": 13,
-        "w21": 45,
+        "w21": 46,
         "w22": 47,
         "w23": 47,
-        "total": 139
+        "total": 140
       }
     ]
   },
@@ -1875,7 +1875,7 @@
       "status": "",
       "availability": "FA",
       "rank": 176,
-      "pctRos": 9,
+      "pctRos": 10,
       "remGames": 3,
       "remLightGames": 0,
       "remB2b": 1,
@@ -2228,11 +2228,35 @@
       "to": 0.9
     },
     {
+      "player": "Draymond Green",
+      "yahooId": "5069",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "status": "",
+      "availability": "FA",
+      "rank": 244,
+      "pctRos": 21,
+      "remGames": 3,
+      "remLightGames": 1,
+      "remB2b": 0,
+      "nextWeekGames": 3,
+      "streamScore": 9.96,
+      "pts": 4.1,
+      "reb": 4.6,
+      "ast": 6.0,
+      "tpm": 0.6,
+      "st": 0.9,
+      "blk": 0.7,
+      "fgPct": 0.386,
+      "ftPct": 0.556,
+      "to": 2.7
+    },
+    {
       "player": "T.J. McConnell",
       "yahooId": "5582",
       "nbaTeam": "IND",
       "positions": "PG",
-      "status": "Q",
+      "status": "",
       "availability": "FA",
       "rank": 214,
       "pctRos": 6,
@@ -2403,7 +2427,7 @@
       "status": "",
       "availability": "FA",
       "rank": 254,
-      "pctRos": 10,
+      "pctRos": 11,
       "remGames": 3,
       "remLightGames": 1,
       "remB2b": 0,
@@ -2514,30 +2538,6 @@
       "fgPct": 0.403,
       "ftPct": 0.87,
       "to": 0.5
-    },
-    {
-      "player": "Will Richard",
-      "yahooId": "10485",
-      "nbaTeam": "GSW",
-      "positions": "SG,SF",
-      "status": "",
-      "availability": "FA",
-      "rank": 264,
-      "pctRos": 1,
-      "remGames": 3,
-      "remLightGames": 1,
-      "remB2b": 0,
-      "nextWeekGames": 3,
-      "streamScore": 9.6,
-      "pts": 6.2,
-      "reb": 2.4,
-      "ast": 1.1,
-      "tpm": 1.0,
-      "st": 0.7,
-      "blk": 0.2,
-      "fgPct": 0.476,
-      "ftPct": 0.826,
-      "to": 0.7
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 11:41 (TST)",
+  "updatedAt": "2026-12-24 11:56 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -163,9 +163,9 @@
       "home": "PHX",
       "tipoffTst": "12/24 10:00",
       "state": "in",
-      "detail": "5:50 - 3rd",
-      "awayScore": "73",
-      "homeScore": "56",
+      "detail": "End of 3rd",
+      "awayScore": "90",
+      "homeScore": "67",
       "ts": 1798077600.0
     },
     {
@@ -174,9 +174,9 @@
       "home": "LAL",
       "tipoffTst": "12/24 11:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "40",
-      "homeScore": "37",
+      "detail": "6:20 - 2nd",
+      "awayScore": "53",
+      "homeScore": "48",
       "ts": 1798081200.0
     },
     {
@@ -185,9 +185,9 @@
       "home": "SAC",
       "tipoffTst": "12/24 11:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "31",
-      "homeScore": "21",
+      "detail": "7:20 - 2nd",
+      "awayScore": "37",
+      "homeScore": "35",
       "ts": 1798081200.0
     },
     {
@@ -196,9 +196,9 @@
       "home": "LAC",
       "tipoffTst": "12/24 11:30",
       "state": "in",
-      "detail": "11:38 - 1st",
-      "awayScore": "0",
-      "homeScore": "0",
+      "detail": "4:07 - 1st",
+      "awayScore": "18",
+      "homeScore": "17",
       "ts": 1798083000.0
     }
   ],
@@ -206,7 +206,7 @@
     "totalInjuries": 107,
     "playingTodayInjuries": 107,
     "playingTodayRostered": 40,
-    "hoverIndexedPlayers": 123
+    "hoverIndexedPlayers": 124
   },
   "injuries": [
     {
@@ -1941,16 +1941,7 @@
         "updatedAt": "12/24 09:36",
         "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 13:32",
-          "title": "Coby White: Won't return Wednesday",
-          "summary": "White won't return to Wednesday's game against the Magic due to a left groin injury. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
-        }
-      ]
+      "news": []
     },
     "grayson allen": {
       "pregame": {
@@ -1960,16 +1951,7 @@
         "updatedAt": "12/24 09:33",
         "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 13:33",
-          "title": "Grayson Allen: Won't return Wednesday",
-          "summary": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454"
-        }
-      ]
+      "news": []
     },
     "keegan murray": {
       "pregame": {
@@ -2101,20 +2083,20 @@
       },
       "news": [
         {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/24 10:55",
+          "title": "LeBron James Divesting From Futures League, Staying With Nike",
+          "summary": "LeBron James announced on Wednesday that he is selling his investment in the Futures League youth basketball circuit after Nike raised concerns. James said his relationship with Nike remains unchanged. James addressed the decision in a post on X. \"Just so ther",
+          "url": "https://basketball.realgm.com/wiretap/289086/LeBron-James-Divesting-From-Futures-League-Staying-With-Nike"
+        },
+        {
           "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/23 14:06",
           "title": "LeBron James Out Wednesday Versus Rockets Due To Lower Back Management",
           "summary": "LeBron James will miss the Philadelphia 76ers' matchup against the Houston Rockets on Wednesday as he continues to manage his lower back. The Sixers, who have lost five out of their last six games, are 5-1 without James on the season. The team are already with",
           "url": "https://basketball.realgm.com/wiretap/289079/LeBron-James-Out-Wednesday-Versus-Rockets-Due-To-Lower-Back-Management"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/23 06:38",
-          "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
-          "summary": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
-          "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/"
         }
       ]
     },
@@ -3065,14 +3047,6 @@
           "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
           "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 05:18",
-          "title": "Austin Reaves, Jayson Tatum Named NBA's Players Of Week 9",
-          "summary": "Austin Reaves and Jayson Tatum have been named the NBA's Players of the Week for Week 9. Reaves averaged 32.0 points, 5.8 rebounds and 7.5 assists as the Los Angeles Lakers went 4-0. Reaves has never previously won Player of the Week. Tatum averaged 35.3 point",
-          "url": "https://basketball.realgm.com/wiretap/289046/Austin-Reaves-Jayson-Tatum-Named-NBAs-Players-Of-Week-9"
         }
       ]
     },
@@ -3115,6 +3089,58 @@
         }
       ]
     },
+    "jayson tatum": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:39",
+          "title": "Jayson Tatum: Nets 26 points in overtime win",
+          "summary": "Tatum tallied 26 points (9-27 FG, 2-10 3Pt, 6-9 FT), six rebounds, four assists, one steal and one block over 41 minutes in Wednesday's 107-104 overtime win over the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108"
+        }
+      ]
+    },
+    "deni avdija": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:37",
+          "title": "Deni Avdija: Bounces back with near triple-double",
+          "summary": "Avdija finished Wednesday's 107-104 overtime loss to Boston with 27 points (9-21 FG, 1-7 3Pt, 8-8 FT), 12 rebounds, nine assists, two steals and one block across 44 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152"
+        }
+      ]
+    },
+    "brandon miller": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:30",
+          "title": "Brandon Miller: Cooks for 35 points in win",
+          "summary": "Miller notched 35 points (13-21 FG, 4-7 3Pt, 5-5 FT), three rebounds, three assists and two steals across 39 minutes during Wednesday's 129-114 win over the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896"
+        }
+      ]
+    },
+    "desmond bane": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:29",
+          "title": "Desmond Bane: Nets 28 points with four treys",
+          "summary": "Bane registered 28 points (8-17 FG, 4-11 3Pt, 8-9 FT), three rebounds and four assists over 39 minutes in Wednesday's 129-114 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159"
+        }
+      ]
+    },
     "rudy gobert": {
       "pregame": null,
       "news": [
@@ -3125,40 +3151,6 @@
           "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
           "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
           "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert"
-        }
-      ]
-    },
-    "bennett stirtz": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 14:31",
-          "title": "Bennett Stirtz: Returns Wednesday",
-          "summary": "Stirtz (face) has returned to Wednesday's game in New Orleans, Brandon Rahbar of DailyThunder.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/bennett-stirtz-6982"
-        }
-      ]
-    },
-    "derrick white": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 13:53",
-          "title": "Derrick White: Back in action Wednesday",
-          "summary": "White (eye) started the second half of Wednesday's game against Portland, per the broadcast. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/derrick-white-4195"
-        },
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 13:37",
-          "title": "Derrick White: Leaves for locker room",
-          "summary": "White exited to the locker room in the second quarter of Wednesday's game against Portland, Bobby Krivitsky of Forbes.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/derrick-white-4195"
         }
       ]
     },
@@ -3290,19 +3282,6 @@
           "title": "Aaron Gordon On Being Traded By Nuggets: Of Course You Take It Personally",
           "summary": "Aaron Gordon made his LA Clippers debut on Monday night. As fate had it, Gordon's debut game for LA came against his former team, the Denver Nuggets. After his new team fell to his old team, Gordon was asked about the trade. \"Of course you take it personally. ",
           "url": "https://basketball.realgm.com/wiretap/289073/Aaron-Gordon-On-Being-Traded-By-Nuggets-Of-Course-You-Take-It-Personally"
-        }
-      ]
-    },
-    "jayson tatum": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/22 05:18",
-          "title": "Austin Reaves, Jayson Tatum Named NBA's Players Of Week 9",
-          "summary": "Austin Reaves and Jayson Tatum have been named the NBA's Players of the Week for Week 9. Reaves averaged 32.0 points, 5.8 rebounds and 7.5 assists as the Los Angeles Lakers went 4-0. Reaves has never previously won Player of the Week. Tatum averaged 35.3 point",
-          "url": "https://basketball.realgm.com/wiretap/289046/Austin-Reaves-Jayson-Tatum-Named-NBAs-Players-Of-Week-9"
         }
       ]
     },
