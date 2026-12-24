@@ -43,4 +43,4 @@
     3. **Google Sheet 與網站一致性稽核**：確認專屬試算表 `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA` 內各分頁（名人堂、交易台帳、全 NBA 名單、生涯歷季等 8 分頁）與線上官網一致且嚴守權限隔離。
   - **隨時呼叫**：當使用者在任何對話說「叫 TONY 檢查」、「派 TONY 稽核」或「請 TONY 交給 Timo 修」時，必須立即讀取 `.agents/skills/tony-audit/SKILL.md` 並啟動獨立子代理 TONY 執行驗算，交由 Timo 修復後再由 TONY 複檢簽核 `FINAL PASS`。
   - **自動檢查把關**：每次完成重大功能改版、演算法調整、或發布正式週報／分析報告前，推送上線前應先通過 `python scripts/audit_data.py --strict`（TONY 24 小時雲端自動門神），並在重大變動時由獨立子代理 TONY 複檢簽核。
-- **新功能規劃原則**：規劃重大新功能或版面改版前，先主動檢索是否有合適的 Skill 或外掛（如 Stitch Design、GitHub 等）並與使用者討論方向後再動工。
+- **新功能規劃與專屬技能原則**：規劃重大新功能或版面改版前，先檢索並善用已安裝之專案專屬 Skill（`.agents/skills/ui-ux-pro-max` 介面與圖表規範、`.agents/skills/dleague-gm-coach` GM 實戰決策與 `gm_brief.py`、`.agents/skills/timo-fantasy-dev` 工程規範、`.agents/skills/tony-audit` 獨立稽核），並與使用者討論方向後再動工。

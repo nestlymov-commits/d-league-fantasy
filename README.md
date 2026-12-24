@@ -23,6 +23,11 @@ d-league-fantasy/
 ├── README.md                         # 專案總覽與快速啟動指南
 ├── DEPLOY_GUIDE.md                   # GitHub Actions 7 條自動排程與部署維護說明
 ├── .github/workflows/                # 雲端自動化排程、每週預建／歸檔與 TONY E2E 品質門神
+├── .agents/skills/                   # 專案專屬 Skill 技能包（4 套）
+│   ├── timo-fantasy-dev/             # 開發工程手冊與踩坑紅線
+│   ├── tony-audit/                   # 獨立唯讀數據與排程 11 關稽核手冊
+│   ├── ui-ux-pro-max/                # 開源 UI/UX 設計規範與圖表搜尋引擎（已安全稽核）
+│   └── dleague-gm-coach/             # 自建 GM 實戰決策教練（含 gm_brief.py 與規章權重表）
 ├── data/                             # 原始與衍生結構化資料庫（聯盟、744 球員、生涯歷季、新聞、傷兵）
 ├── docs/                             # 純靜態網頁（HTML/CSS/Vanilla JS + PWA + 離線 .js 備援）
 │   ├── index.html                    # 網站入口
@@ -53,7 +58,7 @@ d-league-fantasy/
 - **本機預覽**：在專案根目錄執行 `python3 -m http.server 8000 -d docs`（或直接雙擊 `docs/index.html` 離線檢視）。
 - **完整品質檢查（推送前必跑）**：
   ```bash
-  python3 -m py_compile scripts/*.py
+  python3 -m py_compile scripts/*.py .agents/skills/dleague-gm-coach/scripts/*.py
   python3 scripts/audit_data.py --strict
   ```
 - **雲端排程與部署細節**：詳見 [DEPLOY_GUIDE.md](./DEPLOY_GUIDE.md)。
