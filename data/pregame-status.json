@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 22:50 (TST)",
+  "updatedAt": "2026-12-24 23:54 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -417,9 +417,9 @@
   },
   "summary": {
     "totalInjuries": 108,
-    "playingTodayInjuries": 29,
+    "playingTodayInjuries": 28,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 130,
+    "hoverIndexedPlayers": 129,
     "lastNightGames": 15
   },
   "injuries": [
@@ -696,22 +696,6 @@
       "comment": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
     },
     {
-      "player": "Donte DiVincenzo",
-      "yahooId": "6028",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 730,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/21 02:24",
-      "ts": 1797791040.0,
-      "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports."
-    },
-    {
       "player": "Ajay Mitchell",
       "yahooId": "10304",
       "nbaTeam": "OKC",
@@ -886,6 +870,22 @@
       "updatedAt": "10/07 03:17",
       "ts": 1791314220.0,
       "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+    },
+    {
+      "player": "Darius Garland",
+      "yahooId": "6167",
+      "nbaTeam": "LAC",
+      "positions": "PG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 139,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/24 23:40",
+      "ts": 1798126800.0,
+      "comment": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors."
     },
     {
       "player": "Keaton Wagler",
@@ -2202,7 +2202,7 @@
           "source": "RealGM",
           "publishedAt": "12/24 10:55",
           "title": "LeBron James Divesting From Futures League, Staying With Nike",
-          "summary": "LeBron James announced on Wednesday that he is selling his investment in the Futures League youth basketball circuit after Nike raised concerns. James said his relationship with Nike remains unchanged. James addressed the decision in a post on X. \"Just so ther",
+          "summary": "LeBron James announced on Wednesday that he is selling his investment in the Futures League youth basketball circuit after Nike raised concerns. James said his relationship with Nike remains unchanged. James addressed the decision in a post on X during the thi",
           "url": "https://basketball.realgm.com/wiretap/289086/LeBron-James-Divesting-From-Futures-League-Staying-With-Nike"
         }
       ]
@@ -2366,25 +2366,6 @@
       },
       "news": []
     },
-    "donte divincenzo": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/21 02:24",
-        "comment": "Head coach Chris Finch said DiVincenzo (Achilles) was a full participant in Sunday's practice, Jack Azoulay-Haron of ClutchPoints.com reports."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:15",
-          "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
-          "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
-          "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
-        }
-      ]
-    },
     "ajay mitchell": {
       "pregame": {
         "status": "Out",
@@ -2501,6 +2482,16 @@
         "playingToday": true,
         "updatedAt": "10/07 03:17",
         "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+      },
+      "news": []
+    },
+    "darius garland": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/24 23:40",
+        "comment": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors."
       },
       "news": []
     },
@@ -3079,7 +3070,16 @@
         "updatedAt": "12/21 04:01",
         "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
       },
-      "news": []
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/24 21:36",
+          "title": "Magic Apply For Disabled Player Exception For Goga Bitadze",
+          "summary": "The Orlando Magic have applied for a Disabled Player Exception for center Goga Bitadze. Orlando will be without Bitadze for the rest of the season, after the veteran center suffered a ruptured left pectoral muscle last Saturday. If approved, the Magic will rec",
+          "url": "https://basketball.realgm.com/wiretap/289096/Magic-Apply-For-Disabled-Player-Exception-For-Goga-Bitadze"
+        }
+      ]
     },
     "bennedict mathurin": {
       "pregame": {
@@ -3326,19 +3326,32 @@
       "news": [
         {
           "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/24 22:36",
+          "title": "Kevin Durant Hopes To Reconcile With Nike: 'My Heart Is With Nike'",
+          "summary": "Kevin Durant said on Wednesday that he hopes to repair his relationship with Nike after the company terminated his lifetime deal over his investment in Futures League. Durant spoke after the Houston Rockets' 124-97 win over the Philadelphia 76ers. \"My heart is",
+          "url": "https://basketball.realgm.com/wiretap/289097/Kevin-Durant-Hopes-To-Reconcile-With-Nike-My-Heart-Is-With-Nike"
+        },
+        {
+          "category": "news",
           "source": "CBS Sports",
           "publishedAt": "12/24 21:42",
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        },
+        }
+      ]
+    },
+    "donte divincenzo": {
+      "pregame": null,
+      "news": [
         {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/23 01:45",
-          "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
-          "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
-          "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/"
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 21:15",
+          "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
+          "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
+          "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
         }
       ]
     },
@@ -3381,6 +3394,32 @@
         }
       ]
     },
+    "stephon castle": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 15:25",
+          "title": "Stephon Castle: Dishes out seven assists in win",
+          "summary": "Castle ended Wednesday's 94-90 victory over the Nets with 14 points (4-10 FG, 3-6 3Pt, 3-6 FT), one rebound, seven assists and two steals across 33 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250"
+        }
+      ]
+    },
+    "dylan harper": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 15:16",
+          "title": "Dylan Harper: Delivers 21 points, eight boards",
+          "summary": "Harper chipped in 21 points (7-13 FG, 1-4 3Pt, 6-10 FT), eight rebounds and two assists in 35 minutes during Wednesday's 94-90 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549"
+        }
+      ]
+    },
     "rui hachimura": {
       "pregame": null,
       "news": [
@@ -3417,45 +3456,6 @@
           "title": "Pascal Siakam: Powers team to win",
           "summary": "Siakam had 20 points (7-13 FG, 1-4 3Pt, 5-6 FT), eight rebounds, one assist, one block and one steal across 25 minutes during Wednesday's 111-82 victory over the Suns. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
-        }
-      ]
-    },
-    "lamelo ball": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 12:35",
-          "title": "LaMelo Ball: Gets ball to playmakers in win",
-          "summary": "Ball had 11 points (5-11 FG, 1-5 3Pt), five rebounds and eight assists in 31 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151"
-        }
-      ]
-    },
-    "ayo dosunmu": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 12:34",
-          "title": "Ayo Dosunmu: Excels inside the arc",
-          "summary": "Dosunmu racked up 14 points (7-15 FG, 0-4 3Pt), two rebounds, six assists and two steals across 36 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337"
-        }
-      ]
-    },
-    "jared mccain": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 12:18",
-          "title": "Jared McCain: Excels with 22 points",
-          "summary": "McCain contributed 22 points (9-16 FG, 4-10 3Pt), five rebounds, three assists and two steals across 34 minutes during Wednesday's 108-98 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266"
         }
       ]
     },
@@ -3602,14 +3602,6 @@
           "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
           "summary": "Gordon was flipped to the Clippers last week in a blockbuster deal that he said caught him 'off guard'",
           "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/22 23:13",
-          "title": "Aaron Gordon On Being Traded By Nuggets: Of Course You Take It Personally",
-          "summary": "Aaron Gordon made his LA Clippers debut on Monday night. As fate had it, Gordon's debut game for LA came against his former team, the Denver Nuggets. After his new team fell to his old team, Gordon was asked about the trade. \"Of course you take it personally. ",
-          "url": "https://basketball.realgm.com/wiretap/289073/Aaron-Gordon-On-Being-Traded-By-Nuggets-Of-Course-You-Take-It-Personally"
         }
       ]
     },
@@ -3623,19 +3615,6 @@
           "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
           "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
           "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
-        }
-      ]
-    },
-    "mikel brown jr.": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/21 21:50",
-          "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
-          "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
-          "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/"
         }
       ]
     }

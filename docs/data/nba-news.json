@@ -1,14 +1,32 @@
 {
-  "updatedAt": "2026-12-24 23:05 (TST)",
+  "updatedAt": "2026-12-24 23:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
+  "totalItems": 39,
   "rosteredHits": 24,
   "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Kevin Durant Hopes To Reconcile With Nike: 'My Heart Is With Nike'",
+      "summary": "Kevin Durant said on Wednesday that he hopes to repair his relationship with Nike after the company terminated his lifetime deal over his investment in Futures League. Durant spoke after the Houston Rockets' 124-97 win over the Philadelphia 76ers. \"My heart is",
+      "url": "https://basketball.realgm.com/wiretap/289097/Kevin-Durant-Hopes-To-Reconcile-With-Nike-My-Heart-Is-With-Nike",
+      "publishedAt": "12/24 22:36",
+      "ts": 1798123009.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Kevin Durant",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
@@ -78,11 +96,12 @@
       "matchedPlayers": [
         {
           "player": "Donte DiVincenzo",
-          "status": "fa",
-          "rank": 730
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
-      "scope": "fa"
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -122,6 +141,53 @@
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Trey Murphy: Hits three triples in return",
+      "summary": "Murphy produced 13 points (4-10 FG, 3-7 3Pt, 2-2 FT), seven rebounds and one assist in 35 minutes during Wednesday's 94-90 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+      "publishedAt": "12/24 15:33",
+      "ts": 1798097580.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephon Castle: Dishes out seven assists in win",
+      "summary": "Castle ended Wednesday's 94-90 victory over the Nets with 14 points (4-10 FG, 3-6 3Pt, 3-6 FT), one rebound, seven assists and two steals across 33 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
+      "publishedAt": "12/24 15:25",
+      "ts": 1798097100.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Stephon Castle",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Dylan Harper: Delivers 21 points, eight boards",
+      "summary": "Harper chipped in 21 points (7-13 FG, 1-4 3Pt, 6-10 FT), eight rebounds and two assists in 35 minutes during Wednesday's 94-90 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
+      "publishedAt": "12/24 15:16",
+      "ts": 1798096560.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Dylan Harper",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -222,60 +288,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "LaMelo Ball: Gets ball to playmakers in win",
-      "summary": "Ball had 11 points (5-11 FG, 1-5 3Pt), five rebounds and eight assists in 31 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
-      "publishedAt": "12/24 12:35",
-      "ts": 1798086900.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LaMelo Ball",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ayo Dosunmu: Excels inside the arc",
-      "summary": "Dosunmu racked up 14 points (7-15 FG, 0-4 3Pt), two rebounds, six assists and two steals across 36 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
-      "publishedAt": "12/24 12:34",
-      "ts": 1798086840.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Ayo Dosunmu",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jared McCain: Excels with 22 points",
-      "summary": "McCain contributed 22 points (9-16 FG, 4-10 3Pt), five rebounds, three assists and two steals across 34 minutes during Wednesday's 108-98 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
-      "publishedAt": "12/24 12:18",
-      "ts": 1798085880.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jared McCain",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Spectrum SportsNet Files Preemptive Lawsuit Against Lakers Over TV Rights Deal",
       "summary": "Spectrum SportsNet sued the Los Angeles Lakers in federal court on Wednesday, The Athletic reported. The network wants a judge to rule that it cannot be forced to keep operating after this season and that the Lakers have no claim against its parent company, Ch",
@@ -289,7 +301,7 @@
     {
       "source": "RealGM",
       "title": "LeBron James Divesting From Futures League, Staying With Nike",
-      "summary": "LeBron James announced on Wednesday that he is selling his investment in the Futures League youth basketball circuit after Nike raised concerns. James said his relationship with Nike remains unchanged. James addressed the decision in a post on X. \"Just so ther",
+      "summary": "LeBron James announced on Wednesday that he is selling his investment in the Futures League youth basketball circuit after Nike raised concerns. James said his relationship with Nike remains unchanged. James addressed the decision in a post on X during the thi",
       "url": "https://basketball.realgm.com/wiretap/289086/LeBron-James-Divesting-From-Futures-League-Staying-With-Nike",
       "publishedAt": "12/24 10:55",
       "ts": 1798080958.0,
@@ -595,30 +607,6 @@
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "LeBron James Expected To Exit Futures League, Stay With Nike",
-      "summary": "LeBron James is expected to end his backing of the Futures League youth basketball circuit and continue his relationship with Nike, sources told ESPN's Shams Charania. The move comes after Nike cut ties with Kevin Durant over his investment in the league. Jame",
-      "url": "https://basketball.realgm.com/wiretap/289075/LeBron-James-Expected-To-Exit-Futures-League-Stay-With-Nike",
-      "publishedAt": "12/23 00:24",
-      "ts": 1797956699.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
       "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
@@ -683,6 +671,23 @@
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "In aftermath of the Gary Trent Jr. scandal, Bucks fans stuck wondering what's left -- and if it was worth it",
+      "summary": "As punishment for circumventing the salary cap, the Bucks lost two first-round picks amid other fines",
+      "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-fans-salary-cap-circumvention/",
+      "publishedAt": "12/21 22:46",
+      "ts": 1797864408.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 297
+        }
+      ],
+      "scope": "fa"
     }
   ]
 }
