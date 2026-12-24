@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24 07:49 (TST)",
+  "updatedAt": "2026-12-24 09:04 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 37,
-  "rosteredHits": 25,
-  "faHits": 5,
+  "rosteredHits": 26,
+  "faHits": 4,
   "items": [
     {
       "source": "CBS Sports",
@@ -157,50 +157,69 @@
     },
     {
       "source": "Rotowire",
-      "title": "Ryan Kalkbrenner: Starting Wednesday",
-      "summary": "Kalkbrenner will start Wednesday against the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ryan-kalkbrenner-6567",
-      "publishedAt": "12/23 11:38",
-      "ts": 1797997080.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Ryan Kalkbrenner",
-          "status": "fa",
-          "rank": 176
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Neemias Queta: Available Wednesday",
-      "summary": "Queta (knee) is available for Wednesday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/neemias-queta-5333",
-      "publishedAt": "12/23 11:28",
-      "ts": 1797996480.0,
+      "title": "Keegan Murray: Out at least one more week",
+      "summary": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699",
+      "publishedAt": "12/23 13:01",
+      "ts": 1798002060.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Neemias Queta",
+          "player": "Keegan Murray",
           "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Tari Eason: Available to play",
-      "summary": "Eason (toe) is available for Wednesday's matchup with Philadelphia, Will Guillory of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tari-eason-5704",
-      "publishedAt": "12/23 11:06",
-      "ts": 1797995160.0,
+      "title": "Coby White: Returns Wednesday",
+      "summary": "White (shoulder) returned to Wednesday's game against the Magic with 7:14 remaining in the second quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "publishedAt": "12/23 12:55",
+      "ts": 1798001700.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Tari Eason",
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Coby White: Heads to locker room",
+      "summary": "White (shoulder) went back to the locker room after appearing to get hit on a screen during Wednesday's game against the Magic, Cody Taylor of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "publishedAt": "12/23 12:48",
+      "ts": 1798001280.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Grayson Allen: Returns Wednesday",
+      "summary": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454",
+      "publishedAt": "12/23 12:46",
+      "ts": 1798001160.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Grayson Allen",
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
@@ -210,36 +229,18 @@
     },
     {
       "source": "Rotowire",
-      "title": "Anthony Davis: Ruled out for Wednesday",
-      "summary": "Davis (back) has been ruled out for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/23 11:02",
-      "ts": 1797994920.0,
+      "title": "Collin Gillespie: Ruled out for Wednesday",
+      "summary": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732",
+      "publishedAt": "12/23 12:24",
+      "ts": 1797999840.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Anthony Davis",
+          "player": "Collin Gillespie",
           "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Brunson: Available to play",
-      "summary": "Brunson (wrist) is available for Wednesday's game against the Jazz, Kristian Winfield of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/23 10:40",
-      "ts": 1797993600.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"

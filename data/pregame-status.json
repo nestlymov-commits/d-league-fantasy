@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 08:37 (TST)",
+  "updatedAt": "2026-12-24 09:04 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -42,9 +42,9 @@
       "home": "ATL",
       "tipoffTst": "12/24 08:00",
       "state": "in",
-      "detail": "11:32 - 2nd",
-      "awayScore": "38",
-      "homeScore": "39",
+      "detail": "Halftime",
+      "awayScore": "65",
+      "homeScore": "80",
       "ts": 1798070400.0
     },
     {
@@ -53,9 +53,9 @@
       "home": "ORL",
       "tipoffTst": "12/24 08:00",
       "state": "in",
-      "detail": "0.1 - 1st",
-      "awayScore": "31",
-      "homeScore": "30",
+      "detail": "24.7 - 2nd",
+      "awayScore": "58",
+      "homeScore": "54",
       "ts": 1798070400.0
     },
     {
@@ -64,9 +64,9 @@
       "home": "WAS",
       "tipoffTst": "12/24 08:00",
       "state": "in",
-      "detail": "5.4 - 1st",
-      "awayScore": "39",
-      "homeScore": "25",
+      "detail": "30.8 - 2nd",
+      "awayScore": "68",
+      "homeScore": "61",
       "ts": 1798070400.0
     },
     {
@@ -74,10 +74,10 @@
       "away": "POR",
       "home": "BOS",
       "tipoffTst": "12/24 08:30",
-      "state": "pre",
-      "detail": "12/23 - 7:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "31",
+      "homeScore": "29",
       "ts": 1798072200.0
     },
     {
@@ -85,10 +85,10 @@
       "away": "SAS",
       "home": "BKN",
       "tipoffTst": "12/24 08:30",
-      "state": "pre",
-      "detail": "12/23 - 7:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "1:05 - 1st",
+      "awayScore": "5",
+      "homeScore": "19",
       "ts": 1798072200.0
     },
     {
@@ -96,10 +96,10 @@
       "away": "CHI",
       "home": "MIA",
       "tipoffTst": "12/24 08:30",
-      "state": "pre",
-      "detail": "12/23 - 7:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "2:54 - 1st",
+      "awayScore": "18",
+      "homeScore": "21",
       "ts": 1798072200.0
     },
     {
@@ -107,10 +107,10 @@
       "away": "UTA",
       "home": "NYK",
       "tipoffTst": "12/24 08:30",
-      "state": "pre",
-      "detail": "12/23 - 7:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "30",
+      "homeScore": "23",
       "ts": 1798072200.0
     },
     {
@@ -118,10 +118,10 @@
       "away": "HOU",
       "home": "PHI",
       "tipoffTst": "12/24 08:30",
-      "state": "pre",
-      "detail": "12/23 - 7:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "2:37 - 1st",
+      "awayScore": "21",
+      "homeScore": "14",
       "ts": 1798072200.0
     },
     {
@@ -206,9 +206,41 @@
     "totalInjuries": 115,
     "playingTodayInjuries": 115,
     "playingTodayRostered": 44,
-    "hoverIndexedPlayers": 132
+    "hoverIndexedPlayers": 130
   },
   "injuries": [
+    {
+      "player": "Coby White",
+      "yahooId": "6169",
+      "nbaTeam": "CHA",
+      "positions": "PG,SG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 117,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 08:46",
+      "ts": 1798073160.0,
+      "comment": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers."
+    },
+    {
+      "player": "Dillon Brooks",
+      "yahooId": "5858",
+      "nbaTeam": "PHX",
+      "positions": "SF,PF",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 154,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 08:34",
+      "ts": 1798072440.0,
+      "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
+    },
     {
       "player": "Collin Gillespie",
       "yahooId": "6751",
@@ -224,22 +256,6 @@
       "updatedAt": "12/24 08:23",
       "ts": 1798071780.0,
       "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
-    },
-    {
-      "player": "Grayson Allen",
-      "yahooId": "6032",
-      "nbaTeam": "CHA",
-      "positions": "SG,SF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 80,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 08:21",
-      "ts": 1798071660.0,
-      "comment": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports."
     },
     {
       "player": "Jakob Poeltl",
@@ -464,22 +480,6 @@
       "updatedAt": "12/23 09:04",
       "ts": 1797987840.0,
       "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-    },
-    {
-      "player": "Dillon Brooks",
-      "yahooId": "5858",
-      "nbaTeam": "PHX",
-      "positions": "SF,PF",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 154,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 08:20",
-      "ts": 1797985200.0,
-      "comment": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers."
     },
     {
       "player": "Ivica Zubac",
@@ -914,6 +914,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Koa Peat",
+      "yahooId": "10584",
+      "nbaTeam": "PHX",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 442,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 08:29",
+      "ts": 1798072140.0,
+      "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports."
+    },
+    {
       "player": "Nate Ament",
       "yahooId": "10581",
       "nbaTeam": "MIL",
@@ -1248,22 +1264,6 @@
       "updatedAt": "12/23 09:03",
       "ts": 1797987780.0,
       "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
-    },
-    {
-      "player": "Koa Peat",
-      "yahooId": "10584",
-      "nbaTeam": "PHX",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 442,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 08:20",
-      "ts": 1797985200.0,
-      "comment": "Peat (ankle) has been ruled out for Wednesday's game against Pacers."
     },
     {
       "player": "T.J. McConnell",
@@ -2051,6 +2051,43 @@
     }
   ],
   "hoverByPlayer": {
+    "coby white": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 08:46",
+        "comment": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 12:55",
+          "title": "Coby White: Returns Wednesday",
+          "summary": "White (shoulder) returned to Wednesday's game against the Magic with 7:14 remaining in the second quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 12:48",
+          "title": "Coby White: Heads to locker room",
+          "summary": "White (shoulder) went back to the locker room after appearing to get hit on a screen during Wednesday's game against the Magic, Cody Taylor of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
+        }
+      ]
+    },
+    "dillon brooks": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 08:34",
+        "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
+      },
+      "news": []
+    },
     "collin gillespie": {
       "pregame": {
         "status": "Out",
@@ -2059,17 +2096,16 @@
         "updatedAt": "12/24 08:23",
         "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
       },
-      "news": []
-    },
-    "grayson allen": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 08:21",
-        "comment": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports."
-      },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 12:24",
+          "title": "Collin Gillespie: Ruled out for Wednesday",
+          "summary": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732"
+        }
+      ]
     },
     "jakob poeltl": {
       "pregame": {
@@ -2089,16 +2125,7 @@
         "updatedAt": "12/24 07:01",
         "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 11:02",
-          "title": "Anthony Davis: Ruled out for Wednesday",
-          "summary": "Davis (back) has been ruled out for Wednesday's game against Cleveland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
-        }
-      ]
+      "news": []
     },
     "charles bassey": {
       "pregame": {
@@ -2208,7 +2235,16 @@
         "updatedAt": "12/23 09:21",
         "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 13:01",
+          "title": "Keegan Murray: Out at least one more week",
+          "summary": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699"
+        }
+      ]
     },
     "keaton wagler": {
       "pregame": {
@@ -2217,16 +2253,6 @@
         "playingToday": true,
         "updatedAt": "12/23 09:04",
         "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-      },
-      "news": []
-    },
-    "dillon brooks": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 08:20",
-        "comment": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers."
       },
       "news": []
     },
@@ -2535,6 +2561,16 @@
       },
       "news": []
     },
+    "koa peat": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 08:29",
+        "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports."
+      },
+      "news": []
+    },
     "nate ament": {
       "pregame": {
         "status": "Out",
@@ -2742,16 +2778,6 @@
         "playingToday": true,
         "updatedAt": "12/23 09:03",
         "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
-      },
-      "news": []
-    },
-    "koa peat": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 08:20",
-        "comment": "Peat (ankle) has been ruled out for Wednesday's game against Pacers."
       },
       "news": []
     },
@@ -3327,63 +3353,16 @@
         }
       ]
     },
-    "ryan kalkbrenner": {
+    "grayson allen": {
       "pregame": null,
       "news": [
         {
-          "category": "lineup",
+          "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/23 11:38",
-          "title": "Ryan Kalkbrenner: Starting Wednesday",
-          "summary": "Kalkbrenner will start Wednesday against the Magic. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ryan-kalkbrenner-6567"
-        }
-      ]
-    },
-    "neemias queta": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 11:28",
-          "title": "Neemias Queta: Available Wednesday",
-          "summary": "Queta (knee) is available for Wednesday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/neemias-queta-5333"
-        }
-      ]
-    },
-    "tari eason": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 11:06",
-          "title": "Tari Eason: Available to play",
-          "summary": "Eason (toe) is available for Wednesday's matchup with Philadelphia, Will Guillory of The Athletic reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/tari-eason-5704"
-        }
-      ]
-    },
-    "jalen brunson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 10:40",
-          "title": "Jalen Brunson: Available to play",
-          "summary": "Brunson (wrist) is available for Wednesday's game against the Jazz, Kristian Winfield of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/23 07:03",
-          "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
-          "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
-          "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
+          "publishedAt": "12/23 12:46",
+          "title": "Grayson Allen: Returns Wednesday",
+          "summary": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454"
         }
       ]
     },
@@ -3405,6 +3384,27 @@
           "title": "Bucks Part Ways With Jon Horst, Begin Search For New GM",
           "summary": "The Milwaukee Bucks have fired general manager Jon Horst, who was suspended in the NBA's salary cap circumvention case involving Gary Trent Jr., sources told ESPN. The team is starting a full search for a new general manager immediately. Horst spent 18 years w",
           "url": "https://basketball.realgm.com/wiretap/289077/Bucks-Part-Ways-With-Jon-Horst-Begin-Search-For-New-GM"
+        }
+      ]
+    },
+    "jalen brunson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/23 07:03",
+          "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
+          "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
+          "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/22 14:22",
+          "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
+          "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
+          "url": "https://basketball.realgm.com/wiretap/289050/Jalen-Brunson-Day-To-Day-After-Getting-Cortisone-Shot-In-Wrist"
         }
       ]
     },
