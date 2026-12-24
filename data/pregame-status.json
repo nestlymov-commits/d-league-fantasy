@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 15:08 (TST)",
+  "updatedAt": "2026-12-24 16:55 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -419,7 +419,7 @@
     "totalInjuries": 108,
     "playingTodayInjuries": 29,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 123,
+    "hoverIndexedPlayers": 124,
     "lastNightGames": 15
   },
   "injuries": [
@@ -2163,20 +2163,20 @@
       },
       "news": [
         {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:31",
+          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
+          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
+          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
+        },
+        {
           "category": "news",
           "source": "CBS Sports",
           "publishedAt": "12/24 05:00",
           "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
           "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 17:47",
-          "title": "Luka Doncic: May have averted major injury",
-          "summary": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
         }
       ]
     },
@@ -2573,7 +2573,16 @@
         "updatedAt": "12/24 07:01",
         "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:19",
+          "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
+          "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
+          "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness"
+        }
+      ]
     },
     "tyler herro": {
       "pregame": {
@@ -2962,7 +2971,16 @@
         "updatedAt": "12/24 01:26",
         "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:23",
+          "title": "Jaylon Tyson Out 7-10 Days With Ankle Injury",
+          "summary": "Cleveland Cavaliers guard Jaylon Tyson will miss the next 7-10 days as he rehabs an ankle injury. Tyson will continue to participate in therapeutic and on-court basketball activities during that time. Tyson is averaging 6.6 points and 3.1 rebounds on the year.",
+          "url": "https://basketball.realgm.com/wiretap/289090/Jaylon-Tyson-Out-7-10-Days-With-Ankle-Injury"
+        }
+      ]
     },
     "jase richardson": {
       "pregame": {
@@ -3294,6 +3312,19 @@
       },
       "news": []
     },
+    "rui hachimura": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:31",
+          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
+          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
+          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
+        }
+      ]
+    },
     "austin reaves": {
       "pregame": null,
       "news": [
@@ -3424,14 +3455,6 @@
           "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
           "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
           "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/22 14:22",
-          "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
-          "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
-          "url": "https://basketball.realgm.com/wiretap/289050/Jalen-Brunson-Day-To-Day-After-Getting-Cortisone-Shot-In-Wrist"
         }
       ]
     },
