@@ -29,6 +29,9 @@
 - **Google Sheets 權限隔離規範（嚴格遵守）**：
   - 本專案專屬的 Google Sheet 資料庫 ID 為：`1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA`（位於使用者指定之 Google Drive 目錄下，透過使用者已連線之專屬匿名 Google 帳號存取）。
   - 本專案**僅允許讀寫上述指定試算表**（或未來使用者明確貼上連結的同目錄試算表），**嚴禁**執行 `gsheets readonly list` 搜尋或存取使用者雲端硬碟中的任何其他檔案。
+- **雙端自動同步規範（筆電 ↔ 雲端）**：
+  - 本專案已於 `.agents/hooks.json` 啟用 `SessionStart` 自動同步 Hook（`.agents/hooks/auto_sync.py`），開啟新對話時會自動執行 `git pull --rebase --autostash origin main`。
+  - 若開場 Hook 因離線或沙盒限制未能拉取遠端，代理在修改專案檔案或查詢最新戰況前應主動補跑 `git pull --rebase --autostash origin main`；完成重大改版並通過 TONY 簽核後亦應同步推送回 `origin main`（排除 `video/` 與任何密鑰檔）。
 
 ## 專案分工與獨立檢核制度（Timo × TONY）
 - **D-League 專案承辦 — `Timo`**：負責系統開發、資料抓取腳本、網頁功能實作、Google Sheet 同步與 GitHub Actions 自動化維護。

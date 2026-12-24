@@ -1,0 +1,12 @@
+{
+  "dleague-git-auto-sync": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python ./hooks/auto_sync.py",
+        "timeout": 15
+      }
+    ]
+  }
+}
