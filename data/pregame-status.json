@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 11:56 (TST)",
+  "updatedAt": "2026-12-24 12:53 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -162,10 +162,10 @@
       "away": "IND",
       "home": "PHX",
       "tipoffTst": "12/24 10:00",
-      "state": "in",
-      "detail": "End of 3rd",
-      "awayScore": "90",
-      "homeScore": "67",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "111",
+      "homeScore": "82",
       "ts": 1798077600.0
     },
     {
@@ -174,9 +174,9 @@
       "home": "LAL",
       "tipoffTst": "12/24 11:00",
       "state": "in",
-      "detail": "6:20 - 2nd",
-      "awayScore": "53",
-      "homeScore": "48",
+      "detail": "2:52 - 3rd",
+      "awayScore": "97",
+      "homeScore": "79",
       "ts": 1798081200.0
     },
     {
@@ -185,9 +185,9 @@
       "home": "SAC",
       "tipoffTst": "12/24 11:00",
       "state": "in",
-      "detail": "7:20 - 2nd",
-      "awayScore": "37",
-      "homeScore": "35",
+      "detail": "3:07 - 3rd",
+      "awayScore": "79",
+      "homeScore": "80",
       "ts": 1798081200.0
     },
     {
@@ -196,9 +196,9 @@
       "home": "LAC",
       "tipoffTst": "12/24 11:30",
       "state": "in",
-      "detail": "4:07 - 1st",
-      "awayScore": "18",
-      "homeScore": "17",
+      "detail": "Halftime",
+      "awayScore": "46",
+      "homeScore": "58",
       "ts": 1798083000.0
     }
   ],
@@ -206,7 +206,7 @@
     "totalInjuries": 107,
     "playingTodayInjuries": 107,
     "playingTodayRostered": 40,
-    "hoverIndexedPlayers": 124
+    "hoverIndexedPlayers": 126
   },
   "injuries": [
     {
@@ -3089,6 +3089,19 @@
         }
       ]
     },
+    "giannis antetokounmpo": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 15:53",
+          "title": "Giannis Antetokounmpo: Scores 28 points with nine rebounds",
+          "summary": "Antetokounmpo recorded 28 points (12-18 FG, 2-4 3Pt, 2-2 FT), nine rebounds, three assists, one block and two steals in 25 minutes during Wednesday's 143-110 loss to the Bulls. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456"
+        }
+      ]
+    },
     "jayson tatum": {
       "pregame": null,
       "news": [
@@ -3295,6 +3308,19 @@
           "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
           "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
           "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
+        }
+      ]
+    },
+    "mikel brown jr.": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/21 21:50",
+          "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
+          "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
+          "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/"
         }
       ]
     }
