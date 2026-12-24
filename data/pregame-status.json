@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 10:41 (TST)",
+  "updatedAt": "2026-12-24 11:41 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -74,10 +74,10 @@
       "away": "POR",
       "home": "BOS",
       "tipoffTst": "12/24 08:30",
-      "state": "in",
-      "detail": "3:43 - 4th",
-      "awayScore": "83",
-      "homeScore": "82",
+      "state": "post",
+      "detail": "Final/OT",
+      "awayScore": "104",
+      "homeScore": "107",
       "ts": 1798072200.0
     },
     {
@@ -85,10 +85,10 @@
       "away": "SAS",
       "home": "BKN",
       "tipoffTst": "12/24 08:30",
-      "state": "in",
-      "detail": "8:21 - 4th",
-      "awayScore": "78",
-      "homeScore": "71",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "94",
+      "homeScore": "90",
       "ts": 1798072200.0
     },
     {
@@ -96,10 +96,10 @@
       "away": "CHI",
       "home": "MIA",
       "tipoffTst": "12/24 08:30",
-      "state": "in",
-      "detail": "6:32 - 4th",
-      "awayScore": "122",
-      "homeScore": "95",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "143",
+      "homeScore": "110",
       "ts": 1798072200.0
     },
     {
@@ -107,10 +107,10 @@
       "away": "UTA",
       "home": "NYK",
       "tipoffTst": "12/24 08:30",
-      "state": "in",
-      "detail": "5:34 - 4th",
-      "awayScore": "110",
-      "homeScore": "100",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "127",
+      "homeScore": "114",
       "ts": 1798072200.0
     },
     {
@@ -118,10 +118,10 @@
       "away": "HOU",
       "home": "PHI",
       "tipoffTst": "12/24 08:30",
-      "state": "in",
-      "detail": "11:57 - 4th",
-      "awayScore": "97",
-      "homeScore": "67",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "124",
+      "homeScore": "97",
       "ts": 1798072200.0
     },
     {
@@ -129,10 +129,10 @@
       "away": "TOR",
       "home": "MEM",
       "tipoffTst": "12/24 09:00",
-      "state": "in",
-      "detail": "7:27 - 3rd",
-      "awayScore": "64",
-      "homeScore": "84",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "104",
+      "homeScore": "141",
       "ts": 1798074000.0
     },
     {
@@ -140,10 +140,10 @@
       "away": "MIN",
       "home": "MIL",
       "tipoffTst": "12/24 09:00",
-      "state": "in",
-      "detail": "11:48 - 3rd",
-      "awayScore": "78",
-      "homeScore": "68",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "104",
+      "homeScore": "96",
       "ts": 1798074000.0
     },
     {
@@ -151,10 +151,10 @@
       "away": "OKC",
       "home": "NOP",
       "tipoffTst": "12/24 09:00",
-      "state": "in",
-      "detail": "3:57 - 3rd",
-      "awayScore": "80",
-      "homeScore": "70",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "108",
+      "homeScore": "98",
       "ts": 1798074000.0
     },
     {
@@ -163,9 +163,9 @@
       "home": "PHX",
       "tipoffTst": "12/24 10:00",
       "state": "in",
-      "detail": "12:00 - 2nd",
-      "awayScore": "20",
-      "homeScore": "35",
+      "detail": "5:50 - 3rd",
+      "awayScore": "73",
+      "homeScore": "56",
       "ts": 1798077600.0
     },
     {
@@ -173,10 +173,10 @@
       "away": "DEN",
       "home": "LAL",
       "tipoffTst": "12/24 11:00",
-      "state": "pre",
-      "detail": "12/23 - 10:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "40",
+      "homeScore": "37",
       "ts": 1798081200.0
     },
     {
@@ -184,10 +184,10 @@
       "away": "DAL",
       "home": "SAC",
       "tipoffTst": "12/24 11:00",
-      "state": "pre",
-      "detail": "12/23 - 10:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "31",
+      "homeScore": "21",
       "ts": 1798081200.0
     },
     {
@@ -195,18 +195,18 @@
       "away": "GSW",
       "home": "LAC",
       "tipoffTst": "12/24 11:30",
-      "state": "pre",
-      "detail": "12/23 - 10:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "11:38 - 1st",
+      "awayScore": "0",
+      "homeScore": "0",
       "ts": 1798083000.0
     }
   ],
   "summary": {
-    "totalInjuries": 110,
-    "playingTodayInjuries": 110,
-    "playingTodayRostered": 42,
-    "hoverIndexedPlayers": 126
+    "totalInjuries": 107,
+    "playingTodayInjuries": 107,
+    "playingTodayRostered": 40,
+    "hoverIndexedPlayers": 123
   },
   "injuries": [
     {
@@ -336,38 +336,6 @@
       "updatedAt": "12/24 07:01",
       "ts": 1798066860.0,
       "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
-    },
-    {
-      "player": "Charles Bassey",
-      "yahooId": "6595",
-      "nbaTeam": "GSW",
-      "positions": "C",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 175,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 05:03",
-      "ts": 1798059780.0,
-      "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 04:50",
-      "ts": 1798059000.0,
-      "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
     },
     {
       "player": "Tyler Herro",
@@ -882,6 +850,38 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Tarik Biberovic",
+      "yahooId": "10085",
+      "nbaTeam": "DAL",
+      "positions": "SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 722,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 10:50",
+      "ts": 1798080600.0,
+      "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
+    },
+    {
+      "player": "Naji Marshall",
+      "yahooId": "6499",
+      "nbaTeam": "DAL",
+      "positions": "SG,SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 199,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 10:48",
+      "ts": 1798080480.0,
+      "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+    },
+    {
       "player": "Braden Smith",
       "yahooId": "10624",
       "nbaTeam": "IND",
@@ -1010,22 +1010,6 @@
       "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
     },
     {
-      "player": "Tarik Biberovic",
-      "yahooId": "10085",
-      "nbaTeam": "DAL",
-      "positions": "SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 722,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/24 05:08",
-      "ts": 1798060080.0,
-      "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
-    },
-    {
       "player": "Jett Howard",
       "yahooId": "10106",
       "nbaTeam": "DAL",
@@ -1042,22 +1026,6 @@
       "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
     },
     {
-      "player": "Naji Marshall",
-      "yahooId": "6499",
-      "nbaTeam": "DAL",
-      "positions": "SG,SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 199,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 04:56",
-      "ts": 1798059360.0,
-      "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings."
-    },
-    {
       "player": "De'Anthony Melton",
       "yahooId": "6057",
       "nbaTeam": "GSW",
@@ -1072,22 +1040,6 @@
       "updatedAt": "12/24 04:54",
       "ts": 1798059240.0,
       "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
-    },
-    {
-      "player": "Draymond Green",
-      "yahooId": "5069",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 244,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/24 04:52",
-      "ts": 1798059120.0,
-      "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers"
     },
     {
       "player": "Jaylin Williams",
@@ -1993,17 +1945,9 @@
         {
           "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/23 12:55",
-          "title": "Coby White: Returns Wednesday",
-          "summary": "White (shoulder) returned to Wednesday's game against the Magic with 7:14 remaining in the second quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 12:48",
-          "title": "Coby White: Heads to locker room",
-          "summary": "White (shoulder) went back to the locker room after appearing to get hit on a screen during Wednesday's game against the Magic, Cody Taylor of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+          "publishedAt": "12/23 13:32",
+          "title": "Coby White: Won't return Wednesday",
+          "summary": "White won't return to Wednesday's game against the Magic due to a left groin injury. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
         }
       ]
@@ -2016,7 +1960,16 @@
         "updatedAt": "12/24 09:33",
         "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 13:33",
+          "title": "Grayson Allen: Won't return Wednesday",
+          "summary": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454"
+        }
+      ]
     },
     "keegan murray": {
       "pregame": {
@@ -2026,16 +1979,7 @@
         "updatedAt": "12/24 09:01",
         "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 13:01",
-          "title": "Keegan Murray: Out at least one more week",
-          "summary": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699"
-        }
-      ]
+      "news": []
     },
     "dillon brooks": {
       "pregame": {
@@ -2074,26 +2018,6 @@
         "playingToday": true,
         "updatedAt": "12/24 07:01",
         "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
-      },
-      "news": []
-    },
-    "charles bassey": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 05:03",
-        "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers."
-      },
-      "news": []
-    },
-    "stephen curry": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 04:50",
-        "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
       },
       "news": []
     },
@@ -2452,6 +2376,26 @@
       },
       "news": []
     },
+    "tarik biberovic": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 10:50",
+        "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
+    "naji marshall": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 10:48",
+        "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
     "braden smith": {
       "pregame": {
         "status": "Out",
@@ -2532,16 +2476,6 @@
       },
       "news": []
     },
-    "tarik biberovic": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/24 05:08",
-        "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
-      },
-      "news": []
-    },
     "jett howard": {
       "pregame": {
         "status": "Out",
@@ -2552,16 +2486,6 @@
       },
       "news": []
     },
-    "naji marshall": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 04:56",
-        "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings."
-      },
-      "news": []
-    },
     "de'anthony melton": {
       "pregame": {
         "status": "Out",
@@ -2569,16 +2493,6 @@
         "playingToday": true,
         "updatedAt": "12/24 04:54",
         "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
-      },
-      "news": []
-    },
-    "draymond green": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/24 04:52",
-        "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers"
       },
       "news": []
     },
@@ -3214,29 +3128,37 @@
         }
       ]
     },
-    "miles bridges": {
+    "bennett stirtz": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/23 13:10",
-          "title": "Miles Bridges: Available to play",
-          "summary": "Bridges (foot) is available for Wednesday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/miles-bridges-4383"
+          "publishedAt": "12/23 14:31",
+          "title": "Bennett Stirtz: Returns Wednesday",
+          "summary": "Stirtz (face) has returned to Wednesday's game in New Orleans, Brandon Rahbar of DailyThunder.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/bennett-stirtz-6982"
         }
       ]
     },
-    "ivica zubac": {
+    "derrick white": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/23 13:04",
-          "title": "Ivica Zubac: Gets green light Wednesday",
-          "summary": "Zubac (ankle) is available for Wednesday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ivica-zubac-3888"
+          "publishedAt": "12/23 13:53",
+          "title": "Derrick White: Back in action Wednesday",
+          "summary": "White (eye) started the second half of Wednesday's game against Portland, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/derrick-white-4195"
+        },
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/23 13:37",
+          "title": "Derrick White: Leaves for locker room",
+          "summary": "White exited to the locker room in the second quarter of Wednesday's game against Portland, Bobby Krivitsky of Forbes.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/derrick-white-4195"
         }
       ]
     },
