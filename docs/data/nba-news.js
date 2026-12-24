@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 09:19 (TST)",
+  "updatedAt": "2026-12-24 11:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -128,6 +128,24 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Bennett Stirtz: Returns Wednesday",
+      "summary": "Stirtz (face) has returned to Wednesday's game in New Orleans, Brandon Rahbar of DailyThunder.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/bennett-stirtz-6982",
+      "publishedAt": "12/23 14:31",
+      "ts": 1798007460.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Bennett Stirtz",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Duke Basketball's Jersey Patch Deal Worth Over $10M Per Year",
       "summary": "Duke men's basketball's jersey patch deal with artificial intelligence startup Serval is worth more than $10 million per year over the next five years, according to ESPN. It is the most lucrative deal of its kind in college basketball. Serval was founded by fo",
@@ -158,83 +176,65 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Miles Bridges: Available to play",
-      "summary": "Bridges (foot) is available for Wednesday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/miles-bridges-4383",
-      "publishedAt": "12/23 13:10",
-      "ts": 1798002600.0,
-      "category": "injury",
+      "title": "Derrick White: Back in action Wednesday",
+      "summary": "White (eye) started the second half of Wednesday's game against Portland, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
+      "publishedAt": "12/23 13:53",
+      "ts": 1798005180.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Miles Bridges",
+          "player": "Derrick White",
           "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
+          "teamId": 3,
+          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Ivica Zubac: Gets green light Wednesday",
-      "summary": "Zubac (ankle) is available for Wednesday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ivica-zubac-3888",
-      "publishedAt": "12/23 13:04",
-      "ts": 1798002240.0,
-      "category": "injury",
+      "title": "Derrick White: Leaves for locker room",
+      "summary": "White exited to the locker room in the second quarter of Wednesday's game against Portland, Bobby Krivitsky of Forbes.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
+      "publishedAt": "12/23 13:37",
+      "ts": 1798004220.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Ivica Zubac",
+          "player": "Derrick White",
           "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
+          "teamId": 3,
+          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Keegan Murray: Out at least one more week",
-      "summary": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699",
-      "publishedAt": "12/23 13:01",
-      "ts": 1798002060.0,
+      "title": "Grayson Allen: Won't return Wednesday",
+      "summary": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454",
+      "publishedAt": "12/23 13:33",
+      "ts": 1798003980.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Keegan Murray",
+          "player": "Grayson Allen",
           "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Coby White: Returns Wednesday",
-      "summary": "White (shoulder) returned to Wednesday's game against the Magic with 7:14 remaining in the second quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+      "title": "Coby White: Won't return Wednesday",
+      "summary": "White won't return to Wednesday's game against the Magic due to a left groin injury. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
-      "publishedAt": "12/23 12:55",
-      "ts": 1798001700.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Coby White",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Coby White: Heads to locker room",
-      "summary": "White (shoulder) went back to the locker room after appearing to get hit on a screen during Wednesday's game against the Magic, Cody Taylor of USA Today reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
-      "publishedAt": "12/23 12:48",
-      "ts": 1798001280.0,
+      "publishedAt": "12/23 13:32",
+      "ts": 1798003920.0,
       "category": "injury",
       "matchedPlayers": [
         {
