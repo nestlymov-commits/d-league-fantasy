@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 11:56 (TST)",
+  "updatedAt": "2026-12-24 12:02 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 36,
-  "rosteredHits": 24,
+  "totalItems": 37,
+  "rosteredHits": 26,
   "faHits": 4,
   "items": [
     {
@@ -129,6 +129,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Giannis Antetokounmpo: Scores 28 points with nine rebounds",
+      "summary": "Antetokounmpo recorded 28 points (12-18 FG, 2-4 3Pt, 2-2 FT), nine rebounds, three assists, one block and two steals in 25 minutes during Wednesday's 143-110 loss to the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
+      "publishedAt": "12/23 15:53",
+      "ts": 1798012380.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jayson Tatum: Nets 26 points in overtime win",
       "summary": "Tatum tallied 26 points (9-27 FG, 2-10 3Pt, 6-9 FT), six rebounds, four assists, one steal and one block over 41 minutes in Wednesday's 107-104 overtime win over the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
@@ -198,17 +216,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Yanic Konan Niederhauser: Starting Wednesday",
-      "summary": "Niederhauser is starting Wednesday against the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/yanic-konan-niederhauser-6616",
-      "publishedAt": "12/23 15:16",
-      "ts": 1798010160.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -644,6 +651,24 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
+      "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
+      "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/",
+      "publishedAt": "12/21 21:50",
+      "ts": 1797861019.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Mikel Brown Jr.",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
     }
   ]
 };
