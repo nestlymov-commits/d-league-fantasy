@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 01:52 (TST)",
+  "updatedAt": "2026-12-25 02:53 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,23 @@
   "rosteredHits": 25,
   "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Drew Peterson Waived By Bulls",
+      "summary": "Drew Peterson has been waived by the Chicago Bulls. Peterson appeared in two games with the Bulls this season. Peterson had been playing for the Windy City Bulls of the G League. In 14 G League games, the 6-foot-8 forward has averaged 18.4 points, 7.9 rebounds",
+      "url": "https://basketball.realgm.com/wiretap/289099/Drew-Peterson-Waived-By-Bulls",
+      "publishedAt": "12/25 01:54",
+      "ts": 1798134882.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Drew Peterson",
+          "status": "fa",
+          "rank": 322
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "DeMar DeRozan Removed Himself From Nuggets Game; Future In Denver In Doubt",
@@ -164,6 +181,78 @@
     },
     {
       "source": "Rotowire",
+      "title": "Zach LaVine: Bounces back with 25 points",
+      "summary": "LaVine had 25 points (9-19 FG, 3-9 3Pt, 4-5 FT), two rebounds, three assists and two steals in 33 minutes during Wednesday's 117-111 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
+      "publishedAt": "12/24 18:49",
+      "ts": 1798109340.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Zach LaVine",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Christian Braun: Another quiet effort",
+      "summary": "Braun contributed nine points (4-7 FG, 1-3 3Pt), two rebounds and two assists over 18 minutes during Wednesday's 132-110 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/christian-braun-5710",
+      "publishedAt": "12/24 18:21",
+      "ts": 1798107660.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Christian Braun",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Nikola Jokic: Posts second straight double-double",
+      "summary": "Jokic provided 14 points (5-10 FG, 2-4 3Pt, 2-2 FT), six rebounds, 10 assists, one block and one steal in 30 minutes during Wednesday's 132-110 victory over the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
+      "publishedAt": "12/24 18:16",
+      "ts": 1798107360.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Nikola Jokić",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Austin Reaves: Shooting struggles continue in loss",
+      "summary": "Reaves produced 18 points (7-17 FG, 1-3 3Pt, 3-3 FT), three rebounds and four assists across 27 minutes during Wednesday's 132-110 loss to Denver. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
+      "publishedAt": "12/24 18:04",
+      "ts": 1798106640.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Austin Reaves",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Lauri Markkanen: Erupts for 30 points, seven triples",
       "summary": "Markkanen chipped in 30 points (9-15 FG, 7-12 3Pt, 5-6 FT), five rebounds, one assist, one block and one steal over 40 minutes during Wednesday's 127-114 win over the Knicks. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
@@ -176,78 +265,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Brunson: Erupts for 29 points in return",
-      "summary": "Brunson accumulated 29 points (9-20 FG, 2-6 3Pt, 9-9 FT), two rebounds, seven assists and one steal across 38 minutes during Wednesday's 127-114 loss to the Jazz. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/24 17:29",
-      "ts": 1798104540.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Norman Powell: Quiet scoring night in blowout victory",
-      "summary": "Powell registered 12 points (3-10 FG, 2-4 3Pt, 4-4 FT) and four assists across 23 minutes during Wednesday's 143-110 win over the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
-      "publishedAt": "12/24 17:01",
-      "ts": 1798102860.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Norman Powell",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Klay Thompson: Hits three triples, swats three shots",
-      "summary": "Thompson logged 14 points (5-14 FG, 3-10 3Pt, 1-1 FT), three rebounds, one assist and three blocks over 23 minutes during Wednesday's 143-110 loss to the Bulls. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
-      "publishedAt": "12/24 16:51",
-      "ts": 1798102260.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Klay Thompson",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Davion Mitchell: Extends impressive assist streak",
-      "summary": "Mitchell produced 12 points (4-10 FG, 1-4 3Pt, 3-4 FT), two rebounds, nine assists and one steal over 32 minutes during Wednesday's 143-110 loss to Chicago. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
-      "publishedAt": "12/24 16:14",
-      "ts": 1798100040.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Davion Mitchell",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
@@ -525,23 +542,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Bucks Part Ways With Jon Horst, Begin Search For New GM",
-      "summary": "The Milwaukee Bucks have fired general manager Jon Horst, who was suspended in the NBA's salary cap circumvention case involving Gary Trent Jr., sources told ESPN. The team is starting a full search for a new general manager immediately. Horst spent 18 years w",
-      "url": "https://basketball.realgm.com/wiretap/289077/Bucks-Part-Ways-With-Jon-Horst-Begin-Search-For-New-GM",
-      "publishedAt": "12/23 06:53",
-      "ts": 1797980011.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 297
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",

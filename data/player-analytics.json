@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 23:54 (TST)",
+  "updatedAt": "2026-12-25 02:53 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -1379,7 +1379,7 @@
       "yahooId": "3704",
       "nbaTeam": "PHI",
       "positions": "SF,PF",
-      "status": "O",
+      "status": "P",
       "owner": "一哭二鬧三上優雅",
       "teamId": 7,
       "isAvailable": false,
@@ -9459,7 +9459,7 @@
       "yahooId": "10280",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
-      "status": "O",
+      "status": "Q",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,
@@ -11055,7 +11055,7 @@
       "zRank": 276
     },
     {
-      "player": "Christian Anderson Jr.",
+      "player": "Christian Anderson",
       "yahooId": "10575",
       "nbaTeam": "CHA",
       "positions": "PG",
