@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 20:54 (TST)",
+  "updatedAt": "2026-12-24 21:01 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -419,7 +419,7 @@
     "totalInjuries": 108,
     "playingTodayInjuries": 29,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 124,
+    "hoverIndexedPlayers": 127,
     "lastNightGames": 15
   },
   "injuries": [
@@ -3325,6 +3325,71 @@
         }
       ]
     },
+    "pascal siakam": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 12:52",
+          "title": "Pascal Siakam: Powers team to win",
+          "summary": "Siakam had 20 points (7-13 FG, 1-4 3Pt, 5-6 FT), eight rebounds, one assist, one block and one steal across 25 minutes during Wednesday's 111-82 victory over the Suns. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
+        }
+      ]
+    },
+    "lamelo ball": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 12:35",
+          "title": "LaMelo Ball: Gets ball to playmakers in win",
+          "summary": "Ball had 11 points (5-11 FG, 1-5 3Pt), five rebounds and eight assists in 31 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151"
+        }
+      ]
+    },
+    "ayo dosunmu": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 12:34",
+          "title": "Ayo Dosunmu: Excels inside the arc",
+          "summary": "Dosunmu racked up 14 points (7-15 FG, 0-4 3Pt), two rebounds, six assists and two steals across 36 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337"
+        }
+      ]
+    },
+    "jared mccain": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 12:18",
+          "title": "Jared McCain: Excels with 22 points",
+          "summary": "McCain contributed 22 points (9-16 FG, 4-10 3Pt), five rebounds, three assists and two steals across 34 minutes during Wednesday's 108-98 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266"
+        }
+      ]
+    },
+    "shai gilgeous-alexander": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 12:16",
+          "title": "Shai Gilgeous-Alexander: Rallies late to notch win",
+          "summary": "Gilgeous-Alexander supplied 20 points (7-16 FG, 3-5 3Pt, 3-3 FT), four rebounds, four assists and two blocks across 35 minutes during Wednesday's 108-98 victory over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387"
+        }
+      ]
+    },
     "austin reaves": {
       "pregame": null,
       "news": [
@@ -3361,53 +3426,6 @@
           "title": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
           "summary": "In a recent episode of The Zach Lowe Show, the show's eponymous said that Utah Jazz wing Brice Sensabaugh is drawing interest from rival teams. Lowe indicated that Utah has set a high asking price for Sensabaugh. \"Teams are calling them about Sensabaugh now. H",
           "url": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams"
-        }
-      ]
-    },
-    "stephen curry": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/23 18:32",
-          "title": "Stephen Curry: Drops 32 points with 10 boards in loss",
-          "summary": "Curry finished Wednesday's 114-109 loss to the Clippers with 32 points (8-22 FG, 5-17 3Pt, 11-11 FT), 10 rebounds, three assists, two steals and one block across 31 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
-        }
-      ]
-    },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/23 18:06",
-          "title": "Cooper Flagg: Dishes out career-high 15 assists",
-          "summary": "Flagg compiled 39 points (9-18 FG, 2-6 3Pt, 19-23 FT), seven rebounds, 15 assists, one steal and one block across 38 minutes during Wednesday's 117-111 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 00:06",
-          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
-          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
-        }
-      ]
-    },
-    "jamal murray": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/23 17:55",
-          "title": "Jamal Murray: Explodes for 39 points with eight triples",
-          "summary": "Murray posted 39 points (12-16 FG, 8-12 3Pt, 7-7 FT), seven rebounds, seven assists and one block across 30 minutes during Wednesday's 132-110 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882"
         }
       ]
     },
@@ -3544,6 +3562,19 @@
           "title": "Aaron Gordon On Being Traded By Nuggets: Of Course You Take It Personally",
           "summary": "Aaron Gordon made his LA Clippers debut on Monday night. As fate had it, Gordon's debut game for LA came against his former team, the Denver Nuggets. After his new team fell to his old team, Gordon was asked about the trade. \"Of course you take it personally. ",
           "url": "https://basketball.realgm.com/wiretap/289073/Aaron-Gordon-On-Being-Traded-By-Nuggets-Of-Course-You-Take-It-Personally"
+        }
+      ]
+    },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/22 00:06",
+          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
+          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
+          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
         }
       ]
     },

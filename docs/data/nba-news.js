@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 19:55 (TST)",
+  "updatedAt": "2026-12-24 21:01 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 24,
+  "rosteredHits": 25,
   "faHits": 5,
   "items": [
     {
@@ -65,6 +65,96 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Pascal Siakam: Powers team to win",
+      "summary": "Siakam had 20 points (7-13 FG, 1-4 3Pt, 5-6 FT), eight rebounds, one assist, one block and one steal across 25 minutes during Wednesday's 111-82 victory over the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "publishedAt": "12/24 12:52",
+      "ts": 1798087920.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Pascal Siakam",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LaMelo Ball: Gets ball to playmakers in win",
+      "summary": "Ball had 11 points (5-11 FG, 1-5 3Pt), five rebounds and eight assists in 31 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
+      "publishedAt": "12/24 12:35",
+      "ts": 1798086900.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LaMelo Ball",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Ayo Dosunmu: Excels inside the arc",
+      "summary": "Dosunmu racked up 14 points (7-15 FG, 0-4 3Pt), two rebounds, six assists and two steals across 36 minutes during Wednesday's 104-96 victory over the Bucks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
+      "publishedAt": "12/24 12:34",
+      "ts": 1798086840.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Ayo Dosunmu",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jared McCain: Excels with 22 points",
+      "summary": "McCain contributed 22 points (9-16 FG, 4-10 3Pt), five rebounds, three assists and two steals across 34 minutes during Wednesday's 108-98 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
+      "publishedAt": "12/24 12:18",
+      "ts": 1798085880.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jared McCain",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Shai Gilgeous-Alexander: Rallies late to notch win",
+      "summary": "Gilgeous-Alexander supplied 20 points (7-16 FG, 3-5 3Pt, 3-3 FT), four rebounds, four assists and two blocks across 35 minutes during Wednesday's 108-98 victory over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
+      "publishedAt": "12/24 12:16",
+      "ts": 1798085760.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Shai Gilgeous-Alexander",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
@@ -196,89 +286,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Drops 32 points with 10 boards in loss",
-      "summary": "Curry finished Wednesday's 114-109 loss to the Clippers with 32 points (8-22 FG, 5-17 3Pt, 11-11 FT), 10 rebounds, three assists, two steals and one block across 31 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/23 18:32",
-      "ts": 1798021920.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Darius Acuff: Records seventh double-double of season",
-      "summary": "Acuff notched 28 points (10-24 FG, 6-13 3Pt, 2-2 FT), three rebounds, 11 assists and one block across 42 minutes during Wednesday's 117-111 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
-      "publishedAt": "12/23 18:14",
-      "ts": 1798020840.0,
-      "category": "lineup",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cooper Flagg: Dishes out career-high 15 assists",
-      "summary": "Flagg compiled 39 points (9-18 FG, 2-6 3Pt, 19-23 FT), seven rebounds, 15 assists, one steal and one block across 38 minutes during Wednesday's 117-111 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "publishedAt": "12/23 18:06",
-      "ts": 1798020360.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jamal Murray: Explodes for 39 points with eight triples",
-      "summary": "Murray posted 39 points (12-16 FG, 8-12 3Pt, 7-7 FT), seven rebounds, seven assists and one block across 30 minutes during Wednesday's 132-110 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-      "publishedAt": "12/23 17:55",
-      "ts": 1798019700.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jamal Murray",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Luka Doncic: May have averted major injury",
-      "summary": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/23 17:47",
-      "ts": 1798019220.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
