@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 23:59 (TST)",
+  "updatedAt": "2026-12-25 00:58 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -8,8 +8,25 @@ window.__DLEAGUE_NEWS__ = {
   ],
   "totalItems": 39,
   "rosteredHits": 24,
-  "faHits": 5,
+  "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "DeMar DeRozan Removed Himself From Nuggets Game; Future In Denver In Doubt",
+      "summary": "DeMar DeRozan's future with the Denver Nuggets is in doubt after Friday's win at the Los Angeles Lakers. DeRozan played just over six minutes in the first half against the Lakers, then removed himself from the game. The Nuggets recent acquisitions of Rui Hachi",
+      "url": "https://basketball.realgm.com/wiretap/289098/DeMar-DeRozan-Removed-Himself-From-Nuggets-Game;-Future-In-Denver-In-Doubt",
+      "publishedAt": "12/25 00:00",
+      "ts": 1798128042.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 256
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Kevin Durant Hopes To Reconcile With Nike: 'My Heart Is With Nike'",
@@ -148,6 +165,78 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Klay Thompson: Hits three triples, swats three shots",
+      "summary": "Thompson logged 14 points (5-14 FG, 3-10 3Pt, 1-1 FT), three rebounds, one assist and three blocks over 23 minutes during Wednesday's 143-110 loss to the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
+      "publishedAt": "12/24 16:51",
+      "ts": 1798102260.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Klay Thompson",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Davion Mitchell: Extends impressive assist streak",
+      "summary": "Mitchell produced 12 points (4-10 FG, 1-4 3Pt, 3-4 FT), two rebounds, nine assists and one steal over 32 minutes during Wednesday's 143-110 loss to Chicago. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
+      "publishedAt": "12/24 16:14",
+      "ts": 1798100040.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Davion Mitchell",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Josh Giddey: Held to five points in blowout win",
+      "summary": "Giddey produced five points (2-8 FG, 1-3 3Pt), seven rebounds and seven assists in 23 minutes during Wednesday's 143-110 victory over Miami. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
+      "publishedAt": "12/24 16:00",
+      "ts": 1798099200.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Josh Giddey",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Darius Garland: Expected to miss time with ankle injury",
+      "summary": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/24 15:59",
+      "ts": 1798099140.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Darius Garland",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Trey Murphy: Hits three triples in return",
       "summary": "Murphy produced 13 points (4-10 FG, 3-7 3Pt, 2-2 FT), seven rebounds and one assist in 35 minutes during Wednesday's 94-90 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
@@ -156,42 +245,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephon Castle: Dishes out seven assists in win",
-      "summary": "Castle ended Wednesday's 94-90 victory over the Nets with 14 points (4-10 FG, 3-6 3Pt, 3-6 FT), one rebound, seven assists and two steals across 33 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
-      "publishedAt": "12/24 15:25",
-      "ts": 1798097100.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Stephon Castle",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Dylan Harper: Delivers 21 points, eight boards",
-      "summary": "Harper chipped in 21 points (7-13 FG, 1-4 3Pt, 6-10 FT), eight rebounds and two assists in 35 minutes during Wednesday's 94-90 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549",
-      "publishedAt": "12/24 15:16",
-      "ts": 1798096560.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Dylan Harper",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -248,42 +301,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Dejounte Murray: Coughs up ball six times",
-      "summary": "Murray registered three points (1-5 FG, 1-3 3Pt), two rebounds and three assists across 17 minutes during Wednesday's 111-82 loss to Indiana. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
-      "publishedAt": "12/24 13:00",
-      "ts": 1798088400.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Dejounte Murray",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Pascal Siakam: Powers team to win",
-      "summary": "Siakam had 20 points (7-13 FG, 1-4 3Pt, 5-6 FT), eight rebounds, one assist, one block and one steal across 25 minutes during Wednesday's 111-82 victory over the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
-      "publishedAt": "12/24 12:52",
-      "ts": 1798087920.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Pascal Siakam",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -548,17 +565,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Las Vegas Officially Approved As NBA's 31st Team, Will Begin Play In 2029-30",
-      "summary": "The NBA Board of Governors voted unanimously to award an expansion team in Las Vegas to an ownership group led by Nancy Walton Laurie and Bill Laurie, the league announced on Tuesday. The franchise becomes the NBA's 31st team and will begin play in the 2029-30",
-      "url": "https://basketball.realgm.com/wiretap/289076/Las-Vegas-Officially-Approved-As-NBAs-31st-Team-Will-Begin-Play-In-2029-30",
-      "publishedAt": "12/23 06:30",
-      "ts": 1797978631.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",
