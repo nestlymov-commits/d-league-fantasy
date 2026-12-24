@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 06:28 (TST)",
+  "updatedAt": "2026-12-25 07:18 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -416,13 +416,61 @@
     ]
   },
   "summary": {
-    "totalInjuries": 107,
-    "playingTodayInjuries": 27,
-    "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 130,
+    "totalInjuries": 110,
+    "playingTodayInjuries": 30,
+    "playingTodayRostered": 11,
+    "hoverIndexedPlayers": 132,
     "lastNightGames": 15
   },
   "injuries": [
+    {
+      "player": "Bones Hyland",
+      "yahooId": "6568",
+      "nbaTeam": "MIN",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 128,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 07:05",
+      "ts": 1798153500.0,
+      "comment": "Hyland had 16 points (5-14 FG, 4-11 3Pt, 2-3 FT), three rebounds, one assist and two steals over 19 minutes during Wednesday's 104-96 victory over the Bucks."
+    },
+    {
+      "player": "Jonathan Kuminga",
+      "yahooId": "6549",
+      "nbaTeam": "MIN",
+      "positions": "SF,PF",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 205,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/25 07:04",
+      "ts": 1798153440.0,
+      "comment": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks."
+    },
+    {
+      "player": "Donte DiVincenzo",
+      "yahooId": "6028",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 730,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 07:04",
+      "ts": 1798153440.0,
+      "comment": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report."
+    },
     {
       "player": "Anthony Edwards",
       "yahooId": "6355",
@@ -552,6 +600,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Terrence Shannon Jr.",
+      "yahooId": "10280",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 239,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 07:03",
+      "ts": 1798153380.0,
+      "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+    },
+    {
       "player": "Jaylin Williams",
       "yahooId": "6724",
       "nbaTeam": "OKC",
@@ -630,22 +694,6 @@
       "updatedAt": "12/25 04:15",
       "ts": 1798143300.0,
       "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-    },
-    {
-      "player": "Terrence Shannon Jr.",
-      "yahooId": "10280",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 239,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/25 02:39",
-      "ts": 1798137540.0,
-      "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
     },
     {
       "player": "De'Anthony Melton",
@@ -2137,6 +2185,45 @@
     }
   ],
   "hoverByPlayer": {
+    "bones hyland": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 07:05",
+        "comment": "Hyland had 16 points (5-14 FG, 4-11 3Pt, 2-3 FT), three rebounds, one assist and two steals over 19 minutes during Wednesday's 104-96 victory over the Bucks."
+      },
+      "news": []
+    },
+    "jonathan kuminga": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/25 07:04",
+        "comment": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks."
+      },
+      "news": []
+    },
+    "donte divincenzo": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 07:04",
+        "comment": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 21:15",
+          "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
+          "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
+          "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
+        }
+      ]
+    },
     "anthony edwards": {
       "pregame": {
         "status": "Out",
@@ -2260,6 +2347,16 @@
       },
       "news": []
     },
+    "terrence shannon jr.": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 07:03",
+        "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+      },
+      "news": []
+    },
     "jaylin williams": {
       "pregame": {
         "status": "Out",
@@ -2307,16 +2404,6 @@
         "playingToday": true,
         "updatedAt": "12/25 04:15",
         "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-      },
-      "news": []
-    },
-    "terrence shannon jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/25 02:39",
-        "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
       },
       "news": []
     },
@@ -3342,19 +3429,6 @@
         }
       ]
     },
-    "donte divincenzo": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:15",
-          "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
-          "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
-          "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
-        }
-      ]
-    },
     "stephen curry": {
       "pregame": null,
       "news": [
@@ -3433,19 +3507,6 @@
         }
       ]
     },
-    "brandin podziemski": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 19:07",
-          "title": "Brandin Podziemski: Drains five triples in 24-point effort",
-          "summary": "Podziemski notched 24 points (9-18 FG, 5-10 3Pt, 1-1 FT), five rebounds and one assist in 37 minutes during Wednesday's 114-109 loss to the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
-        }
-      ]
-    },
     "rui hachimura": {
       "pregame": null,
       "news": [
@@ -3456,6 +3517,19 @@
           "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
           "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
           "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
+        }
+      ]
+    },
+    "alex caruso": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/24 10:12",
+          "title": "Alex Caruso: Off injury report for Christmas Day",
+          "summary": "Caruso (ankle) is not listed on the injury report for Friday's game against Minnesota. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
         }
       ]
     },
