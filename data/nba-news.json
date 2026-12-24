@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25 06:55 (TST)",
+  "updatedAt": "2026-12-25 07:48 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 24,
+  "totalItems": 40,
+  "rosteredHits": 25,
   "faHits": 7,
   "items": [
     {
@@ -700,6 +700,24 @@
         }
       ],
       "scope": "fa"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
+      "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
+      "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/",
+      "publishedAt": "12/21 21:50",
+      "ts": 1797861019.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Mikel Brown Jr.",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
     }
   ]
 }
