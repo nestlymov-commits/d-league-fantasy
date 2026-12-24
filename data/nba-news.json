@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25 05:50 (TST)",
+  "updatedAt": "2026-12-25 06:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 25,
-  "faHits": 6,
+  "rosteredHits": 24,
+  "faHits": 7,
   "items": [
     {
       "source": "RealGM",
@@ -252,24 +252,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Brandin Podziemski: Drains five triples in 24-point effort",
-      "summary": "Podziemski notched 24 points (9-18 FG, 5-10 3Pt, 1-1 FT), five rebounds and one assist in 37 minutes during Wednesday's 114-109 loss to the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
-      "publishedAt": "12/24 19:07",
-      "ts": 1798110420.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandin Podziemski",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
       "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
@@ -356,6 +338,23 @@
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Alex Caruso: Off injury report for Christmas Day",
+      "summary": "Caruso (ankle) is not listed on the injury report for Friday's game against Minnesota. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
+      "publishedAt": "12/24 10:12",
+      "ts": 1798078320.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Alex Caruso",
+          "status": "fa",
+          "rank": 119
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
