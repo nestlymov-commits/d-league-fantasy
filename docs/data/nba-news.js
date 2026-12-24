@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 13:04 (TST)",
+  "updatedAt": "2026-12-24 13:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -140,90 +140,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Jalen Suggs: Flirts with triple-double Wednesday",
-      "summary": "Suggs totaled 15 points (4-10 FG, 3-8 3Pt, 4-5 FT), seven rebounds, nine assists and one steal over 35 minutes during Wednesday's 129-114 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
-      "publishedAt": "12/23 17:00",
-      "ts": 1798016400.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Suggs",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Naz Reid: Drains season-high six triples",
-      "summary": "Reid amassed 23 points (8-14 FG, 6-9 3Pt, 1-3 FT), nine rebounds, four assists, two blocks and one steal in 36 minutes during Wednesday's 129-114 win over the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
-      "publishedAt": "12/23 16:44",
-      "ts": 1798015440.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Naz Reid",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Nickeil Alexander-Walker: Strong showing in win Wednesday",
-      "summary": "Alexander-Walker notched 19 points (6-15 FG, 1-6 3Pt, 6-7 FT), two rebounds, five assists, one block and two steals across 32 minutes during Wednesday's 129-102 victory over the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
-      "publishedAt": "12/23 16:37",
-      "ts": 1798015020.0,
+      "title": "Jamal Murray: Explodes for 39 points with eight triples",
+      "summary": "Murray posted 39 points (12-16 FG, 8-12 3Pt, 7-7 FT), seven rebounds, seven assists and one block across 30 minutes during Wednesday's 132-110 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
+      "publishedAt": "12/23 17:55",
+      "ts": 1798019700.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Nickeil Alexander-Walker",
+          "player": "Jamal Murray",
           "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
+          "teamId": 9,
+          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Onyeka Okongwu: Efficient scoring display Wednesday",
-      "summary": "Okongwu notched 21 points (7-11 FG, 3-5 3Pt, 4-6 FT), five rebounds, two assists, one block and one steal over 26 minutes during Wednesday's 129-102 victory over the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
-      "publishedAt": "12/23 16:32",
-      "ts": 1798014720.0,
-      "category": "news",
+      "title": "Luka Doncic: May have averted major injury",
+      "summary": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/23 17:47",
+      "ts": 1798019220.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Onyeka Okongwu",
+          "player": "Luka Dončić",
           "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Jaylen Brown: Shooting struggles continue Wednesday",
-      "summary": "Brown registered 20 points (6-17 FG, 2-6 3Pt, 6-8 FT), five rebounds, six assists, two steals and one block across 31 minutes during Wednesday's 124-97 loss to Houston. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
-      "publishedAt": "12/23 16:25",
-      "ts": 1798014300.0,
+      "title": "Devin Booker: Scores game-high 26 points in defeat",
+      "summary": "Booker finished Wednesday's 111-82 loss to the Pacers with 26 points (7-20 FG, 2-4 3Pt, 10-11 FT), two rebounds, one assist and one steal across 28 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+      "publishedAt": "12/23 17:44",
+      "ts": 1798019040.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Jaylen Brown",
+          "player": "Devin Booker",
           "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "VJ Edgecombe: Shooting slump continues",
+      "summary": "Edgecombe registered seven points (3-14 FG, 1-5 3Pt), one rebound, three assists and two steals in 29 minutes during Wednesday's 124-97 loss to the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "publishedAt": "12/23 17:34",
+      "ts": 1798018440.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "VJ Edgecombe",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Paul George: Surpasses 20-point mark again",
+      "summary": "George finished Wednesday's 107-104 overtime victory over the Trail Blazers with 21 points (8-22 FG, 3-12 3Pt, 2-2 FT), three rebounds, one assist and two steals across 43 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
+      "publishedAt": "12/23 17:29",
+      "ts": 1798018140.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Paul George",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
