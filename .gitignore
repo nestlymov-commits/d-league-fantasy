@@ -3,6 +3,7 @@
 .env.*
 yahoo_token.json
 secrets/
+.local-profile.md
 
 # Python cache
 __pycache__/
