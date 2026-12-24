@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 09:04 (TST)",
+  "updatedAt": "2026-12-24 09:45 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -42,9 +42,9 @@
       "home": "ATL",
       "tipoffTst": "12/24 08:00",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "65",
-      "homeScore": "80",
+      "detail": "2:36 - 3rd",
+      "awayScore": "78",
+      "homeScore": "102",
       "ts": 1798070400.0
     },
     {
@@ -53,9 +53,9 @@
       "home": "ORL",
       "tipoffTst": "12/24 08:00",
       "state": "in",
-      "detail": "24.7 - 2nd",
-      "awayScore": "58",
-      "homeScore": "54",
+      "detail": "3:10 - 3rd",
+      "awayScore": "87",
+      "homeScore": "76",
       "ts": 1798070400.0
     },
     {
@@ -64,9 +64,9 @@
       "home": "WAS",
       "tipoffTst": "12/24 08:00",
       "state": "in",
-      "detail": "30.8 - 2nd",
-      "awayScore": "68",
-      "homeScore": "61",
+      "detail": "3:38 - 3rd",
+      "awayScore": "90",
+      "homeScore": "84",
       "ts": 1798070400.0
     },
     {
@@ -75,9 +75,9 @@
       "home": "BOS",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "31",
-      "homeScore": "29",
+      "detail": "Halftime",
+      "awayScore": "51",
+      "homeScore": "40",
       "ts": 1798072200.0
     },
     {
@@ -86,9 +86,9 @@
       "home": "BKN",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "1:05 - 1st",
-      "awayScore": "5",
-      "homeScore": "19",
+      "detail": "Halftime",
+      "awayScore": "44",
+      "homeScore": "36",
       "ts": 1798072200.0
     },
     {
@@ -97,9 +97,9 @@
       "home": "MIA",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "2:54 - 1st",
-      "awayScore": "18",
-      "homeScore": "21",
+      "detail": "Halftime",
+      "awayScore": "64",
+      "homeScore": "55",
       "ts": 1798072200.0
     },
     {
@@ -108,9 +108,9 @@
       "home": "NYK",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "30",
-      "homeScore": "23",
+      "detail": "Halftime",
+      "awayScore": "65",
+      "homeScore": "59",
       "ts": 1798072200.0
     },
     {
@@ -119,9 +119,9 @@
       "home": "PHI",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "2:37 - 1st",
-      "awayScore": "21",
-      "homeScore": "14",
+      "detail": "1:31 - 2nd",
+      "awayScore": "56",
+      "homeScore": "45",
       "ts": 1798072200.0
     },
     {
@@ -129,10 +129,10 @@
       "away": "TOR",
       "home": "MEM",
       "tipoffTst": "12/24 09:00",
-      "state": "pre",
-      "detail": "12/23 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "28",
+      "homeScore": "41",
       "ts": 1798074000.0
     },
     {
@@ -140,10 +140,10 @@
       "away": "MIN",
       "home": "MIL",
       "tipoffTst": "12/24 09:00",
-      "state": "pre",
-      "detail": "12/23 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "7:55 - 2nd",
+      "awayScore": "35",
+      "homeScore": "36",
       "ts": 1798074000.0
     },
     {
@@ -151,10 +151,10 @@
       "away": "OKC",
       "home": "NOP",
       "tipoffTst": "12/24 09:00",
-      "state": "pre",
-      "detail": "12/23 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "6:56 - 2nd",
+      "awayScore": "40",
+      "homeScore": "39",
       "ts": 1798074000.0
     },
     {
@@ -203,10 +203,10 @@
     }
   ],
   "summary": {
-    "totalInjuries": 115,
-    "playingTodayInjuries": 115,
-    "playingTodayRostered": 44,
-    "hoverIndexedPlayers": 130
+    "totalInjuries": 110,
+    "playingTodayInjuries": 110,
+    "playingTodayRostered": 42,
+    "hoverIndexedPlayers": 126
   },
   "injuries": [
     {
@@ -218,12 +218,44 @@
       "teamId": 6,
       "isAvailable": false,
       "rank": 117,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 09:33",
+      "ts": 1798075980.0,
+      "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
+    },
+    {
+      "player": "Grayson Allen",
+      "yahooId": "6032",
+      "nbaTeam": "CHA",
+      "positions": "SG,SF",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 80,
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/24 08:46",
-      "ts": 1798073160.0,
-      "comment": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers."
+      "updatedAt": "12/24 09:31",
+      "ts": 1798075860.0,
+      "comment": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast."
+    },
+    {
+      "player": "Keegan Murray",
+      "yahooId": "6694",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 209,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 09:01",
+      "ts": 1798074060.0,
+      "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
     },
     {
       "player": "Dillon Brooks",
@@ -322,22 +354,6 @@
       "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
     },
     {
-      "player": "Kelly Oubre Jr.",
-      "yahooId": "5475",
-      "nbaTeam": "IND",
-      "positions": "SF,PF",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 104,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 03:18",
-      "ts": 1798053480.0,
-      "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns."
-    },
-    {
       "player": "Tyler Herro",
       "yahooId": "6175",
       "nbaTeam": "MIL",
@@ -402,22 +418,6 @@
       "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
     },
     {
-      "player": "Miles Bridges",
-      "yahooId": "6023",
-      "nbaTeam": "PHX",
-      "positions": "PF",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 40,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 01:16",
-      "ts": 1798046160.0,
-      "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
-    },
-    {
       "player": "Caleb Wilson",
       "yahooId": "10595",
       "nbaTeam": "CHI",
@@ -450,22 +450,6 @@
       "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
     },
     {
-      "player": "Keegan Murray",
-      "yahooId": "6694",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 209,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 09:21",
-      "ts": 1797988860.0,
-      "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
-    },
-    {
       "player": "Keaton Wagler",
       "yahooId": "10585",
       "nbaTeam": "LAC",
@@ -480,22 +464,6 @@
       "updatedAt": "12/23 09:04",
       "ts": 1797987840.0,
       "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-    },
-    {
-      "player": "Ivica Zubac",
-      "yahooId": "5663",
-      "nbaTeam": "IND",
-      "positions": "C",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 151,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 08:03",
-      "ts": 1797984180.0,
-      "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -914,6 +882,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Braden Smith",
+      "yahooId": "10624",
+      "nbaTeam": "IND",
+      "positions": "PG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 319,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 09:04",
+      "ts": 1798074240.0,
+      "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
+    },
+    {
       "player": "Koa Peat",
       "yahooId": "10584",
       "nbaTeam": "PHX",
@@ -1234,22 +1218,6 @@
       "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
     },
     {
-      "player": "Adou Thiero",
-      "yahooId": "10488",
-      "nbaTeam": "LAL",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 334,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 09:06",
-      "ts": 1797987960.0,
-      "comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets."
-    },
-    {
       "player": "Trevon Brazile",
       "yahooId": "10607",
       "nbaTeam": "DEN",
@@ -1264,54 +1232,6 @@
       "updatedAt": "12/23 09:03",
       "ts": 1797987780.0,
       "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
-    },
-    {
-      "player": "T.J. McConnell",
-      "yahooId": "5582",
-      "nbaTeam": "IND",
-      "positions": "PG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 214,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 08:13",
-      "ts": 1797984780.0,
-      "comment": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix."
-    },
-    {
-      "player": "Johnny Furphy",
-      "yahooId": "10305",
-      "nbaTeam": "IND",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 500,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 08:10",
-      "ts": 1797984600.0,
-      "comment": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
-    },
-    {
-      "player": "Braden Smith",
-      "yahooId": "10624",
-      "nbaTeam": "IND",
-      "positions": "PG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 319,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 08:05",
-      "ts": 1797984300.0,
-      "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
     },
     {
       "player": "Quinten Post",
@@ -2053,11 +1973,11 @@
   "hoverByPlayer": {
     "coby white": {
       "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
+        "status": "Out",
+        "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/24 08:46",
-        "comment": "White ended with 18 points (7-12 FG, 2-6 3Pt, 2-2 FT) and four assists in 25 minutes during Monday's 107-96 win over the 76ers."
+        "updatedAt": "12/24 09:33",
+        "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
       },
       "news": [
         {
@@ -2075,6 +1995,35 @@
           "title": "Coby White: Heads to locker room",
           "summary": "White (shoulder) went back to the locker room after appearing to get hit on a screen during Wednesday's game against the Magic, Cody Taylor of USA Today reports. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
+        }
+      ]
+    },
+    "grayson allen": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 09:31",
+        "comment": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast."
+      },
+      "news": []
+    },
+    "keegan murray": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 09:01",
+        "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 13:01",
+          "title": "Keegan Murray: Out at least one more week",
+          "summary": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699"
         }
       ]
     },
@@ -2096,16 +2045,7 @@
         "updatedAt": "12/24 08:23",
         "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 12:24",
-          "title": "Collin Gillespie: Ruled out for Wednesday",
-          "summary": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732"
-        }
-      ]
+      "news": []
     },
     "jakob poeltl": {
       "pregame": {
@@ -2144,16 +2084,6 @@
         "playingToday": true,
         "updatedAt": "12/24 04:50",
         "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
-      },
-      "news": []
-    },
-    "kelly oubre jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 03:18",
-        "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns."
       },
       "news": []
     },
@@ -2197,16 +2127,6 @@
       },
       "news": []
     },
-    "miles bridges": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 01:16",
-        "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
-      },
-      "news": []
-    },
     "caleb wilson": {
       "pregame": {
         "status": "Out",
@@ -2227,25 +2147,6 @@
       },
       "news": []
     },
-    "keegan murray": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 09:21",
-        "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/23 13:01",
-          "title": "Keegan Murray: Out at least one more week",
-          "summary": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699"
-        }
-      ]
-    },
     "keaton wagler": {
       "pregame": {
         "status": "Out",
@@ -2253,16 +2154,6 @@
         "playingToday": true,
         "updatedAt": "12/23 09:04",
         "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-      },
-      "news": []
-    },
-    "ivica zubac": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 08:03",
-        "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
       },
       "news": []
     },
@@ -2561,6 +2452,16 @@
       },
       "news": []
     },
+    "braden smith": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 09:04",
+        "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
+      },
+      "news": []
+    },
     "koa peat": {
       "pregame": {
         "status": "Out",
@@ -2761,16 +2662,6 @@
       },
       "news": []
     },
-    "adou thiero": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 09:06",
-        "comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets."
-      },
-      "news": []
-    },
     "trevon brazile": {
       "pregame": {
         "status": "Out",
@@ -2778,36 +2669,6 @@
         "playingToday": true,
         "updatedAt": "12/23 09:03",
         "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
-      },
-      "news": []
-    },
-    "t.j. mcconnell": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 08:13",
-        "comment": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix."
-      },
-      "news": []
-    },
-    "johnny furphy": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 08:10",
-        "comment": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
-      },
-      "news": []
-    },
-    "braden smith": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 08:05",
-        "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
       },
       "news": []
     },
@@ -3353,16 +3214,29 @@
         }
       ]
     },
-    "grayson allen": {
+    "miles bridges": {
       "pregame": null,
       "news": [
         {
-          "category": "news",
+          "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/23 12:46",
-          "title": "Grayson Allen: Returns Wednesday",
-          "summary": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454"
+          "publishedAt": "12/23 13:10",
+          "title": "Miles Bridges: Available to play",
+          "summary": "Bridges (foot) is available for Wednesday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/miles-bridges-4383"
+        }
+      ]
+    },
+    "ivica zubac": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/23 13:04",
+          "title": "Ivica Zubac: Gets green light Wednesday",
+          "summary": "Zubac (ankle) is available for Wednesday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ivica-zubac-3888"
         }
       ]
     },
