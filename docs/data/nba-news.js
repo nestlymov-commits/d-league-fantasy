@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 17:02 (TST)",
+  "updatedAt": "2026-12-24 17:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -46,7 +46,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Jaylon Tyson",
           "status": "fa",
-          "rank": 329
+          "rank": 334
         }
       ],
       "scope": "fa"
@@ -339,7 +339,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"
@@ -362,7 +362,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Ajay Mitchell",
           "status": "fa",
-          "rank": 107
+          "rank": 112
         }
       ],
       "scope": "rostered"
@@ -379,7 +379,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"
@@ -603,7 +603,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"
@@ -656,7 +656,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"

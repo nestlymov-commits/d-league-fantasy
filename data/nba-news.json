@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 17:02 (TST)",
+  "updatedAt": "2026-12-24 17:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -45,7 +45,7 @@
         {
           "player": "Jaylon Tyson",
           "status": "fa",
-          "rank": 329
+          "rank": 334
         }
       ],
       "scope": "fa"
@@ -338,7 +338,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"
@@ -361,7 +361,7 @@
         {
           "player": "Ajay Mitchell",
           "status": "fa",
-          "rank": 107
+          "rank": 112
         }
       ],
       "scope": "rostered"
@@ -378,7 +378,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"
@@ -602,7 +602,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"
@@ -655,7 +655,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 292
+          "rank": 297
         }
       ],
       "scope": "fa"
