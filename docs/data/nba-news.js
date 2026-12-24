@@ -1,15 +1,74 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 15:08 (TST)",
+  "updatedAt": "2026-12-24 15:23 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 37,
-  "rosteredHits": 23,
-  "faHits": 4,
+  "totalItems": 39,
+  "rosteredHits": 24,
+  "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
+      "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
+      "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets",
+      "publishedAt": "12/24 14:31",
+      "ts": 1798093869.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Rui Hachimura",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        },
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Jaylon Tyson Out 7-10 Days With Ankle Injury",
+      "summary": "Cleveland Cavaliers guard Jaylon Tyson will miss the next 7-10 days as he rehabs an ankle injury. Tyson will continue to participate in therapeutic and on-court basketball activities during that time. Tyson is averaging 6.6 points and 3.1 rebounds on the year.",
+      "url": "https://basketball.realgm.com/wiretap/289090/Jaylon-Tyson-Out-7-10-Days-With-Ankle-Injury",
+      "publishedAt": "12/24 14:23",
+      "ts": 1798093400.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jaylon Tyson",
+          "status": "fa",
+          "rank": 329
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
+      "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
+      "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness",
+      "publishedAt": "12/24 14:19",
+      "ts": 1798093168.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Tom Hovasse Joins Mercury Coaching Staff",
@@ -574,24 +633,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Jalen Brunson Day-To-Day After Getting Cortisone Shot In Wrist",
-      "summary": "Jalen Brunson received a cortisone shot on his surgically repaired left wrist and missed the New York Knicks' loss to the Cleveland Cavaliers on Monday night. Coach Mike Brown said that Brunson is day-to-day. With the Knicks struggling, it was reported over th",
-      "url": "https://basketball.realgm.com/wiretap/289050/Jalen-Brunson-Day-To-Day-After-Getting-Cortisone-Shot-In-Wrist",
-      "publishedAt": "12/22 14:22",
-      "ts": 1797920559.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
