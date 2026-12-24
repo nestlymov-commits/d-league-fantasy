@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 03:00 (TST)",
+  "updatedAt": "2026-12-25 03:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -182,33 +182,15 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Zach LaVine: Bounces back with 25 points",
-      "summary": "LaVine had 25 points (9-19 FG, 3-9 3Pt, 4-5 FT), two rebounds, three assists and two steals in 33 minutes during Wednesday's 117-111 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
-      "publishedAt": "12/24 18:49",
-      "ts": 1798109340.0,
-      "category": "news",
+      "title": "Kevin Durant: Drops 26 points in blowout victory",
+      "summary": "Durant notched 26 points (8-16 FG, 3-6 3Pt, 7-8 FT), six rebounds, three assists and one steal across 30 minutes during Wednesday's 124-97 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
+      "publishedAt": "12/24 19:53",
+      "ts": 1798113180.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Zach LaVine",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Christian Braun: Another quiet effort",
-      "summary": "Braun contributed nine points (4-7 FG, 1-3 3Pt), two rebounds and two assists over 18 minutes during Wednesday's 132-110 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/christian-braun-5710",
-      "publishedAt": "12/24 18:21",
-      "ts": 1798107660.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Christian Braun",
+          "player": "Kevin Durant",
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
@@ -218,54 +200,72 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Nikola Jokic: Posts second straight double-double",
-      "summary": "Jokic provided 14 points (5-10 FG, 2-4 3Pt, 2-2 FT), six rebounds, 10 assists, one block and one steal in 30 minutes during Wednesday's 132-110 victory over the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
-      "publishedAt": "12/24 18:16",
-      "ts": 1798107360.0,
+      "title": "Yaxel Lendeborg: Comes close to triple-double",
+      "summary": "Lendeborg amassed nine points (3-13 FG, 1-6 3Pt, 2-2 FT), 10 rebounds and eight assists across 34 minutes during Wednesday's 114-109 loss to the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
+      "publishedAt": "12/24 19:27",
+      "ts": 1798111620.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Nikola Jokić",
+          "player": "Yaxel Lendeborg",
           "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Austin Reaves: Shooting struggles continue in loss",
-      "summary": "Reaves produced 18 points (7-17 FG, 1-3 3Pt, 3-3 FT), three rebounds and four assists across 27 minutes during Wednesday's 132-110 loss to Denver. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
-      "publishedAt": "12/24 18:04",
-      "ts": 1798106640.0,
+      "title": "Amen Thompson: Efficient 20-point effort in victory",
+      "summary": "Thompson supplied 20 points (8-12 FG, 2-4 3Pt, 2-4 FT), four rebounds, three assists and one block across 30 minutes during Wednesday's 124-97 win over the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931",
+      "publishedAt": "12/24 19:23",
+      "ts": 1798111380.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Austin Reaves",
+          "player": "Amen Thompson",
           "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Lauri Markkanen: Erupts for 30 points, seven triples",
-      "summary": "Markkanen chipped in 30 points (9-15 FG, 7-12 3Pt, 5-6 FT), five rebounds, one assist, one block and one steal over 40 minutes during Wednesday's 127-114 win over the Knicks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
-      "publishedAt": "12/24 17:46",
-      "ts": 1798105560.0,
+      "title": "Brandon Ingram: Shooting woes persist despite victory",
+      "summary": "Ingram produced 11 points (3-13 FG, 1-3 3Pt, 4-4 FT), three rebounds and six assists over 36 minutes during Wednesday's 114-109 victory over the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
+      "publishedAt": "12/24 19:16",
+      "ts": 1798110960.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Lauri Markkanen",
+          "player": "Brandon Ingram",
           "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandin Podziemski: Drains five triples in 24-point effort",
+      "summary": "Podziemski notched 24 points (9-18 FG, 5-10 3Pt, 1-1 FT), five rebounds and one assist in 37 minutes during Wednesday's 114-109 loss to the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
+      "publishedAt": "12/24 19:07",
+      "ts": 1798110420.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandin Podziemski",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
