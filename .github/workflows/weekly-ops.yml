@@ -1,0 +1,121 @@
+name: Weekly Ops (Pre-Build Reports & Rollover Archive)
+
+on:
+  schedule:
+    # Saturday 10:00 TST (02:00 UTC) — ~2 days before week ends: weekend sprint report + next-week skeleton
+    - cron: "0 2 * * 6"
+    # Monday 16:45 TST (08:45 UTC) — after Yahoo week rollover buffer: archive standings CSV + settled/new week reports
+    - cron: "45 8 * * 1"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Weekly ops mode (auto picks preview on Sat, rollover on Mon)"
+        required: false
+        default: "auto"
+        type: choice
+        options:
+          - auto
+          - preview
+          - rollover
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dleague-data-push
+  cancel-in-progress: false
+
+jobs:
+  weekly-ops:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Determine effective mode
+        id: mode
+        env:
+          INPUT_MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [ "$INPUT_MODE" = "preview" ] || [ "$INPUT_MODE" = "rollover" ]; then
+            EFFECTIVE="$INPUT_MODE"
+          else
+            DOW="$(date -u +%u)"
+            if [ "$DOW" = "6" ]; then
+              EFFECTIVE="preview"
+            elif [ "$DOW" = "1" ]; then
+              EFFECTIVE="rollover"
+            else
+              EFFECTIVE="preview"
+            fi
+          fi
+          echo "effective=$EFFECTIVE" >> "$GITHUB_OUTPUT"
+          echo "Selected weekly ops mode: $EFFECTIVE"
+
+      - name: Install Playwright Chromium for rollover sync
+        if: steps.mode.outputs.effective == 'rollover'
+        run: |
+          pip install --quiet playwright
+          playwright install chromium
+
+      - name: Run full Yahoo & analytics sync (rollover mode)
+        if: steps.mode.outputs.effective == 'rollover'
+        env:
+          YAHOO_LEAGUE_ID: "1116"
+        run: |
+          python scripts/sync_google_sheet_csv.py
+          python scripts/sync_yahoo_matchups.py
+          python scripts/sync_yahoo_public.py
+          python scripts/sync_all_nba_players.py
+          python scripts/sync_recent_form.py
+          python scripts/sync_yahoo_trends.py
+          python scripts/sync_nba_schedule.py
+          python scripts/build_player_analytics.py
+          python scripts/fetch_nba_news.py
+          python scripts/sync_pregame_status.py
+
+      - name: Refresh trends, schedule & analytics (preview mode)
+        if: steps.mode.outputs.effective == 'preview'
+        run: |
+          python scripts/sync_yahoo_trends.py
+          python scripts/sync_nba_schedule.py
+          python scripts/build_player_analytics.py
+
+      - name: Run weekly ops report & snapshot generator
+        run: python scripts/weekly_ops.py --mode "${{ steps.mode.outputs.effective }}"
+
+      - name: Run TONY strict data audit gate
+        run: python scripts/audit_data.py --strict
+
+      - name: Run TONY Playwright E2E smoke test (rollover mode)
+        if: steps.mode.outputs.effective == 'rollover'
+        run: python scripts/e2e_smoke_test.py
+
+      - name: Commit & push weekly ops artifacts
+        run: |
+          git config user.name "d-league-bot"
+          git config user.email "d-league-bot@users.noreply.github.com"
+          git add data/ docs/data/ reports/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: weekly ops (${{ steps.mode.outputs.effective }}) reports & snapshots"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No weekly ops changes to commit."
+          fi
+
+      - name: Optional Google Sheet 8-tab writeback (Service Account)
+        continue-on-error: true
+        env:
+          GOOGLE_SHEETS_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SHEETS_SERVICE_ACCOUNT_JSON }}
+        run: |
+          if [ -n "$GOOGLE_SHEETS_SERVICE_ACCOUNT_JSON" ]; then
+            python scripts/sync_gsheet_all.py --auth service-account --skip-if-no-auth
+          else
+            echo "[SKIP] GOOGLE_SHEETS_SERVICE_ACCOUNT_JSON secret not set; skipping cloud Sheet writeback."
+          fi

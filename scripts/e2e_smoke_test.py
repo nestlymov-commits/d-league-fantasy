@@ -195,12 +195,47 @@ def main() -> None:
                                         page.click("#closeCareerModalBtn")
                                         page.wait_for_timeout(100)
                 elif tab_id == "analytics":
-                    for sub in ("h2h", "heatmap", "zscore", "trade", "profile"):
+                    for sub in ("h2h", "heatmap", "zscore", "trade", "stream", "profile"):
                         btn = page.locator(f'#analyticsModeSwitch button[data-amode="{sub}"]')
                         if btn.count() > 0:
                             btn.click()
                             page.wait_for_timeout(200)
                             check_view(f"analytics:{sub}")
+                            if sub == "stream":
+                                mv_btn = page.locator('#streamMovesSwitch button[data-smoves="2"]')
+                                if mv_btn.count() > 0:
+                                    mv_btn.click()
+                                    page.wait_for_timeout(150)
+                                    check_view("analytics:stream:moves_2")
+                                wk_btn = page.locator('#streamWeekSwitch button[data-sweek="next"]')
+                                if wk_btn.count() > 0:
+                                    wk_btn.click()
+                                    page.wait_for_timeout(150)
+                                    check_view("analytics:stream:next_week")
+                                    cur_btn = page.locator('#streamWeekSwitch button[data-sweek="current"]')
+                                    if cur_btn.count() > 0:
+                                        cur_btn.click()
+                                        page.wait_for_timeout(100)
+                                cat_btn = page.locator('[data-stream-cat="tpm"]')
+                                if cat_btn.count() > 0:
+                                    cat_btn.click()
+                                    page.wait_for_timeout(150)
+                                    if "目標比項：3PTM" not in page.inner_text("#appRoot"):
+                                        content_errors.append("[analytics:stream:custom_cat] failed to apply 3PTM filter")
+                                    else:
+                                        print("  [OK] analytics:stream:custom_cat_tpm")
+                                j_btn = page.locator("[data-jump-fa]").first
+                                if j_btn.count() > 0:
+                                    j_btn.click()
+                                    page.wait_for_timeout(180)
+                                    if page.locator("#waiverAddSelect").count() == 0:
+                                        content_errors.append("[analytics:stream:jump_fa] failed to open waiver simulator")
+                                    else:
+                                        print("  [OK] analytics:stream:jump_fa_waiver")
+                                    page.click('#mainTabs button[data-tab="analytics"]')
+                                    page.wait_for_timeout(150)
+                                    page.click('#analyticsModeSwitch button[data-amode="stream"]')
+                                    page.wait_for_timeout(150)
                             if sub == "zscore":
                                 punt_chk = page.locator('[data-zcheck-cat="ftPct"]')
                                 if punt_chk.count() > 0:
