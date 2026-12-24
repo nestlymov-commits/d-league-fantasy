@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 05:44 (TST)",
+  "updatedAt": "2026-12-25 06:28 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -416,10 +416,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 108,
-    "playingTodayInjuries": 28,
+    "totalInjuries": 107,
+    "playingTodayInjuries": 27,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 131,
+    "hoverIndexedPlayers": 130,
     "lastNightGames": 15
   },
   "injuries": [
@@ -552,6 +552,70 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Jaylin Williams",
+      "yahooId": "6724",
+      "nbaTeam": "OKC",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 387,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 06:04",
+      "ts": 1798149840.0,
+      "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today."
+    },
+    {
+      "player": "Miles McBride",
+      "yahooId": "6578",
+      "nbaTeam": "NYK",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 237,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 05:52",
+      "ts": 1798149120.0,
+      "comment": "McBride (groin) won't play in Friday's game against the Spurs."
+    },
+    {
+      "player": "Landry Shamet",
+      "yahooId": "6037",
+      "nbaTeam": "NYK",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 175,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 05:50",
+      "ts": 1798149000.0,
+      "comment": "Shamet (calf) won't play Friday against the Spurs."
+    },
+    {
+      "player": "Jordan Clarkson",
+      "yahooId": "5357",
+      "nbaTeam": "NYK",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 359,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 05:48",
+      "ts": 1798148880.0,
+      "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs."
+    },
+    {
       "player": "Amari Williams",
       "yahooId": "10473",
       "nbaTeam": "BOS",
@@ -600,38 +664,6 @@
       "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
     },
     {
-      "player": "Jaylin Williams",
-      "yahooId": "6724",
-      "nbaTeam": "OKC",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 387,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/24 03:35",
-      "ts": 1798054500.0,
-      "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com."
-    },
-    {
-      "player": "Alex Caruso",
-      "yahooId": "5754",
-      "nbaTeam": "OKC",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 119,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/24 03:33",
-      "ts": 1798054380.0,
-      "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
-    },
-    {
       "player": "Trevon Brazile",
       "yahooId": "10607",
       "nbaTeam": "DEN",
@@ -646,38 +678,6 @@
       "updatedAt": "12/23 09:03",
       "ts": 1797987780.0,
       "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
-    },
-    {
-      "player": "Miles McBride",
-      "yahooId": "6578",
-      "nbaTeam": "NYK",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 237,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 06:23",
-      "ts": 1797978180.0,
-      "comment": "McBride (groin) won't play in Wednesday's game against the Jazz."
-    },
-    {
-      "player": "Landry Shamet",
-      "yahooId": "6037",
-      "nbaTeam": "NYK",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 175,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 06:18",
-      "ts": 1797977880.0,
-      "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
     },
     {
       "player": "Maliq Brown",
@@ -726,22 +726,6 @@
       "updatedAt": "12/19 06:56",
       "ts": 1797634560.0,
       "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
-    },
-    {
-      "player": "Jordan Clarkson",
-      "yahooId": "5357",
-      "nbaTeam": "NYK",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 359,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/17 07:48",
-      "ts": 1797464880.0,
-      "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
     },
     {
       "player": "Joan Beringer",
@@ -2276,6 +2260,46 @@
       },
       "news": []
     },
+    "jaylin williams": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 06:04",
+        "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today."
+      },
+      "news": []
+    },
+    "miles mcbride": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 05:52",
+        "comment": "McBride (groin) won't play in Friday's game against the Spurs."
+      },
+      "news": []
+    },
+    "landry shamet": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 05:50",
+        "comment": "Shamet (calf) won't play Friday against the Spurs."
+      },
+      "news": []
+    },
+    "jordan clarkson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 05:48",
+        "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs."
+      },
+      "news": []
+    },
     "amari williams": {
       "pregame": {
         "status": "Out",
@@ -2306,26 +2330,6 @@
       },
       "news": []
     },
-    "jaylin williams": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/24 03:35",
-        "comment": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com."
-      },
-      "news": []
-    },
-    "alex caruso": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/24 03:33",
-        "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
-      },
-      "news": []
-    },
     "trevon brazile": {
       "pregame": {
         "status": "Out",
@@ -2333,26 +2337,6 @@
         "playingToday": true,
         "updatedAt": "12/23 09:03",
         "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
-      },
-      "news": []
-    },
-    "miles mcbride": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 06:23",
-        "comment": "McBride (groin) won't play in Wednesday's game against the Jazz."
-      },
-      "news": []
-    },
-    "landry shamet": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 06:18",
-        "comment": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
       },
       "news": []
     },
@@ -2392,16 +2376,6 @@
         "playingToday": true,
         "updatedAt": "12/19 06:56",
         "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
-      },
-      "news": []
-    },
-    "jordan clarkson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/17 07:48",
-        "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
       },
       "news": []
     },
