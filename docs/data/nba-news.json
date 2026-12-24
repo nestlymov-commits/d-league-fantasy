@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24 22:13 (TST)",
+  "updatedAt": "2026-12-24 23:05 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 40,
-  "rosteredHits": 26,
+  "totalItems": 38,
+  "rosteredHits": 24,
   "faHits": 5,
   "items": [
     {
@@ -38,6 +38,23 @@
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Magic Apply For Disabled Player Exception For Goga Bitadze",
+      "summary": "The Orlando Magic have applied for a Disabled Player Exception for center Goga Bitadze. Orlando will be without Bitadze for the rest of the season, after the veteran center suffered a ruptured left pectoral muscle last Saturday. If approved, the Magic will rec",
+      "url": "https://basketball.realgm.com/wiretap/289096/Magic-Apply-For-Disabled-Player-Exception-For-Goga-Bitadze",
+      "publishedAt": "12/24 21:36",
+      "ts": 1798119403.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Goga Bitadze",
+          "status": "fa",
+          "rank": 215
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
@@ -650,24 +667,6 @@
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Aaron Gordon On Being Traded By Nuggets: Of Course You Take It Personally",
-      "summary": "Aaron Gordon made his LA Clippers debut on Monday night. As fate had it, Gordon's debut game for LA came against his former team, the Denver Nuggets. After his new team fell to his old team, Gordon was asked about the trade. \"Of course you take it personally. ",
-      "url": "https://basketball.realgm.com/wiretap/289073/Aaron-Gordon-On-Being-Traded-By-Nuggets-Of-Course-You-Take-It-Personally",
-      "publishedAt": "12/22 23:13",
-      "ts": 1797952435.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
       "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
@@ -681,41 +680,6 @@
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "In aftermath of the Gary Trent Jr. scandal, Bucks fans stuck wondering what's left -- and if it was worth it",
-      "summary": "As punishment for circumventing the salary cap, the Bucks lost two first-round picks amid other fines",
-      "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-fans-salary-cap-circumvention/",
-      "publishedAt": "12/21 22:46",
-      "ts": 1797864408.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 297
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
-      "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
-      "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/",
-      "publishedAt": "12/21 21:50",
-      "ts": 1797861019.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Mikel Brown Jr.",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
