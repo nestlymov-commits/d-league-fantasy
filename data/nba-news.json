@@ -5,7 +5,7 @@
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
+  "totalItems": 38,
   "rosteredHits": 24,
   "faHits": 5,
   "items": [
@@ -67,17 +67,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Tom Hovasse Joins Mercury Coaching Staff",
-      "summary": "Tom Hovasse is set to join the Phoenix Mercury coaching staff under Nate Tibbetts, sources told ESPN. Hovasse previously coached Japan's men's and women's national teams from 2017 through 2026. Hovasse also worked with the Mercury as an assistant during the 20",
-      "url": "https://basketball.realgm.com/wiretap/289088/Tom-Hovasse-Joins-Mercury-Coaching-Staff",
-      "publishedAt": "12/24 14:15",
-      "ts": 1798092904.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",

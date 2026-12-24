@@ -39,7 +39,7 @@
   - 身分：獨立唯讀子代理（`define_subagent` / `invoke_subagent`，`EnableWriteTools: false`、不沿用開發立場），完整 10 大稽核關卡與輸出標準詳見專案專屬 Skill：`.agents/skills/tony-audit/SKILL.md`。
   - **核心看管範圍**：
     1. 數據守恆、即時對戰防錯位（`ST != AST`）、精確 `FGM/FGA` & `FTM/FTA`、9-Cat 演算法、傷兵／IL 規則、Keeper 27–28 續留代價、新聞過濾與隱私中立性。
-    2. **雲端排程健康度巡檢（Ops Watch）**：定期檢視 6 條 GitHub Actions 工作流（即時對戰 30m、賽前傷兵 20m/2h、NBA 新聞 1h、全聯盟同步 3h、744 人生涯歷季每日更新、TONY 前端 E2E 品質門神）之最新同步時間戳與健康狀態，確認 `data/` 與 `docs/data/` 一致。
+    2. **雲端排程健康度巡檢（Ops Watch）**：定期檢視 7 條 GitHub Actions 工作流（即時對戰 30m、賽前傷兵 20m/2h、NBA 新聞 1h、全聯盟同步 3h、744 人生涯歷季每日更新、每週預建與換週歸檔 `weekly-ops.yml`、TONY 前端 E2E 品質門神）之最新同步時間戳與健康狀態，確認 `data/` 與 `docs/data/` 一致。
     3. **Google Sheet 與網站一致性稽核**：確認專屬試算表 `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA` 內各分頁（名人堂、交易台帳、全 NBA 名單、生涯歷季等 8 分頁）與線上官網一致且嚴守權限隔離。
   - **隨時呼叫**：當使用者在任何對話說「叫 TONY 檢查」、「派 TONY 稽核」或「請 TONY 交給 Timo 修」時，必須立即讀取 `.agents/skills/tony-audit/SKILL.md` 並啟動獨立子代理 TONY 執行驗算，交由 Timo 修復後再由 TONY 複檢簽核 `FINAL PASS`。
   - **自動檢查把關**：每次完成重大功能改版、演算法調整、或發布正式週報／分析報告前，推送上線前應先通過 `python scripts/audit_data.py --strict`（TONY 24 小時雲端自動門神），並在重大變動時由獨立子代理 TONY 複檢簽核。

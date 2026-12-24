@@ -18,7 +18,7 @@ description: >-
 
 1. **步驟 1｜主代理蒐集前置唯讀證據（給 TONY 驗算用）**：
    - **自動化門神初篩**：執行 `python scripts/audit_data.py --strict`，記錄完整輸出（含錯誤與警告）。
-   - **第 9 關（雲端排程健康度 Ops Watch）證據**：擷取近期 `git log -n 15 --format="%h %ci %an %s"`（必要時搭配 `gh run list --limit 12` 檢查 4 條 GitHub Actions 最近執行狀態與成功／失敗紀錄）。
+   - **第 9 關（雲端排程健康度 Ops Watch）證據**：擷取近期 `git log -n 15 --format="%h %ci %an %s"`（必要時搭配 `gh run list --limit 15` 檢查 7 條 GitHub Actions 最近執行狀態與成功／失敗紀錄）。
    - **第 10 關（Google Sheet 一致性）證據**：嚴格僅針對專屬試算表 ID `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA` 讀取目標分頁（名人堂、交易台帳、全 NBA 名單、生涯歷季）之唯讀摘要或比對筆數／最新紀錄（**嚴禁**執行 `gsheets readonly list` 或任何寫入／權限變更指令）。
    - 將上述輸出直接附在交辦給 TONY 的 Prompt 中（或暫存於對話 scratch 供 TONY 讀取）。
 2. **步驟 2｜呼叫唯讀獨立子代理 TONY**：
@@ -70,6 +70,7 @@ description: >-
   - `sync-nba-news.yml`（每小時）
   - `sync-yahoo-league.yml`（每 3 小時，含 `sync_recent_form.py` L7/L14 近況同步）
   - `sync-career-history.yml`（每日 20:25 UTC = 04:25 TST 更新當季生涯列）
+  - `weekly-ops.yml`（週六 10:00 TST 預建戰報與下週骨架、週一 16:45 TST 換週歸檔 `standings-weekXX.csv` 與結算戰報，含選用 Service Account 寫回 Google Sheet）
   - `tony-e2e-gate.yml`（前端與稽核檔異動時自動執行 Playwright Option A 5 大頁籤、子分頁、預測器、L7/L14 與 PNG 圖卡 E2E 煙霧測試）
 - 檢查 `data/` 與 `docs/data/`（含 `.json` 與 `.js` fallback）內容完全同步，且未發生時間序列資料回滾（例如 12 隊累積得分倒退或球員庫人數腰斬）。
 

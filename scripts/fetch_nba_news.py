@@ -68,7 +68,9 @@ NON_NBA_URL_RE = re.compile(
 )
 NON_NBA_TXT_RE = re.compile(
     r"\b(?:nfl|steelers|patriots|chiefs|quarterback|touchdown|mnf|wnba|chicago sky|new york liberty|"
-    r"las vegas aces|indiana fever|minnesota lynx|seattle storm|college football|cfp|heisman|mlb|nhl)\b",
+    r"las vegas aces|indiana fever|minnesota lynx|seattle storm|phoenix mercury|connecticut sun|"
+    r"atlanta dream|dallas wings|los angeles sparks|la sparks|washington mystics|golden state valkyries|"
+    r"mercury coaching|college football|cfp|heisman|mlb|nhl)\b",
     re.I,
 )
 

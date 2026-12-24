@@ -12,7 +12,7 @@
 1. **☀️ 今日戰情**：賽前傷兵與出賽狀態速報、Next Man Up 受惠替補、Last Night 焦點球星、NBA 球員最新動態。
 2. **🏆 戰績與對戰**：12 隊即時戰績榜、本週 6 組 9-Cat 即時盒狀比分、Sunday 9-Cat 結算預測器、逐週歷史走勢與賽程運氣榜。
 3. **🎯 市場與陣容**：12 隊現役陣容與 IL 狀態檢核、Top 75 自由球員／Waiver 池、L7 / L14 近期狀態熱度、聯盟交易與撿放動態。
-4. **📊 策略分析室**：Hashtag 風格 9-Cat Punt Z-Score 引擎、1v11／All-Play 模擬、Scouting / Trade Finder、真實出手量加權交易與抓放試算機。
+4. **📊 策略分析室**：Hashtag 風格 9-Cat Punt Z-Score 引擎、1v11／All-Play 模擬、Scouting / Trade Finder、真實出手量加權交易與抓放試算機、**⚡ 4 次撿人策略最佳化（Streaming Optimizer）**。
 5. **📜 聯盟檔案**：Keeper 27–28 續留代價追蹤、選秀權交易台帳、歷屆冠軍名人堂與 26–27 現行規章。
 
 ## 目錄結構
@@ -21,17 +21,18 @@
 d-league-fantasy/
 ├── GEMINI.md                         # 專案專屬規則、隱私中立原則與 Timo × TONY 分工制度
 ├── README.md                         # 專案總覽與快速啟動指南
-├── DEPLOY_GUIDE.md                   # GitHub Actions 6 條自動排程與部署維護說明
-├── .github/workflows/                # 雲端自動化排程與 TONY E2E 品質門神
+├── DEPLOY_GUIDE.md                   # GitHub Actions 7 條自動排程與部署維護說明
+├── .github/workflows/                # 雲端自動化排程、每週預建／歸檔與 TONY E2E 品質門神
 ├── data/                             # 原始與衍生結構化資料庫（聯盟、744 球員、生涯歷季、新聞、傷兵）
 ├── docs/                             # 純靜態網頁（HTML/CSS/Vanilla JS + PWA + 離線 .js 備援）
 │   ├── index.html                    # 網站入口
 │   ├── styles.css                    # 深色運動數據儀表板樣式（RWD）
-│   ├── app.js                        # 五大分頁與分析引擎
+│   ├── app.js                        # 五大分頁與分析引擎（含 4 次撿人策略最佳化）
 │   └── data/                         # 與 data/ 同步之前端 JSON 與離線備援 JS
-├── scripts/                          # Python 同步、分析、Google Sheet 匯出、稽核與 E2E 腳本
+├── scripts/                          # Python 同步、分析、每週維運、Google Sheet 匯出、稽核與 E2E 腳本
 │   ├── audit_data.py                 # TONY 自動數據品質與守恆門神（--strict）
 │   ├── e2e_smoke_test.py             # 無頭瀏覽器前端 E2E 冒煙測試
+│   ├── weekly_ops.py                 # 週六賽前 2 天預建戰報與週一換週自動歸檔腳本
 │   ├── sync_yahoo_public.py          # Yahoo 聯盟戰績、陣容與 FA 池同步
 │   ├── sync_yahoo_matchups.py        # 本週 6 組即時 9-Cat 對戰比分同步
 │   ├── sync_pregame_status.py        # 賽前傷兵與今日賽程同步
@@ -40,7 +41,7 @@ d-league-fantasy/
 │   ├── sync_career_history.py        # 744 名球員歷季生涯數據同步
 │   ├── build_player_analytics.py     # 9-Cat Z-Score / Punt / Next Man Up 分析建置
 │   ├── build_league_data.py          # 彙整主資料並雙輸出至 docs/data/
-│   └── sync_gsheet_all.py            # 一鍵同步 8 分頁至專案專屬 Google Sheet
+│   └── sync_gsheet_all.py            # 雙模式（CLI / Service Account）一鍵同步 8 分頁 Google Sheet
 ├── records/
 │   └── keepers-and-picks.md          # Keeper 規則、保留名單與選秀權交易台帳
 └── reports/
