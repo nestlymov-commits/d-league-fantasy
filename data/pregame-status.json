@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 09:45 (TST)",
+  "updatedAt": "2026-12-24 10:41 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -41,10 +41,10 @@
       "away": "DET",
       "home": "ATL",
       "tipoffTst": "12/24 08:00",
-      "state": "in",
-      "detail": "2:36 - 3rd",
-      "awayScore": "78",
-      "homeScore": "102",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "102",
+      "homeScore": "129",
       "ts": 1798070400.0
     },
     {
@@ -52,10 +52,10 @@
       "away": "CHA",
       "home": "ORL",
       "tipoffTst": "12/24 08:00",
-      "state": "in",
-      "detail": "3:10 - 3rd",
-      "awayScore": "87",
-      "homeScore": "76",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "129",
+      "homeScore": "114",
       "ts": 1798070400.0
     },
     {
@@ -63,10 +63,10 @@
       "away": "CLE",
       "home": "WAS",
       "tipoffTst": "12/24 08:00",
-      "state": "in",
-      "detail": "3:38 - 3rd",
-      "awayScore": "90",
-      "homeScore": "84",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "125",
+      "homeScore": "112",
       "ts": 1798070400.0
     },
     {
@@ -75,9 +75,9 @@
       "home": "BOS",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "51",
-      "homeScore": "40",
+      "detail": "3:43 - 4th",
+      "awayScore": "83",
+      "homeScore": "82",
       "ts": 1798072200.0
     },
     {
@@ -86,9 +86,9 @@
       "home": "BKN",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "44",
-      "homeScore": "36",
+      "detail": "8:21 - 4th",
+      "awayScore": "78",
+      "homeScore": "71",
       "ts": 1798072200.0
     },
     {
@@ -97,9 +97,9 @@
       "home": "MIA",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "64",
-      "homeScore": "55",
+      "detail": "6:32 - 4th",
+      "awayScore": "122",
+      "homeScore": "95",
       "ts": 1798072200.0
     },
     {
@@ -108,9 +108,9 @@
       "home": "NYK",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "65",
-      "homeScore": "59",
+      "detail": "5:34 - 4th",
+      "awayScore": "110",
+      "homeScore": "100",
       "ts": 1798072200.0
     },
     {
@@ -119,9 +119,9 @@
       "home": "PHI",
       "tipoffTst": "12/24 08:30",
       "state": "in",
-      "detail": "1:31 - 2nd",
-      "awayScore": "56",
-      "homeScore": "45",
+      "detail": "11:57 - 4th",
+      "awayScore": "97",
+      "homeScore": "67",
       "ts": 1798072200.0
     },
     {
@@ -130,9 +130,9 @@
       "home": "MEM",
       "tipoffTst": "12/24 09:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "28",
-      "homeScore": "41",
+      "detail": "7:27 - 3rd",
+      "awayScore": "64",
+      "homeScore": "84",
       "ts": 1798074000.0
     },
     {
@@ -141,9 +141,9 @@
       "home": "MIL",
       "tipoffTst": "12/24 09:00",
       "state": "in",
-      "detail": "7:55 - 2nd",
-      "awayScore": "35",
-      "homeScore": "36",
+      "detail": "11:48 - 3rd",
+      "awayScore": "78",
+      "homeScore": "68",
       "ts": 1798074000.0
     },
     {
@@ -152,9 +152,9 @@
       "home": "NOP",
       "tipoffTst": "12/24 09:00",
       "state": "in",
-      "detail": "6:56 - 2nd",
-      "awayScore": "40",
-      "homeScore": "39",
+      "detail": "3:57 - 3rd",
+      "awayScore": "80",
+      "homeScore": "70",
       "ts": 1798074000.0
     },
     {
@@ -162,10 +162,10 @@
       "away": "IND",
       "home": "PHX",
       "tipoffTst": "12/24 10:00",
-      "state": "pre",
-      "detail": "12/23 - 9:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "12:00 - 2nd",
+      "awayScore": "20",
+      "homeScore": "35",
       "ts": 1798077600.0
     },
     {
@@ -210,6 +210,22 @@
   },
   "injuries": [
     {
+      "player": "Keaton Wagler",
+      "yahooId": "10585",
+      "nbaTeam": "LAC",
+      "positions": "SG",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 267,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 09:47",
+      "ts": 1798076820.0,
+      "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
+    },
+    {
       "player": "Coby White",
       "yahooId": "6169",
       "nbaTeam": "CHA",
@@ -218,11 +234,11 @@
       "teamId": 6,
       "isAvailable": false,
       "rank": 117,
-      "status": "Out",
-      "statusAbbr": "O",
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/24 09:33",
-      "ts": 1798075980.0,
+      "updatedAt": "12/24 09:36",
+      "ts": 1798076160.0,
       "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
     },
     {
@@ -237,9 +253,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/24 09:31",
-      "ts": 1798075860.0,
-      "comment": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast."
+      "updatedAt": "12/24 09:33",
+      "ts": 1798075980.0,
+      "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes."
     },
     {
       "player": "Keegan Murray",
@@ -448,22 +464,6 @@
       "updatedAt": "12/24 00:18",
       "ts": 1798042680.0,
       "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
-    },
-    {
-      "player": "Keaton Wagler",
-      "yahooId": "10585",
-      "nbaTeam": "LAC",
-      "positions": "SG",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 267,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 09:04",
-      "ts": 1797987840.0,
-      "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -1971,12 +1971,22 @@
     }
   ],
   "hoverByPlayer": {
-    "coby white": {
+    "keaton wagler": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/24 09:33",
+        "updatedAt": "12/24 09:47",
+        "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
+      },
+      "news": []
+    },
+    "coby white": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 09:36",
         "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
       },
       "news": [
@@ -2003,8 +2013,8 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/24 09:31",
-        "comment": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast."
+        "updatedAt": "12/24 09:33",
+        "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes."
       },
       "news": []
     },
@@ -2144,16 +2154,6 @@
         "playingToday": true,
         "updatedAt": "12/24 00:18",
         "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
-      },
-      "news": []
-    },
-    "keaton wagler": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 09:04",
-        "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
       },
       "news": []
     },
