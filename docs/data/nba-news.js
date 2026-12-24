@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-24 21:01 (TST)",
+  "updatedAt": "2026-12-24 21:13 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -65,6 +65,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Dejounte Murray: Coughs up ball six times",
+      "summary": "Murray registered three points (1-5 FG, 1-3 3Pt), two rebounds and three assists across 17 minutes during Wednesday's 111-82 loss to Indiana. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
+      "publishedAt": "12/24 13:00",
+      "ts": 1798088400.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Dejounte Murray",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -137,24 +155,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Shai Gilgeous-Alexander: Rallies late to notch win",
-      "summary": "Gilgeous-Alexander supplied 20 points (7-16 FG, 3-5 3Pt, 3-3 FT), four rebounds, four assists and two blocks across 35 minutes during Wednesday's 108-98 victory over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
-      "publishedAt": "12/24 12:16",
-      "ts": 1798085760.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Shai Gilgeous-Alexander",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
