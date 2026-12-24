@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 07:52 (TST)",
+  "updatedAt": "2026-12-24 08:37 (TST)",
   "slateDateEst": "2026-12-23",
   "gamesCount": 15,
   "isLightNight": false,
@@ -41,10 +41,10 @@
       "away": "DET",
       "home": "ATL",
       "tipoffTst": "12/24 08:00",
-      "state": "pre",
-      "detail": "12/23 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "11:32 - 2nd",
+      "awayScore": "38",
+      "homeScore": "39",
       "ts": 1798070400.0
     },
     {
@@ -52,10 +52,10 @@
       "away": "CHA",
       "home": "ORL",
       "tipoffTst": "12/24 08:00",
-      "state": "pre",
-      "detail": "12/23 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "0.1 - 1st",
+      "awayScore": "31",
+      "homeScore": "30",
       "ts": 1798070400.0
     },
     {
@@ -63,10 +63,10 @@
       "away": "CLE",
       "home": "WAS",
       "tipoffTst": "12/24 08:00",
-      "state": "pre",
-      "detail": "12/23 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "5.4 - 1st",
+      "awayScore": "39",
+      "homeScore": "25",
       "ts": 1798070400.0
     },
     {
@@ -203,12 +203,44 @@
     }
   ],
   "summary": {
-    "totalInjuries": 117,
-    "playingTodayInjuries": 117,
+    "totalInjuries": 115,
+    "playingTodayInjuries": 115,
     "playingTodayRostered": 44,
-    "hoverIndexedPlayers": 134
+    "hoverIndexedPlayers": 132
   },
   "injuries": [
+    {
+      "player": "Collin Gillespie",
+      "yahooId": "6751",
+      "nbaTeam": "PHX",
+      "positions": "PG,SG",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 125,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 08:23",
+      "ts": 1798071780.0,
+      "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
+    },
+    {
+      "player": "Grayson Allen",
+      "yahooId": "6032",
+      "nbaTeam": "CHA",
+      "positions": "SG,SF",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 80,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/24 08:21",
+      "ts": 1798071660.0,
+      "comment": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports."
+    },
     {
       "player": "Jakob Poeltl",
       "yahooId": "5640",
@@ -223,7 +255,7 @@
       "playingToday": true,
       "updatedAt": "12/24 07:39",
       "ts": 1798069140.0,
-      "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
+      "comment": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
     },
     {
       "player": "Anthony Davis",
@@ -450,22 +482,6 @@
       "comment": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers."
     },
     {
-      "player": "Collin Gillespie",
-      "yahooId": "6751",
-      "nbaTeam": "PHX",
-      "positions": "PG,SG",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 125,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 08:19",
-      "ts": 1797985140.0,
-      "comment": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers."
-    },
-    {
       "player": "Ivica Zubac",
       "yahooId": "5663",
       "nbaTeam": "IND",
@@ -480,22 +496,6 @@
       "updatedAt": "12/23 08:03",
       "ts": 1797984180.0,
       "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
-    },
-    {
-      "player": "Cedric Coward",
-      "yahooId": "10465",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 26,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 07:08",
-      "ts": 1797980880.0,
-      "comment": "Coward (neck) is questionable for Wednesday's game against the Raptors."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -914,6 +914,38 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Nate Ament",
+      "yahooId": "10581",
+      "nbaTeam": "MIL",
+      "positions": "SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 330,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 08:00",
+      "ts": 1798070400.0,
+      "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
+    },
+    {
+      "player": "Jamison Battle",
+      "yahooId": "10391",
+      "nbaTeam": "TOR",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 211,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/24 07:40",
+      "ts": 1798069200.0,
+      "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
+    },
+    {
       "player": "Tobi Lawal",
       "yahooId": "10601",
       "nbaTeam": "DAL",
@@ -1088,38 +1120,6 @@
       "updatedAt": "12/24 03:33",
       "ts": 1798054380.0,
       "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
-    },
-    {
-      "player": "Jaylen Wells",
-      "yahooId": "10340",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 193,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 03:04",
-      "ts": 1798052640.0,
-      "comment": "Wells (neck) is now questionable for Wednesday's game against Toronto."
-    },
-    {
-      "player": "Jamison Battle",
-      "yahooId": "10391",
-      "nbaTeam": "TOR",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 211,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 02:57",
-      "ts": 1798052220.0,
-      "comment": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports."
     },
     {
       "player": "Karlo Matković",
@@ -1330,22 +1330,6 @@
       "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
     },
     {
-      "player": "Bones Hyland",
-      "yahooId": "6568",
-      "nbaTeam": "MIN",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 128,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:59",
-      "ts": 1797980340.0,
-      "comment": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee."
-    },
-    {
       "player": "Caris LeVert",
       "yahooId": "5651",
       "nbaTeam": "MIL",
@@ -1360,22 +1344,6 @@
       "updatedAt": "12/23 06:51",
       "ts": 1797979860.0,
       "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
-    },
-    {
-      "player": "Nate Ament",
-      "yahooId": "10581",
-      "nbaTeam": "MIL",
-      "positions": "SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 330,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/23 06:48",
-      "ts": 1797979680.0,
-      "comment": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm."
     },
     {
       "player": "Miles McBride",
@@ -2083,13 +2051,33 @@
     }
   ],
   "hoverByPlayer": {
+    "collin gillespie": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 08:23",
+        "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
+      },
+      "news": []
+    },
+    "grayson allen": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/24 08:21",
+        "comment": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports."
+      },
+      "news": []
+    },
     "jakob poeltl": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
         "updatedAt": "12/24 07:39",
-        "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
+        "comment": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
       },
       "news": []
     },
@@ -2242,16 +2230,6 @@
       },
       "news": []
     },
-    "collin gillespie": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 08:19",
-        "comment": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers."
-      },
-      "news": []
-    },
     "ivica zubac": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2259,16 +2237,6 @@
         "playingToday": true,
         "updatedAt": "12/23 08:03",
         "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
-      },
-      "news": []
-    },
-    "cedric coward": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 07:08",
-        "comment": "Coward (neck) is questionable for Wednesday's game against the Raptors."
       },
       "news": []
     },
@@ -2567,6 +2535,26 @@
       },
       "news": []
     },
+    "nate ament": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 08:00",
+        "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
+      },
+      "news": []
+    },
+    "jamison battle": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/24 07:40",
+        "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
+      },
+      "news": []
+    },
     "tobi lawal": {
       "pregame": {
         "status": "Out",
@@ -2674,26 +2662,6 @@
         "playingToday": true,
         "updatedAt": "12/24 03:33",
         "comment": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
-      },
-      "news": []
-    },
-    "jaylen wells": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 03:04",
-        "comment": "Wells (neck) is now questionable for Wednesday's game against Toronto."
-      },
-      "news": []
-    },
-    "jamison battle": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 02:57",
-        "comment": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports."
       },
       "news": []
     },
@@ -2827,16 +2795,6 @@
       },
       "news": []
     },
-    "bones hyland": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:59",
-        "comment": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee."
-      },
-      "news": []
-    },
     "caris levert": {
       "pregame": {
         "status": "Out",
@@ -2844,16 +2802,6 @@
         "playingToday": true,
         "updatedAt": "12/23 06:51",
         "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
-      },
-      "news": []
-    },
-    "nate ament": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/23 06:48",
-        "comment": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm."
       },
       "news": []
     },
