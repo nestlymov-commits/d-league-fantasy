@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 23:54 (TST)",
+  "updatedAt": "2026-12-25 00:47 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -883,9 +883,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": false,
-      "updatedAt": "12/24 23:40",
-      "ts": 1798126800.0,
-      "comment": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors."
+      "updatedAt": "12/24 23:59",
+      "ts": 1798127940.0,
+      "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
     },
     {
       "player": "Keaton Wagler",
@@ -2490,8 +2490,8 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": false,
-        "updatedAt": "12/24 23:40",
-        "comment": "Garland (rest) isn't listed on the injury report for Wednesday's game against the Warriors."
+        "updatedAt": "12/24 23:59",
+        "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
       },
       "news": []
     },
