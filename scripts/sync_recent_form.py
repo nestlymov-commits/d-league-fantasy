@@ -202,7 +202,7 @@ def main() -> None:
             "yahooId": base.get("yahooId"),
             "nbaTeam": base.get("nbaTeam", ""),
             "positions": base.get("positions", ""),
-            "status": base.get("status", ""),
+            "status": base.get("status") or "",
             "owner": base.get("owner", "FA"),
             "teamId": base.get("teamId"),
             "isAvailable": bool(base.get("isAvailable", True)),
@@ -216,8 +216,8 @@ def main() -> None:
             "rankDelta14": rank_delta_14,
             "mpgDelta14": mpg_delta_14,
             "ptsDelta14": pts_delta_14,
-            "l7": {k: w7[k] for k in ("rank", "gp", "mpg", "fgPct", "ftPct", "tpm", "pts", "reb", "ast", "st", "blk", "to")} if w7 else None,
-            "l14": {k: w14[k] for k in ("rank", "gp", "mpg", "fgPct", "ftPct", "tpm", "pts", "reb", "ast", "st", "blk", "to")} if w14 else None,
+            "l7": {k: w7[k] for k in ("rank", "gp", "mpg", "fgm", "fga", "fgPct", "ftm", "fta", "ftPct", "tpm", "pts", "reb", "ast", "st", "blk", "to")} if w7 else None,
+            "l14": {k: w14[k] for k in ("rank", "gp", "mpg", "fgm", "fga", "fgPct", "ftm", "fta", "ftPct", "tpm", "pts", "reb", "ast", "st", "blk", "to")} if w14 else None,
         }
         by_player[key] = {
             "temp": temp,
@@ -264,6 +264,110 @@ def main() -> None:
         key=lambda r: ((r["rankDelta14"] or 0), (r["mpgDelta14"] or 0)),
     )[:25]
 
+    # Playing Time Trends (biggest MPG risers & fallers vs season average)
+    mpg_risers_7 = sorted(
+        [r for r in records if r["l7"] and r["l7"]["gp"] >= 2 and r["mpgDelta7"] is not None and r["mpgDelta7"] >= 2.5 and r["status"] not in INACTIVE_STATUSES],
+        key=lambda r: -r["mpgDelta7"],
+    )[:30]
+    mpg_risers_14 = sorted(
+        [r for r in records if r["l14"] and r["l14"]["gp"] >= 3 and r["mpgDelta14"] is not None and r["mpgDelta14"] >= 2.5 and r["status"] not in INACTIVE_STATUSES],
+        key=lambda r: -r["mpgDelta14"],
+    )[:30]
+
+    # Compute exact volume-weighted 9-Cat Z-Scores for L7 & L14 (same formula as build_player_analytics.py)
+    def build_window_z_players(win_key: str, min_gp: int) -> list[dict]:
+        cands = [r for r in records if r[win_key] and (r[win_key].get("gp") or 0) >= min_gp and r[win_key].get("pts") is not None]
+        if len(cands) < 30:
+            return []
+        base_pool = sorted(cands, key=lambda r: (r[win_key]["rank"] if r[win_key].get("rank") is not None else 9999))[:180]
+
+        def mean_std(vals: list[float]) -> tuple[float, float]:
+            if not vals:
+                return 0.0, 1.0
+            m = sum(vals) / len(vals)
+            var = sum((v - m) ** 2 for v in vals) / max(1, len(vals))
+            return m, (var ** 0.5) or 1.0
+
+        tot_fga = sum((r[win_key].get("fga") or 0.0) for r in base_pool)
+        tot_fgm = sum((r[win_key].get("fgm") or 0.0) for r in base_pool)
+        lg_fg = (tot_fgm / tot_fga) if tot_fga > 0 else 0.465
+
+        tot_fta = sum((r[win_key].get("fta") or 0.0) for r in base_pool)
+        tot_ftm = sum((r[win_key].get("ftm") or 0.0) for r in base_pool)
+        lg_ft = (tot_ftm / tot_fta) if tot_fta > 0 else 0.785
+
+        fg_imp = [
+            ((r[win_key]["fgPct"] if r[win_key].get("fgPct") is not None else lg_fg) - lg_fg) * (r[win_key].get("fga") or 0.0)
+            for r in base_pool
+        ]
+        ft_imp = [
+            ((r[win_key]["ftPct"] if r[win_key].get("ftPct") is not None else lg_ft) - lg_ft) * (r[win_key].get("fta") or 0.0)
+            for r in base_pool
+        ]
+        fg_m, fg_s = mean_std(fg_imp)
+        ft_m, ft_s = mean_std(ft_imp)
+
+        counting_keys = ("tpm", "pts", "reb", "ast", "st", "blk", "to")
+        c_stats: dict[str, tuple[float, float]] = {}
+        for ck in counting_keys:
+            vals = [float(r[win_key][ck]) for r in base_pool if r[win_key].get(ck) is not None]
+            c_stats[ck] = mean_std(vals)
+
+        z_out: list[dict] = []
+        for r in cands:
+            w = r[win_key]
+            zmap: dict[str, float] = {}
+            fga = w.get("fga") or 0.0
+            fta = w.get("fta") or 0.0
+            cur_fg = w["fgPct"] if w.get("fgPct") is not None else lg_fg
+            cur_ft = w["ftPct"] if w.get("ftPct") is not None else lg_ft
+            zmap["fgPct"] = round((((cur_fg - lg_fg) * fga) - fg_m) / fg_s, 2) if fga > 0 else 0.0
+            zmap["ftPct"] = round((((cur_ft - lg_ft) * fta) - ft_m) / ft_s, 2) if fta > 0 else 0.0
+            for ck in counting_keys:
+                m, s = c_stats[ck]
+                v = float(w.get(ck) or 0.0)
+                z = (v - m) / s
+                if ck == "to":
+                    z = -z
+                zmap[ck] = round(z, 2)
+            z_tot = round(sum(zmap.values()), 2)
+            z_out.append({
+                "player": r["player"],
+                "yahooId": r["yahooId"],
+                "nbaTeam": r["nbaTeam"],
+                "positions": r["positions"],
+                "status": r["status"],
+                "owner": r["owner"],
+                "teamId": r["teamId"],
+                "isAvailable": r["isAvailable"],
+                "rank": w.get("rank"),
+                "seasonRank": r["seasonRank"],
+                "gp": w.get("gp"),
+                "mpg": f"{w['mpg']:.1f}" if w.get("mpg") is not None else "",
+                "fgm": w.get("fgm"),
+                "fga": w.get("fga"),
+                "fgPct": w.get("fgPct"),
+                "ftm": w.get("ftm"),
+                "fta": w.get("fta"),
+                "ftPct": w.get("ftPct"),
+                "tpm": w.get("tpm"),
+                "pts": w.get("pts"),
+                "reb": w.get("reb"),
+                "ast": w.get("ast"),
+                "st": w.get("st"),
+                "blk": w.get("blk"),
+                "to": w.get("to"),
+                "z": zmap,
+                "zTotal": z_tot,
+            })
+        z_out.sort(key=lambda x: -x["zTotal"])
+        for idx, item in enumerate(z_out, 1):
+            item["zRank"] = idx
+        return z_out
+
+    l7_z_players = build_window_z_players("l7", min_gp=2)
+    l14_z_players = build_window_z_players("l14", min_gp=3)
+
     payload = {
         "updatedAt": now_tst,
         "summary": {
@@ -280,6 +384,10 @@ def main() -> None:
         "hotFa14": hot_fa_14,
         "hotRisers14": hot_risers_14,
         "coldOwned14": cold_owned_14,
+        "mpgRisers7": mpg_risers_7,
+        "mpgRisers14": mpg_risers_14,
+        "l7ZPlayers": l7_z_players,
+        "l14ZPlayers": l14_z_players,
         "byPlayer": by_player,
     }
 

@@ -50,6 +50,12 @@
     puntedCats: new Set(),
     tradePuntCats: new Set(),
     zPuntCats: new Set(),
+    zWeights: { fgPct: 1, ftPct: 1, tpm: 1, pts: 1, reb: 1, ast: 1, st: 1, blk: 1, to: 0.25 },
+    zModel: "h2h", // "h2h" | "standard" | "minus1"
+    zWindow: "season", // "season" | "l7" | "l14"
+    zShowMode: "stats", // "stats" | "z"
+    zPosFilter: "ALL",
+    zNbaTeamFilter: "ALL",
     zScope: "all", // "all" | "owned" | "available"
     zMinGpFilter: true, // default exclude GP < 8 micro-samples
     zSearch: "",
@@ -73,7 +79,7 @@
     waiverScope: "top75", // "top75" | "all"
     waiverLimit: 100,
     waiverSubTab: "radar", // "radar" | "form" | "trends" | "tx" | "schedule"
-    formBoard: "hotFa", // "hotFa" | "hotRisers" | "coldOwned"
+    formBoard: "hotFa", // "hotFa" | "hotRisers" | "coldOwned" | "mpgRisers" | "nmu"
     formWindow: "l7", // "l7" | "l14"
     trendBoard: "added", // "added" | "dropped" | "traded"
     trendAvailFilter: "all", // "all" | "available" | "owned"
@@ -768,6 +774,69 @@
         <button class="btn" style="padding:4px 9px;font-size:0.72rem;" data-jump-fa="${esc(p.player)}">⚡ 試算</button>
       </div>`).join("");
 
+    // 5. Last Night NBA Top Performers & Next Man Up preview
+    const ln = pg.lastNight || { dateEst: "", gamesCount: 0, topPerformers: [] };
+    const lnRows = (ln.topPerformers || []).slice(0, 10).map((p, idx) => {
+      const ownerCell = p.isAvailable
+        ? `<button class="btn" style="padding:2px 8px;font-size:0.7rem;border-color:rgba(16,185,129,0.45);color:#6ee7b7;" data-jump-fa="${esc(p.player)}">FA · ⚡試算</button>`
+        : `<button class="team-name-btn" data-roster-team="${p.teamId}" style="font-size:0.76rem;color:#7dd3fc;">🏀 ${esc(p.owner)}</button>`;
+      return `
+        <tr>
+          <td class="align-left"><span class="rank-badge ${idx < 3 ? "top3" : ""}">${idx + 1}</span></td>
+          <td class="align-left">
+            <div class="player-cell">
+              ${playerAvatar(p.player, p.nbaTeam, "sm")}
+              <div>
+                <div style="font-weight:700;font-size:0.81rem;">${playerNameLink(p.player, p.yahooId)}</div>
+                <div style="font-size:0.68rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions || "—")}${p.min ? ` · ${esc(p.min)}m` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
+              </div>
+            </div>
+          </td>
+          <td class="align-left">${ownerCell}</td>
+          <td class="num"><strong>${p.pts}</strong></td>
+          <td class="num">${p.reb}</td>
+          <td class="num">${p.ast}</td>
+          <td class="num">${p.tpm}</td>
+          <td class="num">${p.st}</td>
+          <td class="num">${p.blk}</td>
+          <td class="num">${p.fgm}/${p.fga}</td>
+          <td class="num">${p.ftm}/${p.fta}</td>
+          <td class="num">${p.to}</td>
+        </tr>`;
+    }).join("");
+
+    const nmuPreview = computeNextManUp(4);
+    const nmuMiniHtml = nmuPreview.length
+      ? `<div class="nmu-grid">${nmuPreview.map((item) => `
+          <div class="nmu-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
+              <div class="player-cell">
+                ${playerAvatar(item.injured.player, item.injured.nbaTeam, "sm")}
+                <div>
+                  <div style="font-size:0.81rem;font-weight:800;">🏥 ${playerNameLink(item.injured.player, item.injured.yahooId)} <span class="pill pill-red">${esc(item.injured.status)}</span></div>
+                  <div style="font-size:0.68rem;color:var(--text-muted);">${esc(item.injured.nbaTeam)} · ${esc(item.injured.positions)} · 原排 #${item.injured.rank ?? "—"}</div>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:5px;">
+              ${item.beneficiaries.map((b) => `
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:5px 8px;border-radius:8px;background:rgba(2,6,23,0.55);font-size:0.75rem;flex-wrap:wrap;">
+                  <div>
+                    <strong style="color:#6ee7b7;">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
+                    <span style="color:var(--text-muted);">(${esc(b.positions)}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""})</span>
+                  </div>
+                  ${b.isAvailable
+                    ? `<button class="btn" style="padding:2px 7px;font-size:0.68rem;color:#6ee7b7;border-color:rgba(16,185,129,0.4);" data-jump-fa="${esc(b.player)}">FA · ⚡試算</button>`
+                    : `<button class="team-name-btn" data-roster-team="${b.teamId}" style="font-size:0.72rem;color:#7dd3fc;">${esc(b.owner)}</button>`}
+                </div>`).join("")}
+            </div>
+          </div>`).join("")}</div>`
+      : "";
+
+    const progPill = pg.slateProgress?.label
+      ? `<span class="pill ${pg.slateProgress.live > 0 ? "pill-green" : "pill-blue"}" style="font-family:var(--font-num);">🏀 ${esc(pg.slateProgress.label)}</span>`
+      : "";
+
     return `
       <section class="daily-alert-strip">
         <div class="section-head" style="margin-bottom:8px;">
@@ -775,7 +844,10 @@
             <h2 class="section-title">🚨 今日賽前出賽與傷兵速報${focusTeam ? `（已聚焦：${esc(focusTeam.name)}）` : ""}</h2>
             <p class="section-sub">賽前黃金時段（06:00–11:30）每 20 分鐘自動更新｜賽程日 ${esc(pg.slateDateEst || "—")} 共 <strong>${pg.gamesCount}</strong> 場 NBA 比賽${pg.isLightNight ? ` <span class="pill pill-amber">⭐ 今日輕賽日（先發不卡位）</span>` : ""}｜滑鼠移至球員旁的彩色小點可即時看動態氣泡！</p>
           </div>
-          <span class="pill pill-blue">賽前同步：${esc(pg.updatedAt)}</span>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+            ${progPill}
+            <span class="pill pill-slate">同步：${esc(pg.updatedAt)}</span>
+          </div>
         </div>
         ${ilAlerts.length ? `
           <div style="padding:9px 12px;border-radius:10px;background:rgba(245,158,11,0.14);border:1px solid rgba(245,158,11,0.45);margin-bottom:10px;font-size:0.8rem;color:#fde68a;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
@@ -811,6 +883,39 @@
           <div style="display:flex;flex-direction:column;gap:8px;">${streamMini || `<p style="color:var(--text-muted);">目前無推薦 Streaming 名單。</p>`}</div>
         </section>
       </div>
+
+      ${nmuMiniHtml ? `
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">🏥 Next Man Up｜傷兵替補受益雷達${helpTip("自動掃描今日 Out／Doubtful 的前 200 名主力輪換球員，比對同隊同位置的健康替補與近 7 天上場時間增幅，幫你搶先撿走上位替補！")}</h3>
+              <p class="section-sub">主力缺陣時同隊最可能吃到額外球權與時間的受益者（標示 FA 者可直接點試算）。</p>
+            </div>
+            <button class="btn" data-open-nmu="1">完整 Next Man Up 與時間趨勢 →</button>
+          </div>
+          ${nmuMiniHtml}
+        </section>` : ""}
+
+      ${lnRows ? `
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">🌙 ${ln.dateEst && ln.dateEst === pg.slateDateEst ? "今日完賽" : "昨夜"} NBA 單場 9-Cat 爆表焦點 Top 10（${esc(ln.dateEst)} · 共 ${ln.gamesCount} 場完賽）</h3>
+              <p class="section-sub">依 9-Cat 綜合單場貢獻值排序並交叉標註 D-League 歸屬；若出現 FA 爆發戶可立刻一鍵試算！</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th class="align-left">#</th><th class="align-left">球員</th><th class="align-left">本盟歸屬</th>
+                  <th>PTS</th><th>REB</th><th>AST</th><th>3PTM</th><th>ST</th><th>BLK</th><th>FG</th><th>FT</th><th>TO</th>
+                </tr>
+              </thead>
+              <tbody>${lnRows}</tbody>
+            </table>
+          </div>
+        </section>` : ""}
 
       ${renderNews()}
     `;
@@ -1413,6 +1518,186 @@
     return `<svg class="radar-svg" viewBox="0 0 330 320" role="img" aria-label="${esc(team.name)} 9-Cat 雷達圖">${rings}${axes}<polygon points="${avgPts}" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1.2" stroke-dasharray="4 3" />${compareTeam ? teamPoly(compareTeam, "#fbbf24", "rgba(245,158,11,0.18)") : ""}${teamPoly(team, "#38bdf8", "rgba(56,189,248,0.22)")}</svg>`;
   }
 
+  // ---------- HASHTAG-INSPIRED PURE ANALYTICS HELPERS ----------
+  function zHeatClass(v) {
+    if (v == null || Number.isNaN(v)) return "hm-avg";
+    if (v >= 1.5) return "hm-elite";
+    if (v >= 0.75) return "hm-vgood";
+    if (v >= 0.2) return "hm-good";
+    if (v <= -1.5) return "hm-ngood";
+    if (v <= -0.5) return "hm-bavg";
+    return "hm-avg";
+  }
+
+  function parseMpgNum(mpg) {
+    if (mpg == null) return 0;
+    if (typeof mpg === "number") return mpg;
+    const s = String(mpg).trim();
+    if (!s || s === "-" || s === "—") return 0;
+    if (s.includes(":")) {
+      const [m, sec] = s.split(":").map(Number);
+      return Number.isFinite(m) ? m + (Number.isFinite(sec) ? sec / 60 : 0) : 0;
+    }
+    const n = Number(s);
+    return Number.isFinite(n) ? n : 0;
+  }
+
+  function computeNextManUp(limit = 12) {
+    const injuries = state.pregame?.injuries || [];
+    const pool = state.allPlayers?.players || [];
+    const rfMap = state.recentForm?.byPlayer || {};
+    if (!injuries.length || !pool.length) return [];
+
+    const poolByName = new Map(pool.map((p) => [p.player.toLowerCase(), p]));
+    const outStars = [];
+    const seenInj = new Set();
+    for (const inj of injuries) {
+      const st = String(inj.status || "");
+      if (!/\b(out|doubtful|ofs|suspend)/i.test(st)) continue;
+      const key = String(inj.player || "").toLowerCase();
+      if (!key || seenInj.has(key)) continue;
+      seenInj.add(key);
+      const base = poolByName.get(key);
+      const rank = inj.rank ?? base?.rank ?? null;
+      const mpg = parseMpgNum(base?.mpg);
+      if ((rank != null && rank <= 200) || mpg >= 20) {
+        outStars.push({
+          ...inj,
+          positions: inj.positions || base?.positions || "",
+          rank,
+          mpg,
+        });
+      }
+    }
+    outStars.sort((a, b) => (a.playingToday === b.playingToday ? 0 : a.playingToday ? -1 : 1) || ((a.rank ?? 999) - (b.rank ?? 999)));
+
+    const results = [];
+    for (const star of outStars) {
+      if (!star.nbaTeam) continue;
+      const starPos = new Set(String(star.positions || "").split(",").map((s) => s.trim()).filter(Boolean));
+      const mates = pool
+        .filter((p) =>
+          p.nbaTeam === star.nbaTeam
+          && p.player.toLowerCase() !== star.player.toLowerCase()
+          && !seenInj.has(p.player.toLowerCase())
+          && !isOutStatus(p.status)
+          && p.status !== "NA"
+          && (p.gp || 0) >= 3
+        )
+        .map((p) => {
+          const pPos = String(p.positions || "").split(",").map((s) => s.trim()).filter(Boolean);
+          const posOverlap = starPos.size === 0 ? 1 : pPos.filter((x) => starPos.has(x)).length;
+          if (posOverlap === 0) return null;
+          const rf = rfMap[p.player.toLowerCase()];
+          const mpgDelta7 = rf?.mpgDelta7 ?? null;
+          const l7Pts = rf?.l7?.pts ?? null;
+          const rankScore = p.rank != null ? Math.max(0, (320 - p.rank) / 30) : 0;
+          const surgeScore = mpgDelta7 != null ? mpgDelta7 * 1.4 : 0;
+          const faBonus = p.isAvailable ? 2.5 : 0;
+          return {
+            player: p.player,
+            yahooId: p.yahooId,
+            nbaTeam: p.nbaTeam,
+            positions: p.positions,
+            owner: p.owner,
+            teamId: p.teamId,
+            isAvailable: p.isAvailable,
+            rank: p.rank,
+            mpg: parseMpgNum(p.mpg),
+            mpgDelta7,
+            l7Pts,
+            score: posOverlap * 3 + surgeScore + rankScore + faBonus,
+          };
+        })
+        .filter(Boolean)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 3);
+
+      if (mates.length) {
+        results.push({ injured: star, beneficiaries: mates });
+      }
+      if (results.length >= limit) break;
+    }
+    return results;
+  }
+
+  function buildLeagueScouting(analytics) {
+    return state.data.teams.map((t) => {
+      const ranks = {};
+      const items = CATS.map((cat) => {
+        const rk = analytics.catStats[cat.key].rankMap[t.id];
+        ranks[cat.key] = rk;
+        return { cat, rank: rk };
+      });
+      const strengths = items.filter((x) => x.rank <= 4).sort((a, b) => a.rank - b.rank);
+      const weaknesses = items.filter((x) => x.rank >= 9).sort((a, b) => b.rank - a.rank);
+
+      let archetype = "⚖️ 彈性均衡型";
+      if (strengths.length >= 6) archetype = "👑 六邊形全能強權";
+      else if (ranks.blk <= 4 && ranks.reb <= 4 && ranks.ftPct >= 9) archetype = "🗼 禁區雙塔・天然 Punt FT%";
+      else if (ranks.tpm <= 4 && ranks.ast <= 4 && ranks.fgPct >= 9) archetype = "🏹 外線控衛・天然 Punt FG%";
+      else if (ranks.st <= 4 && ranks.blk <= 4) archetype = "🛡️ 防守鐵壁大隊";
+      else if (ranks.fgPct <= 4 && ranks.ftPct <= 4) archetype = "🎯 雙命中高效流";
+      else if (ranks.pts <= 4 && ranks.tpm <= 4 && ranks.to >= 9) archetype = "🔥 火力全開・Punt TO 型";
+      else if (weaknesses.length >= 5) archetype = "🛠️ 重建調整・需補強主力";
+
+      return { team: t, ranks, strengths, weaknesses, archetype };
+    });
+  }
+
+  function findBestTradePartners(teamA, analytics) {
+    const zByName = new Map(((state.playerAnalytics && state.playerAnalytics.zPlayers) || []).map((p) => [p.player.toLowerCase(), p]));
+    const scoutMap = new Map(buildLeagueScouting(analytics).map((s) => [s.team.id, s]));
+    const scoutA = scoutMap.get(teamA.id);
+    if (!scoutA) return [];
+
+    const pickTopFitting = (roster, targetCats) => {
+      const cands = (roster || []).filter((p) => p.slot !== "IL" && !isOutStatus(p.status) && p.status !== "NA" && p.avg?.pts != null);
+      if (!cands.length) return [];
+      return cands.map((p) => {
+        const zp = zByName.get(p.player.toLowerCase());
+        const fit = zp?.z ? targetCats.reduce((acc, c) => acc + (zp.z[c.key] || 0), 0) : (p.rank ? (200 - p.rank) / 40 : 0);
+        return { p, fit, zTot: zp?.zTotal ?? null, rank: p.rank ?? 150 };
+      }).sort((x, y) => y.fit - x.fit).slice(0, 5);
+    };
+
+    const pickBalancedPair = (rosterA, catsA, rosterB, catsB) => {
+      const topA = pickTopFitting(rosterA, catsA);
+      const topB = pickTopFitting(rosterB, catsB);
+      if (!topA.length || !topB.length) return [topA[0]?.p || null, topB[0]?.p || null];
+      let best = [topA[0].p, topB[0].p];
+      let bestGap = Infinity;
+      for (const a of topA) {
+        for (const b of topB) {
+          const gap = (a.zTot != null && b.zTot != null)
+            ? Math.abs(a.zTot - b.zTot)
+            : Math.abs(a.rank - b.rank) / 25;
+          if (gap < bestGap) { bestGap = gap; best = [a.p, b.p]; }
+        }
+      }
+      return best;
+    };
+
+    const matches = [];
+    for (const opp of state.data.teams) {
+      if (opp.id === teamA.id) continue;
+      const scoutB = scoutMap.get(opp.id);
+      if (!scoutB) continue;
+      const aOffers = CATS.filter((c) => scoutA.ranks[c.key] <= 5 && scoutB.ranks[c.key] >= 8);
+      const bOffers = CATS.filter((c) => scoutB.ranks[c.key] <= 5 && scoutA.ranks[c.key] >= 8);
+      const mutual = Math.min(aOffers.length, bOffers.length);
+      if (mutual === 0 && aOffers.length + bOffers.length < 3) continue;
+      const score = mutual * 4 + aOffers.length + bOffers.length;
+      const [suggestA, suggestB] = pickBalancedPair(
+        teamA.roster, aOffers.length ? aOffers : CATS.slice(0, 3),
+        opp.roster, bOffers.length ? bOffers : CATS.slice(0, 3),
+      );
+      matches.push({ opp, scoutB, aOffers, bOffers, mutual, score, suggestA, suggestB });
+    }
+    matches.sort((x, y) => y.score - x.score);
+    return matches.slice(0, 3);
+  }
+
   // ---------- TAB 3: 9-CAT ANALYTICS ----------
   function renderAnalytics(analytics) {
     const { teams } = state.data;
@@ -1420,32 +1705,56 @@
       <div class="analytics-toolbar">
         <div>
           <h2 class="section-title">9-Cat 數據分析室</h2>
-          <p class="section-sub">中立全聯盟分析：單隊九項診斷、逐週表現、1v11 模擬、1v1 捉對廝殺（支援 Punt 模擬）與 12×9 熱力矩陣。</p>
+          <p class="section-sub">中立全聯盟分析：單隊診斷、1v1 捉對、12 隊熱力圖與偵察報告、Hashtag 級權重 Z-Score 排行與自動交易速配。</p>
         </div>
         <div class="segmented" id="analyticsModeSwitch">
           <button class="${state.analyticsMode === "profile" ? "active" : ""}" data-amode="profile">📊 單隊診斷 & 1v11</button>
           <button class="${state.analyticsMode === "h2h" ? "active" : ""}" data-amode="h2h">⚔️ 1v1 捉對</button>
-          <button class="${state.analyticsMode === "heatmap" ? "active" : ""}" data-amode="heatmap">🔥 12×9 熱力圖</button>
-          <button class="${state.analyticsMode === "zscore" ? "active" : ""}" data-amode="zscore">🧮 Z-Score & Punt</button>
-          <button class="${state.analyticsMode === "trade" ? "active" : ""}" data-amode="trade">⚖️ 交易試算機</button>
+          <button class="${state.analyticsMode === "heatmap" ? "active" : ""}" data-amode="heatmap">🔥 熱力圖 & 偵察</button>
+          <button class="${state.analyticsMode === "zscore" ? "active" : ""}" data-amode="zscore">🧮 9-Cat 權重排行</button>
+          <button class="${state.analyticsMode === "trade" ? "active" : ""}" data-amode="trade">⚖️ 交易試算 & 速配</button>
         </div>
       </div>`;
 
     if (state.analyticsMode === "trade") {
-      return `${modeBar}${renderTradeCalculator()}`;
+      return `${modeBar}${renderTradeCalculator(analytics)}`;
     }
 
     if (state.analyticsMode === "zscore") {
       const pa = state.playerAnalytics || { zPlayers: [], baselinePoolSize: 180, updatedAt: "—" };
-      const activeCats = CATS.filter((c) => !state.zPuntCats.has(c.key));
+      const rf = state.recentForm || {};
+      const winKey = state.zWindow; // "season" | "l7" | "l14"
+      const rawPool = winKey === "l7"
+        ? (rf.l7ZPlayers || [])
+        : winKey === "l14"
+          ? (rf.l14ZPlayers || [])
+          : (pa.zPlayers || []);
+      const minGp = winKey === "l7" ? 2 : winKey === "l14" ? 3 : (pa.baselineMinGp || 8);
+      const activeCats = CATS.filter((c) => !state.zPuntCats.has(c.key) && (state.zWeights[c.key] ?? 1) > 0);
       const zq = state.zSearch.trim().toLowerCase();
+      const nbaTeamsList = [...new Set(rawPool.map((p) => p.nbaTeam).filter(Boolean))].sort();
 
-      const minGp = pa.baselineMinGp || 8;
-      const scored = (pa.zPlayers || [])
-        .filter((p) => p.z != null && (!state.zMinGpFilter || (p.gp || 0) >= minGp))
+      const scored = rawPool
+        .filter((p) => p.z != null && (winKey !== "season" || !state.zMinGpFilter || (p.gp || 0) >= minGp))
         .map((p) => {
-          const puntTotal = activeCats.reduce((acc, c) => acc + (p.z[c.key] ?? 0), 0);
-          return { ...p, puntTotal };
+          const contributions = activeCats.map((c) => {
+            const rawZ = p.z[c.key] ?? 0;
+            const cappedZ = state.zModel === "h2h" ? Math.max(-2.2, rawZ) : rawZ;
+            const w = state.zWeights[c.key] ?? 1;
+            return { key: c.key, label: c.label, val: cappedZ * w };
+          });
+          let autoDropKey = null;
+          let autoDropLabel = "";
+          if (state.zModel === "minus1" && contributions.length > 1) {
+            let worst = contributions[0];
+            for (const item of contributions) {
+              if (item.val < worst.val) worst = item;
+            }
+            autoDropKey = worst.key;
+            autoDropLabel = worst.label;
+          }
+          const puntTotal = contributions.reduce((acc, item) => acc + (item.key === autoDropKey ? 0 : item.val), 0);
+          return { ...p, puntTotal, autoDropKey, autoDropLabel };
         })
         .sort((a, b) => b.puntTotal - a.puntTotal)
         .map((p, idx) => ({ ...p, puntRank: idx + 1 }));
@@ -1453,6 +1762,8 @@
       const filtered = scored.filter((p) => {
         if (state.zScope === "owned" && p.isAvailable) return false;
         if (state.zScope === "available" && !p.isAvailable) return false;
+        if (state.zPosFilter !== "ALL" && !String(p.positions || "").split(",").map((s) => s.trim()).includes(state.zPosFilter)) return false;
+        if (state.zNbaTeamFilter !== "ALL" && p.nbaTeam !== state.zNbaTeamFilter) return false;
         if (zq && !(p.player.toLowerCase().includes(zq) || p.nbaTeam.toLowerCase().includes(zq) || p.positions.toLowerCase().includes(zq) || (p.owner || "").toLowerCase().includes(zq))) return false;
         return true;
       });
@@ -1461,24 +1772,61 @@
 
       const zCls = (v) => (v >= 1.5 ? "z-hi" : v >= 0.3 ? "z-pos" : v <= -1.5 ? "z-lo" : v <= -0.3 ? "z-neg" : "");
       const fmtZ = (v) => (v == null ? "—" : `${v > 0 ? "+" : ""}${v.toFixed(2)}`);
+      const multOpts = [0.25, 0.5, 0.75, 1, 1.5, 2];
 
-      const zPuntChips = CATS.map((cat) =>
-        `<button class="punt-chip ${state.zPuntCats.has(cat.key) ? "punted" : ""}" data-zpunt-cat="${cat.key}">${cat.label}</button>`
-      ).join("");
+      const weightMatrixHtml = `
+        <div class="weight-matrix">
+          ${CATS.map((cat) => {
+            const isPunted = state.zPuntCats.has(cat.key);
+            const curW = state.zWeights[cat.key] ?? 1;
+            return `
+              <div class="weight-card ${isPunted ? "is-punted" : ""}">
+                <label class="weight-card-top">
+                  <input type="checkbox" data-zcheck-cat="${cat.key}" ${isPunted ? "" : "checked"} />
+                  <span>${cat.label}${cat.lowerBetter ? "↓" : ""}</span>
+                </label>
+                <select class="weight-select" data-zweight-cat="${cat.key}" ${isPunted ? "disabled" : ""} aria-label="${cat.label} 權重">
+                  ${multOpts.map((m) => `<option value="${m}" ${Math.abs(curW - m) < 0.001 ? "selected" : ""}>×${m}</option>`).join("")}
+                </select>
+              </div>`;
+          }).join("")}
+        </div>`;
 
       const rowsHtml = visible.map((p) => {
-        const delta = p.zRank != null ? p.zRank - p.puntRank : 0;
-        const deltaPill = state.zPuntCats.size === 0
-          ? `<span style="color:var(--text-dim);">#${p.rank || "—"}</span>`
+        const refRank = p.zRank ?? p.rank;
+        const delta = refRank != null ? refRank - p.puntRank : 0;
+        const deltaPill = state.zModel === "minus1" && p.autoDropLabel
+          ? `<span class="pill pill-purple" title="Minus 1 自動忽略此球員最弱項">去 ${p.autoDropLabel}</span>`
           : delta >= 15
             ? `<span class="pill pill-green">▲ +${delta}</span>`
             : delta <= -15
               ? `<span class="pill pill-red">▼ ${delta}</span>`
-              : `<span style="color:var(--text-muted);">${delta > 0 ? `+${delta}` : delta}</span>`;
+              : `<span style="color:var(--text-muted);">${refRank ? `#${refRank}` : "—"}</span>`;
         const ownerCell = p.isAvailable
           ? `<button class="btn" style="padding:3px 8px;font-size:0.71rem;border-color:rgba(16,185,129,0.45);color:#6ee7b7;" data-jump-fa="${esc(p.player)}">${esc(p.owner || "FA")} · ⚡試算</button>`
           : `<button class="team-name-btn" data-roster-team="${p.teamId}" style="font-size:0.79rem;color:#7dd3fc;">${esc(p.owner)}</button>`;
         const stBadge = isOutStatus(p.status) ? `<span class="pill pill-red">${esc(p.status)}</span>` : isQStatus(p.status) ? `<span class="pill pill-amber">${esc(p.status)}</span>` : "";
+
+        const statCells = CATS.map((c) => {
+          const isPunted = state.zPuntCats.has(c.key) || p.autoDropKey === c.key;
+          const zVal = p.z[c.key];
+          const hmCls = isPunted ? "" : zHeatClass(zVal);
+          let mainTxt = fmtZ(zVal);
+          let volSub = "";
+          if (state.zShowMode === "stats") {
+            if (c.key === "fgPct") {
+              mainTxt = fmtPct(p.fgPct);
+              if (p.fgm != null && p.fga != null) volSub = `<span class="cell-vol">${Number(p.fgm).toFixed(1)}/${Number(p.fga).toFixed(1)}</span>`;
+            } else if (c.key === "ftPct") {
+              mainTxt = fmtPct(p.ftPct);
+              if (p.ftm != null && p.fta != null) volSub = `<span class="cell-vol">${Number(p.ftm).toFixed(1)}/${Number(p.fta).toFixed(1)}</span>`;
+            } else {
+              mainTxt = fmtAvg(p[c.key]);
+            }
+          }
+          return `<td class="num ${hmCls}" title="${c.label} Z-Score: ${fmtZ(zVal)}" style="${isPunted ? "opacity:0.28;text-decoration:line-through;" : ""}">${mainTxt}${volSub}</td>`;
+        }).join("");
+
         return `
           <tr>
             <td class="align-left"><span class="rank-badge ${p.puntRank <= 12 ? "top3" : p.puntRank <= 36 ? "playoff" : ""}">${p.puntRank}</span> <span style="font-size:0.67rem;color:var(--text-dim);">R${Math.ceil(p.puntRank / 12)}</span></td>
@@ -1487,20 +1835,16 @@
                 ${playerAvatar(p.player, p.nbaTeam, "sm")}
                 <div>
                   <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                    ${playerNameLink(p.player, p.yahooId)}${stBadge}${(p.gp || 0) < minGp ? `<span class="pill pill-slate" title="出賽場數較少，小樣本僅供參考">${p.gp}G小樣本</span>` : ""}
+                    ${playerNameLink(p.player, p.yahooId)}${stBadge}${winKey === "season" && (p.gp || 0) < minGp ? `<span class="pill pill-slate" title="出賽場數較少，小樣本僅供參考">${p.gp}G小樣本</span>` : ""}
                   </div>
-                  <div style="font-size:0.69rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)} · ${p.gp ?? "—"}G${playerExtLinks(p.player, p.yahooId)}</div>
+                  <div style="font-size:0.69rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)} · ${p.gp ?? "—"}G${p.mpg ? ` · ${esc(p.mpg)}m` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
                 </div>
               </div>
             </td>
             <td class="align-left">${ownerCell}</td>
             <td class="num">${deltaPill}</td>
             <td class="num"><strong class="${zCls(p.puntTotal / 3)}">${fmtZ(p.puntTotal)}</strong></td>
-            ${CATS.map((c) => {
-              const isPunted = state.zPuntCats.has(c.key);
-              const val = p.z[c.key];
-              return `<td class="num ${isPunted ? "" : zCls(val)}" style="${isPunted ? "opacity:0.28;text-decoration:line-through;" : ""}">${fmtZ(val)}</td>`;
-            }).join("")}
+            ${statCells}
           </tr>`;
       }).join("");
 
@@ -1509,30 +1853,54 @@
         <section class="panel">
           <div class="section-head">
             <div>
-              <h3 class="section-title">🧮 全聯盟 9-Cat 加權 Z-Score & 動態 Punt 價值排行（共 ${filtered.length} 人）${helpTip("Z-Score 代表該球員在 9 大比項比聯盟平均強幾個標準差（正值越高越強，0 代表聯盟平均；約 +6 以上為第 1 輪神獸、+2～+5 為第 2～4 輪主力）。點選下方 Punt 可排除你放棄的項目並即時重算全聯盟排名！")}</h3>
-              <p class="section-sub">以 Top ${pa.baselinePoolSize || 180} 現役球員為基準（FG%/FT% 依出手量加權、TO 反轉）；點下方比項即可即時模擬 Punt 後全聯盟與 FA 價值大洗牌！</p>
+              <h3 class="section-title">🧮 9-Cat 權重 Z-Score 排行引擎（共 ${filtered.length} 人）${helpTip("參考 Hashtag Basketball 頂尖 9-Cat 模型並改為 0ms 純前端即時重算！預設 TO 權重 ×0.25 降低高球權球星失誤懲罰；H2H 模式將單項極端負分封頂於 -2.2；Minus 1 自動扣除每位球員最弱 1 項以評估 Punt-1 天花板；儲存格底色以 6 階 Z-Score 熱圖呈現（綠強紅弱）。")}</h3>
+              <p class="section-sub">支援自訂 9 項權重倍率、H2H 負分封頂／Minus 1 自動去最弱項、6 階色彩熱圖與「整季 / L7 / L14」即時切換，全程免重載！</p>
             </div>
-            <span class="pill pill-blue">運算同步：${esc(pa.updatedAt || "—")}</span>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+              <div class="segmented" id="zWindowSwitch">
+                <button class="${winKey === "season" ? "active" : ""}" data-zwin="season">整季</button>
+                <button class="${winKey === "l7" ? "active" : ""}" data-zwin="l7">近 7 天</button>
+                <button class="${winKey === "l14" ? "active" : ""}" data-zwin="l14">近 14 天</button>
+              </div>
+              <div class="segmented" id="zModelSwitch">
+                <button class="${state.zModel === "h2h" ? "active" : ""}" data-zmodel="h2h" title="單項極端負分封頂 -2.2">H2H</button>
+                <button class="${state.zModel === "standard" ? "active" : ""}" data-zmodel="standard" title="標準 Z-Score 加權加總">Standard</button>
+                <button class="${state.zModel === "minus1" ? "active" : ""}" data-zmodel="minus1" title="自動忽略每位球員最弱 1 項（Punt-1 天花板）">Minus 1</button>
+              </div>
+              <div class="segmented" id="zShowModeSwitch">
+                <button class="${state.zShowMode === "stats" ? "active" : ""}" data-zshow="stats">數值＋量</button>
+                <button class="${state.zShowMode === "z" ? "active" : ""}" data-zshow="z">Z-Score</button>
+              </div>
+            </div>
           </div>
 
-          <div class="punt-bar" style="margin-bottom:12px;">
-            <span style="font-size:0.77rem;color:var(--text-muted);font-weight:700;">選擇要 Punt 放棄的比項：</span>
-            ${zPuntChips}
-            ${state.zPuntCats.size ? `<button class="btn" id="clearZPuntBtn" style="padding:3px 9px;font-size:0.73rem;">重設 9-Cat</button>` : ""}
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+            <span style="font-size:0.75rem;color:var(--text-muted);font-weight:700;">勾選＝計分（取消即 Punt 放棄）｜可自訂各比項倍率（預設 TO ×0.25）：</span>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn" id="zPresetHtbBtn" style="padding:3px 9px;font-size:0.72rem;">預設 (TO×0.25)</button>
+              <button class="btn" id="zPresetStdBtn" style="padding:3px 9px;font-size:0.72rem;">標準 (全×1.0)</button>
+              ${state.zPuntCats.size ? `<button class="btn" id="clearZPuntBtn" style="padding:3px 9px;font-size:0.72rem;">解除 Punt</button>` : ""}
+            </div>
           </div>
+          ${weightMatrixHtml}
 
           <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;">
             <div class="segmented" id="zScopeSwitch">
-              <button class="${state.zScope === "all" ? "active" : ""}" data-zscope="all">全 NBA 活躍 (${scored.length})</button>
+              <button class="${state.zScope === "all" ? "active" : ""}" data-zscope="all">全 NBA (${scored.length})</button>
               <button class="${state.zScope === "owned" ? "active" : ""}" data-zscope="owned">聯盟現役</button>
-              <button class="${state.zScope === "available" ? "active" : ""}" data-zscope="available">🟢 可用 FA 尋寶</button>
+              <button class="${state.zScope === "available" ? "active" : ""}" data-zscope="available">🟢 可用 FA</button>
             </div>
-            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
-              <label class="remember-label">
-                <input type="checkbox" id="zMinGpChk" ${state.zMinGpFilter ? "checked" : ""} />
-                排除低出賽（GP &lt; ${minGp}）
-              </label>
-              <input id="zSearchInput" class="input-control" type="search" placeholder="搜尋球員 / 球隊 / 歸屬" value="${esc(state.zSearch)}" style="min-width:200px;" />
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+              <select id="zPosSelect" class="select-control" style="padding:5px 8px;font-size:0.76rem;">
+                <option value="ALL" ${state.zPosFilter === "ALL" ? "selected" : ""}>全部位置</option>
+                ${["PG", "SG", "SF", "PF", "C"].map((pos) => `<option value="${pos}" ${state.zPosFilter === pos ? "selected" : ""}>${pos}</option>`).join("")}
+              </select>
+              <select id="zNbaTeamSelect" class="select-control" style="padding:5px 8px;font-size:0.76rem;">
+                <option value="ALL" ${state.zNbaTeamFilter === "ALL" ? "selected" : ""}>全部 NBA 隊</option>
+                ${nbaTeamsList.map((tm) => `<option value="${tm}" ${state.zNbaTeamFilter === tm ? "selected" : ""}>${tm}</option>`).join("")}
+              </select>
+              ${winKey === "season" ? `<label class="remember-label"><input type="checkbox" id="zMinGpChk" ${state.zMinGpFilter ? "checked" : ""} /> 排除 GP&lt;${minGp}</label>` : ""}
+              <input id="zSearchInput" class="input-control" type="search" placeholder="搜尋球員 / 歸屬" value="${esc(state.zSearch)}" style="min-width:170px;" />
             </div>
           </div>
 
@@ -1540,15 +1908,15 @@
             <table class="data-table">
               <thead>
                 <tr>
-                  <th class="align-left">${state.zPuntCats.size ? "Punt#" : "Z#"}</th>
+                  <th class="align-left">${state.zPuntCats.size || state.zModel === "minus1" ? "調整#" : "總#"}</th>
                   <th class="align-left">球員</th>
                   <th class="align-left">歸屬 / FA</th>
-                  <th>${state.zPuntCats.size ? "Punt 變動" : "Yahoo#"}</th>
-                  <th>總 Z 值</th>
-                  ${CATS.map((c) => `<th style="${state.zPuntCats.has(c.key) ? "opacity:0.35;text-decoration:line-through;" : ""}">${c.label}</th>`).join("")}
+                  <th>${state.zModel === "minus1" ? "自動排除" : "變動 / 原#"}</th>
+                  <th>加權總分</th>
+                  ${CATS.map((c) => `<th style="${state.zPuntCats.has(c.key) ? "opacity:0.35;text-decoration:line-through;" : ""}">${c.label}${(state.zWeights[c.key] ?? 1) !== 1 && !state.zPuntCats.has(c.key) ? `<span style="font-size:0.62rem;color:#fbbf24;">×${state.zWeights[c.key]}</span>` : ""}</th>`).join("")}
                 </tr>
               </thead>
-              <tbody>${rowsHtml}</tbody>
+              <tbody>${rowsHtml || `<tr><td colspan="14" style="text-align:center;color:var(--text-muted);padding:18px;">目前篩選條件下無符合球員。</td></tr>`}</tbody>
             </table>
           </div>
           ${hasMore ? `
@@ -1784,6 +2152,25 @@
           return `<td class="num" style="color:#cbd5e1;">${cat.key === "fgPct" || cat.key === "ftPct" ? cat.format(m) : Math.round(m).toLocaleString()}</td>`;
         }).join("")}</tr>` : "";
 
+    const scouting = buildLeagueScouting(analytics);
+    const scoutCardsHtml = scouting.map((s) => `
+      <div class="scout-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+          <div style="display:flex;align-items:center;gap:7px;min-width:0;">
+            ${avatarImg(s.team)}
+            <button class="team-name-btn" data-inspect-team="${s.team.id}" style="font-size:0.86rem;">#${s.team.rank} ${esc(s.team.name)}</button>
+          </div>
+          <span style="font-size:0.72rem;color:var(--text-muted);font-family:var(--font-num);">${s.team.wins}-${s.team.losses}-${s.team.ties}</span>
+        </div>
+        <div><span class="pill pill-purple" style="font-size:0.71rem;">${s.archetype}</span></div>
+        <div style="font-size:0.74rem;color:#86efac;">
+          <strong>🟢 強項：</strong>${s.strengths.length ? s.strengths.slice(0, 4).map((x) => `${x.cat.label}(#${x.rank})`).join("、") : "均衡無極端"}
+        </div>
+        <div style="font-size:0.74rem;color:#fda4af;">
+          <strong>🔴 弱項/Punt：</strong>${s.weaknesses.length ? s.weaknesses.slice(0, 3).map((x) => `${x.cat.label}(#${x.rank})`).join("、") : "無明顯破口"}
+        </div>
+      </div>`).join("");
+
     return `
       ${modeBar}
       <section class="panel">
@@ -1803,6 +2190,16 @@
             <tbody>${bodyRows}${avgRow}</tbody>
           </table>
         </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <h3 class="section-title">🕵️ 聯盟 12 隊體質偵察報告（League Scouting Report）</h3>
+            <p class="section-sub">自動診斷每隊的天然建隊風格、前 4 強項與後 4 弱項（天然 Punt 方向），方便賽前備戰與談交易找互補對象！</p>
+          </div>
+        </div>
+        <div class="scouting-grid">${scoutCardsHtml}</div>
       </section>`;
   }
 
@@ -1828,13 +2225,37 @@
     };
   }
 
-  function renderTradeCalculator() {
+  function renderTradeCalculator(analytics) {
     const { teams } = state.data;
     const teamA = getTeamById(state.tradeTeamAId);
     const teamB = getTeamById(state.tradeTeamBId);
 
     const optA = teams.map((t) => `<option value="${t.id}" ${t.id === teamA.id ? "selected" : ""}>#${t.rank} ${esc(t.name)}</option>`).join("");
     const optB = teams.map((t) => `<option value="${t.id}" ${t.id === teamB.id ? "selected" : ""}>#${t.rank} ${esc(t.name)}</option>`).join("");
+
+    const tradePartners = analytics ? findBestTradePartners(teamA, analytics) : [];
+    const tradeFinderHtml = tradePartners.length
+      ? `<section class="panel" style="margin-bottom:16px;background:linear-gradient(135deg,rgba(56,189,248,0.07),rgba(139,92,246,0.06));border-color:rgba(56,189,248,0.28);">
+          <div class="section-head" style="margin-bottom:10px;">
+            <div>
+              <h3 class="section-title">🤝 自動交易速配雷達（Trade Finder｜以 ${esc(teamA.name)} 為出發點）${helpTip("自動掃描其餘 11 隊的 9-Cat 強弱排名，優先找出「對方溢出的前 5 強項剛好是你後 5 弱項，且你溢出的強項剛好補對方破口」的雙贏交易對象！")}</h3>
+              <p class="section-sub">找出最互補的 Top 3 盟友與建議參考籌碼，點一下立即帶入下方試算機微調！</p>
+            </div>
+          </div>
+          <div class="scouting-grid">
+            ${tradePartners.map((m) => `
+              <div class="scout-card">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                  <strong style="font-size:0.86rem;">#${m.opp.rank} ${esc(m.opp.name)}</strong>
+                  <span class="pill pill-green">雙向互補 ${m.mutual} 組</span>
+                </div>
+                <div style="font-size:0.73rem;color:#7dd3fc;">📤 你可輸出：${m.aOffers.length ? m.aOffers.map((c) => c.label).join("、") : "彈性籌碼"}</div>
+                <div style="font-size:0.73rem;color:#fde68a;">📥 對方可補你：${m.bOffers.length ? m.bOffers.map((c) => c.label).join("、") : "均衡補強"}</div>
+                ${m.suggestA && m.suggestB ? `<div style="font-size:0.71rem;color:var(--text-muted);">參考切入點：${esc(m.suggestA.player)} ⇄ ${esc(m.suggestB.player)}</div>` : ""}
+                <button class="btn" style="margin-top:auto;padding:4px 9px;font-size:0.73rem;" data-apply-trade-match="${m.opp.id}" data-apply-senda="${esc(m.suggestA?.player || "")}" data-apply-sendb="${esc(m.suggestB?.player || "")}">⚡ 一鍵帶入試算機</button>
+              </div>`).join("")}
+          </div>
+        </section>` : "";
 
     const sendAPlayers = teamA.roster.filter((p) => state.tradeSendA.has(p.player));
     const sendBPlayers = teamB.roster.filter((p) => state.tradeSendB.has(p.player));
@@ -1957,6 +2378,8 @@
         <button class="btn" id="clearTradeBtn">清除所有勾選</button>
       </div>
 
+      ${tradeFinderHtml}
+
       <div class="trade-grid">
         <section class="panel" style="margin-bottom:0;">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
@@ -2052,12 +2475,64 @@
       const hotFaList = (isL14 ? (rf.hotFa14 || []) : (rf.hotFa || [])).filter((r) => r[winKey]);
       const hotRisersList = (isL14 ? (rf.hotRisers14 || []) : (rf.hotRisers || [])).filter((r) => r[winKey]);
       const coldOwnedList = (isL14 ? (rf.coldOwned14 || []) : (rf.coldOwned || [])).filter((r) => r[winKey]);
+      const mpgRisersList = (isL14 ? (rf.mpgRisers14 || []) : (rf.mpgRisers7 || [])).filter((r) => r[winKey]);
+      const nmuList = computeNextManUp(14);
       const boardMeta = {
         hotFa: { list: hotFaList, title: `💎 ${winLabel} 最燙 FA 撿漏雷達（Top ${hotFaList.length}）`, desc: `本盟目前為自由球員、${winLabel}穩定出賽且無長傷／非現役的健康即戰力（已排除低迷冷卻球員），依 ${winLabel} 9-Cat 表現排序！` },
         hotRisers: { list: hotRisersList, title: `🔥 ${winLabel} 全聯盟飆升榜（Hot Risers）`, desc: `${winLabel}排名明顯躍升或上場時間大幅增加的發燙球員，搶在盟友之前鎖定先發上位者。` },
+        mpgRisers: { list: mpgRisersList, title: `⏱️ ${winLabel} 上場時間暴漲專榜（Playing Time Trends）`, desc: `依「${winLabel} MPG 減去本季平均 MPG」排序，比得分更早捕捉先發上位與輪換擴張訊號！` },
         coldOwned: { list: coldOwnedList, title: `❄️ ${winLabel} 近期低迷警示（Cold Owned）`, desc: `已被持有但${winLabel}排名大幅滑落或上場時間縮水的球員，可作為買低談判清單或陣容止損檢查。` },
+        nmu: { list: [], title: `🏥 Next Man Up｜傷兵替補受益完整雷達（${nmuList.length} 組）`, desc: `自動交叉比對今日 Out / Doubtful 主力傷兵與同隊同位置健康替補（附近 7 天時間增幅與本盟 FA 狀態）。` },
       };
       const cur = boardMeta[state.formBoard] || boardMeta.hotFa;
+
+      if (state.formBoard === "nmu") {
+        const nmuCardsHtml = nmuList.map((item) => `
+          <div class="nmu-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <div class="player-cell">
+                ${playerAvatar(item.injured.player, item.injured.nbaTeam, "sm")}
+                <div>
+                  <div style="font-size:0.84rem;font-weight:800;">🏥 ${playerNameLink(item.injured.player, item.injured.yahooId)} <span class="pill pill-red">${esc(item.injured.status)}</span>${item.injured.playingToday ? ` <span class="pill pill-green">今日賽</span>` : ""}</div>
+                  <div style="font-size:0.7rem;color:var(--text-muted);">${esc(item.injured.nbaTeam)} · ${esc(item.injured.positions)} · 原排 #${item.injured.rank ?? "—"} · ${item.injured.mpg ? `${item.injured.mpg.toFixed(1)}m` : ""}</div>
+                </div>
+              </div>
+              <span style="font-size:0.7rem;color:var(--text-dim);">${esc(item.injured.owner || "FA")}</span>
+            </div>
+            ${item.injured.comment ? `<div style="font-size:0.72rem;color:var(--text-muted);">${esc(item.injured.comment)}</div>` : ""}
+            <div style="display:flex;flex-direction:column;gap:5px;">
+              ${item.beneficiaries.map((b) => `
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:6px 9px;border-radius:8px;background:rgba(2,6,23,0.55);font-size:0.76rem;flex-wrap:wrap;">
+                  <div>
+                    <strong style="color:#6ee7b7;">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
+                    <span style="color:var(--text-muted);">(${esc(b.positions)} · #${b.rank ?? "—"}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""}${b.l7Pts != null ? ` · ${fmtAvg(b.l7Pts)}分` : ""})</span>
+                  </div>
+                  ${b.isAvailable
+                    ? `<button class="btn" style="padding:2px 8px;font-size:0.7rem;color:#6ee7b7;border-color:rgba(16,185,129,0.4);" data-jump-fa="${esc(b.player)}">FA · ⚡試算</button>`
+                    : `<button class="team-name-btn" data-roster-team="${b.teamId}" style="font-size:0.74rem;color:#7dd3fc;">🏀 ${esc(b.owner)}</button>`}
+                </div>`).join("")}
+            </div>
+          </div>`).join("");
+
+        return `
+          ${topToolbar}
+          <section class="panel">
+            <div class="section-head">
+              <div>
+                <h3 class="section-title">${cur.title}</h3>
+                <p class="section-sub">${cur.desc}</p>
+              </div>
+              <div class="segmented" id="formBoardSwitch">
+                <button class="" data-fboard="hotFa">💎 爆發 FA (${hotFaList.length})</button>
+                <button class="" data-fboard="hotRisers">🔥 全盟飆升 (${hotRisersList.length})</button>
+                <button class="" data-fboard="mpgRisers">⏱️ 時間暴漲 (${mpgRisersList.length})</button>
+                <button class="" data-fboard="coldOwned">❄️ 近期低迷 (${coldOwnedList.length})</button>
+                <button class="active" data-fboard="nmu">🏥 Next Man Up (${nmuList.length})</button>
+              </div>
+            </div>
+            ${nmuCardsHtml ? `<div class="nmu-grid">${nmuCardsHtml}</div>` : `<p style="color:var(--text-muted);">目前無重大主力傷兵替補配對。</p>`}
+          </section>`;
+      }
       const formRows = cur.list.map((r, idx) => {
         const w = r[winKey];
         if (!w) return "";
@@ -2113,7 +2588,9 @@
               <div class="segmented" id="formBoardSwitch">
                 <button class="${state.formBoard === "hotFa" ? "active" : ""}" data-fboard="hotFa">💎 爆發 FA (${hotFaList.length})</button>
                 <button class="${state.formBoard === "hotRisers" ? "active" : ""}" data-fboard="hotRisers">🔥 全盟飆升 (${hotRisersList.length})</button>
+                <button class="${state.formBoard === "mpgRisers" ? "active" : ""}" data-fboard="mpgRisers">⏱️ 時間暴漲 (${mpgRisersList.length})</button>
                 <button class="${state.formBoard === "coldOwned" ? "active" : ""}" data-fboard="coldOwned">❄️ 近期低迷 (${coldOwnedList.length})</button>
+                <button class="${state.formBoard === "nmu" ? "active" : ""}" data-fboard="nmu">🏥 Next Man Up (${nmuList.length})</button>
               </div>
               <div class="segmented" id="formWindowSwitch">
                 <button class="${winKey === "l7" ? "active" : ""}" data-fwin="l7">近 7 天</button>
@@ -3659,6 +4136,31 @@
         }, true);
       });
     });
+    root.querySelectorAll("[data-open-nmu]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        navigateWithSecondary(() => {
+          state.activeTab = "market";
+          state.marketSubTab = "waivers";
+          state.waiverSubTab = "form";
+          state.formBoard = "nmu";
+        }, true);
+      });
+    });
+    root.querySelectorAll("[data-apply-trade-match]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const oppId = Number(btn.dataset.applyTradeMatch);
+        if (!oppId || oppId === state.tradeTeamAId) return;
+        const sA = btn.dataset.applySenda;
+        const sB = btn.dataset.applySendb;
+        state.tradeTeamBId = oppId;
+        state.tradeSendA.clear();
+        state.tradeSendB.clear();
+        if (sA) state.tradeSendA.add(sA);
+        if (sB) state.tradeSendB.add(sB);
+        render();
+        showToast("已將速配對象與參考籌碼帶入交易試算機！");
+      });
+    });
 
     // Trade Calculator Punt chips
     root.querySelectorAll("[data-tpunt-cat]").forEach((btn) => {
@@ -3699,14 +4201,15 @@
       });
     });
 
-    // Z-Score & Punt Ranking events
-    root.querySelectorAll("[data-zpunt-cat]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const k = btn.dataset.zpuntCat;
-        if (state.zPuntCats.has(k)) {
+    // Z-Score Weight Matrix, Scoring Model, Time Window & Filter events
+    root.querySelectorAll("[data-zcheck-cat]").forEach((chk) => {
+      chk.addEventListener("change", () => {
+        const k = chk.dataset.zcheckCat;
+        if (chk.checked) {
           state.zPuntCats.delete(k);
         } else {
           if (state.zPuntCats.size >= CATS.length - 1) {
+            chk.checked = true;
             showToast("至少需保留 1 項比項進行排序");
             return;
           }
@@ -3715,6 +4218,37 @@
         render();
       });
     });
+    root.querySelectorAll("[data-zweight-cat]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        state.zWeights[sel.dataset.zweightCat] = Number(sel.value) || 1;
+        render();
+      });
+    });
+    document.getElementById("zPresetHtbBtn")?.addEventListener("click", () => {
+      state.zPuntCats.clear();
+      state.zWeights = { fgPct: 1, ftPct: 1, tpm: 1, pts: 1, reb: 1, ast: 1, st: 1, blk: 1, to: 0.25 };
+      state.zModel = "h2h";
+      render();
+      showToast("已套用預設（H2H 負分封頂 + TO ×0.25）");
+    });
+    document.getElementById("zPresetStdBtn")?.addEventListener("click", () => {
+      state.zPuntCats.clear();
+      state.zWeights = { fgPct: 1, ftPct: 1, tpm: 1, pts: 1, reb: 1, ast: 1, st: 1, blk: 1, to: 1 };
+      state.zModel = "standard";
+      render();
+      showToast("已套用標準 9-Cat（全權重 ×1.0）");
+    });
+    root.querySelectorAll("#zWindowSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => { state.zWindow = btn.dataset.zwin; state.zLimit = 80; render(); });
+    });
+    root.querySelectorAll("#zModelSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => { state.zModel = btn.dataset.zmodel; render(); });
+    });
+    root.querySelectorAll("#zShowModeSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => { state.zShowMode = btn.dataset.zshow; render(); });
+    });
+    document.getElementById("zPosSelect")?.addEventListener("change", (e) => { state.zPosFilter = e.target.value; state.zLimit = 80; render(); });
+    document.getElementById("zNbaTeamSelect")?.addEventListener("change", (e) => { state.zNbaTeamFilter = e.target.value; state.zLimit = 80; render(); });
     document.getElementById("zMinGpChk")?.addEventListener("change", (e) => {
       state.zMinGpFilter = e.target.checked;
       state.zLimit = 80;
@@ -3898,15 +4432,29 @@
       });
     });
 
-    // Trade Calculator events
+    // Trade Calculator events (guard against selecting same team on both sides)
     document.getElementById("tradeSelectA")?.addEventListener("change", (e) => {
-      state.tradeTeamAId = Number(e.target.value);
+      const prevA = state.tradeTeamAId;
+      const nextA = Number(e.target.value);
+      state.tradeTeamAId = nextA;
       state.tradeSendA.clear();
+      if (state.tradeTeamBId === nextA) {
+        const fallbackB = (prevA && prevA !== nextA) ? prevA : (state.data?.teams || []).find((t) => t.id !== nextA)?.id;
+        if (fallbackB) state.tradeTeamBId = fallbackB;
+        state.tradeSendB.clear();
+      }
       render();
     });
     document.getElementById("tradeSelectB")?.addEventListener("change", (e) => {
-      state.tradeTeamBId = Number(e.target.value);
+      const prevB = state.tradeTeamBId;
+      const nextB = Number(e.target.value);
+      state.tradeTeamBId = nextB;
       state.tradeSendB.clear();
+      if (state.tradeTeamAId === nextB) {
+        const fallbackA = (prevB && prevB !== nextB) ? prevB : (state.data?.teams || []).find((t) => t.id !== nextB)?.id;
+        if (fallbackA) state.tradeTeamAId = fallbackA;
+        state.tradeSendA.clear();
+      }
       render();
     });
     root.querySelectorAll("input[data-trade-side]").forEach((chk) => {

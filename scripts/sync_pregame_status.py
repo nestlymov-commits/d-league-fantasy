@@ -17,6 +17,7 @@ Outputs:
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import json
@@ -36,6 +37,7 @@ DOCS_DATA_DIR = ROOT / "docs" / "data"
 
 ESPN_INJURIES_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={yyyymmdd}"
+ESPN_SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={event_id}"
 
 ESPN_TO_YAHOO = {
     "GS": "GSW",
@@ -132,6 +134,122 @@ def fetch_slate(target_dt: datetime) -> tuple[str, list[dict], set[str]]:
     return target_dt.strftime("%Y-%m-%d"), [], set()
 
 
+def _parse_made_att(raw: str) -> tuple[int, int]:
+    if not raw or "-" not in raw:
+        return 0, 0
+    try:
+        a, b = raw.split("-", 1)
+        return int(a), int(b)
+    except Exception:
+        return 0, 0
+
+
+def _safe_int(raw: str) -> int:
+    try:
+        return int(raw)
+    except Exception:
+        return 0
+
+
+def fetch_last_night_top_performers(
+    now_nba: datetime,
+    exact_lookup: dict[str, dict],
+    nosuf_lookup: dict[str, dict],
+) -> dict:
+    """Fetch Top 15 single-game 9-Cat performers from the most recent completed NBA slate."""
+    for offset in (0, 1, 2, 3):
+        d = now_nba - timedelta(days=offset)
+        ds_api = d.strftime("%Y%m%d")
+        ds_iso = d.strftime("%Y-%m-%d")
+        try:
+            sb = json.loads(fetch_html(ESPN_SCOREBOARD_URL.format(yyyymmdd=ds_api)))
+        except Exception:
+            continue
+        all_events = sb.get("events", [])
+        post_events = [
+            ev for ev in all_events
+            if ((ev.get("status") or {}).get("type") or {}).get("state") == "post"
+        ]
+        # Keep previous full completed slate while today's slate is still partially in progress
+        if not post_events or (offset == 0 and len(post_events) < len(all_events)):
+            continue
+
+        def load_event(ev: dict) -> list[dict]:
+            eid = ev.get("id")
+            if not eid:
+                return []
+            try:
+                summ = json.loads(fetch_html(ESPN_SUMMARY_URL.format(event_id=eid)))
+            except Exception:
+                return []
+            rows: list[dict] = []
+            box = summ.get("boxscore") or {}
+            for team_block in box.get("players", []):
+                t_abbr = norm_abbr((team_block.get("team") or {}).get("abbreviation", ""))
+                stats_groups = team_block.get("statistics") or []
+                if not stats_groups:
+                    continue
+                grp = stats_groups[0]
+                labels = [str(lb).upper() for lb in (grp.get("labels") or [])]
+                idx = {lb: i for i, lb in enumerate(labels)}
+                for ath_row in grp.get("athletes", []):
+                    if ath_row.get("didNotPlay"):
+                        continue
+                    stats = ath_row.get("stats") or []
+                    if len(stats) < 8:
+                        continue
+                    ath = ath_row.get("athlete") or {}
+                    pname_espn = ath.get("displayName") or ""
+                    if not pname_espn:
+                        continue
+                    get_s = lambda k: stats[idx[k]] if k in idx and idx[k] < len(stats) else ""
+                    fgm, fga = _parse_made_att(get_s("FG"))
+                    tpm, tpa = _parse_made_att(get_s("3PT"))
+                    ftm, fta = _parse_made_att(get_s("FT"))
+                    pts = _safe_int(get_s("PTS"))
+                    reb = _safe_int(get_s("REB"))
+                    ast = _safe_int(get_s("AST"))
+                    stl = _safe_int(get_s("STL"))
+                    blk = _safe_int(get_s("BLK"))
+                    to = _safe_int(get_s("TO"))
+                    mins = get_s("MIN")
+
+                    # Balanced 9-Cat single-game explosion score
+                    score = round(
+                        pts + 1.2 * reb + 1.5 * ast + 3.0 * stl + 3.0 * blk + 1.2 * tpm - 1.5 * to
+                        + 1.5 * (fgm - 0.46 * fga) + 1.2 * (ftm - 0.78 * fta),
+                        1,
+                    )
+                    matched = exact_lookup.get(norm_name(pname_espn)) or nosuf_lookup.get(norm_name_no_suffix(pname_espn))
+                    rows.append({
+                        "player": matched["player"] if matched else pname_espn,
+                        "yahooId": matched.get("yahooId") if matched else None,
+                        "nbaTeam": (matched.get("nbaTeam") if matched else "") or t_abbr,
+                        "positions": matched.get("positions", "") if matched else "",
+                        "owner": matched.get("owner", "FA") if matched else "FA",
+                        "teamId": matched.get("teamId") if matched else None,
+                        "isAvailable": bool(matched.get("isAvailable", True)) if matched else True,
+                        "min": mins,
+                        "fgm": fgm, "fga": fga,
+                        "ftm": ftm, "fta": fta,
+                        "tpm": tpm, "pts": pts, "reb": reb, "ast": ast, "st": stl, "blk": blk, "to": to,
+                        "gameScore": score,
+                    })
+            return rows
+
+        all_perf: list[dict] = []
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for chunk in pool.map(load_event, post_events):
+                all_perf.extend(chunk)
+        all_perf.sort(key=lambda r: (-r["gameScore"], -r["pts"]))
+        return {
+            "dateEst": ds_iso,
+            "gamesCount": len(post_events),
+            "topPerformers": all_perf[:15],
+        }
+    return {"dateEst": "", "gamesCount": 0, "topPerformers": []}
+
+
 def main() -> None:
     now_tst = datetime.now(TST).strftime("%Y-%m-%d %H:%M (TST)")
     now_nba = datetime.now(NBA_TZ)
@@ -148,6 +266,7 @@ def main() -> None:
     try:
         slate_date, games, playing_teams = fetch_slate(now_nba)
         inj_raw = json.loads(fetch_html(ESPN_INJURIES_URL))
+        last_night = fetch_last_night_top_performers(now_nba, exact_lookup, nosuf_lookup)
     except Exception as exc:
         print(f"[WARN] Pre-game status fetch failed ({exc}); preserving existing pregame-status.json.")
         return
@@ -233,18 +352,40 @@ def main() -> None:
                     })
 
     playing_rostered_inj = sum(1 for x in injuries if x["playingToday"] and not x["isAvailable"])
+    fin_games = sum(1 for g in games if g["state"] == "post")
+    live_games = sum(1 for g in games if g["state"] == "in")
+    pre_games = sum(1 for g in games if g["state"] == "pre")
+    slate_short = slate_date[5:].replace("-", "/") if len(slate_date) >= 10 else slate_date
+    if live_games > 0 and fin_games > 0:
+        prog_label = f"{slate_short} GAMES · {fin_games} 完賽 · {live_games} 進行中 / 共 {len(games)} 場"
+    elif live_games > 0:
+        prog_label = f"{slate_short} GAMES · {live_games} 進行中 / 共 {len(games)} 場"
+    elif fin_games > 0:
+        prog_label = f"{slate_short} GAMES · {fin_games}/{len(games)} 已完賽"
+    else:
+        prog_label = f"{slate_short} GAMES · 0/{len(games)} 尚未開打"
+
     payload = {
         "updatedAt": now_tst,
         "slateDateEst": slate_date,
         "gamesCount": len(games),
         "isLightNight": 0 < len(games) <= 6,
+        "slateProgress": {
+            "total": len(games),
+            "finished": fin_games,
+            "live": live_games,
+            "upcoming": pre_games,
+            "label": prog_label,
+        },
         "playingTeams": sorted(playing_teams),
         "games": games,
+        "lastNight": last_night,
         "summary": {
             "totalInjuries": len(injuries),
             "playingTodayInjuries": sum(1 for x in injuries if x["playingToday"]),
             "playingTodayRostered": playing_rostered_inj,
             "hoverIndexedPlayers": len(hover_by_player),
+            "lastNightGames": last_night.get("gamesCount", 0),
         },
         "injuries": injuries,
         "hoverByPlayer": hover_by_player,

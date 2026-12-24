@@ -195,6 +195,9 @@ def main() -> None:
         bad_yid = [x["player"] for x in zp if x.get("yahooId") is not None and not str(x["yahooId"]).isdigit()]
         if bad_yid:
             contract_errs.append(f"player-analytics non-numeric yahooId: {bad_yid[:5]}")
+        missing_vol = [x["player"] for x in zp if (x.get("gp") or 0) > 0 and x.get("pts") is not None and ("fga" not in x or "fta" not in x)]
+        if missing_vol:
+            contract_errs.append(f"player-analytics missing fgm/fga/ftm/fta volume fields: {missing_vol[:5]}")
         if not docs_pa_path.exists() or json.loads(docs_pa_path.read_text(encoding="utf-8")).get("updatedAt") != pa.get("updatedAt"):
             contract_errs.append("player-analytics.json out of sync with docs/data/")
 
@@ -206,6 +209,18 @@ def main() -> None:
         pg = json.loads(pg_path.read_text(encoding="utf-8"))
         if not isinstance(pg.get("injuries"), list) or not isinstance(pg.get("hoverByPlayer"), dict):
             contract_errs.append("pregame-status.json missing injuries/hoverByPlayer")
+        if not (pg.get("slateProgress") or {}).get("label"):
+            contract_errs.append("pregame-status.json missing slateProgress.label")
+        ln = pg.get("lastNight") or {}
+        if not isinstance(ln.get("topPerformers"), list):
+            contract_errs.append("pregame-status.json missing lastNight.topPerformers")
+        else:
+            bad_ln = [
+                p.get("player") for p in ln["topPerformers"]
+                if 2 * int(p.get("fgm") or 0) + int(p.get("tpm") or 0) + int(p.get("ftm") or 0) != int(p.get("pts") or 0)
+            ]
+            if bad_ln:
+                contract_errs.append(f"lastNight scoring identity failed: {bad_ln[:5]}")
         if not docs_pg_path.exists() or json.loads(docs_pg_path.read_text(encoding="utf-8")).get("updatedAt") != pg.get("updatedAt"):
             contract_errs.append("pregame-status.json out of sync with docs/data/")
 
@@ -220,6 +235,16 @@ def main() -> None:
             contract_errs.append(f"recent-form.json sample too small: {rf_sum}")
         if not isinstance(rf.get("hotFa"), list) or not isinstance(rf.get("byPlayer"), dict):
             contract_errs.append("recent-form.json missing hotFa/byPlayer")
+        if len(rf.get("l7ZPlayers") or []) < 50 or len(rf.get("l14ZPlayers") or []) < 50:
+            contract_errs.append("recent-form.json missing l7ZPlayers/l14ZPlayers")
+        for mk in ("mpgRisers7", "mpgRisers14"):
+            mlist = rf.get(mk)
+            if not isinstance(mlist, list):
+                contract_errs.append(f"recent-form.json missing {mk}")
+            else:
+                bad_m = [x.get("player") for x in mlist if x.get("status") in ("O", "INJ", "OFS", "NA")]
+                if bad_m:
+                    contract_errs.append(f"recent-form.json {mk} includes inactive players: {bad_m[:5]}")
         if not docs_rf_path.exists() or json.loads(docs_rf_path.read_text(encoding="utf-8")).get("updatedAt") != rf.get("updatedAt"):
             contract_errs.append("recent-form.json out of sync with docs/data/")
 

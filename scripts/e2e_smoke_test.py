@@ -131,6 +131,13 @@ def main() -> None:
                         else:
                             print(f"  [OK] playerPopover (chars={len(pop_txt)})")
                         page.keyboard.press("Escape")
+                    nmu_jump = page.locator("[data-open-nmu]").first
+                    if nmu_jump.count() > 0:
+                        nmu_jump.click()
+                        page.wait_for_timeout(200)
+                        check_view("today:jump_nmu")
+                        page.click('#mainTabs button[data-tab="today"]')
+                        page.wait_for_timeout(150)
                 elif tab_id == "league":
                     for sub in ("matchups", "standings"):
                         btn = page.locator(f'#leagueSubSwitch button[data-lsub="{sub}"]')
@@ -159,11 +166,12 @@ def main() -> None:
                                     fwin.click()
                                     page.wait_for_timeout(150)
                                     check_view("market:waivers:form:l14")
-                                fbrd = page.locator('#formBoardSwitch button[data-fboard="hotRisers"]')
-                                if fbrd.count() > 0:
-                                    fbrd.click()
-                                    page.wait_for_timeout(150)
-                                    check_view("market:waivers:form:hotRisers")
+                                for fb in ("hotRisers", "mpgRisers", "nmu"):
+                                    fbrd = page.locator(f'#formBoardSwitch button[data-fboard="{fb}"]')
+                                    if fbrd.count() > 0:
+                                        fbrd.click()
+                                        page.wait_for_timeout(150)
+                                        check_view(f"market:waivers:form:{fb}")
                     r_btn = page.locator('#marketSubSwitch button[data-msub="rosters"]')
                     if r_btn.count() > 0:
                         r_btn.click()
@@ -194,12 +202,43 @@ def main() -> None:
                             page.wait_for_timeout(200)
                             check_view(f"analytics:{sub}")
                             if sub == "zscore":
-                                punt_btn = page.locator('[data-zpunt-cat="ftPct"]')
-                                if punt_btn.count() > 0:
-                                    punt_btn.click()
+                                punt_chk = page.locator('[data-zcheck-cat="ftPct"]')
+                                if punt_chk.count() > 0:
+                                    punt_chk.uncheck()
                                     page.wait_for_timeout(150)
                                     check_view("analytics:zscore:punt_ftPct")
+                                w_to = page.locator('[data-zweight-cat="to"]')
+                                if w_to.count() > 0:
+                                    w_to.select_option("0.5")
+                                    page.wait_for_timeout(150)
+                                    check_view("analytics:zscore:weight_to")
+                                z_show = page.locator('#zShowModeSwitch button[data-zshow="z"]')
+                                if z_show.count() > 0:
+                                    z_show.click()
+                                    page.wait_for_timeout(150)
+                                    check_view("analytics:zscore:show_z")
+                                pos_sel = page.locator("#zPosSelect")
+                                if pos_sel.count() > 0:
+                                    pos_sel.select_option("PG")
+                                    page.wait_for_timeout(150)
+                                    check_view("analytics:zscore:pos_PG")
+                                    pos_sel.select_option("ALL")
+                                m1_btn = page.locator('#zModelSwitch button[data-zmodel="minus1"]')
+                                if m1_btn.count() > 0:
+                                    m1_btn.click()
+                                    page.wait_for_timeout(150)
+                                    check_view("analytics:zscore:minus1")
+                                l7_btn = page.locator('#zWindowSwitch button[data-zwin="l7"]')
+                                if l7_btn.count() > 0:
+                                    l7_btn.click()
+                                    page.wait_for_timeout(150)
+                                    check_view("analytics:zscore:l7")
                             elif sub == "trade":
+                                tf_btn = page.locator("[data-apply-trade-match]").first
+                                if tf_btn.count() > 0:
+                                    tf_btn.click()
+                                    page.wait_for_timeout(180)
+                                    check_view("analytics:trade:trade_finder_apply")
                                 chk_a = page.locator('input[data-trade-side="A"]').first
                                 chk_b = page.locator('input[data-trade-side="B"]').first
                                 if chk_a.count() > 0 and chk_b.count() > 0:
