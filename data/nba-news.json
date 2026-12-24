@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 09:04 (TST)",
+  "updatedAt": "2026-12-24 09:19 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -157,6 +157,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Miles Bridges: Available to play",
+      "summary": "Bridges (foot) is available for Wednesday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/miles-bridges-4383",
+      "publishedAt": "12/23 13:10",
+      "ts": 1798002600.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Miles Bridges",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Ivica Zubac: Gets green light Wednesday",
+      "summary": "Zubac (ankle) is available for Wednesday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ivica-zubac-3888",
+      "publishedAt": "12/23 13:04",
+      "ts": 1798002240.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Ivica Zubac",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Keegan Murray: Out at least one more week",
       "summary": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699",
@@ -205,42 +241,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Grayson Allen: Returns Wednesday",
-      "summary": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454",
-      "publishedAt": "12/23 12:46",
-      "ts": 1798001160.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Grayson Allen",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Gillespie: Ruled out for Wednesday",
-      "summary": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732",
-      "publishedAt": "12/23 12:24",
-      "ts": 1797999840.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Collin Gillespie",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
