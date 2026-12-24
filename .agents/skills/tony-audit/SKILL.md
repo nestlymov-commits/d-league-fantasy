@@ -65,11 +65,12 @@ description: >-
 
 ### 9. 雲端排程健康度巡檢（Ops Watch）與前端 E2E 門神
 - 檢查 GitHub Actions 排程與最新 commit 時間戳是否正常推進、有無卡住或中斷：
+  - `sync-pregame-status.yml`（賽前黃金時段 06:00–11:40 TST 每 20 分鐘，其餘每 2 小時）
   - `sync-live-matchups.yml`（比賽時段 30 分鐘）
   - `sync-nba-news.yml`（每小時）
-  - `sync-yahoo-league.yml`（每 3 小時）
-  - `sync-career-history.yml`（每小時補齊 744 人，補滿後休眠）
-  - `tony-e2e-gate.yml`（前端與稽核檔異動時自動執行 Playwright 8 大頁籤 E2E 煙霧測試）
+  - `sync-yahoo-league.yml`（每 3 小時，含 `sync_recent_form.py` L7/L14 近況同步）
+  - `sync-career-history.yml`（每日 20:25 UTC = 04:25 TST 更新當季生涯列）
+  - `tony-e2e-gate.yml`（前端與稽核檔異動時自動執行 Playwright Option A 5 大頁籤、子分頁、預測器、L7/L14 與 PNG 圖卡 E2E 煙霧測試）
 - 檢查 `data/` 與 `docs/data/`（含 `.json` 與 `.js` fallback）內容完全同步，且未發生時間序列資料回滾（例如 12 隊累積得分倒退或球員庫人數腰斬）。
 
 ### 10. 隱私匿名與 Google Sheet 一致性／隔離紅線

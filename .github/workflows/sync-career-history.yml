@@ -2,8 +2,8 @@ name: Backfill NBA Career Season History (Incremental)
 
 on:
   schedule:
-    # Runs hourly at :40 UTC (fetches 60 remaining players/run until all 744 are completed, then becomes a <2s no-op)
-    - cron: "40 * * * *"
+    # All 744 players are backfilled; run once daily at 20:25 UTC (04:25 TST) to keep current-season rows fresh without hourly rebuild noise
+    - cron: "25 20 * * *"
   workflow_dispatch:
     inputs:
       batch_size:

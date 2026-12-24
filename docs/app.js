@@ -28,6 +28,9 @@
     schedule: null,
     playerAnalytics: null,
     pregame: null,
+    recentForm: null,
+    secondaryLoaded: false,
+    secondaryPromise: null,
     playerIdMap: new Map(),
     playerTeamMap: new Map(),
     activeTab: "today", // "today" | "league" | "market" | "analytics" | "keepers"
@@ -38,6 +41,7 @@
     trendFilter: "top6", // "top6" | "bubble" | "all"
     trendFocusId: null,
     matchupWeek: 9,
+    matchupViewMode: "live", // "live" | "projected"
     analyticsMode: "profile", // "profile" | "h2h" | "heatmap" | "zscore" | "trade"
     selectedTeamId: null,
     rememberTeam: false,
@@ -68,7 +72,9 @@
     waiverSearch: "",
     waiverScope: "top75", // "top75" | "all"
     waiverLimit: 100,
-    waiverSubTab: "radar", // "radar" | "trends" | "tx"
+    waiverSubTab: "radar", // "radar" | "form" | "trends" | "tx" | "schedule"
+    formBoard: "hotFa", // "hotFa" | "hotRisers" | "coldOwned"
+    formWindow: "l7", // "l7" | "l14"
     trendBoard: "added", // "added" | "dropped" | "traded"
     trendAvailFilter: "all", // "all" | "available" | "owned"
     txTeamId: "ALL",
@@ -252,6 +258,27 @@
           </div>`).join("")
       : "";
 
+    const rf = state.recentForm?.byPlayer?.[String(playerName || "").toLowerCase()];
+    const rfHtml = rf && (rf.l7 || rf.l14)
+      ? (() => {
+          const isL7 = Boolean(rf.l7);
+          const w = isL7 ? rf.l7 : rf.l14;
+          const lbl = isL7 ? `近 7 天 (${w.gp}G)` : `近 14 天 (${w.gp}G)`;
+          const mpgD = isL7 ? rf.mpgDelta7 : rf.mpgDelta14;
+          const badge = rf.temp === "hot"
+            ? `<span class="pill pill-green">🔥 近期發燙${mpgD != null && mpgD >= 3 ? ` (+${mpgD}m)` : ""}</span>`
+            : rf.temp === "cold"
+              ? `<span class="pill pill-red">❄️ 近期低迷</span>`
+              : `<span class="pill pill-slate">近況平穩</span>`;
+          return `<div style="padding:7px 9px;border-radius:9px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.22);margin-bottom:8px;font-size:0.73rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:3px;flex-wrap:wrap;">
+              <strong style="color:#7dd3fc;">${lbl}｜Rank #${w.rank ?? "—"}</strong>${badge}
+            </div>
+            <div style="color:#cbd5e1;font-family:var(--font-num);">${w.mpg != null ? `${w.mpg}m · ` : ""}${fmtAvg(w.pts)}分 ${fmtAvg(w.reb)}板 ${fmtAvg(w.ast)}助 ${fmtAvg(w.tpm)}三分 · FG ${fmtPct(w.fgPct)}</div>
+          </div>`;
+        })()
+      : "";
+
     pop.innerHTML = `
       <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
         <div class="player-cell" style="gap:7px;">
@@ -260,7 +287,7 @@
         </div>
         <button type="button" class="btn" style="padding:2px 7px;font-size:0.68rem;" id="closePopBtn">✕</button>
       </div>
-      ${pgHtml}${newsHtml}`;
+      ${pgHtml}${rfHtml}${newsHtml}`;
 
     pop.hidden = false;
     const rect = anchorEl.getBoundingClientRect();
@@ -695,14 +722,18 @@
       const a = getTeamById(m.teamAId);
       const b = getTeamById(m.teamBId);
       const isFocused = focusTeam && (a.id === focusTeam.id || b.id === focusTeam.id);
-      const tight = tightestTwo(m.liveStatsA, m.liveStatsB);
+      const proj = projectWeekMatchup(m);
+      const tight = proj ? proj.flippable.slice(0, 2) : tightestTwo(m.liveStatsA, m.liveStatsB);
       return `
         <div class="daily-matchup-mini ${isFocused ? "focused-team" : ""}">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
             <div style="display:flex;align-items:center;gap:6px;min-width:0;">
               ${avatarImg(a)}<strong style="font-size:0.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(a.name)}</strong>
             </div>
-            <span class="pill pill-blue" style="font-family:var(--font-num);font-weight:800;">${m.scoreA} - ${m.scoreB}${m.ties ? ` - ${m.ties}` : ""}</span>
+            <div style="display:flex;align-items:center;gap:5px;flex-shrink:0;">
+              <span class="pill pill-blue" style="font-family:var(--font-num);font-weight:800;">${m.scoreA} - ${m.scoreB}${m.ties ? ` - ${m.ties}` : ""}</span>
+              ${proj ? `<span class="pill pill-purple" style="font-family:var(--font-num);font-weight:700;" title="週日結算預估比分（依剩餘出賽 ${proj.remStartsA.toFixed(0)} vs ${proj.remStartsB.toFixed(0)} 場模擬）">🔮 ${proj.scoreA}-${proj.scoreB}${proj.ties ? `-${proj.ties}` : ""}</span>` : ""}
+            </div>
             <div style="display:flex;align-items:center;gap:6px;min-width:0;">
               <strong style="font-size:0.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(b.name)}</strong>${avatarImg(b)}
             </div>
@@ -711,7 +742,7 @@
             <div style="display:flex;gap:5px;flex-wrap:wrap;">
               ${tight.map((t) => `<span class="pill pill-amber" style="font-size:0.68rem;">🔥 ${esc(t.label)}</span>`).join("")}
             </div>
-            <button class="btn" style="padding:2px 8px;font-size:0.69rem;" data-open-matchups="1">看 9-Cat 細節 →</button>
+            <button class="btn" style="padding:2px 8px;font-size:0.69rem;" data-open-matchups="1">看 9-Cat 預測 →</button>
           </div>
         </div>`;
     }).join("");
@@ -761,7 +792,10 @@
               <h3 class="section-title">⚔️ Week ${meta.currentWeek} 即時比分焦點（標註咬最緊 2 項）</h3>
               <p class="section-sub">一眼找出本週最關鍵的翻盤項目，決定今天該補哪一類球員。</p>
             </div>
-            <button class="btn" data-open-matchups="1">完整對戰看板 →</button>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn" id="openReportCardBtn" style="padding:5px 10px;font-size:0.75rem;">🖼️ 戰報圖卡</button>
+              <button class="btn" data-open-matchups="1">完整對戰看板 →</button>
+            </div>
           </div>
           <div style="display:flex;flex-direction:column;gap:8px;">${miniMatchups}</div>
         </section>
@@ -999,20 +1033,154 @@
     `;
   }
 
+  // ---------- WEEK SUNDAY 9-CAT MATCHUP PROJECTOR ----------
+  function projectWeekMatchup(m) {
+    const grid = state.schedule && state.schedule.currentWeekGrid;
+    if (!grid || !Array.isArray(grid.days) || !Array.isArray(grid.teams) || !m.liveStatsA || !m.liveStatsB) return null;
+    if (state.schedule.currentWeek && m.week && Number(state.schedule.currentWeek) !== Number(m.week)) return null;
+    const teamA = getTeamById(m.teamAId);
+    const teamB = getTeamById(m.teamBId);
+    if (!teamA || !teamB) return null;
+
+    const schedByNba = new Map(grid.teams.map((x) => [x.team, x.days || []]));
+    const pg = state.pregame || {};
+    const pgStatusByName = new Map((pg.injuries || []).map((x) => [String(x.player || "").toLowerCase(), String(x.status || "")]));
+    const gameStateByDateTeam = new Map();
+    if (pg.slateDateEst && Array.isArray(pg.games)) {
+      for (const g of pg.games) {
+        if (g.away) gameStateByDateTeam.set(`${pg.slateDateEst}|${g.away}`, g.state || "pre");
+        if (g.home) gameStateByDateTeam.set(`${pg.slateDateEst}|${g.home}`, g.state || "pre");
+      }
+    }
+
+    const projectSide = (team, live) => {
+      const add = { fgm: 0, fga: 0, ftm: 0, fta: 0, tpm: 0, pts: 0, reb: 0, ast: 0, st: 0, blk: 0, to: 0 };
+      let remStarts = 0;
+      const eligible = (team.roster || [])
+        .filter((p) => p.slot !== "IL" && p.avg && p.avg.pts != null)
+        .map((p) => {
+          const pgSt = pgStatusByName.get(String(p.player || "").toLowerCase()) || "";
+          let avail = 1.0;
+          if (isOutStatus(p.status) || p.status === "NA" || /\b(out|ofs|suspend)/i.test(pgSt)) avail = 0;
+          else if (p.status === "D" || /\bdoubtful\b/i.test(pgSt)) avail = 0.25;
+          else if (isQStatus(p.status) || /(questionable|day-to-day|gtd)/i.test(pgSt)) avail = 0.65;
+          return { p, avail };
+        })
+        .filter((x) => x.avail > 0);
+
+      grid.days.forEach((day, dIdx) => {
+        if (day.isPast) return;
+        const playingToday = [];
+        for (const item of eligible) {
+          const nbaDays = schedByNba.get(item.p.nbaTeam);
+          if (!nbaDays || !nbaDays[dIdx]) continue;
+          const gState = gameStateByDateTeam.get(`${day.date}|${item.p.nbaTeam}`);
+          if (gState === "post") continue; // already counted in liveStats
+          const gWeight = gState === "in" ? 0.5 : 1.0;
+          playingToday.push({ p: item.p, weight: item.avail * gWeight });
+        }
+        // D-League daily active roster cap: max 11 starters per day
+        playingToday.sort((x, y) => (x.p.rank ?? 999) - (y.p.rank ?? 999));
+        for (const starter of playingToday.slice(0, 11)) {
+          const a = starter.p.avg;
+          const w = starter.weight;
+          remStarts += w;
+          add.fgm += (a.fgm || 0) * w;
+          add.fga += (a.fga || 0) * w;
+          add.ftm += (a.ftm || 0) * w;
+          add.fta += (a.fta || 0) * w;
+          add.tpm += (a.tpm || 0) * w;
+          add.pts += (a.pts || 0) * w;
+          add.reb += (a.reb || 0) * w;
+          add.ast += (a.ast || 0) * w;
+          add.st += (a.st || 0) * w;
+          add.blk += (a.blk || 0) * w;
+          add.to += (a.to || 0) * w;
+        }
+      });
+
+      const fgm = (live.fgm || 0) + add.fgm;
+      const fga = (live.fga || 0) + add.fga;
+      const ftm = (live.ftm || 0) + add.ftm;
+      const fta = (live.fta || 0) + add.fta;
+      return {
+        remStarts,
+        stats: {
+          fgm, fga, fgPct: fga > 0 ? fgm / fga : live.fgPct,
+          ftm, fta, ftPct: fta > 0 ? ftm / fta : live.ftPct,
+          tpm: (live.tpm || 0) + add.tpm,
+          pts: (live.pts || 0) + add.pts,
+          reb: (live.reb || 0) + add.reb,
+          ast: (live.ast || 0) + add.ast,
+          st: (live.st || 0) + add.st,
+          blk: (live.blk || 0) + add.blk,
+          to: (live.to || 0) + add.to,
+        },
+      };
+    };
+
+    const sideA = projectSide(teamA, m.liveStatsA);
+    const sideB = projectSide(teamB, m.liveStatsB);
+
+    let scoreA = 0, scoreB = 0, ties = 0;
+    const flippable = [];
+    const swingScales = { fgPct: 0.012, ftPct: 0.018, tpm: 2.2, pts: 18, reb: 7, ast: 5, st: 1.5, blk: 1.2, to: 2.5 };
+
+    for (const cat of CATS) {
+      const cmp = compareStatObjects(cat, sideA.stats, sideB.stats);
+      if (cmp > 0) scoreA++;
+      else if (cmp < 0) scoreB++;
+      else ties++;
+      const va = exactStatValue(cat, sideA.stats);
+      const vb = exactStatValue(cat, sideB.stats);
+      if (va != null && vb != null) {
+        const absDiff = Math.abs(va - vb);
+        const norm = absDiff / (swingScales[cat.key] || 2);
+        const diffTxt = absDiff < 1e-9
+          ? "預估平手"
+          : (cat.key === "fgPct" || cat.key === "ftPct")
+            ? `預估差 ${(absDiff * 100).toFixed(1)}%`
+            : `預估差 ${absDiff.toFixed(1)}`;
+        flippable.push({
+          cat: cat.label,
+          label: `${cat.label} ${diffTxt}`,
+          leader: cmp > 0 ? teamA.name : cmp < 0 ? teamB.name : "平手",
+          norm,
+        });
+      }
+    }
+    flippable.sort((x, y) => x.norm - y.norm);
+
+    return {
+      scoreA, scoreB, ties,
+      remStartsA: sideA.remStarts,
+      remStartsB: sideB.remStarts,
+      statsA: sideA.stats,
+      statsB: sideB.stats,
+      flippable,
+    };
+  }
+
   // ---------- TAB 2: MATCHUPS (WEEK 9 LIVE + WEEK 1-8 ARCHIVE) ----------
-  function buildBoxScoreTable(teamA, teamB, stA, stB) {
+  function buildBoxScoreTable(teamA, teamB, stA, stB, isProjected = false) {
     if (!stA || !stB) return "";
+    const fmtVal = (cat, v) => {
+      if (v == null) return "—";
+      if (!isProjected || cat.key === "fgPct" || cat.key === "ftPct") return cat.format(v);
+      return Number(v).toFixed(1);
+    };
     const cellPair = (cat) => {
       const a = stA[cat.key];
       const b = stB[cat.key];
       const cmp = compareStatObjects(cat, stA, stB);
       const clsA = cmp > 0 ? "win-cell" : cmp === 0 ? "tie-cell" : "";
       const clsB = cmp < 0 ? "win-cell" : cmp === 0 ? "tie-cell" : "";
-      const subA = cat.key === "fgPct" && stA.fga != null ? `<span class="box-sub">${stA.fgm}/${stA.fga}</span>` : cat.key === "ftPct" && stA.fta != null ? `<span class="box-sub">${stA.ftm}/${stA.fta}</span>` : "";
-      const subB = cat.key === "fgPct" && stB.fga != null ? `<span class="box-sub">${stB.fgm}/${stB.fga}</span>` : cat.key === "ftPct" && stB.fta != null ? `<span class="box-sub">${stB.ftm}/${stB.fta}</span>` : "";
+      const fNum = (n) => (isProjected ? Math.round(n) : n);
+      const subA = cat.key === "fgPct" && stA.fga != null ? `<span class="box-sub">${fNum(stA.fgm)}/${fNum(stA.fga)}</span>` : cat.key === "ftPct" && stA.fta != null ? `<span class="box-sub">${fNum(stA.ftm)}/${fNum(stA.fta)}</span>` : "";
+      const subB = cat.key === "fgPct" && stB.fga != null ? `<span class="box-sub">${fNum(stB.fgm)}/${fNum(stB.fga)}</span>` : cat.key === "ftPct" && stB.fta != null ? `<span class="box-sub">${fNum(stB.ftm)}/${fNum(stB.fta)}</span>` : "";
       return {
-        tdA: `<td class="${clsA}">${cat.format(a)}${subA}</td>`,
-        tdB: `<td class="${clsB}">${cat.format(b)}${subB}</td>`,
+        tdA: `<td class="${clsA}">${fmtVal(cat, a)}${subA}</td>`,
+        tdB: `<td class="${clsB}">${fmtVal(cat, b)}${subB}</td>`,
       };
     };
 
@@ -1076,26 +1244,30 @@
 
     let cardsHtml = "";
     if (isLiveWeek) {
+      const showProj = state.matchupViewMode === "projected";
       cardsHtml = week9Matchups.map((m) => {
         const a = getTeamById(m.teamAId);
         const b = getTeamById(m.teamBId);
-        const hasRem = (m.gamesRemA || 0) > 0 || (m.gamesRemB || 0) > 0;
-        const totalGames = Math.max(1, (m.gamesRemA || 0) + (m.gamesRemB || 0));
-        const pctA = Math.round(((m.gamesRemA || 0) / totalGames) * 100);
-        const diff = (m.gamesRemA || 0) - (m.gamesRemB || 0);
+        const proj = projectWeekMatchup(m);
+        const remA = proj ? proj.remStartsA : (m.gamesRemA || 0);
+        const remB = proj ? proj.remStartsB : (m.gamesRemB || 0);
+        const hasRem = remA > 0 || remB > 0;
+        const totalGames = Math.max(1, remA + remB);
+        const pctA = Math.round((remA / totalGames) * 100);
+        const diff = Math.round((remA - remB) * 10) / 10;
         const diffBadge = !hasRem
           ? `<span class="pill pill-slate">即時同步：${esc(String(meta.matchupsUpdatedAt || meta.lastUpdated || "").replace(/^2026-/, "").replace(" (TST)", ""))}</span>`
-          : diff === 0
-            ? `<span class="pill pill-slate">剩餘場次相同</span>`
+          : Math.abs(diff) < 0.2
+            ? `<span class="pill pill-slate">預計剩餘場次相當</span>`
             : diff > 0
-              ? `<span class="pill pill-blue">${esc(a.name)} +${diff} 場</span>`
-              : `<span class="pill pill-amber">${esc(b.name)} +${Math.abs(diff)} 場</span>`;
+              ? `<span class="pill pill-blue">${esc(a.name)} 預計 +${diff.toFixed(1)} 場</span>`
+              : `<span class="pill pill-amber">${esc(b.name)} 預計 +${Math.abs(diff).toFixed(1)} 場</span>`;
 
         const remBlock = hasRem
           ? `<div class="games-bar-block">
               <div class="games-bar-labels">
-                <span style="color:#7dd3fc">剩餘出賽：<strong>${m.gamesRemA}</strong> 場</span>
-                <span style="color:#fcd34d">剩餘出賽：<strong>${m.gamesRemB}</strong> 場</span>
+                <span style="color:#7dd3fc">預計剩餘出賽：<strong>${remA.toFixed(1)}</strong> 場</span>
+                <span style="color:#fcd34d">預計剩餘出賽：<strong>${remB.toFixed(1)}</strong> 場</span>
               </div>
               <div class="games-bar-track">
                 <div class="games-bar-a" style="width:${pctA}%"></div>
@@ -1104,10 +1276,26 @@
             </div>`
           : "";
 
+        const projStrip = proj
+          ? `<div style="margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.3);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:0.74rem;">
+              <div>
+                <strong style="color:#ddd6fe;">🔮 週日結算預估：${proj.scoreA} - ${proj.scoreB}${proj.ties ? ` - ${proj.ties}` : ""}</strong>
+                <span style="color:var(--text-muted);margin-left:6px;">翻盤焦點：</span>
+                ${proj.flippable.slice(0, 2).map((f) => `<span class="pill pill-amber" style="font-size:0.68rem;margin-right:4px;">🔥 ${esc(f.label)}</span>`).join("")}
+              </div>
+            </div>`
+          : "";
+
+        const dispScoreA = showProj && proj ? proj.scoreA : m.scoreA;
+        const dispScoreB = showProj && proj ? proj.scoreB : m.scoreB;
+        const dispTies = showProj && proj ? proj.ties : m.ties;
+        const dispStA = showProj && proj ? proj.statsA : m.liveStatsA;
+        const dispStB = showProj && proj ? proj.statsB : m.liveStatsB;
+
         return `
           <article class="matchup-card">
             <div class="matchup-top">
-              <span class="pill pill-green">● LIVE · ${esc(m.tag || "Week " + wk)}</span>
+              <span class="pill ${showProj ? "pill-purple" : "pill-green"}">${showProj ? "🔮 週日結算預測" : `● LIVE · ${esc(m.tag || "Week " + wk)}`}</span>
               ${diffBadge}
             </div>
             <div class="matchup-versus">
@@ -1116,16 +1304,17 @@
                 <div class="matchup-team-rec">#${a.rank} · ${a.wins}-${a.losses}-${a.ties}</div>
               </div>
               <div class="matchup-score-box">
-                <div class="matchup-score-num"><span style="color:#38bdf8">${m.scoreA}</span> - <span style="color:#fbbf24">${m.scoreB}</span></div>
-                <div class="matchup-score-sub">即時 9-Cat${m.ties ? `｜${m.ties} 平` : ""}</div>
+                <div class="matchup-score-num"><span style="color:#38bdf8">${dispScoreA}</span> - <span style="color:#fbbf24">${dispScoreB}</span></div>
+                <div class="matchup-score-sub">${showProj ? "預估週日 9-Cat" : "即時 9-Cat"}${dispTies ? `｜${dispTies} 平` : ""}</div>
               </div>
               <div class="matchup-team right">
                 <div class="matchup-team-head">${avatarImg(b)}<span class="matchup-team-name">${esc(b.name)}</span></div>
                 <div class="matchup-team-rec">#${b.rank} · ${b.wins}-${b.losses}-${b.ties}</div>
               </div>
             </div>
-            ${buildBoxScoreTable(a, b, m.liveStatsA, m.liveStatsB)}
+            ${buildBoxScoreTable(a, b, dispStA, dispStB, showProj && !!proj)}
             ${remBlock}
+            ${projStrip}
             <div class="matchup-actions">
               <button class="btn" data-compare-pair="${a.id},${b.id}">⚔️ 1v1 季數據比較</button>
               <a class="btn" href="${esc(m.matchupUrl)}" target="_blank" rel="noopener noreferrer">Yahoo 對戰頁 ↗</a>
@@ -1172,10 +1361,18 @@
     return `
       <div class="section-head">
         <div>
-          <h2 class="section-title">${isLiveWeek ? `Week ${wk} 即時對戰看板` : `Week ${wk} 歷史戰況回顧`}</h2>
+          <h2 class="section-title">${isLiveWeek ? `Week ${wk} 即時對戰＆週日結算預測${helpTip("結算預測公式：目前累積實戰數據 + 剩餘比賽日現役球員場均預期產出（每日嚴格套用 11 先發上限、排除 IL 與 Out 傷兵、GTD/Q 折算 0.65 場、進行中比賽折算 0.5 場，並以真實 FGM/FGA 與 FTM/FTA 加權重算命中率）。")}` : `Week ${wk} 歷史戰況回顧`}</h2>
           <p class="section-sub">${isLiveWeek ? esc(meta.statusNote) : `已完整收錄 Week 1～Week ${meta.completedWeeks || Math.max(1, curWk - 1)} 共 ${(weeklyMatchups || []).length} 場完整 9-Cat 單週盒狀數據（含 FGM/A、FTM/A）。`}</p>
         </div>
-        <button class="btn btn-primary" id="copyLineReportBtn">📋 複製 LINE 群組戰報</button>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          ${isLiveWeek ? `
+            <div class="segmented" id="matchupViewSwitch">
+              <button class="${state.matchupViewMode === "live" ? "active" : ""}" data-mview="live">● 即時累積</button>
+              <button class="${state.matchupViewMode === "projected" ? "active" : ""}" data-mview="projected">🔮 週日結算預測</button>
+            </div>` : ""}
+          <button class="btn" id="openReportCardBtn">🖼️ 下載戰報圖卡 (PNG)</button>
+          <button class="btn btn-primary" id="copyLineReportBtn">📋 複製 LINE 戰報</button>
+        </div>
       </div>
       <div class="week-selector-bar">${weekChips}</div>
       <div class="matchups-grid">${cardsHtml}</div>
@@ -1836,11 +2033,122 @@
         </div>
         <div class="segmented" id="waiverSubTabSwitch">
           <button class="${state.waiverSubTab === "radar" ? "active" : ""}" data-wtab="radar">🎯 抓放試算 & FA 池</button>
-          <button class="${state.waiverSubTab === "trends" ? "active" : ""}" data-wtab="trends">🔥 全球 Trends (${tSum.hotFaCount || 0} 熱 FA)</button>
+          <button class="${state.waiverSubTab === "form" ? "active" : ""}" data-wtab="form">🔥 L7/L14 近況</button>
+          <button class="${state.waiverSubTab === "trends" ? "active" : ""}" data-wtab="trends">📈 全球 Trends (${tSum.hotFaCount || 0} 熱 FA)</button>
           <button class="${state.waiverSubTab === "tx" ? "active" : ""}" data-wtab="tx">📋 本盟異動 (${totalTxBadgeCount})</button>
           <button class="${state.waiverSubTab === "schedule" ? "active" : ""}" data-wtab="schedule">📅 賽程 & 季後賽</button>
         </div>
       </div>`;
+
+    // ---- SUB-TAB: L7 / L14 RECENT FORM (HOT & COLD BREAKOUTS) ----
+    if (state.waiverSubTab === "form") {
+      const rf = state.recentForm;
+      if (!rf) {
+        return `${topToolbar}<section class="panel"><p style="color:var(--text-muted);">近 7/14 天熱度資料尚未同步。</p></section>`;
+      }
+      const winKey = state.formWindow === "l14" ? "l14" : "l7";
+      const isL14 = winKey === "l14";
+      const winLabel = isL14 ? "近 14 天 (L14)" : "近 7 天 (L7)";
+      const hotFaList = (isL14 ? (rf.hotFa14 || []) : (rf.hotFa || [])).filter((r) => r[winKey]);
+      const hotRisersList = (isL14 ? (rf.hotRisers14 || []) : (rf.hotRisers || [])).filter((r) => r[winKey]);
+      const coldOwnedList = (isL14 ? (rf.coldOwned14 || []) : (rf.coldOwned || [])).filter((r) => r[winKey]);
+      const boardMeta = {
+        hotFa: { list: hotFaList, title: `💎 ${winLabel} 最燙 FA 撿漏雷達（Top ${hotFaList.length}）`, desc: `本盟目前為自由球員、${winLabel}穩定出賽且無長傷／非現役的健康即戰力（已排除低迷冷卻球員），依 ${winLabel} 9-Cat 表現排序！` },
+        hotRisers: { list: hotRisersList, title: `🔥 ${winLabel} 全聯盟飆升榜（Hot Risers）`, desc: `${winLabel}排名明顯躍升或上場時間大幅增加的發燙球員，搶在盟友之前鎖定先發上位者。` },
+        coldOwned: { list: coldOwnedList, title: `❄️ ${winLabel} 近期低迷警示（Cold Owned）`, desc: `已被持有但${winLabel}排名大幅滑落或上場時間縮水的球員，可作為買低談判清單或陣容止損檢查。` },
+      };
+      const cur = boardMeta[state.formBoard] || boardMeta.hotFa;
+      const formRows = cur.list.map((r, idx) => {
+        const w = r[winKey];
+        if (!w) return "";
+        const rDelta = winKey === "l14" ? r.rankDelta14 : r.rankDelta7;
+        const mDelta = winKey === "l14" ? r.mpgDelta14 : r.mpgDelta7;
+        const rDeltaHtml = rDelta == null ? "—" : rDelta > 0 ? `<span class="delta-pos">+${rDelta} ↑</span>` : rDelta < 0 ? `<span class="delta-neg">${rDelta} ↓</span>` : `<span class="delta-zero">0</span>`;
+        const mDeltaHtml = mDelta == null ? "—" : mDelta > 0 ? `<span class="delta-pos">+${mDelta.toFixed(1)}m</span>` : mDelta < 0 ? `<span class="delta-neg">${mDelta.toFixed(1)}m</span>` : `<span class="delta-zero">0</span>`;
+        const ownerCell = r.isAvailable
+          ? `<button class="btn" style="padding:3px 9px;font-size:0.72rem;border-color:rgba(16,185,129,0.45);color:#6ee7b7;" data-jump-fa="${esc(r.player)}">FA · ⚡試算</button>`
+          : `<button class="team-name-btn" data-roster-team="${r.teamId}" style="font-size:0.78rem;color:#7dd3fc;">🏀 ${esc(r.owner)}</button>`;
+        const tempBadge = r.temp === "hot" ? `<span class="pill pill-green">🔥</span>` : r.temp === "cold" ? `<span class="pill pill-red">❄️</span>` : "";
+        return `
+          <tr>
+            <td class="align-left"><span class="rank-badge ${idx < 3 ? "top3" : ""}">${idx + 1}</span></td>
+            <td class="align-left">
+              <div class="player-cell">
+                ${playerAvatar(r.player, r.nbaTeam, "sm")}
+                <div>
+                  <div style="font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                    ${playerNameLink(r.player, r.yahooId)}${tempBadge}${r.status ? `<span class="pill ${isOutStatus(r.status) ? "pill-red" : "pill-amber"}">${esc(r.status)}</span>` : ""}
+                  </div>
+                  <div style="font-size:0.69rem;color:var(--text-muted);">${esc(r.nbaTeam)} · ${esc(r.positions)} · 季排 #${r.seasonRank ?? "—"}${playerExtLinks(r.player, r.yahooId)}</div>
+                </div>
+              </div>
+            </td>
+            <td class="align-left">${ownerCell}</td>
+            <td class="num"><strong>#${w.rank ?? "—"}</strong></td>
+            <td class="num">${rDeltaHtml}</td>
+            <td class="num">${w.gp}</td>
+            <td class="num">${w.mpg != null ? w.mpg.toFixed(1) : "—"}</td>
+            <td class="num">${mDeltaHtml}</td>
+            <td class="num">${fmtPct(w.fgPct)}</td>
+            <td class="num">${fmtPct(w.ftPct)}</td>
+            <td class="num">${fmtAvg(w.tpm)}</td>
+            <td class="num"><strong>${fmtAvg(w.pts)}</strong></td>
+            <td class="num">${fmtAvg(w.reb)}</td>
+            <td class="num">${fmtAvg(w.ast)}</td>
+            <td class="num">${fmtAvg(w.st)}</td>
+            <td class="num">${fmtAvg(w.blk)}</td>
+            <td class="num">${fmtAvg(w.to)}</td>
+          </tr>`;
+      }).join("");
+
+      return `
+        ${topToolbar}
+        <section class="panel">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">${cur.title}${helpTip("抓取 Yahoo 公開近 7 天 (S_AL7) 與近 14 天 (S_AL14) 場均實戰數據，與整季基準對比排名躍升幅度與上場時間暴漲幅度，幫你比盟友提早發現先發上位撿漏王。")}</h3>
+              <p class="section-sub">${cur.desc}｜更新：${esc(rf.updatedAt)}</p>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <div class="segmented" id="formBoardSwitch">
+                <button class="${state.formBoard === "hotFa" ? "active" : ""}" data-fboard="hotFa">💎 爆發 FA (${hotFaList.length})</button>
+                <button class="${state.formBoard === "hotRisers" ? "active" : ""}" data-fboard="hotRisers">🔥 全盟飆升 (${hotRisersList.length})</button>
+                <button class="${state.formBoard === "coldOwned" ? "active" : ""}" data-fboard="coldOwned">❄️ 近期低迷 (${coldOwnedList.length})</button>
+              </div>
+              <div class="segmented" id="formWindowSwitch">
+                <button class="${winKey === "l7" ? "active" : ""}" data-fwin="l7">近 7 天</button>
+                <button class="${winKey === "l14" ? "active" : ""}" data-fwin="l14">近 14 天</button>
+              </div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th class="align-left">#</th>
+                  <th class="align-left">球員</th>
+                  <th class="align-left">本盟歸屬</th>
+                  <th>${winLabel} 排</th>
+                  <th>vs 整季</th>
+                  <th>GP</th>
+                  <th>MPG</th>
+                  <th>時間 Δ</th>
+                  <th>FG%</th>
+                  <th>FT%</th>
+                  <th>3PTM</th>
+                  <th>PTS</th>
+                  <th>REB</th>
+                  <th>AST</th>
+                  <th>ST</th>
+                  <th>BLK</th>
+                  <th>TO</th>
+                </tr>
+              </thead>
+              <tbody>${formRows || `<tr><td colspan="17" style="text-align:center;color:var(--text-muted);padding:18px;">目前無符合條件球員。</td></tr>`}</tbody>
+            </table>
+          </div>
+        </section>`;
+    }
 
     // ---- SUB-TAB 4: NBA SCHEDULE GRID, LIGHT-NIGHT STREAMING & PLAYOFF W21-23 ----
     if (state.waiverSubTab === "schedule") {
@@ -2253,7 +2561,7 @@
     if (!state.waiverDropPlayer || !team.roster.some((p) => p.player === state.waiverDropPlayer)) {
       state.waiverDropPlayer = droppableRoster[0]?.player || null;
     }
-    if (!state.waiverAddPlayer || !allAvailPool.some((p) => p.player === state.waiverAddPlayer)) {
+    if (!state.waiverAddPlayer || (state.secondaryLoaded && !allAvailPool.some((p) => p.player === state.waiverAddPlayer))) {
       const firstHealthy = top75Pool.find((p) => !p.status) || top75Pool[0] || allAvailPool[0];
       state.waiverAddPlayer = firstHealthy?.player || null;
     }
@@ -3344,11 +3652,11 @@
     });
     root.querySelectorAll("[data-open-schedule]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.activeTab = "market";
-        state.marketSubTab = "waivers";
-        state.waiverSubTab = "schedule";
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        navigateWithSecondary(() => {
+          state.activeTab = "market";
+          state.marketSubTab = "waivers";
+          state.waiverSubTab = "schedule";
+        }, true);
       });
     });
 
@@ -3497,10 +3805,16 @@
       });
     });
 
-    // Matchup week switcher
+    // Matchup week & projection mode switchers
     root.querySelectorAll("[data-mweek]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.matchupWeek = Number(btn.dataset.mweek);
+        render();
+      });
+    });
+    root.querySelectorAll("#matchupViewSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.matchupViewMode = btn.dataset.mview;
         render();
       });
     });
@@ -3508,11 +3822,11 @@
     // Jump to team analytics
     root.querySelectorAll("[data-inspect-team]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.selectedTeamId = Number(btn.dataset.inspectTeam);
-        state.activeTab = "analytics";
-        state.analyticsMode = "profile";
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        navigateWithSecondary(() => {
+          state.selectedTeamId = Number(btn.dataset.inspectTeam);
+          state.activeTab = "analytics";
+          state.analyticsMode = "profile";
+        }, true);
       });
     });
 
@@ -3520,31 +3834,18 @@
     root.querySelectorAll("[data-compare-pair]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const [a, b] = btn.dataset.comparePair.split(",").map(Number);
-        state.h2hTeamAId = a;
-        state.h2hTeamBId = b;
-        state.activeTab = "analytics";
-        state.analyticsMode = "h2h";
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        navigateWithSecondary(() => {
+          state.h2hTeamAId = a;
+          state.h2hTeamBId = b;
+          state.activeTab = "analytics";
+          state.analyticsMode = "h2h";
+        }, true);
       });
     });
 
-    // Copy LINE report
-    document.getElementById("copyLineReportBtn")?.addEventListener("click", async () => {
-      const text = buildLineReportText();
-      try {
-        await navigator.clipboard.writeText(text);
-        showToast("已複製 LINE 群組即時戰報！");
-      } catch {
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        ta.remove();
-        showToast("已複製 LINE 群組即時戰報！");
-      }
-    });
+    // Copy LINE report & PNG Report Card
+    document.getElementById("openReportCardBtn")?.addEventListener("click", () => openReportCardModal());
+    document.getElementById("copyLineReportBtn")?.addEventListener("click", () => copyTextToClipboard(buildLineReportText(), "已複製 LINE 群組即時戰報！"));
 
     // Analytics sub-modes
     root.querySelectorAll("#analyticsModeSwitch button").forEach((btn) => {
@@ -3650,13 +3951,13 @@
     root.querySelectorAll("[data-roster-team]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const switchingTab = state.activeTab !== "market" || state.marketSubTab !== "rosters";
-        state.rosterTeamId = Number(btn.dataset.rosterTeam);
-        state.rosterViewMode = "team";
-        state.playerSearch = "";
-        state.activeTab = "market";
-        state.marketSubTab = "rosters";
-        render();
-        if (switchingTab) window.scrollTo({ top: 0, behavior: "smooth" });
+        navigateWithSecondary(() => {
+          state.rosterTeamId = Number(btn.dataset.rosterTeam);
+          state.rosterViewMode = "team";
+          state.playerSearch = "";
+          state.activeTab = "market";
+          state.marketSubTab = "rosters";
+        }, switchingTab);
       });
     });
     root.querySelectorAll("#rosterFilterSwitch button").forEach((btn) => {
@@ -3697,6 +3998,12 @@
         state.waiverSubTab = btn.dataset.wtab || btn.dataset.wtabJump;
         render();
       });
+    });
+    root.querySelectorAll("#formBoardSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => { state.formBoard = btn.dataset.fboard; render(); });
+    });
+    root.querySelectorAll("#formWindowSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => { state.formWindow = btn.dataset.fwin; render(); });
     });
     root.querySelectorAll("#trendBoardSwitch button").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -3813,14 +4120,15 @@
     });
     root.querySelectorAll("[data-jump-fa]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.waiverAddPlayer = btn.dataset.jumpFa;
-        state.waiverScope = "all";
-        state.waiverSubTab = "radar";
-        state.activeTab = "market";
-        state.marketSubTab = "waivers";
-        render();
-        window.scrollTo({ top: 0, behavior: "smooth" });
-        showToast(`已帶入 ${btn.dataset.jumpFa} 至抓放試算機`);
+        const targetPlayer = btn.dataset.jumpFa;
+        navigateWithSecondary(() => {
+          state.waiverAddPlayer = targetPlayer;
+          state.waiverScope = "all";
+          state.waiverSubTab = "radar";
+          state.activeTab = "market";
+          state.marketSubTab = "waivers";
+        }, true);
+        showToast(`已帶入 ${targetPlayer} 至抓放試算機`);
       });
     });
 
@@ -3849,67 +4157,331 @@
     }
   }
 
-  async function loadData() {
+  // ---------- WEEKLY REPORT PNG CARD GENERATOR (PURE HTML5 CANVAS, ZERO CORS) ----------
+  function closeReportCardModal() {
+    const modal = document.getElementById("reportCardModal");
+    if (modal) { modal.hidden = true; modal.innerHTML = ""; }
+  }
+
+  function renderWeeklyReportCanvas() {
+    const { teams, week9Matchups, meta } = state.data;
+    const W = 1080, H = 1350;
+    const canvas = document.createElement("canvas");
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext("2d");
+
+    const rrect = (x, y, w, h, r, fill, stroke) => {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+      if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+      if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = 2; ctx.stroke(); }
+    };
+    const clipTxt = (str, maxW) => {
+      let s = String(str || "");
+      while (s.length > 1 && ctx.measureText(s).width > maxW) s = s.slice(0, -1);
+      return s !== String(str || "") ? `${s}…` : s;
+    };
+
+    // Background gradient
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, "#0b1120");
+    bg.addColorStop(0.5, "#0f172a");
+    bg.addColorStop(1, "#020617");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle top amber glow bar
+    const topBar = ctx.createLinearGradient(0, 0, W, 0);
+    topBar.addColorStop(0, "#f59e0b");
+    topBar.addColorStop(0.5, "#38bdf8");
+    topBar.addColorStop(1, "#a855f7");
+    ctx.fillStyle = topBar;
+    ctx.fillRect(0, 0, W, 10);
+
+    // Header
+    ctx.fillStyle = "#fbbf24";
+    ctx.font = "900 24px 'Space Grotesk', 'Noto Sans TC', sans-serif";
+    ctx.fillText(`D-LEAGUE FANTASY BASKETBALL · ${meta.season || "2026-27"}`, 56, 74);
+
+    ctx.fillStyle = "#f8fafc";
+    ctx.font = "900 48px 'Noto Sans TC', 'Space Grotesk', sans-serif";
+    ctx.fillText(`WEEK ${meta.currentWeek} 即時戰報 & 週日結算預測`, 56, 134);
+
+    ctx.fillStyle = "#94a3b8";
+    ctx.font = "500 22px 'Space Grotesk', 'Noto Sans TC', sans-serif";
+    ctx.fillText(`更新時間：${meta.matchupsUpdatedAt || meta.lastUpdated || ""}｜12 隊 H2H 9-Cat`, 56, 174);
+
+    // Section 1: 6 Matchups
+    ctx.fillStyle = "#38bdf8";
+    ctx.font = "800 24px 'Noto Sans TC', sans-serif";
+    ctx.fillText("⚔️ 本週 6 組對戰即時比分 vs 週日結算預測", 56, 232);
+
+    let y = 254;
+    (week9Matchups || []).slice(0, 6).forEach((m) => {
+      const a = getTeamById(m.teamAId);
+      const b = getTeamById(m.teamBId);
+      const proj = projectWeekMatchup(m);
+      rrect(56, y, W - 112, 86, 16, "rgba(30, 41, 59, 0.72)", "rgba(148, 163, 184, 0.22)");
+
+      // Team A
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "800 25px 'Noto Sans TC', sans-serif";
+      ctx.textAlign = "left";
+      ctx.fillText(clipTxt(`#${a.rank} ${a.name}`, 300), 82, y + 39);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "600 18px 'Space Grotesk', sans-serif";
+      ctx.fillText(`${a.wins}-${a.losses}-${a.ties}`, 82, y + 68);
+
+      // Live score pill center
+      rrect(W / 2 - 110, y + 12, 220, 36, 10, "rgba(56, 189, 248, 0.16)", "rgba(56, 189, 248, 0.45)");
+      ctx.fillStyle = "#7dd3fc";
+      ctx.font = "900 24px 'Space Grotesk', sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(`LIVE ${m.scoreA} - ${m.scoreB}${m.ties ? `-${m.ties}` : ""}`, W / 2, y + 38);
+
+      if (proj) {
+        ctx.fillStyle = "#ddd6fe";
+        ctx.font = "700 18px 'Noto Sans TC', sans-serif";
+        ctx.fillText(`🔮 預估 ${proj.scoreA}-${proj.scoreB}${proj.ties ? `-${proj.ties}` : ""}｜${proj.flippable[0]?.cat || ""}膠著`, W / 2, y + 72);
+      }
+
+      // Team B
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "800 25px 'Noto Sans TC', sans-serif";
+      ctx.textAlign = "right";
+      ctx.fillText(clipTxt(`${b.name} #${b.rank}`, 300), W - 82, y + 39);
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "600 18px 'Space Grotesk', sans-serif";
+      ctx.fillText(`${b.wins}-${b.losses}-${b.ties}`, W - 82, y + 68);
+
+      ctx.textAlign = "left";
+      y += 98;
+    });
+
+    // Section 2: Top 6 Standings (left) + Weekly Highlights (right)
+    const sec2Y = y + 26;
+    rrect(56, sec2Y, 470, 380, 18, "rgba(15, 23, 42, 0.9)", "rgba(245, 158, 11, 0.32)");
+    ctx.fillStyle = "#fbbf24";
+    ctx.font = "800 24px 'Noto Sans TC', sans-serif";
+    ctx.fillText("🏆 季後賽前 6 強即時卡位", 80, sec2Y + 42);
+
+    let sy = sec2Y + 86;
+    teams.slice(0, 6).forEach((t) => {
+      ctx.fillStyle = t.rank <= 3 ? "#fbbf24" : "#94a3b8";
+      ctx.font = "900 22px 'Space Grotesk', sans-serif";
+      ctx.fillText(`#${t.rank}`, 82, sy);
+      ctx.fillStyle = "#f8fafc";
+      ctx.font = "700 22px 'Noto Sans TC', sans-serif";
+      ctx.fillText(clipTxt(t.name, 225), 130, sy);
+      ctx.fillStyle = "#34d399";
+      ctx.font = "700 21px 'Space Grotesk', sans-serif";
+      ctx.textAlign = "right";
+      ctx.fillText(`${t.wins}-${t.losses}-${t.ties} (${(t.pct * 100).toFixed(1)}%)`, 502, sy);
+      ctx.textAlign = "left";
+      sy += 48;
+    });
+
+    // Right box: Luck & Hot FA Breakouts
+    rrect(554, sec2Y, 470, 380, 18, "rgba(15, 23, 42, 0.9)", "rgba(56, 189, 248, 0.32)");
+    ctx.fillStyle = "#7dd3fc";
+    ctx.font = "800 24px 'Noto Sans TC', sans-serif";
+    ctx.fillText("🔥 本週焦點：賽程運氣 & 近期爆發 FA", 578, sec2Y + 42);
+
+    const luckTop = [...teams].sort((a, b) => b.scheduleLuck.luckDelta - a.scheduleLuck.luckDelta)[0];
+    const luckBot = [...teams].sort((a, b) => a.scheduleLuck.luckDelta - b.scheduleLuck.luckDelta)[0];
+
+    ctx.fillStyle = "#34d399";
+    ctx.font = "700 20px 'Noto Sans TC', sans-serif";
+    ctx.fillText(clipTxt(`🍀 最受眷顧：${luckTop.name} (${luckTop.scheduleLuck.luckDelta >= 0 ? "+" : ""}${luckTop.scheduleLuck.luckDelta.toFixed(1)} 勝)`, 424), 578, sec2Y + 90);
+
+    ctx.fillStyle = "#fb7185";
+    ctx.fillText(clipTxt(`💀 最背強運：${luckBot.name} (${luckBot.scheduleLuck.luckDelta.toFixed(1)} 勝)`, 424), 578, sec2Y + 132);
+
+    ctx.fillStyle = "#fbbf24";
+    ctx.font = "800 21px 'Noto Sans TC', sans-serif";
+    ctx.fillText("💎 近 7 天最燙 FA Top 4", 578, sec2Y + 190);
+
+    const hotList = (state.recentForm?.hotFa || []).slice(0, 4);
+    let fy = sec2Y + 230;
+    if (hotList.length) {
+      hotList.forEach((p, idx) => {
+        ctx.fillStyle = "#f8fafc";
+        ctx.font = "700 20px 'Noto Sans TC', sans-serif";
+        ctx.fillText(clipTxt(`${idx + 1}. ${p.player} (${p.nbaTeam})`, 255), 578, fy);
+        ctx.fillStyle = "#6ee7b7";
+        ctx.font = "700 18px 'Space Grotesk', sans-serif";
+        ctx.textAlign = "right";
+        ctx.fillText(`L7 #${p.l7?.rank ?? "—"} · ${fmtAvg(p.l7?.pts)}pt`, 1002, fy);
+        ctx.textAlign = "left";
+        fy += 36;
+      });
+    } else {
+      ctx.fillStyle = "#94a3b8";
+      ctx.font = "500 19px 'Noto Sans TC', sans-serif";
+      ctx.fillText("前往「市場與陣容 → L7/L14 近況」看完整名單", 578, fy);
+    }
+
+    // Footer
+    ctx.fillStyle = "#64748b";
+    ctx.font = "600 19px 'Space Grotesk', 'Noto Sans TC', sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("D-League Fantasy Official Hub · nestlymov-commits.github.io/d-league-fantasy", W / 2, H - 36);
+    ctx.textAlign = "left";
+
+    return canvas.toDataURL("image/png");
+  }
+
+  async function openReportCardModal() {
+    if (!state.secondaryLoaded && state.secondaryPromise) {
+      await state.secondaryPromise;
+    }
+    const modal = document.getElementById("reportCardModal");
+    if (!modal) return;
+    const dataUrl = renderWeeklyReportCanvas();
+    const wk = state.data?.meta?.currentWeek || 9;
+    const filename = `d-league-week${wk}-report.png`;
+
+    modal.innerHTML = `
+      <div class="modal-card" style="max-width:620px;text-align:center;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;">
+          <h3 style="font-size:1.05rem;font-weight:900;">🖼️ Week ${wk} 聯盟戰報圖卡（可直接分享到 LINE 群組）</h3>
+          <button type="button" class="btn" id="closeReportCardBtn">✕ 關閉</button>
+        </div>
+        <img src="${dataUrl}" alt="D-League Week ${wk} 戰報圖卡" class="report-card-preview" />
+        <p style="font-size:0.75rem;color:var(--text-muted);margin:10px 0 14px;">電腦點擊下方按鈕立即下載 PNG；手機可點擊下載或直接長按圖片儲存相簿傳至群組。</p>
+        <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="${dataUrl}" download="${filename}">💾 下載 PNG 圖卡</a>
+          <button type="button" class="btn" id="modalCopyLineBtn">📋 複製文字戰報</button>
+        </div>
+      </div>`;
+    modal.hidden = false;
+
+    document.getElementById("closeReportCardBtn")?.addEventListener("click", closeReportCardModal);
+    document.getElementById("modalCopyLineBtn")?.addEventListener("click", () => copyTextToClipboard(buildLineReportText(), "已複製 LINE 群組文字戰報！"));
+  }
+
+  async function copyTextToClipboard(text, successMsg) {
     try {
-      const resp = await fetch(`./data/league-data.json?t=${Date.now()}`, { cache: "no-store" });
+      await navigator.clipboard.writeText(text);
+      showToast(successMsg);
+    } catch {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+      showToast(successMsg);
+    }
+  }
+
+  function syncNavActiveVisual() {
+    document.querySelectorAll("#mainTabs .nav-tab").forEach((b) => {
+      const active = b.dataset.tab === state.activeTab;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-selected", active ? "true" : "false");
+    });
+  }
+
+  async function navigateWithSecondary(applyStateFn, scrollTop = false) {
+    applyStateFn();
+    syncNavActiveVisual();
+    if (!state.secondaryLoaded && state.secondaryPromise) {
+      const root = document.getElementById("appRoot");
+      if (root && state.activeTab !== "today") {
+        root.innerHTML = `<div class="loading-state">正在載入進階聯盟資料…</div>`;
+      }
+      await state.secondaryPromise;
+      if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
+      return; // hydrateSecondaryData() already called render() once on completion
+    }
+    render();
+    if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  // ---------- PROGRESSIVE DATA LOADING (FAST FIRST PAINT + FILE:// FALLBACK) ----------
+  const _loadedScripts = new Set();
+  function loadScriptOnce(src) {
+    if (_loadedScripts.has(src)) return Promise.resolve();
+    return new Promise((resolve) => {
+      const s = document.createElement("script");
+      s.src = src;
+      s.async = true;
+      s.onload = () => { _loadedScripts.add(src); resolve(); };
+      s.onerror = () => resolve();
+      document.head.appendChild(s);
+    });
+  }
+
+  async function loadJsonWithFallback(jsonPath, fallbackScript, globalKey) {
+    try {
+      const resp = await fetch(`${jsonPath}?t=${Date.now()}`, { cache: "no-store" });
       if (resp.ok) return await resp.json();
     } catch {}
-    if (window.__DLEAGUE_DATA__) return window.__DLEAGUE_DATA__;
-    throw new Error("無法載入聯盟資料檔");
+    if (!window[globalKey] && fallbackScript) {
+      await loadScriptOnce(fallbackScript);
+    }
+    return window[globalKey] || null;
+  }
+
+  async function loadData() {
+    const res = await loadJsonWithFallback("./data/league-data.json", "./data/league-data.js", "__DLEAGUE_DATA__");
+    if (res) return res;
+    throw new Error("無法讀取 league-data.json");
   }
 
   async function loadNews() {
-    try {
-      const resp = await fetch(`./data/nba-news.json?t=${Date.now()}`, { cache: "no-store" });
-      if (resp.ok) return await resp.json();
-    } catch {}
-    if (window.__DLEAGUE_NEWS__) return window.__DLEAGUE_NEWS__;
-    return { updatedAt: "尚未更新", sources: [], items: [], totalItems: 0, rosteredHits: 0, faHits: 0 };
+    const res = await loadJsonWithFallback("./data/nba-news.json", "./data/nba-news.js", "__DLEAGUE_NEWS__");
+    return res || { updatedAt: "尚未更新", sources: [], items: [], totalItems: 0, rosteredHits: 0, faHits: 0 };
   }
 
   async function loadAllPlayers() {
-    try {
-      const resp = await fetch(`./data/all-players.json?t=${Date.now()}`, { cache: "no-store" });
-      if (resp.ok) return await resp.json();
-    } catch {}
-    if (window.__DLEAGUE_ALL_PLAYERS__) return window.__DLEAGUE_ALL_PLAYERS__;
-    return null;
+    return loadJsonWithFallback("./data/all-players.json", "./data/all-players.js", "__DLEAGUE_ALL_PLAYERS__");
   }
 
   async function loadTrends() {
-    try {
-      const resp = await fetch(`./data/trends.json?t=${Date.now()}`, { cache: "no-store" });
-      if (resp.ok) return await resp.json();
-    } catch {}
-    if (window.__DLEAGUE_TRENDS__) return window.__DLEAGUE_TRENDS__;
-    return null;
+    return loadJsonWithFallback("./data/trends.json", "./data/trends.js", "__DLEAGUE_TRENDS__");
   }
 
   async function loadSchedule() {
-    try {
-      const resp = await fetch(`./data/nba-schedule.json?t=${Date.now()}`, { cache: "no-store" });
-      if (resp.ok) return await resp.json();
-    } catch {}
-    if (window.__DLEAGUE_SCHEDULE__) return window.__DLEAGUE_SCHEDULE__;
-    return null;
+    return loadJsonWithFallback("./data/nba-schedule.json", "./data/nba-schedule.js", "__DLEAGUE_SCHEDULE__");
   }
 
   async function loadPlayerAnalytics() {
-    try {
-      const resp = await fetch(`./data/player-analytics.json?t=${Date.now()}`, { cache: "no-store" });
-      if (resp.ok) return await resp.json();
-    } catch {}
-    if (window.__DLEAGUE_ANALYTICS__) return window.__DLEAGUE_ANALYTICS__;
-    return null;
+    return loadJsonWithFallback("./data/player-analytics.json", "./data/player-analytics.js", "__DLEAGUE_ANALYTICS__");
   }
 
   async function loadPregame() {
-    try {
-      const resp = await fetch(`./data/pregame-status.json?t=${Date.now()}`, { cache: "no-store" });
-      if (resp.ok) return await resp.json();
-    } catch {}
-    if (window.__DLEAGUE_PREGAME__) return window.__DLEAGUE_PREGAME__;
-    return null;
+    return loadJsonWithFallback("./data/pregame-status.json", "./data/pregame-status.js", "__DLEAGUE_PREGAME__");
+  }
+
+  async function loadRecentForm() {
+    return loadJsonWithFallback("./data/recent-form.json", "./data/recent-form.js", "__DLEAGUE_RECENT_FORM__");
+  }
+
+  async function hydrateSecondaryData() {
+    const [news, allPlayers, trends, playerAnalytics, recentForm] = await Promise.all([
+      loadNews(), loadAllPlayers(), loadTrends(), loadPlayerAnalytics(), loadRecentForm(),
+    ]);
+    state.news = news;
+    state.allPlayers = allPlayers;
+    state.trends = trends;
+    state.playerAnalytics = playerAnalytics;
+    state.recentForm = recentForm;
+    state.secondaryLoaded = true;
+    rebuildPlayerLookups();
+    // Always refresh #appRoot once secondary datasets arrive (updates Today Hub news + 📈生涯 buttons + active tabs without disturbing <header> search input)
+    render();
+    const searchInput = document.getElementById("globalPlayerSearch");
+    if (searchInput && searchInput.value.trim()) searchInput.dispatchEvent(new Event("input"));
   }
 
   function applyFocusTeam(teamIdOrNull, persist = false) {
@@ -3946,9 +4518,15 @@
     const drop = document.getElementById("globalSearchDropdown");
     if (!input || !drop) return;
 
-    const renderDrop = (rawQ) => {
+    const renderDrop = async (rawQ) => {
       const q = String(rawQ || "").trim().toLowerCase();
       if (!q) { drop.hidden = true; drop.innerHTML = ""; return; }
+      if (!state.secondaryLoaded && state.secondaryPromise) {
+        drop.innerHTML = `<div style="padding:10px;text-align:center;color:var(--text-muted);font-size:0.8rem;">載入全聯盟 744 位球員索引中…</div>`;
+        drop.hidden = false;
+        await state.secondaryPromise;
+        if (input.value.trim().toLowerCase() !== q) return;
+      }
       const list = (state.allPlayers && state.allPlayers.players) || [];
       const playingSet = new Set(state.pregame?.playingTeams || []);
       const zById = new Map(((state.playerAnalytics && state.playerAnalytics.zPlayers) || []).map((x) => [String(x.yahooId || x.player), x]));
@@ -4034,10 +4612,15 @@
 
   async function init() {
     document.querySelectorAll("#mainTabs .nav-tab").forEach((btn) => {
-      btn.addEventListener("click", () => { state.activeTab = btn.dataset.tab; render(); });
+      btn.addEventListener("click", () => {
+        navigateWithSecondary(() => { state.activeTab = btn.dataset.tab; });
+      });
     });
     document.getElementById("careerModal")?.addEventListener("click", (e) => {
       if (e.target.id === "careerModal") closeCareerModal();
+    });
+    document.getElementById("reportCardModal")?.addEventListener("click", (e) => {
+      if (e.target.id === "reportCardModal") closeReportCardModal();
     });
     const popEl = document.getElementById("playerPopover");
     if (popEl) {
@@ -4045,20 +4628,17 @@
       popEl.addEventListener("mouseleave", () => { _popoverHideTimer = setTimeout(hidePlayerPopover, 180); });
     }
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") { closeCareerModal(); hidePlayerPopover(); }
+      if (e.key === "Escape") { closeCareerModal(); closeReportCardModal(); hidePlayerPopover(); }
     });
 
     try {
-      const [data, news, allPlayers, trends, schedule, playerAnalytics, pregame] = await Promise.all([
-        loadData(), loadNews(), loadAllPlayers(), loadTrends(), loadSchedule(), loadPlayerAnalytics(), loadPregame(),
+      // Phase 1: Critical core datasets ONLY for blazing-fast mobile first paint
+      const [data, schedule, pregame] = await Promise.all([
+        loadData(), loadSchedule(), loadPregame(),
       ]);
       data.teams.sort((a, b) => a.rank - b.rank);
       state.data = data;
-      state.news = news;
-      state.allPlayers = allPlayers;
-      state.trends = trends;
       state.schedule = schedule;
-      state.playerAnalytics = playerAnalytics;
       state.pregame = pregame;
       rebuildPlayerLookups();
 
@@ -4093,6 +4673,8 @@
       state.tradeTeamBId = data.teams.find((t) => t.id !== state.tradeTeamAId)?.id ?? data.teams[1].id;
 
       render();
+      // Phase 2: Hydrate secondary heavy datasets in the background without blocking first paint
+      state.secondaryPromise = hydrateSecondaryData();
     } catch (err) {
       const root = document.getElementById("appRoot");
       if (root) root.innerHTML = `<div class="panel" style="text-align:center;color:#fb7185;">載入資料失敗：${esc(err.message)}</div>`;

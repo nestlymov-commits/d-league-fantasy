@@ -6,6 +6,12 @@
   <title>D-League Fantasy Basketball｜2026–27 聯盟官網與 GM 戰情室</title>
   <meta name="description" content="Yahoo Fantasy Basketball D-League（2026–27 賽季）12 隊 H2H 9-Cat 今日 GM 戰情室、賽前傷兵速報、即時對戰、9-Cat Punt Z-Score、加權交易與抓放試算機、Keeper 規章與名人堂。" />
   <meta name="theme-color" content="#0b0f17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="D-League" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
@@ -35,7 +41,7 @@
           <div class="brand-title-row">
             <h1>D-LEAGUE</h1>
             <span class="season-pill" id="seasonPill">2026–27</span>
-            <span class="week-pill" id="weekPill">Week 9</span>
+            <span class="week-pill" id="weekPill">Week —</span>
           </div>
           <p class="brand-sub">Yahoo Fantasy Basketball · 12 隊 H2H 9-Cat 聯盟中心</p>
         </div>
@@ -89,15 +95,13 @@
   </footer>
 
   <div class="modal-backdrop" id="careerModal" hidden></div>
+  <div class="modal-backdrop" id="reportCardModal" hidden></div>
   <div class="player-popover" id="playerPopover" hidden role="tooltip"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- Core first-paint offline fallbacks; secondary heavy datasets load progressively in app.js -->
   <script src="./data/league-data.js"></script>
-  <script src="./data/nba-news.js"></script>
-  <script src="./data/all-players.js"></script>
-  <script src="./data/trends.js"></script>
   <script src="./data/nba-schedule.js"></script>
-  <script src="./data/player-analytics.js"></script>
   <script src="./data/pregame-status.js"></script>
   <script src="./app.js"></script>
 </body>

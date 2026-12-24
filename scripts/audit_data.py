@@ -164,15 +164,17 @@ def main() -> None:
     for req_key in ("meta", "settings", "teams", "week9Matchups", "weeklyMatchups", "leagueLore", "faPool"):
         if req_key not in d:
             contract_errs.append(f"league-data missing key: {req_key}")
-    for fname in ("league-data.js", "nba-news.js", "all-players.js", "trends.js", "nba-schedule.js", "player-analytics.js", "pregame-status.js"):
+    for fname in ("league-data.js", "nba-news.js", "all-players.js", "trends.js", "nba-schedule.js", "player-analytics.js", "pregame-status.js", "recent-form.js"):
         fp = DOCS_DATA / fname
         if not fp.exists() or fp.stat().st_size < 100:
             contract_errs.append(f"docs/data/{fname} missing or empty")
 
-    # Verify cross-folder JSON sync & quality for nba-schedule.json and player-analytics.json
+    # Verify cross-folder JSON sync & quality for all core datasets (missing file = hard contract error)
     sched_path = DATA / "nba-schedule.json"
     docs_sched_path = DOCS_DATA / "nba-schedule.json"
-    if sched_path.exists():
+    if not sched_path.exists():
+        contract_errs.append("data/nba-schedule.json missing")
+    else:
         sc = json.loads(sched_path.read_text(encoding="utf-8"))
         if len(sc.get("currentWeekGrid", {}).get("teams", [])) != 30:
             contract_errs.append("nba-schedule currentWeekGrid teams != 30")
@@ -183,7 +185,9 @@ def main() -> None:
 
     pa_path = DATA / "player-analytics.json"
     docs_pa_path = DOCS_DATA / "player-analytics.json"
-    if pa_path.exists():
+    if not pa_path.exists():
+        contract_errs.append("data/player-analytics.json missing")
+    else:
         pa = json.loads(pa_path.read_text(encoding="utf-8"))
         zp = pa.get("zPlayers", [])
         if len(zp) < 700:
@@ -196,12 +200,32 @@ def main() -> None:
 
     pg_path = DATA / "pregame-status.json"
     docs_pg_path = DOCS_DATA / "pregame-status.json"
-    if pg_path.exists():
+    if not pg_path.exists():
+        contract_errs.append("data/pregame-status.json missing")
+    else:
         pg = json.loads(pg_path.read_text(encoding="utf-8"))
         if not isinstance(pg.get("injuries"), list) or not isinstance(pg.get("hoverByPlayer"), dict):
             contract_errs.append("pregame-status.json missing injuries/hoverByPlayer")
         if not docs_pg_path.exists() or json.loads(docs_pg_path.read_text(encoding="utf-8")).get("updatedAt") != pg.get("updatedAt"):
             contract_errs.append("pregame-status.json out of sync with docs/data/")
+
+    rf_path = DATA / "recent-form.json"
+    docs_rf_path = DOCS_DATA / "recent-form.json"
+    if not rf_path.exists():
+        contract_errs.append("data/recent-form.json missing")
+    else:
+        rf = json.loads(rf_path.read_text(encoding="utf-8"))
+        rf_sum = rf.get("summary") or {}
+        if (rf_sum.get("l7Count") or 0) < 100 or (rf_sum.get("l14Count") or 0) < 100:
+            contract_errs.append(f"recent-form.json sample too small: {rf_sum}")
+        if not isinstance(rf.get("hotFa"), list) or not isinstance(rf.get("byPlayer"), dict):
+            contract_errs.append("recent-form.json missing hotFa/byPlayer")
+        if not docs_rf_path.exists() or json.loads(docs_rf_path.read_text(encoding="utf-8")).get("updatedAt") != rf.get("updatedAt"):
+            contract_errs.append("recent-form.json out of sync with docs/data/")
+
+    for pwa_rel in ("manifest.json", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"):
+        if not (ROOT / "docs" / pwa_rel).exists():
+            contract_errs.append(f"Missing PWA asset docs/{pwa_rel}")
 
     # 9. Time-series anti-regression guard (compare against git HEAD snapshot when available)
     regression_errs = []

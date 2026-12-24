@@ -64,7 +64,13 @@ def main() -> None:
             url = f"http://127.0.0.1:{port}/index.html"
             page.goto(url, wait_until="domcontentloaded", timeout=25000)
             page.wait_for_selector("#appRoot section, #appRoot table", timeout=15000)
-            page.wait_for_timeout(600)
+            # Wait for background progressive hydration WITHOUT clicking any tab, verifying Today Hub news auto-hydrates
+            page.wait_for_timeout(900)
+            init_txt = page.inner_text("#appRoot")
+            if "全部動態 (0)" in init_txt or "目前篩選條件下沒有對應的 NBA 球員動態" in init_txt:
+                content_errors.append("[today:hydration] homepage news stayed empty after progressive load")
+            else:
+                print(f"  [OK] today:auto_hydration (chars={len(init_txt)})")
 
             def check_view(label: str) -> None:
                 body_txt = page.inner_text("#appRoot")
@@ -77,9 +83,9 @@ def main() -> None:
                     content_errors.append(f"[{label}] contains standalone NaN")
                 print(f"  [OK] {label} (chars={len(body_txt)})")
 
-            # Test global 744-player search dropdown
+            # Test global 744-player search dropdown (also exercises progressive background hydration)
             page.fill("#globalPlayerSearch", "Curry")
-            page.wait_for_timeout(200)
+            page.wait_for_timeout(450)
             gs_txt = page.inner_text("#globalSearchDropdown")
             if "Stephen Curry" not in gs_txt:
                 content_errors.append("[globalSearch] failed to match Stephen Curry")
@@ -87,6 +93,19 @@ def main() -> None:
                 print(f"  [OK] globalSearch (chars={len(gs_txt)})")
             page.fill("#globalPlayerSearch", "")
             page.wait_for_timeout(120)
+
+            # Test Weekly PNG Report Card generator modal
+            rc_btn = page.locator("#openReportCardBtn")
+            if rc_btn.count() > 0:
+                rc_btn.click()
+                page.wait_for_timeout(300)
+                rc_img = page.locator('#reportCardModal img[src^="data:image/png"]')
+                if rc_img.count() == 0:
+                    content_errors.append("[reportCardModal] failed to render PNG data URL")
+                else:
+                    print("  [OK] reportCardModal (PNG generated)")
+                page.click("#closeReportCardBtn")
+                page.wait_for_timeout(120)
 
             # Test local-only focus team selector switching & reset to neutral
             page.select_option("#globalTeamFocus", index=1)
@@ -119,13 +138,32 @@ def main() -> None:
                             btn.click()
                             page.wait_for_timeout(200)
                             check_view(f"league:{sub}")
+                            if sub == "matchups":
+                                proj_btn = page.locator('#matchupViewSwitch button[data-mview="projected"]')
+                                if proj_btn.count() > 0:
+                                    proj_btn.click()
+                                    page.wait_for_timeout(200)
+                                    check_view("league:matchups:projected")
+                                    if "預估週日 9-Cat" not in page.inner_text("#appRoot"):
+                                        content_errors.append("[league:matchups:projected] missing projected label")
                 elif tab_id == "market":
-                    for sub in ("trends", "tx", "schedule", "radar"):
+                    for sub in ("form", "trends", "tx", "schedule", "radar"):
                         btn = page.locator(f'#waiverSubTabSwitch button[data-wtab="{sub}"]')
                         if btn.count() > 0:
                             btn.click()
                             page.wait_for_timeout(200)
                             check_view(f"market:waivers:{sub}")
+                            if sub == "form":
+                                fwin = page.locator('#formWindowSwitch button[data-fwin="l14"]')
+                                if fwin.count() > 0:
+                                    fwin.click()
+                                    page.wait_for_timeout(150)
+                                    check_view("market:waivers:form:l14")
+                                fbrd = page.locator('#formBoardSwitch button[data-fboard="hotRisers"]')
+                                if fbrd.count() > 0:
+                                    fbrd.click()
+                                    page.wait_for_timeout(150)
+                                    check_view("market:waivers:form:hotRisers")
                     r_btn = page.locator('#marketSubSwitch button[data-msub="rosters"]')
                     if r_btn.count() > 0:
                         r_btn.click()
@@ -179,6 +217,12 @@ def main() -> None:
                                         tpunt.click()
                                         page.wait_for_timeout(150)
                                         check_view("analytics:trade:punt_to")
+
+            # Quick mobile viewport smoke check (390x844 iPhone)
+            page.set_viewport_size({"width": 390, "height": 844})
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(200)
+            check_view("mobile:today:390x844")
 
             browser.close()
     finally:

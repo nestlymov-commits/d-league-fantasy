@@ -1130,7 +1130,18 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   margin-bottom: 16px;
 }
 
-/* Responsive */
+.report-card-preview {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  border-radius: 14px;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
+  display: block;
+  margin: 0 auto;
+}
+
+/* Responsive & Mobile Touch Polish */
 @media (max-width: 1080px) {
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trend-grid { grid-template-columns: 1fr; }
@@ -1139,6 +1150,15 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   .trade-grid { grid-template-columns: 1fr; }
 }
 @media (max-width: 760px) {
+  .header-inner { gap: 10px; padding: 10px 0; }
+  .header-tools { width: 100%; }
+  .global-search-wrap { flex: 1 1 180px; }
+  .global-search-input { width: 100%; }
+  .focus-select { flex: 1 1 140px; max-width: none; }
+  .nav-inner { overflow-x: auto; flex-wrap: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .nav-inner::-webkit-scrollbar { display: none; }
+  .nav-tab { white-space: nowrap; flex-shrink: 0; padding: 10px 12px; font-size: 0.82rem; }
+  .table-wrap { -webkit-overflow-scrolling: touch; }
   .matchups-grid { grid-template-columns: 1fr; }
   .news-grid { grid-template-columns: 1fr; }
   .dropadd-bar { grid-template-columns: 1fr; }
@@ -1148,11 +1168,19 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   .rules-list { grid-template-columns: 1fr; }
   .clause-grid { grid-template-columns: 1fr; }
   .h2h-pickers { grid-template-columns: 1fr; }
+  .btn { min-height: 36px; }
 }
 @media (max-width: 480px) {
   .kpi-grid { grid-template-columns: 1fr; }
   .leaders-grid { grid-template-columns: 1fr; }
   .cat-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .panel { padding: 14px; }
+  .panel { padding: 13px; }
   .luck-row { grid-template-columns: 105px 1fr 68px; }
+  .box-table th:first-child,
+  .box-table td.team-col {
+    position: sticky;
+    left: 0;
+    background: #0f172a;
+    z-index: 2;
+  }
 }

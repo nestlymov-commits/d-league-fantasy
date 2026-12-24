@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="ball" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="172" fill="rgba(245,158,11,0.12)" stroke="url(#ball)" stroke-width="24"/>
+  <path d="M122 184 C194 214 318 214 390 184" fill="none" stroke="url(#ball)" stroke-width="20" stroke-linecap="round"/>
+  <path d="M122 328 C194 298 318 298 390 328" fill="none" stroke="url(#ball)" stroke-width="20" stroke-linecap="round"/>
+  <line x1="256" y1="84" x2="256" y2="428" stroke="url(#ball)" stroke-width="20"/>
+  <circle cx="256" cy="256" r="56" fill="#0f172a" stroke="#38bdf8" stroke-width="10"/>
+  <text x="256" y="276" text-anchor="middle" fill="#f8fafc" font-family="Arial, sans-serif" font-weight="900" font-size="64">D</text>
+</svg>

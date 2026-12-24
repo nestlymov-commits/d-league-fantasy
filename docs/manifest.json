@@ -1,0 +1,31 @@
+{
+  "name": "D-League Fantasy Basketball",
+  "short_name": "D-League",
+  "description": "Yahoo Fantasy Basketball D-League（2026–27 賽季）12 隊 H2H 9-Cat 今日 GM 戰情室、賽前傷兵速報、週日結算預測與策略分析工具。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
