@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 07:18 (TST)",
+  "updatedAt": "2026-12-25 07:53 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -416,13 +416,29 @@
     ]
   },
   "summary": {
-    "totalInjuries": 110,
-    "playingTodayInjuries": 30,
+    "totalInjuries": 111,
+    "playingTodayInjuries": 31,
     "playingTodayRostered": 11,
-    "hoverIndexedPlayers": 132,
+    "hoverIndexedPlayers": 133,
     "lastNightGames": 15
   },
   "injuries": [
+    {
+      "player": "Donte DiVincenzo",
+      "yahooId": "6028",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 730,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 07:22",
+      "ts": 1798154520.0,
+      "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City."
+    },
     {
       "player": "Bones Hyland",
       "yahooId": "6568",
@@ -435,9 +451,9 @@
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/25 07:05",
-      "ts": 1798153500.0,
-      "comment": "Hyland had 16 points (5-14 FG, 4-11 3Pt, 2-3 FT), three rebounds, one assist and two steals over 19 minutes during Wednesday's 104-96 victory over the Bucks."
+      "updatedAt": "12/25 07:09",
+      "ts": 1798153740.0,
+      "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
     },
     {
       "player": "Jonathan Kuminga",
@@ -451,25 +467,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/25 07:04",
-      "ts": 1798153440.0,
-      "comment": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks."
-    },
-    {
-      "player": "Donte DiVincenzo",
-      "yahooId": "6028",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 730,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/25 07:04",
-      "ts": 1798153440.0,
-      "comment": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report."
+      "updatedAt": "12/25 07:06",
+      "ts": 1798153560.0,
+      "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder."
     },
     {
       "player": "Anthony Edwards",
@@ -600,6 +600,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "DeMar DeRozan",
+      "yahooId": "4614",
+      "nbaTeam": "DEN",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 256,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 07:30",
+      "ts": 1798155000.0,
+      "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
+    },
+    {
       "player": "Terrence Shannon Jr.",
       "yahooId": "10280",
       "nbaTeam": "MIN",
@@ -611,9 +627,25 @@
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/25 07:03",
-      "ts": 1798153380.0,
-      "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+      "updatedAt": "12/25 07:12",
+      "ts": 1798153920.0,
+      "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
+    },
+    {
+      "player": "Joan Beringer",
+      "yahooId": "10460",
+      "nbaTeam": "MIN",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 192,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 07:06",
+      "ts": 1798153560.0,
+      "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
     },
     {
       "player": "Jaylin Williams",
@@ -774,22 +806,6 @@
       "updatedAt": "12/19 06:56",
       "ts": 1797634560.0,
       "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
-    },
-    {
-      "player": "Joan Beringer",
-      "yahooId": "10460",
-      "nbaTeam": "MIN",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 192,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/17 01:45",
-      "ts": 1797443100.0,
-      "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
     },
     {
       "player": "Jayden Quaintance",
@@ -2185,33 +2201,13 @@
     }
   ],
   "hoverByPlayer": {
-    "bones hyland": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/25 07:05",
-        "comment": "Hyland had 16 points (5-14 FG, 4-11 3Pt, 2-3 FT), three rebounds, one assist and two steals over 19 minutes during Wednesday's 104-96 victory over the Bucks."
-      },
-      "news": []
-    },
-    "jonathan kuminga": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/25 07:04",
-        "comment": "Kuminga totaled 23 points (9-14 FG, 2-4 3Pt, 3-5 FT), eight rebounds, two assists and two steals in 37 minutes during Wednesday's 104-96 win over the Bucks."
-      },
-      "news": []
-    },
     "donte divincenzo": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/25 07:04",
-        "comment": "DiVincenzo (Achilles) will make his season debut Friday against Oklahoma City, Shams Charania and Dave McMenamin of ESPN report."
+        "updatedAt": "12/25 07:22",
+        "comment": "DiVincenzo (Achilles) is listed as questionable for Friday's game against Oklahoma City."
       },
       "news": [
         {
@@ -2223,6 +2219,26 @@
           "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
         }
       ]
+    },
+    "bones hyland": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 07:09",
+        "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
+      },
+      "news": []
+    },
+    "jonathan kuminga": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/25 07:06",
+        "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder."
+      },
+      "news": []
     },
     "anthony edwards": {
       "pregame": {
@@ -2347,13 +2363,42 @@
       },
       "news": []
     },
+    "demar derozan": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 07:30",
+        "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/25 00:00",
+          "title": "DeMar DeRozan Removed Himself From Nuggets Game; Future In Denver In Doubt",
+          "summary": "DeMar DeRozan's future with the Denver Nuggets is in doubt after Friday's win at the Los Angeles Lakers. DeRozan played just over six minutes in the first half against the Lakers, then removed himself from the game. The Nuggets recent acquisitions of Rui Hachi",
+          "url": "https://basketball.realgm.com/wiretap/289098/DeMar-DeRozan-Removed-Himself-From-Nuggets-Game;-Future-In-Denver-In-Doubt"
+        }
+      ]
+    },
     "terrence shannon jr.": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/25 07:03",
-        "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+        "updatedAt": "12/25 07:12",
+        "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
+      },
+      "news": []
+    },
+    "joan beringer": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 07:06",
+        "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
       },
       "news": []
     },
@@ -2463,16 +2508,6 @@
         "playingToday": true,
         "updatedAt": "12/19 06:56",
         "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
-      },
-      "news": []
-    },
-    "joan beringer": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/17 01:45",
-        "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
       },
       "news": []
     },
@@ -3395,19 +3430,6 @@
         }
       ]
     },
-    "demar derozan": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/25 00:00",
-          "title": "DeMar DeRozan Removed Himself From Nuggets Game; Future In Denver In Doubt",
-          "summary": "DeMar DeRozan's future with the Denver Nuggets is in doubt after Friday's win at the Los Angeles Lakers. DeRozan played just over six minutes in the first half against the Lakers, then removed himself from the game. The Nuggets recent acquisitions of Rui Hachi",
-          "url": "https://basketball.realgm.com/wiretap/289098/DeMar-DeRozan-Removed-Himself-From-Nuggets-Game;-Future-In-Denver-In-Doubt"
-        }
-      ]
-    },
     "kevin durant": {
       "pregame": null,
       "news": [
@@ -3689,6 +3711,19 @@
           "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
           "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
           "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
+        }
+      ]
+    },
+    "mikel brown jr.": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/21 21:50",
+          "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
+          "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
+          "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/"
         }
       ]
     }
