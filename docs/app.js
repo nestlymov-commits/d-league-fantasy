@@ -48,7 +48,7 @@
   let CATS = DEFAULT_CATS.slice();
 
   const DEFAULT_LEAGUE_ID = "1116";
-  const PUBLIC_LEAGUE_API_BASE = "https://dleague-api-3hjikqh35a-as.a.run.app";
+  const PUBLIC_LEAGUE_API_BASE = "https://fb-yahoo-baskethub.cloud.run";
   const RECENT_LEAGUES_KEY = "dleague_recent_leagues_v1";
 
   const PALETTE = [

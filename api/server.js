@@ -174,6 +174,45 @@ async function getLeagueCoalesced(leagueId, forceRefresh) {
   }
 }
 
+app.set("trust proxy", 1);
+
+const MAX_RATE_KEYS = 1000;
+const LEAGUE_WINDOW_MS = 60 * 1000;
+const LEAGUE_MAX_PER_WINDOW = 20;
+const REFRESH_WINDOW_MS = 5 * 60 * 1000;
+const REFRESH_MAX_PER_WINDOW = 6;
+
+const leagueHits = new Map();
+const refreshHits = new Map();
+
+function pruneRateMap(map, now, windowMs) {
+  for (const [key, timestamps] of map.entries()) {
+    const active = timestamps.filter((t) => now - t < windowMs);
+    if (active.length) map.set(key, active);
+    else map.delete(key);
+  }
+  while (map.size > MAX_RATE_KEYS) {
+    const oldestKey = map.keys().next().value;
+    if (oldestKey === undefined) break;
+    map.delete(oldestKey);
+  }
+}
+
+function consumeRateSlot(map, key, maxCount, windowMs) {
+  const now = Date.now();
+  if (map.size > MAX_RATE_KEYS) {
+    pruneRateMap(map, now, windowMs);
+  }
+  const active = (map.get(key) || []).filter((t) => now - t < windowMs);
+  if (active.length >= maxCount) {
+    map.set(key, active);
+    return false;
+  }
+  active.push(now);
+  map.set(key, active);
+  return true;
+}
+
 // Permissive CORS for read-only public Yahoo league proxy (no cookies/auth)
 app.use((req, res, next) => {
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -196,6 +235,14 @@ app.get("/health", (_req, res) => {
 });
 
 app.get("/api/league", async (req, res) => {
+  const clientIp = req.ip || req.socket?.remoteAddress || "unknown";
+  if (!consumeRateSlot(leagueHits, clientIp, LEAGUE_MAX_PER_WINDOW, LEAGUE_WINDOW_MS)) {
+    res.setHeader("Retry-After", "60");
+    return res.status(429).json({
+      error: "RATE_LIMITED",
+      message: "查詢過於頻繁，請稍候 1 分鐘再試。",
+    });
+  }
   const leagueId = String(req.query.id || "").trim();
   if (!/^\d{1,10}$/.test(leagueId)) {
     return res.status(400).json({
@@ -204,6 +251,13 @@ app.get("/api/league", async (req, res) => {
     });
   }
   const forceRefresh = req.query.refresh === "1" || req.query.refresh === "true";
+  if (forceRefresh && !consumeRateSlot(refreshHits, clientIp, REFRESH_MAX_PER_WINDOW, REFRESH_WINDOW_MS)) {
+    res.setHeader("Retry-After", "60");
+    return res.status(429).json({
+      error: "RATE_LIMITED",
+      message: "查詢過於頻繁，請稍候 1 分鐘再試。",
+    });
+  }
   try {
     const result = await getLeagueCoalesced(leagueId, forceRefresh);
     res.setHeader("Cache-Control", "public, max-age=60");
