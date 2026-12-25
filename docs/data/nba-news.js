@@ -1,15 +1,26 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 23:47 (TST)",
+  "updatedAt": "2026-12-25 23:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 22,
-  "faHits": 7,
+  "rosteredHits": 23,
+  "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+      "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
+      "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
+      "publishedAt": "12/25 23:46",
+      "ts": 1798213590.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "CBS Sports",
       "title": "76ers vs. Lakers odds, picks, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
@@ -40,15 +51,22 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "CBS Sports",
-      "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-      "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
-      "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
-      "publishedAt": "12/25 21:48",
-      "ts": 1798206500.0,
+      "source": "Rotowire",
+      "title": "Tyrese Maxey: Shooting struggles continue in loss",
+      "summary": "Maxey finished with 17 points (6-18 FG, 0-5 3Pt, 5-7 FT), six rebounds, two assists, one block and one steal over 31 minutes during Wednesday's 124-97 loss to the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
+      "publishedAt": "12/25 15:52",
+      "ts": 1798185120.0,
       "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Tyrese Maxey",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -474,23 +492,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alex Caruso: Off injury report for Christmas Day",
-      "summary": "Caruso (ankle) is not listed on the injury report for Friday's game against Minnesota. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
-      "publishedAt": "12/24 10:12",
-      "ts": 1798078320.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Alex Caruso",
-          "status": "fa",
-          "rank": 119
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",
