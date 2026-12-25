@@ -1517,7 +1517,7 @@
       const markers = CATS.map((cat, i) => {
         const rk = analytics.catStats[cat.key].rankMap[t.id];
         const p = getPoint(i, rankToRatio(rk));
-        const val = formatCat(cat.key, t.totals[cat.key]);
+        const val = cat.format(t.stats[cat.key]);
         const tip = `${esc(t.name)} · ${cat.label}：#${rk}/12（${val}）`;
         if (shape === "diamond") {
           const d = 4.3;
@@ -1537,10 +1537,10 @@
   function buildRadarTableFallback(team, analytics, compareTeam = null) {
     const rows = CATS.map((cat) => {
       const rkA = analytics.catStats[cat.key].rankMap[team.id];
-      const valA = formatCat(cat.key, team.totals[cat.key]);
+      const valA = cat.format(team.stats[cat.key]);
       if (compareTeam) {
         const rkB = analytics.catStats[cat.key].rankMap[compareTeam.id];
-        const valB = formatCat(cat.key, compareTeam.totals[cat.key]);
+        const valB = cat.format(compareTeam.stats[cat.key]);
         return `<tr><td>${cat.label}</td><td>#${rkA} (${valA})</td><td>#${rkB} (${valB})</td></tr>`;
       }
       return `<tr><td>${cat.label}</td><td>#${rkA}/12</td><td>${valA}</td></tr>`;
