@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 23:54 (TST)",
+  "updatedAt": "2026-12-26 00:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -42,6 +42,78 @@
       "matchedPlayers": [
         {
           "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Matas Buzelis: Extends double-digit scoring streak",
+      "summary": "Buzelis notched 12 points (4-11 FG, 2-5 3Pt, 2-2 FT), four rebounds, two assists and one block over 22 minutes during Wednesday's 143-110 victory over Miami. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
+      "publishedAt": "12/25 16:54",
+      "ts": 1798188840.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Matas Buzelis",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Donovan Clingan: Defensive impact in overtime defeat",
+      "summary": "Clingan logged nine points (4-7 FG, 1-4 3Pt), six rebounds, one assist, three blocks and two steals across 31 minutes during Wednesday's 107-104 overtime loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
+      "publishedAt": "12/25 16:36",
+      "ts": 1798187760.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Donovan Clingan",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Limited production in blowout loss",
+      "summary": "Quickley closed Wednesday's 141-104 loss to Memphis with 12 points (3-6 FG, 2-5 3Pt, 4-4 FT), four rebounds and four assists in 21 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "12/25 16:22",
+      "ts": 1798186920.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Immanuel Quickley",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Joel Embiid: Ruled out for Christmas Day",
+      "summary": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
+      "publishedAt": "12/25 16:11",
+      "ts": 1798186260.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Joel Embiid",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
@@ -387,78 +459,6 @@
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Luka Doncic: Won't play Christmas Day",
-      "summary": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/24 13:18",
-      "ts": 1798089480.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Probable for Christmas Day",
-      "summary": "James (back) is probable for Friday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/24 13:08",
-      "ts": 1798088880.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Iffy for Christmas Day",
-      "summary": "Curry (elbow) is questionable for Friday's game against Denver. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/24 12:43",
-      "ts": 1798087380.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Karl-Anthony Towns: Inks extension with New York",
-      "summary": "Towns agreed to a four-year, $220 million extension with the Knicks on Thursday, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
-      "publishedAt": "12/24 11:52",
-      "ts": 1798084320.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
