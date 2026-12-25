@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 02:58 (TST)",
+  "updatedAt": "2026-12-26 03:51 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -45,6 +45,24 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Victor Wembanyama: Returns after brief exit Friday",
+      "summary": "Wembanyama (ankle) returned to Friday's game against the Knicks after briefly exiting to the locker room in the third quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "12/25 19:06",
+      "ts": 1798196760.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -117,24 +135,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Tyrese Maxey: Shooting struggles continue in loss",
-      "summary": "Maxey finished with 17 points (6-18 FG, 0-5 3Pt, 5-7 FT), six rebounds, two assists, one block and one steal over 31 minutes during Wednesday's 124-97 loss to the Rockets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
-      "publishedAt": "12/25 15:52",
-      "ts": 1798185120.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Tyrese Maxey",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
