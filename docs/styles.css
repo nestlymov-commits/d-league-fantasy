@@ -319,6 +319,16 @@ html, body {
   transition: color 0.14s ease;
 }
 .player-link:hover { color: #fbbf24; text-decoration: underline; }
+.player-link-btn {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+  text-align: left;
+}
 .player-ext-links {
   display: inline-flex;
   align-items: center;
@@ -1604,4 +1614,25 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
 @media (max-width: 600px) {
   .hero-versus { grid-template-columns: 1fr; text-align: center; gap: 8px; }
   .hero-side, .hero-side.right { justify-content: center; text-align: center; }
+}
+
+/* Player Profile Modal (Scheme A) */
+.player-modal-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.player-modal-stat {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 10px;
+  text-align: center;
+  font-family: var(--font-num);
+}
+.player-modal-stat-k { font-size: 0.75rem; color: var(--text-dim); font-weight: 700; }
+.player-modal-stat-v { font-size: 0.96rem; color: var(--text); font-weight: 800; margin-top: 2px; }
+@media (max-width: 640px) {
+  .player-modal-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
