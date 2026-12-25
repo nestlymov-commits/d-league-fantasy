@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-26 05:22 (TST)",
+  "capturedAt": "2026-12-26 05:41 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -36,13 +36,13 @@
       "statsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.451,
+        "fgPct": 0.449,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.661,
         "tpm": 55,
         "pts": 419,
-        "reb": 142,
+        "reb": 143,
         "ast": 94,
         "st": 25,
         "blk": 13,
@@ -78,13 +78,13 @@
       "statsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.438,
+        "fgPct": 0.435,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.691,
         "tpm": 30,
         "pts": 302,
-        "reb": 122,
+        "reb": 123,
         "ast": 93,
         "st": 29,
         "blk": 16,
@@ -105,17 +105,17 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.453,
+        "fgPct": 0.462,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.754,
-        "tpm": 44,
-        "pts": 348,
-        "reb": 137,
-        "ast": 72,
+        "tpm": 45,
+        "pts": 359,
+        "reb": 139,
+        "ast": 73,
         "st": 27,
         "blk": 17,
-        "to": 50
+        "to": 51
       },
       "statsB": {
         "fgm": 0,
@@ -137,9 +137,9 @@
       "week": 9,
       "teamAId": 6,
       "teamBId": 7,
-      "scoreA": 4,
+      "scoreA": 5,
       "scoreB": 4,
-      "ties": 1,
+      "ties": 0,
       "gamesPlayedA": 0,
       "gamesRemA": 0,
       "gamesPlayedB": 0,
@@ -147,15 +147,15 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.438,
+        "fgPct": 0.441,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.791,
-        "tpm": 30,
-        "pts": 303,
-        "reb": 99,
-        "ast": 82,
-        "st": 19,
+        "tpm": 31,
+        "pts": 310,
+        "reb": 98,
+        "ast": 85,
+        "st": 21,
         "blk": 11,
         "to": 61
       },
@@ -195,11 +195,11 @@
         "ftPct": 0.821,
         "tpm": 35,
         "pts": 358,
-        "reb": 97,
+        "reb": 98,
         "ast": 50,
         "st": 14,
         "blk": 18,
-        "to": 42
+        "to": 43
       },
       "statsB": {
         "fgm": 0,
@@ -231,14 +231,14 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.489,
+        "fgPct": 0.495,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.767,
-        "tpm": 45,
-        "pts": 426,
-        "reb": 149,
-        "ast": 104,
+        "ftPct": 0.763,
+        "tpm": 46,
+        "pts": 437,
+        "reb": 150,
+        "ast": 105,
         "st": 17,
         "blk": 13,
         "to": 52
@@ -2087,5 +2087,5 @@
     }
   ],
   "currentWeek": 9,
-  "matchupsUpdatedAt": "2026-12-26 05:22 (TST)"
+  "matchupsUpdatedAt": "2026-12-26 05:41 (TST)"
 }

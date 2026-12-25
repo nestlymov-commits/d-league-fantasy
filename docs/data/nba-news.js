@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 04:50 (TST)",
+  "updatedAt": "2026-12-26 05:42 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -141,24 +141,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Matas Buzelis: Extends double-digit scoring streak",
-      "summary": "Buzelis notched 12 points (4-11 FG, 2-5 3Pt, 2-2 FT), four rebounds, two assists and one block over 22 minutes during Wednesday's 143-110 victory over Miami. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
-      "publishedAt": "12/25 16:54",
-      "ts": 1798188840.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Matas Buzelis",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
       "summary": "Anthony Edwards has started on-court workouts and is looking to return sometime in mid-to-late January, sources told Shams Charania of ESPN. Edwards, who last played on October 26, underwent a minimally invasive procedure to alleviate right knee pain on Octobe",
@@ -231,6 +213,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LeBron James: Will play Friday",
+      "summary": "James (back) is available for Friday's game against the Lakers, Austin Krell of Vertical 76 reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/25 09:18",
+      "ts": 1798161480.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
