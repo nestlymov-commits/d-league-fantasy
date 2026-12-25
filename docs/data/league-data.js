@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 9,
     "completedWeeks": 8,
-    "lastUpdated": "2026-12-25 11:55 (TST)",
+    "lastUpdated": "2026-12-25 12:40 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-25 11:55 (TST)",
-    "matchupsUpdatedAt": "2026-12-25 11:55 (TST)"
+    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-25 12:40 (TST)",
+    "matchupsUpdatedAt": "2026-12-25 12:40 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
