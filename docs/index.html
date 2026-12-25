@@ -39,11 +39,11 @@
         </div>
         <div>
           <div class="brand-title-row">
-            <h1>D-LEAGUE</h1>
+            <h1 id="brandLeagueTitle">D-LEAGUE</h1>
             <span class="season-pill" id="seasonPill">2026–27</span>
             <span class="week-pill" id="weekPill">Week —</span>
           </div>
-          <p class="brand-sub">Yahoo Fantasy Basketball · 12 隊 H2H 9-Cat 聯盟中心</p>
+          <p class="brand-sub" id="brandLeagueSub">Yahoo Fantasy Basketball · 12 隊 H2H 9-Cat 聯盟中心</p>
         </div>
       </div>
 
@@ -56,6 +56,9 @@
           <option value="ALL">🎯 全聯盟中立</option>
         </select>
         <div class="update-badge" id="updateBadge">資料載入中…</div>
+        <button type="button" class="btn league-switch-btn" id="openLeagueModalBtn" title="輸入任何公開 Yahoo 聯盟 ID 切換戰情室">
+          🌐 切換聯盟
+        </button>
         <button type="button" class="btn glossary-trigger-btn" id="openGlossaryBtn" title="查看 Fantasy Basketball 與 D-League 術語辭典">
           📖 術語辭典
         </button>
@@ -94,7 +97,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>D-League Fantasy Basketball（League ID: 1116）｜全站採公開中立視角，檢視隊伍設定僅存於個人本機瀏覽器。</p>
+      <p id="footerLeagueLine">D-League Fantasy Basketball（League ID: 1116）｜全站採公開中立視角，檢視隊伍設定僅存於個人本機瀏覽器。</p>
       <p class="footer-note" id="footerMeta"></p>
     </div>
   </footer>
@@ -102,6 +105,7 @@
   <div class="modal-backdrop" id="careerModal" hidden></div>
   <div class="modal-backdrop" id="reportCardModal" hidden></div>
   <div class="modal-backdrop" id="glossaryModal" hidden></div>
+  <div class="modal-backdrop" id="leagueModal" hidden></div>
   <div class="player-popover" id="playerPopover" hidden role="tooltip"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

@@ -1,0 +1,17 @@
+{
+  "name": "dleague-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public Yahoo Fantasy Basketball league proxy and 15-minute Firestore cache API for D-League Fantasy War Room",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.0.0"
+  }
+}

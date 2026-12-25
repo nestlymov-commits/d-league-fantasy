@@ -1,0 +1,57 @@
+{
+  "entities": {
+    "LeagueCache": {
+      "title": "Public Yahoo League Cache",
+      "description": "Backend-managed 15-minute cached snapshot of a publicly viewable Yahoo Fantasy Basketball H2H Categories league. Written and read exclusively by Cloud Run service dleague-api using firebase-admin; no direct client SDK access is permitted.",
+      "type": "object",
+      "properties": {
+        "leagueId": {
+          "type": "string",
+          "description": "Numeric Yahoo Fantasy Basketball League ID (1-10 digits).",
+          "maxLength": 10,
+          "pattern": "^[0-9]{1,10}$"
+        },
+        "fetchedAt": {
+          "type": "number",
+          "description": "Unix epoch milliseconds when Yahoo public pages were fetched."
+        },
+        "expiresAt": {
+          "type": "number",
+          "description": "Unix epoch milliseconds when this cache entry expires (fetchedAt + 900000)."
+        },
+        "leagueName": {
+          "type": "string",
+          "description": "Display name of the public Yahoo league.",
+          "maxLength": 200
+        },
+        "numTeams": {
+          "type": "number",
+          "description": "Number of teams parsed from league standings."
+        },
+        "categoryCount": {
+          "type": "number",
+          "description": "Number of scoring categories parsed from league settings."
+        },
+        "payloadJson": {
+          "type": "string",
+          "description": "Serialized JSON payload compatible with docs/data/league-data.json."
+        }
+      },
+      "required": [
+        "leagueId",
+        "fetchedAt",
+        "expiresAt",
+        "leagueName",
+        "numTeams",
+        "categoryCount",
+        "payloadJson"
+      ]
+    }
+  },
+  "firestore": {
+    "/league_cache/{leagueId}": {
+      "schema": "LeagueCache",
+      "description": "Server-side 15-minute cache for public Yahoo Fantasy Basketball league snapshots. Strictly denied to all direct client reads and writes."
+    }
+  }
+}
