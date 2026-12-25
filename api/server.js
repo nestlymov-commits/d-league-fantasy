@@ -1,5 +1,7 @@
 "use strict";
 
+const fs = require("fs");
+const path = require("path");
 const express = require("express");
 const { initializeApp, getApps } = require("firebase-admin/app");
 const { getFirestore } = require("firebase-admin/firestore");
@@ -8,6 +10,34 @@ const { LeagueError, fetchPublicYahooLeague } = require("./yahooParser");
 const app = express();
 const PORT = Number.parseInt(process.env.PORT || "8080", 10);
 const HOST = process.env.K_SERVICE ? "0.0.0.0" : "127.0.0.1";
+const PUBLIC_DIR = fs.existsSync(path.join(__dirname, "public"))
+  ? path.join(__dirname, "public")
+  : path.join(__dirname, "..", "docs");
+const UPSTREAM_DATA_BASE = String(process.env.UPSTREAM_DATA_BASE || "").trim().replace(/\/+$/, "");
+const DATA_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
+const DATA_FALLBACK_TTL_MS = 60 * 1000; // retry upstream after 1 min on transient error
+const DATA_FETCH_TIMEOUT_MS = 8000;
+const ALLOWED_DATA_FILES = new Set([
+  "all-players.js",
+  "all-players.json",
+  "career-history.json",
+  "league-data.js",
+  "league-data.json",
+  "nba-news.js",
+  "nba-news.json",
+  "nba-schedule.js",
+  "nba-schedule.json",
+  "player-analytics.js",
+  "player-analytics.json",
+  "pregame-status.js",
+  "pregame-status.json",
+  "recent-form.js",
+  "recent-form.json",
+  "trends.js",
+  "trends.json",
+]);
+const dataCache = new Map();
+const dataInFlight = new Map();
 const DB_ID = process.env.FIRESTORE_DATABASE_ID || "dleague-api-db";
 const CACHE_COLLECTION = "league_cache";
 const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
@@ -277,10 +307,145 @@ app.get("/api/league", async (req, res) => {
   }
 });
 
+async function getStaticDataFile(filename) {
+  const now = Date.now();
+  const cached = dataCache.get(filename);
+  if (cached && cached.expiresAt > now) {
+    return {
+      body: cached.body,
+      contentType: cached.contentType,
+      source: cached.fromUpstream ? "upstream-cache" : "bundled-cache",
+    };
+  }
+
+  // Check inFlight synchronously BEFORE any await to coalesce concurrent requests
+  if (dataInFlight.has(filename)) {
+    const shared = await dataInFlight.get(filename);
+    return {
+      body: shared.body,
+      contentType: shared.contentType,
+      source: shared.source,
+    };
+  }
+
+  const contentType = filename.endsWith(".json")
+    ? "application/json; charset=utf-8"
+    : "application/javascript; charset=utf-8";
+
+  const job = (async () => {
+    if (UPSTREAM_DATA_BASE) {
+      try {
+        const resp = await fetch(`${UPSTREAM_DATA_BASE}/${filename}`, {
+          signal: AbortSignal.timeout(DATA_FETCH_TIMEOUT_MS),
+          headers: { "User-Agent": "dleague-api/1.0" },
+        });
+        if (resp.ok) {
+          const buf = Buffer.from(await resp.arrayBuffer());
+          const validNonEmpty = buf.length > 0;
+          let validFormat = true;
+          if (filename.endsWith(".json")) {
+            const head = buf.subarray(0, 64).toString("utf8").trimStart();
+            validFormat = head.startsWith("{") || head.startsWith("[");
+          }
+          if (validNonEmpty && validFormat) {
+            const entry = {
+              body: buf,
+              contentType,
+              fromUpstream: true,
+              expiresAt: Date.now() + DATA_CACHE_TTL_MS,
+            };
+            dataCache.set(filename, entry);
+            return { body: buf, contentType, source: "upstream-live" };
+          }
+        }
+        console.warn(`[WARN] Upstream /data/${filename} invalid response (status=${resp.status})`);
+      } catch (err) {
+        console.warn(`[WARN] Upstream /data/${filename} fetch failed: ${err.message}`);
+      }
+    }
+
+    if (cached && cached.fromUpstream) {
+      const refreshed = {
+        ...cached,
+        expiresAt: Date.now() + DATA_FALLBACK_TTL_MS,
+      };
+      dataCache.set(filename, refreshed);
+      return { body: refreshed.body, contentType: refreshed.contentType, source: "upstream-stale" };
+    }
+
+    const fallbackPath = path.join(PUBLIC_DIR, "data", filename);
+    const buf = await fs.promises.readFile(fallbackPath);
+    const entry = {
+      body: buf,
+      contentType,
+      fromUpstream: false,
+      expiresAt: Date.now() + DATA_FALLBACK_TTL_MS,
+    };
+    dataCache.set(filename, entry);
+    return { body: buf, contentType, source: "bundled-fallback" };
+  })();
+
+  job.catch(() => {});
+  dataInFlight.set(filename, job);
+  try {
+    return await job;
+  } finally {
+    dataInFlight.delete(filename);
+  }
+}
+
+app.get("/data/:filename", async (req, res) => {
+  const filename = String(req.params.filename || "");
+  if (!ALLOWED_DATA_FILES.has(filename)) {
+    return res.status(404).json({ error: "NOT_FOUND", message: "Data file not found." });
+  }
+  try {
+    const result = await getStaticDataFile(filename);
+    res.setHeader("Content-Type", result.contentType);
+    res.setHeader("Cache-Control", "public, max-age=60");
+    res.setHeader("X-Data-Source", result.source);
+    return res.send(result.body);
+  } catch (err) {
+    console.error(`[ERROR] /data/${filename}:`, err.message);
+    return res.status(502).json({ error: "DATA_UNAVAILABLE", message: "Unable to load data file." });
+  }
+});
+
+// Prevent non-whitelisted /data/... paths from falling through to express.static
+app.use("/data", (_req, res) => {
+  res.status(404).json({ error: "NOT_FOUND", message: "Data file not found." });
+});
+
+app.get("/l/:leagueId", (req, res) => {
+  const leagueId = String(req.params.leagueId || "").trim();
+  if (/^\d{1,10}$/.test(leagueId)) {
+    return res.redirect(302, `/?league=${leagueId}`);
+  }
+  return res.status(404).send("Invalid league ID");
+});
+
+app.use(express.static(PUBLIC_DIR, {
+  index: "index.html",
+  dotfiles: "ignore",
+  setHeaders(res, filePath) {
+    if (filePath.endsWith("index.html")) {
+      res.setHeader("Cache-Control", "no-cache");
+    } else if (/\.(?:png|svg|ico|webp)$/i.test(filePath)) {
+      res.setHeader("Cache-Control", "public, max-age=86400");
+    } else {
+      res.setHeader("Cache-Control", "public, max-age=300");
+    }
+  },
+}));
+
+app.use("/api", (_req, res) => {
+  res.status(404).json({ error: "NOT_FOUND", message: "Endpoint not found." });
+});
+
 app.use((_req, res) => {
   res.status(404).json({ error: "NOT_FOUND", message: "Endpoint not found." });
 });
 
 app.listen(PORT, HOST, () => {
-  console.log(`dleague-api listening on http://${HOST}:${PORT} (db=${DB_ID})`);
+  console.log(`dleague-api listening on http://${HOST}:${PORT} (db=${DB_ID}, public=${PUBLIC_DIR})`);
 });

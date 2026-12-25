@@ -1,4 +1,4 @@
-# Exclude VCS, secrets, dev/cache artifacts while KEEPING node_modules/ and firebase-applet-config.json for --no-build Cloud Run deploy
+# Exclude VCS, secrets, dev/cache artifacts while KEEPING node_modules/, public/, and firebase-applet-config.json for --no-build Cloud Run deploy
 .git/
 .gitignore
 .env

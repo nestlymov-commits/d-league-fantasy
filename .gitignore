@@ -20,4 +20,5 @@ Thumbs.db
 firebase-applet-config.json
 api/firebase-applet-config.json
 api/node_modules/
+api/public/
 
