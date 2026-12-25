@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 03:51 (TST)",
+  "updatedAt": "2026-12-26 04:50 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -12,22 +12,40 @@ window.__DLEAGUE_NEWS__ = {
   "items": [
     {
       "source": "CBS Sports",
-      "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-      "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
-      "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
-      "publishedAt": "12/25 23:46",
-      "ts": 1798213590.0,
+      "title": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
+      "url": "https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
+      "publishedAt": "12/26 04:27",
+      "ts": 1798230430.0,
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
     },
     {
       "source": "CBS Sports",
-      "title": "76ers vs. Lakers odds, picks, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-      "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
-      "url": "https://www.cbssports.com/prediction/news/76ers-lakers-odds-picks-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
-      "publishedAt": "12/25 22:58",
-      "ts": 1798210686.0,
+      "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
+      "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+      "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+      "publishedAt": "12/26 04:06",
+      "ts": 1798229212.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+      "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
+      "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
+      "publishedAt": "12/25 23:46",
+      "ts": 1798213590.0,
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
@@ -46,6 +64,60 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Rui Hachimura: Won't play against Golden State",
+      "summary": "Hachimura (illness) has been ruled out for Friday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/rui-hachimura-4778",
+      "publishedAt": "12/25 20:35",
+      "ts": 1798202100.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Rui Hachimura",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Victor Wembanyama: Drops 41 points in Christmas Day win",
+      "summary": "Wembanyama tallied 41 points (10-24 FG, 2-6 3Pt, 19-22 FT), 13 rebounds, two steals and two blocks across 35 minutes in Friday's 93-91 win over New York. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "12/25 20:07",
+      "ts": 1798200420.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Brunson: Nets 32 points in loss",
+      "summary": "Brunson totaled 32 points (10-23 FG, 1-5 3Pt, 11-13 FT), seven rebounds and five assists over 38 minutes in Friday's 93-91 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/25 19:57",
+      "ts": 1798199820.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -82,60 +154,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Donovan Clingan: Defensive impact in overtime defeat",
-      "summary": "Clingan logged nine points (4-7 FG, 1-4 3Pt), six rebounds, one assist, three blocks and two steals across 31 minutes during Wednesday's 107-104 overtime loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "publishedAt": "12/25 16:36",
-      "ts": 1798187760.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Immanuel Quickley: Limited production in blowout loss",
-      "summary": "Quickley closed Wednesday's 141-104 loss to Memphis with 12 points (3-6 FG, 2-5 3Pt, 4-4 FT), four rebounds and four assists in 21 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "12/25 16:22",
-      "ts": 1798186920.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Immanuel Quickley",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Joel Embiid: Ruled out for Christmas Day",
-      "summary": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "publishedAt": "12/25 16:11",
-      "ts": 1798186260.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Joel Embiid",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -647,24 +665,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
-      "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
-      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
-      "publishedAt": "12/23 02:14",
-      "ts": 1797963278.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
