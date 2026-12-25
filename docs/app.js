@@ -658,6 +658,11 @@
   }
 
   // ---------- TAB 0: DAILY GM HUB ("☀️ 今日戰情") ----------
+  function buildQuickJumpBar(items) {
+    if (!items || !items.length) return "";
+    return `<nav class="quick-jump-bar" aria-label="本頁快速跳轉">${items.map((it) => `<button type="button" class="quick-jump-chip" data-jump-target="${esc(it.id)}">${esc(it.label)}</button>`).join("")}</nav>`;
+  }
+
   function renderTodayHub(analytics) {
     const { teams, week9Matchups, meta } = state.data;
     const pg = state.pregame || { updatedAt: "尚未同步", slateDateEst: "", gamesCount: 0, isLightNight: false, playingTeams: [], games: [], injuries: [] };
@@ -843,8 +848,18 @@
       ? `<span class="pill ${pg.slateProgress.live > 0 ? "pill-green" : "pill-blue"}" style="font-family:var(--font-num);">🏀 ${esc(pg.slateProgress.label)}</span>`
       : "";
 
+    const todayJumpItems = [
+      { id: "todayInjuriesSec", label: "🚨 傷兵速報" },
+      { id: "todayMatchupsSec", label: "⚔️ 即時比分" },
+      { id: "todayStreamSec", label: "⭐ 補場 FA" },
+      ...(nmuMiniHtml ? [{ id: "todayNmuSec", label: "🏥 替補雷達" }] : []),
+      ...(lnRows ? [{ id: "todayLastNightSec", label: "🌙 昨夜焦點" }] : []),
+    ];
+    const isDesktop = typeof window === "undefined" || window.innerWidth > 760;
+
     return `
-      <section class="daily-alert-strip">
+      ${buildQuickJumpBar(todayJumpItems)}
+      <section class="daily-alert-strip" id="todayInjuriesSec">
         <div class="section-head" style="margin-bottom:8px;">
           <div>
             <h2 class="section-title">🚨 今日賽前出賽與傷兵速報${focusTeam ? `（已聚焦：${esc(focusTeam.name)}）` : ""}</h2>
@@ -864,7 +879,7 @@
       </section>
 
       <div class="two-col-grid" style="margin-bottom:20px;">
-        <section class="panel mb-0">
+        <section class="panel mb-0" id="todayMatchupsSec">
           <div class="section-head">
             <div>
               <h3 class="section-title">⚔️ Week ${meta.currentWeek} 即時比分焦點（標註咬最緊 2 項）</h3>
@@ -878,7 +893,7 @@
           <div style="display:flex;flex-direction:column;gap:8px;">${miniMatchups}</div>
         </section>
 
-        <section class="panel mb-0">
+        <section class="panel mb-0" id="todayStreamSec">
           <div class="section-head">
             <div>
               <h3 class="section-title">⭐ 本週補場撿人推薦 Top 6（FA）</h3>
@@ -891,7 +906,7 @@
       </div>
 
       ${nmuMiniHtml ? `
-        <section class="panel">
+        <section class="panel" id="todayNmuSec">
           <div class="section-head">
             <div>
               <h3 class="section-title">🏥 傷兵替補受益雷達（Next Man Up）${helpTip("自動掃描今日 Out／Doubtful 的前 200 名主力輪換球員，比對同隊同位置的健康替補與近 7 天上場時間增幅，幫你搶先撿走上位替補！")}</h3>
@@ -903,24 +918,25 @@
         </section>` : ""}
 
       ${lnRows ? `
-        <section class="panel">
-          <div class="section-head">
-            <div>
-              <h3 class="section-title">🌙 ${ln.dateEst && ln.dateEst === pg.slateDateEst ? "今日完賽" : "昨夜"} NBA 單場 9-Cat 爆表焦點 Top 10（${esc(ln.dateEst)} · 共 ${ln.gamesCount} 場完賽）</h3>
-              <p class="section-sub">依 9-Cat 綜合單場貢獻值排序並交叉標註 D-League 歸屬；若出現 FA 爆發戶可立刻一鍵試算！</p>
+        <section class="panel" id="todayLastNightSec">
+          <details class="mobile-collapse" ${isDesktop ? "open" : ""}>
+            <summary>
+              <span>🌙 ${ln.dateEst && ln.dateEst === pg.slateDateEst ? "今日完賽" : "昨夜"} NBA 單場 9-Cat 爆表焦點 Top 10（${esc(ln.dateEst)} · 共 ${ln.gamesCount} 場完賽）</span>
+              <span class="mobile-collapse-hint"></span>
+            </summary>
+            <p class="section-sub" style="margin:6px 0 10px;">依 9-Cat 綜合單場貢獻值排序並交叉標註 D-League 歸屬；若出現 FA 爆發戶可立刻一鍵試算！</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th class="align-left">#</th><th class="align-left">球員</th><th class="align-left">本盟歸屬</th>
+                    <th>PTS</th><th>REB</th><th>AST</th><th>3PTM</th><th>ST</th><th>BLK</th><th>FG</th><th>FT</th><th>TO</th>
+                  </tr>
+                </thead>
+                <tbody>${lnRows}</tbody>
+              </table>
             </div>
-          </div>
-          <div class="table-wrap">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th class="align-left">#</th><th class="align-left">球員</th><th class="align-left">本盟歸屬</th>
-                  <th>PTS</th><th>REB</th><th>AST</th><th>3PTM</th><th>ST</th><th>BLK</th><th>FG</th><th>FT</th><th>TO</th>
-                </tr>
-              </thead>
-              <tbody>${lnRows}</tbody>
-            </table>
-          </div>
+          </details>
         </section>` : ""}
 
       ${renderNews()}
@@ -1050,7 +1066,15 @@
         </div>`;
     }).join("");
 
+    const standingsJump = buildQuickJumpBar([
+      { id: "standingsTableSec", label: "🏆 戰績榜" },
+      { id: "standingsTrendSec", label: "📈 排名走勢" },
+      { id: "standingsLuckSec", label: "🍀 賽程運氣" },
+      { id: "standingsLeadersSec", label: "🥇 單項霸主" },
+    ]);
+
     return `
+      ${standingsJump}
       <section class="kpi-grid">
         <div class="kpi-card" style="--kpi-color:#fbbf24">
           <div class="kpi-label"><span>🏆 官方戰績龍頭</span><span>Week ${cw} 結算</span></div>
@@ -1074,7 +1098,7 @@
         </div>
       </section>
 
-      <section class="panel">
+      <section class="panel" id="standingsTableSec">
         <div class="section-head">
           <div>
             <h2 class="section-title">聯盟戰績榜（含近 3 週動能、真實實力與運氣值）</h2>
@@ -1105,7 +1129,7 @@
       </section>
 
       <section class="trend-grid">
-        <div class="panel mb-0">
+        <div class="panel mb-0" id="standingsTrendSec">
           <div class="section-head">
             <div>
               <h3 class="section-title">📈 Week 1–${state.data.meta.completedWeeks || 8} 排名走勢圖</h3>
@@ -1121,7 +1145,7 @@
           <div class="chart-legend">${legendChips}${state.trendFocusId ? `<button class="legend-chip" data-trend-focus="clear">✕ 取消聚焦</button>` : ""}</div>
         </div>
 
-        <div class="panel mb-0">
+        <div class="panel mb-0" id="standingsLuckSec">
           <div class="section-head">
             <div>
               <h3 class="section-title">🍀 賽程運氣榜（Schedule Luck）</h3>
@@ -1132,7 +1156,7 @@
         </div>
       </section>
 
-      <section class="panel" style="margin-top:20px;">
+      <section class="panel" id="standingsLeadersSec" style="margin-top:20px;">
         <div class="section-head">
           <div>
             <h2 class="section-title">9-Cat 單項霸主與不敗金身（Week 1–${cw}）</h2>
@@ -1581,7 +1605,7 @@
     { cat: "Keeper 與季後賽", term: "Reseed（季後賽重排種子）", aka: "Week 21–23 · 前 6 名晉級", desc: "每輪季後賽結束後重新配對，讓第 1 種子永遠對上剩餘最低種子；若雙方打成平手，由種子序較高者勝出。" },
   ];
 
-  function renderGlossaryBlockHtml(prefix, activeCat = "全部", query = "") {
+  function renderGlossaryBlockHtml(prefix, activeCat = "全部", query = "", expanded = false) {
     const cats = ["全部", "9-Cat 數據", "陣容與傷兵", "撿人與市場", "進階分析", "Keeper 與季後賽"];
     const q = String(query || "").trim().toLowerCase();
     const list = FB_GLOSSARY.filter((item) => {
@@ -1589,9 +1613,11 @@
       if (!q) return true;
       return `${item.term} ${item.aka} ${item.desc} ${item.cat}`.toLowerCase().includes(q);
     });
+    const showCompact = prefix === "page" && activeCat === "全部" && !q && !expanded && list.length > 6;
+    const shownList = showCompact ? list.slice(0, 6) : list;
     const chips = cats.map((c) => `<button type="button" class="${c === activeCat ? "active" : ""}" data-gcat="${esc(c)}">${esc(c)}</button>`).join("");
-    const cards = list.length
-      ? list.map((item) => `
+    const cards = shownList.length
+      ? shownList.map((item) => `
           <article class="glossary-card">
             <div class="glossary-card-head">
               <div>
@@ -1603,12 +1629,16 @@
             <p class="glossary-desc">${esc(item.desc)}</p>
           </article>`).join("")
       : `<div class="muted-xs" style="padding:18px;text-align:center;">找不到符合「${esc(query)}」的術語，換個關鍵字試試！</div>`;
+    const toggleBtn = (prefix === "page" && activeCat === "全部" && !q && list.length > 6)
+      ? `<div class="glossary-more-wrap"><button type="button" class="btn" id="${prefix}GlossaryToggleBtn">${expanded ? "收合術語列表 ▲" : `展開全部 ${list.length} 條術語 ▾`}</button></div>`
+      : "";
     return `
       <div class="glossary-toolbar">
         <div class="segmented" id="${prefix}GlossaryCats">${chips}</div>
         <input id="${prefix}GlossarySearch" class="input-control" type="search" value="${esc(query)}" placeholder="🔍 搜尋術語（如 Punt、IL、Z-Score）..." aria-label="搜尋 Fantasy 術語" style="min-width:220px;flex:0 1 280px;" />
       </div>
       <div class="glossary-grid" id="${prefix}GlossaryGrid">${cards}</div>
+      ${toggleBtn}
     `;
   }
 
@@ -1616,16 +1646,21 @@
     if (!container) return;
     let curCat = "全部";
     let curQ = "";
+    let curExpanded = false;
     let composing = false;
     const refresh = () => {
       const box = container.querySelector(`#${prefix}GlossaryHost`);
       if (!box) return;
-      box.innerHTML = renderGlossaryBlockHtml(prefix, curCat, curQ);
+      box.innerHTML = renderGlossaryBlockHtml(prefix, curCat, curQ, curExpanded);
       bindInputs();
     };
     const bindInputs = () => {
       container.querySelectorAll(`#${prefix}GlossaryCats button`).forEach((btn) => {
         btn.addEventListener("click", () => { curCat = btn.dataset.gcat || "全部"; refresh(); });
+      });
+      container.querySelector(`#${prefix}GlossaryToggleBtn`)?.addEventListener("click", () => {
+        curExpanded = !curExpanded;
+        refresh();
       });
       const inp = container.querySelector(`#${prefix}GlossarySearch`);
       if (inp) {
@@ -4649,7 +4684,16 @@
           </div>` : ""}
       </section>
 
-      <section class="panel">
+      ${buildQuickJumpBar([
+        { id: "keepersHofSec", label: "🏛️ 名人堂" },
+        { id: "keepersQaSec", label: "❓ Q&A" },
+        { id: "keepersGridSec", label: "📋 12 隊 Keeper" },
+        { id: "keepersTradesSec", label: "🔁 交易台帳" },
+        { id: "keepersRulesSec", label: "⚙️ 系統設定" },
+        { id: "glossarySection", label: "📖 術語辭典" },
+      ])}
+
+      <section class="panel" id="keepersHofSec">
         <div class="section-head">
           <div>
             <h2 class="section-title">🏛️ D-League 五年歷屆冠軍名人堂（2022–23 ～ 2026–27）</h2>
@@ -4717,7 +4761,7 @@
 
       <div class="two-col-grid">
         <div>
-          <section class="panel">
+          <section class="panel" id="keepersQaSec">
             <div class="section-head">
               <div>
                 <h3 class="section-title">❓ GM 常見問題集（Q&A）</h3>
@@ -4727,7 +4771,7 @@
             <div class="faq-list">${faqHtml}</div>
           </section>
 
-          <section class="panel">
+          <section class="panel" id="keepersGridSec">
             <div class="section-head">
               <div>
                 <h3 class="section-title">本季各隊 Keeper 總覽（12 隊）</h3>
@@ -4739,7 +4783,7 @@
         </div>
 
         <div>
-          <section class="panel">
+          <section class="panel" id="keepersTradesSec">
             <div class="section-head">
               <div>
                 <h3 class="section-title">🔁 本季交易與選秀權台帳</h3>
@@ -4752,18 +4796,23 @@
             </div>
           </section>
 
-          <section class="panel">
-            <div class="section-head"><h3 class="section-title">⚙️ Yahoo 系統核心設定速查</h3></div>
-            <div class="rules-list">
-              <div class="rule-box"><div class="rule-key">賽制與隊數</div><div class="rule-val">${settings.numTeams} 隊 · ${esc(settings.scoringType)}</div></div>
-              <div class="rule-box"><div class="rule-key">九大比項</div><div class="rule-val" style="font-family:var(--font-num);font-size:0.78rem;">${settings.categories.join(" / ")}</div></div>
-              <div class="rule-box"><div class="rule-key">陣容配置（15 格）</div><div class="rule-val">11 先發 · 2 板凳 · 2 IL（可直接撿傷兵進 IL）</div></div>
-              <div class="rule-box"><div class="rule-key">每週撿人上限</div><div class="rule-val">最多 ${settings.maxAcquisitionsPerWeek} 次（${esc(settings.weeklyDeadline)}）</div></div>
-              <div class="rule-box"><div class="rule-key">Waiver 機制</div><div class="rule-val">${settings.waiverTimeDays} 天 · ${esc(settings.waiverType)}</div></div>
-              <div class="rule-box"><div class="rule-key">交易規則</div><div class="rule-val">截止 ${esc(settings.tradeDeadline)} · ${esc(settings.tradeReview)}</div></div>
-              <div class="rule-box"><div class="rule-key">季後賽資格</div><div class="rule-val">前 ${settings.playoffTeams} 名（第 ${settings.playoffWeeks.join("–")} 週至 ${esc(settings.playoffEndDate)}）</div></div>
-              <div class="rule-box"><div class="rule-key">平手與種子</div><div class="rule-val">啟用 Reseed · ${esc(settings.playoffTiebreaker)}</div></div>
-            </div>
+          <section class="panel" id="keepersRulesSec">
+            <details class="mobile-collapse" ${(typeof window === "undefined" || window.innerWidth > 760) ? "open" : ""}>
+              <summary>
+                <span>⚙️ Yahoo 系統核心設定速查</span>
+                <span class="mobile-collapse-hint"></span>
+              </summary>
+              <div class="rules-list" style="margin-top:12px;">
+                <div class="rule-box"><div class="rule-key">賽制與隊數</div><div class="rule-val">${settings.numTeams} 隊 · ${esc(settings.scoringType)}</div></div>
+                <div class="rule-box"><div class="rule-key">九大比項</div><div class="rule-val" style="font-family:var(--font-num);font-size:0.78rem;">${settings.categories.join(" / ")}</div></div>
+                <div class="rule-box"><div class="rule-key">陣容配置（15 格）</div><div class="rule-val">11 先發 · 2 板凳 · 2 IL（可直接撿傷兵進 IL）</div></div>
+                <div class="rule-box"><div class="rule-key">每週撿人上限</div><div class="rule-val">最多 ${settings.maxAcquisitionsPerWeek} 次（${esc(settings.weeklyDeadline)}）</div></div>
+                <div class="rule-box"><div class="rule-key">Waiver 機制</div><div class="rule-val">${settings.waiverTimeDays} 天 · ${esc(settings.waiverType)}</div></div>
+                <div class="rule-box"><div class="rule-key">交易規則</div><div class="rule-val">截止 ${esc(settings.tradeDeadline)} · ${esc(settings.tradeReview)}</div></div>
+                <div class="rule-box"><div class="rule-key">季後賽資格</div><div class="rule-val">前 ${settings.playoffTeams} 名（第 ${settings.playoffWeeks.join("–")} 週至 ${esc(settings.playoffEndDate)}）</div></div>
+                <div class="rule-box"><div class="rule-key">平手與種子</div><div class="rule-val">啟用 Reseed · ${esc(settings.playoffTiebreaker)}</div></div>
+              </div>
+            </details>
           </section>
         </div>
       </div>
@@ -4832,6 +4881,13 @@
 
   function bindDynamicEvents() {
     const root = document.getElementById("appRoot");
+
+    root.querySelectorAll(".quick-jump-chip").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = document.getElementById(btn.dataset.jumpTarget || "");
+        if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
 
     // Option A Sub-Tab switches & Daily Hub quick links
     root.querySelectorAll("#leagueSubSwitch button").forEach((btn) => {
@@ -5937,6 +5993,11 @@
   }
 
   async function init() {
+    const btt = document.getElementById("backToTopBtn");
+    if (btt) {
+      btt.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+      window.addEventListener("scroll", () => { btt.hidden = window.scrollY < 380; }, { passive: true });
+    }
     document.querySelectorAll("#mainTabs .nav-tab").forEach((btn) => {
       btn.addEventListener("click", () => {
         navigateWithSecondary(() => { state.activeTab = btn.dataset.tab; });
