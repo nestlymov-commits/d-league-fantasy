@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 09:06 (TST)",
+  "updatedAt": "2026-12-25 11:57 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -139,7 +139,7 @@
       "yahooId": "6014",
       "nbaTeam": "LAL",
       "positions": "PG,SG",
-      "status": "Q",
+      "status": "O",
       "owner": "JANE DOE",
       "teamId": 4,
       "isAvailable": false,
@@ -10619,7 +10619,7 @@
       "yahooId": "10335",
       "nbaTeam": "PHI",
       "positions": "C",
-      "status": "",
+      "status": "P",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,

@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 10:59 (TST)",
+  "updatedAt": "2026-12-25 11:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
+  "totalItems": 40,
   "rosteredHits": 24,
-  "faHits": 7,
+  "faHits": 8,
   "items": [
     {
       "source": "RealGM",
@@ -696,6 +696,23 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "In aftermath of the Gary Trent Jr. scandal, Bucks fans stuck wondering what's left -- and if it was worth it",
+      "summary": "As punishment for circumventing the salary cap, the Bucks lost two first-round picks amid other fines",
+      "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-fans-salary-cap-circumvention/",
+      "publishedAt": "12/21 22:46",
+      "ts": 1797864408.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 297
+        }
+      ],
+      "scope": "fa"
     }
   ]
 };
