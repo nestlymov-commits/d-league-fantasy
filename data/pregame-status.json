@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 10:41 (TST)",
+  "updatedAt": "2026-12-25 11:41 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -419,7 +419,7 @@
     "totalInjuries": 115,
     "playingTodayInjuries": 35,
     "playingTodayRostered": 12,
-    "hoverIndexedPlayers": 133,
+    "hoverIndexedPlayers": 132,
     "lastNightGames": 15
   },
   "injuries": [
@@ -2514,6 +2514,14 @@
       },
       "news": [
         {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/25 10:13",
+          "title": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
+          "summary": "DeMar DeRozan will remain away from the Denver Nuggets as the two sides work toward a potential separation just 28 games into the season, league sources told ESPN's Shams Charania. The Nuggets have left the next steps up to DeRozan to decide. DeRozan played a ",
+          "url": "https://basketball.realgm.com/wiretap/289101/DeMar-DeRozan-Away-From-Nuggets-As-Trade-Or-Release-Explored"
+        },
+        {
           "category": "news",
           "source": "RealGM",
           "publishedAt": "12/25 00:00",
@@ -2611,16 +2619,7 @@
         "updatedAt": "12/20 03:23",
         "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/23 07:03",
-          "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
-          "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
-          "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
-        }
-      ]
+      "news": []
     },
     "mohamed diawara": {
       "pregame": {
@@ -3543,19 +3542,19 @@
       "news": [
         {
           "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/25 10:11",
+          "title": "Karl-Anthony Towns, Knicks Agree To Four-Year, $220M Extension",
+          "summary": "Karl-Anthony Towns and the New York Knicks have agreed to a four-year, $220 million extension, his agent, Jessica Holtz of CAA, told ESPN's Shams Charania on Thursday. The deal ends uncertainty about his future and takes a potential trade off the table. Towns ",
+          "url": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension"
+        },
+        {
+          "category": "transaction",
           "source": "CBS Sports",
           "publishedAt": "12/25 08:49",
           "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
           "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
           "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
-        },
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 11:52",
-          "title": "Karl-Anthony Towns: Inks extension with New York",
-          "summary": "Towns agreed to a four-year, $220 million extension with the Knicks on Thursday, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741"
         }
       ]
     },
@@ -3707,19 +3706,6 @@
           "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
           "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
           "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/"
-        }
-      ]
-    },
-    "jalen brunson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/23 07:03",
-          "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
-          "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
-          "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell"
         }
       ]
     },
