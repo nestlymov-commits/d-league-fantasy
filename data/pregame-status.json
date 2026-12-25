@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 09:06 (TST)",
+  "updatedAt": "2026-12-25 09:44 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -416,13 +416,45 @@
     ]
   },
   "summary": {
-    "totalInjuries": 114,
-    "playingTodayInjuries": 34,
+    "totalInjuries": 115,
+    "playingTodayInjuries": 35,
     "playingTodayRostered": 12,
     "hoverIndexedPlayers": 133,
     "lastNightGames": 15
   },
   "injuries": [
+    {
+      "player": "Luka Dončić",
+      "yahooId": "6014",
+      "nbaTeam": "LAL",
+      "positions": "PG,SG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 4,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 09:17",
+      "ts": 1798161420.0,
+      "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
+    },
+    {
+      "player": "LeBron James",
+      "yahooId": "3704",
+      "nbaTeam": "PHI",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 33,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/25 09:07",
+      "ts": 1798160820.0,
+      "comment": "James (back) is probable for Friday's game against the Lakers."
+    },
     {
       "player": "Stephen Curry",
       "yahooId": "4612",
@@ -502,38 +534,6 @@
       "updatedAt": "12/25 03:06",
       "ts": 1798139160.0,
       "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
-    },
-    {
-      "player": "LeBron James",
-      "yahooId": "3704",
-      "nbaTeam": "PHI",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 33,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/25 02:41",
-      "ts": 1798137660.0,
-      "comment": "James (back) won't play in Wednesday's game against the Rockets."
-    },
-    {
-      "player": "Luka Dončić",
-      "yahooId": "6014",
-      "nbaTeam": "LAL",
-      "positions": "PG,SG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/24 13:47",
-      "ts": 1798091220.0,
-      "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury."
     },
     {
       "player": "Joel Embiid",
@@ -616,6 +616,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Adem Bona",
+      "yahooId": "10335",
+      "nbaTeam": "PHI",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 264,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/25 09:23",
+      "ts": 1798161780.0,
+      "comment": "Bona (hamstring) is probable for Friday's game against the Lakers."
+    },
+    {
       "player": "Spencer Jones",
       "yahooId": "10393",
       "nbaTeam": "DEN",
@@ -627,9 +643,9 @@
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/25 08:56",
-      "ts": 1798160160.0,
-      "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers."
+      "updatedAt": "12/25 09:03",
+      "ts": 1798160580.0,
+      "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
     },
     {
       "player": "Trevon Brazile",
@@ -646,6 +662,22 @@
       "updatedAt": "12/25 08:53",
       "ts": 1798159980.0,
       "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
+    },
+    {
+      "player": "De'Anthony Melton",
+      "yahooId": "6057",
+      "nbaTeam": "GSW",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 117,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 08:52",
+      "ts": 1798159920.0,
+      "comment": "Melton (knee) has been ruled out for Friday's game against Denver."
     },
     {
       "player": "Draymond Green",
@@ -790,22 +822,6 @@
       "updatedAt": "12/25 04:15",
       "ts": 1798143300.0,
       "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-    },
-    {
-      "player": "De'Anthony Melton",
-      "yahooId": "6057",
-      "nbaTeam": "GSW",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 117,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/24 04:54",
-      "ts": 1798059240.0,
-      "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
     },
     {
       "player": "Maliq Brown",
@@ -2249,6 +2265,60 @@
     }
   ],
   "hoverByPlayer": {
+    "luka dončić": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 09:17",
+        "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:31",
+          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
+          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
+          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/24 13:18",
+          "title": "Luka Doncic: Won't play Christmas Day",
+          "summary": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
+        }
+      ]
+    },
+    "lebron james": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/25 09:07",
+        "comment": "James (back) is probable for Friday's game against the Lakers."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 21:42",
+          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
+          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
+        },
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 13:08",
+          "title": "LeBron James: Probable for Christmas Day",
+          "summary": "James (back) is probable for Friday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
+        }
+      ]
+    },
     "stephen curry": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2334,60 +2404,6 @@
         }
       ]
     },
-    "lebron james": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/25 02:41",
-        "comment": "James (back) won't play in Wednesday's game against the Rockets."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 21:42",
-          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
-          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/24 10:55",
-          "title": "LeBron James Divesting From Futures League, Staying With Nike",
-          "summary": "LeBron James announced on Wednesday that he is selling his investment in the Futures League youth basketball circuit after Nike raised concerns. James said his relationship with Nike remains unchanged. James addressed the decision in a post on X during the thi",
-          "url": "https://basketball.realgm.com/wiretap/289086/LeBron-James-Divesting-From-Futures-League-Staying-With-Nike"
-        }
-      ]
-    },
-    "luka dončić": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/24 13:47",
-        "comment": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 14:31",
-          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
-          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
-          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
-        }
-      ]
-    },
     "joel embiid": {
       "pregame": {
         "status": "Out",
@@ -2438,13 +2454,23 @@
       },
       "news": []
     },
+    "adem bona": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/25 09:23",
+        "comment": "Bona (hamstring) is probable for Friday's game against the Lakers."
+      },
+      "news": []
+    },
     "spencer jones": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/25 08:56",
-        "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers."
+        "updatedAt": "12/25 09:03",
+        "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
       },
       "news": []
     },
@@ -2455,6 +2481,16 @@
         "playingToday": true,
         "updatedAt": "12/25 08:53",
         "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
+      },
+      "news": []
+    },
+    "de'anthony melton": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 08:52",
+        "comment": "Melton (knee) has been ruled out for Friday's game against Denver."
       },
       "news": []
     },
@@ -2554,16 +2590,6 @@
         "playingToday": true,
         "updatedAt": "12/25 04:15",
         "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-      },
-      "news": []
-    },
-    "de'anthony melton": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/24 04:54",
-        "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
       },
       "news": []
     },
@@ -3590,19 +3616,6 @@
           "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
           "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
           "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
-        }
-      ]
-    },
-    "yaxel lendeborg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/24 19:27",
-          "title": "Yaxel Lendeborg: Comes close to triple-double",
-          "summary": "Lendeborg amassed nine points (3-13 FG, 1-6 3Pt, 2-2 FT), 10 rebounds and eight assists across 34 minutes during Wednesday's 114-109 loss to the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562"
         }
       ]
     },
