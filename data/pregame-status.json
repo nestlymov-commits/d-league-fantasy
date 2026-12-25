@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26 05:42 (TST)",
+  "updatedAt": "2026-12-26 06:29 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
   "slateProgress": {
     "total": 5,
-    "finished": 1,
+    "finished": 2,
     "live": 1,
-    "upcoming": 3,
-    "label": "12/25 GAMES · 1 完賽 · 1 進行中 / 共 5 場"
+    "upcoming": 2,
+    "label": "12/25 GAMES · 2 完賽 · 1 進行中 / 共 5 場"
   },
   "playingTeams": [
     "BOS",
@@ -39,10 +39,10 @@
       "away": "MIA",
       "home": "BOS",
       "tipoffTst": "12/26 03:30",
-      "state": "in",
-      "detail": "9:58 - 4th",
-      "awayScore": "61",
-      "homeScore": "102",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "85",
+      "homeScore": "131",
       "ts": 1798227000.0
     },
     {
@@ -50,10 +50,10 @@
       "away": "PHI",
       "home": "LAL",
       "tipoffTst": "12/26 06:00",
-      "state": "pre",
-      "detail": "12/25 - 5:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "5:51 - 1st",
+      "awayScore": "8",
+      "homeScore": "22",
       "ts": 1798236000.0
     },
     {
@@ -952,6 +952,54 @@
       "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
     },
     {
+      "player": "Jakob Poeltl",
+      "yahooId": "5640",
+      "nbaTeam": "TOR",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 118,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 05:55",
+      "ts": 1798235700.0,
+      "comment": "Poeltl (oblique) is questionable for Saturday's game against Orlando."
+    },
+    {
+      "player": "Anthony Davis",
+      "yahooId": "5007",
+      "nbaTeam": "WAS",
+      "positions": "PF,C",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 7,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 05:54",
+      "ts": 1798235640.0,
+      "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers."
+    },
+    {
+      "player": "Kyshawn George",
+      "yahooId": "10272",
+      "nbaTeam": "WAS",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 45,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 05:52",
+      "ts": 1798235520.0,
+      "comment": "George (groin) is questionable for Saturday's game against Portland."
+    },
+    {
       "player": "Keaton Wagler",
       "yahooId": "10585",
       "nbaTeam": "LAC",
@@ -998,38 +1046,6 @@
       "updatedAt": "12/25 23:45",
       "ts": 1798213500.0,
       "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
-    },
-    {
-      "player": "Anthony Davis",
-      "yahooId": "5007",
-      "nbaTeam": "WAS",
-      "positions": "PF,C",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 7,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/25 23:44",
-      "ts": 1798213440.0,
-      "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
-    },
-    {
-      "player": "Ja Morant",
-      "yahooId": "6164",
-      "nbaTeam": "POR",
-      "positions": "PG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 113,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/25 23:43",
-      "ts": 1798213380.0,
-      "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
     },
     {
       "player": "Darius Garland",
@@ -1126,22 +1142,6 @@
       "updatedAt": "12/24 08:23",
       "ts": 1798071780.0,
       "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
-    },
-    {
-      "player": "Jakob Poeltl",
-      "yahooId": "5640",
-      "nbaTeam": "TOR",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 118,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 07:39",
-      "ts": 1798069140.0,
-      "comment": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
     },
     {
       "player": "Tyler Herro",
@@ -1496,6 +1496,38 @@
       "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before bei"
     },
     {
+      "player": "Jamison Battle",
+      "yahooId": "10391",
+      "nbaTeam": "TOR",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 211,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 06:11",
+      "ts": 1798236660.0,
+      "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic."
+    },
+    {
+      "player": "Jase Richardson",
+      "yahooId": "10453",
+      "nbaTeam": "ORL",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 317,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 06:06",
+      "ts": 1798236360.0,
+      "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors."
+    },
+    {
       "player": "Isaiah Jackson",
       "yahooId": "6564",
       "nbaTeam": "LAC",
@@ -1574,38 +1606,6 @@
       "updatedAt": "12/26 00:02",
       "ts": 1798214520.0,
       "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
-    },
-    {
-      "player": "Jase Richardson",
-      "yahooId": "10453",
-      "nbaTeam": "ORL",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 317,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/25 23:57",
-      "ts": 1798214220.0,
-      "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
-    },
-    {
-      "player": "Jamison Battle",
-      "yahooId": "10391",
-      "nbaTeam": "TOR",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 211,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/25 23:56",
-      "ts": 1798214160.0,
-      "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
     },
     {
       "player": "Braden Smith",
@@ -2649,6 +2649,45 @@
       },
       "news": []
     },
+    "jakob poeltl": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 05:55",
+        "comment": "Poeltl (oblique) is questionable for Saturday's game against Orlando."
+      },
+      "news": []
+    },
+    "anthony davis": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 05:54",
+        "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:19",
+          "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
+          "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
+          "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness"
+        }
+      ]
+    },
+    "kyshawn george": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 05:52",
+        "comment": "George (groin) is questionable for Saturday's game against Portland."
+      },
+      "news": []
+    },
     "keaton wagler": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2676,35 +2715,6 @@
         "playingToday": false,
         "updatedAt": "12/25 23:45",
         "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
-      },
-      "news": []
-    },
-    "anthony davis": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/25 23:44",
-        "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 14:19",
-          "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
-          "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
-          "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness"
-        }
-      ]
-    },
-    "ja morant": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/25 23:43",
-        "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
       },
       "news": []
     },
@@ -2765,16 +2775,6 @@
         "playingToday": false,
         "updatedAt": "12/24 08:23",
         "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
-      },
-      "news": []
-    },
-    "jakob poeltl": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 07:39",
-        "comment": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
       },
       "news": []
     },
@@ -3007,6 +3007,26 @@
       },
       "news": []
     },
+    "jamison battle": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 06:11",
+        "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic."
+      },
+      "news": []
+    },
+    "jase richardson": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 06:06",
+        "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors."
+      },
+      "news": []
+    },
     "isaiah jackson": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3054,26 +3074,6 @@
         "playingToday": false,
         "updatedAt": "12/26 00:02",
         "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
-      },
-      "news": []
-    },
-    "jase richardson": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/25 23:57",
-        "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
-      },
-      "news": []
-    },
-    "jamison battle": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/25 23:56",
-        "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
       },
       "news": []
     },
