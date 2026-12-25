@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26 02:51 (TST)",
+  "updatedAt": "2026-12-26 04:39 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
   "slateProgress": {
     "total": 5,
-    "finished": 0,
+    "finished": 1,
     "live": 1,
-    "upcoming": 4,
-    "label": "12/25 GAMES · 1 進行中 / 共 5 場"
+    "upcoming": 3,
+    "label": "12/25 GAMES · 1 完賽 · 1 進行中 / 共 5 場"
   },
   "playingTeams": [
     "BOS",
@@ -28,10 +28,10 @@
       "away": "SAS",
       "home": "NYK",
       "tipoffTst": "12/26 01:00",
-      "state": "in",
-      "detail": "2:49 - 3rd",
-      "awayScore": "65",
-      "homeScore": "56",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "93",
+      "homeScore": "91",
       "ts": 1798218000.0
     },
     {
@@ -39,10 +39,10 @@
       "away": "MIA",
       "home": "BOS",
       "tipoffTst": "12/26 03:30",
-      "state": "pre",
-      "detail": "12/25 - 2:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "4:13 - 2nd",
+      "awayScore": "38",
+      "homeScore": "51",
       "ts": 1798227000.0
     },
     {
@@ -418,11 +418,43 @@
   "summary": {
     "totalInjuries": 114,
     "playingTodayInjuries": 34,
-    "playingTodayRostered": 12,
-    "hoverIndexedPlayers": 129,
+    "playingTodayRostered": 13,
+    "hoverIndexedPlayers": 128,
     "lastNightGames": 15
   },
   "injuries": [
+    {
+      "player": "Rui Hachimura",
+      "yahooId": "6171",
+      "nbaTeam": "DEN",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 140,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/26 04:33",
+      "ts": 1798230780.0,
+      "comment": "Hachimura amassed 12 points (5-13 FG, 2-7 3Pt), six rebounds and two steals in 30 minutes during Wednesday's 132-110 win over the Lakers."
+    },
+    {
+      "player": "Jonathan Kuminga",
+      "yahooId": "6549",
+      "nbaTeam": "MIN",
+      "positions": "SF,PF",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 205,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/26 03:20",
+      "ts": 1798226400.0,
+      "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+    },
     {
       "player": "Joel Embiid",
       "yahooId": "5294",
@@ -520,22 +552,6 @@
       "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
     },
     {
-      "player": "Jonathan Kuminga",
-      "yahooId": "6549",
-      "nbaTeam": "MIN",
-      "positions": "SF,PF",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 205,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/25 07:06",
-      "ts": 1798153560.0,
-      "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder."
-    },
-    {
       "player": "Anthony Edwards",
       "yahooId": "6355",
       "nbaTeam": "MIN",
@@ -614,22 +630,6 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-    },
-    {
-      "player": "Adem Bona",
-      "yahooId": "10335",
-      "nbaTeam": "PHI",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 264,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/25 09:23",
-      "ts": 1798161780.0,
-      "comment": "Bona (hamstring) is probable for Friday's game against the Lakers."
     },
     {
       "player": "Spencer Jones",
@@ -2249,6 +2249,35 @@
     }
   ],
   "hoverByPlayer": {
+    "rui hachimura": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/26 04:33",
+        "comment": "Hachimura amassed 12 points (5-13 FG, 2-7 3Pt), six rebounds and two steals in 30 minutes during Wednesday's 132-110 win over the Lakers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:31",
+          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
+          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
+          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
+        }
+      ]
+    },
+    "jonathan kuminga": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/26 03:20",
+        "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+      },
+      "news": []
+    },
     "joel embiid": {
       "pregame": {
         "status": "Out",
@@ -2370,16 +2399,6 @@
       },
       "news": []
     },
-    "jonathan kuminga": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/25 07:06",
-        "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder."
-      },
-      "news": []
-    },
     "anthony edwards": {
       "pregame": {
         "status": "Out",
@@ -2444,16 +2463,6 @@
         "playingToday": true,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-      },
-      "news": []
-    },
-    "adem bona": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/25 09:23",
-        "comment": "Bona (hamstring) is probable for Friday's game against the Lakers."
       },
       "news": []
     },
@@ -3520,6 +3529,19 @@
       },
       "news": []
     },
+    "victor wembanyama": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 19:06",
+          "title": "Victor Wembanyama: Returns after brief exit Friday",
+          "summary": "Wembanyama (ankle) returned to Friday's game against the Knicks after briefly exiting to the locker room in the third quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
+        }
+      ]
+    },
     "matas buzelis": {
       "pregame": null,
       "news": [
@@ -3556,19 +3578,6 @@
           "title": "Immanuel Quickley: Limited production in blowout loss",
           "summary": "Quickley closed Wednesday's 141-104 loss to Memphis with 12 points (3-6 FG, 2-5 3Pt, 4-4 FT), four rebounds and four assists in 21 minutes. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
-        }
-      ]
-    },
-    "tyrese maxey": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/25 15:52",
-          "title": "Tyrese Maxey: Shooting struggles continue in loss",
-          "summary": "Maxey finished with 17 points (6-18 FG, 0-5 3Pt, 5-7 FT), six rebounds, two assists, one block and one steal over 31 minutes during Wednesday's 124-97 loss to the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158"
         }
       ]
     },
@@ -3650,19 +3659,6 @@
           "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
           "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
           "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
-        }
-      ]
-    },
-    "rui hachimura": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 14:31",
-          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
-          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
-          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
         }
       ]
     },
