@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26 00:43 (TST)",
+  "updatedAt": "2026-12-26 02:46 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
   "slateProgress": {
     "total": 5,
     "finished": 0,
-    "live": 0,
-    "upcoming": 5,
-    "label": "12/25 GAMES · 0/5 尚未開打"
+    "live": 1,
+    "upcoming": 4,
+    "label": "12/25 GAMES · 1 進行中 / 共 5 場"
   },
   "playingTeams": [
     "BOS",
@@ -28,10 +28,10 @@
       "away": "SAS",
       "home": "NYK",
       "tipoffTst": "12/26 01:00",
-      "state": "pre",
-      "detail": "12/25 - 12:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "5:10 - 3rd",
+      "awayScore": "61",
+      "homeScore": "54",
       "ts": 1798218000.0
     },
     {
@@ -419,7 +419,7 @@
     "totalInjuries": 114,
     "playingTodayInjuries": 34,
     "playingTodayRostered": 12,
-    "hoverIndexedPlayers": 126,
+    "hoverIndexedPlayers": 129,
     "lastNightGames": 15
   },
   "injuries": [
@@ -2257,7 +2257,16 @@
         "updatedAt": "12/26 00:11",
         "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 16:11",
+          "title": "Joel Embiid: Ruled out for Christmas Day",
+          "summary": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
+        }
+      ]
     },
     "luka dončić": {
       "pregame": {
@@ -2329,14 +2338,6 @@
           "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
           "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
           "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/24 12:43",
-          "title": "Stephen Curry: Iffy for Christmas Day",
-          "summary": "Curry (elbow) is questionable for Friday's game against Denver. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
         }
       ]
     },
@@ -3518,6 +3519,45 @@
         "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
       },
       "news": []
+    },
+    "matas buzelis": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/25 16:54",
+          "title": "Matas Buzelis: Extends double-digit scoring streak",
+          "summary": "Buzelis notched 12 points (4-11 FG, 2-5 3Pt, 2-2 FT), four rebounds, two assists and one block over 22 minutes during Wednesday's 143-110 victory over Miami. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938"
+        }
+      ]
+    },
+    "donovan clingan": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/25 16:36",
+          "title": "Donovan Clingan: Defensive impact in overtime defeat",
+          "summary": "Clingan logged nine points (4-7 FG, 1-4 3Pt), six rebounds, one assist, three blocks and two steals across 31 minutes during Wednesday's 107-104 overtime loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
+        }
+      ]
+    },
+    "immanuel quickley": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/25 16:22",
+          "title": "Immanuel Quickley: Limited production in blowout loss",
+          "summary": "Quickley closed Wednesday's 141-104 loss to Memphis with 12 points (3-6 FG, 2-5 3Pt, 4-4 FT), four rebounds and four assists in 21 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
+        }
+      ]
     },
     "tyrese maxey": {
       "pregame": null,
