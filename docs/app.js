@@ -86,6 +86,7 @@
     waiverLimit: 25,
     todayInjExpanded: false,
     newsExpanded: false,
+    nmuFaOnly: true,
     waiverSubTab: "radar", // "radar" | "form" | "trends" | "tx" | "schedule"
     formBoard: "hotFa", // "hotFa" | "hotRisers" | "coldOwned" | "mpgRisers" | "nmu"
     formWindow: "l7", // "l7" | "l14"
@@ -1029,8 +1030,8 @@
         <section class="panel" id="todayNmuSec">
           <div class="section-head">
             <div>
-              <h3 class="section-title">🏥 傷兵替補受益雷達（Next Man Up）${helpTip("自動掃描今日 Out／Doubtful 的前 200 名主力輪換球員，比對同隊同位置的健康替補與近 7 天上場時間增幅，幫你搶先撿走上位替補！")}</h3>
-              <p class="section-sub">主力缺陣時同隊最可能吃到額外球權與時間的受益者（標示 FA 者可直接點試算）。</p>
+              <h3 class="section-title">🏥 傷兵替補受益雷達（Next Man Up）${helpTip("自動掃描今日 Out／Doubtful 的前 200 名主力輪換球員，比對同隊同位置的健康自由球員（FA/Waiver）與近 7 天上場時間增幅，幫你搶先撿走上位替補！")}</h3>
+              <p class="section-sub">主力缺陣時目前市場上直接撿得到的同隊同位置替補（點「⚡ 試算」立刻帶入比對）。</p>
             </div>
             <button class="btn" data-open-nmu="1">完整 Next Man Up 與時間趨勢 →</button>
           </div>
@@ -1848,7 +1849,7 @@
     return Number.isFinite(n) ? n : 0;
   }
 
-  function computeNextManUp(limit = 12) {
+  function computeNextManUp(limit = 12, faOnly = true) {
     const injuries = state.pregame?.injuries || [];
     const pool = state.allPlayers?.players || [];
     const rfMap = state.recentForm?.byPlayer || {};
@@ -1884,6 +1885,7 @@
       const mates = pool
         .filter((p) =>
           p.nbaTeam === star.nbaTeam
+          && (!faOnly || p.isAvailable)
           && p.player.toLowerCase() !== star.player.toLowerCase()
           && !seenInj.has(p.player.toLowerCase())
           && !isOutStatus(p.status)
@@ -1916,7 +1918,7 @@
           };
         })
         .filter(Boolean)
-        .sort((a, b) => b.score - a.score)
+        .sort((a, b) => ((b.isAvailable ? 1 : 0) - (a.isAvailable ? 1 : 0)) || (b.score - a.score))
         .slice(0, 3);
 
       if (mates.length) {
@@ -3340,13 +3342,13 @@
       const hotRisersList = (isL14 ? (rf.hotRisers14 || []) : (rf.hotRisers || [])).filter((r) => r[winKey]);
       const coldOwnedList = (isL14 ? (rf.coldOwned14 || []) : (rf.coldOwned || [])).filter((r) => r[winKey]);
       const mpgRisersList = (isL14 ? (rf.mpgRisers14 || []) : (rf.mpgRisers7 || [])).filter((r) => r[winKey]);
-      const nmuList = computeNextManUp(14);
+      const nmuList = computeNextManUp(14, state.nmuFaOnly);
       const boardMeta = {
         hotFa: { list: hotFaList, title: `💎 ${winLabel} 最燙 FA 撿漏雷達（Top ${hotFaList.length}）`, desc: `本盟目前為自由球員、${winLabel}穩定出賽且無長傷／非現役的健康即戰力（已排除低迷冷卻球員），依 ${winLabel} 9-Cat 表現排序！` },
         hotRisers: { list: hotRisersList, title: `🔥 ${winLabel} 全聯盟飆升榜（Hot Risers）`, desc: `${winLabel}排名明顯躍升或上場時間大幅增加的發燙球員，搶在盟友之前鎖定先發上位者。` },
         mpgRisers: { list: mpgRisersList, title: `⏱️ ${winLabel} 上場時間暴漲專榜（Playing Time Trends）`, desc: `依「${winLabel} MPG 減去本季平均 MPG」排序，比得分更早捕捉先發上位與輪換擴張訊號！` },
         coldOwned: { list: coldOwnedList, title: `❄️ ${winLabel} 近期低迷警示（Cold Owned）`, desc: `已被持有但${winLabel}排名大幅滑落或上場時間縮水的球員，可作為買低談判清單或陣容止損檢查。` },
-        nmu: { list: [], title: `🏥 Next Man Up｜傷兵替補受益完整雷達（${nmuList.length} 組）`, desc: `自動交叉比對今日 Out / Doubtful 主力傷兵與同隊同位置健康替補（附近 7 天時間增幅與本盟 FA 狀態）。` },
+        nmu: { list: [], title: `🏥 Next Man Up｜傷兵替補受益完整雷達（${nmuList.length} 組）`, desc: `自動交叉比對今日 Out / Doubtful 主力傷兵與同隊同位置健康替補（預設只看可撿 FA，可切換含已持有隊友）。` },
       };
       const cur = boardMeta[state.formBoard] || boardMeta.hotFa;
 
@@ -3394,7 +3396,11 @@
                 <button class="active" data-fboard="nmu">🏥 Next Man Up (${nmuList.length})</button>
               </div>
             </div>
-            ${nmuCardsHtml ? `<div class="nmu-grid">${nmuCardsHtml}</div>` : `<p class="text-muted">目前無重大主力傷兵替補配對。</p>`}
+            <div class="segmented" id="nmuScopeSwitch" style="margin-bottom:12px;">
+              <button type="button" class="${state.nmuFaOnly ? "active" : ""}" data-nmufa="1">🟢 只看可撿 FA</button>
+              <button type="button" class="${!state.nmuFaOnly ? "active" : ""}" data-nmufa="0">🏀 含已持有隊友</button>
+            </div>
+            ${nmuCardsHtml ? `<div class="nmu-grid">${nmuCardsHtml}</div>` : `<p class="text-muted">目前無符合條件的傷兵替補組別（可切換為「含已持有隊友」查看全隊情報）。</p>`}
           </section>`;
       }
       const formRows = cur.list.map((r, idx) => {
@@ -5033,6 +5039,12 @@
         applyFocusTeam(val === "ALL" ? null : Number(val), true);
         render();
         showToast(val === "ALL" ? "已切回全聯盟公開中立視角" : "已記住你的球隊視角（僅存於本機）");
+      });
+    });
+    root.querySelectorAll("#nmuScopeSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.nmuFaOnly = btn.dataset.nmufa === "1";
+        render();
       });
     });
     root.querySelectorAll("[data-open-stream]").forEach((btn) => {
