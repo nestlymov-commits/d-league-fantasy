@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 12:55 (TST)",
+  "updatedAt": "2026-12-25 15:02 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -2277,18 +2277,18 @@
         {
           "category": "injury",
           "source": "RealGM",
+          "publishedAt": "12/25 12:13",
+          "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
+          "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
+          "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
           "publishedAt": "12/24 14:31",
           "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
           "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
           "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/24 13:18",
-          "title": "Luka Doncic: Won't play Christmas Day",
-          "summary": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
         }
       ]
     },
@@ -2302,20 +2302,20 @@
       },
       "news": [
         {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/25 12:13",
+          "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
+          "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
+          "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
+        },
+        {
           "category": "news",
           "source": "CBS Sports",
           "publishedAt": "12/24 21:42",
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        },
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 13:08",
-          "title": "LeBron James: Probable for Christmas Day",
-          "summary": "James (back) is probable for Friday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
         }
       ]
     },
