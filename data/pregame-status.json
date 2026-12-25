@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 06:29 (TST)",
+  "updatedAt": "2026-12-26 07:11 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -51,9 +51,9 @@
       "home": "LAL",
       "tipoffTst": "12/26 06:00",
       "state": "in",
-      "detail": "5:51 - 1st",
-      "awayScore": "8",
-      "homeScore": "22",
+      "detail": "4:59 - 2nd",
+      "awayScore": "45",
+      "homeScore": "49",
       "ts": 1798236000.0
     },
     {
@@ -952,6 +952,54 @@
       "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
     },
     {
+      "player": "Coby White",
+      "yahooId": "6169",
+      "nbaTeam": "CHA",
+      "positions": "PG,SG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 120,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 06:36",
+      "ts": 1798238160.0,
+      "comment": "White (groin) has been ruled out for Saturday's game against the Hawks."
+    },
+    {
+      "player": "Moussa Diabaté",
+      "yahooId": "6733",
+      "nbaTeam": "CHA",
+      "positions": "PF,C",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 62,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 06:28",
+      "ts": 1798237680.0,
+      "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
+    },
+    {
+      "player": "Grayson Allen",
+      "yahooId": "6032",
+      "nbaTeam": "CHA",
+      "positions": "SG,SF",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 90,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 06:25",
+      "ts": 1798237500.0,
+      "comment": "Allen (knee) is listed as questionable for Saturday's game against the Hawks."
+    },
+    {
       "player": "Jakob Poeltl",
       "yahooId": "5640",
       "nbaTeam": "TOR",
@@ -1032,22 +1080,6 @@
       "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
     },
     {
-      "player": "Moussa Diabaté",
-      "yahooId": "6733",
-      "nbaTeam": "CHA",
-      "positions": "PF,C",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 62,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/25 23:45",
-      "ts": 1798213500.0,
-      "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
-    },
-    {
       "player": "Darius Garland",
       "yahooId": "6167",
       "nbaTeam": "LAC",
@@ -1062,38 +1094,6 @@
       "updatedAt": "12/24 23:59",
       "ts": 1798127940.0,
       "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
-    },
-    {
-      "player": "Coby White",
-      "yahooId": "6169",
-      "nbaTeam": "CHA",
-      "positions": "PG,SG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 120,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/24 09:36",
-      "ts": 1798076160.0,
-      "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
-    },
-    {
-      "player": "Grayson Allen",
-      "yahooId": "6032",
-      "nbaTeam": "CHA",
-      "positions": "SG,SF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 90,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/24 09:33",
-      "ts": 1798075980.0,
-      "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes."
     },
     {
       "player": "Keegan Murray",
@@ -1496,6 +1496,38 @@
       "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before bei"
     },
     {
+      "player": "Karlo Matković",
+      "yahooId": "6742",
+      "nbaTeam": "NOP",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 285,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 06:48",
+      "ts": 1798238880.0,
+      "comment": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn."
+    },
+    {
+      "player": "Bennedict Mathurin",
+      "yahooId": "6696",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 390,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 06:45",
+      "ts": 1798238700.0,
+      "comment": "Mathurin (foot) is questionable for Saturday's game against the Nets."
+    },
+    {
       "player": "Jamison Battle",
       "yahooId": "10391",
       "nbaTeam": "TOR",
@@ -1704,22 +1736,6 @@
       "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
     },
     {
-      "player": "Karlo Matković",
-      "yahooId": "6742",
-      "nbaTeam": "NOP",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 285,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 01:46",
-      "ts": 1798047960.0,
-      "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
-    },
-    {
       "player": "Jaylon Tyson",
       "yahooId": "10279",
       "nbaTeam": "CLE",
@@ -1846,22 +1862,6 @@
       "updatedAt": "12/21 04:01",
       "ts": 1797796860.0,
       "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
-    },
-    {
-      "player": "Bennedict Mathurin",
-      "yahooId": "6696",
-      "nbaTeam": "NOP",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 390,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/20 06:31",
-      "ts": 1797719460.0,
-      "comment": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
     },
     {
       "player": "Mouhamed Gueye",
@@ -2242,14 +2242,6 @@
         "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
       },
       "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/25 20:35",
-          "title": "Rui Hachimura: Won't play against Golden State",
-          "summary": "Hachimura (illness) has been ruled out for Friday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/rui-hachimura-4778"
-        },
         {
           "category": "injury",
           "source": "RealGM",
@@ -2649,6 +2641,45 @@
       },
       "news": []
     },
+    "coby white": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 06:36",
+        "comment": "White (groin) has been ruled out for Saturday's game against the Hawks."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 10:36",
+          "title": "Coby White: Won't play Saturday",
+          "summary": "White (groin) has been ruled out for Saturday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
+        }
+      ]
+    },
+    "moussa diabaté": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 06:28",
+        "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
+      },
+      "news": []
+    },
+    "grayson allen": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 06:25",
+        "comment": "Allen (knee) is listed as questionable for Saturday's game against the Hawks."
+      },
+      "news": []
+    },
     "jakob poeltl": {
       "pregame": {
         "status": "Out",
@@ -2670,6 +2701,14 @@
       "news": [
         {
           "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 09:54",
+          "title": "Anthony Davis: Questionable to face Portland",
+          "summary": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        },
+        {
+          "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/24 14:19",
           "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
@@ -2686,7 +2725,16 @@
         "updatedAt": "12/26 05:52",
         "comment": "George (groin) is questionable for Saturday's game against Portland."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 09:52",
+          "title": "Kyshawn George: Dealing with right groin soreness",
+          "summary": "George (groin) is questionable for Saturday's game against Portland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
+        }
+      ]
     },
     "keaton wagler": {
       "pregame": {
@@ -2708,16 +2756,6 @@
       },
       "news": []
     },
-    "moussa diabaté": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/25 23:45",
-        "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
-      },
-      "news": []
-    },
     "darius garland": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2725,26 +2763,6 @@
         "playingToday": false,
         "updatedAt": "12/24 23:59",
         "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
-      },
-      "news": []
-    },
-    "coby white": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/24 09:36",
-        "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
-      },
-      "news": []
-    },
-    "grayson allen": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/24 09:33",
-        "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes."
       },
       "news": []
     },
@@ -3007,6 +3025,26 @@
       },
       "news": []
     },
+    "karlo matković": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 06:48",
+        "comment": "Matkovic (Achilles) is listed as questionable for Saturday's game against Brooklyn."
+      },
+      "news": []
+    },
+    "bennedict mathurin": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 06:45",
+        "comment": "Mathurin (foot) is questionable for Saturday's game against the Nets."
+      },
+      "news": []
+    },
     "jamison battle": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3137,16 +3175,6 @@
       },
       "news": []
     },
-    "karlo matković": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 01:46",
-        "comment": "Matkovic (Achilles) has been ruled out for Wednesday's game against the Thunder."
-      },
-      "news": []
-    },
     "jaylon tyson": {
       "pregame": {
         "status": "Out",
@@ -3244,16 +3272,6 @@
           "url": "https://basketball.realgm.com/wiretap/289096/Magic-Apply-For-Disabled-Player-Exception-For-Goga-Bitadze"
         }
       ]
-    },
-    "bennedict mathurin": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/20 06:31",
-        "comment": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
-      },
-      "news": []
     },
     "mouhamed gueye": {
       "pregame": {
@@ -3485,24 +3503,37 @@
       },
       "news": []
     },
+    "gary trent jr.": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/26 06:26",
+          "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
+          "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
+          "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/"
+        },
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/26 05:21",
+          "title": "Gary Trent Jr To Sign With Trail Blazers After Release From Bucks",
+          "summary": "Gary Trent Jr. is set to sign with the Portland Trail Blazers after being waived by the Milwaukee Bucks. The Bucks are set to waive Trent, which will bring their partnership to an end in the wake of the team and player being penalized for cap circumvention. Du",
+          "url": "https://basketball.realgm.com/wiretap/289104/Gary-Trent-Jr-To-Sign-With-Trail-Blazers-After-Release-From-Bucks"
+        }
+      ]
+    },
     "victor wembanyama": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "CBS Sports",
-          "publishedAt": "12/26 04:06",
-          "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
+          "publishedAt": "12/26 06:04",
+          "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
           "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-        },
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/25 20:07",
-          "title": "Victor Wembanyama: Drops 41 points in Christmas Day win",
-          "summary": "Wembanyama tallied 41 points (10-24 FG, 2-6 3Pt, 19-22 FT), 13 rebounds, two steals and two blocks across 35 minutes in Friday's 93-91 win over New York. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
         }
       ]
     },
@@ -3527,16 +3558,16 @@
         }
       ]
     },
-    "jalen brunson": {
+    "ja morant": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/25 19:57",
-          "title": "Jalen Brunson: Nets 32 points in loss",
-          "summary": "Brunson totaled 32 points (10-23 FG, 1-5 3Pt, 11-13 FT), seven rebounds and five assists over 38 minutes in Friday's 93-91 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+          "publishedAt": "12/25 10:19",
+          "title": "Ja Morant: Set to play Saturday",
+          "summary": "Morant (nose) will be available for Saturday's game against the Wizards. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ja-morant-4761"
         }
       ]
     },
@@ -3657,19 +3688,6 @@
           "title": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
           "summary": "In a recent episode of The Zach Lowe Show, the show's eponymous said that Utah Jazz wing Brice Sensabaugh is drawing interest from rival teams. Lowe indicated that Utah has set a high asking price for Sensabaugh. \"Teams are calling them about Sensabaugh now. H",
           "url": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams"
-        }
-      ]
-    },
-    "gary trent jr.": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/23 08:07",
-          "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
-          "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
-          "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/"
         }
       ]
     }
