@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 15:11 (TST)",
+  "updatedAt": "2026-12-25 15:23 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,24 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 25,
   "faHits": 8,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
+      "summary": "Anthony Edwards has started on-court workouts and is looking to return sometime in mid-to-late January, sources told Shams Charania of ESPN. Edwards, who last played on October 26, underwent a minimally invasive procedure to alleviate right knee pain on Octobe",
+      "url": "https://basketball.realgm.com/wiretap/289103/Anthony-Edwards-Starts-On-Court-Workouts-Targets-Mid-To-Late-January-Return",
+      "publishedAt": "12/25 15:12",
+      "ts": 1798182727.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Edwards",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
@@ -532,24 +550,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
-      "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
-      "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert",
-      "publishedAt": "12/23 15:03",
-      "ts": 1798009397.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Rudy Gobert",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
