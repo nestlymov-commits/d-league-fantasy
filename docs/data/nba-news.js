@@ -1,15 +1,39 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 12:03 (TST)",
+  "updatedAt": "2026-12-25 13:07 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 24,
+  "rosteredHits": 25,
   "faHits": 8,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
+      "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
+      "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion",
+      "publishedAt": "12/25 12:13",
+      "ts": 1798172016.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        },
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
@@ -526,17 +550,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Duke Basketball's Jersey Patch Deal Worth Over $10M Per Year",
-      "summary": "Duke men's basketball's jersey patch deal with artificial intelligence startup Serval is worth more than $10 million per year over the next five years, according to ESPN. It is the most lucrative deal of its kind in college basketball. Serval was founded by fo",
-      "url": "https://basketball.realgm.com/wiretap/289080/Duke-Basketballs-Jersey-Patch-Deal-Worth-Over-$10M-Per-Year",
-      "publishedAt": "12/23 14:15",
-      "ts": 1798006525.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",
