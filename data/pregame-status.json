@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 15:11 (TST)",
+  "updatedAt": "2026-12-25 16:53 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -419,7 +419,7 @@
     "totalInjuries": 115,
     "playingTodayInjuries": 35,
     "playingTodayRostered": 12,
-    "hoverIndexedPlayers": 132,
+    "hoverIndexedPlayers": 131,
     "lastNightGames": 15
   },
   "injuries": [
@@ -2395,6 +2395,14 @@
       },
       "news": [
         {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/25 15:12",
+          "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
+          "summary": "Anthony Edwards has started on-court workouts and is looking to return sometime in mid-to-late January, sources told Shams Charania of ESPN. Edwards, who last played on October 26, underwent a minimally invasive procedure to alleviate right knee pain on Octobe",
+          "url": "https://basketball.realgm.com/wiretap/289103/Anthony-Edwards-Starts-On-Court-Workouts-Targets-Mid-To-Late-January-Return"
+        },
+        {
           "category": "news",
           "source": "CBS Sports",
           "publishedAt": "12/24 00:01",
@@ -3680,19 +3688,6 @@
           "title": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
           "summary": "In a recent episode of The Zach Lowe Show, the show's eponymous said that Utah Jazz wing Brice Sensabaugh is drawing interest from rival teams. Lowe indicated that Utah has set a high asking price for Sensabaugh. \"Teams are calling them about Sensabaugh now. H",
           "url": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams"
-        }
-      ]
-    },
-    "rudy gobert": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/23 15:03",
-          "title": "Timberwolves Likely To Re-Sign Rudy Gobert",
-          "summary": "The Minnesota Timberwolves are likely to re-sign Rudy Gobert before he has to make a decision about his player option, according to Jake Fischer of The People's Insider. Gobert currently has a $38 million player option for the 2027-28 season. The Timberwolves ",
-          "url": "https://basketball.realgm.com/wiretap/289081/Timberwolves-Likely-To-Re-Sign-Rudy-Gobert"
         }
       ]
     },
