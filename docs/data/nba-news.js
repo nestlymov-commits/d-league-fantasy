@@ -1,15 +1,44 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 22:00 (TST)",
+  "updatedAt": "2026-12-25 22:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 25,
+  "rosteredHits": 24,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more",
+      "summary": "We have an NBA Finals rematch, the return of LeBron James and more on the calendar",
+      "url": "https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/",
+      "publishedAt": "12/25 21:48",
+      "ts": 1798206508.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+      "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
+      "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
+      "publishedAt": "12/25 21:48",
+      "ts": 1798206500.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
@@ -646,36 +675,6 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "CBS Sports",
-      "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
-      "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
-      "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/",
-      "publishedAt": "12/22 23:45",
-      "ts": 1797954327.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Mikal Bridges",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        },
-        {
-          "player": "OG Anunoby",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        },
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
       "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
       "summary": "Gordon was flipped to the Clippers last week in a blockbuster deal that he said caught him 'off guard'",
       "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
@@ -688,24 +687,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-      "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
-      "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/",
-      "publishedAt": "12/22 00:06",
-      "ts": 1797869210.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
