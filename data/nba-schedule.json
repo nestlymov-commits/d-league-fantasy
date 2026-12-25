@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25 11:56 (TST)",
-  "todayEst": "2026-12-24",
+  "updatedAt": "2026-12-25 15:11 (TST)",
+  "todayEst": "2026-12-25",
   "currentWeek": 9,
   "source": "ESPN Public 2026-27 NBA Official Regular Season Schedule",
   "currentWeekGrid": {
@@ -40,8 +40,8 @@
         "weekday": "週四",
         "gamesCount": 0,
         "isLightNight": false,
-        "isPast": false,
-        "isToday": true
+        "isPast": true,
+        "isToday": false
       },
       {
         "date": "2026-12-25",
@@ -50,7 +50,7 @@
         "gamesCount": 5,
         "isLightNight": true,
         "isPast": false,
-        "isToday": false
+        "isToday": true
       },
       {
         "date": "2026-12-26",
@@ -1635,7 +1635,7 @@
       "status": "",
       "availability": "FA",
       "rank": 121,
-      "pctRos": 23,
+      "pctRos": 24,
       "remGames": 2,
       "remLightGames": 1,
       "remB2b": 0,
@@ -1659,7 +1659,7 @@
       "status": "",
       "availability": "FA",
       "rank": 126,
-      "pctRos": 18,
+      "pctRos": 19,
       "remGames": 2,
       "remLightGames": 1,
       "remB2b": 0,
