@@ -1,32 +1,38 @@
 {
-  "updatedAt": "2026-12-26 05:48 (TST)",
+  "updatedAt": "2026-12-26 06:50 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
+  "totalItems": 39,
   "rosteredHits": 22,
-  "faHits": 7,
+  "faHits": 9,
   "items": [
     {
       "source": "CBS Sports",
-      "title": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-      "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
-      "url": "https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
-      "publishedAt": "12/26 04:27",
-      "ts": 1798230430.0,
+      "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
+      "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
+      "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
+      "publishedAt": "12/26 06:26",
+      "ts": 1798237584.0,
       "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 297
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
-      "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads the Spurs to victory over Knicks",
+      "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
       "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
       "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "publishedAt": "12/26 04:06",
-      "ts": 1798229212.0,
+      "publishedAt": "12/26 06:04",
+      "ts": 1798236288.0,
       "category": "news",
       "matchedPlayers": [
         {
@@ -37,6 +43,34 @@
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Gary Trent Jr To Sign With Trail Blazers After Release From Bucks",
+      "summary": "Gary Trent Jr. is set to sign with the Portland Trail Blazers after being waived by the Milwaukee Bucks. The Bucks are set to waive Trent, which will bring their partnership to an end in the wake of the team and player being penalized for cap circumvention. Du",
+      "url": "https://basketball.realgm.com/wiretap/289104/Gary-Trent-Jr-To-Sign-With-Trail-Blazers-After-Release-From-Bucks",
+      "publishedAt": "12/26 05:21",
+      "ts": 1798233685.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 297
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
+      "url": "https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
+      "publishedAt": "12/26 04:27",
+      "ts": 1798230430.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -63,78 +97,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Rui Hachimura: Won't play against Golden State",
-      "summary": "Hachimura (illness) has been ruled out for Friday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/rui-hachimura-4778",
-      "publishedAt": "12/25 20:35",
-      "ts": 1798202100.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Rui Hachimura",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Victor Wembanyama: Drops 41 points in Christmas Day win",
-      "summary": "Wembanyama tallied 41 points (10-24 FG, 2-6 3Pt, 19-22 FT), 13 rebounds, two steals and two blocks across 35 minutes in Friday's 93-91 win over New York. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/25 20:07",
-      "ts": 1798200420.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Brunson: Nets 32 points in loss",
-      "summary": "Brunson totaled 32 points (10-23 FG, 1-5 3Pt, 11-13 FT), seven rebounds and five assists over 38 minutes in Friday's 93-91 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/25 19:57",
-      "ts": 1798199820.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Victor Wembanyama: Returns after brief exit Friday",
-      "summary": "Wembanyama (ankle) returned to Friday's game against the Knicks after briefly exiting to the locker room in the third quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/25 19:06",
-      "ts": 1798196760.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -182,6 +144,42 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Coby White: Won't play Saturday",
+      "summary": "White (groin) has been ruled out for Saturday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "publishedAt": "12/25 10:36",
+      "ts": 1798166160.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Ja Morant: Set to play Saturday",
+      "summary": "Morant (nose) will be available for Saturday's game against the Wizards. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
+      "publishedAt": "12/25 10:19",
+      "ts": 1798165140.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Ja Morant",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
       "summary": "DeMar DeRozan will remain away from the Denver Nuggets as the two sides work toward a potential separation just 28 games into the season, league sources told ESPN's Shams Charania. The Nuggets have left the next steps up to DeRozan to decide. DeRozan played a ",
@@ -212,6 +210,42 @@
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Questionable to face Portland",
+      "summary": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/25 09:54",
+      "ts": 1798163640.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kyshawn George: Dealing with right groin soreness",
+      "summary": "George (groin) is questionable for Saturday's game against Portland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "publishedAt": "12/25 09:52",
+      "ts": 1798163520.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyshawn George",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
@@ -585,17 +619,6 @@
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Bucks Interim Front Office To Be Led By Committee With Owners Having Final Say",
-      "summary": "The Milwaukee Bucks have begun a search for new head of basketball operations after firing general manager Jon Horst. In the interim, the Bucks front office will be led by a committee, with the teams co-owners Wes Edens and Jimmy Haslam having final say on any",
-      "url": "https://basketball.realgm.com/wiretap/289082/Bucks-Interim-Front-Office-To-Be-Led-By-Committee-With-Owners-Having-Final-Say",
-      "publishedAt": "12/23 21:51",
-      "ts": 1798033902.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",
