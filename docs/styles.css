@@ -1322,6 +1322,15 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
 @media (max-width: 480px) {
   .container { padding: 0 12px; }
   .main-content { overflow-x: clip; }
+  .help-tip { width: 24px; height: 24px; }
+  .help-tip::after {
+    position: fixed;
+    left: 16px;
+    right: 16px;
+    bottom: 18px;
+    width: auto;
+    transform: none;
+  }
   .kpi-grid { grid-template-columns: 1fr; }
   .leaders-grid { grid-template-columns: 1fr; }
   .cat-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
