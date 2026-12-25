@@ -83,7 +83,9 @@
     waiverSort: { col: "rank", dir: "asc" },
     waiverSearch: "",
     waiverScope: "top75", // "top75" | "all"
-    waiverLimit: 100,
+    waiverLimit: 25,
+    todayInjExpanded: false,
+    newsExpanded: false,
     waiverSubTab: "radar", // "radar" | "form" | "trends" | "tx" | "schedule"
     formBoard: "hotFa", // "hotFa" | "hotRisers" | "coldOwned" | "mpgRisers" | "nmu"
     formWindow: "l7", // "l7" | "l14"
@@ -307,7 +309,7 @@
     const popH = pop.offsetHeight || 200;
     let left = Math.min(window.innerWidth - popW - 12, Math.max(12, rect.left - 20));
     let top = rect.bottom + 8;
-    if (top + popH > window.innerHeight - 12) top = Math.max(12, rect.top - popH - 8);
+    if (top + popH > window.innerHeight - 12 && rect.top - popH - 8 >= 12) top = rect.top - popH - 8;
     pop.style.left = `${left}px`;
     pop.style.top = `${top}px`;
     document.getElementById("closePopBtn")?.addEventListener("click", hidePlayerPopover);
@@ -686,10 +688,11 @@
       if (focusTeam) return x.teamId === focusTeam.id;
       return x.playingToday && !x.isAvailable;
     });
-    const shownInj = (focusTeam
+    const allInj = focusTeam
       ? relevantInj
-      : (relevantInj.length ? relevantInj : (pg.injuries || []).filter((x) => !x.isAvailable))
-    ).slice(0, 10);
+      : (relevantInj.length ? relevantInj : (pg.injuries || []).filter((x) => !x.isAvailable));
+    const shownInj = state.todayInjExpanded ? allInj.slice(0, 20) : allInj.slice(0, 5);
+    const hasMoreInj = allInj.length > 5;
 
     const gamesChips = (pg.games || []).map((g) => {
       const scoreOrTime = g.state === "pre"
@@ -876,6 +879,7 @@
           </div>` : ""}
         ${gamesChips ? `<div class="slate-chips" style="margin-bottom:12px;">${gamesChips}</div>` : ""}
         <div style="display:flex;flex-direction:column;gap:7px;">${injRowsHtml}</div>
+        ${hasMoreInj ? `<div class="glossary-more-wrap"><button type="button" class="btn" id="toggleTodayInjBtn">${state.todayInjExpanded ? "收合傷兵速報 ▲" : `展開更多傷兵（目前 ${shownInj.length} / ${allInj.length} 筆） ▾`}</button></div>` : ""}
       </section>
 
       <div class="two-col-grid" style="margin-bottom:20px;">
@@ -4075,8 +4079,11 @@
       return `<span class="pill pill-slate">📰 快訊</span>`;
     };
 
-    const cardsHtml = filtered.length
-      ? filtered.map((it) => {
+    const shownNews = state.newsExpanded ? filtered : filtered.slice(0, 6);
+    const hasMoreNews = filtered.length > 6;
+
+    const cardsHtml = shownNews.length
+      ? shownNews.map((it) => {
           const scopeCls = it.scope === "rostered" ? "scope-rostered" : it.scope === "fa" ? "scope-fa" : "";
           const tags = (it.matchedPlayers || []).map((m) => {
             if (m.status === "rostered") {
@@ -4132,6 +4139,7 @@
         </div>
 
         <div class="news-grid">${cardsHtml}</div>
+        ${hasMoreNews ? `<div class="glossary-more-wrap"><button type="button" class="btn" id="toggleNewsBtn">${state.newsExpanded ? "收合動態列表 ▲" : `展開全部 ${filtered.length} 則動態 ▾`}</button></div>` : ""}
       </section>
     `;
   }
@@ -4720,43 +4728,48 @@
 
       ${activeArch ? `
         <section class="panel">
-          <div class="section-head">
-            <div>
-              <h2 class="section-title">🗂️ 歷屆 Keeper 名單與季末戰績檔案庫</h2>
-              <p class="section-sub">可自由切換查詢 2025–26、2024–25（Keeper 元年）與 2023–24 的歷史保留名單及季末 12 隊最終排名。</p>
+          <details class="mobile-collapse" ${(typeof window === "undefined" || window.innerWidth > 760) ? "open" : ""}>
+            <summary>
+              <span>🗂️ 歷屆 Keeper 名單與季末戰績檔案庫（${esc(activeArch.season)}）</span>
+              <span class="mobile-collapse-hint"></span>
+            </summary>
+            <div class="section-head" style="margin-top:10px;">
+              <div>
+                <p class="section-sub">可自由切換查詢 2025–26、2024–25（Keeper 元年）與 2023–24 的歷史保留名單及季末 12 隊最終排名。</p>
+              </div>
+              <div class="segmented" id="archiveSeasonSwitch">${archTabs}</div>
             </div>
-            <div class="segmented" id="archiveSeasonSwitch">${archTabs}</div>
-          </div>
 
-          <div class="two-col-grid mb-4">
-            <div>
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
-                <h3 style="font-size:0.94rem;font-weight:800;">${esc(activeArch.season)} 賽季 Keeper 名單（${activeArch.keepers.length} 位）</h3>
-                <a class="btn" style="padding:4px 9px;font-size:0.75rem;" href="${esc(activeArch.draftUrl)}" target="_blank" rel="noopener noreferrer">Yahoo 選秀結果頁 ↗</a>
+            <div class="two-col-grid mb-4">
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
+                  <h3 style="font-size:0.94rem;font-weight:800;">${esc(activeArch.season)} 賽季 Keeper 名單（${activeArch.keepers.length} 位）</h3>
+                  <a class="btn" style="padding:4px 9px;font-size:0.75rem;" href="${esc(activeArch.draftUrl)}" target="_blank" rel="noopener noreferrer">Yahoo 選秀結果頁 ↗</a>
+                </div>
+                ${activeArch.keepers.length
+                  ? `<div class="table-wrap"><table class="data-table"><thead><tr><th class="align-left">#</th><th class="align-left">球員</th><th class="align-left">保留球隊</th><th>保留輪次</th></tr></thead><tbody>${archKeepersRows}</tbody></table></div>`
+                  : `<div class="rule-box" style="padding:14px;color:var(--text-muted);">${esc(activeArch.keepersNote || "本季無標記 Keeper。")}</div>`}
               </div>
-              ${activeArch.keepers.length
-                ? `<div class="table-wrap"><table class="data-table"><thead><tr><th class="align-left">#</th><th class="align-left">球員</th><th class="align-left">保留球隊</th><th>保留輪次</th></tr></thead><tbody>${archKeepersRows}</tbody></table></div>`
-                : `<div class="rule-box" style="padding:14px;color:var(--text-muted);">${esc(activeArch.keepersNote || "本季無標記 Keeper。")}</div>`}
+              <div>
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
+                  <h3 style="font-size:0.94rem;font-weight:800;">${esc(activeArch.season)} 最終 12 隊排名</h3>
+                  <span class="pill pill-amber">🥇 ${esc(activeArch.champion)}</span>
+                </div>
+                <div class="table-wrap">
+                  <table class="data-table">
+                    <thead><tr><th class="align-left">最終</th><th class="align-left">球隊</th><th>例行賽戰績</th><th>勝率</th><th>季後賽種子</th></tr></thead>
+                    <tbody>${archStandingsRows}</tbody>
+                  </table>
+                </div>
+              </div>
             </div>
-            <div>
-              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
-                <h3 style="font-size:0.94rem;font-weight:800;">${esc(activeArch.season)} 最終 12 隊排名</h3>
-                <span class="pill pill-amber">🥇 ${esc(activeArch.champion)}</span>
-              </div>
-              <div class="table-wrap">
-                <table class="data-table">
-                  <thead><tr><th class="align-left">最終</th><th class="align-left">球隊</th><th>例行賽戰績</th><th>勝率</th><th>季後賽種子</th></tr></thead>
-                  <tbody>${archStandingsRows}</tbody>
-                </table>
-              </div>
-            </div>
-          </div>
 
-          ${multiYearHtml ? `
-            <div>
-              <h3 style="font-size:0.92rem;font-weight:800;margin-bottom:8px;">🔥 跨季經典 Keeper 傳承榜（2024–25 至 2026–27 累計保留 ≥ 2 季）</h3>
-              <div class="rules-list">${multiYearHtml}</div>
-            </div>` : ""}
+            ${multiYearHtml ? `
+              <div>
+                <h3 style="font-size:0.92rem;font-weight:800;margin-bottom:8px;">🔥 跨季經典 Keeper 傳承榜（2024–25 至 2026–27 累計保留 ≥ 2 季）</h3>
+                <div class="rules-list">${multiYearHtml}</div>
+              </div>` : ""}
+          </details>
         </section>` : ""}
 
       <div class="two-col-grid">
@@ -4772,13 +4785,14 @@
           </section>
 
           <section class="panel" id="keepersGridSec">
-            <div class="section-head">
-              <div>
-                <h3 class="section-title">本季各隊 Keeper 總覽（12 隊）</h3>
-                <p class="section-sub">${esc(leagueLore?.keeperRulesNote || "")}</p>
-              </div>
-            </div>
-            <div class="keeper-grid">${keeperCards}</div>
+            <details class="mobile-collapse" ${(typeof window === "undefined" || window.innerWidth > 760) ? "open" : ""}>
+              <summary>
+                <span>📋 本季各隊 Keeper 總覽（12 隊）</span>
+                <span class="mobile-collapse-hint"></span>
+              </summary>
+              <p class="section-sub" style="margin:6px 0 10px;">${esc(leagueLore?.keeperRulesNote || "")}</p>
+              <div class="keeper-grid">${keeperCards}</div>
+            </details>
           </section>
         </div>
 
@@ -4887,6 +4901,14 @@
         const target = document.getElementById(btn.dataset.jumpTarget || "");
         if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
       });
+    });
+    document.getElementById("toggleTodayInjBtn")?.addEventListener("click", () => {
+      state.todayInjExpanded = !state.todayInjExpanded;
+      render();
+    });
+    document.getElementById("toggleNewsBtn")?.addEventListener("click", () => {
+      state.newsExpanded = !state.newsExpanded;
+      render();
     });
 
     // Option A Sub-Tab switches & Daily Hub quick links
