@@ -881,7 +881,7 @@
         <section class="panel mb-0">
           <div class="section-head">
             <div>
-              <h3 class="section-title">⭐ 今日／本週最佳 Streaming FA Top 6</h3>
+              <h3 class="section-title">⭐ 本週補場撿人推薦 Top 6（FA）</h3>
               <p class="section-sub">優先排序「今日有賽＋本週剩餘場數多＋輕賽日」的健康可用球員（每週上限 4 次撿人）。</p>
             </div>
             <button class="btn" data-open-schedule="1">完整賽程與季後賽 →</button>
@@ -894,7 +894,7 @@
         <section class="panel">
           <div class="section-head">
             <div>
-              <h3 class="section-title">🏥 Next Man Up｜傷兵替補受益雷達${helpTip("自動掃描今日 Out／Doubtful 的前 200 名主力輪換球員，比對同隊同位置的健康替補與近 7 天上場時間增幅，幫你搶先撿走上位替補！")}</h3>
+              <h3 class="section-title">🏥 傷兵替補受益雷達（Next Man Up）${helpTip("自動掃描今日 Out／Doubtful 的前 200 名主力輪換球員，比對同隊同位置的健康替補與近 7 天上場時間增幅，幫你搶先撿走上位替補！")}</h3>
               <p class="section-sub">主力缺陣時同隊最可能吃到額外球權與時間的受益者（標示 FA 者可直接點試算）。</p>
             </div>
             <button class="btn" data-open-nmu="1">完整 Next Man Up 與時間趨勢 →</button>
@@ -1551,6 +1551,123 @@
     return `<details class="radar-table-fallback"><summary><span>9-Cat 數據對照表</span><span>▾</span></summary><table class="radar-mini-table"><thead><tr>${headCols}</tr></thead><tbody>${rows}</tbody></table></details>`;
   }
 
+  // ---------- FB GLOSSARY (術語辭典) ----------
+  const FB_GLOSSARY = [
+    { cat: "9-Cat 數據", term: "H2H 9-Cat（九項比拚制）", aka: "Head-to-Head 9 Categories", desc: "每週跟一位對手比 9 項數據（FG%、FT%、3PTM、PTS、REB、AST、ST、BLK、TO），贏一項拿 1 勝，週日結算例如 6-3-0。" },
+    { cat: "9-Cat 數據", term: "FG% / FT%（投籃／罰球命中率）", aka: "加權命中率", desc: "計算整週總進球 ÷ 總出手數（非每人平均值直接平均）。出手量大又準的球星（如 Jokić、SGA）對團隊命中率影響遠大於低出手替補。" },
+    { cat: "9-Cat 數據", term: "TO（失誤）", aka: "Turnovers · 越低越好", desc: "9-Cat 中唯一「越少越贏」的項目！持球核心失誤多容易拖累 TO，因此部分雙能衛在 9-Cat 價值會略低於 8-Cat。" },
+    { cat: "9-Cat 數據", term: "3PTM / ST / BLK", aka: "三分球／抄截／阻攻", desc: "最稀缺也最容易透過「撿人（Streaming）」在週五～週日搶翻盤的三大防守與外線比項。" },
+    { cat: "陣容與傷兵", term: "11 先發 + 2 BN + 2 IL", aka: "本盟 15 人名單", desc: "每天最多只能排 11 人上場賺數據；BN（板凳）不上場不算分，IL（傷兵名單）可放 2 名受傷球員騰出空間直接撿人。" },
+    { cat: "陣容與傷兵", term: "O / INJ / OFS（可進 IL）", aka: "Out / Injured / Out For Season", desc: "確定缺賽或報銷的標籤，Yahoo 允許直接放進 IL 格，不佔現役 13 人名額，還能免費補進 1 名健康球員。" },
+    { cat: "陣容與傷兵", term: "Q / D / GTD（不可進 IL）", aka: "Questionable / Doubtful / 賽前決定", desc: "出賽存疑狀態，Yahoo 系統不給放進 IL；若這類球員塞滿且剛好健康球員又佔著 IL，會鎖死你的撿人權限。" },
+    { cat: "陣容與傷兵", term: "NA（非現役）", aka: "Not Active / G-League", desc: "被下放發展聯盟或尚未登錄名單，不算傷兵也無法放進 IL。" },
+    { cat: "陣容與傷兵", term: "IL 鎖定警示", aka: "健康球員佔住 IL 格", desc: "原本受傷放進 IL 的球員康復後若沒移回現役名單，Yahoo 會暫時鎖住你的 Add/Drop 撿人按鈕，必須先清出空間。" },
+    { cat: "撿人與市場", term: "FA（自由球員）", aka: "Free Agent · 隨時秒撿", desc: "目前無人持有且過了保護期的球員，只要本週還有撿人次數，點下去立刻進陣容（Daily - Today 當日生效）。" },
+    { cat: "撿人與市場", term: "Waiver（讓渡保護期）", aka: "Continual Rolling List · 1 天", desc: "剛被其他 GM 丟掉的球員會進入 1 天 Waiver 保護期，需排隊競標（優先序用掉後會排到最後一名）。" },
+    { cat: "撿人與市場", term: "Streaming（補場撿人）", aka: "本盟每週上限 4 次", desc: "把名單最後 1～2 個輪替位拿來「短租」本週賽程好、有輕賽日出賽的 FA，用 4 次撿人配額換取最多額外上場次數。" },
+    { cat: "撿人與市場", term: "輕賽日（Light Night）", aka: "當日 NBA ≤ 6 場比賽", desc: "大多數球隊那天都不會排滿 11 個先發，在輕賽日撿人上場最不會跟主力撞期坐板凳。" },
+    { cat: "撿人與市場", term: "有效場次（Effective Games）", aka: "扣掉撞期與已開打", desc: "比「總場數」更準的指標！只算「還沒開打」且「你那天先發 11 格還有空位」的實際可上場數。" },
+    { cat: "撿人與市場", term: "ROS%（持有率）", aka: "Rostered %", desc: "Yahoo 全球聯盟有多少比例的隊伍持有該球員（例如 95% 代表幾乎人人必留的核心主力）。" },
+    { cat: "撿人與市場", term: "B2B（背靠背）", aka: "Back-to-Back", desc: "NBA 球隊連續兩天出賽；對需要搶週五～週日翻盤的補場撿人來說，B2B 球員一次就能賺兩天數據（但老將偶爾會輪休）。" },
+    { cat: "撿人與市場", term: "Next Man Up（替補上位）", aka: "傷兵受益雷達", desc: "當球隊主力 Out／Doubtful 時，同位置原本打替補的球員上場時間暴增，常能從 FA 撿到短期準先發數據。" },
+    { cat: "進階分析", term: "Z-Score（標準差價值）", aka: "高出聯盟平均幾個標準差", desc: "把得分、籃板、命中率等不同單位統一換成同一把尺：`0` 是聯盟平均，`+1.5` 以上屬頂尖球星，方便跨項目比較誰更全面。" },
+    { cat: "進階分析", term: "Punt（策略性放推）", aka: "棄 1～2 項換整體更強", desc: "刻意放棄最弱的 1～2 項（例如同時放掉 FT% 與 TO），把資源全押在剩下 7 項，追求每週穩定拿 6-3 或 7-2 勝。" },
+    { cat: "進階分析", term: "Minus 1（扣掉最弱 1 項）", aka: "去極值綜合排名", desc: "計算每位球員總價值時，自動幫他忽略最差的那一項數據（例如幫 Giannis 扣掉 FT%），看出他在放推陣容中的真實威力。" },
+    { cat: "進階分析", term: "All-Play（全聯盟逐隊模擬）", aka: "真實戰力指標", desc: "假設你每週同時跟其餘 11 隊對戰一次所累積的勝率，用來排除「剛好每週都撞到弱隊或大魔王」的賽程運氣。" },
+    { cat: "進階分析", term: "Schedule Luck（賽程運氣值）", aka: "實際勝場 − 期望勝場", desc: "正值代表對手常低潮、賺到幸運勝；負值代表數據其實很強，卻總是在對手爆發週輸球（苦主）。" },
+    { cat: "進階分析", term: "L7 / L14（近況熱度）", aka: "Last 7 / Last 14 Days", desc: "球員近 7 天與近 14 天的場均數據與 Z-Score，用來抓剛打出狀態的飆升股或找逢低買進（Buy-Low）目標。" },
+    { cat: "Keeper 與季後賽", term: "Keeper（保留球員） & NTR", aka: "續留代價與不續約條款", desc: "每隊下季最多保留 2 位球員，需付出「前一輪以上」的選秀籤代價（FA 撿的球員下季佔 R10）；NTR 代表不可再續留。" },
+    { cat: "Keeper 與季後賽", term: "Reseed（季後賽重排種子）", aka: "Week 21–23 · 前 6 名晉級", desc: "每輪季後賽結束後重新配對，讓第 1 種子永遠對上剩餘最低種子；若雙方打成平手，由種子序較高者勝出。" },
+  ];
+
+  function renderGlossaryBlockHtml(prefix, activeCat = "全部", query = "") {
+    const cats = ["全部", "9-Cat 數據", "陣容與傷兵", "撿人與市場", "進階分析", "Keeper 與季後賽"];
+    const q = String(query || "").trim().toLowerCase();
+    const list = FB_GLOSSARY.filter((item) => {
+      if (activeCat !== "全部" && item.cat !== activeCat) return false;
+      if (!q) return true;
+      return `${item.term} ${item.aka} ${item.desc} ${item.cat}`.toLowerCase().includes(q);
+    });
+    const chips = cats.map((c) => `<button type="button" class="${c === activeCat ? "active" : ""}" data-gcat="${esc(c)}">${esc(c)}</button>`).join("");
+    const cards = list.length
+      ? list.map((item) => `
+          <article class="glossary-card">
+            <div class="glossary-card-head">
+              <div>
+                <div class="glossary-term">${esc(item.term)}</div>
+                <div class="glossary-aka">${esc(item.aka)}</div>
+              </div>
+              <span class="pill pill-slate">${esc(item.cat)}</span>
+            </div>
+            <p class="glossary-desc">${esc(item.desc)}</p>
+          </article>`).join("")
+      : `<div class="muted-xs" style="padding:18px;text-align:center;">找不到符合「${esc(query)}」的術語，換個關鍵字試試！</div>`;
+    return `
+      <div class="glossary-toolbar">
+        <div class="segmented" id="${prefix}GlossaryCats">${chips}</div>
+        <input id="${prefix}GlossarySearch" class="input-control" type="search" value="${esc(query)}" placeholder="🔍 搜尋術語（如 Punt、IL、Z-Score）..." aria-label="搜尋 Fantasy 術語" style="min-width:220px;flex:0 1 280px;" />
+      </div>
+      <div class="glossary-grid" id="${prefix}GlossaryGrid">${cards}</div>
+    `;
+  }
+
+  function wireGlossaryEvents(container, prefix) {
+    if (!container) return;
+    let curCat = "全部";
+    let curQ = "";
+    let composing = false;
+    const refresh = () => {
+      const box = container.querySelector(`#${prefix}GlossaryHost`);
+      if (!box) return;
+      box.innerHTML = renderGlossaryBlockHtml(prefix, curCat, curQ);
+      bindInputs();
+    };
+    const bindInputs = () => {
+      container.querySelectorAll(`#${prefix}GlossaryCats button`).forEach((btn) => {
+        btn.addEventListener("click", () => { curCat = btn.dataset.gcat || "全部"; refresh(); });
+      });
+      const inp = container.querySelector(`#${prefix}GlossarySearch`);
+      if (inp) {
+        inp.addEventListener("compositionstart", () => { composing = true; });
+        inp.addEventListener("compositionend", () => { composing = false; curQ = inp.value; refresh(); });
+        inp.addEventListener("input", (e) => {
+          if (e.isComposing || composing) return;
+          const pos = inp.selectionStart;
+          curQ = inp.value;
+          refresh();
+          const newInp = container.querySelector(`#${prefix}GlossarySearch`);
+          if (newInp) { newInp.focus(); try { newInp.setSelectionRange(pos, pos); } catch {} }
+        });
+      }
+    };
+    bindInputs();
+  }
+
+  function openGlossaryModal() {
+    const modal = document.getElementById("glossaryModal");
+    if (!modal) return;
+    modal.innerHTML = `
+      <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="glossaryModalTitle" style="max-width:860px;">
+        <div class="modal-head">
+          <div>
+            <h2 id="glossaryModalTitle" style="font-size:1.08rem;font-weight:800;">📖 Fantasy Basketball 術語辭典</h2>
+            <p class="muted-xs">專為台灣 D-League 球友整理的 9-Cat 規則、傷兵標籤與進階數據白話說明（共 ${FB_GLOSSARY.length} 條）</p>
+          </div>
+          <button type="button" class="btn" id="closeGlossaryModalBtn" aria-label="關閉術語辭典">✕ 關閉</button>
+        </div>
+        <div class="modal-body" id="modalGlossaryHost">${renderGlossaryBlockHtml("modal")}</div>
+      </div>
+    `;
+    modal.hidden = false;
+    document.getElementById("closeGlossaryModalBtn")?.addEventListener("click", closeGlossaryModal);
+    wireGlossaryEvents(modal, "modal");
+  }
+
+  function closeGlossaryModal() {
+    const modal = document.getElementById("glossaryModal");
+    if (modal) modal.hidden = true;
+  }
+
   // ---------- HASHTAG-INSPIRED PURE ANALYTICS HELPERS ----------
   function zHeatClass(v) {
     if (v == null || Number.isNaN(v)) return "hm-avg";
@@ -1891,8 +2008,8 @@
         <section class="panel">
           <div class="section-head">
             <div>
-              <h3 class="section-title">🧮 9-Cat 權重 Z-Score 排行引擎（共 ${filtered.length} 人）${helpTip("參考 Hashtag Basketball 頂尖 9-Cat 模型並改為 0ms 純前端即時重算！預設 TO 權重 ×0.25 降低高球權球星失誤懲罰；H2H 模式將單項極端負分封頂於 -2.2；Minus 1 自動扣除每位球員最弱 1 項以評估 Punt-1 天花板；儲存格底色以 6 階 Z-Score 熱圖呈現（綠強紅弱）。")}</h3>
-              <p class="section-sub">支援自訂 9 項權重倍率、H2H 負分封頂／Minus 1 自動去最弱項、6 階色彩熱圖與「整季 / L7 / L14」即時切換，全程免重載！</p>
+              <h3 class="section-title">🧮 9-Cat 權重價值排行（Z-Score）（共 ${filtered.length} 人）${helpTip("參考 Hashtag Basketball 9-Cat 標準差模型，支援即時調整權重並重算！預設 TO 權重 ×0.25 降低高球權球星失誤懲罰；H2H 模式將單項極端負分封頂於 -2.2；Minus 1 自動扣除每位球員最弱 1 項以評估 Punt-1 天花板；儲存格底色以 6 階 Z-Score 熱圖呈現（綠強紅弱）。")}</h3>
+              <p class="section-sub">支援自訂 9 項權重倍率、H2H 負分封頂／Minus 1 自動去最弱項、6 階色彩熱圖與「整季 / L7 / L14」即時切換，切換免等待！</p>
             </div>
             <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
               <div class="segmented" id="zWindowSwitch">
@@ -2068,7 +2185,7 @@
         <section class="panel">
           <div class="section-head">
             <div>
-              <h3 class="section-title">全聯盟 1 vs 11 累積數據模擬（${esc(team.name)} vs 其他 11 隊）</h3>
+              <h3 class="section-title">全聯盟逐隊模擬（All-Play 1v11）（${esc(team.name)} vs 其他 11 隊）</h3>
               <p class="section-sub">總模擬戰績 ${sim.w}-${sim.l}-${sim.tie}（${(sim.pct * 100).toFixed(1)}%）；點選對手隊名可進 1v1 比較。</p>
             </div>
           </div>
@@ -2237,7 +2354,7 @@
       <section class="panel">
         <div class="section-head">
           <div>
-            <h3 class="section-title">🕵️ 聯盟 12 隊體質偵察報告（League Scouting Report）</h3>
+            <h3 class="section-title">🕵️ 12 隊強弱與談判方向總覽（Scouting）</h3>
             <p class="section-sub">自動診斷每隊的天然建隊風格、前 4 強項與後 4 弱項（天然 Punt 方向），方便賽前備戰與談交易找互補對象！</p>
           </div>
         </div>
@@ -2775,7 +2892,7 @@
       <section class="panel">
         <div class="section-head">
           <div>
-            <h3 class="section-title">🔥 客製化 Streamer Top ${res.recommendations.length} 推薦表</h3>
+            <h3 class="section-title">🔥 補場候選球員排行 Top ${res.recommendations.length}</h3>
             <p class="section-sub">「有效/總場」只算落在空餘先發格（&lt;11 人）的出賽日；目標適配為所選 9-Cat 的平均 Z-Score。</p>
           </div>
         </div>
@@ -4649,6 +4766,16 @@
           </section>
         </div>
       </div>
+
+      <section class="panel" id="glossarySection">
+        <div class="section-head">
+          <div>
+            <h3 class="section-title">📖 Fantasy Basketball 術語辭典（新手＆盟友速查）</h3>
+            <p class="section-sub">看不懂 9-Cat、Z-Score、Punt、All-Play、IL 或 Waiver？點分類或直接搜尋就有台灣白話解釋（共 ${FB_GLOSSARY.length} 條）</p>
+          </div>
+        </div>
+        <div id="pageGlossaryHost">${renderGlossaryBlockHtml("page")}</div>
+      </section>
     `;
   }
 
@@ -4699,6 +4826,7 @@
 
     hidePlayerPopover();
     bindDynamicEvents();
+    if (state.activeTab === "keepers") wireGlossaryEvents(root, "page");
   }
 
   function bindDynamicEvents() {
@@ -5819,13 +5947,17 @@
     document.getElementById("reportCardModal")?.addEventListener("click", (e) => {
       if (e.target.id === "reportCardModal") closeReportCardModal();
     });
+    document.getElementById("openGlossaryBtn")?.addEventListener("click", openGlossaryModal);
+    document.getElementById("glossaryModal")?.addEventListener("click", (e) => {
+      if (e.target.id === "glossaryModal") closeGlossaryModal();
+    });
     const popEl = document.getElementById("playerPopover");
     if (popEl) {
       popEl.addEventListener("mouseenter", () => clearTimeout(_popoverHideTimer));
       popEl.addEventListener("mouseleave", () => { _popoverHideTimer = setTimeout(hidePlayerPopover, 180); });
     }
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") { closeCareerModal(); closeReportCardModal(); hidePlayerPopover(); }
+      if (e.key === "Escape") { closeCareerModal(); closeReportCardModal(); closeGlossaryModal(); hidePlayerPopover(); }
     });
 
     try {

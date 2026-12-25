@@ -1395,3 +1395,54 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   .stream-plan-grid { grid-template-columns: 1fr; }
   .stream-days-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* FB Glossary (術語辭典) */
+.glossary-trigger-btn {
+  padding: 6px 11px;
+  font-size: 0.78rem;
+  border-radius: 999px;
+  border-color: rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+}
+.glossary-trigger-btn:hover {
+  border-color: #38bdf8;
+  color: #ffffff;
+  background: rgba(56, 189, 248, 0.16);
+}
+.glossary-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.glossary-card {
+  background: rgba(15, 23, 42, 0.84);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color 0.16s ease;
+}
+.glossary-card:hover { border-color: rgba(56, 189, 248, 0.45); }
+.glossary-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.glossary-term { font-weight: 800; font-size: 0.9rem; color: #f8fafc; }
+.glossary-aka { font-size: 0.75rem; color: #fbbf24; font-weight: 600; }
+.glossary-desc { font-size: 0.8rem; color: #cbd5e1; line-height: 1.55; }
+@media (max-width: 760px) {
+  .glossary-grid { grid-template-columns: 1fr; }
+}
