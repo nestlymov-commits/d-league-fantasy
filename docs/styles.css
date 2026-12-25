@@ -570,8 +570,35 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
 .team-picker-bar { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .remember-label { display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; color: var(--text-muted); cursor: pointer; }
 .analytics-hero-grid { display: grid; grid-template-columns: 350px 1fr; gap: 18px; margin-bottom: 20px; }
-.radar-wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.radar-wrap { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
 .radar-svg { width: 100%; max-width: 315px; height: auto; }
+.radar-pt { cursor: pointer; transition: transform 0.16s ease, opacity 0.16s ease; transform-box: fill-box; transform-origin: center; }
+.radar-pt:hover, .radar-pt:focus-visible { transform: scale(1.35); outline: none; }
+.radar-legend { font-size: 0.75rem; color: var(--text-muted); display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.radar-table-fallback { width: 100%; max-width: 315px; margin-top: 2px; border: 1px solid var(--border); border-radius: 10px; background: rgba(15, 23, 42, 0.72); }
+.radar-table-fallback summary { cursor: pointer; padding: 7px 11px; font-size: 0.75rem; font-weight: 700; color: var(--text-muted); list-style: none; display: flex; align-items: center; justify-content: space-between; transition: color 0.15s ease; }
+.radar-table-fallback summary:hover { color: var(--text); }
+.radar-table-fallback[open] summary { border-bottom: 1px solid var(--border); color: #fbbf24; }
+.radar-mini-table { width: 100%; border-collapse: collapse; font-family: var(--font-num); font-size: 0.75rem; }
+.radar-mini-table th, .radar-mini-table td { padding: 5px 8px; text-align: center; border-bottom: 1px solid rgba(148, 163, 184, 0.08); }
+.radar-mini-table th { color: var(--text-dim); font-weight: 700; }
+.radar-mini-table td:first-child { text-align: left; font-weight: 700; color: var(--text); }
+
+/* P4 Utility Tokens */
+.text-muted { color: var(--text-muted); }
+.text-dim { color: var(--text-dim); }
+.text-accent { color: #fbbf24; }
+.text-green { color: #6ee7b7; }
+.text-blue { color: #38bdf8; }
+.text-xs { font-size: 0.75rem; }
+.muted-xs { font-size: 0.75rem; color: var(--text-muted); }
+.dim-xs { font-size: 0.75rem; color: var(--text-dim); }
+.mb-0 { margin-bottom: 0; }
+.mb-4 { margin-bottom: 16px; }
+.flex-wrap-gap { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.btn-xs { padding: 3px 9px; font-size: 0.75rem; }
+.kpi-card, .stream-move-card, .stream-day-card { transition: border-color 0.18s ease, transform 0.18s ease; }
+.kpi-card:hover, .stream-move-card:hover { border-color: rgba(245, 158, 11, 0.36); }
 .cat-cards-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
 .cat-stat-card { background: rgba(15, 23, 42, 0.78); border: 1px solid var(--border); border-radius: 12px; padding: 11px 12px; }
 .cat-stat-card.tier-high { border-color: rgba(16, 185, 129, 0.42); background: rgba(16, 185, 129, 0.07); }
