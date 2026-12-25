@@ -851,9 +851,124 @@
       ? `<span class="pill ${pg.slateProgress.live > 0 ? "pill-green" : "pill-blue"}" style="font-family:var(--font-num);">🏀 ${esc(pg.slateProgress.label)}</span>`
       : "";
 
+    // 6. Scheme 1: Yahoo-style "My Matchup" Hero Card (neutral quick-picker when focusTeam is unset)
+    let heroHtml = "";
+    if (!focusTeam) {
+      const pickerChips = teams.map((t) => `<button type="button" class="quick-jump-chip" data-focus-pick="${t.id}">#${t.rank} ${esc(t.name)}</button>`).join("");
+      heroHtml = `
+        <section class="my-matchup-hero" id="todayHeroSec">
+          <div class="hero-matchup-top mb-0">
+            <div>
+              <h2 class="section-title">🎯 選擇你的球隊，一進來就看本週即時戰績</h2>
+              <p class="section-sub">本網站採 100% 公開中立視角；點選你的隊伍後僅會記在個人瀏覽器（<code>localStorage</code>），下次打開即優先顯示你的本週對戰比分與 9-Cat 狀態條。</p>
+            </div>
+          </div>
+          <div class="hero-picker-chips">${pickerChips}</div>
+        </section>`;
+    } else {
+      const myM = (week9Matchups || []).find((m) => m.teamAId === focusTeam.id || m.teamBId === focusTeam.id);
+      const roster = focusTeam.roster || [];
+      const playingCount = roster.filter((p) => p.slot !== "IL" && !isOutStatus(p.status) && p.status !== "NA" && playingSet.has(p.nbaTeam)).length;
+      const ilUsed = roster.filter((p) => p.slot === "IL").length;
+      const outNotInIl = roster.filter((p) => p.slot !== "IL" && isOutStatus(p.status));
+      const healthyInIl = roster.filter((p) => p.slot === "IL" && !isOutStatus(p.status) && !isQStatus(p.status) && p.status !== "NA");
+
+      let versusBlock = `<div class="muted-xs">找不到 Week ${meta.currentWeek} 對戰配對資料。</div>`;
+      let catsStrip = "";
+      if (myM) {
+        const isA = myM.teamAId === focusTeam.id;
+        const opp = getTeamById(isA ? myM.teamBId : myM.teamAId);
+        const mySc = isA ? myM.scoreA : myM.scoreB;
+        const oppSc = isA ? myM.scoreB : myM.scoreA;
+        const ties = myM.ties || 0;
+        const mySt = isA ? myM.liveStatsA : myM.liveStatsB;
+        const oppSt = isA ? myM.liveStatsB : myM.liveStatsA;
+        const proj = projectWeekMatchup(myM);
+        const myProj = proj ? (isA ? proj.scoreA : proj.scoreB) : null;
+        const oppProj = proj ? (isA ? proj.scoreB : proj.scoreA) : null;
+        const myRem = proj ? (isA ? proj.remStartsA : proj.remStartsB) : null;
+        const oppRem = proj ? (isA ? proj.remStartsB : proj.remStartsA) : null;
+        const tightLabels = new Set((proj ? proj.flippable : tightestTwo(mySt, oppSt)).slice(0, 2).map((x) => x.label.split(" ")[0]));
+
+        versusBlock = `
+          <div class="hero-versus">
+            <div class="hero-side">
+              ${avatarImg(focusTeam)}
+              <div style="min-width:0;">
+                <div class="hero-side-name">${esc(focusTeam.name)}</div>
+                <div class="hero-side-meta">#${focusTeam.rank} · ${focusTeam.wins}-${focusTeam.losses}-${focusTeam.ties}</div>
+              </div>
+            </div>
+            <div class="hero-score-center">
+              <div class="hero-score-big">${mySc} - ${oppSc}${ties ? ` - ${ties}` : ""}</div>
+              <div class="hero-score-sub">
+                ${proj ? `🔮 週日預估 ${myProj}-${oppProj}${proj.ties ? `-${proj.ties}` : ""} ｜ 剩餘 ${myRem.toFixed(0)} vs ${oppRem.toFixed(0)} 場` : `Week ${meta.currentWeek} 即時比分`}
+              </div>
+            </div>
+            <div class="hero-side right">
+              <div style="min-width:0;">
+                <div class="hero-side-name">${esc(opp.name)}</div>
+                <div class="hero-side-meta">#${opp.rank} · ${opp.wins}-${opp.losses}-${opp.ties}</div>
+              </div>
+              ${avatarImg(opp)}
+            </div>
+          </div>`;
+
+        if (mySt && oppSt) {
+          const fmtVal = (cat, v) => (cat.key === "fgPct" || cat.key === "ftPct") ? `${(v * 100).toFixed(1)}%` : String(Math.round(v));
+          catsStrip = `
+            <div class="hero-cat-grid">
+              ${CATS.map((cat) => {
+                const va = exactStatValue(cat, mySt);
+                const vb = exactStatValue(cat, oppSt);
+                let cls = "is-tie";
+                if (va != null && vb != null && Math.abs(va - vb) >= 1e-9) {
+                  const win = cat.lowerBetter ? va < vb : va > vb;
+                  cls = win ? "is-win" : "is-loss";
+                }
+                const tightMark = tightLabels.has(cat.label) ? " is-tight" : "";
+                return `
+                  <div class="hero-cat-pill ${cls}${tightMark}" title="${cat.label}${tightMark ? "（咬最緊可翻盤項）" : ""}">
+                    <div class="hero-cat-lbl">${cat.label}${tightMark ? " ⚡" : ""}</div>
+                    <div class="hero-cat-vals">${va != null ? fmtVal(cat, va) : "—"} : ${vb != null ? fmtVal(cat, vb) : "—"}</div>
+                  </div>`;
+              }).join("")}
+            </div>`;
+        }
+      }
+
+      const statusBadges = [
+        `<span class="pill pill-blue">🏀 今日出賽 ${playingCount}/11</span>`,
+        `<span class="pill pill-slate">IL ${ilUsed}/2</span>`,
+        ...(healthyInIl.length ? [`<span class="pill pill-red">🚨 ${healthyInIl.length} 位健康球員佔 IL（鎖死撿人）</span>`] : []),
+        ...(outNotInIl.length && ilUsed < 2 ? [`<span class="pill pill-green">🆓 ${outNotInIl[0].player} 可進 IL 免丟直撿</span>`] : []),
+      ].join("");
+
+      heroHtml = `
+        <section class="my-matchup-hero" id="todayHeroSec">
+          <div class="hero-matchup-top">
+            <div>
+              <h2 class="section-title">🏆 我的 Week ${meta.currentWeek} 本週戰情（${esc(focusTeam.name)}）</h2>
+              <p class="section-sub">綠＝目前領先、紅＝落後、⚡＝咬最緊可翻盤項（僅存於個人瀏覽器）</p>
+            </div>
+            <button type="button" class="btn btn-xs" data-focus-pick="ALL">切回全聯盟中立</button>
+          </div>
+          ${versusBlock}
+          ${catsStrip}
+          <div class="hero-actions-row">
+            <div class="flex-wrap-gap">${statusBadges}</div>
+            <div class="flex-wrap-gap">
+              <button type="button" class="btn btn-primary" data-open-stream="1">⚡ 4 次撿人規劃</button>
+              <button type="button" class="btn" data-open-matchups="1">⚔️ 完整對戰看板 →</button>
+            </div>
+          </div>
+        </section>`;
+    }
+
     const todayJumpItems = [
+      { id: "todayHeroSec", label: focusTeam ? "🏆 我的本週" : "🎯 選擇球隊" },
       { id: "todayInjuriesSec", label: "🚨 傷兵速報" },
-      { id: "todayMatchupsSec", label: "⚔️ 即時比分" },
+      { id: "todayMatchupsSec", label: "⚔️ 聯盟比分" },
       { id: "todayStreamSec", label: "⭐ 補場 FA" },
       ...(nmuMiniHtml ? [{ id: "todayNmuSec", label: "🏥 替補雷達" }] : []),
       ...(lnRows ? [{ id: "todayLastNightSec", label: "🌙 昨夜焦點" }] : []),
@@ -862,6 +977,7 @@
 
     return `
       ${buildQuickJumpBar(todayJumpItems)}
+      ${heroHtml}
       <section class="daily-alert-strip" id="todayInjuriesSec">
         <div class="section-head" style="margin-bottom:8px;">
           <div>
@@ -4909,6 +5025,24 @@
     document.getElementById("toggleNewsBtn")?.addEventListener("click", () => {
       state.newsExpanded = !state.newsExpanded;
       render();
+    });
+
+    root.querySelectorAll("[data-focus-pick]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = btn.dataset.focusPick;
+        applyFocusTeam(val === "ALL" ? null : Number(val), true);
+        render();
+        showToast(val === "ALL" ? "已切回全聯盟公開中立視角" : "已記住你的球隊視角（僅存於本機）");
+      });
+    });
+    root.querySelectorAll("[data-open-stream]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        navigateWithSecondary(() => {
+          state.activeTab = "analytics";
+          state.analyticsMode = "stream";
+          if (state.focusTeamId) state.streamTeamId = state.focusTeamId;
+        });
+      });
     });
 
     // Option A Sub-Tab switches & Daily Hub quick links
