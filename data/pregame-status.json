@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 23:47 (TST)",
+  "updatedAt": "2026-12-26 00:43 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -424,6 +424,22 @@
   },
   "injuries": [
     {
+      "player": "Joel Embiid",
+      "yahooId": "5294",
+      "nbaTeam": "PHI",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 37,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/26 00:11",
+      "ts": 1798215060.0,
+      "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
+    },
+    {
       "player": "Luka Dončić",
       "yahooId": "6014",
       "nbaTeam": "LAL",
@@ -534,22 +550,6 @@
       "updatedAt": "12/25 03:06",
       "ts": 1798139160.0,
       "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
-    },
-    {
-      "player": "Joel Embiid",
-      "yahooId": "5294",
-      "nbaTeam": "PHI",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 37,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/21 06:08",
-      "ts": 1797804480.0,
-      "comment": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
     },
     {
       "player": "De'Aaron Fox",
@@ -968,6 +968,86 @@
       "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
     },
     {
+      "player": "Keaton Wagler",
+      "yahooId": "10585",
+      "nbaTeam": "LAC",
+      "positions": "SG",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 268,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 00:09",
+      "ts": 1798214940.0,
+      "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
+    },
+    {
+      "player": "Zion Williamson",
+      "yahooId": "6163",
+      "nbaTeam": "NOP",
+      "positions": "PF,C",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 29,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/25 23:53",
+      "ts": 1798213980.0,
+      "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
+    },
+    {
+      "player": "Moussa Diabaté",
+      "yahooId": "6733",
+      "nbaTeam": "CHA",
+      "positions": "PF,C",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 62,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/25 23:45",
+      "ts": 1798213500.0,
+      "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
+    },
+    {
+      "player": "Anthony Davis",
+      "yahooId": "5007",
+      "nbaTeam": "WAS",
+      "positions": "PF,C",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 7,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/25 23:44",
+      "ts": 1798213440.0,
+      "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
+    },
+    {
+      "player": "Ja Morant",
+      "yahooId": "6164",
+      "nbaTeam": "POR",
+      "positions": "PG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 113,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/25 23:43",
+      "ts": 1798213380.0,
+      "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
+    },
+    {
       "player": "Darius Garland",
       "yahooId": "6167",
       "nbaTeam": "LAC",
@@ -982,22 +1062,6 @@
       "updatedAt": "12/24 23:59",
       "ts": 1798127940.0,
       "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
-    },
-    {
-      "player": "Keaton Wagler",
-      "yahooId": "10585",
-      "nbaTeam": "LAC",
-      "positions": "SG",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 268,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 09:47",
-      "ts": 1798076820.0,
-      "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
     },
     {
       "player": "Coby White",
@@ -1096,22 +1160,6 @@
       "comment": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
     },
     {
-      "player": "Anthony Davis",
-      "yahooId": "5007",
-      "nbaTeam": "WAS",
-      "positions": "PF,C",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 7,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 07:01",
-      "ts": 1798066860.0,
-      "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
-    },
-    {
       "player": "Tyler Herro",
       "yahooId": "6175",
       "nbaTeam": "MIL",
@@ -1142,38 +1190,6 @@
       "updatedAt": "12/24 02:36",
       "ts": 1798050960.0,
       "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
-    },
-    {
-      "player": "Ja Morant",
-      "yahooId": "6164",
-      "nbaTeam": "POR",
-      "positions": "PG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 113,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 02:19",
-      "ts": 1798049940.0,
-      "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
-    },
-    {
-      "player": "Zion Williamson",
-      "yahooId": "6163",
-      "nbaTeam": "NOP",
-      "positions": "PF,C",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 29,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 01:51",
-      "ts": 1798048260.0,
-      "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
     },
     {
       "player": "Caleb Wilson",
@@ -1222,22 +1238,6 @@
       "updatedAt": "12/23 06:51",
       "ts": 1797979860.0,
       "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
-    },
-    {
-      "player": "Moussa Diabaté",
-      "yahooId": "6733",
-      "nbaTeam": "CHA",
-      "positions": "PF,C",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 62,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/23 06:05",
-      "ts": 1797977100.0,
-      "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
     },
     {
       "player": "Jalen Smith",
@@ -1512,6 +1512,134 @@
       "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before bei"
     },
     {
+      "player": "Isaiah Jackson",
+      "yahooId": "6564",
+      "nbaTeam": "LAC",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 184,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 00:10",
+      "ts": 1798215000.0,
+      "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+    },
+    {
+      "player": "Noa Essengue",
+      "yahooId": "10442",
+      "nbaTeam": "CHI",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 348,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 00:06",
+      "ts": 1798214760.0,
+      "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
+    },
+    {
+      "player": "Patrick Williams",
+      "yahooId": "6396",
+      "nbaTeam": "CHI",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 212,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 00:05",
+      "ts": 1798214700.0,
+      "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
+    },
+    {
+      "player": "Tobi Lawal",
+      "yahooId": "10601",
+      "nbaTeam": "DAL",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 452,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 00:03",
+      "ts": 1798214580.0,
+      "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
+    },
+    {
+      "player": "Naji Marshall",
+      "yahooId": "6499",
+      "nbaTeam": "DAL",
+      "positions": "SG,SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 193,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 00:02",
+      "ts": 1798214520.0,
+      "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+    },
+    {
+      "player": "Jase Richardson",
+      "yahooId": "10453",
+      "nbaTeam": "ORL",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 317,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/25 23:57",
+      "ts": 1798214220.0,
+      "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
+    },
+    {
+      "player": "Jamison Battle",
+      "yahooId": "10391",
+      "nbaTeam": "TOR",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 211,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/25 23:56",
+      "ts": 1798214160.0,
+      "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
+    },
+    {
+      "player": "Braden Smith",
+      "yahooId": "10624",
+      "nbaTeam": "IND",
+      "positions": "PG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 320,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/25 23:49",
+      "ts": 1798213740.0,
+      "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
+    },
+    {
       "player": "Tarik Biberovic",
       "yahooId": "10085",
       "nbaTeam": "DAL",
@@ -1526,38 +1654,6 @@
       "updatedAt": "12/24 10:50",
       "ts": 1798080600.0,
       "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
-    },
-    {
-      "player": "Naji Marshall",
-      "yahooId": "6499",
-      "nbaTeam": "DAL",
-      "positions": "SG,SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 193,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 10:48",
-      "ts": 1798080480.0,
-      "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
-    },
-    {
-      "player": "Braden Smith",
-      "yahooId": "10624",
-      "nbaTeam": "IND",
-      "positions": "PG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 320,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 09:04",
-      "ts": 1798074240.0,
-      "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
     },
     {
       "player": "Koa Peat",
@@ -1590,70 +1686,6 @@
       "updatedAt": "12/24 08:00",
       "ts": 1798070400.0,
       "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
-    },
-    {
-      "player": "Jamison Battle",
-      "yahooId": "10391",
-      "nbaTeam": "TOR",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 211,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 07:40",
-      "ts": 1798069200.0,
-      "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
-    },
-    {
-      "player": "Tobi Lawal",
-      "yahooId": "10601",
-      "nbaTeam": "DAL",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 452,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 07:36",
-      "ts": 1798068960.0,
-      "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
-    },
-    {
-      "player": "Patrick Williams",
-      "yahooId": "6396",
-      "nbaTeam": "CHI",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 212,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 07:20",
-      "ts": 1798068000.0,
-      "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
-    },
-    {
-      "player": "Noa Essengue",
-      "yahooId": "10442",
-      "nbaTeam": "CHI",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 348,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 07:19",
-      "ts": 1798067940.0,
-      "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
     },
     {
       "player": "Leaky Black",
@@ -1718,38 +1750,6 @@
       "updatedAt": "12/24 01:26",
       "ts": 1798046760.0,
       "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
-    },
-    {
-      "player": "Jase Richardson",
-      "yahooId": "10453",
-      "nbaTeam": "ORL",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 317,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 01:24",
-      "ts": 1798046640.0,
-      "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
-    },
-    {
-      "player": "Isaiah Jackson",
-      "yahooId": "6564",
-      "nbaTeam": "LAC",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 184,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/23 09:07",
-      "ts": 1797988020.0,
-      "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
     },
     {
       "player": "Quinten Post",
@@ -2249,6 +2249,16 @@
     }
   ],
   "hoverByPlayer": {
+    "joel embiid": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/26 00:11",
+        "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
+      },
+      "news": []
+    },
     "luka dončić": {
       "pregame": {
         "status": "Out",
@@ -2395,16 +2405,6 @@
           "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/"
         }
       ]
-    },
-    "joel embiid": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/21 06:08",
-        "comment": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
-      },
-      "news": []
     },
     "de'aaron fox": {
       "pregame": {
@@ -2683,6 +2683,65 @@
       },
       "news": []
     },
+    "keaton wagler": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 00:09",
+        "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
+      },
+      "news": []
+    },
+    "zion williamson": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/25 23:53",
+        "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
+      },
+      "news": []
+    },
+    "moussa diabaté": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/25 23:45",
+        "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
+      },
+      "news": []
+    },
+    "anthony davis": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/25 23:44",
+        "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 14:19",
+          "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
+          "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
+          "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness"
+        }
+      ]
+    },
+    "ja morant": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/25 23:43",
+        "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
+      },
+      "news": []
+    },
     "darius garland": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2690,16 +2749,6 @@
         "playingToday": false,
         "updatedAt": "12/24 23:59",
         "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
-      },
-      "news": []
-    },
-    "keaton wagler": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 09:47",
-        "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
       },
       "news": []
     },
@@ -2763,25 +2812,6 @@
       },
       "news": []
     },
-    "anthony davis": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 07:01",
-        "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 14:19",
-          "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
-          "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
-          "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness"
-        }
-      ]
-    },
     "tyler herro": {
       "pregame": {
         "status": "Out",
@@ -2799,26 +2829,6 @@
         "playingToday": false,
         "updatedAt": "12/24 02:36",
         "comment": "Duren (right hamstring injury management) is out for Wednesday's game against the Hawks."
-      },
-      "news": []
-    },
-    "ja morant": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 02:19",
-        "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
-      },
-      "news": []
-    },
-    "zion williamson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 01:51",
-        "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
       },
       "news": []
     },
@@ -2849,16 +2859,6 @@
         "playingToday": false,
         "updatedAt": "12/23 06:51",
         "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
-      },
-      "news": []
-    },
-    "moussa diabaté": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/23 06:05",
-        "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
       },
       "news": []
     },
@@ -3041,6 +3041,86 @@
       },
       "news": []
     },
+    "isaiah jackson": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 00:10",
+        "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+      },
+      "news": []
+    },
+    "noa essengue": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 00:06",
+        "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
+      },
+      "news": []
+    },
+    "patrick williams": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 00:05",
+        "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
+      },
+      "news": []
+    },
+    "tobi lawal": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 00:03",
+        "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
+    "naji marshall": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 00:02",
+        "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+      },
+      "news": []
+    },
+    "jase richardson": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/25 23:57",
+        "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
+      },
+      "news": []
+    },
+    "jamison battle": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/25 23:56",
+        "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
+      },
+      "news": []
+    },
+    "braden smith": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/25 23:49",
+        "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
+      },
+      "news": []
+    },
     "tarik biberovic": {
       "pregame": {
         "status": "Out",
@@ -3048,26 +3128,6 @@
         "playingToday": false,
         "updatedAt": "12/24 10:50",
         "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
-      },
-      "news": []
-    },
-    "naji marshall": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 10:48",
-        "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
-      },
-      "news": []
-    },
-    "braden smith": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 09:04",
-        "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
       },
       "news": []
     },
@@ -3088,46 +3148,6 @@
         "playingToday": false,
         "updatedAt": "12/24 08:00",
         "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
-      },
-      "news": []
-    },
-    "jamison battle": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 07:40",
-        "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
-      },
-      "news": []
-    },
-    "tobi lawal": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 07:36",
-        "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
-      },
-      "news": []
-    },
-    "patrick williams": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 07:20",
-        "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
-      },
-      "news": []
-    },
-    "noa essengue": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 07:19",
-        "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
       },
       "news": []
     },
@@ -3179,26 +3199,6 @@
           "url": "https://basketball.realgm.com/wiretap/289090/Jaylon-Tyson-Out-7-10-Days-With-Ankle-Injury"
         }
       ]
-    },
-    "jase richardson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 01:24",
-        "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
-      },
-      "news": []
-    },
-    "isaiah jackson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/23 09:07",
-        "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-      },
-      "news": []
     },
     "quinten post": {
       "pregame": {
@@ -3519,6 +3519,19 @@
       },
       "news": []
     },
+    "tyrese maxey": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/25 15:52",
+          "title": "Tyrese Maxey: Shooting struggles continue in loss",
+          "summary": "Maxey finished with 17 points (6-18 FG, 0-5 3Pt, 5-7 FT), six rebounds, two assists, one block and one steal over 31 minutes during Wednesday's 124-97 loss to the Rockets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158"
+        }
+      ]
+    },
     "karl-anthony towns": {
       "pregame": null,
       "news": [
@@ -3610,19 +3623,6 @@
           "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
           "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
           "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
-        }
-      ]
-    },
-    "alex caruso": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/24 10:12",
-          "title": "Alex Caruso: Off injury report for Christmas Day",
-          "summary": "Caruso (ankle) is not listed on the injury report for Friday's game against Minnesota. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
         }
       ]
     },
