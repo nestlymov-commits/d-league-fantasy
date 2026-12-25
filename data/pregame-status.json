@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 22:45 (TST)",
+  "updatedAt": "2026-12-25 23:47 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -416,10 +416,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 115,
-    "playingTodayInjuries": 35,
+    "totalInjuries": 114,
+    "playingTodayInjuries": 34,
     "playingTodayRostered": 12,
-    "hoverIndexedPlayers": 131,
+    "hoverIndexedPlayers": 126,
     "lastNightGames": 15
   },
   "injuries": [
@@ -790,22 +790,6 @@
       "updatedAt": "12/25 05:50",
       "ts": 1798149000.0,
       "comment": "Shamet (calf) won't play Friday against the Spurs."
-    },
-    {
-      "player": "Jordan Clarkson",
-      "yahooId": "5357",
-      "nbaTeam": "NYK",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 359,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/25 05:48",
-      "ts": 1798148880.0,
-      "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs."
     },
     {
       "player": "Amari Williams",
@@ -2302,20 +2286,20 @@
       },
       "news": [
         {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/25 21:48",
+          "title": "NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more",
+          "summary": "We have an NBA Finals rematch, the return of LeBron James and more on the calendar",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/"
+        },
+        {
           "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/25 12:13",
           "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
           "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
           "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 21:42",
-          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
-          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
     },
@@ -2586,16 +2570,6 @@
         "playingToday": true,
         "updatedAt": "12/25 05:50",
         "comment": "Shamet (calf) won't play Friday against the Spurs."
-      },
-      "news": []
-    },
-    "jordan clarkson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/25 05:48",
-        "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs."
       },
       "news": []
     },
@@ -3714,66 +3688,6 @@
           "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
           "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
           "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 23:45",
-          "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
-          "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
-          "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
-        }
-      ]
-    },
-    "mikal bridges": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 23:45",
-          "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
-          "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
-          "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
-        }
-      ]
-    },
-    "og anunoby": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 23:45",
-          "title": "Knicks trade rumors: Why would the defending champions consider moving Josh Hart, Mikal Bridges or OG Anunoby?",
-          "summary": "Amid a disappointing follow-up to their title, the Knicks are reportedly considering a bigger trade deadline shakeup than you might expect",
-          "url": "https://www.cbssports.com/nba/news/knicks-trade-rumors-josh-hart-mikal-bridges-og-anunoby/"
-        }
-      ]
-    },
-    "aaron gordon": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 23:33",
-          "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
-          "summary": "Gordon was flipped to the Clippers last week in a blockbuster deal that he said caught him 'off guard'",
-          "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/"
-        }
-      ]
-    },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/22 00:06",
-          "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
-          "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
-          "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
         }
       ]
     }

@@ -1,15 +1,26 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 22:55 (TST)",
+  "updatedAt": "2026-12-25 23:47 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 24,
+  "totalItems": 38,
+  "rosteredHits": 22,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "76ers vs. Lakers odds, picks, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+      "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
+      "url": "https://www.cbssports.com/prediction/news/76ers-lakers-odds-picks-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
+      "publishedAt": "12/25 22:58",
+      "ts": 1798210686.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more",
@@ -651,42 +662,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
-      "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
-      "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
-      "publishedAt": "12/23 01:45",
-      "ts": 1797961541.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Aaron Gordon took his Nuggets trade 'personally': 'Looking to kill Denver every time we play'",
-      "summary": "Gordon was flipped to the Clippers last week in a blockbuster deal that he said caught him 'off guard'",
-      "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-trade-clippers-kill/",
-      "publishedAt": "12/22 23:33",
-      "ts": 1797953631.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
