@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 05:05 (TST)",
+  "updatedAt": "2026-12-26 05:00 (TST)",
   "source": "ESPN Public NBA Career Regular Season Averages (matched to Yahoo 744-player pool)",
   "totalPoolCount": 744,
   "completedCount": 744,
@@ -28873,7 +28873,7 @@
       "nbaTeam": "PHI",
       "positions": "PF,C",
       "currentRank": 141,
-      "owner": "W (Dec 25)",
+      "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
         {
@@ -39213,7 +39213,7 @@
       "nbaTeam": "DEN",
       "positions": "PG,SG",
       "currentRank": 121,
-      "owner": "FA",
+      "owner": "結束バンド",
       "seasonsCount": 11,
       "seasons": [
         {
@@ -45179,7 +45179,7 @@
       "nbaTeam": "UTA",
       "positions": "SG,SF,PF",
       "currentRank": 195,
-      "owner": "結束バンド",
+      "owner": "W (Dec 27)",
       "seasonsCount": 4,
       "seasons": [
         {
