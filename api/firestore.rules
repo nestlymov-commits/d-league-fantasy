@@ -1,0 +1,50 @@
+rules_version = '2';
+
+// ===============================================================
+// Assumed Data Model
+// ===============================================================
+//
+// This Firestore Enterprise database (dleague-api-db) is used strictly
+// as a backend cache for the Cloud Run service `dleague-api` via the
+// `firebase-admin` Admin SDK (which operates with IAM credentials and
+// bypasses client Security Rules). The static frontend (GitHub Pages)
+// does NOT embed the Firebase Web SDK and never connects directly to
+// Firestore.
+//
+// Collection: /league_cache/{leagueId}
+// Document ID: Numeric Yahoo League ID matching ^[0-9]{1,10}$
+// Fields:
+//   - leagueId (string, required): Numeric Yahoo League ID (1-10 chars)
+//   - fetchedAt (number, required): Epoch ms when snapshot was fetched
+//   - expiresAt (number, required): Epoch ms when snapshot expires
+//   - leagueName (string, required): Display name (max 200 chars)
+//   - numTeams (number, required): Team count in standings
+//   - categoryCount (number, required): Scoring category count
+//   - payloadJson (string, required): Serialized league-data snapshot
+//
+// ===============================================================
+// Access Matrix
+// ===============================================================
+//
+// | Path                       | Unauthenticated | Signed-In User | Admin SDK (Backend) |
+// |----------------------------|-----------------|----------------|---------------------|
+// | /league_cache/{leagueId}   | DENY            | DENY           | IAM (bypasses rules)|
+// | /{document=**} (all other) | DENY            | DENY           | IAM (bypasses rules)|
+//
+// Note: This ruleset enforces a strict default-deny posture for all
+// client SDK access because there are zero client-facing collections.
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Backend-only cache collection managed exclusively by dleague-api via firebase-admin.
+    match /league_cache/{leagueId} {
+      allow read, write: if false;
+    }
+
+    // Default deny for all other paths.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

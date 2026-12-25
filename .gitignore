@@ -14,3 +14,10 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Local GCP/Firebase workspace bindings & API dependencies (do not commit to public repo)
+.firebaserc
+firebase-applet-config.json
+api/firebase-applet-config.json
+api/node_modules/
+

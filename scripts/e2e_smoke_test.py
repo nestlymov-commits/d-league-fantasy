@@ -47,6 +47,7 @@ def main() -> None:
     page_errors: list[str] = []
     console_errors: list[str] = []
     content_errors: list[str] = []
+    expect_422 = {"on": False}
 
     try:
         with sync_playwright() as p:
@@ -57,7 +58,9 @@ def main() -> None:
             page.on(
                 "console",
                 lambda msg: console_errors.append(msg.text)
-                if msg.type == "error" and "fonts.googleapis.com" not in msg.text
+                if msg.type == "error"
+                and "fonts.googleapis.com" not in msg.text
+                and not (expect_422["on"] and "422" in msg.text)
                 else None,
             )
 
@@ -297,6 +300,279 @@ def main() -> None:
             page.click('#mainTabs button[data-tab="today"]')
             page.wait_for_timeout(200)
             check_view("mobile:today:390x844")
+
+            # Multi-league public war room E2E check (mocked 10-team 8-Cat + IL+ + Daily - Tomorrow)
+            import json as _json
+            mock_teams = []
+            sample_names = [
+                ("Nikola Jokic", "DEN", "C", "6001"),
+                ("Stephen Curry", "GSW", "PG", "6002"),
+                ("Chet Holmgren", "OKC", "PF,C", "6003"),
+                ("Shai Gilgeous-Alexander", "OKC", "PG", "6004"),
+                ("Giannis Antetokounmpo", "MIL", "PF,C", "6005"),
+                ("Luka Doncic", "LAL", "PG,SG", "6006"),
+                ("Jayson Tatum", "BOS", "SF,PF", "6007"),
+                ("Victor Wembanyama", "SAS", "C", "6008"),
+                ("Anthony Davis", "DAL", "PF,C", "6009"),
+                ("Devin Booker", "PHX", "PG,SG", "6010"),
+            ]
+            for idx in range(10):
+                tid = idx + 1
+                p_name, p_team, p_pos, p_yid = sample_names[idx]
+                mock_teams.append({
+                    "id": tid,
+                    "rank": tid,
+                    "name": f"Test Squad {tid}",
+                    "wins": 50 - idx * 3,
+                    "losses": 20 + idx * 3,
+                    "ties": 2,
+                    "pct": round((50 - idx * 3 + 1) / 72, 3),
+                    "gb": float(idx * 3),
+                    "lastWeek": "5-3-0",
+                    "waiver": 10 - idx,
+                    "moves": 8 + idx,
+                    "logo": "",
+                    "yahooTeamUrl": f"https://basketball.fantasysports.yahoo.com/nba/999999/{tid}",
+                    "stats": {
+                        "fgPct": round(0.50 - idx * 0.004, 3),
+                        "ftPct": round(0.82 - idx * 0.005, 3),
+                        "tpm": 150 - idx * 5,
+                        "pts": 1800 - idx * 60,
+                        "reb": 620 - idx * 20,
+                        "ast": 410 - idx * 15,
+                        "st": 110 - idx * 4,
+                        "blk": 75 - idx * 3,
+                        "fgm": 650 - idx * 20,
+                        "fga": 1300 - idx * 30,
+                        "ftm": 320 - idx * 10,
+                        "fta": 400 - idx * 12,
+                    },
+                    "catRecords": {
+                        "fgPct": "6-2-0", "ftPct": "5-3-0", "tpm": "5-3-0", "pts": "6-2-0",
+                        "reb": "4-4-0", "ast": "5-3-0", "st": "4-4-0", "blk": "5-3-0",
+                    },
+                    "keepers": [],
+                    "weeklyHistory": [],
+                    "recent3": {"record": "5-3-0", "pct": 0.625},
+                    "scheduleLuck": {
+                        "allPlayPct": round(0.85 - idx * 0.07, 3),
+                        "truePowerRank": tid,
+                        "actualWins": float(51 - idx * 3),
+                        "expectedWins": round((0.85 - idx * 0.07) * 72, 1),
+                        "luckDelta": 0.5,
+                        "isSeasonApprox": True,
+                    },
+                    "roster": [
+                        {
+                            "slot": "IL+" if idx == 0 else "PG",
+                            "player": p_name,
+                            "yahooId": p_yid,
+                            "nbaTeam": p_team,
+                            "positions": p_pos,
+                            "status": "Q" if idx == 0 else None,
+                            "isKeeper": False,
+                            "rank": idx + 1,
+                            "preRank": idx + 2,
+                            "pctRos": 98,
+                            "avg": {
+                                "fgm": 7.0, "fga": 14.0, "fgPct": 0.500,
+                                "ftm": 4.0, "fta": 5.0, "ftPct": 0.800,
+                                "tpm": 2.1, "pts": 20.1, "reb": 7.2, "ast": 5.4, "st": 1.2, "blk": 0.9, "to": 2.5,
+                            },
+                        }
+                    ],
+                })
+            mock_payload = {
+                "cached": False,
+                "cacheAgeSec": 0,
+                "ttlSec": 900,
+                "data": {
+                    "meta": {
+                        "leagueName": "Hoops Mock 8-Cat",
+                        "platform": "Yahoo Fantasy Basketball",
+                        "season": "2026-27",
+                        "leagueId": "999999",
+                        "yahooUrl": "https://basketball.fantasysports.yahoo.com/nba/999999",
+                        "currentWeek": 10,
+                        "completedWeeks": 9,
+                        "lastUpdated": "2026-12-25 22:00 (TST)",
+                        "matchupsUpdatedAt": "2026-12-25 22:00 (TST)",
+                        "statusNote": "Week 10 測試公開聯盟",
+                        "isExternal": True,
+                    },
+                    "settings": {
+                        "scoringType": "Head-to-Head - Categories (8-Cat)",
+                        "numTeams": 10,
+                        "categories": ["FG%", "FT%", "3PTM", "PTS", "REB", "AST", "ST", "BLK"],
+                        "rosterPositions": ["PG", "SG", "G", "SF", "PF", "F", "C", "Util", "Util", "BN", "BN", "IL", "IL+"],
+                        "maxAcquisitionsPerWeek": 3,
+                        "weeklyDeadline": "Daily - Tomorrow",
+                        "waiverType": "FAAB",
+                        "waiverTimeDays": 2,
+                        "allowInjuredDirectToIl": True,
+                        "tradeDeadline": "March 18, 2027",
+                        "tradeReview": "Commissioner",
+                        "allowDraftPickTrades": False,
+                        "keeperEnabled": False,
+                        "playoffTeams": 6,
+                        "playoffWeeks": [20, 21, 22],
+                        "playoffEndDate": "2027-04-04",
+                        "playoffReseeding": True,
+                        "playoffTiebreaker": "Higher seed wins",
+                    },
+                    "teams": mock_teams,
+                    "week9Matchups": [
+                        {
+                            "week": 10, "teamAId": 1, "teamBId": 2, "scoreA": 5, "scoreB": 3, "ties": 0,
+                            "gamesRemA": 0, "gamesRemB": 0,
+                            "liveStatsA": mock_teams[0]["stats"], "liveStatsB": mock_teams[1]["stats"],
+                            "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/999999/matchup?week=10&mid1=1&mid2=2",
+                        }
+                    ],
+                    "trades": [], "tradedPicks": [], "weeklyMatchups": [],
+                    "leagueLore": None, "archivedSeasons": [], "multiYearKeepers": [],
+                    "faPool": {
+                        "updatedAt": "2026-12-25 22:00 (TST)", "source": "Mock", "count": 1,
+                        "players": [{
+                            "player": "Malik Monk", "yahooId": "7001", "nbaTeam": "SAC", "positions": "PG,SG",
+                            "status": None, "availability": "FA", "rank": 98, "pctRos": 45,
+                            "fgm": 5.2, "fga": 11.5, "fgPct": 0.452, "ftm": 2.1, "fta": 2.5, "ftPct": 0.840,
+                            "tpm": 2.2, "pts": 14.7, "reb": 3.4, "ast": 5.1, "st": 0.9, "blk": 0.4, "to": 2.1,
+                            "avg": {
+                                "fgm": 5.2, "fga": 11.5, "fgPct": 0.452, "ftm": 2.1, "fta": 2.5, "ftPct": 0.840,
+                                "tpm": 2.2, "pts": 14.7, "reb": 3.4, "ast": 5.1, "st": 0.9, "blk": 0.4, "to": 2.1,
+                            },
+                        }],
+                    },
+                },
+            }
+
+            page.set_viewport_size({"width": 1440, "height": 900})
+            page.route(
+                "**/api/league?id=999999*",
+                lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(mock_payload)),
+            )
+            page.click("#openLeagueModalBtn")
+            page.wait_for_timeout(180)
+            lm_txt = page.inner_text("#leagueModal")
+            if "Make League Publicly Viewable" not in lm_txt:
+                content_errors.append("[leagueModal] missing public-league guidance text")
+            else:
+                print("  [OK] leagueModal:opened")
+            page.fill("#leagueIdInput", "https://basketball.fantasysports.yahoo.com/nba/999999")
+            page.click("#submitLeagueBtn")
+            page.wait_for_selector("#externalLeagueBanner", timeout=8000)
+            page.wait_for_timeout(200)
+            if page.inner_text("#brandLeagueTitle").strip() != "Hoops Mock 8-Cat":
+                content_errors.append("[multiLeague] brand title did not update")
+            if "10 隊 H2H 8-Cat" not in page.inner_text("#brandLeagueSub"):
+                content_errors.append("[multiLeague] brand sub did not show 10 隊 H2H 8-Cat")
+            page.select_option("#globalTeamFocus", "1")
+            page.wait_for_timeout(180)
+            hero_txt = page.inner_text("#appRoot")
+            if "IL/IL+ 1/2" not in hero_txt:
+                content_errors.append("[multiLeague:today] missing IL/IL+ 1/2 badge")
+            if "MARS" in hero_txt or "新波瀬輔" in hero_txt:
+                content_errors.append("[multiLeague:today] leaked D-League team name in news/injuries")
+            check_view("multiLeague:today:8cat_ilplus")
+
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(200)
+            st_txt = page.inner_text("#appRoot")
+            if "暫無逐週歷史排名軌跡圖" not in st_txt or "剩餘" not in st_txt:
+                content_errors.append("[multiLeague:standings] missing bump fallback or English deadline countdown")
+            check_view("multiLeague:standings:8cat")
+
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(200)
+            sched_btn = page.locator('#waiverSubTabSwitch button[data-wtab="schedule"]')
+            if sched_btn.count() > 0:
+                sched_btn.click()
+                page.wait_for_timeout(200)
+                sc_txt = page.inner_text("#appRoot")
+                if "MARS" in sc_txt or "新波瀬輔" in sc_txt or "會長Jason" in sc_txt:
+                    content_errors.append("[multiLeague:schedule] leaked D-League teams into external playoffs table")
+                check_view("multiLeague:schedule:isolated")
+            r_btn2 = page.locator('#marketSubSwitch button[data-msub="rosters"]')
+            if r_btn2.count() > 0:
+                r_btn2.click()
+                page.wait_for_timeout(180)
+                all_btn = page.locator('#rosterViewSwitch button[data-rview="allnba"]')
+                if all_btn.count() > 0:
+                    all_btn.click()
+                    page.wait_for_timeout(200)
+                    an_txt = page.inner_text("#appRoot")
+                    if "已屬球隊 (179)" in an_txt:
+                        content_errors.append("[multiLeague:allnba] leaked D-League ownedCount (179)")
+                    check_view("multiLeague:allnba:counts_reset")
+
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(200)
+            page.click('#analyticsModeSwitch button[data-amode="stream"]')
+            page.wait_for_timeout(200)
+            stream_txt = page.inner_text("#appRoot")
+            if "Daily - Tomorrow" not in stream_txt or "明日生效" not in stream_txt:
+                content_errors.append("[multiLeague:stream] missing Daily - Tomorrow alert or day card badge")
+            check_view("multiLeague:stream:tomorrow")
+
+            page.click('#analyticsModeSwitch button[data-amode="heatmap"]')
+            page.wait_for_timeout(180)
+            check_view("multiLeague:heatmap:8cat")
+
+            page.click('#analyticsModeSwitch button[data-amode="trade"]')
+            page.wait_for_timeout(180)
+            check_view("multiLeague:trade:8cat")
+
+            page.click('#analyticsModeSwitch button[data-amode="zscore"]')
+            page.wait_for_timeout(200)
+            if "8-Cat 權重價值排行" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:zscore] missing 8-Cat title")
+            check_view("multiLeague:zscore:8cat")
+
+            page.click('#mainTabs button[data-tab="keepers"]')
+            page.wait_for_timeout(200)
+            kp_txt = page.inner_text("#appRoot")
+            if "五年歷屆冠軍名人堂" in kp_txt or "Yahoo 系統核心設定速查" not in kp_txt:
+                content_errors.append("[multiLeague:keepers] failed to hide D-League HoF on external league")
+            check_view("multiLeague:keepers:external")
+
+            # Verify localStorage isolation: external focus team 1 must NOT overwrite dleague_preferred_team_id
+            ls_state = page.evaluate("() => ({ dleague: localStorage.getItem('dleague_preferred_team_id'), ext: localStorage.getItem('dleague_preferred_team_id_999999') })")
+            if ls_state["dleague"] is not None or ls_state["ext"] != "1":
+                content_errors.append(f"[multiLeague:localStorage] isolation failed: {ls_state}")
+            else:
+                print("  [OK] multiLeague:localStorage_isolated")
+
+            # Verify Points league 422 error UX inside modal
+            page.route(
+                "**/api/league?id=888888*",
+                lambda route: route.fulfill(
+                    status=422,
+                    content_type="application/json",
+                    body=_json.dumps({"error": "UNSUPPORTED_SCORING", "message": "此聯盟賽制為「Head-to-Head - Points」，僅支援 Categories。"}),
+                ),
+            )
+            expect_422["on"] = True
+            page.click("#openLeagueModalBtn")
+            page.wait_for_timeout(150)
+            page.fill("#leagueIdInput", "888888")
+            page.click("#submitLeagueBtn")
+            page.wait_for_timeout(250)
+            expect_422["on"] = False
+            if "僅支援 Categories" not in page.inner_text("#leagueModalStatus"):
+                content_errors.append("[multiLeague:points_error] missing error message in modal")
+            else:
+                print("  [OK] multiLeague:points_422_error_ui")
+            page.click("#closeLeagueModalBtn")
+            page.wait_for_timeout(120)
+
+            page.click("#returnDLeagueBtn")
+            page.wait_for_timeout(300)
+            if page.inner_text("#brandLeagueTitle").strip() != "D-LEAGUE" or "12 隊 H2H 9-Cat" not in page.inner_text("#brandLeagueSub"):
+                content_errors.append("[multiLeague:return] failed to restore D-League 1116")
+            if page.locator("#externalLeagueBanner").count() != 0:
+                content_errors.append("[multiLeague:return] external banner remained visible")
+            print("  [OK] multiLeague:return_to_1116")
 
             browser.close()
     finally:
