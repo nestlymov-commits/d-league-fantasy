@@ -395,14 +395,14 @@
 
     const carRow = car.gp != null ? `
       <tr style="background:rgba(15,23,42,0.95);font-weight:800;border-top:2px solid rgba(245,158,11,0.4);">
-        <td class="align-left" style="color:#fbbf24;">生涯平均</td>
-        <td class="align-left" style="color:var(--text-muted);">${rec.seasonsCount} 季</td>
+        <td class="align-left text-accent">生涯平均</td>
+        <td class="align-left text-muted">${rec.seasonsCount} 季</td>
         <td class="num">${car.gp ?? "—"}</td>
         <td class="num">${fmtAvg(car.mpg)}</td>
         <td class="num">${fmtPct(car.fgPct)}</td>
         <td class="num">${fmtPct(car.ftPct)}</td>
         <td class="num">${fmtAvg(car.tpm)}</td>
-        <td class="num" style="color:#fbbf24;">${fmtAvg(car.pts)}</td>
+        <td class="num text-accent">${fmtAvg(car.pts)}</td>
         <td class="num">${fmtAvg(car.reb)}</td>
         <td class="num">${fmtAvg(car.ast)}</td>
         <td class="num">${fmtAvg(car.stl)}</td>
@@ -690,7 +690,7 @@
       const scoreOrTime = g.state === "pre"
         ? esc(g.tipoffTst.replace(/^\d+\/\d+\s+/, ""))
         : `${esc(g.awayScore ?? "")}-${esc(g.homeScore ?? "")} ${esc(g.detail)}`;
-      return `<span class="slate-pill"><strong>${esc(g.away)} @ ${esc(g.home)}</strong><span style="color:var(--text-muted);">${scoreOrTime}</span></span>`;
+      return `<span class="slate-pill"><strong>${esc(g.away)} @ ${esc(g.home)}</strong><span class="text-muted">${scoreOrTime}</span></span>`;
     }).join("");
 
     const injRowsHtml = shownInj.length
@@ -706,7 +706,7 @@
                   ${x.playingToday ? `<span class="pill pill-green">🔥 今日有賽</span>` : ""}
                   ${x.teamId ? `<button class="team-name-btn" data-roster-team="${x.teamId}" style="font-size:0.75rem;color:#7dd3fc;">🏀 ${esc(x.owner)}</button>` : `<span class="pill pill-slate">FA</span>`}
                 </div>
-                ${x.comment ? `<div style="font-size:0.75rem;color:var(--text-muted);">${esc(x.comment)}</div>` : ""}
+                ${x.comment ? `<div class="muted-xs">${esc(x.comment)}</div>` : ""}
               </div>
               <span style="font-size:0.75rem;color:var(--text-dim);font-family:var(--font-num);white-space:nowrap;">${esc(x.updatedAt)} TST</span>
             </div>`;
@@ -752,7 +752,7 @@
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
             <div style="display:flex;gap:5px;flex-wrap:wrap;">
-              ${tight.map((t) => `<span class="pill pill-amber" style="font-size:0.75rem;">🔥 ${esc(t.label)}</span>`).join("")}
+              ${tight.map((t) => `<span class="pill pill-amber text-xs">🔥 ${esc(t.label)}</span>`).join("")}
             </div>
             <button class="btn" style="padding:2px 8px;font-size:0.75rem;" data-open-matchups="1">看 9-Cat 預測 →</button>
           </div>
@@ -774,7 +774,7 @@
               ${playingSet.has(p.nbaTeam) ? `<span class="pill pill-green">🔥 今日有賽</span>` : ""}
               <span class="pill ${p.availability === "FA" ? "pill-green" : "pill-amber"}">${esc(p.availability || "FA")}</span>
             </div>
-            <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}｜剩 ${p.remGames} 場（輕賽日 ${p.remLightGames}）｜${fmtAvg(p.pts)}分 ${fmtAvg(p.tpm)}三分 ${fmtAvg(p.reb)}板 ${fmtAvg(p.ast)}助${playerExtLinks(p.player, p.yahooId)}</div>
+            <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}｜剩 ${p.remGames} 場（輕賽日 ${p.remLightGames}）｜${fmtAvg(p.pts)}分 ${fmtAvg(p.tpm)}三分 ${fmtAvg(p.reb)}板 ${fmtAvg(p.ast)}助${playerExtLinks(p.player, p.yahooId)}</div>
           </div>
         </div>
         <button class="btn" style="padding:4px 9px;font-size:0.75rem;" data-jump-fa="${esc(p.player)}">⚡ 試算</button>
@@ -794,7 +794,7 @@
               ${playerAvatar(p.player, p.nbaTeam, "sm")}
               <div>
                 <div style="font-weight:700;font-size:0.81rem;">${playerNameLink(p.player, p.yahooId)}</div>
-                <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions || "—")}${p.min ? ` · ${esc(p.min)}m` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
+                <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions || "—")}${p.min ? ` · ${esc(p.min)}m` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
               </div>
             </div>
           </td>
@@ -820,7 +820,7 @@
                 ${playerAvatar(item.injured.player, item.injured.nbaTeam, "sm")}
                 <div>
                   <div style="font-size:0.81rem;font-weight:800;">🏥 ${playerNameLink(item.injured.player, item.injured.yahooId)} <span class="pill pill-red">${esc(item.injured.status)}</span></div>
-                  <div style="font-size:0.75rem;color:var(--text-muted);">${esc(item.injured.nbaTeam)} · ${esc(item.injured.positions)} · 原排 #${item.injured.rank ?? "—"}</div>
+                  <div class="muted-xs">${esc(item.injured.nbaTeam)} · ${esc(item.injured.positions)} · 原排 #${item.injured.rank ?? "—"}</div>
                 </div>
               </div>
             </div>
@@ -828,8 +828,8 @@
               ${item.beneficiaries.map((b) => `
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:5px 8px;border-radius:8px;background:rgba(2,6,23,0.55);font-size:0.75rem;flex-wrap:wrap;">
                   <div>
-                    <strong style="color:#6ee7b7;">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
-                    <span style="color:var(--text-muted);">(${esc(b.positions)}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""})</span>
+                    <strong class="text-green">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
+                    <span class="text-muted">(${esc(b.positions)}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""})</span>
                   </div>
                   ${b.isAvailable
                     ? `<button class="btn" style="padding:2px 7px;font-size:0.75rem;color:#6ee7b7;border-color:rgba(16,185,129,0.4);" data-jump-fa="${esc(b.player)}">FA · ⚡試算</button>`
@@ -864,7 +864,7 @@
       </section>
 
       <div class="two-col-grid" style="margin-bottom:20px;">
-        <section class="panel" style="margin-bottom:0;">
+        <section class="panel mb-0">
           <div class="section-head">
             <div>
               <h3 class="section-title">⚔️ Week ${meta.currentWeek} 即時比分焦點（標註咬最緊 2 項）</h3>
@@ -878,7 +878,7 @@
           <div style="display:flex;flex-direction:column;gap:8px;">${miniMatchups}</div>
         </section>
 
-        <section class="panel" style="margin-bottom:0;">
+        <section class="panel mb-0">
           <div class="section-head">
             <div>
               <h3 class="section-title">⭐ 今日／本週最佳 Streaming FA Top 6</h3>
@@ -886,7 +886,7 @@
             </div>
             <button class="btn" data-open-schedule="1">完整賽程與季後賽 →</button>
           </div>
-          <div style="display:flex;flex-direction:column;gap:8px;">${streamMini || `<p style="color:var(--text-muted);">目前無推薦 Streaming 名單。</p>`}</div>
+          <div style="display:flex;flex-direction:column;gap:8px;">${streamMini || `<p class="text-muted">目前無推薦 Streaming 名單。</p>`}</div>
         </section>
       </div>
 
@@ -1105,7 +1105,7 @@
       </section>
 
       <section class="trend-grid">
-        <div class="panel" style="margin-bottom:0;">
+        <div class="panel mb-0">
           <div class="section-head">
             <div>
               <h3 class="section-title">📈 Week 1–${state.data.meta.completedWeeks || 8} 排名走勢圖</h3>
@@ -1121,7 +1121,7 @@
           <div class="chart-legend">${legendChips}${state.trendFocusId ? `<button class="legend-chip" data-trend-focus="clear">✕ 取消聚焦</button>` : ""}</div>
         </div>
 
-        <div class="panel" style="margin-bottom:0;">
+        <div class="panel mb-0">
           <div class="section-head">
             <div>
               <h3 class="section-title">🍀 賽程運氣榜（Schedule Luck）</h3>
@@ -1415,7 +1415,7 @@
                 <div class="matchup-team-rec">#${a.rank} · ${a.wins}-${a.losses}-${a.ties}</div>
               </div>
               <div class="matchup-score-box">
-                <div class="matchup-score-num"><span style="color:#38bdf8">${dispScoreA}</span> - <span style="color:#fbbf24">${dispScoreB}</span></div>
+                <div class="matchup-score-num"><span class="text-blue">${dispScoreA}</span> - <span class="text-accent">${dispScoreB}</span></div>
                 <div class="matchup-score-sub">${showProj ? "預估週日 9-Cat" : "即時 9-Cat"}${dispTies ? `｜${dispTies} 平` : ""}</div>
               </div>
               <div class="matchup-team right">
@@ -1453,7 +1453,7 @@
                 <div class="matchup-team-head">${avatarImg(a)}<span class="matchup-team-name">${esc(a.name)}</span></div>
               </div>
               <div class="matchup-score-box">
-                <div class="matchup-score-num"><span style="color:#38bdf8">${m.scoreA}</span> - <span style="color:#fbbf24">${m.scoreB}</span></div>
+                <div class="matchup-score-num"><span class="text-blue">${m.scoreA}</span> - <span class="text-accent">${m.scoreB}</span></div>
                 <div class="matchup-score-sub">最終 9-Cat${m.ties ? `｜${m.ties} 平` : ""}</div>
               </div>
               <div class="matchup-team right">
@@ -1509,19 +1509,46 @@
         <text x="${lbl.x.toFixed(1)}" y="${lbl.y.toFixed(1)}" text-anchor="middle" dominant-baseline="middle" fill="#cbd5e1" font-size="11" font-weight="700" font-family="Space Grotesk, sans-serif">${cat.label}</text>`;
     }).join("");
     const rankToRatio = (rank) => 0.16 + ((12 - rank) / 11) * 0.84;
-    const teamPoly = (t, stroke, fill) => {
+    const teamPoly = (t, stroke, fill, shape = "circle") => {
       const pts = CATS.map((cat, i) => {
         const p = getPoint(i, rankToRatio(analytics.catStats[cat.key].rankMap[t.id]));
         return `${p.x.toFixed(1)},${p.y.toFixed(1)}`;
       }).join(" ");
-      const dots = CATS.map((cat, i) => {
-        const p = getPoint(i, rankToRatio(analytics.catStats[cat.key].rankMap[t.id]));
-        return `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.4" fill="${stroke}" />`;
+      const markers = CATS.map((cat, i) => {
+        const rk = analytics.catStats[cat.key].rankMap[t.id];
+        const p = getPoint(i, rankToRatio(rk));
+        const val = formatCat(cat.key, t.totals[cat.key]);
+        const tip = `${esc(t.name)} · ${cat.label}：#${rk}/12（${val}）`;
+        if (shape === "diamond") {
+          const d = 4.3;
+          const dPts = `${p.x.toFixed(1)},${(p.y - d).toFixed(1)} ${(p.x + d).toFixed(1)},${p.y.toFixed(1)} ${p.x.toFixed(1)},${(p.y + d).toFixed(1)} ${(p.x - d).toFixed(1)},${p.y.toFixed(1)}`;
+          return `<polygon class="radar-pt" tabindex="0" points="${dPts}" fill="${stroke}" stroke="#0b0f17" stroke-width="1"><title>${tip}</title></polygon>`;
+        }
+        return `<circle class="radar-pt" tabindex="0" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="3.8" fill="${stroke}" stroke="#0b0f17" stroke-width="1"><title>${tip}</title></circle>`;
       }).join("");
-      return `<polygon points="${pts}" fill="${fill}" stroke="${stroke}" stroke-width="2.2" />${dots}`;
+      const dash = shape === "diamond" ? ' stroke-dasharray="5 3"' : "";
+      return `<polygon points="${pts}" fill="${fill}" stroke="${stroke}" stroke-width="2.2"${dash} />${markers}`;
     };
     const avgPts = CATS.map((_, i) => { const p = getPoint(i, rankToRatio(6.5)); return `${p.x.toFixed(1)},${p.y.toFixed(1)}`; }).join(" ");
-    return `<svg class="radar-svg" viewBox="0 0 330 320" role="img" aria-label="${esc(team.name)} 9-Cat 雷達圖">${rings}${axes}<polygon points="${avgPts}" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1.2" stroke-dasharray="4 3" />${compareTeam ? teamPoly(compareTeam, "#fbbf24", "rgba(245,158,11,0.18)") : ""}${teamPoly(team, "#38bdf8", "rgba(56,189,248,0.22)")}</svg>`;
+    const labelTxt = compareTeam ? `${esc(team.name)} 與 ${esc(compareTeam.name)} 9-Cat 雷達圖` : `${esc(team.name)} 9-Cat 雷達圖`;
+    return `<svg class="radar-svg" viewBox="0 0 330 320" role="img" aria-label="${labelTxt}">${rings}${axes}<polygon points="${avgPts}" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1.2" stroke-dasharray="4 3" />${compareTeam ? teamPoly(compareTeam, "#fbbf24", "rgba(245,158,11,0.18)", "diamond") : ""}${teamPoly(team, "#38bdf8", "rgba(56,189,248,0.22)", "circle")}</svg>`;
+  }
+
+  function buildRadarTableFallback(team, analytics, compareTeam = null) {
+    const rows = CATS.map((cat) => {
+      const rkA = analytics.catStats[cat.key].rankMap[team.id];
+      const valA = formatCat(cat.key, team.totals[cat.key]);
+      if (compareTeam) {
+        const rkB = analytics.catStats[cat.key].rankMap[compareTeam.id];
+        const valB = formatCat(cat.key, compareTeam.totals[cat.key]);
+        return `<tr><td>${cat.label}</td><td>#${rkA} (${valA})</td><td>#${rkB} (${valB})</td></tr>`;
+      }
+      return `<tr><td>${cat.label}</td><td>#${rkA}/12</td><td>${valA}</td></tr>`;
+    }).join("");
+    const headCols = compareTeam
+      ? `<th>比項</th><th>● ${esc(team.name)}</th><th>◆ ${esc(compareTeam.name)}</th>`
+      : `<th>比項</th><th>排名</th><th>數據</th>`;
+    return `<details class="radar-table-fallback"><summary><span>9-Cat 數據對照表</span><span>▾</span></summary><table class="radar-mini-table"><thead><tr>${headCols}</tr></thead><tbody>${rows}</tbody></table></details>`;
   }
 
   // ---------- HASHTAG-INSPIRED PURE ANALYTICS HELPERS ----------
@@ -1812,7 +1839,7 @@
             ? `<span class="pill pill-green">▲ +${delta}</span>`
             : delta <= -15
               ? `<span class="pill pill-red">▼ ${delta}</span>`
-              : `<span style="color:var(--text-muted);">${refRank ? `#${refRank}` : "—"}</span>`;
+              : `<span class="text-muted">${refRank ? `#${refRank}` : "—"}</span>`;
         const ownerCell = p.isAvailable
           ? `<button class="btn" style="padding:3px 8px;font-size:0.75rem;border-color:rgba(16,185,129,0.45);color:#6ee7b7;" data-jump-fa="${esc(p.player)}">${esc(p.owner || "FA")} · ⚡試算</button>`
           : `<button class="team-name-btn" data-roster-team="${p.teamId}" style="font-size:0.79rem;color:#7dd3fc;">${esc(p.owner)}</button>`;
@@ -1840,7 +1867,7 @@
 
         return `
           <tr>
-            <td class="align-left"><span class="rank-badge ${p.puntRank <= 12 ? "top3" : p.puntRank <= 36 ? "playoff" : ""}">${p.puntRank}</span> <span style="font-size:0.75rem;color:var(--text-dim);">R${Math.ceil(p.puntRank / 12)}</span></td>
+            <td class="align-left"><span class="rank-badge ${p.puntRank <= 12 ? "top3" : p.puntRank <= 36 ? "playoff" : ""}">${p.puntRank}</span> <span class="dim-xs">R${Math.ceil(p.puntRank / 12)}</span></td>
             <td class="align-left">
               <div class="player-cell">
                 ${playerAvatar(p.player, p.nbaTeam, "sm")}
@@ -1848,7 +1875,7 @@
                   <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                     ${playerNameLink(p.player, p.yahooId)}${stBadge}${winKey === "season" && (p.gp || 0) < minGp ? `<span class="pill pill-slate" title="出賽場數較少，小樣本僅供參考">${p.gp}G小樣本</span>` : ""}
                   </div>
-                  <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)} · ${p.gp ?? "—"}G${p.mpg ? ` · ${esc(p.mpg)}m` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
+                  <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · ${p.gp ?? "—"}G${p.mpg ? ` · ${esc(p.mpg)}m` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
                 </div>
               </div>
             </td>
@@ -1888,9 +1915,9 @@
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
             <span style="font-size:0.75rem;color:var(--text-muted);font-weight:700;">勾選＝計分（取消即 Punt 放棄）｜可自訂各比項倍率（預設 TO ×0.25）：</span>
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
-              <button class="btn" id="zPresetHtbBtn" style="padding:3px 9px;font-size:0.75rem;">預設 (TO×0.25)</button>
-              <button class="btn" id="zPresetStdBtn" style="padding:3px 9px;font-size:0.75rem;">標準 (全×1.0)</button>
-              ${state.zPuntCats.size ? `<button class="btn" id="clearZPuntBtn" style="padding:3px 9px;font-size:0.75rem;">解除 Punt</button>` : ""}
+              <button class="btn btn-xs" id="zPresetHtbBtn">預設 (TO×0.25)</button>
+              <button class="btn btn-xs" id="zPresetStdBtn">標準 (全×1.0)</button>
+              ${state.zPuntCats.size ? `<button class="btn btn-xs" id="clearZPuntBtn">解除 Punt</button>` : ""}
             </div>
           </div>
           ${weightMatrixHtml}
@@ -2002,7 +2029,7 @@
       return `
         ${modeBar}
         <section class="panel">
-          <div class="team-picker-bar" style="margin-bottom:16px;">
+          <div class="team-picker-bar mb-4">
             <label for="profileTeamSelect" style="font-size:0.84rem;font-weight:700;color:var(--text-muted);">分析球隊：</label>
             <select id="profileTeamSelect" class="select-control">${optionsHtml}</select>
             <label class="remember-label">
@@ -2016,9 +2043,11 @@
           <div class="analytics-hero-grid">
             <div class="radar-wrap">
               ${buildRadarSvg(team, analytics)}
-              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:4px;">
-                <span style="color:#38bdf8">● ${esc(team.name)}</span>　<span style="color:#94a3b8">--- 聯盟中位線</span>
+              <div class="radar-legend">
+                <span class="text-blue">● ${esc(team.name)}</span>
+                <span>--- 聯盟中位線</span>
               </div>
+              ${buildRadarTableFallback(team, analytics)}
             </div>
             <div>
               <div class="cat-cards-grid">${cardsHtml}</div>
@@ -2069,13 +2098,13 @@
         return `
           <div class="h2h-row ${punted ? "punted-row" : ""}">
             <div class="h2h-side left">
-              <span style="font-size:0.75rem;color:var(--text-muted);">#${rankA} · ${esc(teamA.catRecords[cat.key])}</span>
+              <span class="muted-xs">#${rankA} · ${esc(teamA.catRecords[cat.key])}</span>
               <span class="h2h-val ${cmp > 0 ? "win-a" : ""}">${cat.format(teamA.stats[cat.key])}</span>
             </div>
             <div class="h2h-cat-center">${cat.label}${cat.lowerBetter ? " ↓" : ""}</div>
             <div class="h2h-side">
               <span class="h2h-val ${cmp < 0 ? "win-b" : ""}">${cat.format(teamB.stats[cat.key])}</span>
-              <span style="font-size:0.75rem;color:var(--text-muted);">#${rankB} · ${esc(teamB.catRecords[cat.key])}</span>
+              <span class="muted-xs">#${rankB} · ${esc(teamB.catRecords[cat.key])}</span>
             </div>
           </div>`;
       }).join("");
@@ -2095,34 +2124,36 @@
               ${avatarImg(teamA, "team-avatar-lg")}
               <div>
                 <div style="font-weight:800;color:#7dd3fc;">${esc(teamA.name)}</div>
-                <div style="font-size:0.75rem;color:var(--text-muted);">#${teamA.rank}｜實力 #${teamA.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamA).out} O${injurySummary(teamA).q ? ` · ${injurySummary(teamA).q} Q` : ""}</div>
+                <div class="muted-xs">#${teamA.rank}｜實力 #${teamA.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamA).out} O${injurySummary(teamA).q ? ` · ${injurySummary(teamA).q} Q` : ""}</div>
               </div>
             </div>
             <div style="text-align:center;">
               <div style="font-family:var(--font-num);font-size:1.7rem;font-weight:700;">
-                <span style="color:#38bdf8">${wA}</span> - <span style="color:#fbbf24">${wB}</span>${ties ? ` - ${ties}` : ""}
+                <span class="text-blue">${wA}</span> - <span class="text-accent">${wB}</span>${ties ? ` - ${ties}` : ""}
               </div>
-              <div style="font-size:0.75rem;color:var(--text-muted);">季累積 9-Cat 模擬${state.puntedCats.size ? `（已 Punt ${state.puntedCats.size} 項）` : ""}</div>
+              <div class="muted-xs">季累積 9-Cat 模擬${state.puntedCats.size ? `（已 Punt ${state.puntedCats.size} 項）` : ""}</div>
             </div>
             <div class="team-cell" style="flex-direction:row-reverse;text-align:right;">
               ${avatarImg(teamB, "team-avatar-lg")}
               <div>
                 <div style="font-weight:800;color:#fcd34d;">${esc(teamB.name)}</div>
-                <div style="font-size:0.75rem;color:var(--text-muted);">#${teamB.rank}｜實力 #${teamB.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamB).out} O${injurySummary(teamB).q ? ` · ${injurySummary(teamB).q} Q` : ""}</div>
+                <div class="muted-xs">#${teamB.rank}｜實力 #${teamB.scheduleLuck.truePowerRank}｜傷兵 ${injurySummary(teamB).out} O${injurySummary(teamB).q ? ` · ${injurySummary(teamB).q} Q` : ""}</div>
               </div>
             </div>
           </div>
           <div class="punt-bar">
             <span style="font-size:0.77rem;color:var(--text-muted);font-weight:700;">模擬 Punt（點選排除）：</span>
             ${puntChips}
-            ${state.puntedCats.size ? `<button class="btn" id="clearPuntBtn" style="padding:3px 9px;font-size:0.75rem;">重設</button>` : ""}
+            ${state.puntedCats.size ? `<button class="btn btn-xs" id="clearPuntBtn">重設</button>` : ""}
           </div>
-          <div class="analytics-hero-grid" style="margin-bottom:0;">
+          <div class="analytics-hero-grid mb-0">
             <div class="radar-wrap">
               ${buildRadarSvg(teamA, analytics, teamB)}
-              <div style="font-size:0.75rem;color:var(--text-muted);margin-top:4px;">
-                <span style="color:#38bdf8">● ${esc(teamA.name)}</span>　<span style="color:#fbbf24">● ${esc(teamB.name)}</span>
+              <div class="radar-legend">
+                <span class="text-blue">● ${esc(teamA.name)}</span>
+                <span class="text-accent">◆ ${esc(teamB.name)}</span>
               </div>
+              ${buildRadarTableFallback(teamA, analytics, teamB)}
             </div>
             <div>${rows}</div>
           </div>
@@ -2158,7 +2189,7 @@
       return `<tr><td class="align-left"><div class="team-cell"><span class="rank-badge ${t.rank <= 6 ? "playoff" : ""}">${t.rank}</span><button class="team-name-btn" data-inspect-team="${t.id}">${esc(t.name)}</button></div></td>${cells}</tr>`;
     }).join("");
     const avgRow = state.heatmapMode === "totals"
-      ? `<tr style="background:rgba(15,23,42,0.92);font-weight:700;"><td class="align-left" style="color:#fbbf24;">12 隊聯盟平均（命中率加權）</td>${CATS.map((cat) => {
+      ? `<tr style="background:rgba(15,23,42,0.92);font-weight:700;"><td class="align-left text-accent">12 隊聯盟平均（命中率加權）</td>${CATS.map((cat) => {
           const m = analytics.catStats[cat.key].weightedMean;
           return `<td class="num" style="color:#cbd5e1;">${cat.key === "fgPct" || cat.key === "ftPct" ? cat.format(m) : Math.round(m).toLocaleString()}</td>`;
         }).join("")}</tr>` : "";
@@ -2173,7 +2204,7 @@
           </div>
           <span style="font-size:0.75rem;color:var(--text-muted);font-family:var(--font-num);">${s.team.wins}-${s.team.losses}-${s.team.ties}</span>
         </div>
-        <div><span class="pill pill-purple" style="font-size:0.75rem;">${s.archetype}</span></div>
+        <div><span class="pill pill-purple text-xs">${s.archetype}</span></div>
         <div style="font-size:0.75rem;color:#86efac;">
           <strong>🟢 強項：</strong>${s.strengths.length ? s.strengths.slice(0, 4).map((x) => `${x.cat.label}(#${x.rank})`).join("、") : "均衡無極端"}
         </div>
@@ -2544,13 +2575,13 @@
     const topDropName = res.primaryDrop ? res.primaryDrop.p.player : "";
 
     const controlsHtml = `
-      <section class="panel" style="margin-bottom:16px;">
+      <section class="panel mb-4">
         <div class="section-head">
           <div>
             <h3 class="section-title">⚡ 4 次撿人策略最佳化（Streaming Optimizer）${helpTip("結合本隊未來每日 11 先發席位擁擠度、輕賽日（≤6 場）、IL 空位與 9-Cat Z-Score，幫你把每週 4 次撿人配額精準排進不卡位的出賽日。")}</h3>
             <p class="section-sub">中立視角工具：任意切換 12 隊模擬本週衝刺或下週佈局，一鍵帶入抓放試算機。</p>
           </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <div class="flex-wrap-gap">
             <select id="streamTeamSelect" class="select-control" aria-label="選擇分析球隊">${teamOpts}</select>
             <div class="segmented" id="streamWeekSwitch">
               <button class="${state.streamWeekTarget === "current" ? "active" : ""}" data-sweek="current">本週衝刺</button>
@@ -2582,7 +2613,7 @@
       </section>`;
 
     if (!res.grid) {
-      return `${controlsHtml}<section class="panel"><p style="color:var(--text-muted);">NBA 賽程資料載入中或尚未同步，請稍後重試。</p></section>`;
+      return `${controlsHtml}<section class="panel"><p class="text-muted">NBA 賽程資料載入中或尚未同步，請稍後重試。</p></section>`;
     }
 
     // IL & Health Banner
@@ -2597,7 +2628,7 @@
       alerts.push(`⚠️ <strong>不可放 IL 提醒</strong>：${res.qNotInIl.map((p) => `${esc(p.player)}（${esc(p.status)}）`).join("、")} 屬 Q/D/GTD 存疑狀態，依規無法放入 IL。`);
     }
     const alertHtml = alerts.length
-      ? `<div class="daily-alert-strip" style="margin-bottom:16px;">${alerts.map((a) => `<div style="font-size:0.81rem;line-height:1.55;">${a}</div>`).join("")}</div>`
+      ? `<div class="daily-alert-strip mb-4">${alerts.map((a) => `<div style="font-size:0.81rem;line-height:1.55;">${a}</div>`).join("")}</div>`
       : `<div style="margin-bottom:14px;font-size:0.79rem;color:var(--text-muted);">✅ IL 狀態正常（已使用 ${res.ilUsed}/2 格，無健康球員佔格問題）。</div>`;
 
     // Matchup context summary
@@ -2628,14 +2659,14 @@
         (!d.inactive && d.openSlots === 0) ? "is-full" : "",
       ].filter(Boolean).join(" ");
       const slotTxt = d.inactive
-        ? `<span style="font-size:0.75rem;color:var(--text-dim);">已結束</span>`
+        ? `<span class="dim-xs">已結束</span>`
         : (d.gamesCount === 0
-          ? `<span style="font-size:0.75rem;color:var(--text-dim);">NBA 休兵</span>`
-          : `<span class="pill ${d.openSlots >= 3 ? "pill-green" : d.openSlots === 0 ? "pill-red" : "pill-blue"}" style="font-size:0.75rem;">${d.openSlots === 0 ? "先發已滿" : `空 ${d.openSlots} 格`}</span>`);
+          ? `<span class="dim-xs">NBA 休兵</span>`
+          : `<span class="pill text-xs ${d.openSlots >= 3 ? "pill-green" : d.openSlots === 0 ? "pill-red" : "pill-blue"}">${d.openSlots === 0 ? "先發已滿" : `空 ${d.openSlots} 格`}</span>`);
       return `
         <div class="${cls}">
           <div style="font-weight:800;font-size:0.79rem;">${esc(d.label)} ${esc(d.weekday)}</div>
-          <div style="font-size:0.75rem;color:var(--text-muted);">${d.gamesCount} 場${d.isLightNight ? " ⭐" : ""}</div>
+          <div class="muted-xs">${d.gamesCount} 場${d.isLightNight ? " ⭐" : ""}</div>
           <div style="font-family:var(--font-num);font-size:0.8rem;">${d.inactive ? "—" : `${d.playingCount}/11`}</div>
           <div>${slotTxt}</div>
         </div>`;
@@ -2664,7 +2695,7 @@
             ${playerAvatar(m.player, m.nbaTeam, "sm")}
             <div>
               <div style="font-weight:800;font-size:0.85rem;">${playerNameLink(m.player, m.yahooId)}</div>
-              <div style="font-size:0.75rem;color:var(--text-muted);">${esc(m.nbaTeam)} · ${esc(m.positions)}${m.rank != null ? ` · #${m.rank}` : ""}</div>
+              <div class="muted-xs">${esc(m.nbaTeam)} · ${esc(m.positions)}${m.rank != null ? ` · #${m.rank}` : ""}</div>
             </div>
           </div>
           <div style="font-size:0.75rem;color:#cbd5e1;">
@@ -2679,7 +2710,7 @@
       : `<p style="color:var(--text-muted);font-size:0.82rem;">目前所選窗口內沒有剩餘空餘先發格可供補場（可切換至「下週佈局」提前規劃）。</p>`;
 
     const dropChipsHtml = res.dropCandidates.slice(0, 5).map((dc) => `
-      <span class="pill ${dc.protectedReason ? "pill-slate" : "pill-amber"}" style="font-size:0.75rem;">
+      <span class="pill text-xs ${dc.protectedReason ?"pill-slate" : "pill-amber"}">
         ${esc(dc.p.player)}（剩 ${dc.remGames} 場${dc.p.rank != null ? ` · #${dc.p.rank}` : ""}${dc.protectedReason ? ` · ${esc(dc.protectedReason)}` : ""}）
       </span>`).join("");
 
@@ -2693,7 +2724,7 @@
               <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                 ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill ${isQStatus(p.status) ? "pill-amber" : "pill-slate"}">${esc(p.status)}</span>` : ""}
               </div>
-              <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank != null ? ` · #${p.rank}` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
+              <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank != null ? ` · #${p.rank}` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
             </div>
           </div>
         </td>
@@ -2716,7 +2747,7 @@
     return `
       ${controlsHtml}
       ${alertHtml}
-      <section class="panel" style="margin-bottom:16px;">
+      <section class="panel mb-4">
         <div class="section-head">
           <div>
             <h3 class="section-title">📅 ${esc(res.targetWkLabel)} 每日 11 先發席位空缺圖（${esc(team.name)}）</h3>
@@ -2727,7 +2758,7 @@
         <div class="stream-days-grid">${dayCardsHtml}</div>
       </section>
 
-      <section class="panel" style="margin-bottom:16px;">
+      <section class="panel mb-4">
         <div class="section-head">
           <div>
             <h3 class="section-title">🧠 建議序列方案（${res.plan.length} 步預計補進 +${totalExtra.starts} 有效先發場次）</h3>
@@ -2811,7 +2842,7 @@
                 </div>
                 <div style="font-size:0.75rem;color:#7dd3fc;">📤 你可輸出：${m.aOffers.length ? m.aOffers.map((c) => c.label).join("、") : "彈性籌碼"}</div>
                 <div style="font-size:0.75rem;color:#fde68a;">📥 對方可補你：${m.bOffers.length ? m.bOffers.map((c) => c.label).join("、") : "均衡補強"}</div>
-                ${m.suggestA && m.suggestB ? `<div style="font-size:0.75rem;color:var(--text-muted);">參考切入點：${esc(m.suggestA.player)} ⇄ ${esc(m.suggestB.player)}</div>` : ""}
+                ${m.suggestA && m.suggestB ? `<div class="muted-xs">參考切入點：${esc(m.suggestA.player)} ⇄ ${esc(m.suggestB.player)}</div>` : ""}
                 <button class="btn" style="margin-top:auto;padding:4px 9px;font-size:0.75rem;" data-apply-trade-match="${m.opp.id}" data-apply-senda="${esc(m.suggestA?.player || "")}" data-apply-sendb="${esc(m.suggestB?.player || "")}">⚡ 一鍵帶入試算機</button>
               </div>`).join("")}
           </div>
@@ -2900,7 +2931,7 @@
       <div class="punt-bar" style="margin-bottom:12px;">
         <span style="font-size:0.76rem;color:var(--text-muted);font-weight:700;">套用 Punt 策略（忽略放棄比項）：</span>
         ${CATS.map((c) => `<button class="punt-chip ${state.tradePuntCats.has(c.key) ? "punted" : ""}" data-tpunt-cat="${c.key}">${c.label}</button>`).join("")}
-        ${state.tradePuntCats.size ? `<button class="btn" id="clearTradePuntBtn" style="padding:3px 9px;font-size:0.75rem;">重設</button>` : ""}
+        ${state.tradePuntCats.size ? `<button class="btn btn-xs" id="clearTradePuntBtn">重設</button>` : ""}
       </div>`;
 
     const verdictCls = aWinCats > aLoseCats ? "" : aWinCats < aLoseCats ? "verdict-neg" : "verdict-even";
@@ -2941,7 +2972,7 @@
       ${tradeFinderHtml}
 
       <div class="trade-grid">
-        <section class="panel" style="margin-bottom:0;">
+        <section class="panel mb-0">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
             <select id="tradeSelectA" class="select-control">${optA}</select>
             <span class="pill pill-blue">送出 ${sendAPlayers.length} 人${pkgA.avgRank ? `｜均排 #${pkgA.avgRank.toFixed(0)}` : ""}</span>
@@ -2949,7 +2980,7 @@
           <div class="trade-roster-list">${renderList(teamA, "A", state.tradeSendA)}</div>
         </section>
 
-        <section class="panel" style="margin-bottom:0;">
+        <section class="panel mb-0">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap;">
             <select id="tradeSelectB" class="select-control">${optB}</select>
             <span class="pill pill-amber">送出 ${sendBPlayers.length} 人${pkgB.avgRank ? `｜均排 #${pkgB.avgRank.toFixed(0)}` : ""}</span>
@@ -3027,7 +3058,7 @@
     if (state.waiverSubTab === "form") {
       const rf = state.recentForm;
       if (!rf) {
-        return `${topToolbar}<section class="panel"><p style="color:var(--text-muted);">近 7/14 天熱度資料尚未同步。</p></section>`;
+        return `${topToolbar}<section class="panel"><p class="text-muted">近 7/14 天熱度資料尚未同步。</p></section>`;
       }
       const winKey = state.formWindow === "l14" ? "l14" : "l7";
       const isL14 = winKey === "l14";
@@ -3054,18 +3085,18 @@
                 ${playerAvatar(item.injured.player, item.injured.nbaTeam, "sm")}
                 <div>
                   <div style="font-size:0.84rem;font-weight:800;">🏥 ${playerNameLink(item.injured.player, item.injured.yahooId)} <span class="pill pill-red">${esc(item.injured.status)}</span>${item.injured.playingToday ? ` <span class="pill pill-green">今日賽</span>` : ""}</div>
-                  <div style="font-size:0.75rem;color:var(--text-muted);">${esc(item.injured.nbaTeam)} · ${esc(item.injured.positions)} · 原排 #${item.injured.rank ?? "—"} · ${item.injured.mpg ? `${item.injured.mpg.toFixed(1)}m` : ""}</div>
+                  <div class="muted-xs">${esc(item.injured.nbaTeam)} · ${esc(item.injured.positions)} · 原排 #${item.injured.rank ?? "—"} · ${item.injured.mpg ? `${item.injured.mpg.toFixed(1)}m` : ""}</div>
                 </div>
               </div>
-              <span style="font-size:0.75rem;color:var(--text-dim);">${esc(item.injured.owner || "FA")}</span>
+              <span class="dim-xs">${esc(item.injured.owner || "FA")}</span>
             </div>
-            ${item.injured.comment ? `<div style="font-size:0.75rem;color:var(--text-muted);">${esc(item.injured.comment)}</div>` : ""}
+            ${item.injured.comment ? `<div class="muted-xs">${esc(item.injured.comment)}</div>` : ""}
             <div style="display:flex;flex-direction:column;gap:5px;">
               ${item.beneficiaries.map((b) => `
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:6px 9px;border-radius:8px;background:rgba(2,6,23,0.55);font-size:0.76rem;flex-wrap:wrap;">
                   <div>
-                    <strong style="color:#6ee7b7;">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
-                    <span style="color:var(--text-muted);">(${esc(b.positions)} · #${b.rank ?? "—"}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""}${b.l7Pts != null ? ` · ${fmtAvg(b.l7Pts)}分` : ""})</span>
+                    <strong class="text-green">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
+                    <span class="text-muted">(${esc(b.positions)} · #${b.rank ?? "—"}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""}${b.l7Pts != null ? ` · ${fmtAvg(b.l7Pts)}分` : ""})</span>
                   </div>
                   ${b.isAvailable
                     ? `<button class="btn" style="padding:2px 8px;font-size:0.75rem;color:#6ee7b7;border-color:rgba(16,185,129,0.4);" data-jump-fa="${esc(b.player)}">FA · ⚡試算</button>`
@@ -3090,7 +3121,7 @@
                 <button class="active" data-fboard="nmu">🏥 Next Man Up (${nmuList.length})</button>
               </div>
             </div>
-            ${nmuCardsHtml ? `<div class="nmu-grid">${nmuCardsHtml}</div>` : `<p style="color:var(--text-muted);">目前無重大主力傷兵替補配對。</p>`}
+            ${nmuCardsHtml ? `<div class="nmu-grid">${nmuCardsHtml}</div>` : `<p class="text-muted">目前無重大主力傷兵替補配對。</p>`}
           </section>`;
       }
       const formRows = cur.list.map((r, idx) => {
@@ -3114,7 +3145,7 @@
                   <div style="font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
                     ${playerNameLink(r.player, r.yahooId)}${tempBadge}${r.status ? `<span class="pill ${isOutStatus(r.status) ? "pill-red" : "pill-amber"}">${esc(r.status)}</span>` : ""}
                   </div>
-                  <div style="font-size:0.75rem;color:var(--text-muted);">${esc(r.nbaTeam)} · ${esc(r.positions)} · 季排 #${r.seasonRank ?? "—"}${playerExtLinks(r.player, r.yahooId)}</div>
+                  <div class="muted-xs">${esc(r.nbaTeam)} · ${esc(r.positions)} · 季排 #${r.seasonRank ?? "—"}${playerExtLinks(r.player, r.yahooId)}</div>
                 </div>
               </div>
             </td>
@@ -3144,7 +3175,7 @@
               <h3 class="section-title">${cur.title}${helpTip("抓取 Yahoo 公開近 7 天 (S_AL7) 與近 14 天 (S_AL14) 場均實戰數據，與整季基準對比排名躍升幅度與上場時間暴漲幅度，幫你比盟友提早發現先發上位撿漏王。")}</h3>
               <p class="section-sub">${cur.desc}｜更新：${esc(rf.updatedAt)}</p>
             </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <div class="flex-wrap-gap">
               <div class="segmented" id="formBoardSwitch">
                 <button class="${state.formBoard === "hotFa" ? "active" : ""}" data-fboard="hotFa">💎 爆發 FA (${hotFaList.length})</button>
                 <button class="${state.formBoard === "hotRisers" ? "active" : ""}" data-fboard="hotRisers">🔥 全盟飆升 (${hotRisersList.length})</button>
@@ -3191,7 +3222,7 @@
     if (state.waiverSubTab === "schedule") {
       const sched = state.schedule;
       if (!sched) {
-        return `${topToolbar}<section class="panel"><p style="color:var(--text-muted);">賽程資料載入中或尚未同步。</p></section>`;
+        return `${topToolbar}<section class="panel"><p class="text-muted">賽程資料載入中或尚未同步。</p></section>`;
       }
       const grid = state.schedWeekMode === "next" ? sched.nextWeekGrid : sched.currentWeekGrid;
       const po = sched.playoffs || { weeks: [], nbaTeams: [], dleagueTeams: [] };
@@ -3209,7 +3240,7 @@
                 <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                   ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill pill-amber">${esc(p.status)}</span>` : ""}
                 </div>
-                <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank}${playerExtLinks(p.player, p.yahooId)}</div>
+                <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank}${playerExtLinks(p.player, p.yahooId)}</div>
               </div>
             </div>
           </td>
@@ -3382,7 +3413,7 @@
                   <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                     ${playerNameLink(p.player, p.yahooId)}${stBadge}
                   </div>
-                  <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank ? ` · Rank #${p.rank}` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
+                  <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank ? ` · Rank #${p.rank}` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
                 </div>
               </div>
             </td>
@@ -3522,7 +3553,7 @@
                   : mv.status
                     ? `<span class="pill pill-slate">${esc(mv.status)}</span>`
                     : "";
-              const srcTag = mv.source ? `<span style="font-size:0.75rem;color:var(--text-dim);">(${esc(mv.source)})</span>` : "";
+              const srcTag = mv.source ? `<span class="dim-xs">(${esc(mv.source)})</span>` : "";
               const simBtn = mv.action === "drop" && availSet.has(mv.player)
                 ? `<button class="btn" style="padding:2px 7px;font-size:0.75rem;border-color:rgba(16,185,129,0.4);color:#6ee7b7;" data-jump-fa="${esc(mv.player)}">⚡ 撿漏試算</button>`
                 : "";
@@ -3531,7 +3562,7 @@
                   ${badge}
                   ${playerAvatar(mv.player, mv.nbaTeam, "sm")}
                   ${playerNameLink(mv.player, mv.yahooId)}
-                  <span style="font-size:0.75rem;color:var(--text-muted);">${esc(mv.nbaTeam)}${mv.positions ? ` · ${esc(mv.positions)}` : ""}${playerExtLinks(mv.player, mv.yahooId)}</span>
+                  <span class="muted-xs">${esc(mv.nbaTeam)}${mv.positions ? ` · ${esc(mv.positions)}` : ""}${playerExtLinks(mv.player, mv.yahooId)}</span>
                   ${inj}
                   ${srcTag}
                   ${simBtn}
@@ -3650,7 +3681,7 @@
             <tr>
               <td class="align-left"><strong>${cat.label}${cat.lowerBetter ? " ↓" : ""}</strong></td>
               <td class="num" style="color:#fda4af;">${dTxt}</td>
-              <td class="num" style="color:#6ee7b7;">${aTxt}</td>
+              <td class="num text-green">${aTxt}</td>
               <td class="num">${fmtDelta(cat, net)}</td>
             </tr>`;
         }).join("")
@@ -3711,8 +3742,8 @@
       <section class="panel" style="padding:12px 16px;margin-bottom:16px;background:linear-gradient(135deg,rgba(16,185,129,0.08),rgba(245,158,11,0.07));border-color:rgba(16,185,129,0.28);">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
           <div style="font-size:0.83rem;">
-            <strong style="color:#6ee7b7;">🔥 Yahoo 市場即時快報：</strong>
-            全球狂撿榜中有 <strong style="color:#fbbf24;">${tSum.hotFaCount || 0} 位</strong> 在本盟仍是 FA、狂丟榜中有 <strong style="color:#fda4af;">${tSum.dropAlertCount || 0} 位</strong> 為本盟現役球員，另有近期 <strong style="color:#7dd3fc;">${tSum.transactionsCount || 0} 筆</strong> D-League 抓放紀錄。
+            <strong class="text-green">🔥 Yahoo 市場即時快報：</strong>
+            全球狂撿榜中有 <strong class="text-accent">${tSum.hotFaCount || 0} 位</strong> 在本盟仍是 FA、狂丟榜中有 <strong style="color:#fda4af;">${tSum.dropAlertCount || 0} 位</strong> 為本盟現役球員，另有近期 <strong style="color:#7dd3fc;">${tSum.transactionsCount || 0} 筆</strong> D-League 抓放紀錄。
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn" style="padding:5px 10px;font-size:0.75rem;" data-wtab-jump="trends">看全球狂撿 FA ↗</button>
@@ -3759,7 +3790,7 @@
                 <tr>
                   <th class="align-left">比項</th>
                   <th style="color:#fda4af;">${isFreeIlAdd ? "丟掉：無（IL 空位直撿）" : `丟掉：${esc(dropObj.player)} (#${dropObj.rank || "—"})`}</th>
-                  <th style="color:#6ee7b7;">撿入：${esc(addObj.player)} (#${addObj.rank || "—"})</th>
+                  <th class="text-green">撿入：${esc(addObj.player)} (#${addObj.rank || "—"})</th>
                   <th>${esc(team.name)} 整隊加權淨變化</th>
                 </tr>
               </thead>
@@ -3775,7 +3806,7 @@
             <h2 class="section-title">📡 D-League FA / Waiver 雷達（符合 ${filtered.length} / ${pool.length} 人）</h2>
             <p class="section-sub">${q && state.waiverScope !== "all" ? `已自動跨全 NBA ${allAvailPool.length} 位可用球員搜尋；` : ""}支援依 9-Cat 需求一鍵篩選；本盟允許直接撿傷兵進 2 格 IL，點「⚡ 試算」可直接帶入上方比對。</p>
           </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <div class="flex-wrap-gap">
             <div class="segmented" id="waiverScopeSwitch">
               <button class="${state.waiverScope === "top75" ? "active" : ""}" data-wscope="top75">熱門 Top ${top75Pool.length}</button>
               <button class="${state.waiverScope === "all" ? "active" : ""}" data-wscope="all">全可用 FA (${allAvailPool.length})</button>
@@ -3835,7 +3866,7 @@
                           <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                             ${playerNameLink(p.player, p.yahooId)}${stBadge}
                           </div>
-                          <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(extraMeta)}${playerExtLinks(p.player, p.yahooId)}</div>
+                          <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(extraMeta)}${playerExtLinks(p.player, p.yahooId)}</div>
                         </div>
                       </div>
                     </td>
@@ -3938,7 +3969,7 @@
         </div>
 
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
-          <div class="filter-chips" id="newsFilterChips" style="margin-bottom:0;">
+          <div class="filter-chips mb-0" id="newsFilterChips">
             ${chips.map(([k, lbl]) => `<button class="filter-chip ${state.newsFilter === k ? "active" : ""}" data-nfilter="${k}">${lbl}</button>`).join("")}
           </div>
           <select id="newsTeamSelect" class="select-control">
@@ -4004,7 +4035,7 @@
                 const a = p.avg || {};
                 const slotCls = p.slot === "IL" ? "slot-il" : p.slot === "BN" ? "slot-bn" : "";
                 const rise = p.preRank != null && p.rank != null ? p.preRank - p.rank : null;
-                const riseBadge = rise == null ? "—" : rise >= 30 ? `<span class="pill pill-green">+${rise}</span>` : rise <= -30 ? `<span class="pill pill-red">${rise}</span>` : `<span style="color:var(--text-muted);">${rise > 0 ? `+${rise}` : rise}</span>`;
+                const riseBadge = rise == null ? "—" : rise >= 30 ? `<span class="pill pill-green">+${rise}</span>` : rise <= -30 ? `<span class="pill pill-red">${rise}</span>` : `<span class="text-muted">${rise > 0 ? `+${rise}` : rise}</span>`;
                 const statusBadge = ["O", "INJ", "OFS"].includes(p.status)
                   ? `<span class="pill pill-red">${esc(p.status)}</span>`
                   : ["Q", "D", "GTD"].includes(p.status)
@@ -4030,7 +4061,7 @@
                             ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
                             ${statusBadge}
                           </div>
-                          <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(gpMeta)}${playerExtLinks(p.player, p.yahooId)}</div>
+                          <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(gpMeta)}${playerExtLinks(p.player, p.yahooId)}</div>
                         </div>
                       </div>
                     </td>
@@ -4097,7 +4128,7 @@
                   <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                     ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill ${isOutStatus(p.status) ? "pill-red" : "pill-amber"}">${esc(p.status)}</span>` : ""}
                   </div>
-                  <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank || "—"} · ${fmtAvg(p.mpg)}m (${p.priorSeasons} 季資歷)${playerExtLinks(p.player, p.yahooId)}</div>
+                  <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank || "—"} · ${fmtAvg(p.mpg)}m (${p.priorSeasons} 季資歷)${playerExtLinks(p.player, p.yahooId)}</div>
                 </div>
               </div>
             </td>
@@ -4138,7 +4169,7 @@
                 </thead>
                 <tbody>${regRows}</tbody>
               </table>
-            </div>` : `<p style="color:var(--text-muted);">目前無符合條件的均值回歸候選球員。</p>`}
+            </div>` : `<p class="text-muted">目前無符合條件的均值回歸候選球員。</p>`}
         </section>`;
     } else if (query || state.rosterViewMode === "league" || state.rosterViewMode === "allnba") {
       const isFullPool = state.rosterViewMode === "allnba" || Boolean(query);
@@ -4186,7 +4217,7 @@
             </div>
             ${statusChipsHtml}
           </div>
-          ${visible.length ? renderPlayerTable(visible, true, "lsort", state.leaguePlayerSort) : `<p style="color:var(--text-muted);">找不到符合條件的 NBA 球員。</p>`}
+          ${visible.length ? renderPlayerTable(visible, true, "lsort", state.leaguePlayerSort) : `<p class="text-muted">找不到符合條件的 NBA 球員。</p>`}
           ${hasMore ? `
             <div style="display:flex;justify-content:center;gap:10px;margin-top:14px;flex-wrap:wrap;">
               <button class="btn" id="allNbaShowMoreBtn">顯示更多（目前 ${visible.length} / ${filtered.length}）</button>
@@ -4224,7 +4255,7 @@
               <a class="btn" href="${esc(team.yahooTeamUrl)}" target="_blank" rel="noopener noreferrer">Yahoo 隊伍頁 ↗</a>
             </div>
           </div>
-          ${filtered.length ? renderPlayerTable(filtered, false, "rsort", state.rosterSort) : `<p style="color:var(--text-muted);">目前篩選條件下無符合球員。</p>`}
+          ${filtered.length ? renderPlayerTable(filtered, false, "rsort", state.rosterSort) : `<p class="text-muted">目前篩選條件下無符合球員。</p>`}
         </section>`;
     }
 
@@ -4236,7 +4267,7 @@
           <h2 class="section-title">各隊陣容與全 NBA 球員總庫</h2>
           <p class="section-sub">內建 Yahoo 完整 ${fullNbaPlayers.length} 位 NBA 球員 9-Cat 場均、聯盟歸屬與黑馬漲幅，支援全域即時搜尋。</p>
         </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <div class="flex-wrap-gap">
           <div class="segmented" id="rosterViewSwitch">
             <button class="${state.rosterViewMode === "team" ? "active" : ""}" data-rview="team">分隊名單</button>
             <button class="${state.rosterViewMode === "league" ? "active" : ""}" data-rview="league">聯盟現役 ${leaguePlayers.length} 人</button>
@@ -4289,7 +4320,7 @@
               ${playerAvatar(k.player, k.nbaTeam, "sm")}
               <div>
                 ${playerNameLink(k.player, k.yahooId)}
-                <div style="font-size:0.75rem;color:var(--text-muted);">${esc(k.nbaTeam)} · ${esc(k.positions)}${playerExtLinks(k.player, k.yahooId)}</div>
+                <div class="muted-xs">${esc(k.nbaTeam)} · ${esc(k.positions)}${playerExtLinks(k.player, k.yahooId)}</div>
               </div>
             </div>
           </td>
@@ -4361,7 +4392,7 @@
     const hofRows = (leagueLore?.hallOfFame || []).map((h) => `
       <tr>
         <td class="align-left"><strong>${esc(h.season)}</strong></td>
-        <td class="align-left"><strong style="color:#fbbf24;">🥇 ${esc(h.champion)}</strong></td>
+        <td class="align-left"><strong class="text-accent">🥇 ${esc(h.champion)}</strong></td>
         <td class="align-left">🥈 ${esc(h.runnerUp)}</td>
         <td class="align-left">🥉 ${esc(h.thirdPlace || "—")}</td>
         <td class="align-left" style="font-size:0.78rem;color:#7dd3fc;">${esc(h.regSeasonNo1 || "—")}</td>
@@ -4385,7 +4416,7 @@
           <span class="pill ${mk.count >= 3 ? "pill-amber" : "pill-purple"}">累計 ${mk.count} 季</span>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:5px;align-items:center;font-size:0.75rem;color:#cbd5e1;">
-          ${mk.history.map((e, i) => `<span class="pill pill-slate">${esc(e.season.slice(2))} ${esc(e.teamName)} R${e.round}#${e.pick}</span>${i < mk.history.length - 1 ? `<span style="color:var(--text-dim);">→</span>` : ""}`).join("")}
+          ${mk.history.map((e, i) => `<span class="pill pill-slate">${esc(e.season.slice(2))} ${esc(e.teamName)} R${e.round}#${e.pick}</span>${i < mk.history.length - 1 ? `<span class="text-dim">→</span>` : ""}`).join("")}
         </div>
       </div>`).join("");
 
@@ -4406,7 +4437,7 @@
             <td class="align-left"><strong>${esc(st.teamName)}</strong></td>
             <td class="num">${esc(st.record)}</td>
             <td class="num">${esc(st.winPct)}</td>
-            <td class="num">${st.playoffSeed ? `<span class="pill pill-blue">#${st.playoffSeed} 種子</span>` : `<span style="color:var(--text-dim);">樂透</span>`}</td>
+            <td class="num">${st.playoffSeed ? `<span class="pill pill-blue">#${st.playoffSeed} 種子</span>` : `<span class="text-dim">樂透</span>`}</td>
           </tr>`).join("")
       : "";
 
@@ -4535,7 +4566,7 @@
             <div class="segmented" id="archiveSeasonSwitch">${archTabs}</div>
           </div>
 
-          <div class="two-col-grid" style="margin-bottom:16px;">
+          <div class="two-col-grid mb-4">
             <div>
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:6px;">
                 <h3 style="font-size:0.94rem;font-weight:800;">${esc(activeArch.season)} 賽季 Keeper 名單（${activeArch.keepers.length} 位）</h3>
@@ -4599,7 +4630,7 @@
             </div>
             <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:12px;">${tradesHtml}</div>
             <div style="padding:10px 12px;border-radius:10px;background:rgba(15,23,42,0.75);border:1px dashed var(--border);font-size:0.79rem;color:var(--text-muted);">
-              <strong style="color:#fbbf24;">跨季選秀權異動：</strong>${tradedPicks.length ? `${tradedPicks.length} 筆` : "目前尚無選秀權交易，各隊保有原始輪次。"}
+              <strong class="text-accent">跨季選秀權異動：</strong>${tradedPicks.length ? `${tradedPicks.length} 筆` : "目前尚無選秀權交易，各隊保有原始輪次。"}
             </div>
           </section>
 
@@ -5718,10 +5749,10 @@
               <div>
                 <div style="font-size:0.82rem;font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
                   ${playerNameLink(p.player, p.yahooId)}
-                  ${playingSet.has(p.nbaTeam) ? `<span class="pill pill-green" style="font-size:0.75rem;">今日賽</span>` : ""}
-                  ${p.status ? `<span class="pill ${isOutStatus(p.status) ? "pill-red" : isQStatus(p.status) ? "pill-amber" : "pill-slate"}" style="font-size:0.75rem;">${esc(p.status)}</span>` : ""}
+                  ${playingSet.has(p.nbaTeam) ? `<span class="pill pill-green text-xs">今日賽</span>` : ""}
+                  ${p.status ? `<span class="pill text-xs ${isOutStatus(p.status) ?"pill-red" : isQStatus(p.status) ? "pill-amber" : "pill-slate"}">${esc(p.status)}</span>` : ""}
                 </div>
-                <div style="font-size:0.75rem;color:var(--text-muted);">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank || "—"}${zp?.zTotal != null ? ` · Z ${zp.zTotal > 0 ? "+" : ""}${zp.zTotal.toFixed(1)}` : ""}｜${fmtAvg(p.pts)}分 ${fmtAvg(p.reb)}板 ${fmtAvg(p.ast)}助</div>
+                <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank || "—"}${zp?.zTotal != null ? ` · Z ${zp.zTotal > 0 ? "+" : ""}${zp.zTotal.toFixed(1)}` : ""}｜${fmtAvg(p.pts)}分 ${fmtAvg(p.reb)}板 ${fmtAvg(p.ast)}助</div>
               </div>
             </div>
             <div style="display:flex;gap:5px;flex-shrink:0;">
