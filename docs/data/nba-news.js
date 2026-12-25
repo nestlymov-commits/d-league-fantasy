@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 09:06 (TST)",
+  "updatedAt": "2026-12-25 09:20 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -199,42 +199,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Kevin Durant: Drops 26 points in blowout victory",
-      "summary": "Durant notched 26 points (8-16 FG, 3-6 3Pt, 7-8 FT), six rebounds, three assists and one steal across 30 minutes during Wednesday's 124-97 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
-      "publishedAt": "12/24 19:53",
-      "ts": 1798113180.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Yaxel Lendeborg: Comes close to triple-double",
-      "summary": "Lendeborg amassed nine points (3-13 FG, 1-6 3Pt, 2-2 FT), 10 rebounds and eight assists across 34 minutes during Wednesday's 114-109 loss to the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
-      "publishedAt": "12/24 19:27",
-      "ts": 1798111620.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Yaxel Lendeborg",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
       "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
@@ -289,6 +253,42 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Luka Doncic: Won't play Christmas Day",
+      "summary": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/24 13:18",
+      "ts": 1798089480.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LeBron James: Probable for Christmas Day",
+      "summary": "James (back) is probable for Friday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/24 13:08",
+      "ts": 1798088880.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
