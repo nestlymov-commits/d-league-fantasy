@@ -1,15 +1,69 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 06:50 (TST)",
+  "updatedAt": "2026-12-26 07:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 22,
-  "faHits": 9,
+  "rosteredHits": 24,
+  "faHits": 8,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Rich Paul: LeBron James Could Play 'Another Year' Or 'Maybe Three'",
+      "summary": "LeBron James is taking the rest of his career one season at a time, his agent, Rich Paul, told The New Yorker. James' longtime trainer believes he could physically play well into his mid-40s. \"I think he's looking at it as 'Hey, maybe I play another year, mayb",
+      "url": "https://basketball.realgm.com/wiretap/289108/Rich-Paul-LeBron-James-Could-Play-Another-Year-Or-Maybe-Three",
+      "publishedAt": "12/26 07:08",
+      "ts": 1798240102.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "LeBron James Wasn't Returning To Lakers 'For No Amount Of Money'",
+      "summary": "LeBron James had no intention of returning to the Los Angeles Lakers this past offseason, his agent, Rich Paul, told The New Yorker. \"As time went on, he knew what he didn't want to do,\" said Paul. \"He knew he wasn't going back to the Lakers, for no amount of ",
+      "url": "https://basketball.realgm.com/wiretap/289107/LeBron-James-Wasnt-Returning-To-Lakers-For-No-Amount-Of-Money",
+      "publishedAt": "12/26 07:05",
+      "ts": 1798239956.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "LeBron James Considered Retirement Before Signing With 76ers",
+      "summary": "LeBron James considered retiring after a frustrating final season with the Los Angeles Lakers before he signed with the Philadelphia 76ers during the 2026 offseason, according to people in his inner circle who spoke to The New Yorker. \"He was saying he was don",
+      "url": "https://basketball.realgm.com/wiretap/289106/LeBron-James-Considered-Retirement-Before-Signing-With-76ers",
+      "publishedAt": "12/26 07:02",
+      "ts": 1798239768.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
@@ -146,6 +200,78 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Zion Williamson: Not listed on injury report",
+      "summary": "Williamson (personal) is not listed on the injury report for Saturday's game versus Brooklyn. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+      "publishedAt": "12/25 11:40",
+      "ts": 1798170000.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Zion Williamson",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kyrie Irving: Sitting out Saturday",
+      "summary": "Irving (knee) has been ruled out for Saturday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
+      "publishedAt": "12/25 11:27",
+      "ts": 1798169220.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyrie Irving",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Smith: Absence continuing Saturday",
+      "summary": "Smith (calf) has been ruled out for Saturday's game against the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169",
+      "publishedAt": "12/25 11:14",
+      "ts": 1798168440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Smith",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Duren: Won't play against Bulls",
+      "summary": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
+      "publishedAt": "12/25 10:59",
+      "ts": 1798167540.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Duren",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Coby White: Won't play Saturday",
       "summary": "White (groin) has been ruled out for Saturday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
@@ -158,24 +284,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ja Morant: Set to play Saturday",
-      "summary": "Morant (nose) will be available for Saturday's game against the Wizards. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
-      "publishedAt": "12/25 10:19",
-      "ts": 1798165140.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Ja Morant",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
@@ -211,60 +319,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Anthony Davis: Questionable to face Portland",
-      "summary": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/25 09:54",
-      "ts": 1798163640.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kyshawn George: Dealing with right groin soreness",
-      "summary": "George (groin) is questionable for Saturday's game against Portland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
-      "publishedAt": "12/25 09:52",
-      "ts": 1798163520.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kyshawn George",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Will play Friday",
-      "summary": "James (back) is available for Friday's game against the Lakers, Austin Krell of Vertical 76 reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/25 09:18",
-      "ts": 1798161480.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -517,35 +571,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Spectrum SportsNet Files Preemptive Lawsuit Against Lakers Over TV Rights Deal",
-      "summary": "Spectrum SportsNet sued the Los Angeles Lakers in federal court on Wednesday, The Athletic reported. The network wants a judge to rule that it cannot be forced to keep operating after this season and that the Lakers have no claim against its parent company, Ch",
-      "url": "https://basketball.realgm.com/wiretap/289087/Spectrum-SportsNet-Files-Preemptive-Lawsuit-Against-Lakers-Over-TV-Rights-Deal",
-      "publishedAt": "12/24 11:32",
-      "ts": 1798083174.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "LeBron James Divesting From Futures League, Staying With Nike",
-      "summary": "LeBron James announced on Wednesday that he is selling his investment in the Futures League youth basketball circuit after Nike raised concerns. James said his relationship with Nike remains unchanged. James addressed the decision in a post on X during the thi",
-      "url": "https://basketball.realgm.com/wiretap/289086/LeBron-James-Divesting-From-Futures-League-Staying-With-Nike",
-      "publishedAt": "12/24 10:55",
-      "ts": 1798080958.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
       "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
@@ -603,23 +628,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Brice Sensabaugh Drawing Trade Interest From Rival Teams",
-      "summary": "In a recent episode of The Zach Lowe Show, the show's eponymous said that Utah Jazz wing Brice Sensabaugh is drawing interest from rival teams. Lowe indicated that Utah has set a high asking price for Sensabaugh. \"Teams are calling them about Sensabaugh now. H",
-      "url": "https://basketball.realgm.com/wiretap/289083/Brice-Sensabaugh-Drawing-Trade-Interest-From-Rival-Teams",
-      "publishedAt": "12/23 22:27",
-      "ts": 1798036060.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Brice Sensabaugh",
-          "status": "fa",
-          "rank": 195
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",
