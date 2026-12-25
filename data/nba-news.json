@@ -1,14 +1,32 @@
 {
-  "updatedAt": "2026-12-25 07:48 (TST)",
+  "updatedAt": "2026-12-25 09:06 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 40,
+  "totalItems": 39,
   "rosteredHits": 25,
-  "faHits": 7,
+  "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+      "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+      "publishedAt": "12/25 08:49",
+      "ts": 1798159763.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Drew Peterson Waived By Bulls",
@@ -216,42 +234,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Amen Thompson: Efficient 20-point effort in victory",
-      "summary": "Thompson supplied 20 points (8-12 FG, 2-4 3Pt, 2-4 FT), four rebounds, three assists and one block across 30 minutes during Wednesday's 124-97 win over the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931",
-      "publishedAt": "12/24 19:23",
-      "ts": 1798111380.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Amen Thompson",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Ingram: Shooting woes persist despite victory",
-      "summary": "Ingram produced 11 points (3-13 FG, 1-3 3Pt, 4-4 FT), three rebounds and six assists over 36 minutes during Wednesday's 114-109 victory over the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-      "publishedAt": "12/24 19:16",
-      "ts": 1798110960.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Ingram",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
       "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
@@ -306,6 +288,42 @@
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephen Curry: Iffy for Christmas Day",
+      "summary": "Curry (elbow) is questionable for Friday's game against Denver. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/24 12:43",
+      "ts": 1798087380.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Karl-Anthony Towns: Inks extension with New York",
+      "summary": "Towns agreed to a four-year, $220 million extension with the Knicks on Thursday, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+      "publishedAt": "12/24 11:52",
+      "ts": 1798084320.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -680,41 +698,6 @@
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "In aftermath of the Gary Trent Jr. scandal, Bucks fans stuck wondering what's left -- and if it was worth it",
-      "summary": "As punishment for circumventing the salary cap, the Bucks lost two first-round picks amid other fines",
-      "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-fans-salary-cap-circumvention/",
-      "publishedAt": "12/21 22:46",
-      "ts": 1797864408.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 297
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
-      "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
-      "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/",
-      "publishedAt": "12/21 21:50",
-      "ts": 1797861019.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Mikel Brown Jr.",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 08:37 (TST)",
+  "updatedAt": "2026-12-25 09:06 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -416,13 +416,29 @@
     ]
   },
   "summary": {
-    "totalInjuries": 111,
-    "playingTodayInjuries": 31,
-    "playingTodayRostered": 11,
+    "totalInjuries": 114,
+    "playingTodayInjuries": 34,
+    "playingTodayRostered": 12,
     "hoverIndexedPlayers": 133,
     "lastNightGames": 15
   },
   "injuries": [
+    {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "nbaTeam": "GSW",
+      "positions": "PG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 2,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/25 08:43",
+      "ts": 1798159380.0,
+      "comment": "Curry (elbow) is questionable for Friday's game against Denver."
+    },
     {
       "player": "Donte DiVincenzo",
       "yahooId": "6028",
@@ -600,6 +616,54 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Spencer Jones",
+      "yahooId": "10393",
+      "nbaTeam": "DEN",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 356,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 08:56",
+      "ts": 1798160160.0,
+      "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers."
+    },
+    {
+      "player": "Trevon Brazile",
+      "yahooId": "10607",
+      "nbaTeam": "DEN",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 238,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 08:53",
+      "ts": 1798159980.0,
+      "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
+    },
+    {
+      "player": "Draymond Green",
+      "yahooId": "5069",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 246,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/25 08:48",
+      "ts": 1798159680.0,
+      "comment": "Green (abdomen) is probable for Friday's game against the Nuggets."
+    },
+    {
       "player": "DeMar DeRozan",
       "yahooId": "4614",
       "nbaTeam": "DEN",
@@ -742,22 +806,6 @@
       "updatedAt": "12/24 04:54",
       "ts": 1798059240.0,
       "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
-    },
-    {
-      "player": "Trevon Brazile",
-      "yahooId": "10607",
-      "nbaTeam": "DEN",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 238,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 09:03",
-      "ts": 1797987780.0,
-      "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
     },
     {
       "player": "Maliq Brown",
@@ -2201,6 +2249,33 @@
     }
   ],
   "hoverByPlayer": {
+    "stephen curry": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/25 08:43",
+        "comment": "Curry (elbow) is questionable for Friday's game against Denver."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 21:09",
+          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
+          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
+          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/24 12:43",
+          "title": "Stephen Curry: Iffy for Christmas Day",
+          "summary": "Curry (elbow) is questionable for Friday's game against Denver. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+        }
+      ]
+    },
     "donte divincenzo": {
       "pregame": {
         "status": "Out",
@@ -2363,6 +2438,36 @@
       },
       "news": []
     },
+    "spencer jones": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 08:56",
+        "comment": "Jones (thumb) isn't listed on the injury report for Saturday's game against the Lakers."
+      },
+      "news": []
+    },
+    "trevon brazile": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 08:53",
+        "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
+      },
+      "news": []
+    },
+    "draymond green": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/25 08:48",
+        "comment": "Green (abdomen) is probable for Friday's game against the Nuggets."
+      },
+      "news": []
+    },
     "demar derozan": {
       "pregame": {
         "status": "Out",
@@ -2459,16 +2564,6 @@
         "playingToday": true,
         "updatedAt": "12/24 04:54",
         "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
-      },
-      "news": []
-    },
-    "trevon brazile": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 09:03",
-        "comment": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
       },
       "news": []
     },
@@ -3417,6 +3512,27 @@
       },
       "news": []
     },
+    "karl-anthony towns": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/25 08:49",
+          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
+        },
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/24 11:52",
+          "title": "Karl-Anthony Towns: Inks extension with New York",
+          "summary": "Towns agreed to a four-year, $220 million extension with the Knicks on Thursday, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741"
+        }
+      ]
+    },
     "drew peterson": {
       "pregame": null,
       "news": [
@@ -3448,19 +3564,6 @@
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        }
-      ]
-    },
-    "stephen curry": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:09",
-          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
-          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
-          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
         }
       ]
     },
@@ -3500,32 +3603,6 @@
           "title": "Yaxel Lendeborg: Comes close to triple-double",
           "summary": "Lendeborg amassed nine points (3-13 FG, 1-6 3Pt, 2-2 FT), 10 rebounds and eight assists across 34 minutes during Wednesday's 114-109 loss to the Clippers. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562"
-        }
-      ]
-    },
-    "amen thompson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 19:23",
-          "title": "Amen Thompson: Efficient 20-point effort in victory",
-          "summary": "Thompson supplied 20 points (8-12 FG, 2-4 3Pt, 2-4 FT), four rebounds, three assists and one block across 30 minutes during Wednesday's 124-97 win over the 76ers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931"
-        }
-      ]
-    },
-    "brandon ingram": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/24 19:16",
-          "title": "Brandon Ingram: Shooting woes persist despite victory",
-          "summary": "Ingram produced 11 points (3-13 FG, 1-3 3Pt, 4-4 FT), three rebounds and six assists over 36 minutes during Wednesday's 114-109 victory over the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861"
         }
       ]
     },
@@ -3617,14 +3694,6 @@
           "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
           "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
           "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/21 22:46",
-          "title": "In aftermath of the Gary Trent Jr. scandal, Bucks fans stuck wondering what's left -- and if it was worth it",
-          "summary": "As punishment for circumventing the salary cap, the Bucks lost two first-round picks amid other fines",
-          "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-fans-salary-cap-circumvention/"
         }
       ]
     },
@@ -3711,19 +3780,6 @@
           "title": "Cooper Flagg turns 20: Mavericks' star sits near top of almost every NBA teenage record",
           "summary": "Now that Flagg is no longer a teenager, let's look back at one of the most productive runs before the age of 20 in NBA history",
           "url": "https://www.cbssports.com/nba/news/cooper-flagg-mavericks-nba-history-teenager/"
-        }
-      ]
-    },
-    "mikel brown jr.": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/21 21:50",
-          "title": "Ranking NBA's biggest winners and losers of the week: Bulls have a good problem; Thunder might be cooked",
-          "summary": "Meanwhile, Mikel Brown Jr. is flourishing for the Nets before our very eyes and the Nuggets are running out of time to prove themselves",
-          "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-bulls-hornets-nets-thunder-raptors-nuggets-dec-21/"
         }
       ]
     }
