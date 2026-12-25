@@ -326,132 +326,212 @@
     return `<span class="player-ext-links">· <a href="https://www.nba.com/search?q=${q}" target="_blank" rel="noopener noreferrer" title="在 NBA.com 查看 ${esc(name)}" onclick="event.stopPropagation();">NBA</a> · <a href="https://www.espn.com/search/_/q/${q}" target="_blank" rel="noopener noreferrer" title="在 ESPN 查看 ${esc(name)}" onclick="event.stopPropagation();">ESPN</a>${careerBtn}</span>`;
   }
 
+  function playerNameLink(name, directId) {
+    const yid = resolveYahooId(name, directId) || "";
+    return `<button type="button" class="player-link player-link-btn" data-player-modal="${esc(name)}" data-player-yid="${esc(yid)}" title="查看 ${esc(name)} 完整戰情資料卡" onclick="event.stopPropagation();">${esc(name)}</button>${playerNewsDot(name)}`;
+  }
+
   function closeCareerModal() {
     const modal = document.getElementById("careerModal");
     if (modal) { modal.hidden = true; modal.innerHTML = ""; }
   }
 
-  function openCareerModal(yahooId, playerName) {
+  function openCareerModal(yahooId, playerName, initialTab = "career") {
     const modal = document.getElementById("careerModal");
-    const rec = state.playerAnalytics?.careerByYahooId?.[String(yahooId)];
-    if (!modal || !rec || !rec.seasons?.length) {
-      showToast("此球員暫無歷季生涯數據");
+    if (!modal) return;
+    const nameKey = String(playerName || "").toLowerCase();
+    const yid = String(yahooId || resolveYahooId(playerName) || "");
+    const allP = (state.allPlayers?.players || []).find((p) => (yid && String(p.yahooId) === yid) || String(p.player || "").toLowerCase() === nameKey);
+    const zP = (state.playerAnalytics?.zPlayers || []).find((p) => (yid && String(p.yahooId) === yid) || String(p.player || "").toLowerCase() === nameKey);
+    const rf = state.recentForm?.byPlayer?.[nameKey] || null;
+    const hoverInfo = state.pregame?.hoverByPlayer?.[nameKey] || null;
+    const rec = yid ? state.playerAnalytics?.careerByYahooId?.[yid] : null;
+    const hasCareer = Boolean(rec && rec.seasons?.length);
+    if (!allP && !zP && !rf && !hoverInfo && !hasCareer) {
+      showToast("正在載入球員資料，請稍候再點一次");
+      if (!state.secondaryLoaded && !state.secondaryPromise) {
+        state.secondaryPromise = hydrateSecondaryData();
+      }
       return;
     }
-    const seasons = rec.seasons;
-    const nbaTeam = state.playerTeamMap.get(String(playerName || "").toLowerCase()) || seasons[seasons.length - 1]?.t || "";
-    const car = rec.career || {};
 
-    // Build compact inline SVG multi-season PTS bar + FG% polyline chart
-    const w = 660, h = 195, padL = 38, padR = 40, padT = 20, padB = 30;
-    const plotW = w - padL - padR, plotH = h - padT - padB;
-    const maxPts = Math.max(15, ...seasons.map((s) => s.pts || 0)) * 1.15;
-    const barSlot = plotW / Math.max(1, seasons.length);
-    const barW = Math.min(34, Math.max(10, barSlot * 0.56));
-    const xCenter = (i) => padL + barSlot * (i + 0.5);
-    const yPts = (v) => padT + plotH - ((v || 0) / maxPts) * plotH;
-    const yFg = (v) => padT + plotH - (Math.max(0.25, Math.min(0.70, v || 0.45)) - 0.25) / 0.45 * plotH;
+    const nbaTeam = allP?.nbaTeam || zP?.nbaTeam || state.playerTeamMap.get(nameKey) || (hasCareer ? rec.seasons[rec.seasons.length - 1]?.t : "") || "";
+    const posTxt = allP?.positions || zP?.positions || "—";
+    const statusTxt = allP?.status || zP?.status || "";
+    const rankVal = allP?.rank ?? zP?.rank ?? null;
+    const rosVal = allP?.pctRos ?? null;
+    const ownerTxt = allP?.isAvailable === false && allP?.owner
+      ? `🏀 ${allP.owner}`
+      : (allP?.availability ? `🟢 ${allP.availability}` : "—");
+    const stSrc = allP || zP || {};
 
-    const bars = seasons.map((s, i) => {
-      const cx = xCenter(i);
-      const y = yPts(s.pts || 0);
-      const bh = Math.max(2, padT + plotH - y);
-      const isCur = s.s === "2026-27";
-      return `
-        <rect x="${(cx - barW / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${isCur ? "#fbbf24" : "rgba(56,189,248,0.45)"}">
-          <title>${esc(s.s)} (${esc(s.t)}): ${fmtAvg(s.pts)} PTS / FG ${fmtPct(s.fg)} / ${s.gp ?? "—"}G</title>
-        </rect>
-        <text x="${cx.toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" fill="${isCur ? "#fbbf24" : "#cbd5e1"}" font-size="9.5" font-family="Space Grotesk, sans-serif">${fmtAvg(s.pts)}</text>
-        <text x="${cx.toFixed(1)}" y="${h - 9}" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="Space Grotesk, sans-serif">${esc(String(s.s || "").slice(2))}</text>`;
-    }).join("");
+    // Tab 1: Summary (Season 9-Cat + Z-Score + Schedule)
+    const sumStats = [
+      ["PTS", fmtAvg(stSrc.pts)], ["REB", fmtAvg(stSrc.reb)], ["AST", fmtAvg(stSrc.ast)],
+      ["3PTM", fmtAvg(stSrc.tpm)], ["ST", fmtAvg(stSrc.st ?? stSrc.stl)], ["BLK", fmtAvg(stSrc.blk)],
+      ["FG%", fmtPct(stSrc.fgPct)], ["FT%", fmtPct(stSrc.ftPct)], ["TO", fmtAvg(stSrc.to)],
+      ["GP / MPG", `${stSrc.gp ?? "—"}G · ${stSrc.mpg ? fmtAvg(parseMpgNum(stSrc.mpg)) : "—"}m`],
+    ];
+    const zBlock = zP?.z
+      ? `<div class="diagnosis-box" style="margin-bottom:12px;">
+          <div><strong>🧮 9-Cat Z-Score 強弱指標（總 Z：${zP.zTotal != null ? zP.zTotal.toFixed(2) : "—"}）：</strong></div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
+            ${CATS.map((c) => {
+              const zv = zP.z[c.key];
+              const cls = zv >= 0.75 ? "pill-green" : zv <= -0.5 ? "pill-red" : "pill-slate";
+              return `<span class="pill ${cls}">${c.label} ${zv != null ? (zv >= 0 ? "+" : "") + zv.toFixed(2) : "—"}</span>`;
+            }).join("")}
+          </div>
+        </div>`
+      : "";
+    const nbaSchedCur = (state.schedule?.currentWeekGrid?.teams || []).find((x) => x.team === nbaTeam);
+    const nbaSchedNext = (state.schedule?.nextWeekGrid?.teams || []).find((x) => x.team === nbaTeam);
+    const schedBlock = (nbaSchedCur || nbaSchedNext)
+      ? `<div class="rule-box" style="padding:10px 12px;">
+          <div class="rule-key">📅 ${esc(nbaTeam)} 本週／下週 NBA 賽程</div>
+          <div class="rule-val">${nbaSchedCur ? `本週共 ${nbaSchedCur.games} 場（輕賽日 ${nbaSchedCur.lightGames}）` : "—"}${nbaSchedNext ? ` ｜ 下週共 ${nbaSchedNext.games} 場（輕賽日 ${nbaSchedNext.lightGames}）` : ""}</div>
+        </div>`
+      : "";
+    const summaryTabHtml = `
+      <div class="player-modal-stats">
+        ${sumStats.map(([k, v]) => `<div class="player-modal-stat"><div class="player-modal-stat-k">${k}</div><div class="player-modal-stat-v">${v}</div></div>`).join("")}
+      </div>
+      ${zBlock}
+      ${schedBlock}
+    `;
 
-    const fgPtsStr = seasons
-      .map((s, i) => (s.fg != null ? `${xCenter(i).toFixed(1)},${yFg(s.fg).toFixed(1)}` : null))
-      .filter(Boolean)
-      .join(" ");
-    const fgDots = seasons
-      .map((s, i) => (s.fg != null ? `<circle cx="${xCenter(i).toFixed(1)}" cy="${yFg(s.fg).toFixed(1)}" r="3.2" fill="#34d399" stroke="#0f172a" stroke-width="1.2"><title>${esc(s.s)} FG%: ${fmtPct(s.fg)}</title></circle>` : ""))
-      .join("");
-    const fgAxisTicks = [0.60, 0.45, 0.30].map((v) =>
-      `<text x="${w - 4}" y="${(yFg(v) + 3).toFixed(1)}" text-anchor="end" fill="#34d399" font-size="9" opacity="0.8" font-family="Space Grotesk, sans-serif">${fmtPct(v)}</text>`
-    ).join("");
-    const spanNote = rec.seasonsCount > seasons.length
-      ? `共 ${rec.seasonsCount} 季例行賽（圖表顯示近 ${seasons.length} 季，季中轉隊合併為 TOT）`
-      : `共 ${rec.seasonsCount} 季例行賽（季中轉隊自動合併為 TOT）`;
+    // Tab 2: Recent Form (Season vs L14 vs L7)
+    const formRows = [
+      ["整季場均", stSrc.gp ?? "—", stSrc.mpg ? fmtAvg(parseMpgNum(stSrc.mpg)) : "—", rankVal ? `#${rankVal}` : "—", fmtPct(stSrc.fgPct), fmtPct(stSrc.ftPct), fmtAvg(stSrc.tpm), fmtAvg(stSrc.pts), fmtAvg(stSrc.reb), fmtAvg(stSrc.ast), fmtAvg(stSrc.st ?? stSrc.stl), fmtAvg(stSrc.blk), fmtAvg(stSrc.to)],
+      ...(rf?.l14 ? [["近 14 天 (L14)", rf.l14.gp ?? "—", fmtAvg(rf.l14.mpg), rf.l14.rank ? `#${rf.l14.rank}` : "—", fmtPct(rf.l14.fgPct), fmtPct(rf.l14.ftPct), fmtAvg(rf.l14.tpm), fmtAvg(rf.l14.pts), fmtAvg(rf.l14.reb), fmtAvg(rf.l14.ast), fmtAvg(rf.l14.st), fmtAvg(rf.l14.blk), fmtAvg(rf.l14.to)]] : []),
+      ...(rf?.l7 ? [["近 7 天 (L7)", rf.l7.gp ?? "—", fmtAvg(rf.l7.mpg), rf.l7.rank ? `#${rf.l7.rank}` : "—", fmtPct(rf.l7.fgPct), fmtPct(rf.l7.ftPct), fmtAvg(rf.l7.tpm), fmtAvg(rf.l7.pts), fmtAvg(rf.l7.reb), fmtAvg(rf.l7.ast), fmtAvg(rf.l7.st), fmtAvg(rf.l7.blk), fmtAvg(rf.l7.to)]] : []),
+    ];
+    const formTabHtml = `
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead><tr><th class="align-left">區間</th><th>GP</th><th>MPG</th><th>Rank</th><th>FG%</th><th>FT%</th><th>3PTM</th><th>PTS</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th></tr></thead>
+          <tbody>${formRows.map((r) => `<tr><td class="align-left"><strong>${r[0]}</strong></td>${r.slice(1).map((c) => `<td class="num">${c}</td>`).join("")}</tr>`).join("")}</tbody>
+        </table>
+      </div>
+      ${!rf?.l7 && !rf?.l14 ? `<p class="muted-xs" style="margin-top:10px;">此球員近 7 / 14 天尚無足夠出賽樣本。</p>` : ""}
+    `;
 
-    const rowsHtml = [...seasons].reverse().map((s) => `
-      <tr style="${s.s === "2026-27" ? "background:rgba(245,158,11,0.09);" : ""}">
-        <td class="align-left"><strong>${esc(s.s)}</strong></td>
-        <td class="align-left">${esc(s.t || "—")}</td>
-        <td class="num">${s.gp ?? "—"}</td>
-        <td class="num">${fmtAvg(s.mpg)}</td>
-        <td class="num">${fmtPct(s.fg)}</td>
-        <td class="num">${fmtPct(s.ft)}</td>
-        <td class="num">${fmtAvg(s.tpm)}</td>
-        <td class="num"><strong>${fmtAvg(s.pts)}</strong></td>
-        <td class="num">${fmtAvg(s.reb)}</td>
-        <td class="num">${fmtAvg(s.ast)}</td>
-        <td class="num">${fmtAvg(s.st)}</td>
-        <td class="num">${fmtAvg(s.blk)}</td>
-        <td class="num">${fmtAvg(s.to)}</td>
-      </tr>`).join("");
+    // Tab 3: Career History (existing SVG + table)
+    let careerTabHtml = `<p class="muted-xs" style="padding:14px;">此球員暫無 NBA 生涯歷季數據。</p>`;
+    if (hasCareer) {
+      const seasons = rec.seasons;
+      const car = rec.career || {};
+      const w = 660, h = 195, padL = 38, padR = 40, padT = 20, padB = 30;
+      const plotW = w - padL - padR, plotH = h - padT - padB;
+      const maxPts = Math.max(15, ...seasons.map((s) => s.pts || 0)) * 1.15;
+      const barSlot = plotW / Math.max(1, seasons.length);
+      const barW = Math.min(34, Math.max(10, barSlot * 0.56));
+      const xCenter = (i) => padL + barSlot * (i + 0.5);
+      const yPts = (v) => padT + plotH - ((v || 0) / maxPts) * plotH;
+      const yFg = (v) => padT + plotH - (Math.max(0.25, Math.min(0.70, v || 0.45)) - 0.25) / 0.45 * plotH;
+      const bars = seasons.map((s, i) => {
+        const cx = xCenter(i), y = yPts(s.pts || 0), bh = Math.max(2, padT + plotH - y), isCur = s.s === "2026-27";
+        return `<rect x="${(cx - barW / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="${isCur ? "#fbbf24" : "rgba(56,189,248,0.45)"}"><title>${esc(s.s)} (${esc(s.t)}): ${fmtAvg(s.pts)} PTS / FG ${fmtPct(s.fg)} / ${s.gp ?? "—"}G</title></rect><text x="${cx.toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="middle" fill="${isCur ? "#fbbf24" : "#cbd5e1"}" font-size="9.5" font-family="Space Grotesk, sans-serif">${fmtAvg(s.pts)}</text><text x="${cx.toFixed(1)}" y="${h - 9}" text-anchor="middle" fill="#94a3b8" font-size="9.5" font-family="Space Grotesk, sans-serif">${esc(String(s.s || "").slice(2))}</text>`;
+      }).join("");
+      const fgPtsStr = seasons.map((s, i) => (s.fg != null ? `${xCenter(i).toFixed(1)},${yFg(s.fg).toFixed(1)}` : null)).filter(Boolean).join(" ");
+      const fgDots = seasons.map((s, i) => (s.fg != null ? `<circle cx="${xCenter(i).toFixed(1)}" cy="${yFg(s.fg).toFixed(1)}" r="3.2" fill="#34d399" stroke="#0f172a" stroke-width="1.2"><title>${esc(s.s)} FG%: ${fmtPct(s.fg)}</title></circle>` : "")).join("");
+      const fgAxisTicks = [0.60, 0.45, 0.30].map((v) => `<text x="${w - 4}" y="${(yFg(v) + 3).toFixed(1)}" text-anchor="end" fill="#34d399" font-size="9" opacity="0.8" font-family="Space Grotesk, sans-serif">${fmtPct(v)}</text>`).join("");
+      const spanNote = rec.seasonsCount > seasons.length
+        ? `共 ${rec.seasonsCount} 季例行賽（圖表顯示近 ${seasons.length} 季，季中轉隊合併為 TOT）`
+        : `共 ${rec.seasonsCount} 季例行賽（季中轉隊自動合併為 TOT）`;
+      const rowsHtml = [...seasons].reverse().map((s) => `
+        <tr style="${s.s === "2026-27" ? "background:rgba(245,158,11,0.09);" : ""}">
+          <td class="align-left"><strong>${esc(s.s)}</strong></td><td class="align-left">${esc(s.t || "—")}</td>
+          <td class="num">${s.gp ?? "—"}</td><td class="num">${fmtAvg(s.mpg)}</td><td class="num">${fmtPct(s.fg)}</td><td class="num">${fmtPct(s.ft)}</td>
+          <td class="num">${fmtAvg(s.tpm)}</td><td class="num"><strong>${fmtAvg(s.pts)}</strong></td><td class="num">${fmtAvg(s.reb)}</td>
+          <td class="num">${fmtAvg(s.ast)}</td><td class="num">${fmtAvg(s.st)}</td><td class="num">${fmtAvg(s.blk)}</td><td class="num">${fmtAvg(s.to)}</td>
+        </tr>`).join("");
+      const carRow = car.gp != null ? `
+        <tr style="background:rgba(15,23,42,0.95);font-weight:800;border-top:2px solid rgba(245,158,11,0.4);">
+          <td class="align-left text-accent">生涯平均</td><td class="align-left text-muted">${rec.seasonsCount} 季</td>
+          <td class="num">${car.gp ?? "—"}</td><td class="num">${fmtAvg(car.mpg)}</td><td class="num">${fmtPct(car.fgPct)}</td><td class="num">${fmtPct(car.ftPct)}</td>
+          <td class="num">${fmtAvg(car.tpm)}</td><td class="num text-accent">${fmtAvg(car.pts)}</td><td class="num">${fmtAvg(car.reb)}</td>
+          <td class="num">${fmtAvg(car.ast)}</td><td class="num">${fmtAvg(car.stl)}</td><td class="num">${fmtAvg(car.blk)}</td><td class="num">${fmtAvg(car.to)}</td>
+        </tr>` : "";
+      careerTabHtml = `
+        <p class="muted-xs" style="margin-bottom:8px;">${spanNote}｜藍柱＝歷季 PTS、金柱＝2026–27 本季、綠線＝FG%（右軸）</p>
+        <div style="overflow-x:auto;margin-bottom:14px;background:rgba(2,6,23,0.45);border:1px solid var(--border);border-radius:12px;padding:8px;">
+          <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-height:200px;display:block;">${bars}${fgPtsStr ? `<polyline fill="none" stroke="#34d399" stroke-width="2" points="${fgPtsStr}" />` : ""}${fgDots}${fgAxisTicks}</svg>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th class="align-left">賽季</th><th class="align-left">球隊</th><th>GP</th><th>MPG</th><th>FG%</th><th>FT%</th><th>3PTM</th><th>PTS</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th></tr></thead>
+            <tbody>${rowsHtml}${carRow}</tbody>
+          </table>
+        </div>`;
+    }
 
-    const carRow = car.gp != null ? `
-      <tr style="background:rgba(15,23,42,0.95);font-weight:800;border-top:2px solid rgba(245,158,11,0.4);">
-        <td class="align-left text-accent">生涯平均</td>
-        <td class="align-left text-muted">${rec.seasonsCount} 季</td>
-        <td class="num">${car.gp ?? "—"}</td>
-        <td class="num">${fmtAvg(car.mpg)}</td>
-        <td class="num">${fmtPct(car.fgPct)}</td>
-        <td class="num">${fmtPct(car.ftPct)}</td>
-        <td class="num">${fmtAvg(car.tpm)}</td>
-        <td class="num text-accent">${fmtAvg(car.pts)}</td>
-        <td class="num">${fmtAvg(car.reb)}</td>
-        <td class="num">${fmtAvg(car.ast)}</td>
-        <td class="num">${fmtAvg(car.stl)}</td>
-        <td class="num">${fmtAvg(car.blk)}</td>
-        <td class="num">${fmtAvg(car.to)}</td>
-      </tr>` : "";
+    // Tab 4: Player Notes & News
+    const pgNote = hoverInfo?.pregame;
+    const newsItems = hoverInfo?.news || (state.news?.items || []).filter((n) => (n.matchedPlayers || []).some((m) => String(m.player || "").toLowerCase() === nameKey)).slice(0, 5);
+    const newsTabHtml = `
+      ${pgNote ? `
+        <div class="rule-box" style="padding:10px 12px;margin-bottom:10px;border-color:rgba(244,63,94,0.35);">
+          <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:4px;">
+            <span class="pill ${String(pgNote.status).toLowerCase().includes("out") ? "pill-red" : "pill-amber"}">賽前傷兵狀態：${esc(pgNote.status)}</span>
+            <span class="dim-xs">${esc(pgNote.updatedAt || "")} TST</span>
+          </div>
+          ${pgNote.comment ? `<div style="font-size:0.82rem;color:#e2e8f0;">${esc(pgNote.comment)}</div>` : ""}
+        </div>` : ""}
+      ${newsItems.length
+        ? newsItems.map((n) => `
+            <div class="rule-box" style="padding:10px 12px;margin-bottom:8px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;margin-bottom:4px;"><span class="pill pill-slate">${esc(n.source || "News")}</span><span class="dim-xs">${esc(n.publishedAt || "")}</span></div>
+              <div style="font-weight:700;font-size:0.86rem;margin-bottom:4px;">${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" style="color:#7dd3fc;">${esc(n.title)} ↗</a>` : esc(n.title)}</div>
+              ${n.summary ? `<div class="muted-xs">${esc(n.summary)}</div>` : ""}
+            </div>`).join("")
+        : (!pgNote ? `<p class="muted-xs" style="padding:14px;">近期無重大傷兵或 Player Notes 更新。</p>` : "")}
+    `;
+
+    const activeTab = (initialTab === "career" && !hasCareer) ? "summary" : initialTab;
+    const renderModalTab = (tabKey) => {
+      modal.querySelectorAll("#playerModalTabs button").forEach((b) => b.classList.toggle("active", b.dataset.ptab === tabKey));
+      const host = document.getElementById("playerModalBody");
+      if (!host) return;
+      host.innerHTML = tabKey === "form" ? formTabHtml : tabKey === "career" ? careerTabHtml : tabKey === "news" ? newsTabHtml : summaryTabHtml;
+    };
 
     modal.innerHTML = `
-      <div class="modal-card" role="dialog" aria-modal="true" aria-label="${esc(playerName)} 生涯數據">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-label="${esc(playerName)} 球員資料卡">
         <div class="section-head" style="margin-bottom:12px;">
           <div class="player-cell">
             ${playerAvatar(playerName, nbaTeam, "md")}
             <div>
-              <h3 class="section-title">${esc(playerName)}｜NBA 生涯歷季 9-Cat 走勢</h3>
-              <p class="section-sub">${spanNote}｜藍柱＝歷季 PTS、金柱＝2026–27 本季、綠線＝FG%（右軸）</p>
+              <h3 class="section-title">${esc(playerName)} ${statusTxt ? `<span class="pill ${isOutStatus(statusTxt) ? "pill-red" : isQStatus(statusTxt) ? "pill-amber" : "pill-slate"}">${esc(statusTxt)}</span>` : ""}</h3>
+              <p class="section-sub">${esc(nbaTeam || "—")} · ${esc(posTxt)} ｜ Rank #${rankVal ?? "—"} ｜ Ros ${rosVal != null ? `${rosVal}%` : "—"} ｜ ${ownerTxt}</p>
             </div>
           </div>
-          <div style="display:flex;gap:8px;align-items:center;">
-            <a class="btn" href="${esc(playerYahooUrl(playerName, yahooId))}" target="_blank" rel="noopener noreferrer">Yahoo 球員頁 ↗</a>
-            <button type="button" class="btn" id="closeCareerModalBtn">✕ 關閉</button>
+          <div class="flex-wrap-gap">
+            ${allP?.isAvailable ? `<button type="button" class="btn btn-primary btn-xs" id="modalJumpFaBtn">⚡ 抓放試算</button>` : ""}
+            <a class="btn btn-xs" href="${esc(playerYahooUrl(playerName, yid))}" target="_blank" rel="noopener noreferrer">Yahoo ↗</a>
+            <button type="button" class="btn btn-xs" id="closeCareerModalBtn">✕ 關閉</button>
           </div>
         </div>
-        <div style="overflow-x:auto;margin-bottom:14px;background:rgba(2,6,23,0.45);border:1px solid var(--border);border-radius:12px;padding:8px;">
-          <svg viewBox="0 0 ${w} ${h}" style="width:100%;max-height:200px;display:block;">
-            ${bars}
-            ${fgPtsStr ? `<polyline fill="none" stroke="#34d399" stroke-width="2" points="${fgPtsStr}" />` : ""}
-            ${fgDots}
-            ${fgAxisTicks}
-          </svg>
+        <div class="segmented" id="playerModalTabs" style="margin-bottom:14px;">
+          <button type="button" class="${activeTab === "summary" ? "active" : ""}" data-ptab="summary">📋 總覽</button>
+          <button type="button" class="${activeTab === "form" ? "active" : ""}" data-ptab="form">🔥 近況 L7/L14</button>
+          <button type="button" class="${activeTab === "career" ? "active" : ""}" data-ptab="career">📈 NBA 生涯歷季</button>
+          <button type="button" class="${activeTab === "news" ? "active" : ""}" data-ptab="news">📰 動態${newsItems.length ? ` (${newsItems.length})` : ""}</button>
         </div>
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th class="align-left">賽季</th>
-                <th class="align-left">球隊</th>
-                <th>GP</th><th>MPG</th><th>FG%</th><th>FT%</th><th>3PTM</th>
-                <th>PTS</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th>
-              </tr>
-            </thead>
-            <tbody>${rowsHtml}${carRow}</tbody>
-          </table>
-        </div>
+        <div id="playerModalBody"></div>
       </div>`;
     modal.hidden = false;
+    renderModalTab(activeTab);
+    modal.querySelectorAll("#playerModalTabs button").forEach((b) => {
+      b.addEventListener("click", () => renderModalTab(b.dataset.ptab));
+    });
     document.getElementById("closeCareerModalBtn")?.addEventListener("click", closeCareerModal);
+    document.getElementById("modalJumpFaBtn")?.addEventListener("click", () => {
+      closeCareerModal();
+      state.waiverAddPlayer = playerName;
+      state.waiverScope = "all";
+      navigateWithSecondary(() => { state.activeTab = "market"; state.marketSubTab = "waivers"; state.waiverSubTab = "radar"; });
+    });
   }
 
   function rebuildPlayerLookups() {
@@ -5139,11 +5219,17 @@
       });
     });
 
-    // Career History Modal buttons (available across all tabs)
+    // Player Profile Modal & Career History Modal buttons (available across all tabs)
+    root.querySelectorAll("[data-player-modal]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        openCareerModal(btn.dataset.playerYid, btn.dataset.playerModal, "summary");
+      });
+    });
     root.querySelectorAll("[data-career-id]").forEach((btn) => {
       btn.addEventListener("click", (e) => {
         e.stopPropagation();
-        openCareerModal(btn.dataset.careerId, btn.dataset.careerName);
+        openCareerModal(btn.dataset.careerId, btn.dataset.careerName, "career");
       });
     });
 
@@ -6126,8 +6212,11 @@
           showPlayerPopover(btn, btn.dataset.hoverPlayer);
         });
       });
+      drop.querySelectorAll("[data-player-modal]").forEach((b) => {
+        b.addEventListener("click", (e) => { e.stopPropagation(); drop.hidden = true; openCareerModal(b.dataset.playerYid, b.dataset.playerModal, "summary"); });
+      });
       drop.querySelectorAll("[data-gs-career]").forEach((b) => {
-        b.addEventListener("click", () => { drop.hidden = true; openCareerModal(b.dataset.gsCareer, b.dataset.gsName); });
+        b.addEventListener("click", () => { drop.hidden = true; openCareerModal(b.dataset.gsCareer, b.dataset.gsName, "career"); });
       });
       drop.querySelectorAll("[data-gs-fa]").forEach((b) => {
         b.addEventListener("click", () => {
