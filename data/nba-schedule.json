@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 15:11 (TST)",
+  "updatedAt": "2026-12-25 17:52 (TST)",
   "todayEst": "2026-12-25",
   "currentWeek": 9,
   "source": "ESPN Public 2026-27 NBA Official Regular Season Schedule",
@@ -1477,6 +1477,16 @@
         "total": 147
       },
       {
+        "teamId": 4,
+        "teamName": "JANE DOE",
+        "rank": 2,
+        "activeCount": 13,
+        "w21": 48,
+        "w22": 48,
+        "w23": 50,
+        "total": 146
+      },
+      {
         "teamId": 12,
         "teamName": "鵝城縣長馬邦德",
         "rank": 6,
@@ -1485,16 +1495,6 @@
         "w22": 48,
         "w23": 50,
         "total": 146
-      },
-      {
-        "teamId": 4,
-        "teamName": "JANE DOE",
-        "rank": 2,
-        "activeCount": 13,
-        "w21": 47,
-        "w22": 48,
-        "w23": 50,
-        "total": 145
       },
       {
         "teamId": 10,
@@ -1611,7 +1611,7 @@
       "status": "",
       "availability": "FA",
       "rank": 119,
-      "pctRos": 27,
+      "pctRos": 28,
       "remGames": 2,
       "remLightGames": 1,
       "remB2b": 0,
@@ -1635,7 +1635,7 @@
       "status": "",
       "availability": "FA",
       "rank": 121,
-      "pctRos": 24,
+      "pctRos": 25,
       "remGames": 2,
       "remLightGames": 1,
       "remB2b": 0,
@@ -1705,7 +1705,7 @@
       "nbaTeam": "PHI",
       "positions": "PF,C",
       "status": "",
-      "availability": "W (Dec 25)",
+      "availability": "FA",
       "rank": 141,
       "pctRos": 4,
       "remGames": 2,

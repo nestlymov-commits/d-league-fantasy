@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 15:11 (TST)",
+  "updatedAt": "2026-12-25 17:52 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -5780,7 +5780,7 @@
       "nbaTeam": "PHI",
       "positions": "PF,C",
       "status": "",
-      "owner": "W (Dec 25)",
+      "owner": "FA",
       "teamId": null,
       "isAvailable": true,
       "rank": 141,
