@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 01:49 (TST)",
+  "updatedAt": "2026-12-26 02:51 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 23,
-  "faHits": 6,
+  "rosteredHits": 22,
+  "faHits": 7,
   "items": [
     {
       "source": "CBS Sports",
@@ -563,12 +563,11 @@ window.__DLEAGUE_NEWS__ = {
       "matchedPlayers": [
         {
           "player": "Brice Sensabaugh",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
+          "status": "fa",
+          "rank": 195
         }
       ],
-      "scope": "rostered"
+      "scope": "fa"
     },
     {
       "source": "RealGM",
