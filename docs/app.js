@@ -5435,7 +5435,13 @@
     const root = document.getElementById("appRoot");
 
     document.getElementById("copyLeagueShareBtn")?.addEventListener("click", async () => {
-      const shareUrl = `${window.location.origin}${window.location.pathname}?league=${encodeURIComponent(state.activeLeagueId)}`;
+      const isRootShortHost = (window.location.pathname === "/" || window.location.pathname === "/index.html")
+        && !window.location.hostname.endsWith("github.io");
+      const shareUrl = isRootShortHost
+        ? (state.activeLeagueId === DEFAULT_LEAGUE_ID
+          ? `${window.location.origin}/`
+          : `${window.location.origin}/l/${encodeURIComponent(state.activeLeagueId)}`)
+        : `${window.location.origin}${window.location.pathname}?league=${encodeURIComponent(state.activeLeagueId)}`;
       try { await navigator.clipboard.writeText(shareUrl); showToast("已複製聯盟分享連結！"); }
       catch { showToast(`分享連結：${shareUrl}`); }
     });
@@ -6318,7 +6324,7 @@
     ctx.fillStyle = "#64748b";
     ctx.font = "600 19px 'Space Grotesk', 'Noto Sans TC', sans-serif";
     ctx.textAlign = "center";
-    ctx.fillText(rules.isDLeague ? "D-League Fantasy Official Hub · nestlymov-commits.github.io/d-league-fantasy" : `${rules.leagueName} (#${rules.leagueId}) · Yahoo Public War Room`, W / 2, H - 36);
+    ctx.fillText(rules.isDLeague ? "D-League Fantasy Official Hub · fb-yahoo-baskethub.cloud.run" : `${rules.leagueName} (#${rules.leagueId}) · fb-yahoo-baskethub.cloud.run`, W / 2, H - 36);
     ctx.textAlign = "left";
 
     return canvas.toDataURL("image/png");
