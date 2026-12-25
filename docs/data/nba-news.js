@@ -1,15 +1,50 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-25 09:20 (TST)",
+  "updatedAt": "2026-12-25 10:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 25,
-  "faHits": 6,
+  "rosteredHits": 24,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
+      "summary": "DeMar DeRozan will remain away from the Denver Nuggets as the two sides work toward a potential separation just 28 games into the season, league sources told ESPN's Shams Charania. The Nuggets have left the next steps up to DeRozan to decide. DeRozan played a ",
+      "url": "https://basketball.realgm.com/wiretap/289101/DeMar-DeRozan-Away-From-Nuggets-As-Trade-Or-Release-Explored",
+      "publishedAt": "12/25 10:13",
+      "ts": 1798164814.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 256
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Karl-Anthony Towns, Knicks Agree To Four-Year, $220M Extension",
+      "summary": "Karl-Anthony Towns and the New York Knicks have agreed to a four-year, $220 million extension, his agent, Jessica Holtz of CAA, told ESPN's Shams Charania on Thursday. The deal ends uncertainty about his future and takes a potential trade off the table. Towns ",
+      "url": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension",
+      "publishedAt": "12/25 10:11",
+      "ts": 1798164670.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
@@ -504,24 +539,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "nba"
     },
     {
-      "source": "RealGM",
-      "title": "LeBron James Out Wednesday Versus Rockets Due To Lower Back Management",
-      "summary": "LeBron James will miss the Philadelphia 76ers' matchup against the Houston Rockets on Wednesday as he continues to manage his lower back. The Sixers, who have lost five out of their last six games, are 5-1 without James on the season. The team are already with",
-      "url": "https://basketball.realgm.com/wiretap/289079/LeBron-James-Out-Wednesday-Versus-Rockets-Due-To-Lower-Back-Management",
-      "publishedAt": "12/23 14:06",
-      "ts": 1798006017.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
       "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
@@ -537,29 +554,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Thunder Still Expected To Pursue Long-Term Deal With Ajay Mitchell",
-      "summary": "The Oklahoma City Thunder are still expected to pursue a long-term deal with Ajay Mitchell despite his season-ending knee injury. One rival executive told The Stein Line that Mitchell is \"the next Jalen Brunson hiding in plain sight behind an MVP guard.\" Mitch",
-      "url": "https://basketball.realgm.com/wiretap/289078/Thunder-Still-Expected-To-Pursue-Long-Term-Deal-With-Ajay-Mitchell",
-      "publishedAt": "12/23 07:03",
-      "ts": 1797980627.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        },
-        {
-          "player": "Ajay Mitchell",
-          "status": "fa",
-          "rank": 112
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
