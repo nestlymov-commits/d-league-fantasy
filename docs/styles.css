@@ -1907,3 +1907,77 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   .external-league-banner-actions .btn { min-height: 40px; }
 }
 
+/* Phase 2 Visual Declutter: compact stat chips, verdict meter, single-line injury comment */
+.mini-stat-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 3px;
+}
+.mini-stat-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: rgba(148, 163, 184, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  white-space: nowrap;
+}
+.mini-stat-chip.is-hi {
+  color: #fde68a;
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.3);
+  font-family: var(--font-num);
+}
+.mini-stat-nums {
+  font-size: 0.72rem;
+  font-family: var(--font-num);
+  font-variant-numeric: tabular-nums;
+  color: #cbd5e1;
+  white-space: nowrap;
+}
+.inj-comment {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  cursor: pointer;
+}
+.inj-comment.is-expanded {
+  -webkit-line-clamp: unset;
+  display: block;
+}
+.verdict-score-num {
+  font-family: var(--font-num);
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+}
+.verdict-meter {
+  display: flex;
+  height: 6px;
+  width: 100%;
+  max-width: 280px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(148, 163, 184, 0.16);
+  margin: 6px 0;
+}
+.verdict-meter-win { background: linear-gradient(90deg, #10b981, #34d399); }
+.verdict-meter-loss { background: linear-gradient(90deg, #fb7185, #f43f5e); }
+.verdict-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+}
+.verdict-chips .pill {
+  font-size: 0.72rem;
+  font-family: var(--font-num);
+  padding: 2px 7px;
+}
+

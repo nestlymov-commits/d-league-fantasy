@@ -117,6 +117,26 @@ class LeagueError extends Error {
   }
 }
 
+const ALLOWED_LOGO_HOSTS = ["yimg.com", "yahoofantasysports-res.cloudinary.com", "yahoosports.com"];
+const ALLOWED_YAHOO_HOSTS = ["yahoo.com"];
+
+function safeHttpUrl(raw, allowedHostSuffixes = null) {
+  const s = String(raw || "").trim();
+  if (!s) return "";
+  try {
+    const u = new URL(s);
+    if (u.protocol !== "https:") return "";
+    if (Array.isArray(allowedHostSuffixes) && allowedHostSuffixes.length) {
+      const host = u.hostname.toLowerCase();
+      const ok = allowedHostSuffixes.some((sfx) => host === sfx || host.endsWith(`.${sfx}`));
+      if (!ok) return "";
+    }
+    return u.href;
+  } catch {
+    return "";
+  }
+}
+
 function getCurrentSeasonInfo(now = new Date()) {
   // NBA Fantasy season year in Yahoo URLs uses the fall starting year (e.g., 2026 for 2026-27)
   const month = now.getUTCMonth(); // 0-indexed; Aug=7, Sep=8
@@ -582,7 +602,7 @@ function parseHomeHtml(html, leagueId) {
       const waiver = idxWaiver >= 0 ? (parseIntVal(row[idxWaiver].text) ?? 0) : 0;
       const moves = idxMoves >= 0 ? (parseIntVal(row[idxMoves].text) ?? 0) : 0;
       const name = cleanText(row[idxTeam].text) || `Team ${tid}`;
-      const logo = row[idxTeam].img || "";
+      const logo = safeHttpUrl(row[idxTeam].img || "", ALLOWED_LOGO_HOSTS);
 
       teams.push({
         id: tid,
@@ -597,7 +617,7 @@ function parseHomeHtml(html, leagueId) {
         waiver,
         moves,
         logo,
-        yahooTeamUrl: `${YAHOO_BASE}/${leagueId}/${tid}`,
+        yahooTeamUrl: safeHttpUrl(`${YAHOO_BASE}/${leagueId}/${tid}`, ALLOWED_YAHOO_HOSTS),
         stats: {},
         catRecords: {},
         keepers: [],
@@ -1067,7 +1087,7 @@ async function fetchPublicYahooLeague(leagueId) {
   });
 
   const matchupsTask = mapWithConcurrency(home.activePairings, 4, async (pair) => {
-    const matchupUrl = `${baseUrl}/matchup?week=${pair.week}&mid1=${pair.teamAId}&mid2=${pair.teamBId}`;
+    const matchupUrl = safeHttpUrl(`${baseUrl}/matchup?week=${pair.week}&mid1=${pair.teamAId}&mid2=${pair.teamBId}`, ALLOWED_YAHOO_HOSTS);
     try {
       const r = await fetchYahooHtml(matchupUrl);
       const parsed = parseMatchupBoxscoreHtml(r.html, pair, settings.categories);
@@ -1126,7 +1146,7 @@ async function fetchPublicYahooLeague(leagueId) {
       platform: "Yahoo Fantasy Basketball",
       season: seasonLabel,
       leagueId: String(leagueId),
-      yahooUrl: baseUrl,
+      yahooUrl: safeHttpUrl(baseUrl, ALLOWED_YAHOO_HOSTS),
       currentWeek: home.currentWeek,
       completedWeeks: Math.max(0, home.currentWeek - 1),
       lastUpdated: nowTst,

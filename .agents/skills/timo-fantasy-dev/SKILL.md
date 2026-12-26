@@ -35,8 +35,12 @@ description: >-
 5. **GitHub Actions 防衝突**：
    - 所有寫回 `main` 的排程必須共用 `concurrency: { group: dleague-data-push, cancel-in-progress: false }`，且 `git push` 前必先 `git pull --rebase origin main`。
 
-## 發布前必跑檢查清單
-1. `python -m py_compile scripts/*.py`
-2. `python scripts/build_league_data.py`（若更動資料或衍生邏輯）
-3. `python scripts/audit_data.py --strict`（必須印出 `STRICT_AUDIT_PASSED`）
-4. 重大功能或演算法改版推送前，必依 `.agents/skills/tony-audit/SKILL.md` 呼叫獨立子代理 **TONY** 複檢並取得 `✅ FINAL PASS`。
+## 送交 TONY 前強制自檢關卡（Pre-TONY Self-Check Gate）
+送交 **TONY** 覆檢或 **Chris** 資安簽核前，Timo **必須先自行複驗全部項目並附上摘要證據**（嚴禁把未自檢的半成品丟給審核代理浪費額度）：
+1. **需求對焦核對**：逐條比對使用者本次需求，確認無遺漏、無擅自刪減舊功能或破壞既有選擇器。
+2. **語法檢查**：`python3 -m py_compile scripts/*.py` 及 `node --check docs/app.js api/server.js api/yahooParser.js`。
+3. **數據與安全閘門**：
+   - `python3 scripts/audit_data.py --strict`（必印 `STRICT_AUDIT_PASSED`）
+   - `python3 scripts/chris_security_audit.py --npm-audit`（必印 `CHRIS_SECURITY_PASSED`，零內聯事件／零機密外洩）
+4. **互動實測**：`python3 scripts/e2e_smoke_test.py`（必達 `0 page_errors`、`0 content_errors`；若有改 CSP 另測真瀏覽器無 CSP 違規）。
+5. **額度節約原則**：讀檔優先用 `rg` 定位後僅讀目標行號區段，禁止重複全檔讀取 `docs/app.js` 等大檔；附上精簡 `git diff --stat` 與實測數據再送交 TONY／Chris。

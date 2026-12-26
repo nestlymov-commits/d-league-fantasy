@@ -1,0 +1,29 @@
+name: Chris Daily Security & Privacy Watch
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # 每日 08:00 台灣時間 (TST)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  chris-security-watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Chris Live + Repo + npm Audit Security Gate
+        run: python scripts/chris_security_audit.py --live --npm-audit
