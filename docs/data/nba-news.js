@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 06:45 (TST)",
+  "updatedAt": "2026-12-27 07:43 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 26,
-  "faHits": 8,
+  "rosteredHits": 25,
+  "faHits": 9,
   "items": [
     {
       "source": "RealGM",
@@ -194,15 +194,15 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Victor Wembanyama: Doubtful for Sunday",
-      "summary": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/26 10:44",
-      "ts": 1798253040.0,
-      "category": "injury",
+      "title": "Caleb Wilson: Officially returning Saturday",
+      "summary": "Wilson (hand) is available for Saturday's game versus the Pistons, K.C. Johnson of Chicago Sports Network reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "publishedAt": "12/26 11:33",
+      "ts": 1798255980.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Victor Wembanyama",
+          "player": "Caleb Wilson",
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
@@ -212,54 +212,71 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Kel'el Ware: Questionable for Sunday",
-      "summary": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
-      "publishedAt": "12/26 10:26",
-      "ts": 1798251960.0,
+      "title": "Alex Caruso: Out Sunday",
+      "summary": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
+      "publishedAt": "12/26 11:28",
+      "ts": 1798255680.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Kel'el Ware",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
+          "player": "Alex Caruso",
+          "status": "fa",
+          "rank": 132
         }
       ],
-      "scope": "rostered"
+      "scope": "fa"
     },
     {
       "source": "Rotowire",
-      "title": "Tyler Herro: No longer listed on report",
-      "summary": "Herro (back) is not listed on the report ahead of Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-      "publishedAt": "12/26 10:22",
-      "ts": 1798251720.0,
-      "category": "news",
+      "title": "Jakob Poeltl: Cleared to play Saturday",
+      "summary": "Poeltl (oblique) is available for Saturday's game versus Orlando, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jakob-poeltl-3870",
+      "publishedAt": "12/26 11:28",
+      "ts": 1798255680.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Tyler Herro",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cade Cunningham: Progressing to on-court activity",
-      "summary": "Cunningham (knee) has progressed to on-court basketball activity and will be re-evaluated in two weeks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cade-cunningham-5336",
-      "publishedAt": "12/26 10:11",
-      "ts": 1798251060.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cade Cunningham",
+          "player": "Jakob Poeltl",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Shai Gilgeous-Alexander: Not playing Sunday",
+      "summary": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
+      "publishedAt": "12/26 11:24",
+      "ts": 1798255440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Shai Gilgeous-Alexander",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Dyson Daniels: Erupts for season-high 22 points in loss",
+      "summary": "Daniels tallied 22 points (10-16 FG, 2-4 3Pt), 14 rebounds, four assists and three steals across 35 minutes during Saturday's 111-107 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385",
+      "publishedAt": "12/26 11:09",
+      "ts": 1798254540.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Dyson Daniels",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -278,24 +295,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Lauri Markkanen: Good to go Saturday",
-      "summary": "Markkanen (calf) is available for Saturday's game against Indiana. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
-      "publishedAt": "12/26 09:17",
-      "ts": 1798247820.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Lauri Markkanen",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
