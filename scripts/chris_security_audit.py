@@ -145,7 +145,7 @@ def check_npm_audit(errors: list[str]) -> None:
                 errors.append(f"[NPM_AUDIT] lockfile generation failed: {lock_res.stderr.strip()[:240]}")
                 return
             aud_res = subprocess.run(
-                [npm_bin, "audit", "--omit=dev", "--audit-level=high"],
+                [npm_bin, "audit", "--omit=dev", "--audit-level=high", "--json"],
                 cwd=tmp,
                 capture_output=True,
                 text=True,
@@ -155,9 +155,17 @@ def check_npm_audit(errors: list[str]) -> None:
             errors.append("[NPM_AUDIT] npm registry timed out after 120s (verify in CI runner or with registry access)")
             return
         if aud_res.returncode != 0:
-            summary = (aud_res.stdout or aud_res.stderr).strip().splitlines()
-            tail = " | ".join(summary[-6:])[:320]
-            errors.append(f"[NPM_AUDIT] high/critical vulnerability detected: {tail}")
+            import json
+            try:
+                rep = json.loads(aud_res.stdout or "{}")
+                vulns = rep.get("vulnerabilities", {})
+                hi = [f"{k}({v.get('severity')})" for k, v in vulns.items() if v.get("severity") in ("high", "critical")]
+                meta = rep.get("metadata", {}).get("vulnerabilities", {})
+                errors.append(f"[NPM_AUDIT] high={meta.get('high', 0)} critical={meta.get('critical', 0)} pkgs={','.join(hi[:10])}")
+            except Exception:
+                summary = (aud_res.stdout or aud_res.stderr).strip().splitlines()
+                tail = " | ".join(summary[-6:])[:260]
+                errors.append(f"[NPM_AUDIT] high/critical vulnerability detected: {tail}")
         else:
             print("  [OK] npm audit --omit=dev --audit-level=high: 0 high/critical")
 
@@ -245,8 +253,13 @@ def main() -> int:
 
     if errors:
         print("CHRIS_SECURITY_FAILED")
+        import os
+        in_gha = os.environ.get("GITHUB_ACTIONS") == "true"
         for err in errors:
             print(f"  - {err}")
+            if in_gha:
+                safe_msg = err.replace("\n", " ").replace("\r", " ")[:320]
+                print(f"::error title=Chris Security::{safe_msg}")
         return 1
 
     print("CHRIS_SECURITY_PASSED")
