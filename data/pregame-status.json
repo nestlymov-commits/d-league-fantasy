@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 10:37 (TST)",
+  "updatedAt": "2026-12-26 11:21 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -62,9 +62,9 @@
       "home": "MIN",
       "tipoffTst": "12/26 09:00",
       "state": "in",
-      "detail": "6:54 - 3rd",
-      "awayScore": "65",
-      "homeScore": "65",
+      "detail": "3:45 - 4th",
+      "awayScore": "103",
+      "homeScore": "99",
       "ts": 1798246800.0
     },
     {
@@ -417,9 +417,9 @@
   },
   "summary": {
     "totalInjuries": 110,
-    "playingTodayInjuries": 30,
+    "playingTodayInjuries": 31,
     "playingTodayRostered": 10,
-    "hoverIndexedPlayers": 123,
+    "hoverIndexedPlayers": 122,
     "lastNightGames": 15
   },
   "injuries": [
@@ -582,6 +582,22 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Jaylen Clark",
+      "yahooId": "10086",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 351,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/26 10:50",
+      "ts": 1798253400.0,
+      "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
     },
     {
       "player": "Spencer Jones",
@@ -1624,22 +1640,6 @@
       "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors."
     },
     {
-      "player": "Braden Smith",
-      "yahooId": "10624",
-      "nbaTeam": "IND",
-      "positions": "PG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 320,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/25 23:49",
-      "ts": 1798213740.0,
-      "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-    },
-    {
       "player": "Koa Peat",
       "yahooId": "10584",
       "nbaTeam": "PHX",
@@ -2328,6 +2328,16 @@
       },
       "news": []
     },
+    "jaylen clark": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/26 10:50",
+        "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
+      },
+      "news": []
+    },
     "spencer jones": {
       "pregame": {
         "status": "Out",
@@ -2553,7 +2563,16 @@
         "updatedAt": "12/26 09:43",
         "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 13:44",
+          "title": "Darius Garland: Sidelined for Saturday",
+          "summary": "Garland (ankle) is listed as out for Saturday's game versus Memphis. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
+        }
+      ]
     },
     "lauri markkanen": {
       "pregame": {
@@ -2601,16 +2620,7 @@
         "updatedAt": "12/26 07:49",
         "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/25 11:50",
-          "title": "Caleb Wilson: Questionable for Saturday",
-          "summary": "Wilson (hand) is listed as questionable for Saturday's game against Detroit. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926"
-        }
-      ]
+      "news": []
     },
     "collin gillespie": {
       "pregame": {
@@ -3040,16 +3050,6 @@
       },
       "news": []
     },
-    "braden smith": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/25 23:49",
-        "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-      },
-      "news": []
-    },
     "koa peat": {
       "pregame": {
         "status": "Out",
@@ -3408,14 +3408,35 @@
       },
       "news": []
     },
+    "karl-anthony towns": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/26 09:50",
+          "title": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
+          "summary": "Karl-Anthony Towns laughed when asked if he was surprised by how quickly his four-year, $220 million extension with the New York Knicks came together on Christmas Eve. The deal came together after talks stalled before the start of the season. \"I was surprised,",
+          "url": "https://basketball.realgm.com/wiretap/289109/Karl-Anthony-Towns-Surprised-By-How-Quickly-Knicks-Extension-Came-Together"
+        },
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/25 10:11",
+          "title": "Karl-Anthony Towns, Knicks Agree To Four-Year, $220M Extension",
+          "summary": "Karl-Anthony Towns and the New York Knicks have agreed to a four-year, $220 million extension, his agent, Jessica Holtz of CAA, told ESPN's Shams Charania on Thursday. The deal ends uncertainty about his future and takes a potential trade off the table. Towns ",
+          "url": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension"
+        }
+      ]
+    },
     "lebron james": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "CBS Sports",
-          "publishedAt": "12/26 09:13",
-          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics blowout Heat in Boston",
+          "publishedAt": "12/26 09:31",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
           "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         },
@@ -3450,6 +3471,27 @@
         }
       ]
     },
+    "stephen curry": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 14:21",
+          "title": "Stephen Curry: Available to play Friday",
+          "summary": "Curry (elbow) is available for Friday's game against the Nuggets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 21:09",
+          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
+          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
+          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
+        }
+      ]
+    },
     "alex caruso": {
       "pregame": null,
       "news": [
@@ -3460,40 +3502,6 @@
           "title": "Alex Caruso: Starting versus Minnesota",
           "summary": "Caruso will start Friday's game against the Timberwolves, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
-        }
-      ]
-    },
-    "zion williamson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/25 11:40",
-          "title": "Zion Williamson: Not listed on injury report",
-          "summary": "Williamson (personal) is not listed on the injury report for Saturday's game versus Brooklyn. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
-        }
-      ]
-    },
-    "karl-anthony towns": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/25 10:11",
-          "title": "Karl-Anthony Towns, Knicks Agree To Four-Year, $220M Extension",
-          "summary": "Karl-Anthony Towns and the New York Knicks have agreed to a four-year, $220 million extension, his agent, Jessica Holtz of CAA, told ESPN's Shams Charania on Thursday. The deal ends uncertainty about his future and takes a potential trade off the table. Towns ",
-          "url": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/25 08:49",
-          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
         }
       ]
     },
@@ -3541,19 +3549,6 @@
           "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
           "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
           "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
-        }
-      ]
-    },
-    "stephen curry": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:09",
-          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
-          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
-          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
         }
       ]
     },
