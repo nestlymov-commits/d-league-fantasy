@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 12:22 (TST)",
+  "updatedAt": "2026-12-26 12:46 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -73,9 +73,9 @@
       "home": "GSW",
       "tipoffTst": "12/26 11:30",
       "state": "in",
-      "detail": "7:25 - 2nd",
-      "awayScore": "33",
-      "homeScore": "38",
+      "detail": "Halftime",
+      "awayScore": "55",
+      "homeScore": "59",
       "ts": 1798255800.0
     }
   ],
@@ -595,9 +595,9 @@
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/26 12:01",
-      "ts": 1798257660.0,
-      "comment": "Green (undisclosed) exited Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
+      "updatedAt": "12/26 12:22",
+      "ts": 1798258920.0,
+      "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
     },
     {
       "player": "Jaylen Clark",
@@ -2349,8 +2349,8 @@
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/26 12:01",
-        "comment": "Green (undisclosed) exited Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
+        "updatedAt": "12/26 12:22",
+        "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
       },
       "news": []
     },
