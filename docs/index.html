@@ -90,7 +90,21 @@
   </header>
 
   <main class="container main-content" id="appRoot">
-    <div class="loading-state">正在載入 D-League 聯盟資料…</div>
+    <div class="skeleton-shell" aria-busy="true" aria-label="正在載入聯盟戰情資料">
+      <div class="skeleton-status-row">
+        <span>⏳ 正在載入聯盟戰情室與賽程快照…</span>
+      </div>
+      <div class="skeleton-kpi-grid">
+        <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+        <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+        <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+        <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+      </div>
+      <div class="skeleton-panel-grid">
+        <div class="skeleton-card"><div class="skeleton-block skeleton-line w-60"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div></div>
+        <div class="skeleton-card"><div class="skeleton-block skeleton-line w-60"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div></div>
+      </div>
+    </div>
   </main>
 
   <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="回到頁面頂部" hidden>↑ 頂部</button>

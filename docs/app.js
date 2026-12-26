@@ -5427,8 +5427,90 @@
     }
 
     hidePlayerPopover();
+    initResponsiveTables(root);
     bindDynamicEvents();
     if (state.activeTab === "keepers") wireGlossaryEvents(root, "page");
+  }
+
+  let _tableResizeBound = false;
+  function syncTableShellScroll(shell, wrap) {
+    const maxScroll = wrap.scrollWidth - wrap.clientWidth;
+    const isScrollable = maxScroll > 4;
+    shell.classList.toggle("is-scrollable", isScrollable);
+    if (!isScrollable) {
+      shell.classList.remove("has-scrolled", "is-scrolled-end");
+      return;
+    }
+    if (wrap.scrollLeft > 12) shell.classList.add("has-scrolled");
+    shell.classList.toggle("is-scrolled-end", wrap.scrollLeft >= maxScroll - 6);
+  }
+
+  function initResponsiveTables(root) {
+    if (!root) return;
+    const wraps = root.querySelectorAll(".table-wrap");
+    wraps.forEach((wrap) => {
+      const table = wrap.querySelector("table.data-table");
+      if (table && !table.classList.contains("box-table")) {
+        const headerRow = table.querySelector("thead tr");
+        const ths = headerRow ? Array.from(headerRow.children) : [];
+        if (ths.length >= 2) {
+          const firstLabel = (ths[0].textContent || "").trim();
+          const stickyIdx = (ths.length >= 3 && (/^(?:#|名次|排名|順位|No\.?)$/i.test(firstLabel) || (firstLabel.includes("#") && firstLabel.length <= 5))) ? 1 : 0;
+          ths[stickyIdx]?.classList.add("sticky-col");
+          table.querySelectorAll("tbody tr").forEach((tr) => {
+            if (tr.children.length === 1 && tr.children[0].colSpan > 1) return;
+            const cell = tr.children[stickyIdx];
+            if (cell && cell.colSpan === 1) cell.classList.add("sticky-col");
+          });
+        }
+      }
+
+      let shell = wrap.parentElement;
+      if (!shell || !shell.classList.contains("table-shell")) {
+        shell = document.createElement("div");
+        shell.className = "table-shell";
+        wrap.parentNode?.insertBefore(shell, wrap);
+        shell.appendChild(wrap);
+        const hint = document.createElement("span");
+        hint.className = "table-scroll-hint";
+        hint.setAttribute("aria-hidden", "true");
+        hint.textContent = "← 左右滑動 →";
+        shell.appendChild(hint);
+      }
+
+      if (!wrap.dataset.scrollSyncBound) {
+        wrap.dataset.scrollSyncBound = "1";
+        wrap.addEventListener("scroll", () => syncTableShellScroll(shell, wrap), { passive: true });
+      }
+      syncTableShellScroll(shell, wrap);
+    });
+
+    if (!_tableResizeBound) {
+      _tableResizeBound = true;
+      window.addEventListener("resize", () => {
+        document.querySelectorAll("#appRoot .table-shell").forEach((shell) => {
+          const wrap = shell.querySelector(".table-wrap");
+          if (wrap) syncTableShellScroll(shell, wrap);
+        });
+      }, { passive: true });
+    }
+  }
+
+  function renderSkeletonShell(label = "⏳ 正在載入資料…") {
+    return `
+      <div class="skeleton-shell" aria-busy="true" aria-label="${esc(label)}">
+        <div class="skeleton-status-row"><span>${esc(label)}</span></div>
+        <div class="skeleton-kpi-grid">
+          <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+          <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+          <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+          <div class="skeleton-card"><div class="skeleton-block skeleton-line w-40"></div><div class="skeleton-block skeleton-line lg"></div><div class="skeleton-block skeleton-line w-80"></div></div>
+        </div>
+        <div class="skeleton-panel-grid">
+          <div class="skeleton-card"><div class="skeleton-block skeleton-line w-60"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div></div>
+          <div class="skeleton-card"><div class="skeleton-block skeleton-line w-60"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div><div class="skeleton-block skeleton-row"></div></div>
+        </div>
+      </div>`;
   }
 
   function bindDynamicEvents() {
@@ -6390,7 +6472,7 @@
     if (!state.secondaryLoaded && state.secondaryPromise) {
       const root = document.getElementById("appRoot");
       if (root && state.activeTab !== "today") {
-        root.innerHTML = `<div class="loading-state">正在載入進階聯盟資料…</div>`;
+        root.innerHTML = renderSkeletonShell("⏳ 正在載入進階聯盟與球員深度資料…");
       }
       await state.secondaryPromise;
       if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
@@ -6778,8 +6860,33 @@
   async function switchLeague(leagueId, { forceRefresh = false, updateUrl = true } = {}) {
     const lid = String(leagueId || DEFAULT_LEAGUE_ID).trim();
     const statusBox = document.getElementById("leagueModalStatus");
+    const progressTimers = [];
     if (statusBox) {
-      statusBox.innerHTML = `<div class="league-loading-box">⏳ 正在${lid === DEFAULT_LEAGUE_ID ? "載入 D-League 靜態快照" : `透過 dleague-api 讀取公開聯盟 #${esc(lid)}`}，首次抓取約需 15～25 秒…</div>`;
+      if (lid === DEFAULT_LEAGUE_ID) {
+        statusBox.innerHTML = `<div class="league-loading-box">⏳ 正在載入 D-League 靜態快照…</div>`;
+      } else {
+        statusBox.innerHTML = `
+          <div class="league-loading-box">
+            <div>⏳ 正在讀取公開聯盟 #${esc(lid)}（首次抓取約需 15～25 秒，快取命中則 1 秒內完成）</div>
+            <div class="league-progress-steps" id="leagueProgressSteps">
+              <div class="league-progress-step is-active" data-step="0"><span>●</span><span>1. 連線分析服務與驗證聯盟權限</span></div>
+              <div class="league-progress-step" data-step="1"><span>○</span><span>2. 解析 Yahoo 賽制、比項與各隊陣容</span></div>
+              <div class="league-progress-step" data-step="2"><span>○</span><span>3. 彙整本週對戰與 Z-Score 戰力排行</span></div>
+            </div>
+            <div class="skeleton-block skeleton-line w-80" style="margin-top:10px;"></div>
+          </div>`;
+        const advanceStep = (activeIdx) => {
+          const steps = document.querySelectorAll("#leagueProgressSteps .league-progress-step");
+          steps.forEach((el, idx) => {
+            el.classList.toggle("is-done", idx < activeIdx);
+            el.classList.toggle("is-active", idx === activeIdx);
+            const icon = el.querySelector("span");
+            if (icon) icon.textContent = idx < activeIdx ? "✓" : (idx === activeIdx ? "●" : "○");
+          });
+        };
+        progressTimers.push(setTimeout(() => advanceStep(1), 2800));
+        progressTimers.push(setTimeout(() => advanceStep(2), 8500));
+      }
     }
     try {
       let data = null;
@@ -6804,6 +6911,8 @@
         showToast(`切換失敗：${err.message}`);
       }
       return false;
+    } finally {
+      progressTimers.forEach((t) => clearTimeout(t));
     }
   }
 
