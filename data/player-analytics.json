@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 11:51 (TST)",
+  "updatedAt": "2026-12-26 14:59 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -9819,7 +9819,7 @@
       "yahooId": "5069",
       "nbaTeam": "GSW",
       "positions": "PF,C",
-      "status": "",
+      "status": "O",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,
@@ -11055,7 +11055,7 @@
       "zRank": 276
     },
     {
-      "player": "Christian Anderson Jr.",
+      "player": "Christian Anderson",
       "yahooId": "10575",
       "nbaTeam": "CHA",
       "positions": "PG",

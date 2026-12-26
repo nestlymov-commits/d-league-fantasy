@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 13:51 (TST)",
+  "updatedAt": "2026-12-26 15:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -12,13 +12,19 @@ window.__DLEAGUE_NEWS__ = {
   "items": [
     {
       "source": "CBS Sports",
-      "title": "Winners and losers of NBA's Christmas slate: Thunder take down Timberwolves; LeBron James wins in return to LA",
-      "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+      "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
       "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "publishedAt": "12/26 12:01",
-      "ts": 1798257715.0,
-      "category": "news",
+      "publishedAt": "12/26 14:53",
+      "ts": 1798267997.0,
+      "category": "lineup",
       "matchedPlayers": [
+        {
+          "player": "Nikola Jokić",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        },
         {
           "player": "LeBron James",
           "status": "rostered",
@@ -176,7 +182,25 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Jayson Tatum: Dominates is crushing win",
+      "title": "VJ Edgecombe: Strong two-way effort",
+      "summary": "Edgecombe recorded 21 points (8-12 FG, 1-3 3Pt, 4-5 FT), six rebounds, four assists, one block and two steals over 31 minutes during Friday's 126-104 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "publishedAt": "12/25 18:22",
+      "ts": 1798194120.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "VJ Edgecombe",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jayson Tatum: Dominates in crushing win",
       "summary": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
       "publishedAt": "12/25 17:36",
@@ -242,24 +266,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 11,
           "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "OG Anunoby: Another poor performance Friday",
-      "summary": "Anunoby amassed eight points (4-12 FG, 0-5 3Pt), six rebounds, three assists, one block and one steal in 36 minutes during Friday's 93-91 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
-      "publishedAt": "12/25 17:23",
-      "ts": 1798190580.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "OG Anunoby",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"

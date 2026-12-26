@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 14:53 (TST)",
+  "updatedAt": "2026-12-26 15:00 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
@@ -3446,15 +3446,36 @@
       },
       "news": []
     },
+    "nikola jokić": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "CBS Sports",
+          "publishedAt": "12/26 14:53",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/24 20:54",
+          "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
+          "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
+          "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
+        }
+      ]
+    },
     "lebron james": {
       "pregame": null,
       "news": [
         {
-          "category": "news",
+          "category": "lineup",
           "source": "CBS Sports",
-          "publishedAt": "12/26 12:01",
-          "title": "Winners and losers of NBA's Christmas slate: Thunder take down Timberwolves; LeBron James wins in return to LA",
-          "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+          "publishedAt": "12/26 14:53",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         },
         {
@@ -3509,6 +3530,19 @@
         }
       ]
     },
+    "vj edgecombe": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "Rotowire",
+          "publishedAt": "12/25 18:22",
+          "title": "VJ Edgecombe: Strong two-way effort",
+          "summary": "Edgecombe recorded 21 points (8-12 FG, 1-3 3Pt, 4-5 FT), six rebounds, four assists, one block and two steals over 31 minutes during Friday's 126-104 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550"
+        }
+      ]
+    },
     "jayson tatum": {
       "pregame": null,
       "news": [
@@ -3516,7 +3550,7 @@
           "category": "news",
           "source": "Rotowire",
           "publishedAt": "12/25 17:36",
-          "title": "Jayson Tatum: Dominates is crushing win",
+          "title": "Jayson Tatum: Dominates in crushing win",
           "summary": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108"
         }
@@ -3566,19 +3600,6 @@
           "title": "Shai Gilgeous-Alexander: Leads Thunder to Christmas win",
           "summary": "Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and three blocks across 38 minutes in Friday's 114-107 victory over Minnesota. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387"
-        }
-      ]
-    },
-    "og anunoby": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/25 17:23",
-          "title": "OG Anunoby: Another poor performance Friday",
-          "summary": "Anunoby amassed eight points (4-12 FG, 0-5 3Pt), six rebounds, three assists, one block and one steal in 36 minutes during Friday's 93-91 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121"
         }
       ]
     },
@@ -3643,19 +3664,6 @@
       ]
     },
     "jamal murray": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/24 20:54",
-          "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
-          "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
-          "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
-        }
-      ]
-    },
-    "nikola jokić": {
       "pregame": null,
       "news": [
         {
