@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 10:57 (TST)",
+  "updatedAt": "2026-12-26 11:51 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 40,
-  "rosteredHits": 24,
+  "totalItems": 39,
+  "rosteredHits": 23,
   "faHits": 9,
   "items": [
     {
@@ -24,24 +24,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
-      "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
-      "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "publishedAt": "12/26 09:31",
-      "ts": 1798248664.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 09:02 (TST)",
+  "updatedAt": "2026-12-26 11:50 (TST)",
   "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
   "count": 75,
   "players": [
@@ -149,7 +149,7 @@
       "status": null,
       "availability": "FA",
       "rank": 126,
-      "pctRos": 21,
+      "pctRos": 22,
       "fgm": 4.0,
       "fga": 7.3,
       "fgPct": 0.546,
@@ -609,7 +609,7 @@
       "status": null,
       "availability": "FA",
       "rank": 180,
-      "pctRos": 9,
+      "pctRos": 10,
       "fgm": 3.3,
       "fga": 8.6,
       "fgPct": 0.39,
@@ -675,7 +675,7 @@
       "yahooId": "6564",
       "nbaTeam": "LAC",
       "positions": "C",
-      "status": "Q",
+      "status": "O",
       "availability": "FA",
       "rank": 184,
       "pctRos": 6,

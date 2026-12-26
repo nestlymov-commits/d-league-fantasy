@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26 11:21 (TST)",
+  "updatedAt": "2026-12-26 11:51 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
   "slateProgress": {
     "total": 5,
-    "finished": 3,
+    "finished": 4,
     "live": 1,
-    "upcoming": 1,
-    "label": "12/25 GAMES · 3 完賽 · 1 進行中 / 共 5 場"
+    "upcoming": 0,
+    "label": "12/25 GAMES · 4 完賽 · 1 進行中 / 共 5 場"
   },
   "playingTeams": [
     "BOS",
@@ -61,10 +61,10 @@
       "away": "OKC",
       "home": "MIN",
       "tipoffTst": "12/26 09:00",
-      "state": "in",
-      "detail": "3:45 - 4th",
-      "awayScore": "103",
-      "homeScore": "99",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "114",
+      "homeScore": "107",
       "ts": 1798246800.0
     },
     {
@@ -72,10 +72,10 @@
       "away": "DEN",
       "home": "GSW",
       "tipoffTst": "12/26 11:30",
-      "state": "pre",
-      "detail": "12/25 - 10:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "7:45 - 1st",
+      "awayScore": "3",
+      "homeScore": "9",
       "ts": 1798255800.0
     }
   ],
@@ -3434,19 +3434,19 @@
       "news": [
         {
           "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/26 09:31",
-          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
-          "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
-          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-        },
-        {
-          "category": "news",
           "source": "RealGM",
           "publishedAt": "12/26 07:08",
           "title": "Rich Paul: LeBron James Could Play 'Another Year' Or 'Maybe Three'",
           "summary": "LeBron James is taking the rest of his career one season at a time, his agent, Rich Paul, told The New Yorker. James' longtime trainer believes he could physically play well into his mid-40s. \"I think he's looking at it as 'Hey, maybe I play another year, mayb",
           "url": "https://basketball.realgm.com/wiretap/289108/Rich-Paul-LeBron-James-Could-Play-Another-Year-Or-Maybe-Three"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/26 07:05",
+          "title": "LeBron James Wasn't Returning To Lakers 'For No Amount Of Money'",
+          "summary": "LeBron James had no intention of returning to the Los Angeles Lakers this past offseason, his agent, Rich Paul, told The New Yorker. \"As time went on, he knew what he didn't want to do,\" said Paul. \"He knew he wasn't going back to the Lakers, for no amount of ",
+          "url": "https://basketball.realgm.com/wiretap/289107/LeBron-James-Wasnt-Returning-To-Lakers-For-No-Amount-Of-Money"
         }
       ]
     },
