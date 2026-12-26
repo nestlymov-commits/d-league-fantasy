@@ -1,15 +1,51 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 05:45 (TST)",
+  "updatedAt": "2026-12-27 06:45 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 25,
-  "faHits": 9,
+  "rosteredHits": 26,
+  "faHits": 8,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Cade Cunningham Out At Least Two More Weeks",
+      "summary": "The Detroit Pistons announced that Cade Cunningham will be out at least two more weeks. Cunningham is recovering from right knee tendinopathy. The Pistons said Cunningham is responding positivley. Cunningham last played on November 22. He's missed Detroit's la",
+      "url": "https://basketball.realgm.com/wiretap/289115/Cade-Cunningham-Out-At-Least-Two-More-Weeks",
+      "publishedAt": "12/27 06:14",
+      "ts": 1798323255.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Cade Cunningham",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
+      "summary": "Karl-Anthony Towns' four-year, $220 million extension with the New York Knicks will rise each season and doesn't have a no trade kicker, a source tells The Athletic. The structure saves the Knicks money in the short term and gives them more flexibility. The de",
+      "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season",
+      "publishedAt": "12/27 05:26",
+      "ts": 1798320417.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Jazz Waive Kobe Bufkin; Set To Sign Chucky Hepburn",
@@ -158,36 +194,72 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Alex Sarr: Stuffs stat sheet in victory",
-      "summary": "Sarr supplied 24 points (10-18 FG, 4-7 3Pt, 0-3 FT), 10 rebounds, four blocks and four steals across 32 minutes in Saturday's 123-113 win over Portland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
-      "publishedAt": "12/26 20:46",
-      "ts": 1798289160.0,
-      "category": "news",
+      "title": "Victor Wembanyama: Doubtful for Sunday",
+      "summary": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "12/26 10:44",
+      "ts": 1798253040.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Alex Sarr",
+          "player": "Victor Wembanyama",
           "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Darryn Peterson: Will be re-evaluated in one week",
-      "summary": "Peterson (adductor) will be re-evaluated in one week. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darryn-peterson-6924",
-      "publishedAt": "12/26 20:06",
-      "ts": 1798286760.0,
+      "title": "Kel'el Ware: Questionable for Sunday",
+      "summary": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
+      "publishedAt": "12/26 10:26",
+      "ts": 1798251960.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kel'el Ware",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Tyler Herro: No longer listed on report",
+      "summary": "Herro (back) is not listed on the report ahead of Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
+      "publishedAt": "12/26 10:22",
+      "ts": 1798251720.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Darryn Peterson",
+          "player": "Tyler Herro",
           "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cade Cunningham: Progressing to on-court activity",
+      "summary": "Cunningham (knee) has progressed to on-court basketball activity and will be re-evaluated in two weeks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cade-cunningham-5336",
+      "publishedAt": "12/26 10:11",
+      "ts": 1798251060.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Cade Cunningham",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -224,42 +296,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jusuf Nurkic: Out Saturday",
-      "summary": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
-      "publishedAt": "12/26 09:14",
-      "ts": 1798247640.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jusuf Nurkić",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ja Morant: Drops 35 points in return",
-      "summary": "Morant tallied 35 points (12-26 FG, 3-8 3Pt, 8-9 FT), eight rebounds and nine assists over 36 minutes in Saturday's 123-113 loss to the Wizards. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ja-morant-4761",
-      "publishedAt": "12/26 09:00",
-      "ts": 1798246800.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Ja Morant",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
@@ -578,41 +614,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
-      "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
-      "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear",
-      "publishedAt": "12/24 21:15",
-      "ts": 1798118141.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Donte DiVincenzo",
-          "status": "fa",
-          "rank": 136
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
-      "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
-      "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury",
-      "publishedAt": "12/24 21:09",
-      "ts": 1798117799.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
