@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26 08:36 (TST)",
+  "updatedAt": "2026-12-26 09:03 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
   "slateProgress": {
     "total": 5,
-    "finished": 2,
-    "live": 1,
+    "finished": 3,
+    "live": 0,
     "upcoming": 2,
-    "label": "12/25 GAMES · 2 完賽 · 1 進行中 / 共 5 場"
+    "label": "12/25 GAMES · 3/5 已完賽"
   },
   "playingTeams": [
     "BOS",
@@ -50,10 +50,10 @@
       "away": "PHI",
       "home": "LAL",
       "tipoffTst": "12/26 06:00",
-      "state": "in",
-      "detail": "1:46 - 4th",
-      "awayScore": "120",
-      "homeScore": "98",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "126",
+      "homeScore": "104",
       "ts": 1798236000.0
     },
     {
@@ -419,7 +419,7 @@
     "totalInjuries": 113,
     "playingTodayInjuries": 32,
     "playingTodayRostered": 11,
-    "hoverIndexedPlayers": 125,
+    "hoverIndexedPlayers": 126,
     "lastNightGames": 15
   },
   "injuries": [
@@ -2630,7 +2630,16 @@
         "updatedAt": "12/26 08:21",
         "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 12:22",
+          "title": "Lauri Markkanen: Questionable for Saturday",
+          "summary": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
+        }
+      ]
     },
     "jusuf nurkić": {
       "pregame": {
@@ -2640,7 +2649,16 @@
         "updatedAt": "12/26 08:15",
         "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 12:16",
+          "title": "Jusuf Nurkic: Questionable against Pacers",
+          "summary": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580"
+        }
+      ]
     },
     "caleb wilson": {
       "pregame": {
@@ -2650,7 +2668,16 @@
         "updatedAt": "12/26 07:49",
         "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/25 11:50",
+          "title": "Caleb Wilson: Questionable for Saturday",
+          "summary": "Wilson (hand) is listed as questionable for Saturday's game against Detroit. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926"
+        }
+      ]
     },
     "collin gillespie": {
       "pregame": {
@@ -2670,16 +2697,7 @@
         "updatedAt": "12/26 07:27",
         "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/25 11:27",
-          "title": "Kyrie Irving: Sitting out Saturday",
-          "summary": "Irving (knee) has been ruled out for Saturday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186"
-        }
-      ]
+      "news": []
     },
     "jalen smith": {
       "pregame": {
@@ -2689,16 +2707,7 @@
         "updatedAt": "12/26 07:13",
         "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/25 11:14",
-          "title": "Jalen Smith: Absence continuing Saturday",
-          "summary": "Smith (calf) has been ruled out for Saturday's game against the Pistons. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169"
-        }
-      ]
+      "news": []
     },
     "jalen duren": {
       "pregame": {
@@ -2708,16 +2717,7 @@
         "updatedAt": "12/26 06:58",
         "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/25 10:59",
-          "title": "Jalen Duren: Won't play against Bulls",
-          "summary": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703"
-        }
-      ]
+      "news": []
     },
     "coby white": {
       "pregame": {
@@ -2727,16 +2727,7 @@
         "updatedAt": "12/26 06:36",
         "comment": "White (groin) has been ruled out for Saturday's game against the Hawks."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/25 10:36",
-          "title": "Coby White: Won't play Saturday",
-          "summary": "White (groin) has been ruled out for Saturday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
-        }
-      ]
+      "news": []
     },
     "moussa diabaté": {
       "pregame": {
@@ -3556,6 +3547,19 @@
           "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
           "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+        }
+      ]
+    },
+    "alex caruso": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/25 12:46",
+          "title": "Alex Caruso: Starting versus Minnesota",
+          "summary": "Caruso will start Friday's game against the Timberwolves, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
         }
       ]
     },

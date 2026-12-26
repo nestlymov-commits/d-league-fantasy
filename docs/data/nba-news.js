@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 07:44 (TST)",
+  "updatedAt": "2026-12-26 09:03 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 24,
-  "faHits": 8,
+  "rosteredHits": 23,
+  "faHits": 9,
   "items": [
     {
       "source": "RealGM",
@@ -175,6 +175,59 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Alex Caruso: Starting versus Minnesota",
+      "summary": "Caruso will start Friday's game against the Timberwolves, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
+      "publishedAt": "12/25 12:46",
+      "ts": 1798173960.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Alex Caruso",
+          "status": "fa",
+          "rank": 119
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Lauri Markkanen: Questionable for Saturday",
+      "summary": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+      "publishedAt": "12/25 12:22",
+      "ts": 1798172520.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Lauri Markkanen",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jusuf Nurkic: Questionable against Pacers",
+      "summary": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
+      "publishedAt": "12/25 12:16",
+      "ts": 1798172160.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jusuf Nurkić",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
       "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
@@ -200,6 +253,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Caleb Wilson: Questionable for Saturday",
+      "summary": "Wilson (hand) is listed as questionable for Saturday's game against Detroit. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "publishedAt": "12/25 11:50",
+      "ts": 1798170600.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Caleb Wilson",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Zion Williamson: Not listed on injury report",
       "summary": "Williamson (personal) is not listed on the injury report for Saturday's game versus Brooklyn. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
@@ -212,78 +283,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kyrie Irving: Sitting out Saturday",
-      "summary": "Irving (knee) has been ruled out for Saturday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
-      "publishedAt": "12/25 11:27",
-      "ts": 1798169220.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kyrie Irving",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Smith: Absence continuing Saturday",
-      "summary": "Smith (calf) has been ruled out for Saturday's game against the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169",
-      "publishedAt": "12/25 11:14",
-      "ts": 1798168440.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Smith",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Duren: Won't play against Bulls",
-      "summary": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
-      "publishedAt": "12/25 10:59",
-      "ts": 1798167540.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Duren",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Coby White: Won't play Saturday",
-      "summary": "White (groin) has been ruled out for Saturday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
-      "publishedAt": "12/25 10:36",
-      "ts": 1798166160.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Coby White",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
