@@ -40,10 +40,19 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Cache Playwright Chromium
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-py312-v1
+
       - name: Install Playwright Chromium
         run: |
           pip install --quiet playwright
-          playwright install chromium
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            playwright install chromium
+          fi
 
       - name: Run Chris Security & Privacy Gate
         run: python scripts/chris_security_audit.py --npm-audit

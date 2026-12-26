@@ -24,17 +24,31 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Cache Playwright Chromium
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-py312-v1
+
       - name: Install Playwright Chromium for live matchups
         run: |
           pip install --quiet playwright
-          playwright install chromium
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            playwright install chromium
+          fi
 
       - name: Sync live matchups, standings, 9-Cat stats, rosters, FA pool & NBA news
         env:
           YAHOO_LEAGUE_ID: "1116"
         run: |
           python scripts/sync_google_sheet_csv.py
-          python scripts/sync_yahoo_matchups.py
+          UTC_HOUR=$(date -u +%H)
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$((10#$UTC_HOUR))" -gt 6 ]; then
+            python scripts/sync_yahoo_matchups.py
+          else
+            echo "Skipping sync_yahoo_matchups.py during UTC 00-06 (handled every 30m by sync-live-matchups.yml)."
+          fi
           python scripts/sync_yahoo_public.py
           python scripts/sync_all_nba_players.py
           python scripts/sync_recent_form.py

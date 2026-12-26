@@ -2,6 +2,7 @@
 
 const fs = require("fs");
 const path = require("path");
+const zlib = require("zlib");
 const express = require("express");
 const { initializeApp, getApps } = require("firebase-admin/app");
 const { getFirestore } = require("firebase-admin/firestore");
@@ -323,6 +324,30 @@ app.get("/health", (_req, res) => {
   });
 });
 
+function appendVary(res, token) {
+  const prev = String(res.getHeader("Vary") || "").trim();
+  if (!prev) {
+    res.setHeader("Vary", token);
+    return;
+  }
+  const parts = prev.split(",").map((s) => s.trim().toLowerCase());
+  if (!parts.includes(token.toLowerCase())) {
+    res.setHeader("Vary", `${prev}, ${token}`);
+  }
+}
+
+function sendJsonMaybeGzip(req, res, payloadObj) {
+  const raw = Buffer.from(JSON.stringify(payloadObj), "utf8");
+  const acceptGzip = String(req.headers["accept-encoding"] || "").toLowerCase().includes("gzip");
+  res.setHeader("Content-Type", "application/json; charset=utf-8");
+  if (acceptGzip && raw.length >= 1024) {
+    appendVary(res, "Accept-Encoding");
+    res.setHeader("Content-Encoding", "gzip");
+    return res.send(zlib.gzipSync(raw, { level: 6 }));
+  }
+  return res.send(raw);
+}
+
 app.get("/api/league", async (req, res) => {
   const clientIp = req.ip || req.socket?.remoteAddress || "unknown";
   if (!consumeRateSlot(leagueHits, clientIp, LEAGUE_MAX_PER_WINDOW, LEAGUE_WINDOW_MS)) {
@@ -350,7 +375,7 @@ app.get("/api/league", async (req, res) => {
   try {
     const result = await getLeagueCoalesced(leagueId, forceRefresh);
     res.setHeader("Cache-Control", "public, max-age=60");
-    return res.json(result);
+    return sendJsonMaybeGzip(req, res, result);
   } catch (err) {
     if (err instanceof LeagueError) {
       if (err.status === 503) res.setHeader("Retry-After", "10");
@@ -373,6 +398,7 @@ async function getStaticDataFile(filename) {
   if (cached && cached.expiresAt > now) {
     return {
       body: cached.body,
+      gzipBody: cached.gzipBody,
       contentType: cached.contentType,
       source: cached.fromUpstream ? "upstream-cache" : "bundled-cache",
     };
@@ -383,6 +409,7 @@ async function getStaticDataFile(filename) {
     const shared = await dataInFlight.get(filename);
     return {
       body: shared.body,
+      gzipBody: shared.gzipBody,
       contentType: shared.contentType,
       source: shared.source,
     };
@@ -408,14 +435,16 @@ async function getStaticDataFile(filename) {
             validFormat = head.startsWith("{") || head.startsWith("[");
           }
           if (validNonEmpty && validFormat) {
+            const gzipBody = zlib.gzipSync(buf, { level: 6 });
             const entry = {
               body: buf,
+              gzipBody,
               contentType,
               fromUpstream: true,
               expiresAt: Date.now() + DATA_CACHE_TTL_MS,
             };
             dataCache.set(filename, entry);
-            return { body: buf, contentType, source: "upstream-live" };
+            return { body: buf, gzipBody, contentType, source: "upstream-live" };
           }
         }
         console.warn(`[WARN] Upstream /data/${filename} invalid response (status=${resp.status})`);
@@ -430,19 +459,21 @@ async function getStaticDataFile(filename) {
         expiresAt: Date.now() + DATA_FALLBACK_TTL_MS,
       };
       dataCache.set(filename, refreshed);
-      return { body: refreshed.body, contentType: refreshed.contentType, source: "upstream-stale" };
+      return { body: refreshed.body, gzipBody: refreshed.gzipBody, contentType: refreshed.contentType, source: "upstream-stale" };
     }
 
     const fallbackPath = path.join(PUBLIC_DIR, "data", filename);
     const buf = await fs.promises.readFile(fallbackPath);
+    const gzipBody = zlib.gzipSync(buf, { level: 6 });
     const entry = {
       body: buf,
+      gzipBody,
       contentType,
       fromUpstream: false,
       expiresAt: Date.now() + DATA_FALLBACK_TTL_MS,
     };
     dataCache.set(filename, entry);
-    return { body: buf, contentType, source: "bundled-fallback" };
+    return { body: buf, gzipBody, contentType, source: "bundled-fallback" };
   })();
 
   job.catch(() => {});
@@ -462,8 +493,14 @@ app.get("/data/:filename", async (req, res) => {
   try {
     const result = await getStaticDataFile(filename);
     res.setHeader("Content-Type", result.contentType);
-    res.setHeader("Cache-Control", "public, max-age=60");
+    res.setHeader("Cache-Control", "public, max-age=180");
     res.setHeader("X-Data-Source", result.source);
+    const acceptGzip = String(req.headers["accept-encoding"] || "").toLowerCase().includes("gzip");
+    if (acceptGzip && result.gzipBody) {
+      appendVary(res, "Accept-Encoding");
+      res.setHeader("Content-Encoding", "gzip");
+      return res.send(result.gzipBody);
+    }
     return res.send(result.body);
   } catch (err) {
     console.error(`[ERROR] /data/${filename}:`, err.message);

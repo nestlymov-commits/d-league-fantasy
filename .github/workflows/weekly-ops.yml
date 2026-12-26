@@ -57,11 +57,21 @@ jobs:
           echo "effective=$EFFECTIVE" >> "$GITHUB_OUTPUT"
           echo "Selected weekly ops mode: $EFFECTIVE"
 
+      - name: Cache Playwright Chromium
+        id: pw-cache
+        if: steps.mode.outputs.effective == 'rollover'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-py312-v1
+
       - name: Install Playwright Chromium for rollover sync
         if: steps.mode.outputs.effective == 'rollover'
         run: |
           pip install --quiet playwright
-          playwright install chromium
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            playwright install chromium
+          fi
 
       - name: Run full Yahoo & analytics sync (rollover mode)
         if: steps.mode.outputs.effective == 'rollover'

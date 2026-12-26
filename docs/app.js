@@ -80,6 +80,8 @@
     recentForm: null,
     secondaryLoaded: false,
     secondaryPromise: null,
+    analyticsLoaded: false,
+    analyticsPromise: null,
     playerIdMap: new Map(),
     playerTeamMap: new Map(),
     activeTab: "today", // "today" | "league" | "market" | "analytics" | "keepers"
@@ -552,9 +554,15 @@
     if (modal) { modal.hidden = true; modal.innerHTML = ""; }
   }
 
-  function openCareerModal(yahooId, playerName, initialTab = "career") {
+  async function openCareerModal(yahooId, playerName, initialTab = "career") {
     const modal = document.getElementById("careerModal");
     if (!modal) return;
+    if (!state.analyticsLoaded) {
+      modal.innerHTML = `<div class="modal-card" role="dialog" aria-modal="true" style="max-width:460px;text-align:center;padding:28px 20px;"><p style="font-weight:700;margin-bottom:8px;">⏳ 正在載入 ${esc(playerName || "球員")} 生涯與 Z-Score 數據…</p><p class="text-muted" style="font-size:0.8rem;">初次開啟進階資料庫約需 1 秒，之後將快取於本機。</p></div>`;
+      modal.hidden = false;
+      await ensurePlayerAnalytics();
+      if (modal.hidden) return;
+    }
     const nameKey = String(playerName || "").toLowerCase();
     const yid = String(yahooId || resolveYahooId(playerName) || "");
     const allP = (state.allPlayers?.players || []).find((p) => (yid && String(p.yahooId) === yid) || String(p.player || "").toLowerCase() === nameKey);
@@ -714,25 +722,27 @@
 
     modal.innerHTML = `
       <div class="modal-card" role="dialog" aria-modal="true" aria-label="${esc(playerName)} 球員資料卡">
-        <div class="section-head" style="margin-bottom:12px;">
-          <div class="player-cell">
-            ${playerAvatar(playerName, nbaTeam, "md")}
-            <div>
-              <h3 class="section-title">${esc(playerName)} ${statusTxt ? `<span class="pill ${isOutStatus(statusTxt) ? "pill-red" : isQStatus(statusTxt) ? "pill-amber" : "pill-slate"}">${esc(statusTxt)}</span>` : ""}</h3>
-              <p class="section-sub">${esc(nbaTeam || "—")} · ${esc(posTxt)} ｜ Rank #${rankVal ?? "—"} ｜ Ros ${rosVal != null ? `${rosVal}%` : "—"} ｜ ${ownerTxt}</p>
+        <div class="modal-sticky-top">
+          <div class="section-head" style="margin-bottom:10px;">
+            <div class="player-cell">
+              ${playerAvatar(playerName, nbaTeam, "md")}
+              <div>
+                <h3 class="section-title">${esc(playerName)} ${statusTxt ? `<span class="pill ${isOutStatus(statusTxt) ? "pill-red" : isQStatus(statusTxt) ? "pill-amber" : "pill-slate"}">${esc(statusTxt)}</span>` : ""}</h3>
+                <p class="section-sub">${esc(nbaTeam || "—")} · ${esc(posTxt)} ｜ Rank #${rankVal ?? "—"} ｜ Ros ${rosVal != null ? `${rosVal}%` : "—"} ｜ ${ownerTxt}</p>
+              </div>
+            </div>
+            <div class="flex-wrap-gap">
+              ${allP?.isAvailable ? `<button type="button" class="btn btn-primary btn-xs" id="modalJumpFaBtn">⚡ 抓放試算</button>` : ""}
+              <a class="btn btn-xs" href="${esc(playerYahooUrl(playerName, yid))}" target="_blank" rel="noopener noreferrer">Yahoo ↗</a>
+              <button type="button" class="btn btn-xs" id="closeCareerModalBtn">✕ 關閉</button>
             </div>
           </div>
-          <div class="flex-wrap-gap">
-            ${allP?.isAvailable ? `<button type="button" class="btn btn-primary btn-xs" id="modalJumpFaBtn">⚡ 抓放試算</button>` : ""}
-            <a class="btn btn-xs" href="${esc(playerYahooUrl(playerName, yid))}" target="_blank" rel="noopener noreferrer">Yahoo ↗</a>
-            <button type="button" class="btn btn-xs" id="closeCareerModalBtn">✕ 關閉</button>
+          <div class="segmented" id="playerModalTabs">
+            <button type="button" class="${activeTab === "summary" ? "active" : ""}" data-ptab="summary">📋 總覽</button>
+            <button type="button" class="${activeTab === "form" ? "active" : ""}" data-ptab="form">🔥 近況 L7/L14</button>
+            <button type="button" class="${activeTab === "career" ? "active" : ""}" data-ptab="career">📈 NBA 生涯歷季</button>
+            <button type="button" class="${activeTab === "news" ? "active" : ""}" data-ptab="news">📰 動態${newsItems.length ? ` (${newsItems.length})` : ""}</button>
           </div>
-        </div>
-        <div class="segmented" id="playerModalTabs" style="margin-bottom:14px;">
-          <button type="button" class="${activeTab === "summary" ? "active" : ""}" data-ptab="summary">📋 總覽</button>
-          <button type="button" class="${activeTab === "form" ? "active" : ""}" data-ptab="form">🔥 近況 L7/L14</button>
-          <button type="button" class="${activeTab === "career" ? "active" : ""}" data-ptab="career">📈 NBA 生涯歷季</button>
-          <button type="button" class="${activeTab === "news" ? "active" : ""}" data-ptab="news">📰 動態${newsItems.length ? ` (${newsItems.length})` : ""}</button>
         </div>
         <div id="playerModalBody"></div>
       </div>`;
@@ -1342,16 +1352,31 @@
 
       <div class="two-col-grid" style="margin-bottom:20px;">
         <section class="panel mb-0" id="todayMatchupsSec">
-          <div class="section-head">
-            <div>
-              <h3 class="section-title">⚔️ Week ${meta.currentWeek} 比分焦點${helpTip("每場自動標註咬最緊 2 項可翻盤比項，方便決定今日補強方向。")}</h3>
+          ${focusTeam ? `
+            <details class="mobile-collapse" ${isDesktop ? "open" : ""}>
+              <summary>
+                <span>⚔️ Week ${meta.currentWeek} 全聯盟比分焦點（6 組）</span>
+                <span class="mobile-collapse-hint"></span>
+              </summary>
+              <div class="section-head" style="margin-top:8px;">
+                <div><span class="text-muted" style="font-size:0.75rem;">每場標註咬最緊 2 項可翻盤比項</span></div>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button class="btn" id="openReportCardBtn" style="padding:5px 10px;font-size:0.75rem;">🖼️ 戰報圖卡</button>
+                  <button class="btn" data-open-matchups="1">對戰看板 →</button>
+                </div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px;">${miniMatchups}</div>
+            </details>` : `
+            <div class="section-head">
+              <div>
+                <h3 class="section-title">⚔️ Week ${meta.currentWeek} 比分焦點${helpTip("每場自動標註咬最緊 2 項可翻盤比項，方便決定今日補強方向。")}</h3>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button class="btn" id="openReportCardBtn" style="padding:5px 10px;font-size:0.75rem;">🖼️ 戰報圖卡</button>
+                <button class="btn" data-open-matchups="1">對戰看板 →</button>
+              </div>
             </div>
-            <div style="display:flex;gap:6px;flex-wrap:wrap;">
-              <button class="btn" id="openReportCardBtn" style="padding:5px 10px;font-size:0.75rem;">🖼️ 戰報圖卡</button>
-              <button class="btn" data-open-matchups="1">對戰看板 →</button>
-            </div>
-          </div>
-          <div style="display:flex;flex-direction:column;gap:8px;">${miniMatchups}</div>
+            <div style="display:flex;flex-direction:column;gap:8px;">${miniMatchups}</div>`}
         </section>
 
         <section class="panel mb-0" id="todayStreamSec">
@@ -6029,9 +6054,14 @@
 
     // Rosters & Player Rankings
     root.querySelectorAll("#rosterViewSwitch button").forEach((btn) => {
-      btn.addEventListener("click", () => {
+      btn.addEventListener("click", async () => {
         state.rosterViewMode = btn.dataset.rview;
         state.allPlayersLimit = 100;
+        if (state.rosterViewMode === "buylow" && !state.analyticsLoaded) {
+          const r = document.getElementById("appRoot");
+          if (r) r.innerHTML = renderSkeletonShell("⏳ 正在載入進階 Z-Score 與低買高賣資料庫…");
+          await ensurePlayerAnalytics();
+        }
         render();
       });
     });
@@ -6509,14 +6539,19 @@
   async function navigateWithSecondary(applyStateFn, scrollTop = false) {
     applyStateFn();
     syncNavActiveVisual();
-    if (!state.secondaryLoaded && state.secondaryPromise) {
+    const needsAnalytics = state.activeTab === "analytics"
+      || (state.activeTab === "market" && state.marketSubTab === "rosters" && state.rosterViewMode === "buylow");
+    const waitSec = (!state.secondaryLoaded && state.secondaryPromise) ? state.secondaryPromise : null;
+    const waitAna = (needsAnalytics && !state.analyticsLoaded) ? ensurePlayerAnalytics() : null;
+    if (waitSec || waitAna) {
       const root = document.getElementById("appRoot");
       if (root && state.activeTab !== "today") {
         root.innerHTML = renderSkeletonShell("⏳ 正在載入進階聯盟與球員深度資料…");
       }
-      await state.secondaryPromise;
+      await Promise.all([waitSec, waitAna].filter(Boolean));
+      render();
       if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
-      return; // hydrateSecondaryData() already called render() once on completion
+      return;
     }
     render();
     if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
@@ -6800,27 +6835,46 @@
     }
   }
 
+  async function ensurePlayerAnalytics() {
+    if (state.analyticsLoaded && state.playerAnalytics) return state.playerAnalytics;
+    if (state.analyticsPromise) return state.analyticsPromise;
+    state.analyticsPromise = (async () => {
+      const pa = await loadPlayerAnalytics();
+      state.baseDatasets.playerAnalytics = pa;
+      state.playerAnalytics = pa;
+      state.analyticsLoaded = true;
+      if (state.data && !getLeagueRules().isDLeague) {
+        applyLeagueOwnershipOverlay();
+      }
+      rebuildPlayerLookups();
+      return state.playerAnalytics;
+    })();
+    try {
+      return await state.analyticsPromise;
+    } finally {
+      state.analyticsPromise = null;
+    }
+  }
+
   async function hydrateSecondaryData() {
-    const [news, allPlayers, trends, playerAnalytics, recentForm] = await Promise.all([
-      loadNews(), loadAllPlayers(), loadTrends(), loadPlayerAnalytics(), loadRecentForm(),
+    const [news, allPlayers, trends, recentForm] = await Promise.all([
+      loadNews(), loadAllPlayers(), loadTrends(), loadRecentForm(),
     ]);
     state.baseDatasets.news = news;
     state.baseDatasets.allPlayers = allPlayers;
     state.baseDatasets.trends = trends;
-    state.baseDatasets.playerAnalytics = playerAnalytics;
     state.baseDatasets.recentForm = recentForm;
     state.news = news;
     state.allPlayers = allPlayers;
     state.trends = trends;
-    state.playerAnalytics = playerAnalytics;
     state.recentForm = recentForm;
     state.secondaryLoaded = true;
     if (state.data && !getLeagueRules().isDLeague) {
       applyLeagueOwnershipOverlay();
     }
     rebuildPlayerLookups();
-    // Always refresh #appRoot once secondary datasets arrive (updates Today Hub news + 📈生涯 buttons + active tabs without disturbing <header> search input)
-    render();
+    // Refresh #appRoot only if not currently blocked waiting on analytics
+    if (state.activeTab !== "analytics") render();
     const searchInput = document.getElementById("globalPlayerSearch");
     if (searchInput && searchInput.value.trim()) searchInput.dispatchEvent(new Event("input"));
   }
@@ -7154,7 +7208,10 @@
     input.addEventListener("compositionstart", () => { gsComp = true; });
     input.addEventListener("compositionend", (e) => { gsComp = false; renderDrop(e.target.value); });
     input.addEventListener("input", (e) => { if (!gsComp && !e.isComposing) renderDrop(e.target.value); });
-    input.addEventListener("focus", (e) => { if (e.target.value.trim()) renderDrop(e.target.value); });
+    input.addEventListener("focus", (e) => {
+      if (!state.analyticsLoaded) ensurePlayerAnalytics();
+      if (e.target.value.trim()) renderDrop(e.target.value);
+    });
     document.addEventListener("click", (e) => {
       if (!e.target.closest(".global-search-wrap")) drop.hidden = true;
       if (!e.target.closest("#playerPopover") && !e.target.closest("[data-hover-player]")) hidePlayerPopover();
