@@ -503,6 +503,17 @@ def main() -> None:
                 page.wait_for_timeout(200)
             if page.locator("#waiverSubTabSwitch").count() == 0:
                 content_errors.append("[multiLeague:market] waiverSubTabSwitch missing after switching to waivers")
+            radar_btn = page.locator('#waiverSubTabSwitch button[data-wtab="radar"]')
+            if radar_btn.count() > 0:
+                radar_btn.click()
+                page.wait_for_timeout(180)
+                radar_txt = page.inner_text("#appRoot")
+                if "FAB / FAAB" not in radar_txt or "2 天" not in radar_txt:
+                    content_errors.append("[multiLeague:radar] missing FAB bidding guidance banner or waiverTimeDays")
+                else:
+                    print("  [OK] multiLeague:radar:fab_hint")
+            else:
+                content_errors.append("[multiLeague:radar] radar tab button missing")
             for wsub in ("trends", "tx", "schedule"):
                 sub_btn = page.locator(f'#waiverSubTabSwitch button[data-wtab="{wsub}"]')
                 if sub_btn.count() > 0:

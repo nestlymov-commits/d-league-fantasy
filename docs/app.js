@@ -303,6 +303,7 @@
       scoringFormat,
       pointWeights,
       formatLabel,
+      isFab: /\b(fab|faab)\b/i.test(settings.waiverType || ""),
       keeperEnabled,
       numTeams,
       catCount: CATS.length,
@@ -1133,7 +1134,7 @@
             <div style="display:flex;gap:5px;flex-wrap:wrap;">
               ${tight.map((t) => `<span class="pill pill-amber text-xs">🔥 ${esc(t.label)}</span>`).join("")}
             </div>
-            <button class="btn" style="padding:2px 8px;font-size:0.75rem;" data-open-matchups="1">看 ${rules.catLabel} 預測 →</button>
+            <button class="btn" style="padding:2px 8px;font-size:0.75rem;" data-open-matchups="1">${rules.isPoints ? "看 FPTS 預測 →" : `看 ${rules.catLabel} 預測 →`}</button>
           </div>
         </div>`;
     }).join("");
@@ -2121,8 +2122,7 @@
           ? `<div style="margin-top:8px;padding:8px 10px;border-radius:10px;background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.3);display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:0.75rem;">
               <div>
                 <strong style="color:#ddd6fe;">🔮 週日結算預估：${proj.scoreA} - ${proj.scoreB}${proj.ties ? ` - ${proj.ties}` : ""}</strong>
-                <span style="color:var(--text-muted);margin-left:6px;">翻盤焦點：</span>
-                ${proj.flippable.slice(0, 2).map((f) => `<span class="pill pill-amber" style="font-size:0.75rem;margin-right:4px;">🔥 ${esc(f.label)}</span>`).join("")}
+                ${proj.flippable && proj.flippable.length ? `<span style="color:var(--text-muted);margin-left:6px;">翻盤焦點：</span>${proj.flippable.slice(0, 2).map((f) => `<span class="pill pill-amber" style="font-size:0.75rem;margin-right:4px;">🔥 ${esc(f.label)}</span>`).join("")}` : ""}
               </div>
             </div>`
           : "";
@@ -4059,7 +4059,7 @@
 
   // ---------- TAB 4B: WAIVER RADAR, YAHOO TRENDS & LEAGUE TRANSACTIONS ----------
   function renderWaivers() {
-    const { teams, faPool } = state.data;
+    const { teams, faPool, settings } = state.data;
     const rules = getLeagueRules();
     const trends = state.trends || {
       updatedAt: "尚未更新",
@@ -4827,6 +4827,12 @@
           </div>
         </div>
       </section>
+      ${rules.isFab ? `
+        <section class="panel" style="padding:10px 16px;margin-bottom:16px;background:rgba(245,158,11,0.09);border-color:rgba(245,158,11,0.35);">
+          <div style="font-size:0.8rem;color:#fde68a;line-height:1.55;">
+            💰 <strong>FAB / FAAB 預算競標聯盟</strong>：剛被釋出進入 Waiver（${esc(settings?.waiverTimeDays ?? 1)} 天）的球員須採盲標出價；建議保留預算給高 ROS%／傷兵回歸的關鍵戰力，日常補場 Streaming 盡量以 <strong>$0</strong> 或自由球員（FA）時段撿取。
+          </div>
+        </section>` : ""}
       <section class="panel">
         <div class="section-head">
           <div>
@@ -5393,7 +5399,7 @@
             <div class="rule-box"><div class="rule-key">計分比項（${rules.catCount} 項）</div><div class="rule-val" style="font-family:var(--font-num);font-size:0.78rem;">${(settings.categories || CATS.map((c) => c.label)).map(esc).join(" / ")}</div></div>
             <div class="rule-box"><div class="rule-key">陣容配置</div><div class="rule-val">${posSummary}</div></div>
             <div class="rule-box"><div class="rule-key">每週撿人上限</div><div class="rule-val">${rules.maxMoves == null ? "無上限" : `最多 ${rules.maxMoves} 次`}（${esc(rules.weeklyDeadline)}）</div></div>
-            <div class="rule-box"><div class="rule-key">Waiver 機制</div><div class="rule-val">${settings.waiverTimeDays ?? 1} 天 · ${esc(settings.waiverType || "—")}</div></div>
+            <div class="rule-box"><div class="rule-key">Waiver 機制</div><div class="rule-val">${settings.waiverTimeDays ?? 1} 天 · ${esc(settings.waiverType || "—")}${rules.isFab ? ` <span class="pill pill-amber">💰 FAB 預算競標</span>` : ""}</div></div>
             <div class="rule-box"><div class="rule-key">交易規則</div><div class="rule-val">截止 ${esc(settings.tradeDeadline || "—")} · ${esc(settings.tradeReview || "—")}</div></div>
             <div class="rule-box"><div class="rule-key">季後賽資格</div><div class="rule-val">前 ${rules.playoffTeams} 名（Week ${rules.playoffWeeks.join("–")}｜結束 ${esc(settings.playoffEndDate || "—")}）</div></div>
             <div class="rule-box"><div class="rule-key">Keeper / 選秀權交易</div><div class="rule-val">${settings.keeperEnabled ? "啟用 Keeper" : "非 Keeper / 未啟用"} · ${settings.allowDraftPickTrades ? "允許交易選秀權" : "不允許交易選秀權"}</div></div>
@@ -6766,7 +6772,7 @@
       if (proj) {
         ctx.fillStyle = "#ddd6fe";
         ctx.font = "700 18px 'Noto Sans TC', sans-serif";
-        ctx.fillText(`🔮 預估 ${proj.scoreA}-${proj.scoreB}${proj.ties ? `-${proj.ties}` : ""}｜${proj.flippable[0]?.cat || ""}膠著`, W / 2, y + 72);
+        ctx.fillText(`🔮 預估 ${proj.scoreA}-${proj.scoreB}${proj.ties ? `-${proj.ties}` : ""}${proj.flippable?.[0]?.cat ? `｜${proj.flippable[0].cat}膠著` : ""}`, W / 2, y + 72);
       }
 
       // Team B

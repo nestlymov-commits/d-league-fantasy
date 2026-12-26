@@ -166,6 +166,41 @@ def main() -> None:
         vals = [float(p.get(k) or 0.0) for p in baseline]
         cat_params[k] = mean_std(vals)
 
+    # Pre-index 2026-27 career rows for extended 10-12 Cat stats (tpa, tpPct, oreb, dreb, pf)
+    cur_season_ext: dict[str, dict] = {}
+    for p in players:
+        raw_yid = p.get("yahooId")
+        lkey = str(raw_yid) if raw_yid is not None else p["player"]
+        crec = career_map.get(lkey) or career_map.get(p["player"])
+        if crec and crec.get("seasons"):
+            clean_s = dedup_career_seasons(crec["seasons"])
+            s27 = next((s for s in reversed(clean_s) if s.get("season") == "2026-27"), None)
+            if s27:
+                cur_season_ext[lkey] = {
+                    "tpa": s27.get("tpa"),
+                    "tpPct": s27.get("tpPct"),
+                    "oreb": s27.get("orb"),
+                    "dreb": s27.get("drb"),
+                    "pf": s27.get("pf"),
+                }
+
+    base_ext_rows = [
+        cur_season_ext.get(str(p.get("yahooId")) if p.get("yahooId") is not None else p["player"], {})
+        for p in baseline
+    ]
+    base_tp_num = sum((p.get("tpm") or 0.0) for p, ext in zip(baseline, base_ext_rows) if ext.get("tpa") is not None)
+    base_tp_den = sum(float(ext.get("tpa") or 0.0) for ext in base_ext_rows if ext.get("tpa") is not None)
+    base_tp_pct = base_tp_num / base_tp_den if base_tp_den > 0 else 0.365
+    tp_impacts = [
+        ((ext["tpPct"] if ext.get("tpPct") is not None else base_tp_pct) - base_tp_pct) * float(ext.get("tpa") or 0.0)
+        for ext in base_ext_rows
+    ]
+    tp_imp_mean, tp_imp_std = mean_std(tp_impacts)
+    ext_cat_params: dict[str, tuple[float, float]] = {}
+    for ek in ("tpa", "oreb", "dreb", "pf"):
+        evals = [float(ext.get(ek) or 0.0) for ext in base_ext_rows if ext.get(ek) is not None]
+        ext_cat_params[ek] = mean_std(evals) if len(evals) >= 20 else (0.0, 1.0)
+
     # 2. Score all 744 players + compute Buy Low / Sell High vs Recent 3 Prior Seasons
     z_players: list[dict] = []
     buy_low: list[dict] = []
@@ -177,6 +212,7 @@ def main() -> None:
         lookup_key = str(raw_yid) if raw_yid is not None else p["player"]
         has_stats = p.get("pts") is not None and (p.get("gp") or 0) > 0
 
+        ext = cur_season_ext.get(lookup_key, {})
         if has_stats:
             fga = float(p.get("fga") or 0.0)
             fta = float(p.get("fta") or 0.0)
@@ -191,7 +227,17 @@ def main() -> None:
                 m, s = cat_params[k]
                 raw_z = (float(p.get(k) or 0.0) - m) / s
                 z_map[k] = round(-raw_z if k == "to" else raw_z, 2)
+            # Keep core 9-Cat zTotal invariant; append extended 10-12 Cat Z-scores separately into z_map
             z_total = round(sum(z_map.values()), 2)
+            if ext.get("tpa") is not None:
+                cur_tp_val = ext["tpPct"] if ext.get("tpPct") is not None else base_tp_pct
+                tp_imp = (cur_tp_val - base_tp_pct) * float(ext.get("tpa") or 0.0)
+                z_map["tpPct"] = round((tp_imp - tp_imp_mean) / tp_imp_std, 2)
+            for ek in ("tpa", "oreb", "dreb", "pf"):
+                if ext.get(ek) is not None:
+                    em, es = ext_cat_params[ek]
+                    eraw_z = (float(ext[ek]) - em) / es
+                    z_map[ek] = round(-eraw_z if ek == "pf" else eraw_z, 2)
         else:
             z_map = None
             z_total = None
@@ -316,12 +362,17 @@ def main() -> None:
             "fta": p.get("fta"),
             "ftPct": p.get("ftPct"),
             "tpm": p.get("tpm"),
+            "tpa": ext.get("tpa"),
+            "tpPct": ext.get("tpPct"),
             "pts": p.get("pts"),
             "reb": p.get("reb"),
+            "oreb": ext.get("oreb"),
+            "dreb": ext.get("dreb"),
             "ast": p.get("ast"),
             "st": p.get("st"),
             "blk": p.get("blk"),
             "to": p.get("to"),
+            "pf": ext.get("pf"),
         })
 
     # Assign Z-Score overall rank among active players
