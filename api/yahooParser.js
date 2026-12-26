@@ -451,18 +451,19 @@ function parseSettingsHtml(html, leagueId, seasonLabel) {
       "讀取不到此聯盟的 Scoring Type 設定，請確認 League ID 正確且已設為公開。"
     );
   }
-  const isPointsOrRoto =
+  const isRoto = /\broto(isserie)?\b/i.test(scoringTypeRaw);
+  const isPoints = !isRoto && (
     (/\bpoints\b/i.test(scoringTypeRaw) && !/categories/i.test(scoringTypeRaw)) ||
-    /\broto(isserie)?\b/i.test(scoringTypeRaw) ||
-    (!/head-?to-?head/i.test(scoringTypeRaw) && /\bpoints\b/i.test(scoringTypeRaw));
-
-  if (isPointsOrRoto) {
-    throw new LeagueError(
-      "UNSUPPORTED_SCORING",
-      422,
-      `此聯盟賽制為「${scoringTypeRaw}」，目前戰情室僅支援 Head-to-Head - Categories（比項制，如 8-Cat / 9-Cat / 11-Cat）。`
-    );
-  }
+    (!/head-?to-?head/i.test(scoringTypeRaw) && /\bpoints\b/i.test(scoringTypeRaw))
+  );
+  const isOneWin = !isRoto && !isPoints && /\bone\s*win\b/i.test(scoringTypeRaw);
+  const scoringFormat = isRoto
+    ? "roto"
+    : isPoints
+      ? "h2h_points"
+      : isOneWin
+        ? "h2h_one_win"
+        : "h2h_cat";
 
   // Categories
   const rawCats = getSetting([/^scoring categories$/i, /^players stat categories$/i, /stat categories/i]) || "";
@@ -559,19 +560,53 @@ function parseSettingsHtml(html, leagueId, seasonLabel) {
   const playoffReseeding = rawReseed ? /\b(yes|true)\b/i.test(rawReseed) : true;
   const playoffTiebreaker = getSetting([/playoff tie-?breaker/i]) || "Higher seed wins";
 
+  // Point weights for H2H Points leagues (scanned from /settings scoring table)
+  let pointWeights = null;
+  if (isPoints) {
+    const parsedWeights = {};
+    $("table tr").each((_, tr) => {
+      const cells = $(tr).children("td, th");
+      if (cells.length < 2) return;
+      const rawName = cleanText($(cells[0]).text()).replace(/:$/, "");
+      const rawVal = cleanText($(cells[1]).text());
+      const numVal = parseFloatVal(rawVal);
+      if (numVal == null) return;
+      const low = rawName.toLowerCase();
+      let label = SETTINGS_CAT_NAME_MAP[low];
+      if (!label) {
+        const paren = /\(([^)]+)\)/.exec(rawName);
+        if (paren && STAT_HEADER_MAP[paren[1].trim().toUpperCase()]) {
+          label = STAT_HEADER_MAP[paren[1].trim().toUpperCase()].label;
+        }
+      }
+      const statInfo = label ? STAT_HEADER_MAP[label.toUpperCase()] : null;
+      if (statInfo && statInfo.key && !statInfo.isPct) {
+        parsedWeights[statInfo.key] = numVal;
+      }
+    });
+    pointWeights = Object.keys(parsedWeights).length >= 3
+      ? parsedWeights
+      : { pts: 1, reb: 1.2, ast: 1.5, st: 3, blk: 3, to: -1 };
+  }
+
   const catCount = categories.length || 9;
-  const isOneWin = /\bone\s*win\b/i.test(scoringTypeRaw);
-  const scoringMode = isOneWin ? "h2h_one_win" : "h2h_each_cat";
-  const scoringType = /\(\d+-Cat\)/i.test(scoringTypeRaw)
-    ? scoringTypeRaw
-    : `${scoringTypeRaw} (${catCount}-Cat)`;
+  const scoringMode = scoringFormat;
+  const scoringType = isPoints
+    ? (/\bpoints\b/i.test(scoringTypeRaw) ? scoringTypeRaw : `Head-to-Head - Points`)
+    : isRoto
+      ? (/\(\d+-Cat\)/i.test(scoringTypeRaw) ? scoringTypeRaw : `${scoringTypeRaw} (${catCount}-Cat)`)
+      : (/\(\d+-Cat\)/i.test(scoringTypeRaw) ? scoringTypeRaw : `${scoringTypeRaw} (${catCount}-Cat)`);
   const startYear = Number.parseInt(String(seasonLabel).slice(0, 4), 10) || new Date().getUTCFullYear();
 
   return {
     scoringType,
     rawScoringType: scoringTypeRaw,
+    scoringFormat,
     scoringMode,
     isOneWin,
+    isPoints,
+    isRoto,
+    pointWeights,
     categories: categories.length ? categories : ["FG%", "FT%", "3PTM", "PTS", "REB", "AST", "ST", "BLK", "TO"],
     rosterPositions: rosterPositions.length
       ? rosterPositions
@@ -595,10 +630,11 @@ function parseSettingsHtml(html, leagueId, seasonLabel) {
   };
 }
 
-function parseHomeHtml(html, leagueId) {
+function parseHomeHtml(html, leagueId, settings = {}) {
   const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   const leagueName = parseLeagueName($, leagueId);
+  const isRoto = Boolean(settings?.isRoto);
 
   const teams = [];
   for (const tbl of tables) {
@@ -606,7 +642,13 @@ function parseHomeHtml(html, leagueId) {
     const hdr = tbl[0].map((c) => normHeader(c.text));
     const idxTeam = hdr.findIndex((h) => h === "TEAM");
     const idxWlt = hdr.findIndex((h) => h === "W-L-T" || h === "RECORD");
-    if (idxTeam < 0 || idxWlt < 0) continue;
+    let idxRotoPts = hdr.findIndex((h) => h === "TOTALPTS" || h === "TOTAL" || h === "TOT" || h === "POINTS");
+    if (idxRotoPts < 0 && isRoto) {
+      idxRotoPts = hdr.lastIndexOf("PTS");
+    }
+    if (idxTeam < 0) continue;
+    if (!isRoto && idxWlt < 0) continue;
+    if (isRoto && idxWlt < 0 && idxRotoPts < 0) continue;
 
     const idxRank = hdr.findIndex((h) => h === "RANK" || h === "#");
     const idxPct = hdr.findIndex((h) => h === "PCT" || h === "WIN%");
@@ -614,15 +656,30 @@ function parseHomeHtml(html, leagueId) {
     const idxLast = hdr.findIndex((h) => h.includes("LAST"));
     const idxWaiver = hdr.findIndex((h) => h === "WAIVER" || h === "WAV");
     const idxMoves = hdr.findIndex((h) => h === "MOVES");
+    const idxPf = hdr.findIndex((h) => h === "PF" || h === "PTSFOR" || h === "POINTSFOR");
+    const idxPa = hdr.findIndex((h) => h === "PA" || h === "PTSAGAINST" || h === "POINTSAGAINST");
+    const idxChg = hdr.findIndex((h) => h === "CHG" || h === "CHANGE");
+
+    const statCols = [];
+    if (isRoto) {
+      hdr.forEach((h, idx) => {
+        if (idx === idxRotoPts) return;
+        const st = STAT_HEADER_MAP[h];
+        if (st) statCols.push({ idx, stat: st });
+      });
+    }
 
     for (let r = 1; r < tbl.length; r++) {
       const row = tbl[r];
-      if (row.length < Math.max(idxTeam, idxWlt) + 1) continue;
+      if (row.length <= idxTeam) continue;
       const tid = extractTeamId(row[idxTeam].links, leagueId);
       if (tid == null) continue;
-      const wltText = row[idxWlt].text.trim();
-      if (!/^\d+-\d+-\d+$/.test(wltText)) continue;
-      const [wins, losses, ties] = wltText.split("-").map((n) => Number.parseInt(n, 10));
+      let wins = 0, losses = 0, ties = 0;
+      if (!isRoto && idxWlt >= 0 && idxWlt < row.length) {
+        const wltText = row[idxWlt].text.trim();
+        if (!/^\d+-\d+-\d+$/.test(wltText)) continue;
+        [wins, losses, ties] = wltText.split("-").map((n) => Number.parseInt(n, 10));
+      }
       const rank = idxRank >= 0 ? (parseIntVal(row[idxRank].text) || r) : r;
       const pct = idxPct >= 0 ? (parseFloatVal(row[idxPct].text) ?? 0) : 0;
       const gbRaw = idxGb >= 0 ? row[idxGb].text.trim() : "";
@@ -630,8 +687,19 @@ function parseHomeHtml(html, leagueId) {
       const lastWeek = idxLast >= 0 ? row[idxLast].text.trim() : "0-0-0";
       const waiver = idxWaiver >= 0 ? (parseIntVal(row[idxWaiver].text) ?? 0) : 0;
       const moves = idxMoves >= 0 ? (parseIntVal(row[idxMoves].text) ?? 0) : 0;
+      const pointsFor = idxPf >= 0 && idxPf < row.length ? parseFloatVal(row[idxPf].text) : null;
+      const pointsAgainst = idxPa >= 0 && idxPa < row.length ? parseFloatVal(row[idxPa].text) : null;
+      const rotoPoints = isRoto && idxRotoPts >= 0 && idxRotoPts < row.length ? parseFloatVal(row[idxRotoPts].text) : null;
+      const rotoChange = isRoto && idxChg >= 0 && idxChg < row.length ? (parseFloatVal(row[idxChg].text) ?? 0) : 0;
       const name = cleanText(row[idxTeam].text) || `Team ${tid}`;
       const logo = safeHttpUrl(row[idxTeam].img || "", ALLOWED_LOGO_HOSTS);
+      const stats = {};
+      for (const sc of statCols) {
+        if (sc.idx < row.length) {
+          const val = parseFloatVal(row[sc.idx].text);
+          if (val != null) stats[sc.stat.key] = val;
+        }
+      }
 
       teams.push({
         id: tid,
@@ -645,9 +713,13 @@ function parseHomeHtml(html, leagueId) {
         lastWeek,
         waiver,
         moves,
+        pointsFor,
+        pointsAgainst,
+        rotoPoints,
+        rotoChange,
         logo,
         yahooTeamUrl: safeHttpUrl(`${YAHOO_BASE}/${leagueId}/${tid}`, ALLOWED_YAHOO_HOSTS),
-        stats: {},
+        stats,
         catRecords: {},
         keepers: [],
         roster: [],
@@ -896,10 +968,33 @@ function parseFaPageHtml(html) {
   return out;
 }
 
-function parseMatchupBoxscoreHtml(html, pairing, categories) {
+function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false) {
   const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   const activeLabels = new Set((categories || []).map((x) => normHeader(x)));
+
+  if (isPoints) {
+    // Try extracting total Fantasy Points from matchup scoreboard or summary table
+    const scoreCandidates = [];
+    $("[class*='Fz-xxxl'], [class*='score'], .TeamScore").each((_, el) => {
+      const v = parseFloatVal(cleanText($(el).text()));
+      if (v != null && v >= 0 && v < 10000) scoreCandidates.push(v);
+    });
+    if (scoreCandidates.length >= 2) {
+      return {
+        week: pairing.week,
+        teamAId: pairing.teamAId,
+        teamBId: pairing.teamBId,
+        scoreA: scoreCandidates[0],
+        scoreB: scoreCandidates[1],
+        ties: 0,
+        gamesRemA: 0,
+        gamesRemB: 0,
+        liveStatsA: null,
+        liveStatsB: null,
+      };
+    }
+  }
 
   for (const tbl of tables) {
     if (tbl.length < 3) continue;
@@ -1159,7 +1254,7 @@ async function fetchPublicYahooLeague(leagueId) {
   }
 
   const settings = parseSettingsHtml(settingsRes.html, leagueId, seasonLabel);
-  const home = parseHomeHtml(homeRes.html, leagueId);
+  const home = parseHomeHtml(homeRes.html, leagueId, settings);
   const teams = home.teams.sort((a, b) => a.rank - b.rank);
   const leagueName = home.leagueName || settings.leagueName || `Yahoo League ${leagueId}`;
   settings.numTeams = teams.length;
@@ -1167,10 +1262,14 @@ async function fetchPublicYahooLeague(leagueId) {
     settings.playoffTeams = Math.min(6, Math.max(2, Math.floor(teams.length / 2)));
   }
 
-  // Fetch H2H totals & category records in parallel
+  // Fetch H2H totals & category records (skipped for Rotisserie; records skipped for Points)
   const [totalsRes, recordsRes] = await Promise.all([
-    fetchYahooHtml(`${baseUrl}/headtoheadstats?pt=P&type=stats`).catch(() => ({ html: "" })),
-    fetchYahooHtml(`${baseUrl}/headtoheadstats?pt=P&type=record`).catch(() => ({ html: "" })),
+    settings.isRoto
+      ? Promise.resolve({ html: "" })
+      : fetchYahooHtml(`${baseUrl}/headtoheadstats?pt=P&type=stats`).catch(() => ({ html: "" })),
+    (settings.isRoto || settings.isPoints)
+      ? Promise.resolve({ html: "" })
+      : fetchYahooHtml(`${baseUrl}/headtoheadstats?pt=P&type=record`).catch(() => ({ html: "" })),
   ]);
 
   const totalsParsed = totalsRes.html
@@ -1216,29 +1315,32 @@ async function fetchPublicYahooLeague(leagueId) {
     }
   });
 
-  const matchupsTask = mapWithConcurrency(home.activePairings, 4, async (pair) => {
-    const matchupUrl = safeHttpUrl(`${baseUrl}/matchup?week=${pair.week}&mid1=${pair.teamAId}&mid2=${pair.teamBId}`, ALLOWED_YAHOO_HOSTS);
-    try {
-      const r = await fetchYahooHtml(matchupUrl);
-      const parsed = parseMatchupBoxscoreHtml(r.html, pair, settings.categories);
-      if (parsed) return { ...parsed, matchupUrl };
-    } catch {
-      // Fallback to pairing-only below
-    }
-    return {
-      week: pair.week,
-      teamAId: pair.teamAId,
-      teamBId: pair.teamBId,
-      scoreA: 0,
-      scoreB: 0,
-      ties: 0,
-      gamesRemA: 0,
-      gamesRemB: 0,
-      liveStatsA: null,
-      liveStatsB: null,
-      matchupUrl,
-    };
-  });
+  const matchupsTask = settings.isRoto
+    ? Promise.resolve([])
+    : mapWithConcurrency(home.activePairings, 4, async (pair) => {
+        const matchupUrl = safeHttpUrl(`${baseUrl}/matchup?week=${pair.week}&mid1=${pair.teamAId}&mid2=${pair.teamBId}`, ALLOWED_YAHOO_HOSTS);
+        try {
+          const r = await fetchYahooHtml(matchupUrl);
+          const parsed = parseMatchupBoxscoreHtml(r.html, pair, settings.categories, settings.isPoints);
+          if (parsed) return { ...parsed, matchupUrl, isPointsMatchup: Boolean(settings.isPoints) };
+        } catch {
+          // Fallback to pairing-only below
+        }
+        return {
+          week: pair.week,
+          teamAId: pair.teamAId,
+          teamBId: pair.teamBId,
+          scoreA: 0,
+          scoreB: 0,
+          ties: 0,
+          gamesRemA: 0,
+          gamesRemB: 0,
+          liveStatsA: null,
+          liveStatsB: null,
+          matchupUrl,
+          isPointsMatchup: Boolean(settings.isPoints),
+        };
+      });
 
   const txTask = fetchYahooHtml(`${baseUrl}/transactions`)
     .then((r) => parseTransactionsHtml(r.html, leagueId, teams))
@@ -1257,7 +1359,9 @@ async function fetchPublicYahooLeague(leagueId) {
     }
   }
 
-  const missingTotals = teams.filter((t) => Object.keys(t.stats || {}).length < 4).length;
+  const missingTotals = (settings.isRoto || settings.isPoints)
+    ? 0
+    : teams.filter((t) => Object.keys(t.stats || {}).length < 4).length;
   const partialData = failedRosters > 0 || missingTotals > 0;
   if (failedRosters >= Math.ceil(teams.length / 2) && missingTotals >= Math.ceil(teams.length / 2)) {
     throw new LeagueError(

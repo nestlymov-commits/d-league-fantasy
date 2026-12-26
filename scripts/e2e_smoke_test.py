@@ -60,7 +60,7 @@ def main() -> None:
                 lambda msg: console_errors.append(msg.text)
                 if msg.type == "error"
                 and "fonts.googleapis.com" not in msg.text
-                and not (expect_422["on"] and "422" in msg.text)
+                and not (expect_422["on"] and ("422" in msg.text or "404" in msg.text))
                 else None,
             )
 
@@ -603,26 +603,110 @@ def main() -> None:
             else:
                 print("  [OK] multiLeague:localStorage_isolated")
 
-            # Verify Points league 422 error UX inside modal
+            # Verify H2H Points league (#888888)
+            pts_payload = _json.loads(_json.dumps(mock_payload))
+            pts_payload["data"]["meta"]["leagueId"] = "888888"
+            pts_payload["data"]["meta"]["leagueName"] = "Mock Points League"
+            pts_payload["data"]["settings"].update({
+                "scoringType": "Head-to-Head - Points",
+                "scoringFormat": "h2h_points",
+                "isPoints": True,
+                "isRoto": False,
+                "pointWeights": {"pts": 1, "reb": 1.2, "ast": 1.5, "st": 3, "blk": 3, "to": -1},
+            })
+            pts_payload["data"]["week9Matchups"][0].update({"scoreA": 812.5, "scoreB": 765.0, "ties": 0, "isPointsMatchup": True})
             page.route(
                 "**/api/league?id=888888*",
-                lambda route: route.fulfill(
-                    status=422,
-                    content_type="application/json",
-                    body=_json.dumps({"error": "UNSUPPORTED_SCORING", "message": "此聯盟賽制為「Head-to-Head - Points」，僅支援 Categories。"}),
-                ),
+                lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(pts_payload)),
             )
-            expect_422["on"] = True
             page.click("#openLeagueModalBtn")
             page.wait_for_timeout(150)
             page.fill("#leagueIdInput", "888888")
             page.click("#submitLeagueBtn")
             page.wait_for_timeout(250)
+            if "H2H Points" not in page.inner_text("#brandLeagueSub"):
+                content_errors.append("[multiLeague:points] brand sub missing H2H Points")
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(180)
+            check_view("multiLeague:points:today")
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(180)
+            page.click('#leagueSubSwitch button[data-lsub="standings"]')
+            page.wait_for_timeout(180)
+            if "聯盟積分權重規則卡" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:points:standings] missing Points Scoring card")
+            check_view("multiLeague:points:standings")
+            page.click('#leagueSubSwitch button[data-lsub="matchups"]')
+            page.wait_for_timeout(180)
+            if "FPTS" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:points:matchups] missing FPTS label")
+            check_view("multiLeague:points:matchups")
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            page.click('#analyticsModeSwitch button[data-amode="zscore"]')
+            page.wait_for_timeout(200)
+            if "FPTS/G 積分價值排行" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:points:zscore] missing FPTS/G leaderboard")
+            check_view("multiLeague:points:zscore")
+
+            # Verify Rotisserie (Roto) league (#777777)
+            roto_payload = _json.loads(_json.dumps(mock_payload))
+            roto_payload["data"]["meta"]["leagueId"] = "777777"
+            roto_payload["data"]["meta"]["leagueName"] = "Mock Roto League"
+            roto_payload["data"]["settings"].update({
+                "scoringType": "Rotisserie (8-Cat)",
+                "scoringFormat": "roto",
+                "isPoints": False,
+                "isRoto": True,
+            })
+            roto_payload["data"]["week9Matchups"] = []
+            for idx, tm in enumerate(roto_payload["data"]["teams"]):
+                tm["rotoPoints"] = 72 - idx * 4
+            page.route(
+                "**/api/league?id=777777*",
+                lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(roto_payload)),
+            )
+            page.click("#openLeagueModalBtn")
+            page.wait_for_timeout(150)
+            page.fill("#leagueIdInput", "777777")
+            page.click("#submitLeagueBtn")
+            page.wait_for_timeout(250)
+            if "Rotisserie" not in page.inner_text("#brandLeagueSub"):
+                content_errors.append("[multiLeague:roto] brand sub missing Rotisserie")
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(180)
+            if "Roto 總積分領先榜" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:roto:today] missing Roto top 4 leaderboard")
+            check_view("multiLeague:roto:today")
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(200)
+            roto_txt = page.inner_text("#appRoot")
+            if "Rotisserie 總積分矩陣" not in roto_txt or "單項追分距離雷達" not in roto_txt:
+                content_errors.append("[multiLeague:roto:standings] missing Roto matrix or climb radar")
+            if page.locator("#leagueSubSwitch").count() != 0:
+                content_errors.append("[multiLeague:roto] matchup sub-switch should be hidden in Roto")
+            check_view("multiLeague:roto:standings")
+
+            # Verify 404 private/not-found error UX inside modal (#666666)
+            page.route(
+                "**/api/league?id=666666*",
+                lambda route: route.fulfill(
+                    status=404,
+                    content_type="application/json",
+                    body=_json.dumps({"error": "PRIVATE_OR_NOT_FOUND", "message": "此 Yahoo 聯盟尚未公開或找不到該 ID。"}),
+                ),
+            )
+            expect_422["on"] = True
+            page.click("#openLeagueModalBtn")
+            page.wait_for_timeout(150)
+            page.fill("#leagueIdInput", "666666")
+            page.click("#submitLeagueBtn")
+            page.wait_for_timeout(250)
             expect_422["on"] = False
-            if "僅支援 Categories" not in page.inner_text("#leagueModalStatus"):
-                content_errors.append("[multiLeague:points_error] missing error message in modal")
+            if "尚未公開" not in page.inner_text("#leagueModalStatus"):
+                content_errors.append("[multiLeague:private_error] missing error message in modal")
             else:
-                print("  [OK] multiLeague:points_422_error_ui")
+                print("  [OK] multiLeague:private_404_error_ui")
             page.click("#closeLeagueModalBtn")
             page.wait_for_timeout(120)
 
