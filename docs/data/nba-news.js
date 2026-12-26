@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 21:53 (TST)",
+  "updatedAt": "2026-12-26 22:47 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -12,11 +12,11 @@ window.__DLEAGUE_NEWS__ = {
   "items": [
     {
       "source": "CBS Sports",
-      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
       "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
       "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "publishedAt": "12/26 14:53",
-      "ts": 1798267997.0,
+      "publishedAt": "12/26 22:14",
+      "ts": 1798294476.0,
       "category": "lineup",
       "matchedPlayers": [
         {
