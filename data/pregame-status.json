@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 04:34 (TST)",
+  "updatedAt": "2026-12-27 05:39 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
     "finished": 1,
-    "live": 0,
-    "upcoming": 7,
-    "label": "12/26 GAMES · 1/8 已完賽"
+    "live": 1,
+    "upcoming": 6,
+    "label": "12/26 GAMES · 1 完賽 · 1 進行中 / 共 8 場"
   },
   "playingTeams": [
     "ATL",
@@ -45,10 +45,10 @@
       "away": "CHA",
       "home": "ATL",
       "tipoffTst": "12/27 04:30",
-      "state": "pre",
-      "detail": "12/26 - 3:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "Halftime",
+      "awayScore": "62",
+      "homeScore": "66",
       "ts": 1798317000.0
     },
     {
@@ -455,13 +455,29 @@
     ]
   },
   "summary": {
-    "totalInjuries": 108,
-    "playingTodayInjuries": 66,
-    "playingTodayRostered": 29,
-    "hoverIndexedPlayers": 122,
+    "totalInjuries": 107,
+    "playingTodayInjuries": 65,
+    "playingTodayRostered": 28,
+    "hoverIndexedPlayers": 123,
     "lastNightGames": 5
   },
   "injuries": [
+    {
+      "player": "Jusuf Nurkić",
+      "yahooId": "5327",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 156,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 05:14",
+      "ts": 1798319640.0,
+      "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
+    },
     {
       "player": "Darryn Peterson",
       "yahooId": "10590",
@@ -573,38 +589,6 @@
       "updatedAt": "12/26 09:43",
       "ts": 1798249380.0,
       "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
-    },
-    {
-      "player": "Lauri Markkanen",
-      "yahooId": "5769",
-      "nbaTeam": "UTA",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 65,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/26 08:21",
-      "ts": 1798244460.0,
-      "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
-    },
-    {
-      "player": "Jusuf Nurkić",
-      "yahooId": "5327",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 156,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/26 08:15",
-      "ts": 1798244100.0,
-      "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
     },
     {
       "player": "Collin Gillespie",
@@ -2192,6 +2176,25 @@
     }
   ],
   "hoverByPlayer": {
+    "jusuf nurkić": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 05:14",
+        "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 09:14",
+          "title": "Jusuf Nurkic: Out Saturday",
+          "summary": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580"
+        }
+      ]
+    },
     "darryn peterson": {
       "pregame": {
         "status": "Out",
@@ -2200,7 +2203,16 @@
         "updatedAt": "12/27 04:06",
         "comment": "Peterson (adductor) will be re-evaluated in one week."
       },
-      "news": []
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 20:06",
+          "title": "Darryn Peterson: Will be re-evaluated in one week",
+          "summary": "Peterson (adductor) will be re-evaluated in one week. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/darryn-peterson-6924"
+        }
+      ]
     },
     "coby white": {
       "pregame": {
@@ -2210,16 +2222,7 @@
         "updatedAt": "12/27 03:42",
         "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 19:42",
-          "title": "Coby White: Won't play Sunday",
-          "summary": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
-        }
-      ]
+      "news": []
     },
     "grayson allen": {
       "pregame": {
@@ -2229,16 +2232,7 @@
         "updatedAt": "12/27 03:03",
         "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 19:04",
-          "title": "Grayson Allen: Won't play Saturday",
-          "summary": "Allen (knee) has been ruled out for Saturday's game at Atlanta. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454"
-        }
-      ]
+      "news": []
     },
     "caleb wilson": {
       "pregame": {
@@ -2248,7 +2242,16 @@
         "updatedAt": "12/27 01:38",
         "comment": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/27 04:35",
+          "title": "Caleb Wilson Upgraded To Probable For Saturday Return",
+          "summary": "Chicago Bulls rookie forward Caleb Wilson has been upgraded to play on Saturday when his team hosts the Detroit Pistons. Wilson has been out since November 11 when he fractured his right hand in a loss to the San Antonio Spurs. Wilson had started Chicago's fir",
+          "url": "https://basketball.realgm.com/wiretap/289112/Caleb-Wilson-Upgraded-To-Probable-For-Saturday-Return"
+        }
+      ]
     },
     "anthony davis": {
       "pregame": {
@@ -2277,26 +2280,6 @@
         "playingToday": true,
         "updatedAt": "12/26 09:43",
         "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
-      },
-      "news": []
-    },
-    "lauri markkanen": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/26 08:21",
-        "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
-      },
-      "news": []
-    },
-    "jusuf nurkić": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/26 08:15",
-        "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
       },
       "news": []
     },
@@ -2914,14 +2897,6 @@
           "title": "Spencer Jones Reaggravated Left Thumb Injury",
           "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
           "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 14:31",
-          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
-          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
-          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
         }
       ]
     },
@@ -2943,12 +2918,12 @@
           "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
         },
         {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 14:31",
-          "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
-          "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
-          "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -3385,6 +3360,32 @@
       },
       "news": []
     },
+    "chucky hepburn": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/27 04:49",
+          "title": "Jazz Waive Kobe Bufkin; Set To Sign Chucky Hepburn",
+          "summary": "The Utah Jazz have waived guard Kobe Bufkin from his two-way contract. Utah is set to sign guard Chucky Hepburn to the now open two-way spot. In 14 G League games with the Salt Lake City Stars, Bufkin averaged 19.9 points, 3.3 rebounds and 4.6 assists per game",
+          "url": "https://basketball.realgm.com/wiretap/289113/Jazz-Waive-Kobe-Bufkin;-Set-To-Sign-Chucky-Hepburn"
+        }
+      ]
+    },
+    "kobe bufkin": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/27 04:49",
+          "title": "Jazz Waive Kobe Bufkin; Set To Sign Chucky Hepburn",
+          "summary": "The Utah Jazz have waived guard Kobe Bufkin from his two-way contract. Utah is set to sign guard Chucky Hepburn to the now open two-way spot. In 14 G League games with the Salt Lake City Stars, Bufkin averaged 19.9 points, 3.3 rebounds and 4.6 assists per game",
+          "url": "https://basketball.realgm.com/wiretap/289113/Jazz-Waive-Kobe-Bufkin;-Set-To-Sign-Chucky-Hepburn"
+        }
+      ]
+    },
     "karl-anthony towns": {
       "pregame": null,
       "news": [
@@ -3434,9 +3435,9 @@
           "category": "news",
           "source": "RealGM",
           "publishedAt": "12/27 00:24",
-          "title": "Victor Wembanyama Says Losing Finals Left 'Definitely Big Scars'",
+          "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
           "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
-          "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-Losing-Finals-Left-Definitely-Big-Scars"
+          "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-NBA-Finals-Loss-To-Knicks-Left-Definitely-Big-Scars"
         }
       ]
     },
@@ -3450,61 +3451,45 @@
           "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
           "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/24 20:54",
-          "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
-          "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
-          "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
         }
       ]
     },
-    "yaxel lendeborg": {
+    "alex sarr": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 20:46",
+          "title": "Alex Sarr: Stuffs stat sheet in victory",
+          "summary": "Sarr supplied 24 points (10-18 FG, 4-7 3Pt, 0-3 FT), 10 rebounds, four blocks and four steals across 32 minutes in Saturday's 123-113 win over Portland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240"
+        }
+      ]
+    },
+    "lauri markkanen": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 09:17",
+          "title": "Lauri Markkanen: Good to go Saturday",
+          "summary": "Markkanen (calf) is available for Saturday's game against Indiana. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
+        }
+      ]
+    },
+    "ja morant": {
       "pregame": null,
       "news": [
         {
           "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/26 18:56",
-          "title": "Yaxel Lendeborg: Flashes triple-double potential",
-          "summary": "Lendeborg notched 15 points (6-11 FG, 1-4 3Pt, 2-4 FT), seven rebounds, eight assists and one steal across 36 minutes during Friday's 116-108 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562"
-        }
-      ]
-    },
-    "brandin podziemski": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 18:52",
-          "title": "Brandin Podziemski: Continues productive scoring stretch",
-          "summary": "Podziemski logged 16 points (5-11 FG, 3-7 3Pt, 3-4 FT), five rebounds, three assists and two steals over 34 minutes during Friday's 116-108 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
-        }
-      ]
-    },
-    "stephen curry": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 18:47",
-          "title": "Stephen Curry: Scores 23 despite six turnovers",
-          "summary": "Curry ended Friday's 116-108 loss to the Nuggets with 23 points (6-13 FG, 4-10 3Pt, 7-7 FT), three rebounds, two assists and one block in 30 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:09",
-          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
-          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
-          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
+          "publishedAt": "12/26 09:00",
+          "title": "Ja Morant: Drops 35 points in return",
+          "summary": "Morant tallied 35 points (12-26 FG, 3-8 3Pt, 8-9 FT), eight rebounds and nine assists over 36 minutes in Saturday's 123-113 loss to the Wizards. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ja-morant-4761"
         }
       ]
     },
@@ -3576,16 +3561,16 @@
         }
       ]
     },
-    "jamal murray": {
+    "stephen curry": {
       "pregame": null,
       "news": [
         {
-          "category": "news",
+          "category": "injury",
           "source": "RealGM",
-          "publishedAt": "12/24 20:54",
-          "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
-          "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
-          "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
+          "publishedAt": "12/24 21:09",
+          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
+          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
+          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-27 05:18 (TST)",
+  "capturedAt": "2026-12-27 05:38 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -21,14 +21,14 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.438,
+        "fgPct": 0.446,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.8,
         "tpm": 22,
-        "pts": 258,
-        "reb": 114,
-        "ast": 49,
+        "pts": 264,
+        "reb": 117,
+        "ast": 51,
         "st": 16,
         "blk": 7,
         "to": 35
@@ -63,15 +63,15 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.457,
+        "fgPct": 0.458,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.754,
         "tpm": 36,
-        "pts": 441,
+        "pts": 445,
         "reb": 157,
-        "ast": 91,
-        "st": 26,
+        "ast": 94,
+        "st": 27,
         "blk": 38,
         "to": 58
       },
@@ -105,31 +105,31 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.454,
+        "fgPct": 0.456,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.742,
-        "tpm": 50,
-        "pts": 393,
-        "reb": 153,
-        "ast": 77,
+        "tpm": 51,
+        "pts": 398,
+        "reb": 154,
+        "ast": 78,
         "st": 30,
         "blk": 17,
-        "to": 55
+        "to": 56
       },
       "statsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.484,
+        "fgPct": 0.489,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.773,
-        "tpm": 36,
-        "pts": 303,
-        "reb": 110,
+        "ftPct": 0.779,
+        "tpm": 37,
+        "pts": 310,
+        "reb": 112,
         "ast": 105,
         "st": 21,
-        "blk": 10,
+        "blk": 11,
         "to": 43
       }
     },
@@ -231,7 +231,7 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.48,
+        "fgPct": 0.476,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.762,
@@ -2087,5 +2087,5 @@
     }
   ],
   "currentWeek": 9,
-  "matchupsUpdatedAt": "2026-12-27 05:18 (TST)"
+  "matchupsUpdatedAt": "2026-12-27 05:38 (TST)"
 }
