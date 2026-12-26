@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 15:00 (TST)",
+  "updatedAt": "2026-12-26 16:43 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
@@ -455,10 +455,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 111,
+    "totalInjuries": 110,
     "playingTodayInjuries": 68,
     "playingTodayRostered": 29,
-    "hoverIndexedPlayers": 127,
+    "hoverIndexedPlayers": 126,
     "lastNightGames": 5
   },
   "injuries": [
@@ -1791,22 +1791,6 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
-      "player": "Draymond Green",
-      "yahooId": "5069",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 246,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/26 12:22",
-      "ts": 1798258920.0,
-      "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
-    },
-    {
       "player": "Jaylen Clark",
       "yahooId": "10086",
       "nbaTeam": "MIN",
@@ -3137,16 +3121,6 @@
         "playingToday": false,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-      },
-      "news": []
-    },
-    "draymond green": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/26 12:22",
-        "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
       },
       "news": []
     },
