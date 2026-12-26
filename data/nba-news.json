@@ -1,14 +1,32 @@
 {
-  "updatedAt": "2026-12-26 11:57 (TST)",
+  "updatedAt": "2026-12-26 12:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 23,
-  "faHits": 9,
+  "totalItems": 40,
+  "rosteredHits": 22,
+  "faHits": 11,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Winners and losers of NBA's Christmas slate: Thunder take down Timberwolves; LeBron James wins in return to LA",
+      "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+      "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+      "publishedAt": "12/26 12:01",
+      "ts": 1798257715.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
@@ -156,6 +174,40 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Draymond Green: Returns to Friday's contest",
+      "summary": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/draymond-green-3299",
+      "publishedAt": "12/25 16:23",
+      "ts": 1798186980.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 246
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Draymond Green: Heads to locker room Friday",
+      "summary": "Green (undisclosed) exited Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/draymond-green-3299",
+      "publishedAt": "12/25 16:01",
+      "ts": 1798185660.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 246
+        }
+      ],
+      "scope": "fa"
+    },
+    {
       "source": "RealGM",
       "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
       "summary": "Anthony Edwards has started on-court workouts and is looking to return sometime in mid-to-late January, sources told Shams Charania of ESPN. Edwards, who last played on October 26, underwent a minimally invasive procedure to alleviate right knee pain on Octobe",
@@ -225,42 +277,6 @@
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Lauri Markkanen: Questionable for Saturday",
-      "summary": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
-      "publishedAt": "12/25 12:22",
-      "ts": 1798172520.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Lauri Markkanen",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jusuf Nurkic: Questionable against Pacers",
-      "summary": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
-      "publishedAt": "12/25 12:16",
-      "ts": 1798172160.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jusuf Nurkić",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
