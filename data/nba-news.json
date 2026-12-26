@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26 12:57 (TST)",
+  "updatedAt": "2026-12-26 13:51 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 40,
-  "rosteredHits": 22,
-  "faHits": 11,
+  "totalItems": 41,
+  "rosteredHits": 26,
+  "faHits": 8,
   "items": [
     {
       "source": "CBS Sports",
@@ -175,37 +175,93 @@
     },
     {
       "source": "Rotowire",
-      "title": "Draymond Green: Returns to Friday's contest",
-      "summary": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/draymond-green-3299",
-      "publishedAt": "12/25 16:23",
-      "ts": 1798186980.0,
+      "title": "Jayson Tatum: Dominates is crushing win",
+      "summary": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+      "publishedAt": "12/25 17:36",
+      "ts": 1798191360.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 246
+          "player": "Jayson Tatum",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
         }
       ],
-      "scope": "fa"
+      "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Draymond Green: Heads to locker room Friday",
-      "summary": "Green (undisclosed) exited Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/draymond-green-3299",
-      "publishedAt": "12/25 16:01",
-      "ts": 1798185660.0,
+      "title": "Jaden McDaniels: Leads Minnesota in scoring Friday",
+      "summary": "McDaniels finished with 22 points (10-19 FG, 2-3 3Pt), five rebounds, three assists and one steal over 36 minutes in Friday's 114-107 loss to Oklahoma City. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaden-mcdaniels-5221",
+      "publishedAt": "12/25 17:34",
+      "ts": 1798191240.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 246
+          "player": "Jaden McDaniels",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
-      "scope": "fa"
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Klay Thompson: Season-low two points",
+      "summary": "Thompson registered two points (1-7 FG, 0-4 3Pt), two rebounds, two assists and one steal over 19 minutes during Friday's 131-85 loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
+      "publishedAt": "12/25 17:31",
+      "ts": 1798191060.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Klay Thompson",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Shai Gilgeous-Alexander: Leads Thunder to Christmas win",
+      "summary": "Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and three blocks across 38 minutes in Friday's 114-107 victory over Minnesota. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
+      "publishedAt": "12/25 17:27",
+      "ts": 1798190820.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Shai Gilgeous-Alexander",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "OG Anunoby: Another poor performance Friday",
+      "summary": "Anunoby amassed eight points (4-12 FG, 0-5 3Pt), six rebounds, three assists, one block and one steal in 36 minutes during Friday's 93-91 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
+      "publishedAt": "12/25 17:23",
+      "ts": 1798190580.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "OG Anunoby",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -224,59 +280,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Available to play Friday",
-      "summary": "Curry (elbow) is available for Friday's game against the Nuggets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/25 14:21",
-      "ts": 1798179660.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Darius Garland: Sidelined for Saturday",
-      "summary": "Garland (ankle) is listed as out for Saturday's game versus Memphis. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "publishedAt": "12/25 13:44",
-      "ts": 1798177440.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Darius Garland",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alex Caruso: Starting versus Minnesota",
-      "summary": "Caruso will start Friday's game against the Timberwolves, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
-      "publishedAt": "12/25 12:46",
-      "ts": 1798173960.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Alex Caruso",
-          "status": "fa",
-          "rank": 119
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "RealGM",
@@ -710,6 +713,24 @@
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
+      "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
+      "publishedAt": "12/23 02:14",
+      "ts": 1797963278.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Josh Hart",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
     }
   ]
 }
