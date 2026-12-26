@@ -429,6 +429,18 @@ def main() -> None:
                             "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/999999/matchup?week=10&mid1=1&mid2=2",
                         }
                     ],
+                    "transactions": [
+                        {
+                            "type": "add_drop",
+                            "timestamp": "Dec 26, 2:15 pm",
+                            "teamId": 1,
+                            "teamName": "Mock Team 1",
+                            "teams": [{"teamId": 1, "teamName": "Mock Team 1"}],
+                            "moves": [
+                                {"action": "add", "player": "Malik Monk", "yahooId": "7001", "nbaTeam": "SAC", "positions": "PG,SG", "status": "", "source": "From FA"},
+                            ],
+                        }
+                    ],
                     "trades": [], "tradedPicks": [], "weeklyMatchups": [],
                     "leagueLore": None, "archivedSeasons": [], "multiYearKeepers": [],
                     "faPool": {
@@ -485,18 +497,39 @@ def main() -> None:
 
             page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(200)
-            sched_btn = page.locator('#waiverSubTabSwitch button[data-wtab="schedule"]')
-            if sched_btn.count() > 0:
-                sched_btn.click()
+            w_switch_tab = page.locator('#marketSubSwitch button[data-msub="waivers"]')
+            if w_switch_tab.count() > 0:
+                w_switch_tab.click()
                 page.wait_for_timeout(200)
-                sc_txt = page.inner_text("#appRoot")
-                if "MARS" in sc_txt or "新波瀬輔" in sc_txt or "會長Jason" in sc_txt:
-                    content_errors.append("[multiLeague:schedule] leaked D-League teams into external playoffs table")
-                check_view("multiLeague:schedule:isolated")
+            if page.locator("#waiverSubTabSwitch").count() == 0:
+                content_errors.append("[multiLeague:market] waiverSubTabSwitch missing after switching to waivers")
+            for wsub in ("trends", "tx", "schedule"):
+                sub_btn = page.locator(f'#waiverSubTabSwitch button[data-wtab="{wsub}"]')
+                if sub_btn.count() > 0:
+                    sub_btn.click()
+                    page.wait_for_timeout(200)
+                    sc_txt = page.inner_text("#appRoot")
+                    for leaked in ("MARS", "新波瀬輔", "我只有七塊錢", "JANE DOE", "會長Jason", "D-League 歸屬", "D-League 抓放紀錄"):
+                        if leaked in sc_txt:
+                            content_errors.append(f"[multiLeague:{wsub}] leaked D-League token '{leaked}'")
+                    if wsub == "tx" and "Malik Monk" not in sc_txt:
+                        content_errors.append("[multiLeague:tx] missing mocked external transaction")
+                    if wsub == "schedule" and "W20" not in sc_txt:
+                        content_errors.append("[multiLeague:schedule] missing dynamic W20 playoff column")
+                    check_view(f"multiLeague:{wsub}:isolated")
             r_btn2 = page.locator('#marketSubSwitch button[data-msub="rosters"]')
             if r_btn2.count() > 0:
                 r_btn2.click()
                 page.wait_for_timeout(180)
+                buylow_btn = page.locator('#rosterViewSwitch button[data-rview="buylow"]')
+                if buylow_btn.count() > 0:
+                    buylow_btn.click()
+                    page.wait_for_timeout(200)
+                    bl_txt = page.inner_text("#appRoot")
+                    for leaked in ("新波瀬輔", "我只有七塊錢", "JANE DOE", "D-League 歸屬"):
+                        if leaked in bl_txt:
+                            content_errors.append(f"[multiLeague:buylow] leaked D-League token '{leaked}'")
+                    check_view("multiLeague:buylow:isolated")
                 all_btn = page.locator('#rosterViewSwitch button[data-rview="allnba"]')
                 if all_btn.count() > 0:
                     all_btn.click()
@@ -529,12 +562,39 @@ def main() -> None:
                 content_errors.append("[multiLeague:zscore] missing 8-Cat title")
             check_view("multiLeague:zscore:8cat")
 
+            # Verify dynamic Report Card modal filename & alt on external league
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(180)
+            page.click('#leagueSubSwitch button[data-lsub="matchups"]')
+            page.wait_for_timeout(180)
+            if page.locator("#openReportCardBtn").count() > 0:
+                page.click("#openReportCardBtn")
+                page.wait_for_timeout(250)
+                dl_attr = page.locator('#reportCardModal a[download]').get_attribute("download") or ""
+                if dl_attr != "league-999999-week10-report.png":
+                    content_errors.append(f"[multiLeague:reportCard] unexpected download filename: {dl_attr}")
+                else:
+                    print(f"  [OK] multiLeague:reportCard_filename ({dl_attr})")
+                page.click("#closeReportCardBtn")
+                page.wait_for_timeout(100)
+
             page.click('#mainTabs button[data-tab="keepers"]')
             page.wait_for_timeout(200)
             kp_txt = page.inner_text("#appRoot")
             if "五年歷屆冠軍名人堂" in kp_txt or "Yahoo 系統核心設定速查" not in kp_txt:
                 content_errors.append("[multiLeague:keepers] failed to hide D-League HoF on external league")
             check_view("multiLeague:keepers:external")
+
+            # Verify dynamic Glossary modal does NOT leak D-League copy on external league
+            page.click("#openGlossaryBtn")
+            page.wait_for_timeout(180)
+            gl_txt = page.inner_text("#glossaryModal")
+            if "專為台灣 D-League" in gl_txt or "Hoops Mock 8-Cat" not in gl_txt:
+                content_errors.append("[multiLeague:glossary] leaked D-League copy or missing dynamic league name")
+            else:
+                print("  [OK] multiLeague:glossary_dynamic")
+            page.click("#closeGlossaryModalBtn")
+            page.wait_for_timeout(100)
 
             # Verify localStorage isolation: external focus team 1 must NOT overwrite dleague_preferred_team_id
             ls_state = page.evaluate("() => ({ dleague: localStorage.getItem('dleague_preferred_team_id'), ext: localStorage.getItem('dleague_preferred_team_id_999999') })")

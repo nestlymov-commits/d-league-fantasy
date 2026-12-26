@@ -39,10 +39,15 @@
     "TD": { key: "td", label: "TD", short: "TD", lowerBetter: false, format: fmtIntCat },
     "FGM": { key: "fgm", label: "FGM", short: "FM", lowerBetter: false, format: fmtIntCat },
     "FGA": { key: "fga", label: "FGA", short: "FA", lowerBetter: false, format: fmtIntCat },
+    "FGMI": { key: "fgmi", label: "FGMI", short: "FI", lowerBetter: true, format: fmtIntCat },
     "FTM": { key: "ftm", label: "FTM", short: "TM", lowerBetter: false, format: fmtIntCat },
     "FTA": { key: "fta", label: "FTA", short: "TA", lowerBetter: false, format: fmtIntCat },
+    "FTMI": { key: "ftmi", label: "FTMI", short: "TI", lowerBetter: true, format: fmtIntCat },
     "3PTA": { key: "tpa", label: "3PTA", short: "3A", lowerBetter: false, format: fmtIntCat },
     "PF": { key: "pf", label: "PF", short: "PF", lowerBetter: true, format: fmtIntCat },
+    "MIN": { key: "min", label: "MIN", short: "MN", lowerBetter: false, format: fmtIntCat },
+    "TECH": { key: "tech", label: "TECH", short: "TC", lowerBetter: true, format: fmtIntCat },
+    "TF": { key: "tech", label: "TECH", short: "TC", lowerBetter: true, format: fmtIntCat },
   };
 
   let CATS = DEFAULT_CATS.slice();
@@ -275,10 +280,14 @@
     const numTeams = teams.length || Number(settings.numTeams) || 12;
     const playoffTeams = Number(settings.playoffTeams) || Math.min(6, Math.max(2, Math.floor(numTeams / 2)));
     const playoffWeeks = Array.isArray(settings.playoffWeeks) && settings.playoffWeeks.length ? settings.playoffWeeks : [21, 22, 23];
+    const isOneWin = Boolean(settings.isOneWin || settings.scoringMode === "h2h_one_win" || /\bone\s*win\b/i.test(settings.rawScoringType || settings.scoringType || ""));
+    const keeperEnabled = Boolean(settings.keeperEnabled || isDLeague);
     return {
       leagueId,
       leagueName: meta.leagueName || (isDLeague ? "D-League" : `Yahoo League ${leagueId}`),
       isDLeague,
+      isOneWin,
+      keeperEnabled,
       numTeams,
       catCount: CATS.length,
       catLabel: `${CATS.length}-Cat`,
@@ -353,7 +362,7 @@
         <div class="external-league-banner-info">
           <span class="pill pill-blue">🌐 公開聯盟 #${esc(rules.leagueId)}</span>
           <strong>${esc(rules.leagueName)}</strong>
-          <span class="pill pill-amber">${rules.numTeams} 隊 · ${esc(rules.catLabel)}</span>
+          <span class="pill pill-amber">${rules.numTeams} 隊 · ${esc(rules.catLabel)}${rules.isOneWin ? " · One Win" : ""}</span>
           <span class="pill pill-slate">${rules.starterSlots} 先發 / ${rules.benchSlots} BN / ${esc(rules.ilSlotSummary)}</span>
           <span class="muted-xs">${esc(cacheTxt)}</span>
         </div>
@@ -1355,7 +1364,7 @@
           ${focusTeam ? `
             <details class="mobile-collapse" ${isDesktop ? "open" : ""}>
               <summary>
-                <span>⚔️ Week ${meta.currentWeek} 全聯盟比分焦點（6 組）</span>
+                <span>⚔️ Week ${meta.currentWeek} 全聯盟比分焦點（${(week9Matchups || []).length} 組）</span>
                 <span class="mobile-collapse-hint"></span>
               </summary>
               <div class="section-head" style="margin-top:8px;">
@@ -1869,9 +1878,12 @@
     const wk = state.matchupWeek;
     const isLiveWeek = wk === curWk;
 
-    const weekChips = Array.from({ length: curWk }, (_, i) => curWk - i).map((w) =>
-      `<button class="week-chip ${wk === w ? "active" : ""} ${w === curWk ? "live" : ""}" data-mweek="${w}">Week ${w}</button>`
-    ).join("");
+    const hasWeeklyHistory = Array.isArray(weeklyMatchups) && weeklyMatchups.length > 0;
+    const weekChips = hasWeeklyHistory
+      ? Array.from({ length: curWk }, (_, i) => curWk - i).map((w) =>
+          `<button class="week-chip ${wk === w ? "active" : ""} ${w === curWk ? "live" : ""}" data-mweek="${w}">Week ${w}</button>`
+        ).join("")
+      : `<button class="week-chip active live" data-mweek="${curWk}">Week ${curWk}（即時）</button>`;
 
     let cardsHtml = "";
     if (isLiveWeek) {
@@ -2073,40 +2085,56 @@
     return `<details class="radar-table-fallback"><summary><span>${rules.catLabel} 數據對照表</span><span>▾</span></summary><table class="radar-mini-table"><thead><tr>${headCols}</tr></thead><tbody>${rows}</tbody></table></details>`;
   }
 
-  // ---------- FB GLOSSARY (術語辭典) ----------
-  const FB_GLOSSARY = [
-    { cat: "9-Cat 數據", term: "H2H 9-Cat（九項比拚制）", aka: "Head-to-Head 9 Categories", desc: "每週跟一位對手比 9 項數據（FG%、FT%、3PTM、PTS、REB、AST、ST、BLK、TO），贏一項拿 1 勝，週日結算例如 6-3-0。" },
-    { cat: "9-Cat 數據", term: "FG% / FT%（投籃／罰球命中率）", aka: "加權命中率", desc: "計算整週總進球 ÷ 總出手數（非每人平均值直接平均）。出手量大又準的球星（如 Jokić、SGA）對團隊命中率影響遠大於低出手替補。" },
-    { cat: "9-Cat 數據", term: "TO（失誤）", aka: "Turnovers · 越低越好", desc: "9-Cat 中唯一「越少越贏」的項目！持球核心失誤多容易拖累 TO，因此部分雙能衛在 9-Cat 價值會略低於 8-Cat。" },
-    { cat: "9-Cat 數據", term: "3PTM / ST / BLK", aka: "三分球／抄截／阻攻", desc: "最稀缺也最容易透過「撿人（Streaming）」在週五～週日搶翻盤的三大防守與外線比項。" },
-    { cat: "陣容與傷兵", term: "11 先發 + 2 BN + 2 IL", aka: "本盟 15 人名單", desc: "每天最多只能排 11 人上場賺數據；BN（板凳）不上場不算分，IL（傷兵名單）可放 2 名受傷球員騰出空間直接撿人。" },
-    { cat: "陣容與傷兵", term: "O / INJ / OFS（可進 IL）", aka: "Out / Injured / Out For Season", desc: "確定缺賽或報銷的標籤，Yahoo 允許直接放進 IL 格，不佔現役 13 人名額，還能免費補進 1 名健康球員。" },
-    { cat: "陣容與傷兵", term: "Q / D / GTD（不可進 IL）", aka: "Questionable / Doubtful / 賽前決定", desc: "出賽存疑狀態，Yahoo 系統不給放進 IL；若這類球員塞滿且剛好健康球員又佔著 IL，會鎖死你的撿人權限。" },
-    { cat: "陣容與傷兵", term: "NA（非現役）", aka: "Not Active / G-League", desc: "被下放發展聯盟或尚未登錄名單，不算傷兵也無法放進 IL。" },
-    { cat: "陣容與傷兵", term: "IL 鎖定警示", aka: "健康球員佔住 IL 格", desc: "原本受傷放進 IL 的球員康復後若沒移回現役名單，Yahoo 會暫時鎖住你的 Add/Drop 撿人按鈕，必須先清出空間。" },
-    { cat: "撿人與市場", term: "FA（自由球員）", aka: "Free Agent · 隨時秒撿", desc: "目前無人持有且過了保護期的球員，只要本週還有撿人次數，點下去立刻進陣容（Daily - Today 當日生效）。" },
-    { cat: "撿人與市場", term: "Waiver（讓渡保護期）", aka: "Continual Rolling List · 1 天", desc: "剛被其他 GM 丟掉的球員會進入 1 天 Waiver 保護期，需排隊競標（優先序用掉後會排到最後一名）。" },
-    { cat: "撿人與市場", term: "Streaming（補場撿人）", aka: "本盟每週上限 4 次", desc: "把名單最後 1～2 個輪替位拿來「短租」本週賽程好、有輕賽日出賽的 FA，用 4 次撿人配額換取最多額外上場次數。" },
-    { cat: "撿人與市場", term: "輕賽日（Light Night）", aka: "當日 NBA ≤ 6 場比賽", desc: "大多數球隊那天都不會排滿 11 個先發，在輕賽日撿人上場最不會跟主力撞期坐板凳。" },
-    { cat: "撿人與市場", term: "有效場次（Effective Games）", aka: "扣掉撞期與已開打", desc: "比「總場數」更準的指標！只算「還沒開打」且「你那天先發 11 格還有空位」的實際可上場數。" },
-    { cat: "撿人與市場", term: "ROS%（持有率）", aka: "Rostered %", desc: "Yahoo 全球聯盟有多少比例的隊伍持有該球員（例如 95% 代表幾乎人人必留的核心主力）。" },
-    { cat: "撿人與市場", term: "B2B（背靠背）", aka: "Back-to-Back", desc: "NBA 球隊連續兩天出賽；對需要搶週五～週日翻盤的補場撿人來說，B2B 球員一次就能賺兩天數據（但老將偶爾會輪休）。" },
-    { cat: "撿人與市場", term: "Next Man Up（替補上位）", aka: "傷兵受益雷達", desc: "當球隊主力 Out／Doubtful 時，同位置原本打替補的球員上場時間暴增，常能從 FA 撿到短期準先發數據。" },
-    { cat: "進階分析", term: "Z-Score（標準差價值）", aka: "高出聯盟平均幾個標準差", desc: "把得分、籃板、命中率等不同單位統一換成同一把尺：`0` 是聯盟平均，`+1.5` 以上屬頂尖球星，方便跨項目比較誰更全面。" },
-    { cat: "進階分析", term: "Punt（策略性放推）", aka: "棄 1～2 項換整體更強", desc: "刻意放棄最弱的 1～2 項（例如同時放掉 FT% 與 TO），把資源全押在剩下 7 項，追求每週穩定拿 6-3 或 7-2 勝。" },
-    { cat: "進階分析", term: "Minus 1（扣掉最弱 1 項）", aka: "去極值綜合排名", desc: "計算每位球員總價值時，自動幫他忽略最差的那一項數據（例如幫 Giannis 扣掉 FT%），看出他在放推陣容中的真實威力。" },
-    { cat: "進階分析", term: "All-Play（全聯盟逐隊模擬）", aka: "真實戰力指標", desc: "假設你每週同時跟其餘 11 隊對戰一次所累積的勝率，用來排除「剛好每週都撞到弱隊或大魔王」的賽程運氣。" },
-    { cat: "進階分析", term: "Schedule Luck（賽程運氣值）", aka: "實際勝場 − 期望勝場", desc: "正值代表對手常低潮、賺到幸運勝；負值代表數據其實很強，卻總是在對手爆發週輸球（苦主）。" },
-    { cat: "進階分析", term: "L7 / L14（近況熱度）", aka: "Last 7 / Last 14 Days", desc: "球員近 7 天與近 14 天的場均數據與 Z-Score，用來抓剛打出狀態的飆升股或找逢低買進（Buy-Low）目標。" },
-    { cat: "Keeper 與季後賽", term: "Keeper（保留球員與階梯代價）", aka: "每隊上限 2 名 · 嚴格輪次對應制", desc: "前季 R1 不可留；保留採階梯漲價（R2–3→R1、R4–6→R3、R7–9→R6、R10–13→R9、FA→R10，留 2 名 FA 則佔 R10＋R11），且手邊須有對應輪次選秀籤才可保留。" },
-    { cat: "Keeper 與季後賽", term: "NTR（橫刀奪愛機制）", aka: "季後賽 6 強專屬搶人權", desc: "上季晉級季後賽 6 隊可依名次（冠軍 #1 起）優先搶奪未晉級 6 隊季末名單中的球員；佔用 2 名總保留額度、不可交易轉讓累積，逾時未選視同放棄。" },
-    { cat: "Keeper 與季後賽", term: "Reseed（季後賽重排種子）", aka: "Week 21–23 · 前 6 名晉級", desc: "每輪季後賽結束後重新配對，讓第 1 種子永遠對上剩餘最低種子；若雙方打成平手，由種子序較高者勝出。" },
-  ];
+  // ---------- FB GLOSSARY (動態術語辭典) ----------
+  function buildGlossaryEntries(rules = getLeagueRules()) {
+    const hasTo = CATS.some((c) => c.key === "to");
+    const ilNote = rules.hasIlPlus
+      ? `本盟設有 ${rules.ilSlotSummary}（IL 僅可放 O/INJ/OFS，IL+ 可額外放入 Q/D/GTD）。`
+      : `IL（傷兵名單）可放 ${rules.ilSlots} 名受傷球員騰出空間直接撿人。`;
+    const list = [
+      { cat: "比項與賽制", term: `H2H ${rules.catLabel}${rules.isOneWin ? "（One Win 單勝制）" : "（逐項比拚制）"}`, aka: rules.isOneWin ? "Head-to-Head One Win" : `Head-to-Head ${rules.catCount} Categories`, desc: rules.isOneWin ? `每週跟一位對手比 ${rules.catCount} 項數據（${CATS.map((c) => c.label).join("、")}），當週贏較多項者整週拿 1 勝（1-0-0）。` : `每週跟一位對手比 ${rules.catCount} 項數據（${CATS.map((c) => c.label).join("、")}），贏一項拿 1 勝，週日結算例如 6-3-0。` },
+      { cat: "比項與賽制", term: "FG% / FT%（投籃／罰球命中率）", aka: "加權命中率", desc: "計算整週總進球 ÷ 總出手數（非每人平均值直接平均）。出手量大又準的球星對團隊命中率影響遠大於低出手替補。" },
+      ...(hasTo ? [{ cat: "比項與賽制", term: "TO（失誤）", aka: "Turnovers · 越低越好", desc: "比項中少見的「越少越贏」項目！持球核心失誤多容易拖累 TO，因此部分雙能衛在 9-Cat 價值會略低於 8-Cat。" }] : []),
+      { cat: "比項與賽制", term: "3PTM / ST / BLK", aka: "三分球／抄截／阻攻", desc: "最稀缺也最容易透過「撿人（Streaming）」在週五～週日搶翻盤的三大防守與外線比項。" },
+      { cat: "陣容與傷兵", term: `${rules.starterSlots} 先發 + ${rules.benchSlots} BN + ${rules.ilSlotSummary}`, aka: `本盟 ${rules.totalSlots} 人名單`, desc: `每天最多只能排 ${rules.starterSlots} 人上場賺數據；BN（板凳）不上場不算分，${ilNote}` },
+      { cat: "陣容與傷兵", term: "O / INJ / OFS（可進 IL）", aka: "Out / Injured / Out For Season", desc: "確定缺賽或報銷的標籤，Yahoo 允許直接放進 IL 或 IL+ 格，不佔現役名額，還能免費補進 1 名健康球員。" },
+      { cat: "陣容與傷兵", term: rules.hasIlPlus ? "Q / D / GTD（僅 IL+ 可放）" : "Q / D / GTD（不可進 IL）", aka: "Questionable / Doubtful / 賽前決定", desc: rules.hasIlPlus ? "出賽存疑狀態不可放一般 IL 格，但若本盟有 IL+ 格即可暫放騰出位置。" : "出賽存疑狀態，Yahoo 系統不給放進一般 IL；若這類球員塞滿且剛好健康球員又佔著 IL，會鎖死你的撿人權限。" },
+      { cat: "陣容與傷兵", term: "NA（非現役）", aka: "Not Active / G-League", desc: "被下放發展聯盟或尚未登錄名單，不算傷兵也無法放進 IL。" },
+      { cat: "陣容與傷兵", term: "IL 鎖定警示", aka: "健康球員佔住 IL 格", desc: "原本受傷放進 IL 的球員康復後若沒移回現役名單，Yahoo 會暫時鎖住你的 Add/Drop 撿人按鈕，必須先清出空間。" },
+      { cat: "撿人與市場", term: "FA（自由球員）", aka: "Free Agent · 隨時秒撿", desc: `目前無人持有且過了保護期的球員，只要本週還有撿人次數，點下去立刻進陣容（${rules.weeklyDeadline} 生效）。` },
+      { cat: "撿人與市場", term: "Waiver（讓渡保護期）", aka: "Waiver Claims", desc: "剛被其他 GM 丟掉的球員會進入 Waiver 保護期，需依聯盟規則競標或排隊（優先序／FAB）。" },
+      { cat: "撿人與市場", term: "Streaming（補場撿人）", aka: `本盟每週上限 ${rules.maxMovesLabel}`, desc: `把名單最後 1～2 個輪替位拿來「短租」本週賽程好、有輕賽日出賽的 FA，在每週 ${rules.maxMovesLabel} 配額內換取最多額外上場次數。` },
+      { cat: "撿人與市場", term: "輕賽日（Light Night）", aka: "當日 NBA ≤ 6 場比賽", desc: `大多數球隊那天都不會排滿 ${rules.starterSlots} 個先發，在輕賽日撿人上場最不會跟主力撞期坐板凳。` },
+      { cat: "撿人與市場", term: "有效場次（Effective Games）", aka: "扣掉撞期與已開打", desc: `比「總場數」更準的指標！只算「還沒開打」且「你那天先發 ${rules.starterSlots} 格還有空位」的實際可上場數。` },
+      { cat: "撿人與市場", term: "ROS%（持有率）", aka: "Rostered %", desc: "Yahoo 全球聯盟有多少比例的隊伍持有該球員（例如 95% 代表幾乎人人必留的核心主力）。" },
+      { cat: "撿人與市場", term: "B2B（背靠背）", aka: "Back-to-Back", desc: "NBA 球隊連續兩天出賽；對需要搶週五～週日翻盤的補場撿人來說，B2B 球員一次就能賺兩天數據（但老將偶爾會輪休）。" },
+      { cat: "撿人與市場", term: "Next Man Up（替補上位）", aka: "傷兵受益雷達", desc: "當球隊主力 Out／Doubtful 時，同位置原本打替補的球員上場時間暴增，常能從 FA 撿到短期準先發數據。" },
+      { cat: "進階分析", term: "Z-Score（標準差價值）", aka: "高出聯盟平均幾個標準差", desc: "把得分、籃板、命中率等不同單位統一換成同一把尺：`0` 是聯盟平均，`+1.5` 以上屬頂尖球星，方便跨項目比較誰更全面。" },
+      { cat: "進階分析", term: "Punt（策略性放推）", aka: "棄 1～2 項換整體更強", desc: "刻意放棄最弱的 1～2 項，把資源全押在剩下優勢比項，追求每週穩定勝出。" },
+      { cat: "進階分析", term: "Minus 1（扣掉最弱 1 項）", aka: "去極值綜合排名", desc: "計算每位球員總價值時，自動幫他忽略最差的那一項數據（例如幫 Giannis 扣掉 FT%），看出他在放推陣容中的真實威力。" },
+      { cat: "進階分析", term: "All-Play（全聯盟逐隊模擬）", aka: "真實戰力指標", desc: `假設你每週同時跟其餘 ${Math.max(1, rules.numTeams - 1)} 隊對戰一次所累積的勝率，用來排除「剛好每週都撞到弱隊或大魔王」的賽程運氣。` },
+      { cat: "進階分析", term: "Schedule Luck（賽程運氣值）", aka: "實際勝場 − 期望勝場", desc: "正值代表對手常低潮、賺到幸運勝；負值代表數據其實很強，卻總是在對手爆發週輸球（苦主）。" },
+      { cat: "進階分析", term: "L7 / L14（近況熱度）", aka: "Last 7 / Last 14 Days", desc: "球員近 7 天與近 14 天的場均數據與 Z-Score，用來抓剛打出狀態的飆升股或找逢低買進（Buy-Low）目標。" },
+      { cat: "Keeper 與季後賽", term: "Reseed（季後賽重排種子）", aka: `Week ${rules.playoffWeeks.join("–")} · 前 ${rules.playoffTeams} 名晉級`, desc: "每輪季後賽結束後重新配對，讓第 1 種子永遠對上剩餘最低種子；若雙方打成平手，由種子序較高者勝出。" },
+    ];
+    if (rules.isDLeague) {
+      list.push(
+        { cat: "Keeper 與季後賽", term: "Keeper（保留球員與階梯代價）", aka: "每隊上限 2 名 · 嚴格輪次對應制", desc: "前季 R1 不可留；保留採階梯漲價（R2–3→R1、R4–6→R3、R7–9→R6、R10–13→R9、FA→R10，留 2 名 FA 則佔 R10＋R11），且手邊須有對應輪次選秀籤才可保留。" },
+        { cat: "Keeper 與季後賽", term: "NTR（橫刀奪愛機制）", aka: "季後賽 6 強專屬搶人權", desc: "上季晉級季後賽 6 隊可依名次（冠軍 #1 起）優先搶奪未晉級 6 隊季末名單中的球員；佔用 2 名總保留額度、不可交易轉讓累積，逾時未選視同放棄。" }
+      );
+    } else if (rules.keeperEnabled) {
+      list.push(
+        { cat: "Keeper 與季後賽", term: "Keeper（保留球員制度）", aka: "跨季保留名單", desc: "本聯盟已啟用 Keeper 制度，具體保留名額與選秀輪次代價依 Yahoo 聯盟設定與盟主公告為準。" }
+      );
+    }
+    return list;
+  }
 
   function renderGlossaryBlockHtml(prefix, activeCat = "全部", query = "", expanded = false) {
-    const cats = ["全部", "9-Cat 數據", "陣容與傷兵", "撿人與市場", "進階分析", "Keeper 與季後賽"];
+    const entries = buildGlossaryEntries();
+    const cats = ["全部", "比項與賽制", "陣容與傷兵", "撿人與市場", "進階分析", "Keeper 與季後賽"];
     const q = String(query || "").trim().toLowerCase();
-    const list = FB_GLOSSARY.filter((item) => {
+    const list = entries.filter((item) => {
       if (activeCat !== "全部" && item.cat !== activeCat) return false;
       if (!q) return true;
       return `${item.term} ${item.aka} ${item.desc} ${item.cat}`.toLowerCase().includes(q);
@@ -2180,12 +2208,14 @@
   function openGlossaryModal() {
     const modal = document.getElementById("glossaryModal");
     if (!modal) return;
+    const rules = getLeagueRules();
+    const entries = buildGlossaryEntries(rules);
     modal.innerHTML = `
       <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="glossaryModalTitle" style="max-width:860px;">
         <div class="modal-head">
           <div>
             <h2 id="glossaryModalTitle" style="font-size:1.08rem;font-weight:800;">📖 Fantasy Basketball 術語辭典</h2>
-            <p class="muted-xs">專為台灣 D-League 球友整理的 9-Cat 規則、傷兵標籤與進階數據白話說明（共 ${FB_GLOSSARY.length} 條）</p>
+            <p class="muted-xs">依目前「${esc(rules.leagueName)}」設定整理之 ${esc(rules.catLabel)} 規則、傷兵標籤與進階數據白話說明（共 ${entries.length} 條）</p>
           </div>
           <button type="button" class="btn" id="closeGlossaryModalBtn" aria-label="關閉術語辭典">✕ 關閉</button>
         </div>
@@ -2427,6 +2457,41 @@
           ? (rf.l14ZPlayers || [])
           : (pa.zPlayers || []);
       const minGp = winKey === "l7" ? 2 : winKey === "l14" ? 3 : (pa.baselineMinGp || 8);
+
+      // Compute Tier-2 derivable Z-scores on demand (fgm, fga, ftm, fta, ato, fgmi, ftmi)
+      const derivedSpecs = {
+        fgm: (p) => p.fgm,
+        fga: (p) => p.fga,
+        ftm: (p) => p.ftm,
+        fta: (p) => p.fta,
+        fgmi: (p) => (p.fga != null && p.fgm != null ? Math.max(0, p.fga - p.fgm) : null),
+        ftmi: (p) => (p.fta != null && p.ftm != null ? Math.max(0, p.fta - p.ftm) : null),
+        ato: (p) => (p.ato != null ? p.ato : (p.ast != null && p.to > 0 ? p.ast / p.to : null)),
+      };
+      const baseSampleZ = rawPool.find((p) => p && p.z)?.z || {};
+      const missingDerivable = CATS.filter((c) => baseSampleZ[c.key] == null && derivedSpecs[c.key]);
+      if (missingDerivable.length && rawPool.length) {
+        const baselinePool = rawPool.filter((p) => winKey !== "season" || (p.gp || 0) >= minGp);
+        for (const c of missingDerivable) {
+          const getter = derivedSpecs[c.key];
+          const vals = baselinePool.map(getter).filter((v) => v != null && Number.isFinite(v));
+          if (vals.length < 10) continue;
+          const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+          const variance = vals.reduce((a, b) => a + (b - mean) ** 2, 0) / vals.length;
+          const std = Math.sqrt(variance) || 1;
+          for (const p of rawPool) {
+            const v = getter(p);
+            if (p.z && v != null && Number.isFinite(v)) {
+              const rawZ = (v - mean) / std;
+              p.z[c.key] = Number((c.lowerBetter ? -rawZ : rawZ).toFixed(3));
+              if (c.key === "fgmi") p.fgmi = v;
+              if (c.key === "ftmi") p.ftmi = v;
+              if (c.key === "ato") p.ato = v;
+            }
+          }
+        }
+      }
+
       const sampleZ = rawPool.find((p) => p && p.z)?.z || {};
       const supportedZKeys = new Set(Object.keys(sampleZ));
       const unsupportedZCats = CATS.filter((c) => supportedZKeys.size > 0 && !supportedZKeys.has(c.key));
@@ -2559,7 +2624,7 @@
           <div class="section-head">
             <div>
               ${unsupportedZCats.length ? `<div class="muted-xs" style="margin-bottom:6px;color:#fde68a;">ℹ️ 進階 Z-Score 底庫目前含基礎 9-Cat，以下自訂比項暫不納入總分與 Minus 1：${unsupportedZCats.map((c) => esc(c.label)).join("、")}</div>` : ""}<h3 class="section-title">🧮 ${rules.catLabel} 權重價值排行（Z-Score）（共 ${filtered.length} 人）${helpTip(`參考 Hashtag Basketball ${rules.catLabel} 標準差模型，支援即時調整權重並重算！預設 TO 權重 ×0.25 降低高球權球星失誤懲罰；H2H 模式將單項極端負分封頂於 -2.2；Minus 1 自動扣除每位球員最弱 1 項以評估 Punt-1 天花板；儲存格底色以 6 階 Z-Score 熱圖呈現（綠強紅弱）。`)}</h3>
-              <p class="section-sub">支援自訂 9 項權重倍率、H2H 負分封頂／Minus 1 自動去最弱項、6 階色彩熱圖與「整季 / L7 / L14」即時切換，切換免等待！</p>
+              <p class="section-sub">支援自訂 ${rules.catCount} 項權重倍率、H2H 負分封頂／Minus 1 自動去最弱項、6 階色彩熱圖與「整季 / L7 / L14」即時切換，切換免等待！</p>
             </div>
             <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
               <div class="segmented" id="zWindowSwitch">
@@ -2621,7 +2686,7 @@
                   ${CATS.map((c) => `<th style="${state.zPuntCats.has(c.key) ? "opacity:0.35;text-decoration:line-through;" : ""}">${c.label}${(state.zWeights[c.key] ?? 1) !== 1 && !state.zPuntCats.has(c.key) ? `<span style="font-size:0.75rem;color:#fbbf24;">×${state.zWeights[c.key]}</span>` : ""}</th>`).join("")}
                 </tr>
               </thead>
-              <tbody>${rowsHtml || `<tr><td colspan="14" style="text-align:center;color:var(--text-muted);padding:18px;">目前篩選條件下無符合球員。</td></tr>`}</tbody>
+              <tbody>${rowsHtml || `<tr><td colspan="${5 + CATS.length}" style="text-align:center;color:var(--text-muted);padding:18px;">目前篩選條件下無符合球員。</td></tr>`}</tbody>
             </table>
           </div>
           ${hasMore ? `
@@ -2885,7 +2950,7 @@
       <section class="panel">
         <div class="section-head">
           <div>
-            <h3 class="section-title">全聯盟 12 × 9 數據熱力矩陣</h3>
+            <h3 class="section-title">全聯盟 ${rules.numTeams} × ${rules.catCount} 數據熱力矩陣</h3>
             <p class="section-sub">綠＝聯盟前段強項、紅＝後段弱項；點選比項欄位即可排序（TO 越低排越前）。</p>
           </div>
           <div class="segmented" id="heatmapModeSwitch">
@@ -3496,7 +3561,9 @@
     return {
       count: players.length,
       fgm, fga, fgPct: fga > 0 ? fgm / fga : null,
+      fgmi: Math.max(0, fga - fgm),
       ftm, fta, ftPct: fta > 0 ? ftm / fta : null,
+      ftmi: Math.max(0, fta - ftm),
       tpm, tpa: hasTpa ? tpa : null, tpPct: hasTpa && tpa > 0 ? tpm / tpa : null,
       pts, reb, oreb: hasOreb ? oreb : null, dreb: hasDreb ? dreb : null,
       ast, st, blk, to, ato: to > 0 ? ast / to : null,
@@ -3981,23 +4048,41 @@
           }).join("")}
         </tr>`).join("");
 
-      const dleaguePoRows = (po.dleagueTeams || []).map((t, idx) => `
+      const poWeeks = rules.playoffWeeks;
+      const getTeamWkVal = (obj, w) => (obj?.byWeek?.[String(w)] ?? obj?.[`w${w}`] ?? 0);
+      const poWeekRangeMeta = Array.isArray(po.allWeeks) ? po.allWeeks : [];
+      const firstPoMeta = poWeekRangeMeta.find((x) => Number(x.week) === Number(poWeeks[0]));
+      const lastPoMeta = poWeekRangeMeta.find((x) => Number(x.week) === Number(poWeeks[poWeeks.length - 1]));
+      const poDateSpan = firstPoMeta && lastPoMeta ? `（${firstPoMeta.start.slice(5).replace("-", "/")} – ${lastPoMeta.end.slice(5).replace("-", "/")}）` : "";
+      const poWeekHeaders = poWeeks.map((w) => `<th>W${w}</th>`).join("");
+      const poHighThreshold = poWeeks.length * 4;
+      const poLowThreshold = Math.max(1, poWeeks.length * 3 + 1);
+
+      const dleaguePoList = (po.dleagueTeams || []).map((t) => {
+        const weekVals = poWeeks.map((w) => getTeamWkVal(t, w));
+        const total = weekVals.reduce((a, b) => a + b, 0);
+        return { ...t, weekVals, total };
+      }).sort((a, b) => b.total - a.total || a.rank - b.rank);
+
+      const dleaguePoRows = dleaguePoList.map((t, idx) => `
         <tr>
           <td class="align-left"><span class="rank-badge ${idx < 3 ? "top3" : ""}">${idx + 1}</span></td>
           <td class="align-left"><button class="team-name-btn" data-roster-team="${t.teamId}" style="font-size:0.82rem;">#${t.rank} ${esc(t.teamName)}</button></td>
-          <td class="num">${t.w21}</td>
-          <td class="num">${t.w22}</td>
-          <td class="num">${t.w23}</td>
+          ${t.weekVals.map((v) => `<td class="num">${v}</td>`).join("")}
           <td class="num"><strong style="color:${idx < 3 ? "#34d399" : "#fbbf24"};">${t.total} 場</strong></td>
         </tr>`).join("");
 
-      const nbaPoRows = (po.nbaTeams || []).map((r) => `
+      const nbaPoList = (po.nbaTeams || []).map((r) => {
+        const weekVals = poWeeks.map((w) => getTeamWkVal(r, w));
+        const total = weekVals.reduce((a, b) => a + b, 0);
+        return { ...r, weekVals, total };
+      }).sort((a, b) => b.total - a.total || a.team.localeCompare(b.team));
+
+      const nbaPoRows = nbaPoList.map((r) => `
         <tr>
           <td class="align-left"><div style="display:flex;align-items:center;gap:6px;">${playerAvatar(r.team, r.team, "sm")}<strong>${esc(r.team)}</strong></div></td>
-          <td class="num">${r.w21}</td>
-          <td class="num">${r.w22}</td>
-          <td class="num">${r.w23}</td>
-          <td class="num"><span class="pill ${r.total >= 12 ? "pill-green" : r.total <= 10 ? "pill-red" : "pill-blue"}">${r.total} 場</span></td>
+          ${r.weekVals.map((v) => `<td class="num">${v}</td>`).join("")}
+          <td class="num"><span class="pill ${r.total >= poHighThreshold ? "pill-green" : r.total <= poLowThreshold ? "pill-red" : "pill-blue"}">${r.total} 場</span></td>
         </tr>`).join("");
 
       return `
@@ -4006,7 +4091,7 @@
           <div class="section-head">
             <div>
               <h3 class="section-title">🔥 本週剩餘最佳 Streaming FA 推薦榜（Top ${streamers.length}）</h3>
-              <p class="section-sub">綜合「本週剩餘場數 + 輕賽日（≤6 場，先發不卡位）+ B2B 連戰 + Yahoo 排名」排序，幫你把每週 4 次撿人配額用到極致！</p>
+              <p class="section-sub">綜合「本週剩餘場數 + 輕賽日（≤6 場，先發不卡位）+ B2B 連戰 + Yahoo 排名」排序，幫你把${rules.maxMoves === null ? "每週撿人" : `每週 ${esc(rules.maxMovesLabel)} 撿人`}配額用到極致！</p>
             </div>
             <span class="pill pill-blue">賽程基準（EST）：${esc(sched.todayEst)}</span>
           </div>
@@ -4051,8 +4136,8 @@
         <section class="panel">
           <div class="section-head">
             <div>
-              <h3 class="section-title">🏆 ${esc(rules.leagueName)} 季後賽 Week 21–23（2027/3/22 – 4/11）賽程強度對照</h3>
-              <p class="section-sub">季後賽 Week ${rules.playoffWeeks.join("–")} · 排除 ${rules.hasIlPlus ? "IL/IL+" : "IL"}</p>
+              <h3 class="section-title">🏆 ${esc(rules.leagueName)} 季後賽 Week ${poWeeks.join("–")}${esc(poDateSpan)} 賽程強度對照</h3>
+              <p class="section-sub">季後賽 Week ${poWeeks.join("–")} · 排除 ${rules.hasIlPlus ? "IL/IL+" : "IL"}</p>
             </div>
           </div>
           <div class="two-col-grid">
@@ -4060,16 +4145,16 @@
               <h4 style="font-size:0.88rem;font-weight:800;margin-bottom:8px;">🏀 ${esc(rules.leagueName)} ${rules.numTeams} 隊現役陣容季後賽總場次</h4>
               <div class="table-wrap">
                 <table class="data-table">
-                  <thead><tr><th class="align-left">#</th><th class="align-left">球隊</th><th>W21</th><th>W22</th><th>W23</th><th>3 週合計</th></tr></thead>
+                  <thead><tr><th class="align-left">#</th><th class="align-left">球隊</th>${poWeekHeaders}<th>${poWeeks.length} 週合計</th></tr></thead>
                   <tbody>${dleaguePoRows}</tbody>
                 </table>
               </div>
             </div>
             <div>
-              <h4 style="font-size:0.88rem;font-weight:800;margin-bottom:8px;">📊 NBA 30 隊季後賽 W21–23 場次排行</h4>
+              <h4 style="font-size:0.88rem;font-weight:800;margin-bottom:8px;">📊 NBA 30 隊季後賽 W${poWeeks[0]}–${poWeeks[poWeeks.length - 1]} 場次排行</h4>
               <div class="table-wrap" style="max-height:460px;overflow-y:auto;">
                 <table class="data-table">
-                  <thead><tr><th class="align-left">NBA 隊</th><th>W21</th><th>W22</th><th>W23</th><th>3 週合計</th></tr></thead>
+                  <thead><tr><th class="align-left">NBA 隊</th>${poWeekHeaders}<th>${poWeeks.length} 週合計</th></tr></thead>
                   <tbody>${nbaPoRows}</tbody>
                 </table>
               </div>
@@ -4166,7 +4251,7 @@
                   <tr>
                     <th class="align-left">#</th>
                     <th class="align-left">球員</th>
-                    <th class="align-left">D-League 歸屬</th>
+                    <th class="align-left">${esc(rules.leagueName)} 歸屬</th>
                     <th>Adds</th>
                     <th>Drops</th>
                     <th>Trades</th>
@@ -4285,7 +4370,7 @@
                 </div>
               </div>`;
           }).join("")
-        : `<p style="color:var(--text-muted);text-align:center;padding:18px 0;">目前篩選條件下沒有聯盟異動紀錄。</p>`;
+        : `<p style="color:var(--text-muted);text-align:center;padding:18px 0;">${!rules.isDLeague && !allTxSource.length ? "目前無近期異動紀錄，或此公開聯盟未開放 Transactions 頁面。" : "目前篩選條件下沒有聯盟異動紀錄。"}</p>`;
 
       return `
         ${topToolbar}
@@ -4311,7 +4396,7 @@
             </select>
           </div>
 
-          <div class="tx-list">${!rules.isDLeague ? `<p style="color:var(--text-muted);text-align:center;padding:18px 0;">外部公開聯盟暫不自動抓取逐筆異動紀錄（Yahoo 聯盟頁面大多僅對盟內開放完整 Transactions）。可切換至「🎯 抓放試算 &amp; FA 池」或「📈 全球 Trends」交叉比對本盟自由球員。</p>` : txCardsHtml}</div>
+          <div class="tx-list">${txCardsHtml}</div>
         </section>
       `;
     }
@@ -4453,7 +4538,7 @@
         <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
           <div style="font-size:0.83rem;">
             <strong class="text-green">🔥 Yahoo 市場即時快報：</strong>
-            全球狂撿榜中有 <strong class="text-accent">${tSum.hotFaCount || 0} 位</strong> 在本盟仍是 FA、狂丟榜中有 <strong style="color:#fda4af;">${tSum.dropAlertCount || 0} 位</strong> 為本盟現役球員，另有近期 <strong style="color:#7dd3fc;">${tSum.transactionsCount || 0} 筆</strong> D-League 抓放紀錄。
+            全球狂撿榜中有 <strong class="text-accent">${tSum.hotFaCount || 0} 位</strong> 在本盟仍是 FA、狂丟榜中有 <strong style="color:#fda4af;">${tSum.dropAlertCount || 0} 位</strong> 為本盟現役球員，另有近期 <strong style="color:#7dd3fc;">${tSum.transactionsCount || 0} 筆</strong> ${esc(rules.leagueName)} 抓放紀錄。
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn" style="padding:5px 10px;font-size:0.75rem;" data-wtab-jump="trends">看全球狂撿 FA ↗</button>
@@ -4874,7 +4959,7 @@
               <table class="data-table">
                 <thead>
                   <tr>
-                    <th class="align-left">#</th><th class="align-left">球員</th><th class="align-left">D-League 歸屬</th>
+                    <th class="align-left">#</th><th class="align-left">球員</th><th class="align-left">${esc(rules.leagueName)} 歸屬</th>
                     <th>本季 vs 近3季 FG%</th><th>FG% Δ</th>
                     <th>本季 vs 近3季 FT%</th><th>FT% Δ</th>
                     <th>本季 vs 近3季 PTS</th><th>PTS Δ</th>
@@ -5040,7 +5125,7 @@
           <div class="section-head">
             <div>
               <h3 class="section-title">📖 Fantasy Basketball 術語辭典（新手＆盟友速查）</h3>
-              <p class="section-sub">看不懂 9-Cat、Z-Score、Punt、All-Play、IL/IL+ 或 Waiver？點分類或直接搜尋就有台灣白話解釋（共 ${FB_GLOSSARY.length} 條）</p>
+              <p class="section-sub">看不懂 ${esc(rules.catLabel)}、Z-Score、Punt、All-Play、IL/IL+ 或 Waiver？點分類或直接搜尋就有台灣白話解釋（共 ${buildGlossaryEntries(rules).length} 條）</p>
             </div>
           </div>
           <div id="pageGlossaryHost">${renderGlossaryBlockHtml("page")}</div>
@@ -5426,7 +5511,7 @@
         <div class="section-head">
           <div>
             <h3 class="section-title">📖 Fantasy Basketball 術語辭典（新手＆盟友速查）</h3>
-            <p class="section-sub">看不懂 9-Cat、Z-Score、Punt、All-Play、IL 或 Waiver？點分類或直接搜尋就有台灣白話解釋（共 ${FB_GLOSSARY.length} 條）</p>
+            <p class="section-sub">看不懂 ${esc(rules.catLabel)}、Z-Score、Punt、All-Play、IL 或 Waiver？點分類或直接搜尋就有台灣白話解釋（共 ${buildGlossaryEntries(rules).length} 條）</p>
           </div>
         </div>
         <div id="pageGlossaryHost">${renderGlossaryBlockHtml("page")}</div>
@@ -6310,7 +6395,8 @@
   function renderWeeklyReportCanvas() {
     const { teams, week9Matchups, meta } = state.data;
     const rules = getLeagueRules();
-    const W = 1080, H = 1350;
+    const shownMatchups = (week9Matchups || []).slice(0, Math.min(8, (week9Matchups || []).length));
+    const W = 1080, H = Math.max(1350, 254 + shownMatchups.length * 98 + 460);
     const canvas = document.createElement("canvas");
     canvas.width = W;
     canvas.height = H;
@@ -6362,13 +6448,13 @@
     ctx.font = "500 22px 'Space Grotesk', 'Noto Sans TC', sans-serif";
     ctx.fillText(`更新時間：${meta.matchupsUpdatedAt || meta.lastUpdated || ""}｜${rules.numTeams} 隊 H2H ${rules.catLabel}`, 56, 174);
 
-    // Section 1: 6 Matchups
+    // Section 1: Matchups
     ctx.fillStyle = "#38bdf8";
     ctx.font = "800 24px 'Noto Sans TC', sans-serif";
-    ctx.fillText("⚔️ 本週 6 組對戰即時比分 vs 週日結算預測", 56, 232);
+    ctx.fillText(`⚔️ 本週 ${shownMatchups.length} 組對戰即時比分 vs 週日結算預測`, 56, 232);
 
     let y = 254;
-    (week9Matchups || []).slice(0, Math.min(8, week9Matchups.length)).forEach((m) => {
+    shownMatchups.forEach((m) => {
       const a = getTeamById(m.teamAId);
       const b = getTeamById(m.teamBId);
       const proj = projectWeekMatchup(m);
@@ -6488,9 +6574,10 @@
     }
     const modal = document.getElementById("reportCardModal");
     if (!modal) return;
+    const rules = getLeagueRules();
     const dataUrl = renderWeeklyReportCanvas();
     const wk = state.data?.meta?.currentWeek || 9;
-    const filename = `d-league-week${wk}-report.png`;
+    const filename = rules.isDLeague ? `d-league-week${wk}-report.png` : `league-${rules.leagueId}-week${wk}-report.png`;
 
     modal.innerHTML = `
       <div class="modal-card" style="max-width:620px;text-align:center;">
@@ -6498,7 +6585,7 @@
           <h3 style="font-size:1.05rem;font-weight:900;">🖼️ Week ${wk} 聯盟戰報圖卡（可直接分享到 LINE 群組）</h3>
           <button type="button" class="btn" id="closeReportCardBtn">✕ 關閉</button>
         </div>
-        <img src="${dataUrl}" alt="D-League Week ${wk} 戰報圖卡" class="report-card-preview" />
+        <img src="${dataUrl}" alt="${esc(rules.leagueName)} Week ${wk} 戰報圖卡" class="report-card-preview" />
         <p style="font-size:0.75rem;color:var(--text-muted);margin:10px 0 14px;">電腦點擊下方按鈕立即下載 PNG；手機可點擊下載或直接長按圖片儲存相簿傳至群組。</p>
         <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
           <a class="btn btn-primary" href="${dataUrl}" download="${filename}">💾 下載 PNG 圖卡</a>
@@ -6733,6 +6820,8 @@
     if (base.playerAnalytics) {
       const pa = cloneJson(base.playerAnalytics);
       if (Array.isArray(pa.zPlayers)) pa.zPlayers = retagList(pa.zPlayers);
+      if (Array.isArray(pa.buyLow)) pa.buyLow = retagList(pa.buyLow);
+      if (Array.isArray(pa.sellHigh)) pa.sellHigh = retagList(pa.sellHigh);
       state.playerAnalytics = pa;
     }
     if (base.recentForm) {
@@ -6763,12 +6852,13 @@
       if (Array.isArray(tr.mostAdded)) tr.mostAdded = retagList(tr.mostAdded);
       if (Array.isArray(tr.mostDropped)) tr.mostDropped = retagList(tr.mostDropped);
       if (Array.isArray(tr.mostTraded)) tr.mostTraded = retagList(tr.mostTraded);
-      tr.transactions = [];
+      const extTx = Array.isArray(state.data?.transactions) ? state.data.transactions : [];
+      tr.transactions = extTx;
       tr.summary = {
         ...(tr.summary || {}),
         hotFaCount: (tr.mostAdded || []).filter((p) => p.isAvailable).length,
         dropAlertCount: (tr.mostDropped || []).filter((p) => !p.isAvailable).length,
-        transactionsCount: 0,
+        transactionsCount: extTx.length,
       };
       state.trends = tr;
     }
@@ -6814,20 +6904,30 @@
       }
       if (sc.playoffs && Array.isArray(sc.playoffs.nbaTeams)) {
         const nbaPoMap = new Map(sc.playoffs.nbaTeams.map((x) => [x.team, x]));
+        const poWks = rules.playoffWeeks;
         sc.playoffs.dleagueTeams = (state.data?.teams || []).map((t) => {
           const active = (t.roster || []).filter((p) => !isIlSlot(p.slot));
-          let w21 = 0, w22 = 0, w23 = 0;
-          for (const p of active) {
-            const np = nbaPoMap.get(p.nbaTeam);
-            if (np) { w21 += np.w21 || 0; w22 += np.w22 || 0; w23 += np.w23 || 0; }
+          const byWeek = {};
+          let total = 0;
+          for (const w of poWks) {
+            let sumW = 0;
+            for (const p of active) {
+              const np = nbaPoMap.get(p.nbaTeam);
+              if (np) sumW += (np.byWeek?.[String(w)] ?? np[`w${w}`] ?? 0);
+            }
+            byWeek[String(w)] = sumW;
+            total += sumW;
           }
           return {
             teamId: t.id,
             teamName: t.name,
             rank: t.rank,
             activeCount: active.length,
-            w21, w22, w23,
-            total: w21 + w22 + w23,
+            w21: byWeek["21"] ?? 0,
+            w22: byWeek["22"] ?? 0,
+            w23: byWeek["23"] ?? 0,
+            byWeek,
+            total,
           };
         }).sort((a, b) => b.total - a.total);
       }
@@ -6914,7 +7014,13 @@
     state.tradeSendA.clear();
     state.tradeSendB.clear();
     state.txTeamId = "ALL";
+    state.txTypeFilter = "all";
     state.trendFocusId = null;
+    state.todayInjExpanded = false;
+    state.newsExpanded = false;
+    state.waiverSearch = "";
+    state.playerSearch = "";
+    state.zSearch = "";
 
     repopulateFocusSelector(data);
     let savedId = null;

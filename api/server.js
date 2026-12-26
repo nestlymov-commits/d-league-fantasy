@@ -152,15 +152,23 @@ async function writeCache(leagueId, data) {
 
   let toStore = data;
   let payloadJson = JSON.stringify(toStore);
+  if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES && Array.isArray(toStore.transactions) && toStore.transactions.length) {
+    toStore = { ...toStore, transactions: toStore.transactions.slice(0, 10) };
+    payloadJson = JSON.stringify(toStore);
+  }
   if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES && toStore.faPool && Array.isArray(toStore.faPool.players)) {
     toStore = {
       ...toStore,
       faPool: {
         ...toStore.faPool,
         players: toStore.faPool.players.slice(0, 40),
-        count: Math.min(toStore.faPool.count || 0, 40),
+        count: toStore.faPool.players.slice(0, 40).length,
       },
     };
+    payloadJson = JSON.stringify(toStore);
+  }
+  if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES && Array.isArray(toStore.transactions) && toStore.transactions.length) {
+    toStore = { ...toStore, transactions: [] };
     payloadJson = JSON.stringify(toStore);
   }
   if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES) {

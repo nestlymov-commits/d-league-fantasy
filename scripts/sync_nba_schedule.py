@@ -54,6 +54,17 @@ PLAYOFF_WEEKS = [
     ("W23", "2027-04-05", "2027-04-11"),
 ]
 
+# Universal Fantasy Playoffs range (Weeks 18-24) for multi-league support
+ALL_PLAYOFF_WEEKS = [
+    (18, "W18", "2027-03-01", "2027-03-07"),
+    (19, "W19", "2027-03-08", "2027-03-14"),
+    (20, "W20", "2027-03-15", "2027-03-21"),
+    (21, "W21", "2027-03-22", "2027-03-28"),
+    (22, "W22", "2027-03-29", "2027-04-04"),
+    (23, "W23", "2027-04-05", "2027-04-11"),
+    (24, "W24", "2027-04-12", "2027-04-18"),
+]
+
 WEEKDAY_ZH = ["一", "二", "三", "四", "五", "六", "日"]
 
 
@@ -173,26 +184,45 @@ def build_playoff_grid(teams: list[str], team_games: dict[str, dict[str, str]]) 
     po_map: dict[str, dict] = {}
     for tm in teams:
         gmap = team_games[tm]
-        w21 = count_in_range(gmap, PLAYOFF_WEEKS[0][1], PLAYOFF_WEEKS[0][2])
-        w22 = count_in_range(gmap, PLAYOFF_WEEKS[1][1], PLAYOFF_WEEKS[1][2])
-        w23 = count_in_range(gmap, PLAYOFF_WEEKS[2][1], PLAYOFF_WEEKS[2][2])
+        by_week = {
+            str(wk_num): count_in_range(gmap, d0, d1)
+            for wk_num, _lbl, d0, d1 in ALL_PLAYOFF_WEEKS
+        }
+        w21 = by_week["21"]
+        w22 = by_week["22"]
+        w23 = by_week["23"]
         tot = w21 + w22 + w23
-        row = {"team": tm, "w21": w21, "w22": w22, "w23": w23, "total": tot}
+        row = {
+            "team": tm,
+            "w18": by_week["18"],
+            "w19": by_week["19"],
+            "w20": by_week["20"],
+            "w21": w21,
+            "w22": w22,
+            "w23": w23,
+            "w24": by_week["24"],
+            "byWeek": by_week,
+            "total": tot,
+        }
         nba_rows.append(row)
         po_map[tm] = row
 
     nba_rows.sort(key=lambda r: (-r["total"], -r["w23"], -r["w22"], r["team"]))
 
-    # Also project D-League 12 teams' active roster playoff games (excluding IL slots)
+    # Also project D-League 12 teams' active roster playoff games (excluding IL/IL+ slots)
     dleague_proj = []
     ld_path = DATA_DIR / "league-data.json"
     if ld_path.exists():
         ld = json.loads(ld_path.read_text(encoding="utf-8"))
         for t in ld.get("teams", []):
-            active_roster = [p for p in t.get("roster", []) if p.get("slot") != "IL"]
-            w21 = sum(po_map.get(p.get("nbaTeam", ""), {}).get("w21", 0) for p in active_roster)
-            w22 = sum(po_map.get(p.get("nbaTeam", ""), {}).get("w22", 0) for p in active_roster)
-            w23 = sum(po_map.get(p.get("nbaTeam", ""), {}).get("w23", 0) for p in active_roster)
+            active_roster = [p for p in t.get("roster", []) if p.get("slot") not in ("IL", "IL+")]
+            by_week = {
+                str(wk_num): sum(po_map.get(p.get("nbaTeam", ""), {}).get("byWeek", {}).get(str(wk_num), 0) for p in active_roster)
+                for wk_num, _lbl, _d0, _d1 in ALL_PLAYOFF_WEEKS
+            }
+            w21 = by_week["21"]
+            w22 = by_week["22"]
+            w23 = by_week["23"]
             dleague_proj.append({
                 "teamId": t["id"],
                 "teamName": t["name"],
@@ -201,6 +231,7 @@ def build_playoff_grid(teams: list[str], team_games: dict[str, dict[str, str]]) 
                 "w21": w21,
                 "w22": w22,
                 "w23": w23,
+                "byWeek": by_week,
                 "total": w21 + w22 + w23,
             })
         dleague_proj.sort(key=lambda x: (-x["total"], x["rank"]))
@@ -209,6 +240,10 @@ def build_playoff_grid(teams: list[str], team_games: dict[str, dict[str, str]]) 
         "weeks": [
             {"label": lbl, "start": d0, "end": d1}
             for lbl, d0, d1 in PLAYOFF_WEEKS
+        ],
+        "allWeeks": [
+            {"week": wk_num, "label": lbl, "start": d0, "end": d1}
+            for wk_num, lbl, d0, d1 in ALL_PLAYOFF_WEEKS
         ],
         "nbaTeams": nba_rows,
         "dleagueTeams": dleague_proj,

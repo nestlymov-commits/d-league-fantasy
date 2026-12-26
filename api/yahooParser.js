@@ -32,11 +32,16 @@ const STAT_HEADER_MAP = {
   "TD": { key: "td", label: "TD" },
   "FGM": { key: "fgm", label: "FGM" },
   "FGA": { key: "fga", label: "FGA" },
+  "FGMI": { key: "fgmi", label: "FGMI", lowerBetter: true },
   "FTM": { key: "ftm", label: "FTM" },
   "FTA": { key: "fta", label: "FTA" },
+  "FTMI": { key: "ftmi", label: "FTMI", lowerBetter: true },
   "3PTA": { key: "tpa", label: "3PTA" },
   "3PA": { key: "tpa", label: "3PTA" },
   "PF": { key: "pf", label: "PF", lowerBetter: true },
+  "MIN": { key: "min", label: "MIN" },
+  "TECH": { key: "tech", label: "TECH", lowerBetter: true },
+  "TF": { key: "tech", label: "TECH", lowerBetter: true },
 };
 
 // Map long category names found on Yahoo /settings page to canonical labels.
@@ -84,15 +89,23 @@ const SETTINGS_CAT_NAME_MAP = {
   "fgm": "FGM",
   "field goals attempted (fga)": "FGA",
   "fga": "FGA",
+  "field goals missed (fgmi)": "FGMI",
+  "fgmi": "FGMI",
   "free throws made (ftm)": "FTM",
   "ftm": "FTM",
   "free throws attempted (fta)": "FTA",
   "fta": "FTA",
+  "free throws missed (ftmi)": "FTMI",
+  "ftmi": "FTMI",
   "3-point field goals attempted (3pta)": "3PTA",
   "3-point shots attempted (3pta)": "3PTA",
   "3pta": "3PTA",
   "personal fouls (pf)": "PF",
   "pf": "PF",
+  "minutes played (min)": "MIN",
+  "min": "MIN",
+  "technical fouls (tech)": "TECH",
+  "tech": "TECH",
 };
 
 const VALID_ROSTER_SLOTS = new Set([
@@ -547,6 +560,8 @@ function parseSettingsHtml(html, leagueId, seasonLabel) {
   const playoffTiebreaker = getSetting([/playoff tie-?breaker/i]) || "Higher seed wins";
 
   const catCount = categories.length || 9;
+  const isOneWin = /\bone\s*win\b/i.test(scoringTypeRaw);
+  const scoringMode = isOneWin ? "h2h_one_win" : "h2h_each_cat";
   const scoringType = /\(\d+-Cat\)/i.test(scoringTypeRaw)
     ? scoringTypeRaw
     : `${scoringTypeRaw} (${catCount}-Cat)`;
@@ -555,6 +570,8 @@ function parseSettingsHtml(html, leagueId, seasonLabel) {
   return {
     scoringType,
     rawScoringType: scoringTypeRaw,
+    scoringMode,
+    isOneWin,
     categories: categories.length ? categories : ["FG%", "FT%", "3PTM", "PTS", "REB", "AST", "ST", "BLK", "TO"],
     rosterPositions: rosterPositions.length
       ? rosterPositions
@@ -966,6 +983,107 @@ function parseMatchupBoxscoreHtml(html, pairing, categories) {
   return null;
 }
 
+function parseTransactionsHtml(html, leagueId, teams) {
+  if (!html) return [];
+  const $ = loadHtmlSafe(html);
+  const teamById = new Map((teams || []).map((t) => [Number(t.id), t.name]));
+  const out = [];
+
+  $("table tbody tr").each((_, trEl) => {
+    if (out.length >= 25) return false;
+    const $tr = $(trEl);
+    const tds = $tr.children("td");
+    if (tds.length < 2) return;
+
+    const rowText = cleanText($tr.text());
+    if (!rowText) return;
+
+    const moves = [];
+    const teamRefs = [];
+    $tr.find("a[href]").each((__, aEl) => {
+      const href = $(aEl).attr("href") || "";
+      const mTeam = new RegExp(`/nba/${leagueId}/(\\d+)\\b`).exec(href);
+      if (mTeam) {
+        const tid = Number.parseInt(mTeam[1], 10);
+        const tname = cleanText($(aEl).text()) || teamById.get(tid) || `Team ${tid}`;
+        if (!teamRefs.some((x) => x.teamId === tid)) {
+          teamRefs.push({ teamId: tid, teamName: tname });
+        }
+      }
+    });
+
+    // Extract player move lines from each cell or paragraph inside the transaction row
+    $tr.find("a[href*='/nba/players/']").each((__, pEl) => {
+      const $a = $(pEl);
+      const href = $a.attr("href") || "";
+      const idM = /\/nba\/players\/(\d+)/.exec(href);
+      const yahooId = idM ? idM[1] : null;
+      const playerName = ABBR_FIXES[cleanText($a.text())] || cleanText($a.text());
+      if (!playerName) return;
+
+      const $block = $a.closest("div, li, p, td");
+      let blockText = cleanText($block.text());
+      // If a single <td> separates Add/Drop lines with <br> without inner block tags, isolate the line containing this player
+      if ($block.is("td") && $block.find("br").length > 0) {
+        const rawHtml = $block.html() || "";
+        const segs = rawHtml.split(/<br\s*\/?>/i);
+        const matchSeg = segs.find((s) => s.includes(href) || s.includes(playerName));
+        if (matchSeg) {
+          blockText = cleanText(cheerio.load(matchSeg).text());
+        }
+      }
+      const teamPosM = /\(([A-Z]{2,3})\s*[-–]\s*([A-Z,]+)\)/.exec(blockText);
+      const nbaTeam = teamPosM ? teamPosM[1] : "";
+      const positions = teamPosM ? teamPosM[2] : "";
+
+      let action = "add";
+      if (/\btrade[d]?\b/i.test(blockText) || /\btrade\b/i.test(rowText)) action = "trade";
+      else if (/\bdrop(?:ped)?\b/i.test(blockText) || $block.find("[title*='Drop'], .F-drop, [class*='drop']").length > 0) action = "drop";
+      else if (/\bwaiver\b/i.test(blockText)) action = "waiver";
+
+      let source = "";
+      if (action === "add" || action === "waiver") {
+        source = /\bwaivers?\b/i.test(blockText) ? "From Waivers" : "From FA";
+      } else if (action === "drop") {
+        source = /\bwaivers?\b/i.test(blockText) ? "To Waivers" : "To FA";
+      }
+
+      moves.push({
+        action,
+        player: playerName,
+        yahooId,
+        nbaTeam,
+        positions,
+        status: "",
+        source,
+      });
+    });
+
+    if (!moves.length) return;
+
+    const primaryTeam = teamRefs[0] || { teamId: null, teamName: "League Move" };
+    const isTrade = moves.some((m) => m.action === "trade") || teamRefs.length >= 2;
+    const isDropOnly = !isTrade && moves.every((m) => m.action === "drop");
+    const isAddOnly = !isTrade && moves.every((m) => m.action === "add" || m.action === "waiver");
+    const type = isTrade ? "trade" : isDropOnly ? "drop" : isAddOnly ? "add" : "add_drop";
+
+    // Last cell usually contains timestamp like "Dec 26, 2:15 pm"
+    const lastCellTxt = cleanText($(tds[tds.length - 1]).text());
+    const timestamp = lastCellTxt && lastCellTxt.length <= 40 ? lastCellTxt : "";
+
+    out.push({
+      type,
+      timestamp,
+      teamId: primaryTeam.teamId,
+      teamName: teamRefs.length >= 2 ? `${teamRefs[0].teamName} ⇄ ${teamRefs[1].teamName}` : primaryTeam.teamName,
+      teams: teamRefs,
+      moves,
+    });
+  });
+
+  return out;
+}
+
 function computeSeasonDerived(teams, categories) {
   const catObjs = (categories || [])
     .map((lbl) => STAT_HEADER_MAP[normHeader(lbl)])
@@ -1122,7 +1240,11 @@ async function fetchPublicYahooLeague(leagueId) {
     };
   });
 
-  const [, faPages, week9Matchups] = await Promise.all([rosterTask, faTask, matchupsTask]);
+  const txTask = fetchYahooHtml(`${baseUrl}/transactions`)
+    .then((r) => parseTransactionsHtml(r.html, leagueId, teams))
+    .catch(() => []);
+
+  const [, faPages, week9Matchups, transactions] = await Promise.all([rosterTask, faTask, matchupsTask, txTask]);
 
   const seenFa = new Set();
   const faPlayers = [];
@@ -1174,6 +1296,7 @@ async function fetchPublicYahooLeague(leagueId) {
     settings,
     teams,
     week9Matchups,
+    transactions,
     trades: [],
     tradedPicks: [],
     weeklyMatchups: [],
@@ -1199,5 +1322,6 @@ module.exports = {
   parseRosterHtml,
   parseFaPageHtml,
   parseMatchupBoxscoreHtml,
+  parseTransactionsHtml,
   computeSeasonDerived,
 };
