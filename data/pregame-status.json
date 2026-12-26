@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 11:51 (TST)",
+  "updatedAt": "2026-12-26 12:22 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -73,9 +73,9 @@
       "home": "GSW",
       "tipoffTst": "12/26 11:30",
       "state": "in",
-      "detail": "7:45 - 1st",
-      "awayScore": "3",
-      "homeScore": "9",
+      "detail": "7:25 - 2nd",
+      "awayScore": "33",
+      "homeScore": "38",
       "ts": 1798255800.0
     }
   ],
@@ -416,13 +416,45 @@
     ]
   },
   "summary": {
-    "totalInjuries": 110,
-    "playingTodayInjuries": 31,
+    "totalInjuries": 111,
+    "playingTodayInjuries": 32,
     "playingTodayRostered": 10,
-    "hoverIndexedPlayers": 122,
+    "hoverIndexedPlayers": 123,
     "lastNightGames": 15
   },
   "injuries": [
+    {
+      "player": "Jonathan Kuminga",
+      "yahooId": "6549",
+      "nbaTeam": "MIN",
+      "positions": "SF,PF",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 205,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/26 11:56",
+      "ts": 1798257360.0,
+      "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+    },
+    {
+      "player": "Bones Hyland",
+      "yahooId": "6568",
+      "nbaTeam": "MIN",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 128,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/26 11:55",
+      "ts": 1798257300.0,
+      "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
+    },
     {
       "player": "Rui Hachimura",
       "yahooId": "6171",
@@ -438,22 +470,6 @@
       "updatedAt": "12/26 04:34",
       "ts": 1798230840.0,
       "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
-    },
-    {
-      "player": "Jonathan Kuminga",
-      "yahooId": "6549",
-      "nbaTeam": "MIN",
-      "positions": "SF,PF",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 205,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/26 03:20",
-      "ts": 1798226400.0,
-      "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
     },
     {
       "player": "Joel Embiid",
@@ -486,22 +502,6 @@
       "updatedAt": "12/25 09:17",
       "ts": 1798161420.0,
       "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
-    },
-    {
-      "player": "Bones Hyland",
-      "yahooId": "6568",
-      "nbaTeam": "MIN",
-      "positions": "PG,SG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 128,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/25 07:09",
-      "ts": 1798153740.0,
-      "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
     },
     {
       "player": "Anthony Edwards",
@@ -584,6 +584,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Draymond Green",
+      "yahooId": "5069",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 246,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/26 12:01",
+      "ts": 1798257660.0,
+      "comment": "Green (undisclosed) exited Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
+    },
+    {
       "player": "Jaylen Clark",
       "yahooId": "10086",
       "nbaTeam": "MIN",
@@ -592,12 +608,28 @@
       "teamId": null,
       "isAvailable": true,
       "rank": 351,
-      "status": "Out",
-      "statusAbbr": "O",
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/26 10:50",
-      "ts": 1798253400.0,
+      "updatedAt": "12/26 11:56",
+      "ts": 1798257360.0,
       "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
+    },
+    {
+      "player": "Terrence Shannon Jr.",
+      "yahooId": "10280",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 239,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/26 11:55",
+      "ts": 1798257300.0,
+      "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
     },
     {
       "player": "Spencer Jones",
@@ -662,22 +694,6 @@
       "updatedAt": "12/25 07:30",
       "ts": 1798155000.0,
       "comment": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
-    },
-    {
-      "player": "Terrence Shannon Jr.",
-      "yahooId": "10280",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 239,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/25 07:12",
-      "ts": 1798153920.0,
-      "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
     },
     {
       "player": "Joan Beringer",
@@ -2185,6 +2201,26 @@
     }
   ],
   "hoverByPlayer": {
+    "jonathan kuminga": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/26 11:56",
+        "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+      },
+      "news": []
+    },
+    "bones hyland": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/26 11:55",
+        "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
+      },
+      "news": []
+    },
     "rui hachimura": {
       "pregame": {
         "status": "Out",
@@ -2203,16 +2239,6 @@
           "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
         }
       ]
-    },
-    "jonathan kuminga": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/26 03:20",
-        "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
-      },
-      "news": []
     },
     "joel embiid": {
       "pregame": {
@@ -2250,16 +2276,6 @@
           "url": "https://basketball.realgm.com/wiretap/289091/Luka-Doncic-Suffers-Right-Quad-Contusion-In-Loss-To-Nuggets"
         }
       ]
-    },
-    "bones hyland": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/25 07:09",
-        "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
-      },
-      "news": []
     },
     "anthony edwards": {
       "pregame": {
@@ -2328,13 +2344,33 @@
       },
       "news": []
     },
-    "jaylen clark": {
+    "draymond green": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/26 10:50",
+        "updatedAt": "12/26 12:01",
+        "comment": "Green (undisclosed) exited Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
+      },
+      "news": []
+    },
+    "jaylen clark": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/26 11:56",
         "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
+      },
+      "news": []
+    },
+    "terrence shannon jr.": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/26 11:55",
+        "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
       },
       "news": []
     },
@@ -2394,16 +2430,6 @@
           "url": "https://basketball.realgm.com/wiretap/289098/DeMar-DeRozan-Removed-Himself-From-Nuggets-Game;-Future-In-Denver-In-Doubt"
         }
       ]
-    },
-    "terrence shannon jr.": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/25 07:12",
-        "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
-      },
-      "news": []
     },
     "joan beringer": {
       "pregame": {
