@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 06:24 (TST)",
+  "updatedAt": "2026-12-27 07:06 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
-    "finished": 1,
-    "live": 2,
+    "finished": 2,
+    "live": 1,
     "upcoming": 5,
-    "label": "12/26 GAMES · 1 完賽 · 2 進行中 / 共 8 場"
+    "label": "12/26 GAMES · 2 完賽 · 1 進行中 / 共 8 場"
   },
   "playingTeams": [
     "ATL",
@@ -45,10 +45,10 @@
       "away": "CHA",
       "home": "ATL",
       "tipoffTst": "12/27 04:30",
-      "state": "in",
-      "detail": "9:28 - 4th",
-      "awayScore": "95",
-      "homeScore": "93",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "111",
+      "homeScore": "107",
       "ts": 1798317000.0
     },
     {
@@ -57,9 +57,9 @@
       "home": "UTA",
       "tipoffTst": "12/27 06:00",
       "state": "in",
-      "detail": "6:05 - 1st",
-      "awayScore": "14",
-      "homeScore": "6",
+      "detail": "48.9 - 2nd",
+      "awayScore": "61",
+      "homeScore": "46",
       "ts": 1798322400.0
     },
     {
@@ -455,10 +455,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 107,
+    "totalInjuries": 109,
     "playingTodayInjuries": 65,
     "playingTodayRostered": 28,
-    "hoverIndexedPlayers": 123,
+    "hoverIndexedPlayers": 121,
     "lastNightGames": 5
   },
   "injuries": [
@@ -1503,6 +1503,54 @@
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
     },
     {
+      "player": "Victor Wembanyama",
+      "yahooId": "10094",
+      "nbaTeam": "SAS",
+      "positions": "C",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 1,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/27 06:44",
+      "ts": 1798325040.0,
+      "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports."
+    },
+    {
+      "player": "Kel'el Ware",
+      "yahooId": "10274",
+      "nbaTeam": "MIL",
+      "positions": "C",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 80,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/27 06:25",
+      "ts": 1798323900.0,
+      "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
+    },
+    {
+      "player": "Jaime Jaquez Jr.",
+      "yahooId": "10092",
+      "nbaTeam": "MIL",
+      "positions": "SG,SF,PF",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 189,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 06:22",
+      "ts": 1798323720.0,
+      "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
+    },
+    {
       "player": "Jabari Smith Jr.",
       "yahooId": "6693",
       "nbaTeam": "HOU",
@@ -1631,38 +1679,6 @@
       "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
     },
     {
-      "player": "Tyler Herro",
-      "yahooId": "6175",
-      "nbaTeam": "MIL",
-      "positions": "PG,SG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 84,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 03:07",
-      "ts": 1798052820.0,
-      "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
-    },
-    {
-      "player": "Jaime Jaquez Jr.",
-      "yahooId": "10092",
-      "nbaTeam": "MIL",
-      "positions": "SG,SF,PF",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 189,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/23 06:51",
-      "ts": 1797979860.0,
-      "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
-    },
-    {
       "player": "De'Aaron Fox",
       "yahooId": "5767",
       "nbaTeam": "SAS",
@@ -1743,6 +1759,54 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Kyle Kuzma",
+      "yahooId": "5840",
+      "nbaTeam": "MIL",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 258,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 06:28",
+      "ts": 1798324080.0,
+      "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
+    },
+    {
+      "player": "Caris LeVert",
+      "yahooId": "5651",
+      "nbaTeam": "MIL",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 381,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 06:27",
+      "ts": 1798324020.0,
+      "comment": "LeVert (knee) is probable for Sunday's game against Orlando."
+    },
+    {
+      "player": "Ousmane Dieng",
+      "yahooId": "6701",
+      "nbaTeam": "MIL",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 281,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 06:26",
+      "ts": 1798323960.0,
+      "comment": "Dieng (finger) won't play in Sunday's game against the Magic."
+    },
+    {
       "player": "Leaky Black",
       "yahooId": "10152",
       "nbaTeam": "SAC",
@@ -1805,22 +1869,6 @@
       "updatedAt": "12/27 05:36",
       "ts": 1798320960.0,
       "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
-    },
-    {
-      "player": "Nate Ament",
-      "yahooId": "10581",
-      "nbaTeam": "MIL",
-      "positions": "SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 339,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/27 00:33",
-      "ts": 1798302780.0,
-      "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
     },
     {
       "player": "Amari Williams",
@@ -1981,22 +2029,6 @@
       "updatedAt": "12/24 01:26",
       "ts": 1798046760.0,
       "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
-    },
-    {
-      "player": "Caris LeVert",
-      "yahooId": "5651",
-      "nbaTeam": "MIL",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 381,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/23 06:51",
-      "ts": 1797979860.0,
-      "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
     },
     {
       "player": "Maliq Brown",
@@ -2184,7 +2216,24 @@
         "updatedAt": "12/27 06:11",
         "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/27 06:14",
+          "title": "Cade Cunningham Out At Least Two More Weeks",
+          "summary": "The Detroit Pistons announced that Cade Cunningham will be out at least two more weeks. Cunningham is recovering from right knee tendinopathy. The Pistons said Cunningham is responding positivley. Cunningham last played on November 22. He's missed Detroit's la",
+          "url": "https://basketball.realgm.com/wiretap/289115/Cade-Cunningham-Out-At-Least-Two-More-Weeks"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 10:11",
+          "title": "Cade Cunningham: Progressing to on-court activity",
+          "summary": "Cunningham (knee) has progressed to on-court basketball activity and will be re-evaluated in two weeks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cade-cunningham-5336"
+        }
+      ]
     },
     "jusuf nurkić": {
       "pregame": {
@@ -2194,16 +2243,7 @@
         "updatedAt": "12/27 05:14",
         "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 09:14",
-          "title": "Jusuf Nurkic: Out Saturday",
-          "summary": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580"
-        }
-      ]
+      "news": []
     },
     "darryn peterson": {
       "pregame": {
@@ -2213,16 +2253,7 @@
         "updatedAt": "12/27 04:06",
         "comment": "Peterson (adductor) will be re-evaluated in one week."
       },
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 20:06",
-          "title": "Darryn Peterson: Will be re-evaluated in one week",
-          "summary": "Peterson (adductor) will be re-evaluated in one week. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/darryn-peterson-6924"
-        }
-      ]
+      "news": []
     },
     "coby white": {
       "pregame": {
@@ -2871,6 +2902,62 @@
       },
       "news": []
     },
+    "victor wembanyama": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/27 06:44",
+        "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/27 00:24",
+          "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
+          "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
+          "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-NBA-Finals-Loss-To-Knicks-Left-Definitely-Big-Scars"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 10:44",
+          "title": "Victor Wembanyama: Doubtful for Sunday",
+          "summary": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
+        }
+      ]
+    },
+    "kel'el ware": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/27 06:25",
+        "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 10:26",
+          "title": "Kel'el Ware: Questionable for Sunday",
+          "summary": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275"
+        }
+      ]
+    },
+    "jaime jaquez jr.": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 06:22",
+        "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
+      },
+      "news": []
+    },
     "jabari smith jr.": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2994,26 +3081,6 @@
       },
       "news": []
     },
-    "tyler herro": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 03:07",
-        "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
-      },
-      "news": []
-    },
-    "jaime jaquez jr.": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/23 06:51",
-        "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
-      },
-      "news": []
-    },
     "de'aaron fox": {
       "pregame": {
         "status": "Out",
@@ -3064,6 +3131,36 @@
       },
       "news": []
     },
+    "kyle kuzma": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 06:28",
+        "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
+      },
+      "news": []
+    },
+    "caris levert": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 06:27",
+        "comment": "LeVert (knee) is probable for Sunday's game against Orlando."
+      },
+      "news": []
+    },
+    "ousmane dieng": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 06:26",
+        "comment": "Dieng (finger) won't play in Sunday's game against the Magic."
+      },
+      "news": []
+    },
     "leaky black": {
       "pregame": {
         "status": "Out",
@@ -3101,16 +3198,6 @@
         "playingToday": false,
         "updatedAt": "12/27 05:36",
         "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
-      },
-      "news": []
-    },
-    "nate ament": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/27 00:33",
-        "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
       },
       "news": []
     },
@@ -3240,16 +3327,6 @@
       },
       "news": []
     },
-    "caris levert": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/23 06:51",
-        "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
-      },
-      "news": []
-    },
     "maliq brown": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3360,6 +3437,27 @@
       },
       "news": []
     },
+    "karl-anthony towns": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/27 05:26",
+          "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
+          "summary": "Karl-Anthony Towns' four-year, $220 million extension with the New York Knicks will rise each season and doesn't have a no trade kicker, a source tells The Athletic. The structure saves the Knicks money in the short term and gives them more flexibility. The de",
+          "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/27 02:26",
+          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
+        }
+      ]
+    },
     "chucky hepburn": {
       "pregame": null,
       "news": [
@@ -3386,27 +3484,6 @@
         }
       ]
     },
-    "karl-anthony towns": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/27 02:26",
-          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/26 09:50",
-          "title": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
-          "summary": "Karl-Anthony Towns laughed when asked if he was surprised by how quickly his four-year, $220 million extension with the New York Knicks came together on Christmas Eve. The deal came together after talks stalled before the start of the season. \"I was surprised,",
-          "url": "https://basketball.realgm.com/wiretap/289109/Karl-Anthony-Towns-Surprised-By-How-Quickly-Knicks-Extension-Came-Together"
-        }
-      ]
-    },
     "lebron james": {
       "pregame": null,
       "news": [
@@ -3428,19 +3505,6 @@
         }
       ]
     },
-    "victor wembanyama": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/27 00:24",
-          "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
-          "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
-          "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-NBA-Finals-Loss-To-Knicks-Left-Definitely-Big-Scars"
-        }
-      ]
-    },
     "nikola jokić": {
       "pregame": null,
       "news": [
@@ -3454,16 +3518,16 @@
         }
       ]
     },
-    "alex sarr": {
+    "tyler herro": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/26 20:46",
-          "title": "Alex Sarr: Stuffs stat sheet in victory",
-          "summary": "Sarr supplied 24 points (10-18 FG, 4-7 3Pt, 0-3 FT), 10 rebounds, four blocks and four steals across 32 minutes in Saturday's 123-113 win over Portland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240"
+          "publishedAt": "12/26 10:22",
+          "title": "Tyler Herro: No longer listed on report",
+          "summary": "Herro (back) is not listed on the report ahead of Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780"
         }
       ]
     },
@@ -3477,19 +3541,6 @@
           "title": "Lauri Markkanen: Good to go Saturday",
           "summary": "Markkanen (calf) is available for Saturday's game against Indiana. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
-        }
-      ]
-    },
-    "ja morant": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/26 09:00",
-          "title": "Ja Morant: Drops 35 points in return",
-          "summary": "Morant tallied 35 points (12-26 FG, 3-8 3Pt, 8-9 FT), eight rebounds and nine assists over 36 minutes in Saturday's 123-113 loss to the Wizards. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ja-morant-4761"
         }
       ]
     },
@@ -3545,32 +3596,6 @@
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        }
-      ]
-    },
-    "donte divincenzo": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:15",
-          "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
-          "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
-          "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
-        }
-      ]
-    },
-    "stephen curry": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:09",
-          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
-          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
-          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
         }
       ]
     },
