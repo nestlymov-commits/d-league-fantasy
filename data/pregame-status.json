@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 07:48 (TST)",
+  "updatedAt": "2026-12-26 08:36 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -51,9 +51,9 @@
       "home": "LAL",
       "tipoffTst": "12/26 06:00",
       "state": "in",
-      "detail": "7:09 - 3rd",
-      "awayScore": "72",
-      "homeScore": "77",
+      "detail": "1:46 - 4th",
+      "awayScore": "120",
+      "homeScore": "98",
       "ts": 1798236000.0
     },
     {
@@ -416,10 +416,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 111,
+    "totalInjuries": 113,
     "playingTodayInjuries": 32,
     "playingTodayRostered": 11,
-    "hoverIndexedPlayers": 123,
+    "hoverIndexedPlayers": 125,
     "lastNightGames": 15
   },
   "injuries": [
@@ -936,6 +936,70 @@
       "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
     },
     {
+      "player": "Lauri Markkanen",
+      "yahooId": "5769",
+      "nbaTeam": "UTA",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 65,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 08:21",
+      "ts": 1798244460.0,
+      "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
+    },
+    {
+      "player": "Jusuf Nurkić",
+      "yahooId": "5327",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 154,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 08:15",
+      "ts": 1798244100.0,
+      "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
+    },
+    {
+      "player": "Caleb Wilson",
+      "yahooId": "10595",
+      "nbaTeam": "CHI",
+      "positions": "PF",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 76,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 07:49",
+      "ts": 1798242540.0,
+      "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit."
+    },
+    {
+      "player": "Collin Gillespie",
+      "yahooId": "6751",
+      "nbaTeam": "PHX",
+      "positions": "PG,SG",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 124,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 07:48",
+      "ts": 1798242480.0,
+      "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks."
+    },
+    {
       "player": "Kyrie Irving",
       "yahooId": "4840",
       "nbaTeam": "DAL",
@@ -1144,22 +1208,6 @@
       "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
     },
     {
-      "player": "Collin Gillespie",
-      "yahooId": "6751",
-      "nbaTeam": "PHX",
-      "positions": "PG,SG",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 124,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 08:23",
-      "ts": 1798071780.0,
-      "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
-    },
-    {
       "player": "Tyler Herro",
       "yahooId": "6175",
       "nbaTeam": "MIL",
@@ -1174,22 +1222,6 @@
       "updatedAt": "12/24 03:07",
       "ts": 1798052820.0,
       "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
-    },
-    {
-      "player": "Caleb Wilson",
-      "yahooId": "10595",
-      "nbaTeam": "CHI",
-      "positions": "PF",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 76,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 00:27",
-      "ts": 1798043220.0,
-      "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
     },
     {
       "player": "Franz Wagner",
@@ -1464,6 +1496,22 @@
       "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before bei"
     },
     {
+      "player": "Tobi Lawal",
+      "yahooId": "10601",
+      "nbaTeam": "DAL",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 452,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/26 07:42",
+      "ts": 1798242120.0,
+      "comment": "Lawal (ankle) is questionable for Saturday's game against the Suns."
+    },
+    {
       "player": "Tarik Biberovic",
       "yahooId": "10085",
       "nbaTeam": "DAL",
@@ -1606,22 +1654,6 @@
       "updatedAt": "12/26 00:10",
       "ts": 1798215000.0,
       "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-    },
-    {
-      "player": "Tobi Lawal",
-      "yahooId": "10601",
-      "nbaTeam": "DAL",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 452,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/26 00:03",
-      "ts": 1798214580.0,
-      "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
     },
     {
       "player": "Braden Smith",
@@ -2590,6 +2622,46 @@
       },
       "news": []
     },
+    "lauri markkanen": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 08:21",
+        "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
+      },
+      "news": []
+    },
+    "jusuf nurkić": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 08:15",
+        "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
+      },
+      "news": []
+    },
+    "caleb wilson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 07:49",
+        "comment": "Wilson (hand) is listed as questionable for Saturday's game against Detroit."
+      },
+      "news": []
+    },
+    "collin gillespie": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 07:48",
+        "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks."
+      },
+      "news": []
+    },
     "kyrie irving": {
       "pregame": {
         "status": "Out",
@@ -2765,16 +2837,6 @@
       },
       "news": []
     },
-    "collin gillespie": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 08:23",
-        "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
-      },
-      "news": []
-    },
     "tyler herro": {
       "pregame": {
         "status": "Out",
@@ -2782,16 +2844,6 @@
         "playingToday": false,
         "updatedAt": "12/24 03:07",
         "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
-      },
-      "news": []
-    },
-    "caleb wilson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 00:27",
-        "comment": "Wilson (hand) has been ruled out for Wednesday's game against Miami."
       },
       "news": []
     },
@@ -2974,6 +3026,16 @@
       },
       "news": []
     },
+    "tobi lawal": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/26 07:42",
+        "comment": "Lawal (ankle) is questionable for Saturday's game against the Suns."
+      },
+      "news": []
+    },
     "tarik biberovic": {
       "pregame": {
         "status": "Out",
@@ -3061,16 +3123,6 @@
         "playingToday": false,
         "updatedAt": "12/26 00:10",
         "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-      },
-      "news": []
-    },
-    "tobi lawal": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/26 00:03",
-        "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
       },
       "news": []
     },
