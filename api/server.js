@@ -29,7 +29,7 @@ const CSP_HEADER = [
   "base-uri 'self'",
   "frame-ancestors 'none'",
   "form-action 'self'",
-  "upgrade-insecure-requests",
+  ...(process.env.K_SERVICE ? ["upgrade-insecure-requests"] : []),
 ].join("; ");
 const PUBLIC_DIR = fs.existsSync(path.join(__dirname, "public"))
   ? path.join(__dirname, "public")

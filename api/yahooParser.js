@@ -137,6 +137,18 @@ function safeHttpUrl(raw, allowedHostSuffixes = null) {
   }
 }
 
+const MAX_HTML_CHARS = 5 * 1024 * 1024; // 5 MiB guard against oversized HTML DoS
+
+function loadHtmlSafe(html) {
+  const raw = String(html || "");
+  if (raw.length > MAX_HTML_CHARS) {
+    throw new LeagueError("YAHOO_FETCH_FAILED", 502, "Yahoo 回傳頁面超過安全上限，已中止解析。");
+  }
+  // Normalize lone/malformed UTF-16 surrogates (mitigates parse5 CVE-2026-133245 RangeError crash)
+  const safe = typeof raw.toWellFormed === "function" ? raw.toWellFormed() : raw;
+  return cheerio.load(safe);
+}
+
 function getCurrentSeasonInfo(now = new Date()) {
   // NBA Fantasy season year in Yahoo URLs uses the fall starting year (e.g., 2026 for 2026-27)
   const month = now.getUTCMonth(); // 0-indexed; Aug=7, Sep=8
@@ -398,7 +410,7 @@ function parseLeagueName($, leagueId) {
 }
 
 function parseSettingsHtml(html, leagueId, seasonLabel) {
-  const $ = cheerio.load(html);
+  const $ = loadHtmlSafe(html);
   const kv = new Map();
   $("table tr").each((_, tr) => {
     const cells = $(tr).children("td, th");
@@ -567,7 +579,7 @@ function parseSettingsHtml(html, leagueId, seasonLabel) {
 }
 
 function parseHomeHtml(html, leagueId) {
-  const $ = cheerio.load(html);
+  const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   const leagueName = parseLeagueName($, leagueId);
 
@@ -667,7 +679,7 @@ function parseHomeHtml(html, leagueId) {
 }
 
 function parseHeadToHeadTable(html, leagueId, isRecord) {
-  const $ = cheerio.load(html);
+  const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   const out = {};
   const detectedLabels = [];
@@ -793,7 +805,7 @@ function readRowStats(row, colMap) {
 }
 
 function parseRosterHtml(html) {
-  const $ = cheerio.load(html);
+  const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   for (const tbl of tables) {
     if (tbl.length < 4) continue;
@@ -832,7 +844,7 @@ function parseRosterHtml(html) {
 }
 
 function parseFaPageHtml(html) {
-  const $ = cheerio.load(html);
+  const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   const out = [];
   for (const tbl of tables) {
@@ -868,7 +880,7 @@ function parseFaPageHtml(html) {
 }
 
 function parseMatchupBoxscoreHtml(html, pairing, categories) {
-  const $ = cheerio.load(html);
+  const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   const activeLabels = new Set((categories || []).map((x) => normHeader(x)));
 
@@ -1179,6 +1191,7 @@ async function fetchPublicYahooLeague(leagueId) {
 
 module.exports = {
   LeagueError,
+  loadHtmlSafe,
   fetchPublicYahooLeague,
   parseSettingsHtml,
   parseHomeHtml,
