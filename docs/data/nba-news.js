@@ -1,15 +1,51 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 00:49 (TST)",
+  "updatedAt": "2026-12-27 01:43 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 26,
-  "faHits": 8,
+  "rosteredHits": 27,
+  "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
+      "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
+      "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/",
+      "publishedAt": "12/27 00:27",
+      "ts": 1798302444.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Victor Wembanyama Says Losing Finals Left 'Definitely Big Scars'",
+      "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
+      "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-Losing-Finals-Left-Definitely-Big-Scars",
+      "publishedAt": "12/27 00:24",
+      "ts": 1798302270.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Spencer Jones Reaggravated Left Thumb Injury",
@@ -58,6 +94,60 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Caleb Wilson: Upgraded to probable",
+      "summary": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "publishedAt": "12/26 17:39",
+      "ts": 1798277940.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Caleb Wilson",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kyshawn George: Ruled out Saturday",
+      "summary": "George (groin) has been ruled out for Saturday's game against Portland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "publishedAt": "12/26 17:08",
+      "ts": 1798276080.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyshawn George",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Won't play Saturday",
+      "summary": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/26 17:07",
+      "ts": 1798276020.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -240,60 +330,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jaden McDaniels: Leads Minnesota in scoring Friday",
-      "summary": "McDaniels finished with 22 points (10-19 FG, 2-3 3Pt), five rebounds, three assists and one steal over 36 minutes in Friday's 114-107 loss to Oklahoma City. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaden-mcdaniels-5221",
-      "publishedAt": "12/25 17:34",
-      "ts": 1798191240.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jaden McDaniels",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Klay Thompson: Season-low two points",
-      "summary": "Thompson registered two points (1-7 FG, 0-4 3Pt), two rebounds, two assists and one steal over 19 minutes during Friday's 131-85 loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
-      "publishedAt": "12/25 17:31",
-      "ts": 1798191060.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Klay Thompson",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Shai Gilgeous-Alexander: Leads Thunder to Christmas win",
-      "summary": "Gilgeous-Alexander ended with 38 points (15-23 FG, 2-5 3Pt, 6-6 FT), four rebounds, seven assists, three steals and three blocks across 38 minutes in Friday's 114-107 victory over Minnesota. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
-      "publishedAt": "12/25 17:27",
-      "ts": 1798190820.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Shai Gilgeous-Alexander",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
@@ -588,23 +624,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Jaylon Tyson Out 7-10 Days With Ankle Injury",
-      "summary": "Cleveland Cavaliers guard Jaylon Tyson will miss the next 7-10 days as he rehabs an ankle injury. Tyson will continue to participate in therapeutic and on-court basketball activities during that time. Tyson is averaging 6.6 points and 3.1 rebounds on the year.",
-      "url": "https://basketball.realgm.com/wiretap/289090/Jaylon-Tyson-Out-7-10-Days-With-Ankle-Injury",
-      "publishedAt": "12/24 14:23",
-      "ts": 1798093400.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jaylon Tyson",
-          "status": "fa",
-          "rank": 338
-        }
-      ],
-      "scope": "fa"
-    },
-    {
       "source": "CBS Sports",
       "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
       "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
@@ -730,24 +749,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Josh Hart offers candid response to trade rumors swirling around 'underachieving' Knicks",
-      "summary": "Hart said it's up to the team to prove why they should stay together to continue their title defense",
-      "url": "https://www.cbssports.com/nba/news/josh-hart-trade-rumors-knicks-underachieving/",
-      "publishedAt": "12/23 02:14",
-      "ts": 1797963278.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
