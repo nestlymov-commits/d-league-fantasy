@@ -1920,7 +1920,7 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   align-items: center;
   padding: 1px 6px;
   border-radius: 6px;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   color: var(--text-muted);
   background: rgba(148, 163, 184, 0.1);
@@ -1934,7 +1934,7 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   font-family: var(--font-num);
 }
 .mini-stat-nums {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-family: var(--font-num);
   font-variant-numeric: tabular-nums;
   color: #cbd5e1;

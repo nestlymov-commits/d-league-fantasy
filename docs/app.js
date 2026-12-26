@@ -1050,7 +1050,7 @@
                   ${x.playingToday ? `<span class="pill pill-green">🔥 今日有賽</span>` : ""}
                   ${x.teamId ? `<button class="team-name-btn" data-roster-team="${x.teamId}" style="font-size:0.75rem;color:#7dd3fc;">🏀 ${esc(x.owner)}</button>` : `<span class="pill pill-slate">FA</span>`}
                 </div>
-                ${x.comment ? `<div class="muted-xs inj-comment" title="點擊展開／收合完整說明">${esc(x.comment)}</div>` : ""}
+                ${x.comment ? `<div class="muted-xs inj-comment" role="button" tabindex="0" aria-expanded="false" title="點擊展開／收合完整說明">${esc(x.comment)}</div>` : ""}
               </div>
               <span style="font-size:0.75rem;color:var(--text-dim);font-family:var(--font-num);white-space:nowrap;">${esc(x.updatedAt)} TST</span>
             </div>`;
@@ -5708,6 +5708,9 @@
         openCareerModal(btn.dataset.careerId, btn.dataset.careerName, "career");
       });
     });
+    root.querySelectorAll(".player-ext-links a").forEach((a) => {
+      a.addEventListener("click", (e) => e.stopPropagation());
+    });
 
     // Z-Score Weight Matrix, Scoring Model, Time Window & Filter events
     root.querySelectorAll("[data-zcheck-cat]").forEach((chk) => {
@@ -7168,18 +7171,23 @@
         img.src = fb;
       }
     }, true);
-    // Single-line injury comment expand toggle
+    // Single-line injury comment expand toggle (click + keyboard a11y)
+    const toggleInjComment = (inj) => {
+      const expanded = inj.classList.toggle("is-expanded");
+      inj.setAttribute("aria-expanded", String(expanded));
+    };
     document.addEventListener("click", (e) => {
       const inj = e.target.closest?.(".inj-comment");
-      if (inj) { inj.classList.toggle("is-expanded"); }
+      if (inj) toggleInjComment(inj);
     });
-    // CSP-safe stopPropagation for nested player links/buttons (replaces inline onclick=)
-    document.addEventListener("click", (e) => {
-      const inner = e.target.closest?.(".news-dot-btn, .career-btn, .player-ext-links a, .player-link-btn");
-      if (inner && inner.closest("tr, .daily-alert-strip, .nmu-card, .panel")) {
-        e.stopPropagation();
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const inj = e.target.closest?.(".inj-comment");
+      if (inj) {
+        e.preventDefault();
+        toggleInjComment(inj);
       }
-    }, false);
+    });
     const btt = document.getElementById("backToTopBtn");
     if (btt) {
       btt.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
