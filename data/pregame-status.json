@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-26 09:03 (TST)",
+  "updatedAt": "2026-12-26 09:40 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
   "slateProgress": {
     "total": 5,
     "finished": 3,
-    "live": 0,
-    "upcoming": 2,
-    "label": "12/25 GAMES · 3/5 已完賽"
+    "live": 1,
+    "upcoming": 1,
+    "label": "12/25 GAMES · 3 完賽 · 1 進行中 / 共 5 場"
   },
   "playingTeams": [
     "BOS",
@@ -61,10 +61,10 @@
       "away": "OKC",
       "home": "MIN",
       "tipoffTst": "12/26 09:00",
-      "state": "pre",
-      "detail": "12/25 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "26",
+      "homeScore": "35",
       "ts": 1798246800.0
     },
     {
@@ -419,7 +419,7 @@
     "totalInjuries": 113,
     "playingTodayInjuries": 32,
     "playingTodayRostered": 11,
-    "hoverIndexedPlayers": 126,
+    "hoverIndexedPlayers": 125,
     "lastNightGames": 15
   },
   "injuries": [
@@ -1496,6 +1496,22 @@
       "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before bei"
     },
     {
+      "player": "Quinten Post",
+      "yahooId": "10308",
+      "nbaTeam": "MEM",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 394,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 09:09",
+      "ts": 1798247340.0,
+      "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers."
+    },
+    {
       "player": "Tobi Lawal",
       "yahooId": "10601",
       "nbaTeam": "DAL",
@@ -1750,22 +1766,6 @@
       "updatedAt": "12/24 01:26",
       "ts": 1798046760.0,
       "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
-    },
-    {
-      "player": "Quinten Post",
-      "yahooId": "10308",
-      "nbaTeam": "MEM",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 394,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/23 07:08",
-      "ts": 1797980880.0,
-      "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
     },
     {
       "player": "Caris LeVert",
@@ -3017,6 +3017,16 @@
       },
       "news": []
     },
+    "quinten post": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 09:09",
+        "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers."
+      },
+      "news": []
+    },
     "tobi lawal": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3185,16 +3195,6 @@
           "url": "https://basketball.realgm.com/wiretap/289090/Jaylon-Tyson-Out-7-10-Days-With-Ankle-Injury"
         }
       ]
-    },
-    "quinten post": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/23 07:08",
-        "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
-      },
-      "news": []
     },
     "caris levert": {
       "pregame": {
@@ -3500,19 +3500,19 @@
       "news": [
         {
           "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/26 09:13",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics blowout Heat in Boston",
+          "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+        },
+        {
+          "category": "news",
           "source": "RealGM",
           "publishedAt": "12/26 07:08",
           "title": "Rich Paul: LeBron James Could Play 'Another Year' Or 'Maybe Three'",
           "summary": "LeBron James is taking the rest of his career one season at a time, his agent, Rich Paul, told The New Yorker. James' longtime trainer believes he could physically play well into his mid-40s. \"I think he's looking at it as 'Hey, maybe I play another year, mayb",
           "url": "https://basketball.realgm.com/wiretap/289108/Rich-Paul-LeBron-James-Could-Play-Another-Year-Or-Maybe-Three"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/26 07:05",
-          "title": "LeBron James Wasn't Returning To Lakers 'For No Amount Of Money'",
-          "summary": "LeBron James had no intention of returning to the Los Angeles Lakers this past offseason, his agent, Rich Paul, told The New Yorker. \"As time went on, he knew what he didn't want to do,\" said Paul. \"He knew he wasn't going back to the Lakers, for no amount of ",
-          "url": "https://basketball.realgm.com/wiretap/289107/LeBron-James-Wasnt-Returning-To-Lakers-For-No-Amount-Of-Money"
         }
       ]
     },
@@ -3534,19 +3534,6 @@
           "title": "Gary Trent Jr To Sign With Trail Blazers After Release From Bucks",
           "summary": "Gary Trent Jr. is set to sign with the Portland Trail Blazers after being waived by the Milwaukee Bucks. The Bucks are set to waive Trent, which will bring their partnership to an end in the wake of the team and player being penalized for cap circumvention. Du",
           "url": "https://basketball.realgm.com/wiretap/289104/Gary-Trent-Jr-To-Sign-With-Trail-Blazers-After-Release-From-Bucks"
-        }
-      ]
-    },
-    "victor wembanyama": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/26 06:04",
-          "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
-          "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
-          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         }
       ]
     },
