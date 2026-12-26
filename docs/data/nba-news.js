@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 09:03 (TST)",
+  "updatedAt": "2026-12-26 09:16 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,24 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 23,
   "faHits": 9,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics blowout Heat in Boston",
+      "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+      "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+      "publishedAt": "12/26 09:13",
+      "ts": 1798247598.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Rich Paul: LeBron James Could Play 'Another Year' Or 'Maybe Three'",
@@ -80,24 +98,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
-      "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
-      "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "publishedAt": "12/26 06:04",
-      "ts": 1798236288.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
