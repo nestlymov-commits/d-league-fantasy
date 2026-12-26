@@ -1,6 +1,6 @@
 # D-League Week 10 對戰預覽（賽前 2 天自動預建版）
 
-- **預建時間**：2026-12-24 16:37 (TST)
+- **預建時間**：2026-12-26 10:38 (TST)
 - **賽程區間（EST）**：2026-12-28 ～ 2027-01-03
 - **聯盟網址**：https://basketball.fantasysports.yahoo.com/nba/1116
 - **狀態**：⏳ 預建骨架（待下週一 16:45 TST `weekly_ops.py --mode rollover` 自動補滿 Yahoo 正式 6 組對戰組合與開週場次）
