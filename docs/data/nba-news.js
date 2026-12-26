@@ -1,15 +1,33 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 01:43 (TST)",
+  "updatedAt": "2026-12-27 02:47 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 27,
+  "rosteredHits": 26,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+      "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+      "publishedAt": "12/27 02:26",
+      "ts": 1798309608.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
@@ -100,33 +118,62 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Caleb Wilson: Upgraded to probable",
-      "summary": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
-      "publishedAt": "12/26 17:39",
-      "ts": 1798277940.0,
-      "category": "news",
+      "title": "Nikola Jokic: Posts Christmas Day triple-double",
+      "summary": "Jokic provided 22 points (8-13 FG, 0-3 3Pt, 6-9 FT), 14 rebounds, 14 assists, one block and three steals across 36 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
+      "publishedAt": "12/26 18:41",
+      "ts": 1798281660.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Caleb Wilson",
+          "player": "Nikola Jokić",
           "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
+          "teamId": 10,
+          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Kyshawn George: Ruled out Saturday",
-      "summary": "George (groin) has been ruled out for Saturday's game against Portland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
-      "publishedAt": "12/26 17:08",
-      "ts": 1798276080.0,
-      "category": "injury",
+      "title": "Christian Braun: Snaps single-digit scoring skid",
+      "summary": "Braun accumulated 13 points (6-10 FG, 1-2 3Pt), three rebounds and one steal over 30 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/christian-braun-5710",
+      "publishedAt": "12/26 18:31",
+      "ts": 1798281060.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Kyshawn George",
+          "player": "Christian Braun",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jabari Smith: Trending toward playing Sunday",
+      "summary": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
+      "publishedAt": "12/26 18:29",
+      "ts": 1798280940.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jamal Murray: Drains five triples in victory",
+      "summary": "Murray contributed 27 points (9-24 FG, 5-14 3Pt, 4-5 FT), three rebounds, seven assists, one block and two steals across 37 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
+      "publishedAt": "12/26 18:23",
+      "ts": 1798280580.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jamal Murray",
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
@@ -136,18 +183,18 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Anthony Davis: Won't play Saturday",
-      "summary": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/26 17:07",
-      "ts": 1798276020.0,
-      "category": "injury",
+      "title": "Ayo Dosunmu: Delivers strong all-around effort",
+      "summary": "Dosunmu ended Friday's 114-107 loss to the Thunder with 18 points (7-13 FG, 3-4 3Pt, 1-2 FT), seven rebounds, four assists and two blocks across 35 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
+      "publishedAt": "12/26 18:14",
+      "ts": 1798280040.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Anthony Davis",
+          "player": "Ayo Dosunmu",
           "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
@@ -299,42 +346,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "VJ Edgecombe: Strong two-way effort",
-      "summary": "Edgecombe recorded 21 points (8-12 FG, 1-3 3Pt, 4-5 FT), six rebounds, four assists, one block and two steals over 31 minutes during Friday's 126-104 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "publishedAt": "12/25 18:22",
-      "ts": 1798194120.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "VJ Edgecombe",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jayson Tatum: Dominates in crushing win",
-      "summary": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-      "publishedAt": "12/25 17:36",
-      "ts": 1798191360.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jayson Tatum",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
       "summary": "Anthony Edwards has started on-court workouts and is looking to return sometime in mid-to-late January, sources told Shams Charania of ESPN. Edwards, who last played on October 26, underwent a minimally invasive procedure to alleviate right knee pain on Octobe",
@@ -400,24 +411,6 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension",
       "publishedAt": "12/25 10:11",
       "ts": 1798164670.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-      "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
-      "publishedAt": "12/25 08:49",
-      "ts": 1798159763.0,
       "category": "transaction",
       "matchedPlayers": [
         {

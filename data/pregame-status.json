@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 02:40 (TST)",
+  "updatedAt": "2026-12-27 02:47 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
@@ -35,9 +35,9 @@
       "home": "WAS",
       "tipoffTst": "12/27 02:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "22",
-      "homeScore": "36",
+      "detail": "8:58 - 2nd",
+      "awayScore": "29",
+      "homeScore": "40",
       "ts": 1798308000.0
     },
     {
@@ -1530,9 +1530,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": false,
-      "updatedAt": "12/27 00:32",
-      "ts": 1798302720.0,
-      "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports."
+      "updatedAt": "12/27 02:28",
+      "ts": 1798309680.0,
+      "comment": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports."
     },
     {
       "player": "Rui Hachimura",
@@ -2200,16 +2200,7 @@
         "updatedAt": "12/27 01:38",
         "comment": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons."
       },
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 17:39",
-          "title": "Caleb Wilson: Upgraded to probable",
-          "summary": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926"
-        }
-      ]
+      "news": []
     },
     "anthony davis": {
       "pregame": {
@@ -2219,16 +2210,7 @@
         "updatedAt": "12/27 01:07",
         "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 17:07",
-          "title": "Anthony Davis: Won't play Saturday",
-          "summary": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
-        }
-      ]
+      "news": []
     },
     "kyshawn george": {
       "pregame": {
@@ -2238,16 +2220,7 @@
         "updatedAt": "12/27 01:07",
         "comment": "George (groin) has been ruled out for Saturday's game against Portland."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 17:08",
-          "title": "Kyshawn George: Ruled out Saturday",
-          "summary": "George (groin) has been ruled out for Saturday's game against Portland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
-        }
-      ]
+      "news": []
     },
     "darius garland": {
       "pregame": {
@@ -2902,8 +2875,8 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": false,
-        "updatedAt": "12/27 00:32",
-        "comment": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports."
+        "updatedAt": "12/27 02:28",
+        "comment": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports."
       },
       "news": []
     },
@@ -3394,6 +3367,27 @@
       },
       "news": []
     },
+    "karl-anthony towns": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/27 02:26",
+          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/26 09:50",
+          "title": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
+          "summary": "Karl-Anthony Towns laughed when asked if he was surprised by how quickly his four-year, $220 million extension with the New York Knicks came together on Christmas Eve. The deal came together after talks stalled before the start of the season. \"I was surprised,",
+          "url": "https://basketball.realgm.com/wiretap/289109/Karl-Anthony-Towns-Surprised-By-How-Quickly-Knicks-Extension-Came-Together"
+        }
+      ]
+    },
     "lebron james": {
       "pregame": null,
       "news": [
@@ -3440,6 +3434,40 @@
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         },
         {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/26 18:41",
+          "title": "Nikola Jokic: Posts Christmas Day triple-double",
+          "summary": "Jokic provided 22 points (8-13 FG, 0-3 3Pt, 6-9 FT), 14 rebounds, 14 assists, one block and three steals across 36 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612"
+        }
+      ]
+    },
+    "christian braun": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 18:31",
+          "title": "Christian Braun: Snaps single-digit scoring skid",
+          "summary": "Braun accumulated 13 points (6-10 FG, 1-2 3Pt), three rebounds and one steal over 30 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/christian-braun-5710"
+        }
+      ]
+    },
+    "jamal murray": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 18:23",
+          "title": "Jamal Murray: Drains five triples in victory",
+          "summary": "Murray contributed 27 points (9-24 FG, 5-14 3Pt, 4-5 FT), three rebounds, seven assists, one block and two steals across 37 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882"
+        },
+        {
           "category": "news",
           "source": "RealGM",
           "publishedAt": "12/24 20:54",
@@ -3449,24 +3477,16 @@
         }
       ]
     },
-    "karl-anthony towns": {
+    "ayo dosunmu": {
       "pregame": null,
       "news": [
         {
           "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/26 09:50",
-          "title": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
-          "summary": "Karl-Anthony Towns laughed when asked if he was surprised by how quickly his four-year, $220 million extension with the New York Knicks came together on Christmas Eve. The deal came together after talks stalled before the start of the season. \"I was surprised,",
-          "url": "https://basketball.realgm.com/wiretap/289109/Karl-Anthony-Towns-Surprised-By-How-Quickly-Knicks-Extension-Came-Together"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/25 10:11",
-          "title": "Karl-Anthony Towns, Knicks Agree To Four-Year, $220M Extension",
-          "summary": "Karl-Anthony Towns and the New York Knicks have agreed to a four-year, $220 million extension, his agent, Jessica Holtz of CAA, told ESPN's Shams Charania on Thursday. The deal ends uncertainty about his future and takes a potential trade off the table. Towns ",
-          "url": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension"
+          "source": "Rotowire",
+          "publishedAt": "12/26 18:14",
+          "title": "Ayo Dosunmu: Delivers strong all-around effort",
+          "summary": "Dosunmu ended Friday's 114-107 loss to the Thunder with 18 points (7-13 FG, 3-4 3Pt, 1-2 FT), seven rebounds, four assists and two blocks across 35 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337"
         }
       ]
     },
@@ -3488,32 +3508,6 @@
           "title": "Gary Trent Jr Signs With Trail Blazers After Release From Bucks",
           "summary": "Gary Trent Jr. has signed with the Portland Trail Blazers after being waived by the Milwaukee Bucks. The Bucks \"terminated\" the contract of Trent, which will bring their partnership to an end in the wake of the team and player being penalized for cap circumven",
           "url": "https://basketball.realgm.com/wiretap/289104/Gary-Trent-Jr-Signs-With-Trail-Blazers-After-Release-From-Bucks"
-        }
-      ]
-    },
-    "vj edgecombe": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "Rotowire",
-          "publishedAt": "12/25 18:22",
-          "title": "VJ Edgecombe: Strong two-way effort",
-          "summary": "Edgecombe recorded 21 points (8-12 FG, 1-3 3Pt, 4-5 FT), six rebounds, four assists, one block and two steals over 31 minutes during Friday's 126-104 win over the Lakers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550"
-        }
-      ]
-    },
-    "jayson tatum": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/25 17:36",
-          "title": "Jayson Tatum: Dominates in crushing win",
-          "summary": "Tatum provided 30 points (12-22 FG, 5-11 3Pt, 1-2 FT), four rebounds, nine assists, two blocks and four steals over 30 minutes during Friday's 131-85 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108"
         }
       ]
     },
@@ -3574,19 +3568,6 @@
           "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
           "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
           "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
-        }
-      ]
-    },
-    "jamal murray": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/24 20:54",
-          "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
-          "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
-          "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
         }
       ]
     },
