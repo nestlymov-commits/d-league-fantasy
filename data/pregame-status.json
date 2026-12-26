@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 02:47 (TST)",
+  "updatedAt": "2026-12-27 04:34 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
-    "finished": 0,
-    "live": 1,
+    "finished": 1,
+    "live": 0,
     "upcoming": 7,
-    "label": "12/26 GAMES · 1 進行中 / 共 8 場"
+    "label": "12/26 GAMES · 1/8 已完賽"
   },
   "playingTeams": [
     "ATL",
@@ -34,10 +34,10 @@
       "away": "POR",
       "home": "WAS",
       "tipoffTst": "12/27 02:00",
-      "state": "in",
-      "detail": "8:58 - 2nd",
-      "awayScore": "29",
-      "homeScore": "40",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "113",
+      "homeScore": "123",
       "ts": 1798308000.0
     },
     {
@@ -463,6 +463,54 @@
   },
   "injuries": [
     {
+      "player": "Darryn Peterson",
+      "yahooId": "10590",
+      "nbaTeam": "UTA",
+      "positions": "PG,SG",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 106,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 04:06",
+      "ts": 1798315560.0,
+      "comment": "Peterson (adductor) will be re-evaluated in one week."
+    },
+    {
+      "player": "Coby White",
+      "yahooId": "6169",
+      "nbaTeam": "CHA",
+      "positions": "PG,SG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 119,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 03:42",
+      "ts": 1798314120.0,
+      "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+    },
+    {
+      "player": "Grayson Allen",
+      "yahooId": "6032",
+      "nbaTeam": "CHA",
+      "positions": "SG,SF",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 91,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 03:03",
+      "ts": 1798311780.0,
+      "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
+    },
+    {
       "player": "Caleb Wilson",
       "yahooId": "10595",
       "nbaTeam": "CHI",
@@ -623,22 +671,6 @@
       "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
     },
     {
-      "player": "Coby White",
-      "yahooId": "6169",
-      "nbaTeam": "CHA",
-      "positions": "PG,SG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 119,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/26 06:36",
-      "ts": 1798238160.0,
-      "comment": "White (groin) has been ruled out for Saturday's game against the Hawks."
-    },
-    {
       "player": "Moussa Diabaté",
       "yahooId": "6733",
       "nbaTeam": "CHA",
@@ -653,22 +685,6 @@
       "updatedAt": "12/26 06:28",
       "ts": 1798237680.0,
       "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
-    },
-    {
-      "player": "Grayson Allen",
-      "yahooId": "6032",
-      "nbaTeam": "CHA",
-      "positions": "SG,SF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 91,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/26 06:25",
-      "ts": 1798237500.0,
-      "comment": "Allen (knee) is listed as questionable for Saturday's game against the Hawks."
     },
     {
       "player": "Jakob Poeltl",
@@ -863,22 +879,6 @@
       "comment": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days."
     },
     {
-      "player": "Darryn Peterson",
-      "yahooId": "10590",
-      "nbaTeam": "UTA",
-      "positions": "PG,SG",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 106,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/16 01:32",
-      "ts": 1797355920.0,
-      "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
-    },
-    {
       "player": "Jalen Johnson",
       "yahooId": "6562",
       "nbaTeam": "ATL",
@@ -925,6 +925,22 @@
       "updatedAt": "12/11 03:22",
       "ts": 1796930520.0,
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+    },
+    {
+      "player": "Josh Green",
+      "yahooId": "6410",
+      "nbaTeam": "UTA",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 342,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 04:08",
+      "ts": 1798315680.0,
+      "comment": "Green (ankle) was cleared to return to practice Saturday."
     },
     {
       "player": "Tarik Biberovic",
@@ -1101,22 +1117,6 @@
       "updatedAt": "12/24 05:07",
       "ts": 1798060020.0,
       "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
-    },
-    {
-      "player": "Josh Green",
-      "yahooId": "6410",
-      "nbaTeam": "UTA",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 342,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/23 02:34",
-      "ts": 1797964440.0,
-      "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
     },
     {
       "player": "Trayce Jackson-Davis",
@@ -2192,6 +2192,54 @@
     }
   ],
   "hoverByPlayer": {
+    "darryn peterson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 04:06",
+        "comment": "Peterson (adductor) will be re-evaluated in one week."
+      },
+      "news": []
+    },
+    "coby white": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 03:42",
+        "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 19:42",
+          "title": "Coby White: Won't play Sunday",
+          "summary": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
+        }
+      ]
+    },
+    "grayson allen": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 03:03",
+        "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 19:04",
+          "title": "Grayson Allen: Won't play Saturday",
+          "summary": "Allen (knee) has been ruled out for Saturday's game at Atlanta. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454"
+        }
+      ]
+    },
     "caleb wilson": {
       "pregame": {
         "status": "Out",
@@ -2292,16 +2340,6 @@
       },
       "news": []
     },
-    "coby white": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/26 06:36",
-        "comment": "White (groin) has been ruled out for Saturday's game against the Hawks."
-      },
-      "news": []
-    },
     "moussa diabaté": {
       "pregame": {
         "status": "Out",
@@ -2309,16 +2347,6 @@
         "playingToday": true,
         "updatedAt": "12/26 06:28",
         "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
-      },
-      "news": []
-    },
-    "grayson allen": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/26 06:25",
-        "comment": "Allen (knee) is listed as questionable for Saturday's game against the Hawks."
       },
       "news": []
     },
@@ -2451,16 +2479,6 @@
       },
       "news": []
     },
-    "darryn peterson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/16 01:32",
-        "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
-      },
-      "news": []
-    },
     "jalen johnson": {
       "pregame": {
         "status": "Out",
@@ -2488,6 +2506,16 @@
         "playingToday": true,
         "updatedAt": "12/11 03:22",
         "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+      },
+      "news": []
+    },
+    "josh green": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 04:08",
+        "comment": "Green (ankle) was cleared to return to practice Saturday."
       },
       "news": []
     },
@@ -2598,16 +2626,6 @@
         "playingToday": true,
         "updatedAt": "12/24 05:07",
         "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
-      },
-      "news": []
-    },
-    "josh green": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/23 02:34",
-        "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
       },
       "news": []
     },
@@ -3434,40 +3452,6 @@
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         },
         {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/26 18:41",
-          "title": "Nikola Jokic: Posts Christmas Day triple-double",
-          "summary": "Jokic provided 22 points (8-13 FG, 0-3 3Pt, 6-9 FT), 14 rebounds, 14 assists, one block and three steals across 36 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612"
-        }
-      ]
-    },
-    "christian braun": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 18:31",
-          "title": "Christian Braun: Snaps single-digit scoring skid",
-          "summary": "Braun accumulated 13 points (6-10 FG, 1-2 3Pt), three rebounds and one steal over 30 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/christian-braun-5710"
-        }
-      ]
-    },
-    "jamal murray": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 18:23",
-          "title": "Jamal Murray: Drains five triples in victory",
-          "summary": "Murray contributed 27 points (9-24 FG, 5-14 3Pt, 4-5 FT), three rebounds, seven assists, one block and two steals across 37 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882"
-        },
-        {
           "category": "news",
           "source": "RealGM",
           "publishedAt": "12/24 20:54",
@@ -3477,16 +3461,50 @@
         }
       ]
     },
-    "ayo dosunmu": {
+    "yaxel lendeborg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/26 18:56",
+          "title": "Yaxel Lendeborg: Flashes triple-double potential",
+          "summary": "Lendeborg notched 15 points (6-11 FG, 1-4 3Pt, 2-4 FT), seven rebounds, eight assists and one steal across 36 minutes during Friday's 116-108 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562"
+        }
+      ]
+    },
+    "brandin podziemski": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/26 18:14",
-          "title": "Ayo Dosunmu: Delivers strong all-around effort",
-          "summary": "Dosunmu ended Friday's 114-107 loss to the Thunder with 18 points (7-13 FG, 3-4 3Pt, 1-2 FT), seven rebounds, four assists and two blocks across 35 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337"
+          "publishedAt": "12/26 18:52",
+          "title": "Brandin Podziemski: Continues productive scoring stretch",
+          "summary": "Podziemski logged 16 points (5-11 FG, 3-7 3Pt, 3-4 FT), five rebounds, three assists and two steals over 34 minutes during Friday's 116-108 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
+        }
+      ]
+    },
+    "stephen curry": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 18:47",
+          "title": "Stephen Curry: Scores 23 despite six turnovers",
+          "summary": "Curry ended Friday's 116-108 loss to the Nuggets with 23 points (6-13 FG, 4-10 3Pt, 7-7 FT), three rebounds, two assists and one block in 30 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 21:09",
+          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
+          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
+          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
         }
       ]
     },
@@ -3558,16 +3576,16 @@
         }
       ]
     },
-    "stephen curry": {
+    "jamal murray": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "news",
           "source": "RealGM",
-          "publishedAt": "12/24 21:09",
-          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
-          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
-          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
+          "publishedAt": "12/24 20:54",
+          "title": "Nikola Jokic Admits He's Not At His Usual Level, 'But Still Up There'",
+          "summary": "Nikola Jokic acknowledged he is not playing at the level he once did but said he is close, following Wednesday's 132-110 win by the Denver Nuggets over the Los Angeles Lakers. Jokic finished with 14 points and 10 assists as Jamal Murray scored 39 points with e",
+          "url": "https://basketball.realgm.com/wiretap/289092/Nikola-Jokic-Admits-Hes-Not-At-His-Usual-Level-But-Still-Up-There"
         }
       ]
     },
