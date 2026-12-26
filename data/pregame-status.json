@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 22:34 (TST)",
+  "updatedAt": "2026-12-26 23:39 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
@@ -2352,16 +2352,7 @@
         "updatedAt": "12/26 05:54",
         "comment": "Davis (back) is listed as questionable for Saturday's game against the Trail Blazers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 14:19",
-          "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
-          "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
-          "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness"
-        }
-      ]
+      "news": []
     },
     "kyshawn george": {
       "pregame": {
@@ -2963,6 +2954,14 @@
         {
           "category": "injury",
           "source": "RealGM",
+          "publishedAt": "12/26 22:53",
+          "title": "Spencer Jones Reaggravated Left Thumb Injury",
+          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
+          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
           "publishedAt": "12/24 14:31",
           "title": "Luka Doncic Suffers Right Quad Contusion In Loss To Nuggets",
           "summary": "Luka Doncic suffered a right quad contusion during the Los Angeles Lakers' 132-110 loss to the Denver Nuggets on Wednesday night. Doncic sustained the injury while driving to the lane against Rui Hachimura in the third quarter. Doncic, who was awarded two free",
@@ -3152,7 +3151,16 @@
         "updatedAt": "12/25 09:03",
         "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/26 22:53",
+          "title": "Spencer Jones Reaggravated Left Thumb Injury",
+          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
+          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
+        }
+      ]
     },
     "trevon brazile": {
       "pregame": {
@@ -3184,20 +3192,20 @@
       },
       "news": [
         {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/26 22:53",
+          "title": "Spencer Jones Reaggravated Left Thumb Injury",
+          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
+          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
+        },
+        {
           "category": "transaction",
           "source": "RealGM",
           "publishedAt": "12/25 10:13",
           "title": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
           "summary": "DeMar DeRozan will remain away from the Denver Nuggets as the two sides work toward a potential separation just 28 games into the season, league sources told ESPN's Shams Charania. The Nuggets have left the next steps up to DeRozan to decide. DeRozan played a ",
           "url": "https://basketball.realgm.com/wiretap/289101/DeMar-DeRozan-Away-From-Nuggets-As-Trade-Or-Release-Explored"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/25 00:00",
-          "title": "DeMar DeRozan Removed Himself From Nuggets Game; Future In Denver In Doubt",
-          "summary": "DeMar DeRozan's future with the Denver Nuggets is in doubt after Friday's win at the Los Angeles Lakers. DeRozan played just over six minutes in the first half against the Lakers, then removed himself from the game. The Nuggets recent acquisitions of Rui Hachi",
-          "url": "https://basketball.realgm.com/wiretap/289098/DeMar-DeRozan-Removed-Himself-From-Nuggets-Game;-Future-In-Denver-In-Doubt"
         }
       ]
     },
@@ -3426,8 +3434,8 @@
         {
           "category": "lineup",
           "source": "CBS Sports",
-          "publishedAt": "12/26 14:53",
-          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+          "publishedAt": "12/26 22:14",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
           "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         },
@@ -3447,8 +3455,8 @@
         {
           "category": "lineup",
           "source": "CBS Sports",
-          "publishedAt": "12/26 14:53",
-          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+          "publishedAt": "12/26 22:14",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
           "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         },

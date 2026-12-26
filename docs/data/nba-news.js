@@ -1,15 +1,43 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 22:47 (TST)",
+  "updatedAt": "2026-12-26 23:39 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 41,
-  "rosteredHits": 26,
+  "totalItems": 42,
+  "rosteredHits": 27,
   "faHits": 8,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Spencer Jones Reaggravated Left Thumb Injury",
+      "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
+      "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury",
+      "publishedAt": "12/26 22:53",
+      "ts": 1798296809.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Rui Hachimura",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        },
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 259
+        },
+        {
+          "player": "Spencer Jones",
+          "status": "fa",
+          "rank": 354
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
@@ -577,24 +605,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "fa"
     },
     {
-      "source": "RealGM",
-      "title": "Anthony Davis Sits Wizards' Loss With Back Soreness",
-      "summary": "Anthony Davis missed the Washington Wizards' 125-112 loss to the Cleveland Cavaliers on Wednesday night with mid-back soreness. Davis missed last Friday's win over the Knicks with the same issue, but returned for both Sunday and Tuesday games. Davis has been t",
-      "url": "https://basketball.realgm.com/wiretap/289089/Anthony-Davis-Sits-Wizards-Loss-With-Back-Soreness",
-      "publishedAt": "12/24 14:19",
-      "ts": 1798093168.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
       "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
@@ -735,6 +745,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
+      "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
+      "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
+      "publishedAt": "12/23 01:45",
+      "ts": 1797961541.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Kevin Durant",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
