@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 02:47 (TST)",
+  "updatedAt": "2026-12-27 02:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -118,6 +118,42 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Brandin Podziemski: Continues productive scoring stretch",
+      "summary": "Podziemski logged 16 points (5-11 FG, 3-7 3Pt, 3-4 FT), five rebounds, three assists and two steals over 34 minutes during Friday's 116-108 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
+      "publishedAt": "12/26 18:52",
+      "ts": 1798282320.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandin Podziemski",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephen Curry: Scores 23 despite six turnovers",
+      "summary": "Curry ended Friday's 116-108 loss to the Nuggets with 23 points (6-13 FG, 4-10 3Pt, 7-7 FT), three rebounds, two assists and one block in 30 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/26 18:47",
+      "ts": 1798282020.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Nikola Jokic: Posts Christmas Day triple-double",
       "summary": "Jokic provided 22 points (8-13 FG, 0-3 3Pt, 6-9 FT), 14 rebounds, 14 assists, one block and three steals across 36 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
@@ -162,42 +198,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "injury",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jamal Murray: Drains five triples in victory",
-      "summary": "Murray contributed 27 points (9-24 FG, 5-14 3Pt, 4-5 FT), three rebounds, seven assists, one block and two steals across 37 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-      "publishedAt": "12/26 18:23",
-      "ts": 1798280580.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jamal Murray",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ayo Dosunmu: Delivers strong all-around effort",
-      "summary": "Dosunmu ended Friday's 114-107 loss to the Thunder with 18 points (7-13 FG, 3-4 3Pt, 1-2 FT), seven rebounds, four assists and two blocks across 35 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
-      "publishedAt": "12/26 18:14",
-      "ts": 1798280040.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Ayo Dosunmu",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
