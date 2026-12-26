@@ -1,22 +1,40 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 09:16 (TST)",
+  "updatedAt": "2026-12-26 10:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 23,
+  "totalItems": 40,
+  "rosteredHits": 24,
   "faHits": 9,
   "items": [
     {
+      "source": "RealGM",
+      "title": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
+      "summary": "Karl-Anthony Towns laughed when asked if he was surprised by how quickly his four-year, $220 million extension with the New York Knicks came together on Christmas Eve. The deal came together after talks stalled before the start of the season. \"I was surprised,",
+      "url": "https://basketball.realgm.com/wiretap/289109/Karl-Anthony-Towns-Surprised-By-How-Quickly-Knicks-Extension-Came-Together",
+      "publishedAt": "12/26 09:50",
+      "ts": 1798249802.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "CBS Sports",
-      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics blowout Heat in Boston",
+      "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
       "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
       "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-      "publishedAt": "12/26 09:13",
-      "ts": 1798247598.0,
+      "publishedAt": "12/26 09:31",
+      "ts": 1798248664.0,
       "category": "news",
       "matchedPlayers": [
         {
@@ -176,6 +194,42 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Stephen Curry: Available to play Friday",
+      "summary": "Curry (elbow) is available for Friday's game against the Nuggets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/25 14:21",
+      "ts": 1798179660.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Darius Garland: Sidelined for Saturday",
+      "summary": "Garland (ankle) is listed as out for Saturday's game versus Memphis. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/25 13:44",
+      "ts": 1798177440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Darius Garland",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Alex Caruso: Starting versus Minnesota",
       "summary": "Caruso will start Friday's game against the Timberwolves, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
@@ -247,42 +301,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Caleb Wilson: Questionable for Saturday",
-      "summary": "Wilson (hand) is listed as questionable for Saturday's game against Detroit. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
-      "publishedAt": "12/25 11:50",
-      "ts": 1798170600.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Caleb Wilson",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Zion Williamson: Not listed on injury report",
-      "summary": "Williamson (personal) is not listed on the injury report for Saturday's game versus Brooklyn. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-      "publishedAt": "12/25 11:40",
-      "ts": 1798170000.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Zion Williamson",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
