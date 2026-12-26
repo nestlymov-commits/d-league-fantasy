@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 23:39 (TST)",
+  "updatedAt": "2026-12-27 00:37 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
@@ -1791,6 +1791,38 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Nate Ament",
+      "yahooId": "10581",
+      "nbaTeam": "MIL",
+      "positions": "SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 339,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/27 00:33",
+      "ts": 1798302780.0,
+      "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
+    },
+    {
+      "player": "Amari Williams",
+      "yahooId": "10473",
+      "nbaTeam": "BOS",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 504,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/27 00:29",
+      "ts": 1798302540.0,
+      "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
+    },
+    {
       "player": "Jaylen Clark",
       "yahooId": "10086",
       "nbaTeam": "MIN",
@@ -1949,38 +1981,6 @@
       "updatedAt": "12/25 05:50",
       "ts": 1798149000.0,
       "comment": "Shamet (calf) won't play Friday against the Spurs."
-    },
-    {
-      "player": "Amari Williams",
-      "yahooId": "10473",
-      "nbaTeam": "BOS",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 504,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/25 04:15",
-      "ts": 1798143300.0,
-      "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-    },
-    {
-      "player": "Nate Ament",
-      "yahooId": "10581",
-      "nbaTeam": "MIL",
-      "positions": "SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 339,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 08:00",
-      "ts": 1798070400.0,
-      "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
     },
     {
       "player": "Leaky Black",
@@ -3123,6 +3123,26 @@
       },
       "news": []
     },
+    "nate ament": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/27 00:33",
+        "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
+      },
+      "news": []
+    },
+    "amari williams": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/27 00:29",
+        "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
+      },
+      "news": []
+    },
     "jaylen clark": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3246,26 +3266,6 @@
         "playingToday": false,
         "updatedAt": "12/25 05:50",
         "comment": "Shamet (calf) won't play Friday against the Spurs."
-      },
-      "news": []
-    },
-    "amari williams": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/25 04:15",
-        "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-      },
-      "news": []
-    },
-    "nate ament": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 08:00",
-        "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
       },
       "news": []
     },
