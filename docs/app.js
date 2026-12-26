@@ -4785,6 +4785,7 @@
   // ---------- TAB 5: ROSTERS & ALL-LEAGUE / FULL NBA PLAYER RANKINGS ----------
   function renderRosters() {
     const { teams } = state.data;
+    const rules = getLeagueRules();
     const query = state.playerSearch.trim().toLowerCase();
 
     const leaguePlayers = [];
