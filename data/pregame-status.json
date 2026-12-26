@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 05:39 (TST)",
+  "updatedAt": "2026-12-27 06:24 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
     "finished": 1,
-    "live": 1,
-    "upcoming": 6,
-    "label": "12/26 GAMES · 1 完賽 · 1 進行中 / 共 8 場"
+    "live": 2,
+    "upcoming": 5,
+    "label": "12/26 GAMES · 1 完賽 · 2 進行中 / 共 8 場"
   },
   "playingTeams": [
     "ATL",
@@ -46,9 +46,9 @@
       "home": "ATL",
       "tipoffTst": "12/27 04:30",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "62",
-      "homeScore": "66",
+      "detail": "9:28 - 4th",
+      "awayScore": "95",
+      "homeScore": "93",
       "ts": 1798317000.0
     },
     {
@@ -56,10 +56,10 @@
       "away": "IND",
       "home": "UTA",
       "tipoffTst": "12/27 06:00",
-      "state": "pre",
-      "detail": "12/26 - 5:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "6:05 - 1st",
+      "awayScore": "14",
+      "homeScore": "6",
       "ts": 1798322400.0
     },
     {
@@ -462,6 +462,22 @@
     "lastNightGames": 5
   },
   "injuries": [
+    {
+      "player": "Cade Cunningham",
+      "yahooId": "6512",
+      "nbaTeam": "DET",
+      "positions": "PG,SG",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 16,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 06:11",
+      "ts": 1798323060.0,
+      "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+    },
     {
       "player": "Jusuf Nurkić",
       "yahooId": "5327",
@@ -877,22 +893,6 @@
       "updatedAt": "12/15 07:24",
       "ts": 1797290640.0,
       "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
-    },
-    {
-      "player": "Cade Cunningham",
-      "yahooId": "6512",
-      "nbaTeam": "DET",
-      "positions": "PG,SG",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 16,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/11 04:24",
-      "ts": 1796934240.0,
-      "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
     },
     {
       "player": "Ty Jerome",
@@ -1751,12 +1751,60 @@
       "teamId": null,
       "isAvailable": true,
       "rank": 205,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
+      "status": "Out",
+      "statusAbbr": "O",
       "playingToday": false,
-      "updatedAt": "12/27 00:36",
-      "ts": 1798302960.0,
-      "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
+      "updatedAt": "12/27 06:02",
+      "ts": 1798322520.0,
+      "comment": "Black (ankle) won't play in Sunday's game against the Jazz."
+    },
+    {
+      "player": "Mohamed Diawara",
+      "yahooId": "10471",
+      "nbaTeam": "NYK",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 387,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 05:39",
+      "ts": 1798321140.0,
+      "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
+    },
+    {
+      "player": "Landry Shamet",
+      "yahooId": "6037",
+      "nbaTeam": "NYK",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 172,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 05:36",
+      "ts": 1798320960.0,
+      "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets."
+    },
+    {
+      "player": "Miles McBride",
+      "yahooId": "6578",
+      "nbaTeam": "NYK",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 238,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 05:36",
+      "ts": 1798320960.0,
+      "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
     },
     {
       "player": "Nate Ament",
@@ -1919,38 +1967,6 @@
       "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today."
     },
     {
-      "player": "Miles McBride",
-      "yahooId": "6578",
-      "nbaTeam": "NYK",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 238,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/25 05:52",
-      "ts": 1798149120.0,
-      "comment": "McBride (groin) won't play in Friday's game against the Spurs."
-    },
-    {
-      "player": "Landry Shamet",
-      "yahooId": "6037",
-      "nbaTeam": "NYK",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 172,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/25 05:50",
-      "ts": 1798149000.0,
-      "comment": "Shamet (calf) won't play Friday against the Spurs."
-    },
-    {
       "player": "Jaylon Tyson",
       "yahooId": "10279",
       "nbaTeam": "CLE",
@@ -2013,22 +2029,6 @@
       "updatedAt": "12/20 03:23",
       "ts": 1797708180.0,
       "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-    },
-    {
-      "player": "Mohamed Diawara",
-      "yahooId": "10471",
-      "nbaTeam": "NYK",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 387,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/19 06:56",
-      "ts": 1797634560.0,
-      "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
     },
     {
       "player": "Jayden Quaintance",
@@ -2176,6 +2176,16 @@
     }
   ],
   "hoverByPlayer": {
+    "cade cunningham": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 06:11",
+        "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+      },
+      "news": []
+    },
     "jusuf nurkić": {
       "pregame": {
         "status": "Out",
@@ -2469,16 +2479,6 @@
         "playingToday": true,
         "updatedAt": "12/15 07:24",
         "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
-      },
-      "news": []
-    },
-    "cade cunningham": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/11 04:24",
-        "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
       },
       "news": []
     },
@@ -3066,11 +3066,41 @@
     },
     "leaky black": {
       "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
+        "status": "Out",
+        "statusAbbr": "O",
         "playingToday": false,
-        "updatedAt": "12/27 00:36",
-        "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
+        "updatedAt": "12/27 06:02",
+        "comment": "Black (ankle) won't play in Sunday's game against the Jazz."
+      },
+      "news": []
+    },
+    "mohamed diawara": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 05:39",
+        "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
+      },
+      "news": []
+    },
+    "landry shamet": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 05:36",
+        "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets."
+      },
+      "news": []
+    },
+    "miles mcbride": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 05:36",
+        "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
       },
       "news": []
     },
@@ -3200,26 +3230,6 @@
       },
       "news": []
     },
-    "miles mcbride": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/25 05:52",
-        "comment": "McBride (groin) won't play in Friday's game against the Spurs."
-      },
-      "news": []
-    },
-    "landry shamet": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/25 05:50",
-        "comment": "Shamet (calf) won't play Friday against the Spurs."
-      },
-      "news": []
-    },
     "jaylon tyson": {
       "pregame": {
         "status": "Out",
@@ -3257,16 +3267,6 @@
         "playingToday": false,
         "updatedAt": "12/20 03:23",
         "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-      },
-      "news": []
-    },
-    "mohamed diawara": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/19 06:56",
-        "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
       },
       "news": []
     },
