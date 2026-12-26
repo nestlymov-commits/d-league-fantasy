@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 09:40 (TST)",
+  "updatedAt": "2026-12-26 10:37 (TST)",
   "slateDateEst": "2026-12-25",
   "gamesCount": 5,
   "isLightNight": true,
@@ -62,9 +62,9 @@
       "home": "MIN",
       "tipoffTst": "12/26 09:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "26",
-      "homeScore": "35",
+      "detail": "6:54 - 3rd",
+      "awayScore": "65",
+      "homeScore": "65",
       "ts": 1798246800.0
     },
     {
@@ -416,10 +416,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 113,
-    "playingTodayInjuries": 32,
-    "playingTodayRostered": 11,
-    "hoverIndexedPlayers": 125,
+    "totalInjuries": 110,
+    "playingTodayInjuries": 30,
+    "playingTodayRostered": 10,
+    "hoverIndexedPlayers": 123,
     "lastNightGames": 15
   },
   "injuries": [
@@ -486,22 +486,6 @@
       "updatedAt": "12/25 09:17",
       "ts": 1798161420.0,
       "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 2,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/25 08:43",
-      "ts": 1798159380.0,
-      "comment": "Curry (elbow) is questionable for Friday's game against Denver."
     },
     {
       "player": "Bones Hyland",
@@ -646,22 +630,6 @@
       "updatedAt": "12/25 08:52",
       "ts": 1798159920.0,
       "comment": "Melton (knee) has been ruled out for Friday's game against Denver."
-    },
-    {
-      "player": "Draymond Green",
-      "yahooId": "5069",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 246,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/25 08:48",
-      "ts": 1798159680.0,
-      "comment": "Green (abdomen) is probable for Friday's game against the Nuggets."
     },
     {
       "player": "DeMar DeRozan",
@@ -936,6 +904,22 @@
       "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
     },
     {
+      "player": "Darius Garland",
+      "yahooId": "6167",
+      "nbaTeam": "LAC",
+      "positions": "PG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 139,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 09:43",
+      "ts": 1798249380.0,
+      "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
+    },
+    {
       "player": "Lauri Markkanen",
       "yahooId": "5769",
       "nbaTeam": "UTA",
@@ -1142,38 +1126,6 @@
       "updatedAt": "12/26 05:52",
       "ts": 1798235520.0,
       "comment": "George (groin) is questionable for Saturday's game against Portland."
-    },
-    {
-      "player": "Keaton Wagler",
-      "yahooId": "10585",
-      "nbaTeam": "LAC",
-      "positions": "SG",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 268,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/26 00:09",
-      "ts": 1798214940.0,
-      "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
-    },
-    {
-      "player": "Darius Garland",
-      "yahooId": "6167",
-      "nbaTeam": "LAC",
-      "positions": "PG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 139,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/24 23:59",
-      "ts": 1798127940.0,
-      "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
     },
     {
       "player": "Keegan Murray",
@@ -1496,6 +1448,22 @@
       "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before bei"
     },
     {
+      "player": "Isaiah Jackson",
+      "yahooId": "6564",
+      "nbaTeam": "LAC",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 184,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/26 09:37",
+      "ts": 1798249020.0,
+      "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies."
+    },
+    {
       "player": "Quinten Post",
       "yahooId": "10308",
       "nbaTeam": "MEM",
@@ -1654,22 +1622,6 @@
       "updatedAt": "12/26 06:06",
       "ts": 1798236360.0,
       "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors."
-    },
-    {
-      "player": "Isaiah Jackson",
-      "yahooId": "6564",
-      "nbaTeam": "LAC",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 184,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/26 00:10",
-      "ts": 1798215000.0,
-      "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
     },
     {
       "player": "Braden Smith",
@@ -2299,25 +2251,6 @@
         }
       ]
     },
-    "stephen curry": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/25 08:43",
-        "comment": "Curry (elbow) is questionable for Friday's game against Denver."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:09",
-          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
-          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
-          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
-        }
-      ]
-    },
     "bones hyland": {
       "pregame": {
         "status": "Out",
@@ -2422,16 +2355,6 @@
         "playingToday": true,
         "updatedAt": "12/25 08:52",
         "comment": "Melton (knee) has been ruled out for Friday's game against Denver."
-      },
-      "news": []
-    },
-    "draymond green": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/25 08:48",
-        "comment": "Green (abdomen) is probable for Friday's game against the Nuggets."
       },
       "news": []
     },
@@ -2622,6 +2545,16 @@
       },
       "news": []
     },
+    "darius garland": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 09:43",
+        "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
+      },
+      "news": []
+    },
     "lauri markkanen": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2785,26 +2718,6 @@
         "playingToday": false,
         "updatedAt": "12/26 05:52",
         "comment": "George (groin) is questionable for Saturday's game against Portland."
-      },
-      "news": []
-    },
-    "keaton wagler": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/26 00:09",
-        "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
-      },
-      "news": []
-    },
-    "darius garland": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/24 23:59",
-        "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
       },
       "news": []
     },
@@ -3017,6 +2930,16 @@
       },
       "news": []
     },
+    "isaiah jackson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/26 09:37",
+        "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies."
+      },
+      "news": []
+    },
     "quinten post": {
       "pregame": {
         "status": "Out",
@@ -3114,16 +3037,6 @@
         "playingToday": false,
         "updatedAt": "12/26 06:06",
         "comment": "Richardson (concussion) is questionable for Saturday's game against the Raptors."
-      },
-      "news": []
-    },
-    "isaiah jackson": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/26 00:10",
-        "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
       },
       "news": []
     },
@@ -3628,6 +3541,19 @@
           "title": "Donte DiVincenzo Returning On Christmas From Achilles 244 Days After Tear",
           "summary": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Oklahoma City Thunder, sources told ESPN. His return comes exactly eight months after he tore his right Achilles tendon in April during the . DiVincenzo's 244",
           "url": "https://basketball.realgm.com/wiretap/289094/Donte-DiVincenzo-Returning-On-Christmas-From-Achilles-244-Days-After-Tear"
+        }
+      ]
+    },
+    "stephen curry": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/24 21:09",
+          "title": "Stephen Curry Unsure Of Timeline For 'Mysterious' Elbow Injury",
+          "summary": "Stephen Curry scored 32 points while playing through a swollen right elbow, but the Golden State Warriors lost 114-109 to the Los Angeles Clippers on Wednesday for their fifth loss in six games. Curry said he does not know yet whether the injury will cost him ",
+          "url": "https://basketball.realgm.com/wiretap/289093/Stephen-Curry-Unsure-Of-Timeline-For-Mysterious-Elbow-Injury"
         }
       ]
     },
