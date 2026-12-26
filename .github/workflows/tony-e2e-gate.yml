@@ -8,7 +8,9 @@ on:
       - "docs/styles.css"
       - "docs/app.js"
       - "docs/manifest.json"
+      - "api/**"
       - "scripts/audit_data.py"
+      - "scripts/chris_security_audit.py"
       - "scripts/e2e_smoke_test.py"
       - "scripts/sync_nba_schedule.py"
       - "scripts/sync_pregame_status.py"
@@ -17,6 +19,9 @@ on:
       - "scripts/build_league_data.py"
       - "scripts/weekly_ops.py"
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   tony-e2e-gate:
@@ -30,10 +35,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
       - name: Install Playwright Chromium
         run: |
           pip install --quiet playwright
           playwright install chromium
+
+      - name: Run Chris Security & Privacy Gate
+        run: python scripts/chris_security_audit.py --npm-audit
 
       - name: Run TONY Strict Data Audit
         run: python scripts/audit_data.py --strict

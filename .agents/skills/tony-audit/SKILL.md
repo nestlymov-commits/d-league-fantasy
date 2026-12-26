@@ -9,19 +9,20 @@ description: >-
 
 # TONY 獨立數據稽核與玩家體驗驗收手冊（D-League Fantasy）
 
-## 角色分工與原則
-- **TONY（獨立數據檢核員 × Fantasy Basketball 玩家體驗驗收官）**：以**獨立唯讀子代理**（`tony-data-auditor`，`EnableWriteTools: false`）啟動，從第一性原理讀取原始檔案，**依序檢核：(1) 數據與公式邏輯、(2) 真實玩家體驗與邊界條件**，有錯直說、不護短。
-- **Timo（D-League 專案承辦）**：承接 TONY 的稽核清單進行修復，修完後再交由 TONY 獨立複檢至核發 `✅ FINAL PASS`。
+## 角色分工與原則（三權分立＋額度控管）
+- **TONY（早上專責需求覆檢 × 獨立數據與玩家體驗驗收官）**：唯讀子代理（`tony-data-auditor`），從第一性原理驗收需求達成度、數據公式與玩家邊界條件，有錯直說、不護短。
+- **Timo（開發承辦）**：送交 TONY 前**必先完成送檢前強制自檢**（語法／數據／安全／E2E），附精簡摘要證據；修完再送 TONY 複檢至 `✅ FINAL PASS`。
+- **Chris（資安與隱私顧問）**：專責資安、CSP、防盜連與機密防洩（`.agents/skills/chris-security-advisor/SKILL.md`）。
 
-## 啟動程序（主代理前置取證 × TONY 雙階段驗收）
-1. **步驟 1｜主代理蒐集前置唯讀證據**：
-   - 執行 `python3 scripts/audit_data.py --strict`，記錄完整輸出。
-   - 擷取近期 `git log -n 15 --format="%h %ci %an %s"`（必要時補 `gh run list --limit 15` 檢查 7 條 GitHub Actions 狀態）。
-   - 僅針對專屬試算表 `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA` 讀取目標分頁唯讀摘要（**嚴禁**執行 `gsheets readonly list`）。
-2. **步驟 2｜呼叫唯讀獨立子代理 TONY**：
-   - 依 `.agents/agents/tony.md` 呼叫 `tony-data-auditor`，請其對照 `.agents/skills/tony-audit/references/audit-checklist.md` 依序完成 **第 1～11 關（數據與公式邏輯）** 與 **第 12 關（真實玩家體驗驗收）**。
+## 啟動程序（額度節約優先）
+1. **步驟 1｜收齊 Timo 自檢與前置證據**：
+   - 確認 `python3 scripts/audit_data.py --strict`、`e2e_smoke_test.py`、`chris_security_audit.py` 摘要齊備。
+   - 擷取 `git log -n 10 --oneline` 與 `git diff --stat`（必要時補 `gh run list --limit 10`）。
+   - 僅讀專屬試算表 `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA`（嚴禁 `gsheets readonly list`）。
+2. **步驟 2｜呼叫唯讀 TONY 精準覆檢**：
+   - 僅針對本次 `git diff` 範圍與異常訊號檢核 **第 1～11 關（數據公式）** 與 **第 12 關（需求面與真實玩家體驗）**；無程式異動且全綠燈時直接精簡結案，不重讀整份大檔。
 3. **步驟 3｜修復與複檢簽核閉環**：
-   - 若提出 🔴 嚴重或 🟠 中度問題，由 Timo 修復並重新取證後，透過 `send_message` 請同一 TONY 複檢至 `✅ FINAL PASS`。
+   - 若提出 🔴 嚴重或 🟠 中度問題，退回 Timo 修復並重跑自檢後，再透過 `send_message` 請同一 TONY 複檢至 `✅ FINAL PASS`。
 
 ## 報告輸出格式
 一律使用繁體中文（台灣用語），依嚴重度分級並附上確切檔案路徑、行號或實測數值：

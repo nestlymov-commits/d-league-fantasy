@@ -8,8 +8,29 @@ const { getFirestore } = require("firebase-admin/firestore");
 const { LeagueError, fetchPublicYahooLeague } = require("./yahooParser");
 
 const app = express();
+app.disable("x-powered-by");
 const PORT = Number.parseInt(process.env.PORT || "8080", 10);
 const HOST = process.env.K_SERVICE ? "0.0.0.0" : "127.0.0.1";
+const MAX_CONCURRENT_SCRAPES = 2;
+let activeScrapes = 0;
+const ALLOWED_CORS_ORIGINS = new Set([
+  "https://fb-yahoo-baskethub.cloud.run",
+]);
+const LOCAL_ORIGIN_RE = /^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?$/;
+const CSP_HEADER = [
+  "default-src 'self'",
+  "script-src 'self'",
+  "script-src-attr 'none'",
+  "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+  "font-src 'self' https://fonts.gstatic.com data:",
+  "img-src 'self' data: blob: https://*.yimg.com https://yahoofantasysports-res.cloudinary.com https://*.yahoosports.com https://cdn.nba.com https://a.espncdn.com",
+  "connect-src 'self' https://fb-yahoo-baskethub.cloud.run",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "frame-ancestors 'none'",
+  "form-action 'self'",
+  "upgrade-insecure-requests",
+].join("; ");
 const PUBLIC_DIR = fs.existsSync(path.join(__dirname, "public"))
   ? path.join(__dirname, "public")
   : path.join(__dirname, "..", "docs");
@@ -183,7 +204,20 @@ async function getLeagueCoalesced(leagueId, forceRefresh) {
         return { entry: existing, cached: true };
       }
     }
-    const data = await fetchPublicYahooLeague(leagueId);
+    if (activeScrapes >= MAX_CONCURRENT_SCRAPES) {
+      throw new LeagueError(
+        "SERVER_BUSY",
+        503,
+        "目前同時查詢的公開聯盟較多，請稍候 10 秒再試。"
+      );
+    }
+    activeScrapes += 1;
+    let data;
+    try {
+      data = await fetchPublicYahooLeague(leagueId);
+    } finally {
+      activeScrapes = Math.max(0, activeScrapes - 1);
+    }
     const entry = await writeCache(leagueId, data);
     return { entry, cached: false };
   })();
@@ -243,12 +277,36 @@ function consumeRateSlot(map, key, maxCount, windowMs) {
   return true;
 }
 
-// Permissive CORS for read-only public Yahoo league proxy (no cookies/auth)
+// Security headers & strict CORS allowlist (no wildcard cross-origin API leeching)
 app.use((req, res, next) => {
-  res.setHeader("Access-Control-Allow-Origin", "*");
-  res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
-  res.setHeader("Access-Control-Allow-Headers", "Content-Type");
-  res.setHeader("Access-Control-Max-Age", "86400");
+  res.setHeader("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("X-Frame-Options", "DENY");
+  res.setHeader("Referrer-Policy", "no-referrer");
+  res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=(), payment=(), usb=()");
+  res.setHeader("Content-Security-Policy", CSP_HEADER);
+
+  const origin = String(req.headers.origin || "").trim();
+  if (origin) {
+    const isAllowedOrigin = ALLOWED_CORS_ORIGINS.has(origin) || LOCAL_ORIGIN_RE.test(origin);
+    if (!isAllowedOrigin) {
+      if (req.method === "OPTIONS") {
+        return res.status(403).end();
+      }
+      if (req.path.startsWith("/api/")) {
+        return res.status(403).json({
+          error: "FORBIDDEN_ORIGIN",
+          message: "未授權的跨網域來源。",
+        });
+      }
+      return next();
+    }
+    res.setHeader("Access-Control-Allow-Origin", origin);
+    res.setHeader("Vary", "Origin");
+    res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
+    res.setHeader("Access-Control-Allow-Headers", "Content-Type");
+    res.setHeader("Access-Control-Max-Age", "86400");
+  }
   if (req.method === "OPTIONS") {
     return res.status(204).end();
   }
@@ -260,6 +318,7 @@ app.get("/health", (_req, res) => {
     ok: true,
     service: "dleague-api",
     cacheEntries: l1Cache.size,
+    activeScrapes,
     now: new Date().toISOString(),
   });
 });
@@ -294,6 +353,7 @@ app.get("/api/league", async (req, res) => {
     return res.json(result);
   } catch (err) {
     if (err instanceof LeagueError) {
+      if (err.status === 503) res.setHeader("Retry-After", "10");
       return res.status(err.status).json({
         error: err.code,
         message: err.message,
