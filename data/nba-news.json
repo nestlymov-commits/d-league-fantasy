@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 03:45 (TST)",
+  "updatedAt": "2026-12-27 04:48 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -117,6 +117,24 @@
     },
     {
       "source": "Rotowire",
+      "title": "Darryn Peterson: Will be re-evaluated in one week",
+      "summary": "Peterson (adductor) will be re-evaluated in one week. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darryn-peterson-6924",
+      "publishedAt": "12/26 20:06",
+      "ts": 1798286760.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Darryn Peterson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Coby White: Won't play Sunday",
       "summary": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
@@ -180,24 +198,6 @@
       "matchedPlayers": [
         {
           "player": "Brandin Podziemski",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Scores 23 despite six turnovers",
-      "summary": "Curry ended Friday's 116-108 loss to the Nuggets with 23 points (6-13 FG, 4-10 3Pt, 7-7 FT), three rebounds, two assists and one block in 30 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/26 18:47",
-      "ts": 1798282020.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
