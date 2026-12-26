@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-26 23:45 (TST)",
+  "updatedAt": "2026-12-27 00:49 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 42,
-  "rosteredHits": 27,
+  "totalItems": 41,
+  "rosteredHits": 26,
   "faHits": 8,
   "items": [
     {
@@ -745,24 +745,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Kevin Durant loses lifetime Nike deal over investment in youth basketball league, per report",
-      "summary": "Nike parted ways with Durant on Monday, just three years into a lifetime contract signed in 2023",
-      "url": "https://www.cbssports.com/nba/news/kevin-durant-nike-lifetime-deal-youth-basketball-league/",
-      "publishedAt": "12/23 01:45",
-      "ts": 1797961541.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
