@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 02:55 (TST)",
+  "updatedAt": "2026-12-27 03:45 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 26,
+  "rosteredHits": 27,
   "faHits": 7,
   "items": [
     {
@@ -118,6 +118,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Coby White: Won't play Sunday",
+      "summary": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "publishedAt": "12/26 19:42",
+      "ts": 1798285320.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Grayson Allen: Won't play Saturday",
+      "summary": "Allen (knee) has been ruled out for Saturday's game at Atlanta. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454",
+      "publishedAt": "12/26 19:04",
+      "ts": 1798283040.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Grayson Allen",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Yaxel Lendeborg: Flashes triple-double potential",
+      "summary": "Lendeborg notched 15 points (6-11 FG, 1-4 3Pt, 2-4 FT), seven rebounds, eight assists and one steal across 36 minutes during Friday's 116-108 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
+      "publishedAt": "12/26 18:56",
+      "ts": 1798282560.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Yaxel Lendeborg",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Brandin Podziemski: Continues productive scoring stretch",
       "summary": "Podziemski logged 16 points (5-11 FG, 3-7 3Pt, 3-4 FT), five rebounds, three assists and two steals over 34 minutes during Friday's 116-108 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
@@ -151,53 +205,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Nikola Jokic: Posts Christmas Day triple-double",
-      "summary": "Jokic provided 22 points (8-13 FG, 0-3 3Pt, 6-9 FT), 14 rebounds, 14 assists, one block and three steals across 36 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
-      "publishedAt": "12/26 18:41",
-      "ts": 1798281660.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Nikola Jokić",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Christian Braun: Snaps single-digit scoring skid",
-      "summary": "Braun accumulated 13 points (6-10 FG, 1-2 3Pt), three rebounds and one steal over 30 minutes during Friday's 116-108 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/christian-braun-5710",
-      "publishedAt": "12/26 18:31",
-      "ts": 1798281060.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Christian Braun",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jabari Smith: Trending toward playing Sunday",
-      "summary": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
-      "publishedAt": "12/26 18:29",
-      "ts": 1798280940.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
