@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 00:37 (TST)",
+  "updatedAt": "2026-12-28 02:41 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
@@ -507,13 +507,125 @@
     ]
   },
   "summary": {
-    "totalInjuries": 111,
-    "playingTodayInjuries": 96,
-    "playingTodayRostered": 39,
-    "hoverIndexedPlayers": 128,
+    "totalInjuries": 112,
+    "playingTodayInjuries": 97,
+    "playingTodayRostered": 37,
+    "hoverIndexedPlayers": 129,
     "lastNightGames": 8
   },
   "injuries": [
+    {
+      "player": "John Collins",
+      "yahooId": "5832",
+      "nbaTeam": "DET",
+      "positions": "PF,C",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 160,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:36",
+      "ts": 1798396560.0,
+      "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+    },
+    {
+      "player": "Jalen Duren",
+      "yahooId": "6703",
+      "nbaTeam": "DET",
+      "positions": "C",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 79,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:33",
+      "ts": 1798396380.0,
+      "comment": "Duren (hamstring) has been ruled out for Sunday's game against Portland."
+    },
+    {
+      "player": "Victor Wembanyama",
+      "yahooId": "10094",
+      "nbaTeam": "SAS",
+      "positions": "C",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 1,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:21",
+      "ts": 1798395660.0,
+      "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+    },
+    {
+      "player": "Naz Reid",
+      "yahooId": "6253",
+      "nbaTeam": "CHA",
+      "positions": "PF,C",
+      "owner": "Booker能吧",
+      "teamId": 3,
+      "isAvailable": false,
+      "rank": 159,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:11",
+      "ts": 1798395060.0,
+      "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat."
+    },
+    {
+      "player": "Moussa Diabaté",
+      "yahooId": "6733",
+      "nbaTeam": "CHA",
+      "positions": "PF,C",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 64,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:08",
+      "ts": 1798394880.0,
+      "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami."
+    },
+    {
+      "player": "Jusuf Nurkić",
+      "yahooId": "5327",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 151,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:06",
+      "ts": 1798394760.0,
+      "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+    },
+    {
+      "player": "Kyshawn George",
+      "yahooId": "10272",
+      "nbaTeam": "WAS",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 46,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 01:40",
+      "ts": 1798393200.0,
+      "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
+    },
     {
       "player": "Coby White",
       "yahooId": "6169",
@@ -531,22 +643,6 @@
       "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
     },
     {
-      "player": "Jusuf Nurkić",
-      "yahooId": "5327",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 151,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 23:15",
-      "ts": 1798384500.0,
-      "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
-    },
-    {
       "player": "Darius Garland",
       "yahooId": "6167",
       "nbaTeam": "LAC",
@@ -561,22 +657,6 @@
       "updatedAt": "12/27 14:01",
       "ts": 1798351260.0,
       "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
-    },
-    {
-      "player": "John Collins",
-      "yahooId": "5832",
-      "nbaTeam": "DET",
-      "positions": "PF,C",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 160,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 13:41",
-      "ts": 1798350060.0,
-      "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
     },
     {
       "player": "Bones Hyland",
@@ -723,102 +803,6 @@
       "comment": "Smith (ankle) is listed as probable for Sunday's game against the Thunder."
     },
     {
-      "player": "Moussa Diabaté",
-      "yahooId": "6733",
-      "nbaTeam": "CHA",
-      "positions": "PF,C",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 64,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 07:10",
-      "ts": 1798326600.0,
-      "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
-    },
-    {
-      "player": "Grayson Allen",
-      "yahooId": "6032",
-      "nbaTeam": "CHA",
-      "positions": "SG,SF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 90,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 07:09",
-      "ts": 1798326540.0,
-      "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
-    },
-    {
-      "player": "Anthony Davis",
-      "yahooId": "5007",
-      "nbaTeam": "WAS",
-      "positions": "PF,C",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 7,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 07:08",
-      "ts": 1798326480.0,
-      "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers."
-    },
-    {
-      "player": "Kyshawn George",
-      "yahooId": "10272",
-      "nbaTeam": "WAS",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 46,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 07:08",
-      "ts": 1798326480.0,
-      "comment": "George (groin) has been ruled out for Saturday's game against Portland."
-    },
-    {
-      "player": "Victor Wembanyama",
-      "yahooId": "10094",
-      "nbaTeam": "SAS",
-      "positions": "C",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 1,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 06:44",
-      "ts": 1798325040.0,
-      "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports."
-    },
-    {
-      "player": "Kel'el Ware",
-      "yahooId": "10274",
-      "nbaTeam": "MIL",
-      "positions": "C",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 82,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 06:25",
-      "ts": 1798323900.0,
-      "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
-    },
-    {
       "player": "Jaime Jaquez Jr.",
       "yahooId": "10092",
       "nbaTeam": "MIL",
@@ -865,22 +849,6 @@
       "updatedAt": "12/27 04:06",
       "ts": 1798315560.0,
       "comment": "Peterson (adductor) will be re-evaluated in one week."
-    },
-    {
-      "player": "Jalen Duren",
-      "yahooId": "6703",
-      "nbaTeam": "DET",
-      "positions": "C",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 79,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/26 06:58",
-      "ts": 1798239480.0,
-      "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
     },
     {
       "player": "Anthony Edwards",
@@ -1139,6 +1107,118 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Tolu Smith",
+      "yahooId": "10418",
+      "nbaTeam": "DET",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 412,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 02:37",
+      "ts": 1798396620.0,
+      "comment": "Smith finished with nine points (4-4 FG, 1-2 FT), five rebounds and one steal across 18 minutes in Friday's 118-109 win over Cleveland."
+    },
+    {
+      "player": "Robert Williams III",
+      "yahooId": "6038",
+      "nbaTeam": "POR",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 171,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:25",
+      "ts": 1798395900.0,
+      "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit."
+    },
+    {
+      "player": "Jordan McLaughlin",
+      "yahooId": "6133",
+      "nbaTeam": "SAS",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 323,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 02:23",
+      "ts": 1798395780.0,
+      "comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+    },
+    {
+      "player": "Tristan Vukcevic",
+      "yahooId": "10078",
+      "nbaTeam": "WAS",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 720,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 01:43",
+      "ts": 1798393380.0,
+      "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
+    },
+    {
+      "player": "Will Riley",
+      "yahooId": "10449",
+      "nbaTeam": "WAS",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 327,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 01:41",
+      "ts": 1798393260.0,
+      "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland."
+    },
+    {
+      "player": "Jase Richardson",
+      "yahooId": "10453",
+      "nbaTeam": "ORL",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 320,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 00:57",
+      "ts": 1798390620.0,
+      "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
+    },
+    {
+      "player": "Kevin Porter Jr.",
+      "yahooId": "6218",
+      "nbaTeam": "ORL",
+      "positions": "PG,SG",
+      "owner": "W (Dec 28)",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 271,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 00:53",
+      "ts": 1798390380.0,
+      "comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks."
+    },
+    {
       "player": "Spencer Jones",
       "yahooId": "10393",
       "nbaTeam": "DEN",
@@ -1153,38 +1233,6 @@
       "updatedAt": "12/27 23:05",
       "ts": 1798383900.0,
       "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana."
-    },
-    {
-      "player": "Kevin Porter Jr.",
-      "yahooId": "6218",
-      "nbaTeam": "ORL",
-      "positions": "PG,SG",
-      "owner": "W (Dec 28)",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 271,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 13:39",
-      "ts": 1798349940.0,
-      "comment": "Porter (hip) won't return to Saturday's game against Toronto."
-    },
-    {
-      "player": "Jase Richardson",
-      "yahooId": "10453",
-      "nbaTeam": "ORL",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 320,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 13:39",
-      "ts": 1798349940.0,
-      "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto."
     },
     {
       "player": "Terrence Shannon Jr.",
@@ -1345,22 +1393,6 @@
       "updatedAt": "12/27 06:28",
       "ts": 1798324080.0,
       "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
-    },
-    {
-      "player": "Caris LeVert",
-      "yahooId": "5651",
-      "nbaTeam": "MIL",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 382,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/27 06:27",
-      "ts": 1798324020.0,
-      "comment": "LeVert (knee) is probable for Sunday's game against Orlando."
     },
     {
       "player": "Ousmane Dieng",
@@ -1745,22 +1777,6 @@
       "updatedAt": "12/05 02:42",
       "ts": 1796409720.0,
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
-    },
-    {
-      "player": "Tristan Vukcevic",
-      "yahooId": "10078",
-      "nbaTeam": "WAS",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 720,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/03 04:48",
-      "ts": 1796244480.0,
-      "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
     },
     {
       "player": "Taurean Prince",
@@ -2292,6 +2308,94 @@
     }
   ],
   "hoverByPlayer": {
+    "john collins": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:36",
+        "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+      },
+      "news": []
+    },
+    "jalen duren": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:33",
+        "comment": "Duren (hamstring) has been ruled out for Sunday's game against Portland."
+      },
+      "news": []
+    },
+    "victor wembanyama": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:21",
+        "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/27 00:24",
+          "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
+          "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
+          "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-NBA-Finals-Loss-To-Knicks-Left-Definitely-Big-Scars"
+        }
+      ]
+    },
+    "naz reid": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:11",
+        "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat."
+      },
+      "news": []
+    },
+    "moussa diabaté": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:08",
+        "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami."
+      },
+      "news": []
+    },
+    "jusuf nurkić": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:06",
+        "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+      },
+      "news": []
+    },
+    "kyshawn george": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 01:40",
+        "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 17:40",
+          "title": "Kyshawn George: Ruled out Sunday",
+          "summary": "George (groin) has been ruled out for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
+        }
+      ]
+    },
     "coby white": {
       "pregame": {
         "status": "Out",
@@ -2302,16 +2406,6 @@
       },
       "news": []
     },
-    "jusuf nurkić": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 23:15",
-        "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
-      },
-      "news": []
-    },
     "darius garland": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2319,16 +2413,6 @@
         "playingToday": true,
         "updatedAt": "12/27 14:01",
         "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
-      },
-      "news": []
-    },
-    "john collins": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 13:41",
-        "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
       },
       "news": []
     },
@@ -2448,75 +2532,6 @@
       },
       "news": []
     },
-    "moussa diabaté": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 07:10",
-        "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
-      },
-      "news": []
-    },
-    "grayson allen": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 07:09",
-        "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
-      },
-      "news": []
-    },
-    "anthony davis": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 07:08",
-        "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers."
-      },
-      "news": []
-    },
-    "kyshawn george": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 07:08",
-        "comment": "George (groin) has been ruled out for Saturday's game against Portland."
-      },
-      "news": []
-    },
-    "victor wembanyama": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 06:44",
-        "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/27 00:24",
-          "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
-          "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
-          "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-NBA-Finals-Loss-To-Knicks-Left-Definitely-Big-Scars"
-        }
-      ]
-    },
-    "kel'el ware": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 06:25",
-        "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
-      },
-      "news": []
-    },
     "jaime jaquez jr.": {
       "pregame": {
         "status": "Out",
@@ -2553,16 +2568,6 @@
         "playingToday": true,
         "updatedAt": "12/27 04:06",
         "comment": "Peterson (adductor) will be re-evaluated in one week."
-      },
-      "news": []
-    },
-    "jalen duren": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/26 06:58",
-        "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
       },
       "news": []
     },
@@ -2752,6 +2757,76 @@
       },
       "news": []
     },
+    "tolu smith": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 02:37",
+        "comment": "Smith finished with nine points (4-4 FG, 1-2 FT), five rebounds and one steal across 18 minutes in Friday's 118-109 win over Cleveland."
+      },
+      "news": []
+    },
+    "robert williams iii": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:25",
+        "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit."
+      },
+      "news": []
+    },
+    "jordan mclaughlin": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 02:23",
+        "comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+      },
+      "news": []
+    },
+    "tristan vukcevic": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 01:43",
+        "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
+      },
+      "news": []
+    },
+    "will riley": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 01:41",
+        "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland."
+      },
+      "news": []
+    },
+    "jase richardson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 00:57",
+        "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
+      },
+      "news": []
+    },
+    "kevin porter jr.": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 00:53",
+        "comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks."
+      },
+      "news": []
+    },
     "spencer jones": {
       "pregame": {
         "status": "Out",
@@ -2770,26 +2845,6 @@
           "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
         }
       ]
-    },
-    "kevin porter jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 13:39",
-        "comment": "Porter (hip) won't return to Saturday's game against Toronto."
-      },
-      "news": []
-    },
-    "jase richardson": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 13:39",
-        "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto."
-      },
-      "news": []
     },
     "terrence shannon jr.": {
       "pregame": {
@@ -2888,16 +2943,6 @@
         "playingToday": true,
         "updatedAt": "12/27 06:28",
         "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
-      },
-      "news": []
-    },
-    "caris levert": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/27 06:27",
-        "comment": "LeVert (knee) is probable for Sunday's game against Orlando."
       },
       "news": []
     },
@@ -3155,16 +3200,6 @@
         "playingToday": true,
         "updatedAt": "12/05 02:42",
         "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
-      },
-      "news": []
-    },
-    "tristan vukcevic": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/03 04:48",
-        "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
       },
       "news": []
     },
@@ -3498,6 +3533,19 @@
       },
       "news": []
     },
+    "michael porter jr.": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/28 00:24",
+          "title": "Michael Porter Jr Non-Committal About Future With Pelicans",
+          "summary": "New Orleans Pelicans forward Michael Porter Jr. was back in Brooklyn to face his former team on Saturday. Naturally, Porter was asked about his future with the Pelicans, given he can be a free agent this summer. Porter is taking a wait-and-see approach to what",
+          "url": "https://basketball.realgm.com/wiretap/289117/Michael-Porter-Jr-Non-Committal-About-Future-With-Pelicans"
+        }
+      ]
+    },
     "cooper flagg": {
       "pregame": null,
       "news": [
@@ -3534,6 +3582,32 @@
           "title": "Brandon Miller: Contributes 19 points in Saturday's win",
           "summary": "Miller ended with 19 points (7-15 FG, 2-4 3Pt, 3-3 FT), five rebounds and seven assists over 36 minutes during Saturday's 111-107 win over the Hawks. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896"
+        }
+      ]
+    },
+    "anthony davis": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 17:38",
+          "title": "Anthony Davis: Not listed on injury report",
+          "summary": "Davis (back) isn't listed on the injury report for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
+    },
+    "kel'el ware": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 16:51",
+          "title": "Kel'el Ware: Good to go Sunday",
+          "summary": "Ware (hamstring) is available for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275"
         }
       ]
     },
@@ -3631,45 +3705,6 @@
         }
       ]
     },
-    "trae young": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/26 19:41",
-          "title": "Trae Young: Double-double in win over Blazers",
-          "summary": "Young racked up 13 points (3-8 FG, 1-2 3Pt, 6-6 FT), five rebounds, 10 assists and four steals across 34 minutes during Saturday's 123-113 win over Portland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
-        }
-      ]
-    },
-    "aj dybantsa": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 19:32",
-          "title": "AJ Dybantsa: Drops team-high 25 in Saturday's win",
-          "summary": "Dybantsa recorded 25 points (5-9 FG, 0-3 3Pt, 15-16 FT), three rebounds, five assists, two blocks and two steals in 34 minutes during Saturday's 123-113 victory over Portland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925"
-        }
-      ]
-    },
-    "dejounte murray": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 19:13",
-          "title": "Dejounte Murray: Backwards step Saturday",
-          "summary": "Murray posted nine points (4-11 FG, 1-4 3Pt), one assist and two steals over 22 minutes during Saturday's 117-109 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856"
-        }
-      ]
-    },
     "gary trent jr.": {
       "pregame": null,
       "news": [
@@ -3707,14 +3742,6 @@
     "kevin durant": {
       "pregame": null,
       "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/24 22:36",
-          "title": "Kevin Durant Hopes To Reconcile With Nike: 'My Heart Is With Nike'",
-          "summary": "Kevin Durant said on Wednesday that he hopes to repair his relationship with Nike after the company terminated his lifetime deal over his investment in Futures League. Durant spoke after the Houston Rockets' 124-97 win over the Philadelphia 76ers. \"My heart is",
-          "url": "https://basketball.realgm.com/wiretap/289097/Kevin-Durant-Hopes-To-Reconcile-With-Nike-My-Heart-Is-With-Nike"
-        },
         {
           "category": "news",
           "source": "CBS Sports",
