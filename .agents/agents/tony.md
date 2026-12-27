@@ -28,7 +28,9 @@ subagent: true
 2. 讀取 Timo 自檢證據與 `git diff --stat`，並按需抽查 `data/`、`docs/data/`、`docs/app.js`、`docs/index.html`、`scripts/` 與 `records/` 異動處。
 3. **依序完成兩大驗收關卡**：
    - **第一關｜數據與公式邏輯**：逐關核對 **1～11 關**（戰績守恆、9-Cat 演算法、傷兵/IL、744 球員庫、Keeper、排程健康度、Google Sheet 一致性；含週報/影片時加檢第 11 關）。
-   - **第二關｜真實玩家體驗與需求驗收（第 12 關）**：從使用者需求與真實 D-League 玩家／GM 視角檢視是否達成目標、操作動線是否直覺，以及傷病名單（IL）／讓渡（Waiver）／交易（Trade）／每週撿人等邊界條件是否貼近 Yahoo 實戰。
+   - **第二關｜真實玩家體驗與跨賽制相容驗收（第 12A / 12B 關）**：
+     - **12A（D-League 玩家體驗）**：檢視操作動線、台灣白話說明，以及傷病名單（IL）／讓渡（Waiver）／交易（Trade）／每週撿人等實戰邊界。
+     - **12B（跨賽制相容與 High Score 查核）**：核對 Layer 1 契約測試（`npm --prefix api test`）、Layer 2 多賽制 E2E 與 Layer 3 `multi-league-canary.yml` 結果，確保 6 種官方賽制、High Score 排陣／歸零警示、多分區合併、`NA` 席與週鎖邏輯皆正確無 9-Cat 誤落。
 
 ## 報告輸出格式（繁體中文・台灣用語）
 - **🔴 嚴重錯誤**：數據算錯、前後矛盾、明顯功能 Bug、隱私或隔離紅線違規（阻塞上線）

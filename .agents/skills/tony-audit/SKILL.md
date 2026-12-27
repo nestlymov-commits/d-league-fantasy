@@ -16,11 +16,11 @@ description: >-
 
 ## 啟動程序（額度節約優先）
 1. **步驟 1｜收齊 Timo 自檢與前置證據**：
-   - 確認 `python3 scripts/audit_data.py --strict`、`e2e_smoke_test.py`、`chris_security_audit.py` 摘要齊備。
+   - 確認 `npm --prefix api test`、`python3 scripts/audit_data.py --strict`、`e2e_smoke_test.py`、`chris_security_audit.py` 摘要齊備。
    - 擷取 `git log -n 10 --oneline` 與 `git diff --stat`（必要時補 `gh run list --limit 10`）。
    - 僅讀專屬試算表 `1PG0YGh-Or8P7ZOI68ZcIOgEvhLPCm7ydnx7mQIsPqAA`（嚴禁 `gsheets readonly list`）。
 2. **步驟 2｜呼叫唯讀 TONY 精準覆檢**：
-   - 僅針對本次 `git diff` 範圍與異常訊號檢核 **第 1～11 關（數據公式）** 與 **第 12 關（需求面與真實玩家體驗）**；無程式異動且全綠燈時直接精簡結案，不重讀整份大檔。
+   - 僅針對本次 `git diff` 範圍與異常訊號檢核 **第 1～11 關（數據公式）** 與 **第 12A（D-League 玩家體驗）／12B（全賽制相容與 High Score 邊界）關**；無程式異動且全綠燈時直接精簡結案，不重讀整份大檔。
 3. **步驟 3｜修復與複檢簽核閉環**：
    - 若提出 🔴 嚴重或 🟠 中度問題，退回 Timo 修復並重跑自檢後，再透過 `send_message` 請同一 TONY 複檢至 `✅ FINAL PASS`。
 

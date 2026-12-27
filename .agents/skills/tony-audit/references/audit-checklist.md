@@ -45,7 +45,8 @@
   - `sync-yahoo-league.yml`（3h，含 `sync_recent_form.py`）
   - `sync-career-history.yml`（每日 20:25 UTC = 04:25 TST）
   - `weekly-ops.yml`（週六 10:00 TST 預建戰報、週一 16:45 TST 換週歸檔與 Google Sheet 同步）
-  - `tony-e2e-gate.yml`（前端與稽核檔異動時自動執行 Playwright E2E 煙霧測試）
+  - `tony-e2e-gate.yml`（前端、Layer 1 契約測試與稽核檔異動時自動執行）
+  - `multi-league-canary.yml`（每週一 10:00 TST 非阻塞巡檢真實 Yahoo 公開盟 DOM 健康度）
 - 檢查 `data/` 與 `docs/data/`（含 `.json` 與 `.js` fallback）內容完全同步，且未發生時間序列資料回滾。
 
 ### 10. 隱私匿名與 Google Sheet 一致性／隔離紅線
@@ -55,7 +56,7 @@
 ### 11. 週報與戰報影片事實查核（發布週報／影片時加檢）
 - 核對 `reports/` 或 `video/` 內的文字週報、影片腳本與字幕中所有隊名、戰績、單週 9-Cat 數據、GM 交易／撿人異動與 NBA 傷兵狀態，是否與 `data/league-data.json`、`data/weekly-history.json` 及 `data/trends-and-transactions.json` 完全一致，無誇張誤植或過時數據。
 
-### 12. Fantasy Basketball 玩家體驗驗收（第二階段｜真實 GM 視角）
+### 12A. Fantasy Basketball 玩家體驗驗收（第二階段｜D-League 真實 GM 視角）
 1. **操作動線與可理解性**：
    - 從「想看本週賽況 → 找撿人／補場 → 試算交易 → 查規則與術語」檢視頁籤切換、手機版操作（44px 觸控、無橫向溢出）與台灣球友白話說明（術語辭典、`?` 提示）是否順暢易懂。
 2. **賽制與真實規則貼合度**：
@@ -64,4 +65,12 @@
    - **傷病名單（IL）**：`O/INJ/OFS` 可進 IL 免丟人直撿、`Q/D/GTD` 不可進 IL、健康球員佔 IL 格鎖死 Add/Drop 警示、已移入 IL 球員不可再被建議釋出。
    - **讓渡名單（Waiver）**：區分可秒撿 FA 與 1 天 Waiver 保護期球員（Continual rolling list 排序提醒）。
    - **交易（Trade）**：1v1 / 2v1 / 3v2 雙方名單人數變化、無出賽數據球員提示、選秀權嚴格對應制與 Punt 切換後判讀是否符合實戰邏輯。
+
+### 12B. Yahoo 全賽制相容性與 High Score 演算法邊界查核（方案 A）
+1. **Layer 1 契約測試（`npm --prefix api test`）**：12 組官方 HTML 情境全綠，涵蓋 6 種官方賽制（`h2h_cat`、`h2h_one_win`、`h2h_points`、`points_only`、`roto`、`high_score`）、多分區合併、`NA`/`IL+`/`GF`/`FC` 席位、2 段 `W-L`、`Weekly Lock`、`Continuous Waivers`、`Max Moves = 0` 與 `Pre-Draft`。
+2. **Layer 2 多賽制 E2E（`scripts/e2e_smoke_test.py`）**：確認所有積分賽制（`High Score`、`H2H Points`、`Points Only`）全分析子頁絕不誤落回 `9-Cat`；確認 `NA` 席位不誤觸 IL 鎖人；確認 `Points Only` / `Roto` 正確隱藏對戰子頁；確認 390px 手機版 High Score 頁面零橫向溢出。
+3. **High Score 演算法透明度與紅線**：
+   - 統計模型估算（Order Statistics `Peak(k)`、`≥50` 炸分機率）必明確標示「統計模型估算」。
+   - 必置頂「撤下已得分先發將永久歸零」警示；交易試算採先發陣容集中淨變化（不等量交易補入 FA 基準）；抓放試算區分「升級先發」與「僅坐板凳（Δ=0）」。
+4. **Layer 3 金絲雀巡檢**：週期追蹤 `.github/workflows/multi-league-canary.yml` 報告，若出現真實 Yahoo DOM 改版警訊即派 Timo 跟進修復。
 
