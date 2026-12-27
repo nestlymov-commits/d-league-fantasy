@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 00:48 (TST)",
+  "updatedAt": "2026-12-28 01:43 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,24 @@
   "rosteredHits": 27,
   "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Michael Porter Jr Non-Committal About Future With Pelicans",
+      "summary": "New Orleans Pelicans forward Michael Porter Jr. was back in Brooklyn to face his former team on Saturday. Naturally, Porter was asked about his future with the Pelicans, given he can be a free agent this summer. Porter is taking a wait-and-see approach to what",
+      "url": "https://basketball.realgm.com/wiretap/289117/Michael-Porter-Jr-Non-Committal-About-Future-With-Pelicans",
+      "publishedAt": "12/28 00:24",
+      "ts": 1798388656.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Michael Porter Jr.",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
@@ -59,6 +77,60 @@
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kyshawn George: Ruled out Sunday",
+      "summary": "George (groin) has been ruled out for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "publishedAt": "12/27 17:40",
+      "ts": 1798364400.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyshawn George",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Not listed on injury report",
+      "summary": "Davis (back) isn't listed on the injury report for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/27 17:38",
+      "ts": 1798364280.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kel'el Ware: Good to go Sunday",
+      "summary": "Ware (hamstring) is available for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
+      "publishedAt": "12/27 16:51",
+      "ts": 1798361460.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kel'el Ware",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
@@ -238,60 +310,6 @@
         },
         {
           "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Trae Young: Double-double in win over Blazers",
-      "summary": "Young racked up 13 points (3-8 FG, 1-2 3Pt, 6-6 FT), five rebounds, 10 assists and four steals across 34 minutes during Saturday's 123-113 win over Portland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trae-young-4369",
-      "publishedAt": "12/26 19:41",
-      "ts": 1798285260.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Trae Young",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "AJ Dybantsa: Drops team-high 25 in Saturday's win",
-      "summary": "Dybantsa recorded 25 points (5-9 FG, 0-3 3Pt, 15-16 FT), three rebounds, five assists, two blocks and two steals in 34 minutes during Saturday's 123-113 victory over Portland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
-      "publishedAt": "12/26 19:32",
-      "ts": 1798284720.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "AJ Dybantsa",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Dejounte Murray: Backwards step Saturday",
-      "summary": "Murray posted nine points (4-11 FG, 1-4 3Pt), one assist and two steals over 22 minutes during Saturday's 117-109 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
-      "publishedAt": "12/26 19:13",
-      "ts": 1798283580.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Dejounte Murray",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
@@ -555,24 +573,6 @@
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Kevin Durant Hopes To Reconcile With Nike: 'My Heart Is With Nike'",
-      "summary": "Kevin Durant said on Wednesday that he hopes to repair his relationship with Nike after the company terminated his lifetime deal over his investment in Futures League. Durant spoke after the Houston Rockets' 124-97 win over the Philadelphia 76ers. \"My heart is",
-      "url": "https://basketball.realgm.com/wiretap/289097/Kevin-Durant-Hopes-To-Reconcile-With-Nike-My-Heart-Is-With-Nike",
-      "publishedAt": "12/24 22:36",
-      "ts": 1798123009.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
