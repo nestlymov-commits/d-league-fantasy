@@ -1,14 +1,32 @@
 {
-  "updatedAt": "2026-12-27 21:54 (TST)",
+  "updatedAt": "2026-12-27 22:47 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 26,
-  "faHits": 8,
+  "rosteredHits": 27,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
+      "summary": "Cooper Flagg will play his 100th career NBA game on Tuesday, a week after turning 20. The Dallas Mavericks second-year star ranks fifth in the NBA with a 27.1 PER this season. Flagg is averaging 27.6 points, 6.9 rebounds and 8.2 assists in his second season. H",
+      "url": "https://basketball.realgm.com/wiretap/289116/Cooper-Flaggs-Month-By-Month-PER-Ahead-Of-100th-Game",
+      "publishedAt": "12/27 22:13",
+      "ts": 1798380793.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "Rotowire",
       "title": "Onyeka Okongwu: Team-high 29 not enough Saturday",
@@ -585,23 +603,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Magic Apply For Disabled Player Exception For Goga Bitadze",
-      "summary": "The Orlando Magic have applied for a Disabled Player Exception for center Goga Bitadze. Orlando will be without Bitadze for the rest of the season, after the veteran center suffered a ruptured left pectoral muscle last Saturday. If approved, the Magic will rec",
-      "url": "https://basketball.realgm.com/wiretap/289096/Magic-Apply-For-Disabled-Player-Exception-For-Goga-Bitadze",
-      "publishedAt": "12/24 21:36",
-      "ts": 1798119403.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Goga Bitadze",
-          "status": "fa",
-          "rank": 214
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",
