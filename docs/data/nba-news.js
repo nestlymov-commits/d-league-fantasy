@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 01:43 (TST)",
+  "updatedAt": "2026-12-28 02:48 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -48,90 +48,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Onyeka Okongwu: Team-high 29 not enough Saturday",
-      "summary": "Okongwu logged 29 points (11-16 FG, 3-5 3Pt, 4-4 FT), eight rebounds, three assists and one block in 33 minutes during Saturday's 111-107 loss to Charlotte. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
-      "publishedAt": "12/27 20:21",
-      "ts": 1798374060.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Onyeka Okongwu",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Miller: Contributes 19 points in Saturday's win",
-      "summary": "Miller ended with 19 points (7-15 FG, 2-4 3Pt, 3-3 FT), five rebounds and seven assists over 36 minutes during Saturday's 111-107 win over the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
-      "publishedAt": "12/27 20:14",
-      "ts": 1798373640.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Miller",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kyshawn George: Ruled out Sunday",
-      "summary": "George (groin) has been ruled out for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
-      "publishedAt": "12/27 17:40",
-      "ts": 1798364400.0,
+      "title": "John Collins: Ruled out Sunday",
+      "summary": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/john-collins-4159",
+      "publishedAt": "12/27 18:36",
+      "ts": 1798367760.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Kyshawn George",
+          "player": "John Collins",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Anthony Davis: Not listed on injury report",
-      "summary": "Davis (back) isn't listed on the injury report for Sunday's game at Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/27 17:38",
-      "ts": 1798364280.0,
+      "title": "Jalen Duren: Ruled out Sunday",
+      "summary": "Duren (hamstring) has been ruled out for Sunday's game against Portland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
+      "publishedAt": "12/27 18:33",
+      "ts": 1798367580.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kel'el Ware: Good to go Sunday",
-      "summary": "Ware (hamstring) is available for Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
-      "publishedAt": "12/27 16:51",
-      "ts": 1798361460.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kel'el Ware",
+          "player": "Jalen Duren",
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Victor Wembanyama: Ruled out Sunday",
+      "summary": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "12/27 18:21",
+      "ts": 1798366860.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Grayson Allen: Not listed on injury report",
+      "summary": "Allen (knee) isn't listed on the injury report for Sunday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454",
+      "publishedAt": "12/27 18:14",
+      "ts": 1798366440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Grayson Allen",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Naz Reid: Won't play Sunday",
+      "summary": "Reid (knee) has been ruled out for Sunday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
+      "publishedAt": "12/27 18:11",
+      "ts": 1798366260.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Naz Reid",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
