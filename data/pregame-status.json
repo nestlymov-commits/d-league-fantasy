@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 10:24 (TST)",
+  "updatedAt": "2026-12-27 11:24 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
-    "finished": 4,
-    "live": 3,
+    "finished": 5,
+    "live": 2,
     "upcoming": 1,
-    "label": "12/26 GAMES · 4 完賽 · 3 進行中 / 共 8 場"
+    "label": "12/26 GAMES · 5 完賽 · 2 進行中 / 共 8 場"
   },
   "playingTeams": [
     "ATL",
@@ -78,10 +78,10 @@
       "away": "TOR",
       "home": "ORL",
       "tipoffTst": "12/27 08:00",
-      "state": "in",
-      "detail": "1:47 - 4th",
-      "awayScore": "82",
-      "homeScore": "91",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "84",
+      "homeScore": "94",
       "ts": 1798329600.0
     },
     {
@@ -90,9 +90,9 @@
       "home": "CHI",
       "tipoffTst": "12/27 09:00",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "63",
-      "homeScore": "58",
+      "detail": "3:09 - 4th",
+      "awayScore": "103",
+      "homeScore": "103",
       "ts": 1798333200.0
     },
     {
@@ -101,9 +101,9 @@
       "home": "DAL",
       "tipoffTst": "12/27 09:00",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "55",
-      "homeScore": "52",
+      "detail": "2:50 - 4th",
+      "awayScore": "107",
+      "homeScore": "104",
       "ts": 1798333200.0
     },
     {
@@ -458,7 +458,7 @@
     "totalInjuries": 111,
     "playingTodayInjuries": 61,
     "playingTodayRostered": 26,
-    "hoverIndexedPlayers": 124,
+    "hoverIndexedPlayers": 125,
     "lastNightGames": 5
   },
   "injuries": [
@@ -2258,16 +2258,7 @@
         "updatedAt": "12/27 08:30",
         "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 12:31",
-          "title": "Jalen Smith: Out at least another week",
-          "summary": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169"
-        }
-      ]
+      "news": []
     },
     "moussa diabaté": {
       "pregame": {
@@ -2914,7 +2905,16 @@
         "updatedAt": "12/27 09:16",
         "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 13:16",
+          "title": "Joel Embiid: Doubtful for Sunday",
+          "summary": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
+        }
+      ]
     },
     "luka dončić": {
       "pregame": {
@@ -2951,16 +2951,7 @@
         "updatedAt": "12/27 08:52",
         "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 12:52",
-          "title": "Stephen Curry: Probable to play Sunday",
-          "summary": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
-        }
-      ]
+      "news": []
     },
     "rui hachimura": {
       "pregame": {
@@ -3567,6 +3558,32 @@
         }
       ]
     },
+    "naz reid": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 14:33",
+          "title": "Naz Reid: Flirts with career scoring high",
+          "summary": "Reid ended with 31 points (12-18 FG, 3-7 3Pt, 4-7 FT), 10 rebounds, three assists and one steal across 34 minutes in Saturday's 111-107 victory over Atlanta. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/naz-reid-4806"
+        }
+      ]
+    },
+    "donovan clingan": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/26 13:51",
+          "title": "Donovan Clingan: Big double-double in Saturday's loss",
+          "summary": "Clingan finished Saturday's 123-113 loss to the Wizards with 22 points (11-18 FG, 0-2 3Pt), 14 rebounds, one assist, four blocks and one steal across 24 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
+        }
+      ]
+    },
     "lauri markkanen": {
       "pregame": null,
       "news": [
@@ -3577,19 +3594,6 @@
           "title": "Lauri Markkanen: Scores 19 points with three triples",
           "summary": "Markkanen finished Saturday's 118-114 loss to Indiana with 19 points (5-10 FG, 3-7 3Pt, 6-6 FT), eight rebounds, two assists and one steal across 37 minutes. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
-        }
-      ]
-    },
-    "jakob poeltl": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/26 11:41",
-          "title": "Jakob Poeltl: Starting versus Orlando",
-          "summary": "Poeltl will start Saturday's game against the Magic, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jakob-poeltl-3870"
         }
       ]
     },
