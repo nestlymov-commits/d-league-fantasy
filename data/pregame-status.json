@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 07:08 (TST)",
+  "updatedAt": "2026-12-28 07:47 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
     "finished": 1,
-    "live": 0,
-    "upcoming": 11,
-    "label": "12/27 GAMES · 1/12 已完賽"
+    "live": 5,
+    "upcoming": 6,
+    "label": "12/27 GAMES · 1 完賽 · 5 進行中 / 共 12 場"
   },
   "playingTeams": [
     "ATL",
@@ -53,10 +53,10 @@
       "away": "WAS",
       "home": "CLE",
       "tipoffTst": "12/28 07:00",
-      "state": "pre",
-      "detail": "12/27 - 6:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "8:35 - 2nd",
+      "awayScore": "37",
+      "homeScore": "35",
       "ts": 1798412400.0
     },
     {
@@ -64,10 +64,10 @@
       "away": "CHA",
       "home": "MIA",
       "tipoffTst": "12/28 07:00",
-      "state": "pre",
-      "detail": "12/27 - 6:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "7:38 - 2nd",
+      "awayScore": "36",
+      "homeScore": "56",
       "ts": 1798412400.0
     },
     {
@@ -75,10 +75,10 @@
       "away": "BKN",
       "home": "NYK",
       "tipoffTst": "12/28 07:00",
-      "state": "pre",
-      "detail": "12/27 - 6:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "10:06 - 2nd",
+      "awayScore": "40",
+      "homeScore": "36",
       "ts": 1798412400.0
     },
     {
@@ -86,10 +86,10 @@
       "away": "MIL",
       "home": "ORL",
       "tipoffTst": "12/28 07:00",
-      "state": "pre",
-      "detail": "12/27 - 6:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "8:25 - 2nd",
+      "awayScore": "31",
+      "homeScore": "35",
       "ts": 1798412400.0
     },
     {
@@ -97,10 +97,10 @@
       "away": "UTA",
       "home": "SAC",
       "tipoffTst": "12/28 07:00",
-      "state": "pre",
-      "detail": "12/27 - 6:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "7:57 - 2nd",
+      "awayScore": "50",
+      "homeScore": "34",
       "ts": 1798412400.0
     },
     {
@@ -507,13 +507,61 @@
     ]
   },
   "summary": {
-    "totalInjuries": 118,
-    "playingTodayInjuries": 104,
-    "playingTodayRostered": 41,
-    "hoverIndexedPlayers": 131,
+    "totalInjuries": 117,
+    "playingTodayInjuries": 103,
+    "playingTodayRostered": 40,
+    "hoverIndexedPlayers": 133,
     "lastNightGames": 8
   },
   "injuries": [
+    {
+      "player": "Rui Hachimura",
+      "yahooId": "6171",
+      "nbaTeam": "DEN",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 139,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 07:24",
+      "ts": 1798413840.0,
+      "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports."
+    },
+    {
+      "player": "Shai Gilgeous-Alexander",
+      "yahooId": "6022",
+      "nbaTeam": "OKC",
+      "positions": "PG",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 11,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 07:21",
+      "ts": 1798413660.0,
+      "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
+    },
+    {
+      "player": "Isaiah Hartenstein",
+      "yahooId": "5856",
+      "nbaTeam": "OKC",
+      "positions": "C",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 77,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 07:21",
+      "ts": 1798413660.0,
+      "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
+    },
     {
       "player": "Brandon Ingram",
       "yahooId": "5601",
@@ -561,22 +609,6 @@
       "updatedAt": "12/28 05:05",
       "ts": 1798405500.0,
       "comment": "James (back) has been ruled out for Sunday's game against the Clippers."
-    },
-    {
-      "player": "Stephon Castle",
-      "yahooId": "10290",
-      "nbaTeam": "SAS",
-      "positions": "PG,SG,SF",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 65,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 04:50",
-      "ts": 1798404600.0,
-      "comment": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks."
     },
     {
       "player": "Aaron Nesmith",
@@ -817,54 +849,6 @@
       "updatedAt": "12/27 08:52",
       "ts": 1798332720.0,
       "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
-    },
-    {
-      "player": "Rui Hachimura",
-      "yahooId": "6171",
-      "nbaTeam": "DEN",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 139,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 08:10",
-      "ts": 1798330200.0,
-      "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
-    },
-    {
-      "player": "Isaiah Hartenstein",
-      "yahooId": "5856",
-      "nbaTeam": "OKC",
-      "positions": "C",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 77,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/27 07:31",
-      "ts": 1798327860.0,
-      "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
-    },
-    {
-      "player": "Shai Gilgeous-Alexander",
-      "yahooId": "6022",
-      "nbaTeam": "OKC",
-      "positions": "PG",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 11,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/27 07:23",
-      "ts": 1798327380.0,
-      "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -1169,6 +1153,22 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Alex Caruso",
+      "yahooId": "5754",
+      "nbaTeam": "OKC",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 131,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 07:21",
+      "ts": 1798413660.0,
+      "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
     },
     {
       "player": "Tolu Smith",
@@ -1537,22 +1537,6 @@
       "updatedAt": "12/27 07:28",
       "ts": 1798327680.0,
       "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
-    },
-    {
-      "player": "Alex Caruso",
-      "yahooId": "5754",
-      "nbaTeam": "OKC",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 131,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/27 07:27",
-      "ts": 1798327620.0,
-      "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
     },
     {
       "player": "Kyle Kuzma",
@@ -2404,6 +2388,45 @@
     }
   ],
   "hoverByPlayer": {
+    "rui hachimura": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 07:24",
+        "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/26 22:53",
+          "title": "Spencer Jones Reaggravated Left Thumb Injury",
+          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
+          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
+        }
+      ]
+    },
+    "shai gilgeous-alexander": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 07:21",
+        "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
+      },
+      "news": []
+    },
+    "isaiah hartenstein": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 07:21",
+        "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
+      },
+      "news": []
+    },
     "brandon ingram": {
       "pregame": {
         "status": "Out",
@@ -2412,16 +2435,7 @@
         "updatedAt": "12/28 05:20",
         "comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 09:21",
-          "title": "Brandon Ingram: Won't play Sunday",
-          "summary": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861"
-        }
-      ]
+      "news": []
     },
     "darius garland": {
       "pregame": {
@@ -2431,16 +2445,7 @@
         "updatedAt": "12/28 05:18",
         "comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 09:19",
-          "title": "Darius Garland: Out Sunday",
-          "summary": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
-        }
-      ]
+      "news": []
     },
     "lebron james": {
       "pregame": {
@@ -2468,16 +2473,6 @@
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         }
       ]
-    },
-    "stephon castle": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 04:50",
-        "comment": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks."
-      },
-      "news": []
     },
     "aaron nesmith": {
       "pregame": {
@@ -2660,45 +2655,6 @@
         "playingToday": true,
         "updatedAt": "12/27 08:52",
         "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
-      },
-      "news": []
-    },
-    "rui hachimura": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 08:10",
-        "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/26 22:53",
-          "title": "Spencer Jones Reaggravated Left Thumb Injury",
-          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
-          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
-        }
-      ]
-    },
-    "isaiah hartenstein": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/27 07:31",
-        "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
-      },
-      "news": []
-    },
-    "shai gilgeous-alexander": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/27 07:23",
-        "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
       },
       "news": []
     },
@@ -2924,6 +2880,16 @@
         "playingToday": true,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "alex caruso": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 07:21",
+        "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
       },
       "news": []
     },
@@ -3163,16 +3129,6 @@
         "playingToday": true,
         "updatedAt": "12/27 07:28",
         "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
-      },
-      "news": []
-    },
-    "alex caruso": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/27 07:27",
-        "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
       },
       "news": []
     },
@@ -3746,6 +3702,45 @@
           "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
           "summary": "Cooper Flagg will play his 100th career NBA game on Tuesday, a week after turning 20. The Dallas Mavericks second-year star ranks fifth in the NBA with a 27.1 PER this season. Flagg is averaging 27.6 points, 6.9 rebounds and 8.2 assists in his second season. H",
           "url": "https://basketball.realgm.com/wiretap/289116/Cooper-Flaggs-Month-By-Month-PER-Ahead-Of-100th-Game"
+        }
+      ]
+    },
+    "jared mccain": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/27 11:06",
+          "title": "Jared McCain: Paces OKC in victory",
+          "summary": "McCain supplied 29 points (10-16 FG, 5-9 3Pt, 4-7 FT), five rebounds and five assists across 31 minutes in Sunday's 119-102 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266"
+        }
+      ]
+    },
+    "alperen şengün": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/27 11:06",
+          "title": "Alperen Sengun: Records monster double-double in loss",
+          "summary": "Sengun tallied 36 points (13-27 FG, 1-5 3Pt, 9-10 FT), 18 rebounds, four assists, two steals and two blocks across 40 minutes during Sunday's 119-102 loss to Oklahoma City. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404"
+        }
+      ]
+    },
+    "stephon castle": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/27 11:04",
+          "title": "Stephon Castle: Good to go Sunday",
+          "summary": "Castle (biceps) is available for Sunday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250"
         }
       ]
     },
