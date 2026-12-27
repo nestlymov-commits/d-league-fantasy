@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 02:48 (TST)",
+  "updatedAt": "2026-12-28 04:35 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
@@ -507,13 +507,45 @@
     ]
   },
   "summary": {
-    "totalInjuries": 112,
-    "playingTodayInjuries": 97,
-    "playingTodayRostered": 37,
-    "hoverIndexedPlayers": 126,
+    "totalInjuries": 116,
+    "playingTodayInjuries": 101,
+    "playingTodayRostered": 38,
+    "hoverIndexedPlayers": 129,
     "lastNightGames": 8
   },
   "injuries": [
+    {
+      "player": "Aaron Nesmith",
+      "yahooId": "6406",
+      "nbaTeam": "IND",
+      "positions": "SG,SF",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 163,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 04:17",
+      "ts": 1798402620.0,
+      "comment": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
+    },
+    {
+      "player": "Pascal Siakam",
+      "yahooId": "5658",
+      "nbaTeam": "IND",
+      "positions": "PF,C",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 63,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 04:09",
+      "ts": 1798402140.0,
+      "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver."
+    },
     {
       "player": "John Collins",
       "yahooId": "5832",
@@ -785,22 +817,6 @@
       "updatedAt": "12/27 07:23",
       "ts": 1798327380.0,
       "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
-    },
-    {
-      "player": "Jabari Smith Jr.",
-      "yahooId": "6693",
-      "nbaTeam": "HOU",
-      "positions": "PF,C",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 57,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 07:14",
-      "ts": 1798326840.0,
-      "comment": "Smith (ankle) is listed as probable for Sunday's game against the Thunder."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -1107,6 +1123,70 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "T.J. McConnell",
+      "yahooId": "5582",
+      "nbaTeam": "IND",
+      "positions": "PG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 197,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 04:24",
+      "ts": 1798403040.0,
+      "comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets."
+    },
+    {
+      "player": "Johnny Furphy",
+      "yahooId": "10305",
+      "nbaTeam": "IND",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 467,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 04:21",
+      "ts": 1798402860.0,
+      "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets."
+    },
+    {
+      "player": "Corey Kispert",
+      "yahooId": "6557",
+      "nbaTeam": "ATL",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 240,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 03:05",
+      "ts": 1798398300.0,
+      "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+    },
+    {
+      "player": "Taurean Prince",
+      "yahooId": "5643",
+      "nbaTeam": "DET",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 423,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 02:43",
+      "ts": 1798396980.0,
+      "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
+    },
+    {
       "player": "Tolu Smith",
       "yahooId": "10418",
       "nbaTeam": "DET",
@@ -1118,9 +1198,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/28 02:37",
-      "ts": 1798396620.0,
-      "comment": "Smith finished with nine points (4-4 FG, 1-2 FT), five rebounds and one steal across 18 minutes in Friday's 118-109 win over Cleveland."
+      "updatedAt": "12/28 02:39",
+      "ts": 1798396740.0,
+      "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain."
     },
     {
       "player": "Robert Williams III",
@@ -1779,22 +1859,6 @@
       "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
     },
     {
-      "player": "Taurean Prince",
-      "yahooId": "5643",
-      "nbaTeam": "DET",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 423,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "11/25 02:33",
-      "ts": 1795545180.0,
-      "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
-    },
-    {
       "player": "Nolan Traore",
       "yahooId": "10455",
       "nbaTeam": "BKN",
@@ -2163,6 +2227,22 @@
       "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
     },
     {
+      "player": "Dereck Lively II",
+      "yahooId": "10097",
+      "nbaTeam": "DAL",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 726,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/28 02:55",
+      "ts": 1798397700.0,
+      "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday."
+    },
+    {
       "player": "Patrick Williams",
       "yahooId": "6396",
       "nbaTeam": "CHI",
@@ -2275,22 +2355,6 @@
       "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
     },
     {
-      "player": "Dereck Lively II",
-      "yahooId": "10097",
-      "nbaTeam": "DAL",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 726,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/21 23:08",
-      "ts": 1797865680.0,
-      "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages."
-    },
-    {
       "player": "Mark Williams",
       "yahooId": "6705",
       "nbaTeam": "PHX",
@@ -2308,6 +2372,26 @@
     }
   ],
   "hoverByPlayer": {
+    "aaron nesmith": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 04:17",
+        "comment": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
+      },
+      "news": []
+    },
+    "pascal siakam": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 04:09",
+        "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver."
+      },
+      "news": []
+    },
     "john collins": {
       "pregame": {
         "status": "Out",
@@ -2381,16 +2465,7 @@
         "updatedAt": "12/28 02:11",
         "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 18:11",
-          "title": "Naz Reid: Won't play Sunday",
-          "summary": "Reid (knee) has been ruled out for Sunday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/naz-reid-4806"
-        }
-      ]
+      "news": []
     },
     "moussa diabaté": {
       "pregame": {
@@ -2545,16 +2620,6 @@
         "playingToday": true,
         "updatedAt": "12/27 07:23",
         "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
-      },
-      "news": []
-    },
-    "jabari smith jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 07:14",
-        "comment": "Smith (ankle) is listed as probable for Sunday's game against the Thunder."
       },
       "news": []
     },
@@ -2783,13 +2848,53 @@
       },
       "news": []
     },
+    "t.j. mcconnell": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 04:24",
+        "comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets."
+      },
+      "news": []
+    },
+    "johnny furphy": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 04:21",
+        "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets."
+      },
+      "news": []
+    },
+    "corey kispert": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 03:05",
+        "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+      },
+      "news": []
+    },
+    "taurean prince": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 02:43",
+        "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
+      },
+      "news": []
+    },
     "tolu smith": {
       "pregame": {
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/28 02:37",
-        "comment": "Smith finished with nine points (4-4 FG, 1-2 FT), five rebounds and one steal across 18 minutes in Friday's 118-109 win over Cleveland."
+        "updatedAt": "12/28 02:39",
+        "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain."
       },
       "news": []
     },
@@ -3229,16 +3334,6 @@
       },
       "news": []
     },
-    "taurean prince": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "11/25 02:33",
-        "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
-      },
-      "news": []
-    },
     "nolan traore": {
       "pregame": {
         "status": "Out",
@@ -3469,6 +3564,16 @@
       },
       "news": []
     },
+    "dereck lively ii": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/28 02:55",
+        "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday."
+      },
+      "news": []
+    },
     "patrick williams": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3539,16 +3644,6 @@
       },
       "news": []
     },
-    "dereck lively ii": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/21 23:08",
-        "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages."
-      },
-      "news": []
-    },
     "mark williams": {
       "pregame": {
         "status": "Out",
@@ -3582,19 +3677,6 @@
           "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
           "summary": "Cooper Flagg will play his 100th career NBA game on Tuesday, a week after turning 20. The Dallas Mavericks second-year star ranks fifth in the NBA with a 27.1 PER this season. Flagg is averaging 27.6 points, 6.9 rebounds and 8.2 assists in his second season. H",
           "url": "https://basketball.realgm.com/wiretap/289116/Cooper-Flaggs-Month-By-Month-PER-Ahead-Of-100th-Game"
-        }
-      ]
-    },
-    "grayson allen": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 18:14",
-          "title": "Grayson Allen: Not listed on injury report",
-          "summary": "Allen (knee) isn't listed on the injury report for Sunday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454"
         }
       ]
     },
