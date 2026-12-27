@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 11:54 (TST)",
+  "updatedAt": "2026-12-27 12:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 26,
+  "rosteredHits": 25,
   "faHits": 8,
   "items": [
     {
@@ -194,6 +194,17 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Trey Murphy: Drops 27 points on former team",
+      "summary": "Murphy finished with 27 points (8-12 FG, 4-7 3Pt, 7-7 FT), five rebounds, three assists, one steal and two blocks across 35 minutes in Saturday's 113-110 win over New Orleans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+      "publishedAt": "12/26 15:56",
+      "ts": 1798271760.0,
+      "category": "lineup",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
       "title": "Zion Williamson: Scores 29 points in loss",
       "summary": "Williamson finished with 29 points (12-23 FG, 1-1 3Pt, 4-7 FT), four rebounds, four assists and three steals over 39 minutes in Saturday's 113-110 loss to Brooklyn. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
@@ -260,24 +271,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Joel Embiid: Doubtful for Sunday",
-      "summary": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "publishedAt": "12/26 13:16",
-      "ts": 1798262160.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Joel Embiid",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
