@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 22:35 (TST)",
+  "updatedAt": "2026-12-27 23:40 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
@@ -510,10 +510,42 @@
     "totalInjuries": 111,
     "playingTodayInjuries": 96,
     "playingTodayRostered": 39,
-    "hoverIndexedPlayers": 127,
+    "hoverIndexedPlayers": 128,
     "lastNightGames": 8
   },
   "injuries": [
+    {
+      "player": "Coby White",
+      "yahooId": "6169",
+      "nbaTeam": "CHA",
+      "positions": "PG,SG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 119,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 23:15",
+      "ts": 1798384500.0,
+      "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+    },
+    {
+      "player": "Jusuf Nurkić",
+      "yahooId": "5327",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 151,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/27 23:15",
+      "ts": 1798384500.0,
+      "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
+    },
     {
       "player": "Darius Garland",
       "yahooId": "6167",
@@ -755,22 +787,6 @@
       "comment": "George (groin) has been ruled out for Saturday's game against Portland."
     },
     {
-      "player": "Coby White",
-      "yahooId": "6169",
-      "nbaTeam": "CHA",
-      "positions": "PG,SG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 119,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 07:08",
-      "ts": 1798326480.0,
-      "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
-    },
-    {
       "player": "Victor Wembanyama",
       "yahooId": "10094",
       "nbaTeam": "SAS",
@@ -833,22 +849,6 @@
       "updatedAt": "12/27 06:11",
       "ts": 1798323060.0,
       "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
-    },
-    {
-      "player": "Jusuf Nurkić",
-      "yahooId": "5327",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 151,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/27 05:14",
-      "ts": 1798319640.0,
-      "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
     },
     {
       "player": "Darryn Peterson",
@@ -1137,6 +1137,22 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Spencer Jones",
+      "yahooId": "10393",
+      "nbaTeam": "DEN",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 356,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 23:05",
+      "ts": 1798383900.0,
+      "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana."
     },
     {
       "player": "Kevin Porter Jr.",
@@ -1473,22 +1489,6 @@
       "updatedAt": "12/26 09:09",
       "ts": 1798247340.0,
       "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers."
-    },
-    {
-      "player": "Spencer Jones",
-      "yahooId": "10393",
-      "nbaTeam": "DEN",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 356,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/25 09:03",
-      "ts": 1798160580.0,
-      "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
     },
     {
       "player": "DeMar DeRozan",
@@ -2292,6 +2292,26 @@
     }
   ],
   "hoverByPlayer": {
+    "coby white": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 23:15",
+        "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+      },
+      "news": []
+    },
+    "jusuf nurkić": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/27 23:15",
+        "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
+      },
+      "news": []
+    },
     "darius garland": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2468,16 +2488,6 @@
       },
       "news": []
     },
-    "coby white": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 07:08",
-        "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
-      },
-      "news": []
-    },
     "victor wembanyama": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2535,16 +2545,6 @@
           "url": "https://basketball.realgm.com/wiretap/289115/Cade-Cunningham-Out-At-Least-Two-More-Weeks"
         }
       ]
-    },
-    "jusuf nurkić": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/27 05:14",
-        "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
-      },
-      "news": []
     },
     "darryn peterson": {
       "pregame": {
@@ -2751,6 +2751,25 @@
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
       },
       "news": []
+    },
+    "spencer jones": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 23:05",
+        "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/26 22:53",
+          "title": "Spencer Jones Reaggravated Left Thumb Injury",
+          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
+          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
+        }
+      ]
     },
     "kevin porter jr.": {
       "pregame": {
@@ -2962,25 +2981,6 @@
       },
       "news": []
     },
-    "spencer jones": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/25 09:03",
-        "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/26 22:53",
-          "title": "Spencer Jones Reaggravated Left Thumb Injury",
-          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
-          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
-        }
-      ]
-    },
     "demar derozan": {
       "pregame": {
         "status": "Out",
@@ -3046,16 +3046,7 @@
         "updatedAt": "12/21 04:01",
         "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
       },
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/24 21:36",
-          "title": "Magic Apply For Disabled Player Exception For Goga Bitadze",
-          "summary": "The Orlando Magic have applied for a Disabled Player Exception for center Goga Bitadze. Orlando will be without Bitadze for the rest of the season, after the veteran center suffered a ruptured left pectoral muscle last Saturday. If approved, the Magic will rec",
-          "url": "https://basketball.realgm.com/wiretap/289096/Magic-Apply-For-Disabled-Player-Exception-For-Goga-Bitadze"
-        }
-      ]
+      "news": []
     },
     "ajay mitchell": {
       "pregame": {
@@ -3506,6 +3497,19 @@
         "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
       },
       "news": []
+    },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/27 22:13",
+          "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
+          "summary": "Cooper Flagg will play his 100th career NBA game on Tuesday, a week after turning 20. The Dallas Mavericks second-year star ranks fifth in the NBA with a 27.1 PER this season. Flagg is averaging 27.6 points, 6.9 rebounds and 8.2 assists in his second season. H",
+          "url": "https://basketball.realgm.com/wiretap/289116/Cooper-Flaggs-Month-By-Month-PER-Ahead-Of-100th-Game"
+        }
+      ]
     },
     "onyeka okongwu": {
       "pregame": null,
