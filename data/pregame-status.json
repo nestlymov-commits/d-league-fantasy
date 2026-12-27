@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 11:24 (TST)",
+  "updatedAt": "2026-12-27 11:54 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
-    "finished": 5,
-    "live": 2,
-    "upcoming": 1,
-    "label": "12/26 GAMES · 5 完賽 · 2 進行中 / 共 8 場"
+    "finished": 7,
+    "live": 1,
+    "upcoming": 0,
+    "label": "12/26 GAMES · 7 完賽 · 1 進行中 / 共 8 場"
   },
   "playingTeams": [
     "ATL",
@@ -89,10 +89,10 @@
       "away": "DET",
       "home": "CHI",
       "tipoffTst": "12/27 09:00",
-      "state": "in",
-      "detail": "3:09 - 4th",
-      "awayScore": "103",
-      "homeScore": "103",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "115",
+      "homeScore": "106",
       "ts": 1798333200.0
     },
     {
@@ -100,10 +100,10 @@
       "away": "PHX",
       "home": "DAL",
       "tipoffTst": "12/27 09:00",
-      "state": "in",
-      "detail": "2:50 - 4th",
-      "awayScore": "107",
-      "homeScore": "104",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "109",
+      "homeScore": "117",
       "ts": 1798333200.0
     },
     {
@@ -111,10 +111,10 @@
       "away": "MEM",
       "home": "LAC",
       "tipoffTst": "12/27 11:30",
-      "state": "pre",
-      "detail": "12/26 - 10:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "5:33 - 1st",
+      "awayScore": "21",
+      "homeScore": "13",
       "ts": 1798342200.0
     }
   ],
@@ -458,7 +458,7 @@
     "totalInjuries": 111,
     "playingTodayInjuries": 61,
     "playingTodayRostered": 26,
-    "hoverIndexedPlayers": 125,
+    "hoverIndexedPlayers": 126,
     "lastNightGames": 5
   },
   "injuries": [
@@ -2927,19 +2927,19 @@
       "news": [
         {
           "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 13:11",
-          "title": "Luka Doncic: Doubtful for Sunday",
-          "summary": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
-        },
-        {
-          "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/25 12:13",
           "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
           "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
           "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -3558,6 +3558,32 @@
         }
       ]
     },
+    "zion williamson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 15:47",
+          "title": "Zion Williamson: Scores 29 points in loss",
+          "summary": "Williamson finished with 29 points (12-23 FG, 1-1 3Pt, 4-7 FT), four rebounds, four assists and three steals over 39 minutes in Saturday's 113-110 loss to Brooklyn. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
+        }
+      ]
+    },
+    "pascal siakam": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/26 15:33",
+          "title": "Pascal Siakam: Dishes out season-high eight assists",
+          "summary": "Siakam finished with 20 points (6-16 FG, 2-7 3Pt, 6-6 FT), five rebounds, eight assists and one block across 34 minutes in Saturday's 118-114 win over Utah. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
+        }
+      ]
+    },
     "naz reid": {
       "pregame": null,
       "news": [
@@ -3581,19 +3607,6 @@
           "title": "Donovan Clingan: Big double-double in Saturday's loss",
           "summary": "Clingan finished Saturday's 123-113 loss to the Wizards with 22 points (11-18 FG, 0-2 3Pt), 14 rebounds, one assist, four blocks and one steal across 24 minutes. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
-        }
-      ]
-    },
-    "lauri markkanen": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 12:55",
-          "title": "Lauri Markkanen: Scores 19 points with three triples",
-          "summary": "Markkanen finished Saturday's 118-114 loss to Indiana with 19 points (5-10 FG, 3-7 3Pt, 6-6 FT), eight rebounds, two assists and one steal across 37 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
         }
       ]
     },

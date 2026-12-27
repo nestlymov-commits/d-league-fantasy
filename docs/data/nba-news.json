@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 10:59 (TST)",
+  "updatedAt": "2026-12-27 11:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -193,6 +193,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Zion Williamson: Scores 29 points in loss",
+      "summary": "Williamson finished with 29 points (12-23 FG, 1-1 3Pt, 4-7 FT), four rebounds, four assists and three steals over 39 minutes in Saturday's 113-110 loss to Brooklyn. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+      "publishedAt": "12/26 15:47",
+      "ts": 1798271220.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Zion Williamson",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Pascal Siakam: Dishes out season-high eight assists",
+      "summary": "Siakam finished with 20 points (6-16 FG, 2-7 3Pt, 6-6 FT), five rebounds, eight assists and one block across 34 minutes in Saturday's 118-114 win over Utah. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "publishedAt": "12/26 15:33",
+      "ts": 1798270380.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Pascal Siakam",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Naz Reid: Flirts with career scoring high",
       "summary": "Reid ended with 31 points (12-18 FG, 3-7 3Pt, 4-7 FT), 10 rebounds, three assists and one steal across 34 minutes in Saturday's 111-107 victory over Atlanta. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
@@ -238,42 +274,6 @@
       "matchedPlayers": [
         {
           "player": "Joel Embiid",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Luka Doncic: Doubtful for Sunday",
-      "summary": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/26 13:11",
-      "ts": 1798261860.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Lauri Markkanen: Scores 19 points with three triples",
-      "summary": "Markkanen finished Saturday's 118-114 loss to Indiana with 19 points (5-10 FG, 3-7 3Pt, 6-6 FT), eight rebounds, two assists and one steal across 37 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
-      "publishedAt": "12/26 12:55",
-      "ts": 1798260900.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Lauri Markkanen",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
