@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 03:47 (TST)",
+  "updatedAt": "2026-12-28 04:47 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -47,6 +47,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Aaron Nesmith: Out Sunday",
+      "summary": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/aaron-nesmith-5120",
+      "publishedAt": "12/27 20:18",
+      "ts": 1798373880.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Aaron Nesmith",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Pascal Siakam: Won't play Sunday",
+      "summary": "Siakam (personal) has been ruled out for Sunday's game at Denver. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "publishedAt": "12/27 20:09",
+      "ts": 1798373340.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Pascal Siakam",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Dereck Lively: Practicing in G League",
       "summary": "Lively (foot) was assigned to the G League's Texas Legends on Sunday. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/dereck-lively-5904",
@@ -78,42 +114,6 @@
       "matchedPlayers": [
         {
           "player": "John Collins",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Duren: Ruled out Sunday",
-      "summary": "Duren (hamstring) has been ruled out for Sunday's game against Portland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
-      "publishedAt": "12/27 18:33",
-      "ts": 1798367580.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Duren",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Victor Wembanyama: Ruled out Sunday",
-      "summary": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/27 18:21",
-      "ts": 1798366860.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
