@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-28 05:19 (TST)",
+  "capturedAt": "2026-12-28 05:38 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -21,14 +21,14 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.448,
+        "fgPct": 0.45,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.807,
         "tpm": 33,
-        "pts": 390,
-        "reb": 175,
-        "ast": 70,
+        "pts": 392,
+        "reb": 176,
+        "ast": 73,
         "st": 24,
         "blk": 10,
         "to": 47
@@ -83,12 +83,12 @@
         "fta": 0,
         "ftPct": 0.701,
         "tpm": 38,
-        "pts": 419,
-        "reb": 159,
+        "pts": 421,
+        "reb": 161,
         "ast": 110,
         "st": 34,
         "blk": 20,
-        "to": 57
+        "to": 56
       }
     },
     {
@@ -105,16 +105,16 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.458,
+        "fgPct": 0.461,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.736,
-        "tpm": 56,
-        "pts": 490,
-        "reb": 201,
+        "ftPct": 0.744,
+        "tpm": 57,
+        "pts": 504,
+        "reb": 203,
         "ast": 91,
         "st": 40,
-        "blk": 22,
+        "blk": 23,
         "to": 73
       },
       "statsB": {
@@ -189,14 +189,14 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.427,
+        "fgPct": 0.429,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.813,
-        "tpm": 50,
-        "pts": 466,
+        "tpm": 51,
+        "pts": 471,
         "reb": 136,
-        "ast": 85,
+        "ast": 87,
         "st": 19,
         "blk": 23,
         "to": 57
@@ -204,14 +204,14 @@
       "statsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.439,
+        "fgPct": 0.443,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.84,
         "tpm": 54,
-        "pts": 456,
-        "reb": 148,
-        "ast": 118,
+        "pts": 462,
+        "reb": 150,
+        "ast": 120,
         "st": 31,
         "blk": 13,
         "to": 65
@@ -2087,5 +2087,5 @@
     }
   ],
   "currentWeek": 9,
-  "matchupsUpdatedAt": "2026-12-28 05:19 (TST)"
+  "matchupsUpdatedAt": "2026-12-28 05:38 (TST)"
 }

@@ -1,15 +1,32 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 04:47 (TST)",
+  "updatedAt": "2026-12-28 05:39 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 25,
-  "faHits": 7,
+  "rosteredHits": 27,
+  "faHits": 8,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
+      "summary": "Here's what's going on around the league on Sunday, Dec. 27",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
+      "publishedAt": "12/28 05:10",
+      "ts": 1798405810.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 257
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Michael Porter Jr Non-Committal About Future With Pelicans",
@@ -48,76 +65,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Aaron Nesmith: Out Sunday",
-      "summary": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aaron-nesmith-5120",
-      "publishedAt": "12/27 20:18",
-      "ts": 1798373880.0,
+      "title": "Stephon Castle: Deemed questionable Sunday",
+      "summary": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
+      "publishedAt": "12/27 20:50",
+      "ts": 1798375800.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Aaron Nesmith",
+          "player": "Stephon Castle",
           "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Pascal Siakam: Won't play Sunday",
-      "summary": "Siakam (personal) has been ruled out for Sunday's game at Denver. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
-      "publishedAt": "12/27 20:09",
-      "ts": 1798373340.0,
+      "title": "Brandon Ingram: Won't play Sunday",
+      "summary": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
+      "publishedAt": "12/27 09:21",
+      "ts": 1798334460.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Pascal Siakam",
+          "player": "Brandon Ingram",
           "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Dereck Lively: Practicing in G League",
-      "summary": "Lively (foot) was assigned to the G League's Texas Legends on Sunday. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dereck-lively-5904",
-      "publishedAt": "12/27 18:55",
-      "ts": 1798368900.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jabari Smith: Good to go Sunday",
-      "summary": "Smith (ankle) is available for Sunday's game against the Thunder, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
-      "publishedAt": "12/27 18:52",
-      "ts": 1798368720.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "John Collins: Ruled out Sunday",
-      "summary": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/john-collins-4159",
-      "publishedAt": "12/27 18:36",
-      "ts": 1798367760.0,
+      "title": "Darius Garland: Out Sunday",
+      "summary": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/27 09:19",
+      "ts": 1798334340.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "John Collins",
+          "player": "Darius Garland",
           "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Scottie Barnes: Remains out for Monday",
+      "summary": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+      "publishedAt": "12/27 09:16",
+      "ts": 1798334160.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Scottie Barnes",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LeBron James: Late addition to injury report Sunday",
+      "summary": "James (back) has been ruled out for Sunday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/27 09:06",
+      "ts": 1798333560.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -717,17 +748,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA Hater Report: Going full Grinch with everything I despise about the league I cover",
-      "summary": "Just in time for the holidays, Brad Botkin is as cuddly as a cactus",
-      "url": "https://www.cbssports.com/nba/news/nba-hater-report-full-grinch/",
-      "publishedAt": "12/23 04:34",
-      "ts": 1797971646.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     }
   ]
 };
