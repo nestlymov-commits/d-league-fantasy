@@ -1,15 +1,51 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 16:04 (TST)",
+  "updatedAt": "2026-12-27 16:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 25,
+  "rosteredHits": 26,
   "faHits": 8,
   "items": [
+    {
+      "source": "Rotowire",
+      "title": "Onyeka Okongwu: Team-high 29 not enough Saturday",
+      "summary": "Okongwu logged 29 points (11-16 FG, 3-5 3Pt, 4-4 FT), eight rebounds, three assists and one block in 33 minutes during Saturday's 111-107 loss to Charlotte. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
+      "publishedAt": "12/27 20:21",
+      "ts": 1798374060.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Onyeka Okongwu",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandon Miller: Contributes 19 points in Saturday's win",
+      "summary": "Miller ended with 19 points (7-15 FG, 2-4 3Pt, 3-3 FT), five rebounds and seven assists over 36 minutes during Saturday's 111-107 win over the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "publishedAt": "12/27 20:14",
+      "ts": 1798373640.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Miller",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Cade Cunningham Out At Least Two More Weeks",
@@ -242,35 +278,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jaren Jackson: Slow ramp-up continues",
-      "summary": "Jackson posted 15 points (5-10 FG, 2-3 3Pt, 3-5 FT), four rebounds and one assist in 22 minutes during Saturday's 118-114 loss to Indiana. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaren-jackson-4384",
-      "publishedAt": "12/26 18:50",
-      "ts": 1798282200.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Ingram: Leads Clippers with 19 points",
-      "summary": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-      "publishedAt": "12/26 18:11",
-      "ts": 1798279860.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Ingram",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
