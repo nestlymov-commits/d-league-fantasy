@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 11:54 (TST)",
+  "updatedAt": "2026-12-27 12:28 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
@@ -112,9 +112,9 @@
       "home": "LAC",
       "tipoffTst": "12/27 11:30",
       "state": "in",
-      "detail": "5:33 - 1st",
-      "awayScore": "21",
-      "homeScore": "13",
+      "detail": "5:03 - 2nd",
+      "awayScore": "57",
+      "homeScore": "37",
       "ts": 1798342200.0
     }
   ],
@@ -2905,16 +2905,7 @@
         "updatedAt": "12/27 09:16",
         "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 13:16",
-          "title": "Joel Embiid: Doubtful for Sunday",
-          "summary": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
-        }
-      ]
+      "news": []
     },
     "luka dončić": {
       "pregame": {
