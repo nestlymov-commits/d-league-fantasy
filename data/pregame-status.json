@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 14:58 (TST)",
+  "updatedAt": "2026-12-27 16:43 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
@@ -510,7 +510,7 @@
     "totalInjuries": 111,
     "playingTodayInjuries": 96,
     "playingTodayRostered": 39,
-    "hoverIndexedPlayers": 125,
+    "hoverIndexedPlayers": 126,
     "lastNightGames": 8
   },
   "injuries": [
@@ -3564,14 +3564,6 @@
           "title": "Caleb Wilson Upgraded To Probable For Saturday Return",
           "summary": "Chicago Bulls rookie forward Caleb Wilson has been upgraded to play on Saturday when his team hosts the Detroit Pistons. Wilson has been out since November 11 when he fractured his right hand in a loss to the San Antonio Spurs. Wilson had started Chicago's fir",
           "url": "https://basketball.realgm.com/wiretap/289112/Caleb-Wilson-Upgraded-To-Probable-For-Saturday-Return"
-        },
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 17:39",
-          "title": "Caleb Wilson: Plays 22 minutes in return",
-          "summary": "Wilson finished with eight points (3-8 FG, 0-4 3Pt, 2-6 FT), four rebounds, two assists and two blocks in 22 minutes off the bench during Saturday's 115-106 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926"
         }
       ]
     },
@@ -3609,6 +3601,45 @@
         }
       ]
     },
+    "trae young": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/26 19:41",
+          "title": "Trae Young: Double-double in win over Blazers",
+          "summary": "Young racked up 13 points (3-8 FG, 1-2 3Pt, 6-6 FT), five rebounds, 10 assists and four steals across 34 minutes during Saturday's 123-113 win over Portland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
+        }
+      ]
+    },
+    "aj dybantsa": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 19:32",
+          "title": "AJ Dybantsa: Drops team-high 25 in Saturday's win",
+          "summary": "Dybantsa recorded 25 points (5-9 FG, 0-3 3Pt, 15-16 FT), three rebounds, five assists, two blocks and two steals in 34 minutes during Saturday's 123-113 victory over Portland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925"
+        }
+      ]
+    },
+    "dejounte murray": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 19:13",
+          "title": "Dejounte Murray: Backwards step Saturday",
+          "summary": "Murray posted nine points (4-11 FG, 1-4 3Pt), one assist and two steals over 22 minutes during Saturday's 117-109 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856"
+        }
+      ]
+    },
     "brandon ingram": {
       "pregame": null,
       "news": [
@@ -3619,32 +3650,6 @@
           "title": "Brandon Ingram: Leads Clippers with 19 points",
           "summary": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861"
-        }
-      ]
-    },
-    "cedric coward": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 18:10",
-          "title": "Cedric Coward: Solid all-around showing Saturday",
-          "summary": "Coward registered 15 points (5-14 FG, 2-8 3Pt, 3-3 FT), six rebounds and six assists in 28 minutes during Saturday's 122-100 win over Los Angeles. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592"
-        }
-      ]
-    },
-    "cam spencer": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/26 18:07",
-          "title": "Cam Spencer: Posts second straight double-double",
-          "summary": "Spencer notched 20 points (7-14 FG, 3-7 3Pt, 3-3 FT), four rebounds, 11 assists and three steals in 31 minutes during Saturday's 122-100 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/cam-spencer-6297"
         }
       ]
     },
