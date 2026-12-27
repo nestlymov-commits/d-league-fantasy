@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 05:39 (TST)",
+  "updatedAt": "2026-12-28 05:45 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 27,
+  "rosteredHits": 26,
   "faHits": 8,
   "items": [
     {
@@ -65,21 +65,14 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Stephon Castle: Deemed questionable Sunday",
-      "summary": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
-      "publishedAt": "12/27 20:50",
-      "ts": 1798375800.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephon Castle",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
+      "title": "Mikel Brown: Operating on minutes restriction Sunday",
+      "summary": "Brown will operate under a minutes restriction in Sunday's game against the Knicks, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/mikel-brown-6929",
+      "publishedAt": "12/27 09:38",
+      "ts": 1798335480.0,
+      "category": "lineup",
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "Rotowire",
