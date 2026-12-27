@@ -59,7 +59,9 @@ jobs:
 
       - name: Run Layer 1 Yahoo Multi-League HTML Contract Tests
         working-directory: api
-        run: npm ci --omit=dev && npm test
+        run: |
+          if [ -f package-lock.json ]; then npm ci --omit=dev; else npm install --omit=dev --no-audit --no-fund; fi
+          npm test
 
       - name: Run TONY Strict Data Audit
         run: python scripts/audit_data.py --strict
