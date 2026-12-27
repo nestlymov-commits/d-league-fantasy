@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 05:45 (TST)",
+  "updatedAt": "2026-12-28 06:48 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -8,8 +8,26 @@ window.__DLEAGUE_NEWS__ = {
   ],
   "totalItems": 41,
   "rosteredHits": 26,
-  "faHits": 8,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
+      "summary": "The San Antonio Spurs have ruled out Victor Wembanyama for Sunday's game against the Atlanta Hawks with a sprained left ankle. Wembanyama had been listed as doubtful. Wembanyama was hurt in the Spurs' 93-91 Christmas Day win over the New York Knicks. He rolled",
+      "url": "https://basketball.realgm.com/wiretap/289118/Victor-Wembanyama-Out-Against-Hawks-With-Sprained-Left-Ankle",
+      "publishedAt": "12/28 05:40",
+      "ts": 1798407622.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
@@ -65,6 +83,35 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Brayden Burries: Not starting Sunday",
+      "summary": "Burries won't start Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967",
+      "publishedAt": "12/27 10:44",
+      "ts": 1798339440.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brayden Burries",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Trey Murphy: Under minutes restriction Sunday",
+      "summary": "Murphy is available but will be under a minutes restriction during Sunday's game against the Knicks, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+      "publishedAt": "12/27 09:43",
+      "ts": 1798335780.0,
+      "category": "lineup",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
       "title": "Mikel Brown: Operating on minutes restriction Sunday",
       "summary": "Brown will operate under a minutes restriction in Sunday's game against the Knicks, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/mikel-brown-6929",
@@ -106,42 +153,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Scottie Barnes: Remains out for Monday",
-      "summary": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
-      "publishedAt": "12/27 09:16",
-      "ts": 1798334160.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Scottie Barnes",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Late addition to injury report Sunday",
-      "summary": "James (back) has been ruled out for Sunday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/27 09:06",
-      "ts": 1798333560.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -564,23 +575,6 @@ window.__DLEAGUE_NEWS__ = {
           "player": "Drew Peterson",
           "status": "fa",
           "rank": 324
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "DeMar DeRozan Removed Himself From Nuggets Game; Future In Denver In Doubt",
-      "summary": "DeMar DeRozan's future with the Denver Nuggets is in doubt after Friday's win at the Los Angeles Lakers. DeRozan played just over six minutes in the first half against the Lakers, then removed himself from the game. The Nuggets recent acquisitions of Rui Hachi",
-      "url": "https://basketball.realgm.com/wiretap/289098/DeMar-DeRozan-Removed-Himself-From-Nuggets-Game;-Future-In-Denver-In-Doubt",
-      "publishedAt": "12/25 00:00",
-      "ts": 1798128042.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 257
         }
       ],
       "scope": "fa"
