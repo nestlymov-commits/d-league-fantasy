@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 07:47 (TST)",
+  "updatedAt": "2026-12-27 08:34 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
     "finished": 2,
-    "live": 2,
-    "upcoming": 4,
-    "label": "12/26 GAMES · 2 完賽 · 2 進行中 / 共 8 場"
+    "live": 3,
+    "upcoming": 3,
+    "label": "12/26 GAMES · 2 完賽 · 3 進行中 / 共 8 場"
   },
   "playingTeams": [
     "ATL",
@@ -57,9 +57,9 @@
       "home": "UTA",
       "tipoffTst": "12/27 06:00",
       "state": "in",
-      "detail": "3:08 - 3rd",
-      "awayScore": "87",
-      "homeScore": "71",
+      "detail": "End of 4th",
+      "awayScore": "118",
+      "homeScore": "114",
       "ts": 1798322400.0
     },
     {
@@ -68,9 +68,9 @@
       "home": "BKN",
       "tipoffTst": "12/27 07:00",
       "state": "in",
-      "detail": "7:41 - 2nd",
-      "awayScore": "34",
-      "homeScore": "36",
+      "detail": "6:54 - 3rd",
+      "awayScore": "68",
+      "homeScore": "67",
       "ts": 1798326000.0
     },
     {
@@ -78,10 +78,10 @@
       "away": "TOR",
       "home": "ORL",
       "tipoffTst": "12/27 08:00",
-      "state": "pre",
-      "detail": "12/26 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "3:01 - 1st",
+      "awayScore": "12",
+      "homeScore": "24",
       "ts": 1798329600.0
     },
     {
@@ -455,10 +455,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 108,
-    "playingTodayInjuries": 61,
-    "playingTodayRostered": 26,
-    "hoverIndexedPlayers": 121,
+    "totalInjuries": 106,
+    "playingTodayInjuries": 59,
+    "playingTodayRostered": 25,
+    "hoverIndexedPlayers": 119,
     "lastNightGames": 5
   },
   "injuries": [
@@ -605,22 +605,6 @@
       "updatedAt": "12/26 09:43",
       "ts": 1798249380.0,
       "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
-    },
-    {
-      "player": "Collin Gillespie",
-      "yahooId": "6751",
-      "nbaTeam": "PHX",
-      "positions": "PG,SG",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 124,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/26 07:48",
-      "ts": 1798242480.0,
-      "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks."
     },
     {
       "player": "Kyrie Irving",
@@ -925,22 +909,6 @@
       "updatedAt": "12/27 01:53",
       "ts": 1798307580.0,
       "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
-    },
-    {
-      "player": "Noa Essengue",
-      "yahooId": "10442",
-      "nbaTeam": "CHI",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 349,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 01:50",
-      "ts": 1798307400.0,
-      "comment": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit."
     },
     {
       "player": "Patrick Williams",
@@ -1439,6 +1407,22 @@
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
     },
     {
+      "player": "Rui Hachimura",
+      "yahooId": "6171",
+      "nbaTeam": "DEN",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 141,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/27 08:10",
+      "ts": 1798330200.0,
+      "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
+    },
+    {
       "player": "Isaiah Hartenstein",
       "yahooId": "5856",
       "nbaTeam": "OKC",
@@ -1533,22 +1517,6 @@
       "updatedAt": "12/27 06:22",
       "ts": 1798323720.0,
       "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
-    },
-    {
-      "player": "Rui Hachimura",
-      "yahooId": "6171",
-      "nbaTeam": "DEN",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 141,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/27 00:31",
-      "ts": 1798302660.0,
-      "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
     },
     {
       "player": "Luka Dončić",
@@ -1725,6 +1693,22 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Trevon Brazile",
+      "yahooId": "10607",
+      "nbaTeam": "DEN",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 239,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 08:11",
+      "ts": 1798330260.0,
+      "comment": "Brazile (thumb) is out for Sunday's game against the Pacers."
     },
     {
       "player": "Jaylin Williams",
@@ -1933,22 +1917,6 @@
       "updatedAt": "12/25 09:03",
       "ts": 1798160580.0,
       "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
-    },
-    {
-      "player": "Trevon Brazile",
-      "yahooId": "10607",
-      "nbaTeam": "DEN",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 239,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/25 08:53",
-      "ts": 1798159980.0,
-      "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
     },
     {
       "player": "De'Anthony Melton",
@@ -2291,16 +2259,6 @@
       },
       "news": []
     },
-    "collin gillespie": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/26 07:48",
-        "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks."
-      },
-      "news": []
-    },
     "kyrie irving": {
       "pregame": {
         "status": "Out",
@@ -2497,16 +2455,6 @@
         "playingToday": true,
         "updatedAt": "12/27 01:53",
         "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
-      },
-      "news": []
-    },
-    "noa essengue": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 01:50",
-        "comment": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit."
       },
       "news": []
     },
@@ -2829,6 +2777,25 @@
       },
       "news": []
     },
+    "rui hachimura": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/27 08:10",
+        "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/26 22:53",
+          "title": "Spencer Jones Reaggravated Left Thumb Injury",
+          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
+          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
+        }
+      ]
+    },
     "isaiah hartenstein": {
       "pregame": {
         "status": "Out",
@@ -2906,25 +2873,6 @@
         "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
       },
       "news": []
-    },
-    "rui hachimura": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/27 00:31",
-        "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/26 22:53",
-          "title": "Spencer Jones Reaggravated Left Thumb Injury",
-          "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
-          "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
-        }
-      ]
     },
     "luka dončić": {
       "pregame": {
@@ -3067,6 +3015,16 @@
         "playingToday": false,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "trevon brazile": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 08:11",
+        "comment": "Brazile (thumb) is out for Sunday's game against the Pacers."
       },
       "news": []
     },
@@ -3217,16 +3175,6 @@
           "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury"
         }
       ]
-    },
-    "trevon brazile": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/25 08:53",
-        "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
-      },
-      "news": []
     },
     "de'anthony melton": {
       "pregame": {
