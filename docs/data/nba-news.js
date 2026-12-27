@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 07:43 (TST)",
+  "updatedAt": "2026-12-27 09:02 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 25,
-  "faHits": 9,
+  "rosteredHits": 26,
+  "faHits": 8,
   "items": [
     {
       "source": "RealGM",
@@ -194,46 +194,65 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Caleb Wilson: Officially returning Saturday",
-      "summary": "Wilson (hand) is available for Saturday's game versus the Pistons, K.C. Johnson of Chicago Sports Network reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
-      "publishedAt": "12/26 11:33",
-      "ts": 1798255980.0,
+      "title": "Lauri Markkanen: Scores 19 points with three triples",
+      "summary": "Markkanen finished Saturday's 118-114 loss to Indiana with 19 points (5-10 FG, 3-7 3Pt, 6-6 FT), eight rebounds, two assists and one steal across 37 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+      "publishedAt": "12/26 12:55",
+      "ts": 1798260900.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Caleb Wilson",
+          "player": "Lauri Markkanen",
           "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Alex Caruso: Out Sunday",
-      "summary": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
-      "publishedAt": "12/26 11:28",
-      "ts": 1798255680.0,
+      "title": "Stephen Curry: Probable to play Sunday",
+      "summary": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/26 12:52",
+      "ts": 1798260720.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Alex Caruso",
-          "status": "fa",
-          "rank": 132
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
-      "scope": "fa"
+      "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Jakob Poeltl: Cleared to play Saturday",
-      "summary": "Poeltl (oblique) is available for Saturday's game versus Orlando, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
+      "title": "Jalen Smith: Out at least another week",
+      "summary": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169",
+      "publishedAt": "12/26 12:31",
+      "ts": 1798259460.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Smith",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jakob Poeltl: Starting versus Orlando",
+      "summary": "Poeltl will start Saturday's game against the Magic, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jakob-poeltl-3870",
-      "publishedAt": "12/26 11:28",
-      "ts": 1798255680.0,
+      "publishedAt": "12/26 11:41",
+      "ts": 1798256460.0,
       "category": "lineup",
       "matchedPlayers": [
         {
@@ -247,36 +266,18 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Shai Gilgeous-Alexander: Not playing Sunday",
-      "summary": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
-      "publishedAt": "12/26 11:24",
-      "ts": 1798255440.0,
-      "category": "injury",
+      "title": "Caleb Wilson: Officially returning Saturday",
+      "summary": "Wilson (hand) is available for Saturday's game versus the Pistons, K.C. Johnson of Chicago Sports Network reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "publishedAt": "12/26 11:33",
+      "ts": 1798255980.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Shai Gilgeous-Alexander",
+          "player": "Caleb Wilson",
           "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Dyson Daniels: Erupts for season-high 22 points in loss",
-      "summary": "Daniels tallied 22 points (10-16 FG, 2-4 3Pt), 14 rebounds, four assists and three steals across 35 minutes during Saturday's 111-107 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385",
-      "publishedAt": "12/26 11:09",
-      "ts": 1798254540.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Dyson Daniels",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"

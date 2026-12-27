@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27 08:34 (TST)",
+  "updatedAt": "2026-12-27 09:02 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
   "slateProgress": {
     "total": 8,
-    "finished": 2,
-    "live": 3,
+    "finished": 3,
+    "live": 2,
     "upcoming": 3,
-    "label": "12/26 GAMES · 2 完賽 · 3 進行中 / 共 8 場"
+    "label": "12/26 GAMES · 3 完賽 · 2 進行中 / 共 8 場"
   },
   "playingTeams": [
     "ATL",
@@ -56,8 +56,8 @@
       "away": "IND",
       "home": "UTA",
       "tipoffTst": "12/27 06:00",
-      "state": "in",
-      "detail": "End of 4th",
+      "state": "post",
+      "detail": "Final",
       "awayScore": "118",
       "homeScore": "114",
       "ts": 1798322400.0
@@ -68,9 +68,9 @@
       "home": "BKN",
       "tipoffTst": "12/27 07:00",
       "state": "in",
-      "detail": "6:54 - 3rd",
-      "awayScore": "68",
-      "homeScore": "67",
+      "detail": "8:52 - 4th",
+      "awayScore": "87",
+      "homeScore": "87",
       "ts": 1798326000.0
     },
     {
@@ -79,9 +79,9 @@
       "home": "ORL",
       "tipoffTst": "12/27 08:00",
       "state": "in",
-      "detail": "3:01 - 1st",
-      "awayScore": "12",
-      "homeScore": "24",
+      "detail": "5:31 - 2nd",
+      "awayScore": "40",
+      "homeScore": "33",
       "ts": 1798329600.0
     },
     {
@@ -458,10 +458,26 @@
     "totalInjuries": 106,
     "playingTodayInjuries": 59,
     "playingTodayRostered": 25,
-    "hoverIndexedPlayers": 119,
+    "hoverIndexedPlayers": 120,
     "lastNightGames": 5
   },
   "injuries": [
+    {
+      "player": "Jalen Smith",
+      "yahooId": "6402",
+      "nbaTeam": "CHI",
+      "positions": "PF,C",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 58,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 08:30",
+      "ts": 1798331400.0,
+      "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
+    },
     {
       "player": "Moussa Diabaté",
       "yahooId": "6733",
@@ -621,22 +637,6 @@
       "updatedAt": "12/26 07:27",
       "ts": 1798241220.0,
       "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns."
-    },
-    {
-      "player": "Jalen Smith",
-      "yahooId": "6402",
-      "nbaTeam": "CHI",
-      "positions": "PF,C",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 58,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/26 07:13",
-      "ts": 1798240380.0,
-      "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
     },
     {
       "player": "Jalen Duren",
@@ -863,6 +863,22 @@
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
     },
     {
+      "player": "Tobi Lawal",
+      "yahooId": "10601",
+      "nbaTeam": "DAL",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 455,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/27 08:20",
+      "ts": 1798330800.0,
+      "comment": "Lawal (ankle) is out for Saturday's game against the Suns."
+    },
+    {
       "player": "Jamison Battle",
       "yahooId": "10391",
       "nbaTeam": "TOR",
@@ -893,22 +909,6 @@
       "updatedAt": "12/27 04:08",
       "ts": 1798315680.0,
       "comment": "Green (ankle) was cleared to return to practice Saturday."
-    },
-    {
-      "player": "Tobi Lawal",
-      "yahooId": "10601",
-      "nbaTeam": "DAL",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 455,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 01:53",
-      "ts": 1798307580.0,
-      "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
     },
     {
       "player": "Patrick Williams",
@@ -2160,6 +2160,25 @@
     }
   ],
   "hoverByPlayer": {
+    "jalen smith": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 08:30",
+        "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 12:31",
+          "title": "Jalen Smith: Out at least another week",
+          "summary": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-smith-5169"
+        }
+      ]
+    },
     "moussa diabaté": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2266,16 +2285,6 @@
         "playingToday": true,
         "updatedAt": "12/26 07:27",
         "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns."
-      },
-      "news": []
-    },
-    "jalen smith": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/26 07:13",
-        "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
       },
       "news": []
     },
@@ -2428,6 +2437,16 @@
       },
       "news": []
     },
+    "tobi lawal": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/27 08:20",
+        "comment": "Lawal (ankle) is out for Saturday's game against the Suns."
+      },
+      "news": []
+    },
     "jamison battle": {
       "pregame": {
         "status": "Out",
@@ -2445,16 +2464,6 @@
         "playingToday": true,
         "updatedAt": "12/27 04:08",
         "comment": "Green (ankle) was cleared to return to practice Saturday."
-      },
-      "news": []
-    },
-    "tobi lawal": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 01:53",
-        "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
       },
       "news": []
     },
@@ -2814,16 +2823,7 @@
         "updatedAt": "12/27 07:23",
         "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 11:24",
-          "title": "Shai Gilgeous-Alexander: Not playing Sunday",
-          "summary": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387"
-        }
-      ]
+      "news": []
     },
     "jabari smith jr.": {
       "pregame": {
@@ -3046,16 +3046,7 @@
         "updatedAt": "12/27 07:27",
         "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/26 11:28",
-          "title": "Alex Caruso: Out Sunday",
-          "summary": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
-        }
-      ]
+      "news": []
     },
     "kyle kuzma": {
       "pregame": {
@@ -3445,29 +3436,42 @@
         }
       ]
     },
+    "lauri markkanen": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/26 12:55",
+          "title": "Lauri Markkanen: Scores 19 points with three triples",
+          "summary": "Markkanen finished Saturday's 118-114 loss to Indiana with 19 points (5-10 FG, 3-7 3Pt, 6-6 FT), eight rebounds, two assists and one steal across 37 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
+        }
+      ]
+    },
+    "stephen curry": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/26 12:52",
+          "title": "Stephen Curry: Probable to play Sunday",
+          "summary": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+        }
+      ]
+    },
     "jakob poeltl": {
       "pregame": null,
       "news": [
         {
           "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/26 11:28",
-          "title": "Jakob Poeltl: Cleared to play Saturday",
-          "summary": "Poeltl (oblique) is available for Saturday's game versus Orlando, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
+          "publishedAt": "12/26 11:41",
+          "title": "Jakob Poeltl: Starting versus Orlando",
+          "summary": "Poeltl will start Saturday's game against the Magic, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/jakob-poeltl-3870"
-        }
-      ]
-    },
-    "dyson daniels": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/26 11:09",
-          "title": "Dyson Daniels: Erupts for season-high 22 points in loss",
-          "summary": "Daniels tallied 22 points (10-16 FG, 2-4 3Pt), 14 rebounds, four assists and three steals across 35 minutes during Saturday's 111-107 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385"
         }
       ]
     },
