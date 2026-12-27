@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 05:39 (TST)",
+  "updatedAt": "2026-12-28 06:25 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
@@ -43,9 +43,9 @@
       "home": "HOU",
       "tipoffTst": "12/28 04:30",
       "state": "in",
-      "detail": "5.8 - 2nd",
-      "awayScore": "54",
-      "homeScore": "60",
+      "detail": "1:37 - 3rd",
+      "awayScore": "83",
+      "homeScore": "75",
       "ts": 1798403400.0
     },
     {
@@ -507,10 +507,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 121,
-    "playingTodayInjuries": 106,
+    "totalInjuries": 119,
+    "playingTodayInjuries": 105,
     "playingTodayRostered": 41,
-    "hoverIndexedPlayers": 133,
+    "hoverIndexedPlayers": 131,
     "lastNightGames": 8
   },
   "injuries": [
@@ -1171,6 +1171,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Tolu Smith",
+      "yahooId": "10418",
+      "nbaTeam": "DET",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 412,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 06:20",
+      "ts": 1798410000.0,
+      "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
+    },
+    {
       "player": "Baba Miller",
       "yahooId": "10623",
       "nbaTeam": "LAC",
@@ -1331,22 +1347,6 @@
       "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
     },
     {
-      "player": "Tolu Smith",
-      "yahooId": "10418",
-      "nbaTeam": "DET",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 412,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 02:39",
-      "ts": 1798396740.0,
-      "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain."
-    },
-    {
       "player": "Robert Williams III",
       "yahooId": "6038",
       "nbaTeam": "POR",
@@ -1409,22 +1409,6 @@
       "updatedAt": "12/28 00:57",
       "ts": 1798390620.0,
       "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
-    },
-    {
-      "player": "Kevin Porter Jr.",
-      "yahooId": "6218",
-      "nbaTeam": "ORL",
-      "positions": "PG,SG",
-      "owner": "W (Dec 28)",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 271,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 00:53",
-      "ts": 1798390380.0,
-      "comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks."
     },
     {
       "player": "Spencer Jones",
@@ -2387,22 +2371,6 @@
       "comment": "Lawal (ankle) is out for Saturday's game against the Suns."
     },
     {
-      "player": "Amari Williams",
-      "yahooId": "10473",
-      "nbaTeam": "BOS",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 504,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/27 00:29",
-      "ts": 1798302540.0,
-      "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-    },
-    {
       "player": "Koa Peat",
       "yahooId": "10584",
       "nbaTeam": "PHX",
@@ -2525,16 +2493,7 @@
         "updatedAt": "12/28 04:50",
         "comment": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 20:50",
-          "title": "Stephon Castle: Deemed questionable Sunday",
-          "summary": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250"
-        }
-      ]
+      "news": []
     },
     "aaron nesmith": {
       "pregame": {
@@ -2976,6 +2935,16 @@
       },
       "news": []
     },
+    "tolu smith": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 06:20",
+        "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
+      },
+      "news": []
+    },
     "baba miller": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3076,16 +3045,6 @@
       },
       "news": []
     },
-    "tolu smith": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 02:39",
-        "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain."
-      },
-      "news": []
-    },
     "robert williams iii": {
       "pregame": {
         "status": "Out",
@@ -3123,16 +3082,6 @@
         "playingToday": true,
         "updatedAt": "12/28 00:57",
         "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
-      },
-      "news": []
-    },
-    "kevin porter jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 00:53",
-        "comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks."
       },
       "news": []
     },
@@ -3768,16 +3717,6 @@
         "playingToday": false,
         "updatedAt": "12/27 13:41",
         "comment": "Lawal (ankle) is out for Saturday's game against the Suns."
-      },
-      "news": []
-    },
-    "amari williams": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/27 00:29",
-        "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
       },
       "news": []
     },
