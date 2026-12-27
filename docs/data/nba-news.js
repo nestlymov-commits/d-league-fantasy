@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 09:02 (TST)",
+  "updatedAt": "2026-12-27 09:16 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -194,6 +194,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Luka Doncic: Doubtful for Sunday",
+      "summary": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/26 13:11",
+      "ts": 1798261860.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Lauri Markkanen: Scores 19 points with three triples",
       "summary": "Markkanen finished Saturday's 118-114 loss to Indiana with 19 points (5-10 FG, 3-7 3Pt, 6-6 FT), eight rebounds, two assists and one steal across 37 minutes. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
@@ -260,24 +278,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Caleb Wilson: Officially returning Saturday",
-      "summary": "Wilson (hand) is available for Saturday's game versus the Pistons, K.C. Johnson of Chicago Sports Network reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
-      "publishedAt": "12/26 11:33",
-      "ts": 1798255980.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Caleb Wilson",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
