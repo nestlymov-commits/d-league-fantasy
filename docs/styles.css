@@ -2010,3 +2010,48 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   padding: 2px 7px;
 }
 
+/* Yahoo High Score custom visual indicators */
+.hs-danger-strip {
+  margin-top: 10px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  border: 1px solid rgba(244, 63, 94, 0.5);
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.14), rgba(15, 23, 42, 0.72));
+  color: #fecdd3;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.hs-hero-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.hs-metric-card {
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 11px;
+  padding: 10px 12px;
+  min-width: 0;
+}
+.hs-metric-lbl {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.hs-metric-val {
+  font-family: var(--font-num);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #fbbf24;
+  line-height: 1.2;
+}
+.hs-slot-upgrade {
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .hs-hero-metrics {
+    grid-template-columns: 1fr;
+  }
+}
+

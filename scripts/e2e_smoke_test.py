@@ -659,6 +659,250 @@ def main() -> None:
             if "FPTS/G 積分價值排行" not in page.inner_text("#appRoot"):
                 content_errors.append("[multiLeague:points:zscore] missing FPTS/G leaderboard")
             check_view("multiLeague:points:zscore")
+            for pmode, expect_txt in (("profile", "賽季累積總積分 PF"), ("h2h", "FPTS/G"), ("heatmap", "全聯盟積分戰力總表")):
+                page.click(f'#analyticsModeSwitch button[data-amode="{pmode}"]')
+                page.wait_for_timeout(180)
+                ptxt = page.inner_text("#appRoot")
+                if expect_txt not in ptxt or "9-Cat 單項" in ptxt or "FG%" in ptxt:
+                    content_errors.append(f"[multiLeague:points:{pmode}] expected '{expect_txt}' with no 9-Cat fallback")
+                check_view(f"multiLeague:points:{pmode}")
+
+            # Helper to switch mocked external league quickly
+            def switch_mock_league(lid, payload):
+                payload_json = _json.dumps(payload)
+                page.route(
+                    f"**/api/league?id={lid}*",
+                    lambda route: route.fulfill(status=200, content_type="application/json", body=payload_json),
+                )
+                page.click("#openLeagueModalBtn")
+                page.wait_for_timeout(140)
+                page.fill("#leagueIdInput", lid)
+                page.click("#submitLeagueBtn")
+                page.wait_for_timeout(280)
+
+            # 5) High Score full custom league (#555555)
+            hs_payload = _json.loads(_json.dumps(mock_payload))
+            hs_payload["data"]["meta"]["leagueId"] = "555555"
+            hs_payload["data"]["meta"]["leagueName"] = "Yahoo High Score Lab"
+            hs_payload["data"]["settings"].update({
+                "scoringType": "Head-to-Head - High Score",
+                "rawScoringType": "Head-to-Head - High Score",
+                "scoringFormat": "high_score",
+                "isPoints": True,
+                "isHighScore": True,
+                "isPointsOnly": False,
+                "isRoto": False,
+                "isSeasonLong": False,
+                "pointWeights": {"pts": 1, "reb": 1, "ast": 2, "st": 3, "blk": 3},
+                "rosterPositions": ["G", "G", "FC", "FC", "FC", "Util", "BN", "BN", "BN", "BN", "IL+"],
+                "maxAcquisitionsPerWeek": 4,
+            })
+            hs_payload["data"]["teams"][0]["pointsFor"] = 2480
+            hs_payload["data"]["teams"][1]["pointsFor"] = 2310
+            hs_payload["data"]["teams"][0]["roster"] = [
+                {"slot": "G", "player": "Shai Gilgeous-Alexander", "yahooId": "6001", "nbaTeam": "OKC", "positions": "PG", "status": None, "rank": 3, "pctRos": 100, "avg": {"pts": 31.2, "reb": 5.5, "ast": 6.4, "st": 1.9, "blk": 0.9, "tpm": 2.0, "to": 2.4}},
+                {"slot": "G", "player": "Jalen Brunson", "yahooId": "6002", "nbaTeam": "NYK", "positions": "PG,SG", "status": None, "rank": 15, "pctRos": 99, "avg": {"pts": 26.8, "reb": 3.2, "ast": 7.4, "st": 0.9, "blk": 0.1, "tpm": 2.3, "to": 2.1}},
+                {"slot": "FC", "player": "Nikola Jokic", "yahooId": "6003", "nbaTeam": "DEN", "positions": "C", "status": None, "rank": 1, "pctRos": 100, "avg": {"pts": 29.5, "reb": 12.8, "ast": 10.2, "st": 1.5, "blk": 0.8, "tpm": 1.8, "to": 3.1}},
+                {"slot": "FC", "player": "Jalen Johnson", "yahooId": "6004", "nbaTeam": "ATL", "positions": "SF,PF", "status": None, "rank": 18, "pctRos": 98, "avg": {"pts": 20.1, "reb": 9.8, "ast": 5.1, "st": 1.4, "blk": 1.0, "tpm": 1.3, "to": 2.5}},
+                {"slot": "FC", "player": "Chet Holmgren", "yahooId": "6005", "nbaTeam": "OKC", "positions": "PF,C", "status": None, "rank": 22, "pctRos": 97, "avg": {"pts": 16.5, "reb": 8.4, "ast": 2.5, "st": 0.8, "blk": 2.6, "tpm": 1.5, "to": 1.6}},
+                {"slot": "Util", "player": "Tyrese Haliburton", "yahooId": "6006", "nbaTeam": "IND", "positions": "PG,SG", "status": None, "rank": 12, "pctRos": 99, "avg": {"pts": 18.8, "reb": 3.7, "ast": 8.9, "st": 1.3, "blk": 0.7, "tpm": 2.7, "to": 1.8}},
+                {"slot": "BN", "player": "Role Bench Wing", "yahooId": "6099", "nbaTeam": "BKN", "positions": "SG,SF", "status": None, "rank": 190, "pctRos": 18, "avg": {"pts": 9.2, "reb": 3.1, "ast": 1.5, "st": 0.5, "blk": 0.3, "tpm": 1.2, "to": 1.1}},
+            ]
+            hs_payload["data"]["week9Matchups"] = [{
+                "week": 10, "teamAId": 1, "teamBId": 2, "scoreA": 265.0, "scoreB": 248.0, "ties": 0,
+                "gamesRemA": 4, "gamesRemB": 3, "liveStatsA": None, "liveStatsB": None,
+                "isPointsMatchup": True, "isHighScoreMatchup": True,
+                "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/555555/matchup?week=10&mid1=1&mid2=2",
+            }]
+            switch_mock_league("555555", hs_payload)
+            if "High Score" not in page.inner_text("#brandLeagueSub"):
+                content_errors.append("[multiLeague:hs] brand sub missing High Score")
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(180)
+            hs_today = page.inner_text("#appRoot")
+            if "不可逆歸零" not in hs_today:
+                content_errors.append("[multiLeague:hs:today] missing benching-reset warning")
+            check_view("multiLeague:hs:today")
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(180)
+            page.click('#leagueSubSwitch button[data-lsub="matchups"]')
+            page.wait_for_timeout(180)
+            hs_m = page.inner_text("#appRoot")
+            if "High Score 週高分預估" not in hs_m:
+                content_errors.append("[multiLeague:hs:matchups] missing High Score peak projection label")
+            check_view("multiLeague:hs:matchups")
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            for hsmode, hsexpect in (
+                ("profile", "最適 6 先發總 Peak"),
+                ("h2h", "預估週高分差"),
+                ("heatmap", "全聯盟 High Score 爆發力總表"),
+                ("zscore", "High Score 爆發天花板排行"),
+                ("stream", "High Score 短板升級模擬器"),
+            ):
+                page.click(f'#analyticsModeSwitch button[data-amode="{hsmode}"]')
+                page.wait_for_timeout(200)
+                if hsexpect not in page.inner_text("#appRoot"):
+                    content_errors.append(f"[multiLeague:hs:{hsmode}] missing '{hsexpect}'")
+                check_view(f"multiLeague:hs:{hsmode}")
+            # Toggle Boom strategy in High Score streaming
+            page.click('#hsStrategySwitch button[data-hs-strat="boom"]')
+            page.wait_for_timeout(180)
+            if "單場天花板（90%）最高候選 FA" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:hs:stream] boom strategy toggle failed")
+            # Mobile 390px overflow check on High Score stream & profile
+            page.set_viewport_size({"width": 390, "height": 844})
+            page.wait_for_timeout(160)
+            ov = page.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
+            if ov > 2:
+                content_errors.append(f"[multiLeague:hs:mobile390] horizontal overflow={ov}px")
+            page.click('#analyticsModeSwitch button[data-amode="profile"]')
+            page.wait_for_timeout(160)
+            ov2 = page.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
+            if ov2 > 2:
+                content_errors.append(f"[multiLeague:hs:mobile390:profile] horizontal overflow={ov2}px")
+            page.set_viewport_size({"width": 1440, "height": 900})
+            page.wait_for_timeout(140)
+            # Check High Score glossary entry
+            page.click("#openGlossaryBtn")
+            page.wait_for_timeout(160)
+            if "High Score" not in page.inner_text("#glossaryModal"):
+                content_errors.append("[multiLeague:hs:glossary] missing High Score entry")
+            page.click("#closeGlossaryModalBtn")
+            page.wait_for_timeout(100)
+            # Check High Score Waivers Optimal Starter Peak
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(180)
+            w_tab = page.locator('#marketSubSwitch button[data-msub="waivers"]')
+            if w_tab.count() > 0:
+                w_tab.click()
+                page.wait_for_timeout(180)
+            r_tab = page.locator('#waiverSubTabSwitch button[data-wtab="radar"]')
+            if r_tab.count() > 0:
+                r_tab.click()
+                page.wait_for_timeout(180)
+            if "Optimal Starter Peak" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:hs:waivers] missing Optimal Starter Peak label")
+            check_view("multiLeague:hs:waivers")
+
+            # 6) Points Only season-long (#444444)
+            po_payload = _json.loads(_json.dumps(mock_payload))
+            po_payload["data"]["meta"]["leagueId"] = "444444"
+            po_payload["data"]["meta"]["leagueName"] = "Season Points Only Club"
+            po_payload["data"]["settings"].update({
+                "scoringType": "Points Only",
+                "rawScoringType": "Points Only",
+                "scoringFormat": "points_only",
+                "isPoints": True,
+                "isPointsOnly": True,
+                "isHighScore": False,
+                "isRoto": False,
+                "isSeasonLong": True,
+                "maxGamesPlayed": 82,
+            })
+            po_payload["data"]["week9Matchups"] = []
+            for idx, tm in enumerate(po_payload["data"]["teams"]):
+                tm["pointsFor"] = 8120.5 - idx * 250
+                tm["totalPoints"] = 8120.5 - idx * 250
+            switch_mock_league("444444", po_payload)
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(180)
+            if page.locator("#leagueSubSwitch").count() != 0:
+                content_errors.append("[multiLeague:pointsOnly] matchup sub-switch should be hidden")
+            if "Points Only 季賽總積分榜" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:pointsOnly:standings] missing Points Only title")
+            check_view("multiLeague:pointsOnly:standings")
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            page.click('#analyticsModeSwitch button[data-amode="heatmap"]')
+            page.wait_for_timeout(180)
+            if "全聯盟積分戰力總表" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:pointsOnly:heatmap] missing points power table")
+            check_view("multiLeague:pointsOnly:heatmap")
+
+            # 7) 11-Cat + NA slot + Max Moves = 0 (#333333)
+            c11_payload = _json.loads(_json.dumps(mock_payload))
+            c11_payload["data"]["meta"]["leagueId"] = "333333"
+            c11_payload["data"]["meta"]["leagueName"] = "Deep 11-Cat NA League"
+            c11_payload["data"]["settings"].update({
+                "scoringType": "Head-to-Head (11-Cat)",
+                "scoringFormat": "h2h_cat",
+                "isPoints": False,
+                "isRoto": False,
+                "categories": ["FG%", "FT%", "3PTM", "3PT%", "PTS", "OREB", "REB", "AST", "A/TO", "DD", "TD"],
+                "rosterPositions": ["PG", "SG", "G", "SF", "PF", "F", "C", "Util", "BN", "BN", "IL", "NA"],
+                "maxAcquisitionsPerWeek": 0,
+            })
+            c11_payload["data"]["teams"][0]["roster"] = [
+                {"slot": "PG", "player": "Guard Alpha", "yahooId": "8001", "nbaTeam": "BOS", "positions": "PG", "status": None, "rank": 20, "pctRos": 95, "avg": {"pts": 18.0, "reb": 4.0, "ast": 7.0, "st": 1.1, "blk": 0.3, "to": 2.1}},
+                {"slot": "NA", "player": "Stash Rookie", "yahooId": "8002", "nbaTeam": "SAS", "positions": "SF,PF", "status": "NA", "rank": 260, "pctRos": 12, "avg": {"pts": 6.5, "reb": 3.2, "ast": 1.0, "st": 0.4, "blk": 0.3, "to": 0.9}},
+            ]
+            switch_mock_league("333333", c11_payload)
+            if "11-Cat" not in page.inner_text("#brandLeagueSub"):
+                content_errors.append("[multiLeague:11cat] brand sub missing 11-Cat")
+            if "NA 1/1" not in page.inner_text("#appRoot") and "1 NA" not in page.inner_text("#externalLeagueBanner"):
+                content_errors.append("[multiLeague:11cat] missing NA slot count")
+            if "鎖死撿人" in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:11cat] NA slot falsely triggered IL lock warning")
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            page.click('#analyticsModeSwitch button[data-amode="stream"]')
+            page.wait_for_timeout(180)
+            if "本盟每週 0 次" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:11cat:stream] missing 0 moves guard")
+            check_view("multiLeague:11cat:stream_0moves")
+
+            # 8) H2H One Win + Weekly - Monday + Continuous Waivers (#222222)
+            ow_payload = _json.loads(_json.dumps(mock_payload))
+            ow_payload["data"]["meta"]["leagueId"] = "222222"
+            ow_payload["data"]["meta"]["leagueName"] = "Weekly One Win League"
+            ow_payload["data"]["settings"].update({
+                "scoringType": "Head-to-Head - One Win",
+                "rawScoringType": "Head-to-Head - One Win",
+                "scoringFormat": "h2h_one_win",
+                "isOneWin": True,
+                "isPoints": False,
+                "weeklyDeadline": "Weekly - Monday",
+                "isWeeklyLock": True,
+                "waiverType": "Continuous",
+                "isContinuousWaivers": True,
+            })
+            switch_mock_league("222222", ow_payload)
+            if "One Win" not in page.inner_text("#brandLeagueSub"):
+                content_errors.append("[multiLeague:oneWin] brand sub missing One Win")
+            if "Weekly 週鎖" not in page.inner_text("#externalLeagueBanner"):
+                content_errors.append("[multiLeague:oneWin] banner missing Weekly Lock pill")
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(180)
+            w_tab2 = page.locator('#marketSubSwitch button[data-msub="waivers"]')
+            if w_tab2.count() > 0:
+                w_tab2.click()
+                page.wait_for_timeout(180)
+            if "Continuous Waivers" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:oneWin:market] missing Continuous Waivers banner")
+            check_view("multiLeague:oneWin:market")
+
+            # 9) Pre-Draft empty rosters (#111111)
+            pd_payload = _json.loads(_json.dumps(mock_payload))
+            pd_payload["data"]["meta"]["leagueId"] = "111111"
+            pd_payload["data"]["meta"]["leagueName"] = "Pre-Draft Waiting Room"
+            pd_payload["data"]["meta"]["isPreDraft"] = True
+            pd_payload["data"]["week9Matchups"] = []
+            for tm in pd_payload["data"]["teams"]:
+                tm["wins"] = 0
+                tm["losses"] = 0
+                tm["ties"] = 0
+                tm["pct"] = 0
+                tm["roster"] = []
+            switch_mock_league("111111", pd_payload)
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(180)
+            if "選秀前／待開季" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:preDraft] missing Pre-Draft onboarding banner")
+            for tab in ("today", "league", "market", "analytics", "keepers"):
+                page.click(f'#mainTabs button[data-tab="{tab}"]')
+                page.wait_for_timeout(150)
+                check_view(f"multiLeague:preDraft:{tab}")
 
             # Verify Rotisserie (Roto) league (#777777)
             roto_payload = _json.loads(_json.dumps(mock_payload))
@@ -669,6 +913,7 @@ def main() -> None:
                 "scoringFormat": "roto",
                 "isPoints": False,
                 "isRoto": True,
+                "isSeasonLong": True,
             })
             roto_payload["data"]["week9Matchups"] = []
             for idx, tm in enumerate(roto_payload["data"]["teams"]):

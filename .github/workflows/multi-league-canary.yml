@@ -1,0 +1,56 @@
+name: Multi-League Public Yahoo Canary
+
+on:
+  schedule:
+    - cron: "0 2 * * 1" # Every Monday 10:00 TST
+  workflow_dispatch:
+    inputs:
+      league_ids:
+        description: "Comma-separated public Yahoo league IDs (optional; overrides default config)"
+        required: false
+        default: ""
+      discover:
+        description: "Probe bounded discovery pool for diverse scoring formats"
+        required: false
+        type: boolean
+        default: true
+      strict:
+        description: "Fail workflow on warnings"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  canary-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install API dependencies
+        working-directory: api
+        run: npm ci --omit=dev
+
+      - name: Run Layer 3 Live Public League Canary
+        working-directory: api
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.league_ids }}" ]; then
+            ARGS="$ARGS --ids=${{ inputs.league_ids }}"
+          fi
+          if [ "${{ inputs.discover }}" = "true" ]; then
+            ARGS="$ARGS --discover"
+          fi
+          if [ "${{ inputs.strict }}" = "true" ]; then
+            ARGS="$ARGS --strict"
+          fi
+          node test/canary_runner.js $ARGS

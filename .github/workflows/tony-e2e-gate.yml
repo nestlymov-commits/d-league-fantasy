@@ -57,6 +57,10 @@ jobs:
       - name: Run Chris Security & Privacy Gate
         run: python scripts/chris_security_audit.py --npm-audit
 
+      - name: Run Layer 1 Yahoo Multi-League HTML Contract Tests
+        working-directory: api
+        run: npm ci --omit=dev && npm test
+
       - name: Run TONY Strict Data Audit
         run: python scripts/audit_data.py --strict
 
