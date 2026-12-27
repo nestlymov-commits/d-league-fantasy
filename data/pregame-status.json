@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 14:52 (TST)",
+  "updatedAt": "2026-12-27 14:58 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
@@ -510,7 +510,7 @@
     "totalInjuries": 111,
     "playingTodayInjuries": 96,
     "playingTodayRostered": 39,
-    "hoverIndexedPlayers": 126,
+    "hoverIndexedPlayers": 125,
     "lastNightGames": 8
   },
   "injuries": [
@@ -3609,55 +3609,42 @@
         }
       ]
     },
-    "norman powell": {
+    "brandon ingram": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/26 17:37",
-          "title": "Norman Powell: Leads Chicago in scoring",
-          "summary": "Powell registered 21 points (9-17 FG, 1-4 3Pt, 2-3 FT), one rebound, one steal and one block in 31 minutes during Saturday's 115-106 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/norman-powell-3726"
+          "publishedAt": "12/26 18:11",
+          "title": "Brandon Ingram: Leads Clippers with 19 points",
+          "summary": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861"
         }
       ]
     },
-    "desmond bane": {
+    "cedric coward": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/26 17:24",
-          "title": "Desmond Bane: Continues impressive scoring stretch",
-          "summary": "Bane racked up 29 points (9-16 FG, 3-9 3Pt, 8-8 FT), two rebounds, six assists and one block in 38 minutes during Saturday's 94-84 win over Toronto. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159"
+          "publishedAt": "12/26 18:10",
+          "title": "Cedric Coward: Solid all-around showing Saturday",
+          "summary": "Coward registered 15 points (5-14 FG, 2-8 3Pt, 3-3 FT), six rebounds and six assists in 28 minutes during Saturday's 122-100 win over Los Angeles. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592"
         }
       ]
     },
-    "collin murray-boyles": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/26 17:22",
-          "title": "Collin Murray-Boyles: Outstanding defensive production Saturday",
-          "summary": "Murray-Boyles supplied 12 points (5-8 FG, 1-2 3Pt, 1-1 FT), nine rebounds, two assists, four steals and two blocks in 27 minutes during Saturday's 94-84 loss to Orlando. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585"
-        }
-      ]
-    },
-    "immanuel quickley": {
+    "cam spencer": {
       "pregame": null,
       "news": [
         {
           "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/26 17:21",
-          "title": "Immanuel Quickley: Registers season-high four steals",
-          "summary": "Quickley recorded 17 points (7-22 FG, 0-9 3Pt, 3-4 FT), five rebounds, six assists and four steals in 35 minutes during Saturday's 94-84 loss to the Magic. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
+          "publishedAt": "12/26 18:07",
+          "title": "Cam Spencer: Posts second straight double-double",
+          "summary": "Spencer notched 20 points (7-14 FG, 3-7 3Pt, 3-3 FT), four rebounds, 11 assists and three steals in 31 minutes during Saturday's 122-100 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cam-spencer-6297"
         }
       ]
     },

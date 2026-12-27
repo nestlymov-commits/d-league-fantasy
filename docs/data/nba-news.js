@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 13:54 (TST)",
+  "updatedAt": "2026-12-27 14:58 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 26,
+  "rosteredHits": 25,
   "faHits": 8,
   "items": [
     {
@@ -194,6 +194,71 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Jaren Jackson: Slow ramp-up continues",
+      "summary": "Jackson posted 15 points (5-10 FG, 2-3 3Pt, 3-5 FT), four rebounds and one assist in 22 minutes during Saturday's 118-114 loss to Indiana. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaren-jackson-4384",
+      "publishedAt": "12/26 18:50",
+      "ts": 1798282200.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandon Ingram: Leads Clippers with 19 points",
+      "summary": "Ingram posted 19 points (5-12 FG, 2-3 3Pt, 7-8 FT) and one rebound in 29 minutes during Saturday's 122-100 loss to Memphis. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
+      "publishedAt": "12/26 18:11",
+      "ts": 1798279860.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Ingram",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cedric Coward: Solid all-around showing Saturday",
+      "summary": "Coward registered 15 points (5-14 FG, 2-8 3Pt, 3-3 FT), six rebounds and six assists in 28 minutes during Saturday's 122-100 win over Los Angeles. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
+      "publishedAt": "12/26 18:10",
+      "ts": 1798279800.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Cedric Coward",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cam Spencer: Posts second straight double-double",
+      "summary": "Spencer notched 20 points (7-14 FG, 3-7 3Pt, 3-3 FT), four rebounds, 11 assists and three steals in 31 minutes during Saturday's 122-100 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cam-spencer-6297",
+      "publishedAt": "12/26 18:07",
+      "ts": 1798279620.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Cam Spencer",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Caleb Wilson: Plays 22 minutes in return",
       "summary": "Wilson finished with eight points (3-8 FG, 0-4 3Pt, 2-6 FT), four rebounds, two assists and two blocks in 22 minutes off the bench during Saturday's 115-106 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
@@ -206,78 +271,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Norman Powell: Leads Chicago in scoring",
-      "summary": "Powell registered 21 points (9-17 FG, 1-4 3Pt, 2-3 FT), one rebound, one steal and one block in 31 minutes during Saturday's 115-106 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
-      "publishedAt": "12/26 17:37",
-      "ts": 1798277820.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Norman Powell",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Desmond Bane: Continues impressive scoring stretch",
-      "summary": "Bane racked up 29 points (9-16 FG, 3-9 3Pt, 8-8 FT), two rebounds, six assists and one block in 38 minutes during Saturday's 94-84 win over Toronto. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-      "publishedAt": "12/26 17:24",
-      "ts": 1798277040.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Desmond Bane",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Murray-Boyles: Outstanding defensive production Saturday",
-      "summary": "Murray-Boyles supplied 12 points (5-8 FG, 1-2 3Pt, 1-1 FT), nine rebounds, two assists, four steals and two blocks in 27 minutes during Saturday's 94-84 loss to Orlando. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "publishedAt": "12/26 17:22",
-      "ts": 1798276920.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Collin Murray-Boyles",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Immanuel Quickley: Registers season-high four steals",
-      "summary": "Quickley recorded 17 points (7-22 FG, 0-9 3Pt, 3-4 FT), five rebounds, six assists and four steals in 35 minutes during Saturday's 94-84 loss to the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "12/26 17:21",
-      "ts": 1798276860.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Immanuel Quickley",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
