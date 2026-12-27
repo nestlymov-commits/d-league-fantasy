@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 06:48 (TST)",
+  "updatedAt": "2026-12-28 07:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 26,
+  "rosteredHits": 27,
   "faHits": 7,
   "items": [
     {
@@ -83,6 +83,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Jared McCain: Paces OKC in victory",
+      "summary": "McCain supplied 29 points (10-16 FG, 5-9 3Pt, 4-7 FT), five rebounds and five assists across 31 minutes in Sunday's 119-102 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
+      "publishedAt": "12/27 11:06",
+      "ts": 1798340760.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jared McCain",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Alperen Sengun: Records monster double-double in loss",
+      "summary": "Sengun tallied 36 points (13-27 FG, 1-5 3Pt, 9-10 FT), 18 rebounds, four assists, two steals and two blocks across 40 minutes during Sunday's 119-102 loss to Oklahoma City. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+      "publishedAt": "12/27 11:06",
+      "ts": 1798340760.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Alperen Şengün",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephon Castle: Good to go Sunday",
+      "summary": "Castle (biceps) is available for Sunday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
+      "publishedAt": "12/27 11:04",
+      "ts": 1798340640.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Stephon Castle",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Brayden Burries: Not starting Sunday",
       "summary": "Burries won't start Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967",
@@ -109,53 +163,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "lineup",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Mikel Brown: Operating on minutes restriction Sunday",
-      "summary": "Brown will operate under a minutes restriction in Sunday's game against the Knicks, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/mikel-brown-6929",
-      "publishedAt": "12/27 09:38",
-      "ts": 1798335480.0,
-      "category": "lineup",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Ingram: Won't play Sunday",
-      "summary": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-      "publishedAt": "12/27 09:21",
-      "ts": 1798334460.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Ingram",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Darius Garland: Out Sunday",
-      "summary": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "publishedAt": "12/27 09:19",
-      "ts": 1798334340.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Darius Garland",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
