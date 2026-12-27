@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 06:25 (TST)",
+  "updatedAt": "2026-12-28 07:08 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
-    "finished": 0,
-    "live": 1,
+    "finished": 1,
+    "live": 0,
     "upcoming": 11,
-    "label": "12/27 GAMES · 1 進行中 / 共 12 場"
+    "label": "12/27 GAMES · 1/12 已完賽"
   },
   "playingTeams": [
     "ATL",
@@ -42,10 +42,10 @@
       "away": "OKC",
       "home": "HOU",
       "tipoffTst": "12/28 04:30",
-      "state": "in",
-      "detail": "1:37 - 3rd",
-      "awayScore": "83",
-      "homeScore": "75",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "119",
+      "homeScore": "102",
       "ts": 1798403400.0
     },
     {
@@ -507,8 +507,8 @@
     ]
   },
   "summary": {
-    "totalInjuries": 119,
-    "playingTodayInjuries": 105,
+    "totalInjuries": 118,
+    "playingTodayInjuries": 104,
     "playingTodayRostered": 41,
     "hoverIndexedPlayers": 131,
     "lastNightGames": 8
@@ -1377,22 +1377,6 @@
       "updatedAt": "12/28 01:43",
       "ts": 1798393380.0,
       "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
-    },
-    {
-      "player": "Will Riley",
-      "yahooId": "10449",
-      "nbaTeam": "WAS",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 327,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 01:41",
-      "ts": 1798393260.0,
-      "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland."
     },
     {
       "player": "Jase Richardson",
@@ -2468,20 +2452,20 @@
       },
       "news": [
         {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 09:06",
-          "title": "LeBron James: Late addition to injury report Sunday",
-          "summary": "James (back) has been ruled out for Sunday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
-        },
-        {
           "category": "news",
           "source": "CBS Sports",
           "publishedAt": "12/27 00:27",
           "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
           "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
           "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
+        },
+        {
+          "category": "lineup",
+          "source": "CBS Sports",
+          "publishedAt": "12/26 22:14",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
+          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         }
       ]
     },
@@ -2544,6 +2528,14 @@
         "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
       },
       "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/28 05:40",
+          "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
+          "summary": "The San Antonio Spurs have ruled out Victor Wembanyama for Sunday's game against the Atlanta Hawks with a sprained left ankle. Wembanyama had been listed as doubtful. Wembanyama was hurt in the Spurs' 93-91 Christmas Day win over the New York Knicks. He rolled",
+          "url": "https://basketball.realgm.com/wiretap/289118/Victor-Wembanyama-Out-Against-Hawks-With-Sprained-Left-Ankle"
+        },
         {
           "category": "news",
           "source": "RealGM",
@@ -3062,16 +3054,6 @@
         "playingToday": true,
         "updatedAt": "12/28 01:43",
         "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
-      },
-      "news": []
-    },
-    "will riley": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 01:41",
-        "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland."
       },
       "news": []
     },
@@ -3609,16 +3591,7 @@
         "updatedAt": "12/28 05:16",
         "comment": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 09:16",
-          "title": "Scottie Barnes: Remains out for Monday",
-          "summary": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390"
-        }
-      ]
+      "news": []
     },
     "jalen smith": {
       "pregame": {
@@ -3773,6 +3746,19 @@
           "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
           "summary": "Cooper Flagg will play his 100th career NBA game on Tuesday, a week after turning 20. The Dallas Mavericks second-year star ranks fifth in the NBA with a 27.1 PER this season. Flagg is averaging 27.6 points, 6.9 rebounds and 8.2 assists in his second season. H",
           "url": "https://basketball.realgm.com/wiretap/289116/Cooper-Flaggs-Month-By-Month-PER-Ahead-Of-100th-Game"
+        }
+      ]
+    },
+    "brayden burries": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/27 10:44",
+          "title": "Brayden Burries: Not starting Sunday",
+          "summary": "Burries won't start Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967"
         }
       ]
     },
