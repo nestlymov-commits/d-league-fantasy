@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 16:55 (TST)",
+  "updatedAt": "2026-12-27 17:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -98,7 +98,7 @@
         {
           "player": "Kobe Bufkin",
           "status": "fa",
-          "rank": 487
+          "rank": 488
         }
       ],
       "scope": "fa"
@@ -193,12 +193,12 @@
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 257
         },
         {
           "player": "Spencer Jones",
           "status": "fa",
-          "rank": 354
+          "rank": 356
         }
       ],
       "scope": "rostered"
@@ -365,7 +365,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 299
+          "rank": 334
         }
       ],
       "scope": "fa"
@@ -382,7 +382,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 299
+          "rank": 334
         }
       ],
       "scope": "fa"
@@ -481,7 +481,7 @@
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 257
         }
       ],
       "scope": "fa"
@@ -533,7 +533,7 @@
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 257
         }
       ],
       "scope": "fa"
@@ -598,7 +598,7 @@
         {
           "player": "Goga Bitadze",
           "status": "fa",
-          "rank": 215
+          "rank": 214
         }
       ],
       "scope": "fa"
@@ -696,7 +696,7 @@
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 299
+          "rank": 334
         }
       ],
       "scope": "fa"

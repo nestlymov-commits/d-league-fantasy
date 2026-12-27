@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 16:55 (TST)",
+  "updatedAt": "2026-12-27 17:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -99,7 +99,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Kobe Bufkin",
           "status": "fa",
-          "rank": 487
+          "rank": 488
         }
       ],
       "scope": "fa"
@@ -194,12 +194,12 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 257
         },
         {
           "player": "Spencer Jones",
           "status": "fa",
-          "rank": 354
+          "rank": 356
         }
       ],
       "scope": "rostered"
@@ -366,7 +366,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 299
+          "rank": 334
         }
       ],
       "scope": "fa"
@@ -383,7 +383,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 299
+          "rank": 334
         }
       ],
       "scope": "fa"
@@ -482,7 +482,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 257
         }
       ],
       "scope": "fa"
@@ -534,7 +534,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 257
         }
       ],
       "scope": "fa"
@@ -599,7 +599,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Goga Bitadze",
           "status": "fa",
-          "rank": 215
+          "rank": 214
         }
       ],
       "scope": "fa"
@@ -697,7 +697,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 299
+          "rank": 334
         }
       ],
       "scope": "fa"
