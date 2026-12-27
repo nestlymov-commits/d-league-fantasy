@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 09:39 (TST)",
+  "updatedAt": "2026-12-27 10:24 (TST)",
   "slateDateEst": "2026-12-26",
   "gamesCount": 8,
   "isLightNight": false,
@@ -79,9 +79,9 @@
       "home": "ORL",
       "tipoffTst": "12/27 08:00",
       "state": "in",
-      "detail": "6:07 - 3rd",
-      "awayScore": "59",
-      "homeScore": "54",
+      "detail": "1:47 - 4th",
+      "awayScore": "82",
+      "homeScore": "91",
       "ts": 1798329600.0
     },
     {
@@ -90,9 +90,9 @@
       "home": "CHI",
       "tipoffTst": "12/27 09:00",
       "state": "in",
-      "detail": "17.9 - 1st",
-      "awayScore": "34",
-      "homeScore": "30",
+      "detail": "Halftime",
+      "awayScore": "63",
+      "homeScore": "58",
       "ts": 1798333200.0
     },
     {
@@ -101,9 +101,9 @@
       "home": "DAL",
       "tipoffTst": "12/27 09:00",
       "state": "in",
-      "detail": "30.0 - 1st",
-      "awayScore": "28",
-      "homeScore": "29",
+      "detail": "Halftime",
+      "awayScore": "55",
+      "homeScore": "52",
       "ts": 1798333200.0
     },
     {
@@ -471,12 +471,12 @@
       "teamId": 8,
       "isAvailable": false,
       "rank": 150,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
+      "status": "Out",
+      "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/27 09:26",
-      "ts": 1798334760.0,
-      "comment": "Collins exited to the locker room during Saturday's game against the Bulls due to a lower body injury, Coty M. Davis of The Detroit News reports."
+      "updatedAt": "12/27 09:49",
+      "ts": 1798336140.0,
+      "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
     },
     {
       "player": "Jalen Smith",
@@ -887,12 +887,12 @@
       "teamId": null,
       "isAvailable": true,
       "rank": 252,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
+      "status": "Out",
+      "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/27 09:09",
-      "ts": 1798333740.0,
-      "comment": "Porter (hip) is questionable to return to Saturday's game versus Toronto."
+      "updatedAt": "12/27 09:39",
+      "ts": 1798335540.0,
+      "comment": "Porter (hip) won't return to Saturday's game against Toronto."
     },
     {
       "player": "Tobi Lawal",
@@ -1439,6 +1439,22 @@
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
     },
     {
+      "player": "Bones Hyland",
+      "yahooId": "6568",
+      "nbaTeam": "MIN",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 127,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 09:44",
+      "ts": 1798335840.0,
+      "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
+    },
+    {
       "player": "Jonathan Kuminga",
       "yahooId": "6549",
       "nbaTeam": "MIN",
@@ -1615,22 +1631,6 @@
       "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
     },
     {
-      "player": "Bones Hyland",
-      "yahooId": "6568",
-      "nbaTeam": "MIN",
-      "positions": "PG,SG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 127,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/26 11:55",
-      "ts": 1798257300.0,
-      "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
-    },
-    {
       "player": "Anthony Edwards",
       "yahooId": "6355",
       "nbaTeam": "MIN",
@@ -1743,6 +1743,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Terrence Shannon Jr.",
+      "yahooId": "10280",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 241,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/27 09:54",
+      "ts": 1798336440.0,
+      "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors."
+    },
+    {
       "player": "Donte DiVincenzo",
       "yahooId": "6028",
       "nbaTeam": "MIN",
@@ -1754,9 +1770,9 @@
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": false,
-      "updatedAt": "12/27 09:28",
-      "ts": 1798334880.0,
-      "comment": "DiVincenzo (Achilles) closed with 13 points (4-10 FG, 4-9 3Pt, 1-2 FT), three assists, one block and one steal in 24 minutes during Friday's 114-107 loss to Oklahoma City."
+      "updatedAt": "12/27 09:34",
+      "ts": 1798335240.0,
+      "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
     },
     {
       "player": "Jaylen Clark",
@@ -1999,22 +2015,6 @@
       "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
     },
     {
-      "player": "Terrence Shannon Jr.",
-      "yahooId": "10280",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 241,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/26 11:55",
-      "ts": 1798257300.0,
-      "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
-    },
-    {
       "player": "Spencer Jones",
       "yahooId": "10393",
       "nbaTeam": "DEN",
@@ -2242,11 +2242,11 @@
   "hoverByPlayer": {
     "john collins": {
       "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
+        "status": "Out",
+        "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/27 09:26",
-        "comment": "Collins exited to the locker room during Saturday's game against the Bulls due to a lower body injury, Coty M. Davis of The Detroit News reports."
+        "updatedAt": "12/27 09:49",
+        "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
       },
       "news": []
     },
@@ -2529,11 +2529,11 @@
     },
     "kevin porter jr.": {
       "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
+        "status": "Out",
+        "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/27 09:09",
-        "comment": "Porter (hip) is questionable to return to Saturday's game versus Toronto."
+        "updatedAt": "12/27 09:39",
+        "comment": "Porter (hip) won't return to Saturday's game against Toronto."
       },
       "news": []
     },
@@ -2886,6 +2886,16 @@
       },
       "news": []
     },
+    "bones hyland": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 09:44",
+        "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
+      },
+      "news": []
+    },
     "jonathan kuminga": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3040,16 +3050,6 @@
       },
       "news": []
     },
-    "bones hyland": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/26 11:55",
-        "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
-      },
-      "news": []
-    },
     "anthony edwards": {
       "pregame": {
         "status": "Out",
@@ -3137,13 +3137,23 @@
       },
       "news": []
     },
+    "terrence shannon jr.": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/27 09:54",
+        "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors."
+      },
+      "news": []
+    },
     "donte divincenzo": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": false,
-        "updatedAt": "12/27 09:28",
-        "comment": "DiVincenzo (Achilles) closed with 13 points (4-10 FG, 4-9 3Pt, 1-2 FT), three assists, one block and one steal in 24 minutes during Friday's 114-107 loss to Oklahoma City."
+        "updatedAt": "12/27 09:34",
+        "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
       },
       "news": []
     },
@@ -3294,16 +3304,6 @@
         "playingToday": false,
         "updatedAt": "12/27 00:29",
         "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
-      },
-      "news": []
-    },
-    "terrence shannon jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/26 11:55",
-        "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
       },
       "news": []
     },
