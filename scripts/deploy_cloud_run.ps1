@@ -1,5 +1,5 @@
 param(
-    [string]$ProjectId = "sharp-xanthometer-l4flp",
+    [string]$ProjectId = $env:GOOGLE_CLOUD_PROJECT,
     [string]$Region = "asia-southeast1",
     [string]$ServiceName = "dleague-api",
     [string]$ImpersonateServiceAccount = "",
@@ -9,6 +9,20 @@ param(
 $ErrorActionPreference = "Stop"
 $RepoRoot = Split-Path -Parent $PSScriptRoot
 Set-Location $RepoRoot
+
+if (-not $ProjectId) {
+    $ProjectId = $env:GCP_PROJECT_ID
+}
+if (-not $ProjectId) {
+    $FirebaseRcPath = Join-Path $RepoRoot ".firebaserc"
+    if (Test-Path $FirebaseRcPath) {
+        $FirebaseRc = Get-Content $FirebaseRcPath -Raw | ConvertFrom-Json
+        $ProjectId = $FirebaseRc.projects.default
+    }
+}
+if (-not $ProjectId) {
+    throw "Missing GCP Project ID. Pass -ProjectId <ID>, set GOOGLE_CLOUD_PROJECT / GCP_PROJECT_ID, or configure local .firebaserc."
+}
 
 if (-not $SkipPull) {
     Write-Host "[1/5] Syncing latest main branch..." -ForegroundColor Cyan
