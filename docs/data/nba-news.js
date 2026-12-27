@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-27 12:00 (TST)",
+  "updatedAt": "2026-12-27 12:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -194,6 +194,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Cooper Flagg: Delivers historic double-double",
+      "summary": "Flagg finished with 41 points (13-23 FG, 0-4 3Pt, 15-16 FT), seven rebounds, 15 assists, one steal and one block across 40 minutes in Saturday's 117-109 win over the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "publishedAt": "12/26 16:07",
+      "ts": 1798272420.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Trey Murphy: Drops 27 points on former team",
       "summary": "Murphy finished with 27 points (8-12 FG, 4-7 3Pt, 7-7 FT), five rebounds, three assists, one steal and two blocks across 35 minutes in Saturday's 113-110 win over New Orleans. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
@@ -253,24 +271,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 3,
           "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Donovan Clingan: Big double-double in Saturday's loss",
-      "summary": "Clingan finished Saturday's 123-113 loss to the Wizards with 22 points (11-18 FG, 0-2 3Pt), 14 rebounds, one assist, four blocks and one steal across 24 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "publishedAt": "12/26 13:51",
-      "ts": 1798264260.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
