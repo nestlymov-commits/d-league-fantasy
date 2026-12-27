@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 17:44 (TST)",
+  "updatedAt": "2026-12-27 20:54 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -319,7 +319,7 @@
       "yahooId": "5007",
       "nbaTeam": "WAS",
       "positions": "PF,C",
-      "status": "O",
+      "status": "Q",
       "owner": "會長Jason🔩",
       "teamId": 1,
       "isAvailable": false,
@@ -16114,7 +16114,7 @@
       "yahooId": "10453",
       "nbaTeam": "ORL",
       "positions": "PG,SG",
-      "status": "O",
+      "status": "Q",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,
