@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 02:48 (TST)",
+  "updatedAt": "2026-12-28 02:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 27,
+  "rosteredHits": 25,
   "faHits": 7,
   "items": [
     {
@@ -45,6 +45,28 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Dereck Lively: Practicing in G League",
+      "summary": "Lively (foot) was assigned to the G League's Texas Legends on Sunday. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dereck-lively-5904",
+      "publishedAt": "12/27 18:55",
+      "ts": 1798368900.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jabari Smith: Good to go Sunday",
+      "summary": "Smith (ankle) is available for Sunday's game against the Thunder, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
+      "publishedAt": "12/27 18:52",
+      "ts": 1798368720.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "Rotowire",
@@ -96,42 +118,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Grayson Allen: Not listed on injury report",
-      "summary": "Allen (knee) isn't listed on the injury report for Sunday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/grayson-allen-4454",
-      "publishedAt": "12/27 18:14",
-      "ts": 1798366440.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Grayson Allen",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Naz Reid: Won't play Sunday",
-      "summary": "Reid (knee) has been ruled out for Sunday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
-      "publishedAt": "12/27 18:11",
-      "ts": 1798366260.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Naz Reid",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
