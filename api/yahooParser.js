@@ -968,7 +968,7 @@ function parseFaPageHtml(html) {
   return out;
 }
 
-function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false) {
+function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false, pointWeights = null) {
   const $ = loadHtmlSafe(html);
   const tables = extractTables($);
   const activeLabels = new Set((categories || []).map((x) => normHeader(x)));
@@ -1036,21 +1036,46 @@ function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false) {
     let scoreA = 0;
     let scoreB = 0;
     let ties = 0;
-    const catMeta = cols
-      .filter((c) => c.stat && (!activeLabels.size || activeLabels.has(normHeader(c.stat.label))))
-      .map((c) => c.stat);
 
-    const exactVal = (st, s) => {
-      if (s.key === "fgPct" && st.fga > 0) return st.fgm / st.fga;
-      if (s.key === "ftPct" && st.fta > 0) return st.ftm / st.fta;
-      return st[s.key];
-    };
-    for (const s of catMeta) {
-      const a = exactVal(stA, s);
-      const b = exactVal(stB, s);
-      if (a == null || b == null || Math.abs(a - b) < 1e-12) ties++;
-      else if (s.lowerBetter ? a < b : a > b) scoreA++;
-      else scoreB++;
+    if (isPoints) {
+      const w = (pointWeights && Object.keys(pointWeights).length)
+        ? pointWeights
+        : { pts: 1, reb: 1.2, ast: 1.5, st: 3, blk: 3, to: -1 };
+      const sumFpts = (st) => {
+        const enriched = { ...st };
+        if (enriched.fgmi == null && enriched.fga != null && enriched.fgm != null) {
+          enriched.fgmi = Math.max(0, enriched.fga - enriched.fgm);
+        }
+        if (enriched.ftmi == null && enriched.fta != null && enriched.ftm != null) {
+          enriched.ftmi = Math.max(0, enriched.fta - enriched.ftm);
+        }
+        let tot = 0;
+        for (const [k, mult] of Object.entries(w)) {
+          if (enriched[k] != null && Number.isFinite(Number(enriched[k]))) {
+            tot += Number(enriched[k]) * Number(mult);
+          }
+        }
+        return Number(tot.toFixed(1));
+      };
+      scoreA = sumFpts(stA);
+      scoreB = sumFpts(stB);
+    } else {
+      const catMeta = cols
+        .filter((c) => c.stat && (!activeLabels.size || activeLabels.has(normHeader(c.stat.label))))
+        .map((c) => c.stat);
+
+      const exactVal = (st, s) => {
+        if (s.key === "fgPct" && st.fga > 0) return st.fgm / st.fga;
+        if (s.key === "ftPct" && st.fta > 0) return st.ftm / st.fta;
+        return st[s.key];
+      };
+      for (const s of catMeta) {
+        const a = exactVal(stA, s);
+        const b = exactVal(stB, s);
+        if (a == null || b == null || Math.abs(a - b) < 1e-12) ties++;
+        else if (s.lowerBetter ? a < b : a > b) scoreA++;
+        else scoreB++;
+      }
     }
 
     const bodyText = cleanText($.root().text());
@@ -1117,14 +1142,17 @@ function parseTransactionsHtml(html, leagueId, teams) {
       if (!playerName) return;
 
       const $block = $a.closest("div, li, p, td");
+      let $scope = $block;
       let blockText = cleanText($block.text());
       // If a single <td> separates Add/Drop lines with <br> without inner block tags, isolate the line containing this player
       if ($block.is("td") && $block.find("br").length > 0) {
         const rawHtml = $block.html() || "";
         const segs = rawHtml.split(/<br\s*\/?>/i);
-        const matchSeg = segs.find((s) => s.includes(href) || s.includes(playerName));
+        const idBoundRe = yahooId ? new RegExp(`/nba/players/${yahooId}(?=["'\\s/?#]|$)`) : null;
+        const matchSeg = segs.find((s) => (idBoundRe ? idBoundRe.test(s) : s.includes(href)) || s.includes(playerName));
         if (matchSeg) {
-          blockText = cleanText(cheerio.load(matchSeg).text());
+          $scope = cheerio.load(matchSeg).root();
+          blockText = cleanText($scope.text());
         }
       }
       const teamPosM = /\(([A-Z]{2,3})\s*[-–]\s*([A-Z,]+)\)/.exec(blockText);
@@ -1133,7 +1161,7 @@ function parseTransactionsHtml(html, leagueId, teams) {
 
       let action = "add";
       if (/\btrade[d]?\b/i.test(blockText) || /\btrade\b/i.test(rowText)) action = "trade";
-      else if (/\bdrop(?:ped)?\b/i.test(blockText) || $block.find("[title*='Drop'], .F-drop, [class*='drop']").length > 0) action = "drop";
+      else if (/\bdrop(?:ped)?\b/i.test(blockText) || $scope.find("[title*='Drop'], .F-drop, [class*='drop']").length > 0) action = "drop";
       else if (/\bwaiver\b/i.test(blockText)) action = "waiver";
 
       let source = "";
@@ -1321,7 +1349,7 @@ async function fetchPublicYahooLeague(leagueId) {
         const matchupUrl = safeHttpUrl(`${baseUrl}/matchup?week=${pair.week}&mid1=${pair.teamAId}&mid2=${pair.teamBId}`, ALLOWED_YAHOO_HOSTS);
         try {
           const r = await fetchYahooHtml(matchupUrl);
-          const parsed = parseMatchupBoxscoreHtml(r.html, pair, settings.categories, settings.isPoints);
+          const parsed = parseMatchupBoxscoreHtml(r.html, pair, settings.categories, settings.isPoints, settings.pointWeights);
           if (parsed) return { ...parsed, matchupUrl, isPointsMatchup: Boolean(settings.isPoints) };
         } catch {
           // Fallback to pairing-only below

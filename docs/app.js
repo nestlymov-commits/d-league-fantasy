@@ -1614,10 +1614,21 @@
           <div class="leaders-grid">${climbCards}</div>
         </section>`;
     }
+    const pointsPowerRankMap = new Map();
+    if (rules.isPoints) {
+      const scoredTeams = [...teams].map((t) => {
+        const rosterFpts = (t.roster || []).reduce((acc, p) => acc + (calcPlayerFpts(p.avg, rules.pointWeights) || 0), 0);
+        const val = t.pointsFor != null ? Number(t.pointsFor) : rosterFpts;
+        return { id: t.id, val, rank: t.rank };
+      }).sort((a, b) => b.val - a.val || a.rank - b.rank);
+      scoredTeams.forEach((st, idx) => pointsPowerRankMap.set(st.id, { rank: idx + 1, val: st.val }));
+    }
+
+    const getPowerRank = (t) => (rules.isPoints && pointsPowerRankMap.has(t.id) ? pointsPowerRankMap.get(t.id).rank : safeLuck(t).truePowerRank);
     const sortedTeams = [...teams].sort((a, b) => {
       const { col, dir } = state.standingsSort;
       const mult = dir === "asc" ? 1 : -1;
-      if (col === "truePower") return (safeLuck(a).truePowerRank - safeLuck(b).truePowerRank) * mult;
+      if (col === "truePower") return (getPowerRank(a) - getPowerRank(b)) * mult;
       if (col === "luck") return (safeLuck(a).luckDelta - safeLuck(b).luckDelta) * mult;
       if (col === "recent3") return (safeRecent3(a).pct - safeRecent3(b).pct) * mult;
       if (col === "inj") return (injurySummary(a).out - injurySummary(b).out) * mult;
@@ -1627,7 +1638,7 @@
 
     const leader = teams.find((t) => t.rank === 1);
     const hottest3w = [...teams].sort((a, b) => safeRecent3(b).pct - safeRecent3(a).pct)[0];
-    const truePower1 = [...teams].sort((a, b) => safeLuck(a).truePowerRank - safeLuck(b).truePowerRank)[0];
+    const truePower1 = [...teams].sort((a, b) => getPowerRank(a) - getPowerRank(b))[0];
     const deadlineDays = daysUntil(settings.tradeDeadline);
     const mostMoves = [...teams].sort((a, b) => b.moves - a.moves)[0];
 
@@ -1639,6 +1650,8 @@
       const lwClass = lw.w > lw.l ? "pill-green" : lw.w < lw.l ? "pill-red" : "pill-slate";
       const rankClass = t.rank <= 3 ? "top3" : t.rank <= rules.playoffTeams ? "playoff" : "";
       const sl = safeLuck(t);
+      const ptsInfo = pointsPowerRankMap.get(t.id);
+      const effPowerRank = rules.isPoints && ptsInfo ? ptsInfo.rank : sl.truePowerRank;
       const r3 = safeRecent3(t);
       const luckCls = sl.luckDelta >= 2 ? "pill-green" : sl.luckDelta <= -2 ? "pill-red" : "pill-slate";
       const r3Cls = r3.pct >= 0.6 ? "pill-green" : r3.pct <= 0.4 ? "pill-red" : "pill-slate";
@@ -1650,7 +1663,7 @@
           <td class="align-left">
             <div class="team-cell">
               ${avatarImg(t)}
-              <button class="team-name-btn" data-inspect-team="${t.id}" title="查看 ${esc(t.name)} 9-Cat 診斷">${esc(t.name)}</button>
+              <button class="team-name-btn" data-inspect-team="${t.id}" title="查看 ${esc(t.name)} ${rules.isPoints ? "積分" : rules.catLabel}診斷">${esc(t.name)}</button>
             </div>
           </td>
           <td class="num"><strong>${t.wins}-${t.losses}-${t.ties}</strong></td>
@@ -1663,7 +1676,7 @@
           <td class="num">${t.gb === 0 ? "—" : t.gb.toFixed(1)}</td>
           <td class="num"><span class="pill ${lwClass}">${esc(t.lastWeek)}</span></td>
           <td class="num"><span class="pill ${r3Cls}">${esc(r3.record)}</span></td>
-          <td class="num"><span class="pill ${sl.truePowerRank <= 6 ? "pill-blue" : "pill-slate"}">#${sl.truePowerRank} (${(sl.allPlayPct * 100).toFixed(0)}%)</span></td>
+          <td class="num"><span class="pill ${effPowerRank <= rules.playoffTeams ? "pill-blue" : "pill-slate"}">${rules.isPoints && ptsInfo ? `#${ptsInfo.rank} (${ptsInfo.val.toFixed(0)}分)` : `#${sl.truePowerRank} (${(sl.allPlayPct * 100).toFixed(0)}%)`}</span></td>
           <td class="num"><span class="pill ${luckCls}">${sl.luckDelta >= 0 ? "+" : ""}${sl.luckDelta.toFixed(1)}</span></td>
           <td class="num">#${t.waiver} / ${t.moves}</td>
           <td class="num">${inj.out > 0 ? `<span class="pill pill-red">${inj.out} O${inj.q ? ` · ${inj.q} Q` : ""}</span>` : inj.q > 0 ? `<span class="pill pill-amber">${inj.q} Q</span>` : `<span class="pill pill-green">健康</span>`}</td>
@@ -1771,7 +1784,7 @@
         <div class="section-head">
           <div>
             <h2 class="section-title">聯盟戰績榜（含近 3 週動能、真實實力與運氣值）</h2>
-            <p class="section-sub">點選欄位標題可排序；「週別實力」係以 Week 1–${cw} 每週獨立 1v11 All-Play 計算，「運氣 Δ」＝實際勝場 − 期望勝場。</p>
+            <p class="section-sub">點選欄位標題可排序；${rules.isPoints ? "「積分實力」依累積／陣容 FPTS 總分排序" : `「週別實力」係以 Week 1–${cw} 每週獨立 1v${Math.max(1, rules.numTeams - 1)} All-Play 計算`}，「運氣 Δ」＝實際勝場 − 期望勝場。</p>
           </div>
           <button class="btn" id="resetStandingsSort">重設排名排序</button>
         </div>
@@ -1786,7 +1799,7 @@
                 <th class="sortable ${state.standingsSort.col === "gb" ? "sorted" : ""}" data-sort="gb">GB${sortArrow("gb")}</th>
                 <th>上週</th>
                 <th class="sortable ${state.standingsSort.col === "recent3" ? "sorted" : ""}" data-sort="recent3">近 3 週${sortArrow("recent3")}</th>
-                <th class="sortable ${state.standingsSort.col === "truePower" ? "sorted" : ""}" data-sort="truePower">週別實力${sortArrow("truePower")}</th>
+                <th class="sortable ${state.standingsSort.col === "truePower" ? "sorted" : ""}" data-sort="truePower">${rules.isPoints ? "積分實力" : "週別實力"}${sortArrow("truePower")}</th>
                 <th class="sortable ${state.standingsSort.col === "luck" ? "sorted" : ""}" data-sort="luck">運氣 Δ${sortArrow("luck")}</th>
                 <th class="sortable ${state.standingsSort.col === "moves" ? "sorted" : ""}" data-sort="moves">Wvr / 異動${sortArrow("moves")}</th>
                 <th class="sortable ${state.standingsSort.col === "inj" ? "sorted" : ""}" data-sort="inj">傷兵${sortArrow("inj")}</th>
@@ -1801,7 +1814,7 @@
         <div class="panel mb-0" id="standingsTrendSec">
           <div class="section-head">
             <div>
-              <h3 class="section-title">📈 Week 1–${state.data.meta.completedWeeks || 8} 排名走勢圖</h3>
+              <h3 class="section-title">📈 Week 1–${state.data.meta.completedWeeks ?? 8} 排名走勢圖</h3>
               <p class="section-sub">點下方球隊膠囊可高亮單一球隊軌跡（滑鼠移到圓點看當週比分）。</p>
             </div>
             <div class="segmented" id="trendFilterSwitch">
@@ -2978,8 +2991,9 @@
       const weakCats = [...catItems].sort((a, b) => b.rank - a.rank).slice(0, 2);
 
       const cardsHtml = catItems.map(({ cat, rank, z, val, rec }) => {
-        const tier = rank <= 3 ? "tier-high" : rank >= 10 ? "tier-low" : "";
-        const rankPill = rank <= 3 ? "pill-green" : rank >= 10 ? "pill-red" : "pill-slate";
+        const lowCutoff = Math.max(3, rules.numTeams - 3);
+        const tier = rank <= 3 ? "tier-high" : rank > lowCutoff ? "tier-low" : "";
+        const rankPill = rank <= 3 ? "pill-green" : rank > lowCutoff ? "pill-red" : "pill-slate";
         const extra = cat.key === "fgPct" ? ` (${team.stats.fgm}/${team.stats.fga})` : cat.key === "ftPct" ? ` (${team.stats.ftm}/${team.stats.fta})` : "";
         return `
           <div class="cat-stat-card ${tier}">
@@ -4052,7 +4066,7 @@
           </div>
           ${unevenWarning}
           ${missingStatsWarning}`
-        : `<p style="color:var(--text-muted);font-size:0.86rem;">從上方勾選球員後，這裡會即時算出兩隊加權 FG%、FT% 與其餘 7 項的場均變化。</p>`}
+        : `<p style="color:var(--text-muted);font-size:0.86rem;">從上方勾選球員後，這裡會即時算出兩隊加權 FG%、FT% 與其餘 ${Math.max(0, CATS.length - 2)} 項的場均變化。</p>`}
       </section>
     `;
   }
@@ -5284,7 +5298,7 @@
         ? `全 NBA 球員搜尋：「${esc(state.playerSearch)}」（命中 ${filtered.length} / ${fullNbaPlayers.length} 人）`
         : state.rosterViewMode === "allnba"
           ? `Yahoo 全 NBA 完整球員庫（共 ${fullNbaPlayers.length} 人｜符合 ${filtered.length} 人）`
-          : `全聯盟 ${leaguePlayers.length} 位現役球員 9-Cat 排行榜（目前顯示 ${filtered.length} 人）`;
+          : `全聯盟 ${leaguePlayers.length} 位現役球員 ${rules.isPoints ? "積分" : rules.catLabel} 排行榜（目前顯示 ${filtered.length} 人）`;
 
       const statusChipsHtml = state.rosterViewMode === "allnba"
         ? `
@@ -5338,7 +5352,7 @@
               </div>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button class="btn" data-inspect-team="${team.id}">📊 9-Cat 分析</button>
+              <button class="btn" data-inspect-team="${team.id}">📊 ${rules.isPoints ? "積分" : rules.catLabel} 分析</button>
               <a class="btn" href="${esc(safeHttpUrl(team.yahooTeamUrl, ALLOWED_YAHOO_HOSTS) || "https://basketball.fantasysports.yahoo.com/nba")}" target="_blank" rel="noopener noreferrer">Yahoo 隊伍頁 ↗</a>
             </div>
           </div>
@@ -5352,7 +5366,7 @@
       <div class="analytics-toolbar">
         <div>
           <h2 class="section-title">各隊陣容與全 NBA 球員總庫</h2>
-          <p class="section-sub">內建 Yahoo 完整 ${fullNbaPlayers.length} 位 NBA 球員 9-Cat 場均、聯盟歸屬與黑馬漲幅，支援全域即時搜尋。</p>
+          <p class="section-sub">內建 Yahoo 完整 ${fullNbaPlayers.length} 位 NBA 球員各場均數據、聯盟歸屬與黑馬漲幅，支援全域即時搜尋。</p>
         </div>
         <div class="flex-wrap-gap">
           <div class="segmented" id="rosterViewSwitch">
