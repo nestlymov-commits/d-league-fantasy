@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27 12:59 (TST)",
+  "updatedAt": "2026-12-27 13:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 25,
+  "rosteredHits": 26,
   "faHits": 8,
   "items": [
     {
@@ -193,62 +193,15 @@
     },
     {
       "source": "Rotowire",
-      "title": "Cooper Flagg: Delivers historic double-double",
-      "summary": "Flagg finished with 41 points (13-23 FG, 0-4 3Pt, 15-16 FT), seven rebounds, 15 assists, one steal and one block across 40 minutes in Saturday's 117-109 win over the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "publishedAt": "12/26 16:07",
-      "ts": 1798272420.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Trey Murphy: Drops 27 points on former team",
-      "summary": "Murphy finished with 27 points (8-12 FG, 4-7 3Pt, 7-7 FT), five rebounds, three assists, one steal and two blocks across 35 minutes in Saturday's 113-110 win over New Orleans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-      "publishedAt": "12/26 15:56",
-      "ts": 1798271760.0,
-      "category": "lineup",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Zion Williamson: Scores 29 points in loss",
-      "summary": "Williamson finished with 29 points (12-23 FG, 1-1 3Pt, 4-7 FT), four rebounds, four assists and three steals over 39 minutes in Saturday's 113-110 loss to Brooklyn. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-      "publishedAt": "12/26 15:47",
-      "ts": 1798271220.0,
+      "title": "Caleb Wilson: Plays 22 minutes in return",
+      "summary": "Wilson finished with eight points (3-8 FG, 0-4 3Pt, 2-6 FT), four rebounds, two assists and two blocks in 22 minutes off the bench during Saturday's 115-106 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "publishedAt": "12/26 17:39",
+      "ts": 1798277940.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Zion Williamson",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Pascal Siakam: Dishes out season-high eight assists",
-      "summary": "Siakam finished with 20 points (6-16 FG, 2-7 3Pt, 6-6 FT), five rebounds, eight assists and one block across 34 minutes in Saturday's 118-114 win over Utah. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
-      "publishedAt": "12/26 15:33",
-      "ts": 1798270380.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Pascal Siakam",
+          "player": "Caleb Wilson",
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
@@ -258,18 +211,72 @@
     },
     {
       "source": "Rotowire",
-      "title": "Naz Reid: Flirts with career scoring high",
-      "summary": "Reid ended with 31 points (12-18 FG, 3-7 3Pt, 4-7 FT), 10 rebounds, three assists and one steal across 34 minutes in Saturday's 111-107 victory over Atlanta. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
-      "publishedAt": "12/26 14:33",
-      "ts": 1798266780.0,
+      "title": "Norman Powell: Leads Chicago in scoring",
+      "summary": "Powell registered 21 points (9-17 FG, 1-4 3Pt, 2-3 FT), one rebound, one steal and one block in 31 minutes during Saturday's 115-106 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
+      "publishedAt": "12/26 17:37",
+      "ts": 1798277820.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Naz Reid",
+          "player": "Norman Powell",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Desmond Bane: Continues impressive scoring stretch",
+      "summary": "Bane racked up 29 points (9-16 FG, 3-9 3Pt, 8-8 FT), two rebounds, six assists and one block in 38 minutes during Saturday's 94-84 win over Toronto. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
+      "publishedAt": "12/26 17:24",
+      "ts": 1798277040.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Desmond Bane",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Collin Murray-Boyles: Outstanding defensive production Saturday",
+      "summary": "Murray-Boyles supplied 12 points (5-8 FG, 1-2 3Pt, 1-1 FT), nine rebounds, two assists, four steals and two blocks in 27 minutes during Saturday's 94-84 loss to Orlando. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
+      "publishedAt": "12/26 17:22",
+      "ts": 1798276920.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Collin Murray-Boyles",
           "status": "rostered",
           "teamId": 3,
           "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Registers season-high four steals",
+      "summary": "Quickley recorded 17 points (7-22 FG, 0-9 3Pt, 3-4 FT), five rebounds, six assists and four steals in 35 minutes during Saturday's 94-84 loss to the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "12/26 17:21",
+      "ts": 1798276860.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Immanuel Quickley",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
