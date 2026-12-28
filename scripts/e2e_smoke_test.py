@@ -134,15 +134,24 @@ def main() -> None:
                         else:
                             print(f"  [OK] playerPopover (chars={len(pop_txt)})")
                         page.keyboard.press("Escape")
-                    nmu_jump = page.locator("[data-open-nmu]").first
-                    if nmu_jump.count() > 0:
-                        nmu_jump.click()
-                        page.wait_for_timeout(200)
-                        check_view("today:jump_nmu")
-                        page.click('#mainTabs button[data-tab="today"]')
-                        page.wait_for_timeout(150)
+                    for tsub in ("action", "recap", "brief"):
+                        tb = page.locator(f'#todaySubSwitch button[data-tsub="{tsub}"]')
+                        if tb.count() == 0:
+                            content_errors.append(f"[today:{tsub}] missing subtab button")
+                        else:
+                            tb.click()
+                            page.wait_for_timeout(160)
+                            check_view(f"today:{tsub}")
+                            if tsub == "action":
+                                nmu_jump = page.locator("[data-open-nmu]").first
+                                if nmu_jump.count() > 0:
+                                    nmu_jump.click()
+                                    page.wait_for_timeout(200)
+                                    check_view("today:jump_nmu")
+                                    page.click('#mainTabs button[data-tab="today"]')
+                                    page.wait_for_timeout(150)
                 elif tab_id == "league":
-                    for sub in ("matchups", "standings"):
+                    for sub in ("trends", "matchups", "standings"):
                         btn = page.locator(f'#leagueSubSwitch button[data-lsub="{sub}"]')
                         if btn.count() > 0:
                             btn.click()
@@ -157,8 +166,10 @@ def main() -> None:
                                     if "預估週日 9-Cat" not in page.inner_text("#appRoot"):
                                         content_errors.append("[league:matchups:projected] missing projected label")
                 elif tab_id == "market":
+                    if page.locator("#waiverSubTabSwitch").count() != 0:
+                        content_errors.append("[market] legacy double-layer waiverSubTabSwitch should be removed")
                     for sub in ("form", "trends", "tx", "schedule", "radar"):
-                        btn = page.locator(f'#waiverSubTabSwitch button[data-wtab="{sub}"]')
+                        btn = page.locator(f'#marketSubSwitch button[data-msub="{sub}"]')
                         if btn.count() > 0:
                             btn.click()
                             page.wait_for_timeout(200)
@@ -295,11 +306,25 @@ def main() -> None:
                                         page.wait_for_timeout(150)
                                         check_view("analytics:trade:punt_to")
 
+                elif tab_id == "keepers":
+                    for ksub in ("keepers", "hof", "glossary", "rules"):
+                        kb = page.locator(f'#keepersSubSwitch button[data-ksub="{ksub}"]')
+                        if kb.count() == 0:
+                            content_errors.append(f"[keepers:{ksub}] missing subtab button")
+                        else:
+                            kb.click()
+                            page.wait_for_timeout(160)
+                            check_view(f"keepers:{ksub}")
+
             # Quick mobile viewport smoke check (390x844 iPhone)
             page.set_viewport_size({"width": 390, "height": 844})
-            page.click('#mainTabs button[data-tab="today"]')
-            page.wait_for_timeout(200)
-            check_view("mobile:today:390x844")
+            for mtab in ("today", "market", "keepers"):
+                page.click(f'#mainTabs button[data-tab="{mtab}"]')
+                page.wait_for_timeout(200)
+                sw = page.evaluate("document.documentElement.scrollWidth")
+                if sw > 391:
+                    content_errors.append(f"[mobile:{mtab}:390x844] horizontal overflow scrollWidth={sw}")
+                check_view(f"mobile:{mtab}:390x844")
 
             # Multi-league public war room E2E check (mocked 10-team 8-Cat + IL+ + Daily - Tomorrow)
             import json as _json
@@ -481,6 +506,8 @@ def main() -> None:
                 content_errors.append("[multiLeague] brand title did not update")
             if "10 隊 H2H 8-Cat" not in page.inner_text("#brandLeagueSub"):
                 content_errors.append("[multiLeague] brand sub did not show 10 隊 H2H 8-Cat")
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(160)
             page.select_option("#globalTeamFocus", "1")
             page.wait_for_timeout(180)
             hero_txt = page.inner_text("#appRoot")
@@ -493,8 +520,12 @@ def main() -> None:
             page.click('#mainTabs button[data-tab="league"]')
             page.wait_for_timeout(200)
             st_txt = page.inner_text("#appRoot")
-            if "暫無逐週歷史排名軌跡圖" not in st_txt or "剩餘" not in st_txt:
-                content_errors.append("[multiLeague:standings] missing bump fallback or English deadline countdown")
+            if "剩餘" not in st_txt:
+                content_errors.append("[multiLeague:standings] missing English deadline countdown")
+            page.click('#leagueSubSwitch button[data-lsub="trends"]')
+            page.wait_for_timeout(180)
+            if "暫無逐週歷史排名軌跡圖" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:trends] missing bump chart fallback")
             check_view("multiLeague:standings:8cat")
 
             # Verify on-demand historical week fetch (/api/matchups) on external league
@@ -537,13 +568,9 @@ def main() -> None:
 
             page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(200)
-            w_switch_tab = page.locator('#marketSubSwitch button[data-msub="waivers"]')
-            if w_switch_tab.count() > 0:
-                w_switch_tab.click()
-                page.wait_for_timeout(200)
-            if page.locator("#waiverSubTabSwitch").count() == 0:
-                content_errors.append("[multiLeague:market] waiverSubTabSwitch missing after switching to waivers")
-            radar_btn = page.locator('#waiverSubTabSwitch button[data-wtab="radar"]')
+            if page.locator("#waiverSubTabSwitch").count() != 0:
+                content_errors.append("[multiLeague:market] legacy double-layer waiverSubTabSwitch should be removed")
+            radar_btn = page.locator('#marketSubSwitch button[data-msub="radar"]')
             if radar_btn.count() > 0:
                 radar_btn.click()
                 page.wait_for_timeout(180)
@@ -555,7 +582,7 @@ def main() -> None:
             else:
                 content_errors.append("[multiLeague:radar] radar tab button missing")
             for wsub in ("trends", "tx", "schedule"):
-                sub_btn = page.locator(f'#waiverSubTabSwitch button[data-wtab="{wsub}"]')
+                sub_btn = page.locator(f'#marketSubSwitch button[data-msub="{wsub}"]')
                 if sub_btn.count() > 0:
                     sub_btn.click()
                     page.wait_for_timeout(200)
@@ -634,6 +661,12 @@ def main() -> None:
             kp_txt = page.inner_text("#appRoot")
             if "五年歷屆冠軍名人堂" in kp_txt or "Yahoo 系統核心設定速查" not in kp_txt:
                 content_errors.append("[multiLeague:keepers] failed to hide D-League HoF on external league")
+            if page.locator('#keepersSubSwitch button').count() != 2:
+                content_errors.append("[multiLeague:keepers] external league expected 2 subtabs (rules/glossary)")
+            page.click('#keepersSubSwitch button[data-ksub="glossary"]')
+            page.wait_for_timeout(150)
+            if "術語辭典" not in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:keepers:glossary] failed to render glossary subtab")
             check_view("multiLeague:keepers:external")
 
             # Verify dynamic Glossary modal does NOT leak D-League copy on external league
@@ -813,11 +846,7 @@ def main() -> None:
             # Check High Score Waivers Optimal Starter Peak
             page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(180)
-            w_tab = page.locator('#marketSubSwitch button[data-msub="waivers"]')
-            if w_tab.count() > 0:
-                w_tab.click()
-                page.wait_for_timeout(180)
-            r_tab = page.locator('#waiverSubTabSwitch button[data-wtab="radar"]')
+            r_tab = page.locator('#marketSubSwitch button[data-msub="radar"]')
             if r_tab.count() > 0:
                 r_tab.click()
                 page.wait_for_timeout(180)
@@ -914,7 +943,7 @@ def main() -> None:
                 content_errors.append("[multiLeague:oneWin] banner missing Weekly Lock pill")
             page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(180)
-            w_tab2 = page.locator('#marketSubSwitch button[data-msub="waivers"]')
+            w_tab2 = page.locator('#marketSubSwitch button[data-msub="radar"]')
             if w_tab2.count() > 0:
                 w_tab2.click()
                 page.wait_for_timeout(180)
@@ -971,6 +1000,8 @@ def main() -> None:
                 content_errors.append("[multiLeague:roto] brand sub missing Rotisserie")
             page.click('#mainTabs button[data-tab="today"]')
             page.wait_for_timeout(180)
+            page.click('#todaySubSwitch button[data-tsub="recap"]')
+            page.wait_for_timeout(160)
             if "Roto 總積分領先榜" not in page.inner_text("#appRoot"):
                 content_errors.append("[multiLeague:roto:today] missing Roto top 4 leaderboard")
             check_view("multiLeague:roto:today")

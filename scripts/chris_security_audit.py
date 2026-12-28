@@ -134,15 +134,23 @@ def check_firestore_rules(errors: list[str]) -> None:
 
 
 def check_workflows_permissions(errors: list[str]) -> None:
+    for rel in ("SECURITY.md", ".github/dependabot.yml"):
+        if not (ROOT / rel).is_file():
+            errors.append(f"[GOVERNANCE] missing {rel}")
     wf_dir = ROOT / ".github/workflows"
     if not wf_dir.is_dir():
         return
     for wf in sorted(wf_dir.glob("*.yml")):
+        rel = wf.relative_to(ROOT).as_posix()
         src = wf.read_text(encoding="utf-8")
         if not re.search(r"(?m)^permissions\s*:", src):
-            errors.append(f"[CI_PERMISSIONS] {wf.relative_to(ROOT).as_posix()} missing explicit permissions:")
+            errors.append(f"[CI_PERMISSIONS] {rel} missing explicit permissions:")
         if re.search(r"(?m)^permissions\s*:\s*write-all\b", src):
-            errors.append(f"[CI_PERMISSIONS] {wf.relative_to(ROOT).as_posix()} must not use write-all")
+            errors.append(f"[CI_PERMISSIONS] {rel} must not use write-all")
+        if re.search(r"trivy-action", src, re.IGNORECASE):
+            errors.append(f"[CI_SUPPLY_CHAIN] {rel} references compromised trivy-action (use osv-scanner instead)")
+        if re.search(r"(?m)^\s*pull_request_target\s*:", src) and "actions/checkout" in src:
+            errors.append(f"[CI_SUPPLY_CHAIN] {rel} combines pull_request_target with actions/checkout")
 
 
 def check_npm_audit(errors: list[str]) -> None:
@@ -281,10 +289,170 @@ def check_live(base_url: str, errors: list[str]) -> None:
         print("  [OK] LIVE /data/evil.json -> 404")
 
 
+def _parse_semver(ver: str) -> tuple[int, int, int]:
+    m = re.search(r"(\d+)\.(\d+)\.(\d+)", ver or "")
+    if not m:
+        return (0, 0, 0)
+    return (int(m.group(1)), int(m.group(2)), int(m.group(3)))
+
+
+def _detect_api_dep_versions() -> dict[str, str]:
+    """Read installed versions for direct api/ dependencies from node_modules, bun.lock, or package.json."""
+    pkg_path = ROOT / "api/package.json"
+    if not pkg_path.is_file():
+        return {}
+    import json
+
+    pkg_data = json.loads(pkg_path.read_text(encoding="utf-8"))
+    deps = list((pkg_data.get("dependencies") or {}).keys())
+    versions: dict[str, str] = {}
+    bun_lock_text = (ROOT / "api/bun.lock").read_text(encoding="utf-8", errors="ignore") if (ROOT / "api/bun.lock").is_file() else ""
+
+    for name in deps:
+        nm_pkg = ROOT / "api/node_modules" / name / "package.json"
+        if nm_pkg.is_file():
+            try:
+                v = json.loads(nm_pkg.read_text(encoding="utf-8")).get("version")
+                if v:
+                    versions[name] = str(v)
+                    continue
+            except Exception:
+                pass
+        if bun_lock_text:
+            m = re.search(rf'"{re.escape(name)}@(\d+\.\d+\.\d+[^"]*)"', bun_lock_text)
+            if m:
+                versions[name] = m.group(1)
+                continue
+        raw_range = str((pkg_data.get("dependencies") or {}).get(name, ""))
+        m = re.search(r"(\d+\.\d+\.\d+)", raw_range)
+        if m:
+            versions[name] = m.group(1)
+    return versions
+
+
+def check_threat_intel(errors: list[str]) -> None:
+    """Daily zero-token threat intelligence checks: CISA KEV, OSV.dev direct deps, and cheerio upstream fix watch."""
+    import json
+    import os
+    from datetime import datetime, timedelta, timezone
+
+    in_gha = os.environ.get("GITHUB_ACTIONS") == "true"
+    summary_lines = ["## Chris Daily Threat Intel Watch", ""]
+    stack_re = re.compile(
+        r"\b(node\.?js|express|cheerio|firebase|python|github actions|chromium|playwright)\b",
+        re.IGNORECASE,
+    )
+    direct_dep_re = re.compile(r"\b(express|cheerio|firebase-admin)\b", re.IGNORECASE)
+
+    def http_json(url: str, payload: dict | None = None, timeout: int = 20) -> dict:
+        data = json.dumps(payload).encode("utf-8") if payload is not None else None
+        headers = {"User-Agent": "dleague-chris-security-audit/1.0", "Accept": "application/json"}
+        if data is not None:
+            headers["Content-Type"] = "application/json"
+        req = urllib.request.Request(url, data=data, headers=headers, method="POST" if data is not None else "GET")
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8", errors="replace"))
+
+    # 1. CISA KEV recent 14-day stack watch
+    try:
+        kev = http_json("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json", timeout=20)
+        cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).date()
+        hits: list[dict] = []
+        for v in kev.get("vulnerabilities", []):
+            added_raw = str(v.get("dateAdded") or "")
+            try:
+                added_dt = datetime.strptime(added_raw[:10], "%Y-%m-%d").date()
+            except ValueError:
+                continue
+            if added_dt < cutoff:
+                continue
+            blob = " ".join(
+                str(v.get(k) or "")
+                for k in ("vendorProject", "product", "vulnerabilityName", "shortDescription")
+            )
+            if stack_re.search(blob):
+                hits.append(v)
+        if hits:
+            for h in hits[:8]:
+                cve = h.get("cveID", "UNKNOWN")
+                prod = f"{h.get('vendorProject', '')} {h.get('product', '')}".strip()
+                msg = f"[CISA_KEV] {cve} ({prod}, added {h.get('dateAdded', '')}): {str(h.get('vulnerabilityName', ''))[:140]}"
+                if direct_dep_re.search(prod):
+                    errors.append(msg)
+                else:
+                    print(f"  [WARN] {msg}")
+                    if in_gha:
+                        print(f"::warning title=Chris CISA KEV Watch::{msg}")
+                summary_lines.append(f"- ⚠️ {msg}")
+        else:
+            print("  [OK] CISA KEV (last 14d): 0 matching stack alerts")
+            summary_lines.append("- ✅ **CISA KEV (last 14 days)**: 0 matching stack alerts")
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+        print(f"  [WARN] [INTEL_NETWORK] CISA KEV unavailable ({exc})")
+        summary_lines.append(f"- ⚠️ **CISA KEV**: unavailable (`{str(exc)[:120]}`)")
+
+    # 2. OSV.dev batch query on direct api/ npm dependencies
+    dep_versions = _detect_api_dep_versions()
+    if dep_versions:
+        try:
+            queries = [
+                {"package": {"name": name, "ecosystem": "npm"}, "version": ver}
+                for name, ver in sorted(dep_versions.items())
+            ]
+            osv = http_json("https://api.osv.dev/v1/querybatch", payload={"queries": queries}, timeout=20)
+            results = osv.get("results", [])
+            new_vulns: list[str] = []
+            for q, res in zip(queries, results):
+                pkg_name = q["package"]["name"]
+                pkg_ver = q["version"]
+                for vuln in res.get("vulns", []):
+                    vid = str(vuln.get("id") or "OSV-UNKNOWN")
+                    if pkg_name in MITIGATED_UPSTREAM_HIGH_PKGS and pkg_ver == "1.2.0":
+                        continue
+                    new_vulns.append(f"{pkg_name}@{pkg_ver}:{vid}")
+            if new_vulns:
+                msg = f"[OSV_INTEL] unmitigated direct-dep advisories: {', '.join(new_vulns[:8])}"
+                errors.append(msg)
+                summary_lines.append(f"- 🔴 **OSV.dev**: {msg}")
+            else:
+                ver_str = ", ".join(f"{k}@{v}" for k, v in sorted(dep_versions.items()))
+                print(f"  [OK] OSV.dev direct deps ({ver_str}): 0 unmitigated advisories")
+                summary_lines.append(f"- ✅ **OSV.dev Direct Deps** (`{ver_str}`): 0 unmitigated advisories")
+        except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+            print(f"  [WARN] [INTEL_NETWORK] OSV.dev unavailable ({exc})")
+            summary_lines.append(f"- ⚠️ **OSV.dev**: unavailable (`{str(exc)[:120]}`)")
+
+    # 3. Upstream remediation watch for cheerio@1.2.0
+    try:
+        ch = http_json("https://registry.npmjs.org/cheerio/latest", timeout=15)
+        latest_ver = str(ch.get("version") or "")
+        if _parse_semver(latest_ver) > (1, 2, 0):
+            msg = f"cheerio@{latest_ver} released upstream (> 1.2.0); evaluate upgrade and remove MITIGATED_UPSTREAM_HIGH_PKGS waiver"
+            print(f"  [NOTICE][UPSTREAM_FIX] {msg}")
+            if in_gha:
+                print(f"::warning title=Cheerio Upgrade Ready::{msg}")
+            summary_lines.append(f"- 🔔 **Cheerio Upstream Fix Watch**: `{latest_ver}` available (> 1.2.0) — ready to evaluate upgrade!")
+        else:
+            print(f"  [OK] Cheerio upstream latest={latest_ver or 'unknown'} (still <= 1.2.0; runtime loadHtmlSafe mitigation active)")
+            summary_lines.append(f"- ✅ **Cheerio Upstream Watch**: latest is `{latest_ver or 'unknown'}` (runtime `loadHtmlSafe()` mitigation active)")
+    except (urllib.error.URLError, TimeoutError, OSError, ValueError) as exc:
+        print(f"  [WARN] [INTEL_NETWORK] npm registry cheerio watch unavailable ({exc})")
+        summary_lines.append(f"- ⚠️ **Cheerio Watch**: unavailable (`{str(exc)[:120]}`)")
+
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if in_gha and summary_path:
+        try:
+            with open(summary_path, "a", encoding="utf-8") as fh:
+                fh.write("\n".join(summary_lines) + "\n\n")
+        except OSError:
+            pass
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Chris read-only security & privacy audit")
     parser.add_argument("--npm-audit", action="store_true", help="Run npm audit in an isolated temp dir")
     parser.add_argument("--live", nargs="?", const=DEFAULT_LIVE_URL, default=None, help="Verify live headers & CORS")
+    parser.add_argument("--intel", action="store_true", help="Run daily threat intel checks (CISA KEV, OSV.dev, cheerio upstream watch)")
     args = parser.parse_args()
 
     errors: list[str] = []
@@ -301,6 +469,8 @@ def main() -> int:
         check_npm_audit(errors)
     if args.live:
         check_live(args.live, errors)
+    if args.intel:
+        check_threat_intel(errors)
 
     if errors:
         print("CHRIS_SECURITY_FAILED")

@@ -1,0 +1,92 @@
+name: Security SAST, Secrets & OSV Scan
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "api/**"
+      - "docs/app.js"
+      - "docs/index.html"
+      - "scripts/**"
+      - ".github/workflows/**"
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: "15 0 * * *" # 每日 08:15 台灣時間 (TST)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  codeql:
+    name: CodeQL (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [javascript-typescript, python]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Initialize CodeQL
+        uses: github/codeql-action/init@v3
+        with:
+          languages: ${{ matrix.language }}
+
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v3
+
+  gitleaks:
+    name: Gitleaks Secret Scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository (full history)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Gitleaks
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  osv-scanner:
+    name: OSV-Scanner Supply Chain Scan
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run OSV-Scanner (SARIF)
+        run: |
+          set +e
+          docker run --rm -v "${{ github.workspace }}:/src" ghcr.io/google/osv-scanner:latest \
+            scan source --recursive --format sarif --output /src/osv-results.sarif /src
+          RC=$?
+          set -e
+          echo "osv_exit_code=$RC" >> "$GITHUB_OUTPUT"
+          if [ "$RC" -ge 2 ]; then
+            echo "::error title=OSV-Scanner::osv-scanner failed with operational exit code $RC"
+            exit "$RC"
+          fi
+          if [ "$RC" -eq 1 ]; then
+            echo "::warning title=OSV-Scanner::Known vulnerabilities detected (check Security > Code scanning; cheerio@1.2.0 transitive advisories are tracked and runtime-mitigated)."
+          fi
+
+      - name: Upload OSV SARIF to GitHub Security
+        if: always() && hashFiles('osv-results.sarif') != ''
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: osv-results.sarif
+          category: osv-scanner
