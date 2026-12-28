@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 21:50 (TST)",
+  "updatedAt": "2026-12-28 23:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,24 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 28,
   "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Stephen Curry To Undergo MRI On Hyperextended Right Knee",
+      "summary": "Golden State Warriors star Stephen Curry will undergo an MRI on his hyperextended right knee and will sit out Monday night's game in Phoenix. Curry was hurt late in Sunday's 105-104 win over the Minnesota Timberwolves but returned to finish the game. With the ",
+      "url": "https://basketball.realgm.com/wiretap/289127/Stephen-Curry-To-Undergo-MRI-On-Hyperextended-Right-Knee",
+      "publishedAt": "12/28 21:57",
+      "ts": 1798466269.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
@@ -37,6 +55,42 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandin Podziemski: Struggles with outside shot Sunday",
+      "summary": "Podziemski chipped in 12 points (4-17 FG, 2-11 3Pt, 2-2 FT), three rebounds, four assists and three steals across 36 minutes during Sunday's 105-104 victory over the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
+      "publishedAt": "12/28 14:53",
+      "ts": 1798440780.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandin Podziemski",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Yaxel Lendeborg: Dominant double-double in win",
+      "summary": "Lendeborg totaled 28 points (9-16 FG, 4-7 3Pt, 6-6 FT), 11 rebounds, four assists, one block and one steal across 34 minutes during Sunday's 105-104 win over the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
+      "publishedAt": "12/28 14:51",
+      "ts": 1798440660.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Yaxel Lendeborg",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -157,42 +211,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Karl-Anthony Towns: Rolls with another double-double",
-      "summary": "Towns amassed 24 points (7-10 FG, 2-3 3Pt, 8-8 FT), 13 rebounds and four assists in 35 minutes during Sunday's 115-106 win over the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
-      "publishedAt": "12/28 11:55",
-      "ts": 1798430100.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "OG Anunoby: Goes for 14 points in victory",
-      "summary": "Anunoby notched 14 points (6-9 FG, 2-5 3Pt, 0-1 FT), two rebounds, one assist, three blocks and one steal across 26 minutes during Sunday's 115-106 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
-      "publishedAt": "12/28 11:53",
-      "ts": 1798429980.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "OG Anunoby",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -546,24 +564,6 @@ window.__DLEAGUE_NEWS__ = {
       "url": "https://basketball.realgm.com/wiretap/289108/Rich-Paul-LeBron-James-Could-Play-Another-Year-Or-Maybe-Three",
       "publishedAt": "12/26 07:08",
       "ts": 1798240102.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "LeBron James Wasn't Returning To Lakers 'For No Amount Of Money'",
-      "summary": "LeBron James had no intention of returning to the Los Angeles Lakers this past offseason, his agent, Rich Paul, told The New Yorker. \"As time went on, he knew what he didn't want to do,\" said Paul. \"He knew he wasn't going back to the Lakers, for no amount of ",
-      "url": "https://basketball.realgm.com/wiretap/289107/LeBron-James-Wasnt-Returning-To-Lakers-For-No-Amount-Of-Money",
-      "publishedAt": "12/26 07:05",
-      "ts": 1798239956.0,
       "category": "news",
       "matchedPlayers": [
         {
