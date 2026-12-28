@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 13:07 (TST)",
+  "updatedAt": "2026-12-28 15:23 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -406,7 +406,7 @@
     "totalInjuries": 119,
     "playingTodayInjuries": 27,
     "playingTodayRostered": 9,
-    "hoverIndexedPlayers": 135,
+    "hoverIndexedPlayers": 134,
     "lastNightGames": 12
   },
   "injuries": [
@@ -2332,6 +2332,14 @@
           "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
           "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
           "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 16:32",
+          "title": "Stephen Curry: Suffers knee hyperextension",
+          "summary": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
         }
       ]
     },
@@ -3748,6 +3756,40 @@
         }
       ]
     },
+    "tyrese maxey": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/27 16:52",
+          "title": "Tyrese Maxey: Goes for 39 in win",
+          "summary": "Maxey recorded 39 points (15-24 FG, 7-14 3Pt, 2-2 FT), eight assists, five rebounds, three steals and one block in 38 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158"
+        }
+      ]
+    },
+    "austin reaves": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/27 16:47",
+          "title": "Austin Reaves: Goes for 40 in win",
+          "summary": "Reaves recorded 40 points (14-22 FG, 4-8 3Pt, 8-9 FT), nine assists, three rebounds and one steal in 36 minutes during Sunday's 110-98 win over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
+        }
+      ]
+    },
     "jamal murray": {
       "pregame": null,
       "news": [
@@ -3758,32 +3800,6 @@
           "title": "Jamal Murray: Goes for 38 in win",
           "summary": "Murray recorded 38 points (14-25 FG, 4-9 3Pt, 6-7 FT), four rebounds, three assists and two steals in 36 minutes during Sunday's 125-102 win over the Pacers. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882"
-        }
-      ]
-    },
-    "deni avdija": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/27 15:34",
-          "title": "Deni Avdija: Poor efficiency continues",
-          "summary": "Avdija totaled 13 points (4-12 FG, 0-4 3Pt, 5-11 FT), nine rebounds, five assists and one block over 35 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152"
-        }
-      ]
-    },
-    "brandon miller": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/27 15:21",
-          "title": "Brandon Miller: Scores 33 in win",
-          "summary": "Miller recorded 33 points (10-20 FG, 4-10 3Pt, 9-9 FT), five rebounds and four assists in 36 minutes during Sunday's 129-123 win over the Heat. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896"
         }
       ]
     },
@@ -3849,19 +3865,6 @@
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
