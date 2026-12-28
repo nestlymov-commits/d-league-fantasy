@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 00:52 (TST)",
+  "updatedAt": "2026-12-29 02:49 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -1385,10 +1385,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 120,
-    "playingTodayInjuries": 27,
+    "totalInjuries": 121,
+    "playingTodayInjuries": 28,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 141,
+    "hoverIndexedPlayers": 140,
     "lastNightGames": 12,
     "depthChartsCount": 24,
     "oddsGamesCount": 4
@@ -1521,6 +1521,22 @@
       "updatedAt": "12/11 09:02",
       "ts": 1796950920.0,
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+    },
+    {
+      "player": "Nate Bittle",
+      "yahooId": "10677",
+      "nbaTeam": "TOR",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 265,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/29 01:03",
+      "ts": 1798477380.0,
+      "comment": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans."
     },
     {
       "player": "Donte DiVincenzo",
@@ -3440,6 +3456,16 @@
       },
       "news": []
     },
+    "nate bittle": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/29 01:03",
+        "comment": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans."
+      },
+      "news": []
+    },
     "donte divincenzo": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4757,77 +4783,72 @@
           "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/"
         },
         {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/28 13:53",
-          "title": "Jazz Not 'Discouraging' Trade Discussions Involving Lauri Markkanen",
-          "summary": "The Utah Jazz are not actively \"discouraging\" trade discussions involving Lauri Markkanen, sources told Marc Stein of The Stein Line. Stein adds that the Jazz have also yet to officially open up trade talks for Markkanen. Markkanen has missed time this season ",
-          "url": "https://basketball.realgm.com/wiretap/289125/Jazz-Not-Discouraging-Trade-Discussions-Involving-Lauri-Markkanen"
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/28 16:15",
+          "title": "Lauri Markkanen: Paces Utah in win",
+          "summary": "Markkanen supplied 25 points (7-13 FG, 6-11 3Pt, 5-5 FT), four rebounds, three assists, two blocks and one steal in 38 minutes during Sunday's 122-117 victory over Sacramento. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
         }
       ]
     },
-    "desmond bane": {
+    "amen thompson": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/28 15:49",
-          "title": "Desmond Bane: Hits three triples in win",
-          "summary": "Bane ended Sunday's 113-92 win over Milwaukee with 19 points (6-11 FG, 3-8 3Pt, 4-4 FT), three rebounds, three assists and one steal in 29 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159"
+          "publishedAt": "12/28 16:48",
+          "title": "Amen Thompson: Double-doubles in loss",
+          "summary": "Thompson amassed 11 points (3-6 FG, 0-1 3Pt, 5-6 FT), 10 rebounds, two assists and one steal across 32 minutes before fouling out of Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931"
         }
       ]
     },
-    "walker kessler": {
+    "kevin durant": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/28 15:48",
-          "title": "Walker Kessler: Grabs 11 boards, blocks four shots",
-          "summary": "Kessler chipped in five points (2-4 FG, 1-2 FT), 11 rebounds, three assists and four blocks over 34 minutes during Sunday's 110-98 victory over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644"
+          "publishedAt": "12/28 16:44",
+          "title": "Kevin Durant: Adds 18 points in loss",
+          "summary": "Durant registered 18 points (6-14 FG, 0-2 3Pt, 6-6 FT), four rebounds, three assists and one block in 36 minutes during Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 21:42",
+          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
+          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
     },
-    "vj edgecombe": {
+    "keyonte george": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/28 15:40",
-          "title": "VJ Edgecombe: Strong all-around performance Sunday",
-          "summary": "Edgecombe ended with 16 points (6-11 FG, 4-7 3Pt), five rebounds, four assists, one block and one steal across 37 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550"
+          "publishedAt": "12/28 16:12",
+          "title": "Keyonte George: Double-doubles in victory",
+          "summary": "George produced 21 points (9-23 FG, 1-10 3Pt, 2-2 FT), 14 assists, one rebound and one steal over 38 minutes during Sunday's 122-117 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/keyonte-george-5899"
         }
       ]
     },
-    "jaylen brown": {
+    "domantas sabonis": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/28 15:38",
-          "title": "Jaylen Brown: Another quiet scoring outing",
-          "summary": "Brown accumulated 12 points (4-13 FG, 0-2 3Pt, 4-4 FT), eight rebounds, one assist and two steals in 31 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894"
-        }
-      ]
-    },
-    "joel embiid": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/28 15:36",
-          "title": "Joel Embiid: Posts double-double in return",
-          "summary": "Embiid accumulated 16 points (5-14 FG, 1-4 3Pt, 5-6 FT), 10 rebounds and four assists over 31 minutes during Sunday's 119-117 victory over the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
+          "publishedAt": "12/28 15:59",
+          "title": "Domantas Sabonis: Stuffs stat sheet in loss",
+          "summary": "Sabonis provided 25 points (10-10 FG, 2-2 3Pt, 3-4 FT), 12 rebounds, seven assists and two steals in 29 minutes during Sunday's 122-117 loss to Utah. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
         }
       ]
     },
@@ -4953,19 +4974,6 @@
           "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
           "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-        }
-      ]
-    },
-    "kevin durant": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 21:42",
-          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
-          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
     },
