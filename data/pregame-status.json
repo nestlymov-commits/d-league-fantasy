@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 23:55 (TST)",
+  "updatedAt": "2026-12-29 00:52 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -32,9 +32,9 @@
       "homeScore": null,
       "ts": 1798504200.0,
       "gameEnv": {
-        "overUnder": 223.5,
-        "spread": -4.5,
-        "absSpread": 4.5,
+        "overUnder": 222.5,
+        "spread": -3.5,
+        "absSpread": 3.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -98,18 +98,18 @@
     "NOP": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 223.5,
-      "spread": -4.5,
-      "absSpread": 4.5,
+      "overUnder": 222.5,
+      "spread": -3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "TOR": {
       "opponent": "NOP",
       "isHome": true,
-      "overUnder": 223.5,
-      "spread": -4.5,
-      "absSpread": 4.5,
+      "overUnder": 222.5,
+      "spread": -3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -466,32 +466,32 @@
         "Cade Cunningham"
       ],
       "SG": [
-        "Duncan Robinson",
-        "Kevin Huerter",
         "Isaiah Joe",
+        "Kevin Huerter",
+        "Duncan Robinson",
         "Daniss Jenkins",
         "Chaz Lanier"
       ],
       "SF": [
+        "Duncan Robinson",
         "Ausar Thompson",
         "Isaiah Joe",
         "Ronald Holland II",
-        "Kevin Huerter",
-        "Duncan Robinson"
+        "Kevin Huerter"
       ],
       "PF": [
-        "John Collins",
         "Ausar Thompson",
         "Ronald Holland II",
+        "John Collins",
         "Javonte Green",
         "Isaac Jones"
       ],
       "C": [
-        "Jalen Duren",
+        "John Collins",
         "Paul Reed",
         "Tolu Smith",
-        "John Collins",
-        "Ugonna Onyenso"
+        "Ugonna Onyenso",
+        "Isaac Jones"
       ]
     },
     "GSW": {
@@ -547,8 +547,8 @@
         "Blake Wesley"
       ],
       "SF": [
-        "Jalen Slawson",
         "Kelly Oubre Jr.",
+        "Jalen Slawson",
         "Aaron Nesmith",
         "Johnny Furphy",
         "Jarace Walker"
@@ -1385,10 +1385,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 119,
+    "totalInjuries": 120,
     "playingTodayInjuries": 27,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 140,
+    "hoverIndexedPlayers": 141,
     "lastNightGames": 12,
     "depthChartsCount": 24,
     "oddsGamesCount": 4
@@ -2403,6 +2403,70 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Tyler Nickel",
+      "yahooId": "10625",
+      "nbaTeam": "NYK",
+      "positions": "SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 494,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 00:36",
+      "ts": 1798475760.0,
+      "comment": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors."
+    },
+    {
+      "player": "Dereck Lively II",
+      "yahooId": "10097",
+      "nbaTeam": "DAL",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 726,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 00:06",
+      "ts": 1798473960.0,
+      "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday."
+    },
+    {
+      "player": "Cameron Carr",
+      "yahooId": "10597",
+      "nbaTeam": "LAL",
+      "positions": "SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 455,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/28 23:55",
+      "ts": 1798473300.0,
+      "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
+    },
+    {
+      "player": "Kris Murray",
+      "yahooId": "10119",
+      "nbaTeam": "MEM",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 230,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/28 23:48",
+      "ts": 1798472880.0,
+      "comment": "Murray (back) is out for Sunday's game against the Lakers."
+    },
+    {
       "player": "Baba Miller",
       "yahooId": "10623",
       "nbaTeam": "LAC",
@@ -2547,22 +2611,6 @@
       "comment": "Dieng (finger) won't play in Sunday's game against the Magic."
     },
     {
-      "player": "Kris Murray",
-      "yahooId": "10119",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 230,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 09:14",
-      "ts": 1798420440.0,
-      "comment": "Murray (back) is out for Sunday's game against the Lakers."
-    },
-    {
       "player": "Will Riley",
       "yahooId": "10449",
       "nbaTeam": "WAS",
@@ -2593,22 +2641,6 @@
       "updatedAt": "12/28 08:34",
       "ts": 1798418040.0,
       "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
-    },
-    {
-      "player": "Cameron Carr",
-      "yahooId": "10597",
-      "nbaTeam": "LAL",
-      "positions": "SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 455,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 08:10",
-      "ts": 1798416600.0,
-      "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
     },
     {
       "player": "Alex Caruso",
@@ -2657,22 +2689,6 @@
       "updatedAt": "12/28 05:08",
       "ts": 1798405680.0,
       "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
-    },
-    {
-      "player": "Dereck Lively II",
-      "yahooId": "10097",
-      "nbaTeam": "DAL",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 726,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 02:55",
-      "ts": 1798397700.0,
-      "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday."
     },
     {
       "player": "Taurean Prince",
@@ -4087,6 +4103,55 @@
       },
       "news": []
     },
+    "tyler nickel": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 00:36",
+        "comment": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors."
+      },
+      "news": []
+    },
+    "dereck lively ii": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 00:06",
+        "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday."
+      },
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/28 14:01",
+          "title": "Dereck Lively II On Track For January Return",
+          "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
+          "url": "https://basketball.realgm.com/wiretap/289126/Dereck-Lively-II-On-Track-For-January-Return"
+        }
+      ]
+    },
+    "cameron carr": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/28 23:55",
+        "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
+      },
+      "news": []
+    },
+    "kris murray": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/28 23:48",
+        "comment": "Murray (back) is out for Sunday's game against the Lakers."
+      },
+      "news": []
+    },
     "baba miller": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4177,16 +4242,6 @@
       },
       "news": []
     },
-    "kris murray": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 09:14",
-        "comment": "Murray (back) is out for Sunday's game against the Lakers."
-      },
-      "news": []
-    },
     "will riley": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4204,16 +4259,6 @@
         "playingToday": false,
         "updatedAt": "12/28 08:34",
         "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
-      },
-      "news": []
-    },
-    "cameron carr": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 08:10",
-        "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
       },
       "news": []
     },
@@ -4246,25 +4291,6 @@
         "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
       },
       "news": []
-    },
-    "dereck lively ii": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 02:55",
-        "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday."
-      },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/28 14:01",
-          "title": "Dereck Lively II On Track For January Return",
-          "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
-          "url": "https://basketball.realgm.com/wiretap/289126/Dereck-Lively-II-On-Track-For-January-Return"
-        }
-      ]
     },
     "taurean prince": {
       "pregame": {
