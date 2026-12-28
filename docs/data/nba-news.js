@@ -1,15 +1,33 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 05:51 (TST)",
+  "updatedAt": "2026-12-29 06:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 29,
-  "faHits": 7,
+  "rosteredHits": 30,
+  "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Jonathan Kuminga Expected To Miss 3-4 Weeks With Shoulder Sprain",
+      "summary": "Jonathan Kuminga is expected to be sidelined for three to four weeks with a sprained AC joint in his right shoulder, sources told ESPN. The injury leaves the Minnesota Timberwolves without one of their forwards as they deal with other absences. Kuminga ran int",
+      "url": "https://basketball.realgm.com/wiretap/289134/Jonathan-Kuminga-Expected-To-Miss-3-4-Weeks-With-Shoulder-Sprain",
+      "publishedAt": "12/29 05:19",
+      "ts": 1798492759.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jonathan Kuminga",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Scottie Barnes Resumes On-Court Work In Return From Knee Strain",
@@ -216,96 +234,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "nba"
     },
     {
-      "source": "Rotowire",
-      "title": "Jonathan Kuminga: Out Monday",
-      "summary": "Kuminga (shoulder) has been ruled out for Monday's game at Denver. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jonathan-kuminga-5287",
-      "publishedAt": "12/28 20:09",
-      "ts": 1798459740.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jonathan Kuminga",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Paolo Banchero: Remains without timetable",
-      "summary": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/paolo-banchero-5700",
-      "publishedAt": "12/28 19:22",
-      "ts": 1798456920.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Paolo Banchero",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Scottie Barnes: Resumes on-court activities",
-      "summary": "Barnes (knee) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
-      "publishedAt": "12/28 19:10",
-      "ts": 1798456200.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Scottie Barnes",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kyrie Irving: Still considered day-to-day",
-      "summary": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
-      "publishedAt": "12/28 18:46",
-      "ts": 1798454760.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kyrie Irving",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Amen Thompson: Double-doubles in loss",
-      "summary": "Thompson amassed 11 points (3-6 FG, 0-1 3Pt, 5-6 FT), 10 rebounds, two assists and one steal across 32 minutes before fouling out of Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931",
-      "publishedAt": "12/28 16:48",
-      "ts": 1798447680.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Amen Thompson",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Dereck Lively II On Track For January Return",
       "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
@@ -382,6 +310,24 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Kyrie Irving: Ruled out for Tuesday",
+      "summary": "Irving (left knee injury management) is out for Tuesday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
+      "publishedAt": "12/28 10:51",
+      "ts": 1798426260.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyrie Irving",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
       "summary": "Josh Hart joked that he \"might be playing for free next year\" after Karl-Anthony Towns became the latest New York Knicks star to take a discount on a contract. Hart is now the only Knicks starter eligible for an extension, and he wants one. \"Jalen (Brunson) to",
@@ -406,6 +352,24 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Jalen Johnson: Remains sidelined for Tuesday",
+      "summary": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-johnson-5329",
+      "publishedAt": "12/28 10:30",
+      "ts": 1798425000.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Johnson",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Taylor Jenkins Calls Gary Trent Jr. Release 'Best Decision' For Bucks",
       "summary": "Milwaukee Bucks coach Taylor Jenkins said Sunday that terminating Gary Trent Jr.'s contract was the best move for the franchise. The Bucks released Trent on Friday following the NBA's salary cap circumvention investigation. \"Never easy to say goodbye to anyone",
@@ -421,6 +385,60 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Pascal Siakam: Listed as questionable for Tuesday",
+      "summary": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "publishedAt": "12/28 10:19",
+      "ts": 1798424340.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Pascal Siakam",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Coby White: Ruled out for Tuesday",
+      "summary": "White (groin) won't play Tuesday against the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "publishedAt": "12/28 10:18",
+      "ts": 1798424280.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Naz Reid: Listed probable for Tuesday",
+      "summary": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
+      "publishedAt": "12/28 10:15",
+      "ts": 1798424100.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Naz Reid",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -558,28 +576,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Jazz Waive Kobe Bufkin; Set To Sign Chucky Hepburn",
-      "summary": "The Utah Jazz have waived guard Kobe Bufkin from his two-way contract. Utah is set to sign guard Chucky Hepburn to the now open two-way spot. In 14 G League games with the Salt Lake City Stars, Bufkin averaged 19.9 points, 3.3 rebounds and 4.6 assists per game",
-      "url": "https://basketball.realgm.com/wiretap/289113/Jazz-Waive-Kobe-Bufkin;-Set-To-Sign-Chucky-Hepburn",
-      "publishedAt": "12/27 04:49",
-      "ts": 1798318193.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Chucky Hepburn",
-          "status": "fa",
-          "rank": 566
-        },
-        {
-          "player": "Kobe Bufkin",
-          "status": "fa",
-          "rank": 491
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",
