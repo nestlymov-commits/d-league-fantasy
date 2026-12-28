@@ -1,14 +1,61 @@
 {
-  "updatedAt": "2026-12-28 09:12 (TST)",
+  "updatedAt": "2026-12-28 09:25 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 28,
-  "faHits": 7,
+  "rosteredHits": 29,
+  "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
+      "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
+      "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries",
+      "publishedAt": "12/28 08:50",
+      "ts": 1798419003.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Ausar Thompson",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        },
+        {
+          "player": "John Collins",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
+      "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
+      "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It",
+      "publishedAt": "12/28 08:33",
+      "ts": 1798418021.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 246
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
@@ -553,41 +600,6 @@
           "player": "DeMar DeRozan",
           "status": "fa",
           "rank": 257
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Karl-Anthony Towns, Knicks Agree To Four-Year, $220M Extension",
-      "summary": "Karl-Anthony Towns and the New York Knicks have agreed to a four-year, $220 million extension, his agent, Jessica Holtz of CAA, told ESPN's Shams Charania on Thursday. The deal ends uncertainty about his future and takes a potential trade off the table. Towns ",
-      "url": "https://basketball.realgm.com/wiretap/289100/Karl-Anthony-Towns-Knicks-Agree-To-Four-Year-$220M-Extension",
-      "publishedAt": "12/25 10:11",
-      "ts": 1798164670.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Drew Peterson Waived By Bulls",
-      "summary": "Drew Peterson has been waived by the Chicago Bulls. Peterson appeared in two games with the Bulls this season. Peterson had been playing for the Windy City Bulls of the G League. In 14 G League games, the 6-foot-8 forward has averaged 18.4 points, 7.9 rebounds",
-      "url": "https://basketball.realgm.com/wiretap/289099/Drew-Peterson-Waived-By-Bulls",
-      "publishedAt": "12/25 01:54",
-      "ts": 1798134882.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Drew Peterson",
-          "status": "fa",
-          "rank": 324
         }
       ],
       "scope": "fa"
