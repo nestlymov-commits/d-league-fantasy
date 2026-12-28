@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 11:48 (TST)",
+  "updatedAt": "2026-12-28 12:00 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
-    "finished": 9,
-    "live": 3,
+    "finished": 10,
+    "live": 2,
     "upcoming": 0,
-    "label": "12/27 GAMES · 9 完賽 · 3 進行中 / 共 12 場"
+    "label": "12/27 GAMES · 10 完賽 · 2 進行中 / 共 12 場"
   },
   "playingTeams": [
     "ATL",
@@ -141,10 +141,10 @@
       "away": "MIN",
       "home": "GSW",
       "tipoffTst": "12/28 09:30",
-      "state": "in",
-      "detail": "2:25 - 4th",
-      "awayScore": "101",
-      "homeScore": "100",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "104",
+      "homeScore": "105",
       "ts": 1798421400.0
     },
     {
@@ -153,9 +153,9 @@
       "home": "LAC",
       "tipoffTst": "12/28 10:00",
       "state": "in",
-      "detail": "11:57 - 4th",
-      "awayScore": "89",
-      "homeScore": "85",
+      "detail": "6:15 - 4th",
+      "awayScore": "98",
+      "homeScore": "100",
       "ts": 1798423200.0
     },
     {
@@ -164,9 +164,9 @@
       "home": "LAL",
       "tipoffTst": "12/28 10:00",
       "state": "in",
-      "detail": "3:42 - 3rd",
-      "awayScore": "67",
-      "homeScore": "78",
+      "detail": "10:40 - 4th",
+      "awayScore": "75",
+      "homeScore": "87",
       "ts": 1798423200.0
     }
   ],
@@ -510,7 +510,7 @@
     "totalInjuries": 116,
     "playingTodayInjuries": 102,
     "playingTodayRostered": 39,
-    "hoverIndexedPlayers": 133,
+    "hoverIndexedPlayers": 134,
     "lastNightGames": 8
   },
   "injuries": [
@@ -2390,16 +2390,7 @@
         "updatedAt": "12/28 10:15",
         "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 14:16",
-          "title": "Donovan Clingan: Won't return Sunday",
-          "summary": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
-        }
-      ]
+      "news": []
     },
     "luka dončić": {
       "pregame": {
@@ -2410,14 +2401,6 @@
         "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
       },
       "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/25 12:13",
-          "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
-          "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
-          "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
-        },
         {
           "category": "news",
           "source": "CBS Sports",
@@ -3671,6 +3654,61 @@
       },
       "news": []
     },
+    "karl-anthony towns": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/28 10:33",
+          "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
+          "summary": "Josh Hart joked that he \"might be playing for free next year\" after Karl-Anthony Towns became the latest New York Knicks star to take a discount on a contract. Hart is now the only Knicks starter eligible for an extension, and he wants one. \"Jalen (Brunson) to",
+          "url": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit"
+        },
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/27 05:26",
+          "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
+          "summary": "Karl-Anthony Towns' four-year, $220 million extension with the New York Knicks will rise each season and doesn't have a no trade kicker, a source tells The Athletic. The structure saves the Knicks money in the short term and gives them more flexibility. The de",
+          "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season"
+        }
+      ]
+    },
+    "josh hart": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/28 10:33",
+          "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
+          "summary": "Josh Hart joked that he \"might be playing for free next year\" after Karl-Anthony Towns became the latest New York Knicks star to take a discount on a contract. Hart is now the only Knicks starter eligible for an extension, and he wants one. \"Jalen (Brunson) to",
+          "url": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit"
+        }
+      ]
+    },
+    "gary trent jr.": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/28 10:20",
+          "title": "Taylor Jenkins Calls Gary Trent Jr. Release 'Best Decision' For Bucks",
+          "summary": "Milwaukee Bucks coach Taylor Jenkins said Sunday that terminating Gary Trent Jr.'s contract was the best move for the franchise. The Bucks released Trent on Friday following the NBA's salary cap circumvention investigation. \"Never easy to say goodbye to anyone",
+          "url": "https://basketball.realgm.com/wiretap/289121/Taylor-Jenkins-Calls-Gary-Trent-Jr-Release-Best-Decision-For-Bucks"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/26 06:26",
+          "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
+          "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
+          "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/"
+        }
+      ]
+    },
     "ausar thompson": {
       "pregame": null,
       "news": [
@@ -3681,6 +3719,14 @@
           "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
           "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
           "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries"
+        },
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/27 15:41",
+          "title": "Ausar Thompson: Flirts with triple-double",
+          "summary": "Thompson recorded 10 points (3-13 FG, 4-6 FT), 15 rebounds, nine assists, two blocks and one steal across 37 minutes during Sunday's 104-97 win over Portland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932"
         }
       ]
     },
@@ -3736,84 +3782,42 @@
         }
       ]
     },
-    "trae young": {
+    "jamal murray": {
       "pregame": null,
       "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/27 13:59",
-          "title": "Trae Young: Tallies 16th double-double of season",
-          "summary": "Young finished Sunday's 123-104 loss to Cleveland with 24 points (9-21 FG, 5-11 3Pt, 1-1 FT), five rebounds, 13 assists and one steal across 34 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
-        }
-      ]
-    },
-    "cameron boozer": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/27 13:40",
-          "title": "Cameron Boozer: Rejoining starting five Sunday",
-          "summary": "Boozer will start Sunday's game against the Lakers, Daniel Starkand of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923"
-        }
-      ]
-    },
-    "joel embiid": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 13:34",
-          "title": "Joel Embiid: Will play Sunday",
-          "summary": "Embiid (ankle) is available for Sunday's game against the Clippers, Adam Aaronson of PhillyVoice.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 13:22",
-          "title": "Austin Reaves: Will play Sunday",
-          "summary": "Reaves (illness) is available for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
-        },
         {
           "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
+          "source": "Rotowire",
+          "publishedAt": "12/27 15:37",
+          "title": "Jamal Murray: Goes for 38 in win",
+          "summary": "Murray recorded 38 points (14-25 FG, 4-9 3Pt, 6-7 FT), four rebounds, three assists and two steals in 36 minutes during Sunday's 125-102 win over the Pacers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882"
         }
       ]
     },
-    "karl-anthony towns": {
+    "deni avdija": {
       "pregame": null,
       "news": [
         {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/27 05:26",
-          "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
-          "summary": "Karl-Anthony Towns' four-year, $220 million extension with the New York Knicks will rise each season and doesn't have a no trade kicker, a source tells The Athletic. The structure saves the Knicks money in the short term and gives them more flexibility. The de",
-          "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season"
-        },
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/27 15:34",
+          "title": "Deni Avdija: Poor efficiency continues",
+          "summary": "Avdija totaled 13 points (4-12 FG, 0-4 3Pt, 5-11 FT), nine rebounds, five assists and one block over 35 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152"
+        }
+      ]
+    },
+    "brandon miller": {
+      "pregame": null,
+      "news": [
         {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/27 02:26",
-          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/27 15:21",
+          "title": "Brandon Miller: Scores 33 in win",
+          "summary": "Miller recorded 33 points (10-20 FG, 4-10 3Pt, 9-9 FT), five rebounds and four assists in 36 minutes during Sunday's 129-123 win over the Heat. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896"
         }
       ]
     },
@@ -3869,27 +3873,6 @@
         }
       ]
     },
-    "gary trent jr.": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/26 06:26",
-          "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
-          "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
-          "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/26 05:21",
-          "title": "Gary Trent Jr Signs With Trail Blazers After Release From Bucks",
-          "summary": "Gary Trent Jr. has signed with the Portland Trail Blazers after being waived by the Milwaukee Bucks. The Bucks \"terminated\" the contract of Trent, which will bring their partnership to an end in the wake of the team and player being penalized for cap circumven",
-          "url": "https://basketball.realgm.com/wiretap/289104/Gary-Trent-Jr-Signs-With-Trail-Blazers-After-Release-From-Bucks"
-        }
-      ]
-    },
     "kevin durant": {
       "pregame": null,
       "news": [
@@ -3900,6 +3883,19 @@
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
+        }
+      ]
+    },
+    "austin reaves": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },

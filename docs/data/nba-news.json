@@ -1,14 +1,55 @@
 {
-  "updatedAt": "2026-12-28 11:00 (TST)",
+  "updatedAt": "2026-12-28 12:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 29,
+  "rosteredHits": 28,
   "faHits": 6,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
+      "summary": "Josh Hart joked that he \"might be playing for free next year\" after Karl-Anthony Towns became the latest New York Knicks star to take a discount on a contract. Hart is now the only Knicks starter eligible for an extension, and he wants one. \"Jalen (Brunson) to",
+      "url": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit",
+      "publishedAt": "12/28 10:33",
+      "ts": 1798425236.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        },
+        {
+          "player": "Josh Hart",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Taylor Jenkins Calls Gary Trent Jr. Release 'Best Decision' For Bucks",
+      "summary": "Milwaukee Bucks coach Taylor Jenkins said Sunday that terminating Gary Trent Jr.'s contract was the best move for the franchise. The Bucks released Trent on Friday following the NBA's salary cap circumvention investigation. \"Never easy to say goodbye to anyone",
+      "url": "https://basketball.realgm.com/wiretap/289121/Taylor-Jenkins-Calls-Gary-Trent-Jr-Release-Best-Decision-For-Bucks",
+      "publishedAt": "12/28 10:20",
+      "ts": 1798424403.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Gary Trent Jr.",
+          "status": "fa",
+          "rank": 334
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
@@ -129,69 +170,15 @@
     },
     {
       "source": "Rotowire",
-      "title": "Donovan Clingan: Won't return Sunday",
-      "summary": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "publishedAt": "12/27 14:16",
-      "ts": 1798352160.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Trae Young: Tallies 16th double-double of season",
-      "summary": "Young finished Sunday's 123-104 loss to Cleveland with 24 points (9-21 FG, 5-11 3Pt, 1-1 FT), five rebounds, 13 assists and one steal across 34 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trae-young-4369",
-      "publishedAt": "12/27 13:59",
-      "ts": 1798351140.0,
+      "title": "Ausar Thompson: Flirts with triple-double",
+      "summary": "Thompson recorded 10 points (3-13 FG, 4-6 FT), 15 rebounds, nine assists, two blocks and one steal across 37 minutes during Sunday's 104-97 win over Portland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
+      "publishedAt": "12/27 15:41",
+      "ts": 1798357260.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Trae Young",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cameron Boozer: Rejoining starting five Sunday",
-      "summary": "Boozer will start Sunday's game against the Lakers, Daniel Starkand of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
-      "publishedAt": "12/27 13:40",
-      "ts": 1798350000.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Cameron Boozer",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Joel Embiid: Will play Sunday",
-      "summary": "Embiid (ankle) is available for Sunday's game against the Clippers, Adam Aaronson of PhillyVoice.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "publishedAt": "12/27 13:34",
-      "ts": 1798349640.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Joel Embiid",
+          "player": "Ausar Thompson",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
@@ -201,21 +188,68 @@
     },
     {
       "source": "Rotowire",
-      "title": "Austin Reaves: Will play Sunday",
-      "summary": "Reaves (illness) is available for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
-      "publishedAt": "12/27 13:22",
-      "ts": 1798348920.0,
-      "category": "injury",
+      "title": "Jamal Murray: Goes for 38 in win",
+      "summary": "Murray recorded 38 points (14-25 FG, 4-9 3Pt, 6-7 FT), four rebounds, three assists and two steals in 36 minutes during Sunday's 125-102 win over the Pacers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
+      "publishedAt": "12/27 15:37",
+      "ts": 1798357020.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Austin Reaves",
+          "player": "Jamal Murray",
           "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
+          "teamId": 9,
+          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Deni Avdija: Poor efficiency continues",
+      "summary": "Avdija totaled 13 points (4-12 FG, 0-4 3Pt, 5-11 FT), nine rebounds, five assists and one block over 35 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
+      "publishedAt": "12/27 15:34",
+      "ts": 1798356840.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Deni Avdija",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandon Miller: Scores 33 in win",
+      "summary": "Miller recorded 33 points (10-20 FG, 4-10 3Pt, 9-9 FT), five rebounds and four assists in 36 minutes during Sunday's 129-123 win over the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "publishedAt": "12/27 15:21",
+      "ts": 1798356060.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Miller",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Darius Acuff: Goes for 37 in loss",
+      "summary": "Acuff recorded 37 points (13-24 FG, 4-7 3Pt, 7-8 FT), five assists and one steal in 36 minutes during Sunday's 122-117 loss to the Jazz. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
+      "publishedAt": "12/27 15:19",
+      "ts": 1798355940.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "RealGM",
@@ -562,47 +596,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
-      "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
-      "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion",
-      "publishedAt": "12/25 12:13",
-      "ts": 1798172016.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        },
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "DeMar DeRozan Away From Nuggets As Trade Or Release Explored",
-      "summary": "DeMar DeRozan will remain away from the Denver Nuggets as the two sides work toward a potential separation just 28 games into the season, league sources told ESPN's Shams Charania. The Nuggets have left the next steps up to DeRozan to decide. DeRozan played a ",
-      "url": "https://basketball.realgm.com/wiretap/289101/DeMar-DeRozan-Away-From-Nuggets-As-Trade-Or-Release-Explored",
-      "publishedAt": "12/25 10:13",
-      "ts": 1798164814.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 257
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",
