@@ -1,15 +1,32 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 03:04 (TST)",
+  "updatedAt": "2026-12-29 03:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 29,
-  "faHits": 6,
+  "rosteredHits": 28,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "DeMar DeRozan, Nuggets Part Ways On Contract Release",
+      "summary": "DeMar DeRozan and the Denver Nuggets are parting ways through a contract release, sources told ESPN. The move ends DeRozan's time in Denver after 26 games. DeRozan had been away from the Nuggets since last week while the sides worked toward a separation. Denve",
+      "url": "https://basketball.realgm.com/wiretap/289131/DeMar-DeRozan-Nuggets-Part-Ways-On-Contract-Release",
+      "publishedAt": "12/29 03:16",
+      "ts": 1798485401.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 261
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "CBS Sports",
       "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
@@ -135,6 +152,42 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Paolo Banchero: Remains without timetable",
+      "summary": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/paolo-banchero-5700",
+      "publishedAt": "12/28 19:22",
+      "ts": 1798456920.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Paolo Banchero",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Scottie Barnes: Resumes on-court activities",
+      "summary": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
+      "publishedAt": "12/28 19:10",
+      "ts": 1798456200.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Scottie Barnes",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Kyrie Irving: Still considered day-to-day",
       "summary": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
@@ -183,42 +236,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Lauri Markkanen: Paces Utah in win",
-      "summary": "Markkanen supplied 25 points (7-13 FG, 6-11 3Pt, 5-5 FT), four rebounds, three assists, two blocks and one steal in 38 minutes during Sunday's 122-117 victory over Sacramento. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
-      "publishedAt": "12/28 16:15",
-      "ts": 1798445700.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Lauri Markkanen",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Keyonte George: Double-doubles in victory",
-      "summary": "George produced 21 points (9-23 FG, 1-10 3Pt, 2-2 FT), 14 assists, one rebound and one steal over 38 minutes during Sunday's 122-117 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/keyonte-george-5899",
-      "publishedAt": "12/28 16:12",
-      "ts": 1798445520.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Keyonte George",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -567,34 +584,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Spencer Jones Reaggravated Left Thumb Injury",
-      "summary": "Despite their recent trade to add depth, the Denver Nuggets were down three forwards in their Christmas evening victory at the Golden State Warriors. Rui Hachimura sat out with an illness and DeMar DeRozan is away from the team due to unhappiness with his role",
-      "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury",
-      "publishedAt": "12/26 22:53",
-      "ts": 1798296809.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Rui Hachimura",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        },
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 261
-        },
-        {
-          "player": "Spencer Jones",
-          "status": "fa",
-          "rank": 360
         }
       ],
       "scope": "rostered"
