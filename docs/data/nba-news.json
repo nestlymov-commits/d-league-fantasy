@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 09:25 (TST)",
+  "updatedAt": "2026-12-28 11:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -129,15 +129,15 @@
     },
     {
       "source": "Rotowire",
-      "title": "Jalen Brunson: Returns to Sunday's contest",
-      "summary": "Brunson (undisclosed) returned and started the second half of Sunday's game against the Nets, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/27 12:41",
-      "ts": 1798346460.0,
-      "category": "news",
+      "title": "Donovan Clingan: Won't return Sunday",
+      "summary": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
+      "publishedAt": "12/27 14:16",
+      "ts": 1798352160.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Jalen Brunson",
+          "player": "Donovan Clingan",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
@@ -147,15 +147,33 @@
     },
     {
       "source": "Rotowire",
-      "title": "Stephen Curry: Available Sunday",
-      "summary": "Curry (elbow) is available for Sunday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/27 12:36",
-      "ts": 1798346160.0,
-      "category": "injury",
+      "title": "Trae Young: Tallies 16th double-double of season",
+      "summary": "Young finished Sunday's 123-104 loss to Cleveland with 24 points (9-21 FG, 5-11 3Pt, 1-1 FT), five rebounds, 13 assists and one steal across 34 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trae-young-4369",
+      "publishedAt": "12/27 13:59",
+      "ts": 1798351140.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Stephen Curry",
+          "player": "Trae Young",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cameron Boozer: Rejoining starting five Sunday",
+      "summary": "Boozer will start Sunday's game against the Lakers, Daniel Starkand of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
+      "publishedAt": "12/27 13:40",
+      "ts": 1798350000.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Cameron Boozer",
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
@@ -165,47 +183,29 @@
     },
     {
       "source": "Rotowire",
-      "title": "Jalen Brunson: Heads to locker room Sunday",
-      "summary": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/27 12:16",
-      "ts": 1798344960.0,
+      "title": "Joel Embiid: Will play Sunday",
+      "summary": "Embiid (ankle) is available for Sunday's game against the Clippers, Adam Aaronson of PhillyVoice.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
+      "publishedAt": "12/27 13:34",
+      "ts": 1798349640.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Jalen Brunson",
+          "player": "Joel Embiid",
           "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Luka Doncic: Sidelined again Sunday",
-      "summary": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/27 12:11",
-      "ts": 1798344660.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Austin Reaves: Questionable vs. Memphis",
-      "summary": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+      "title": "Austin Reaves: Will play Sunday",
+      "summary": "Reaves (illness) is available for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
-      "publishedAt": "12/27 12:07",
-      "ts": 1798344420.0,
+      "publishedAt": "12/27 13:22",
+      "ts": 1798348920.0,
       "category": "injury",
       "matchedPlayers": [
         {
