@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 05:44 (TST)",
+  "updatedAt": "2026-12-29 06:29 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -172,10 +172,10 @@
     "ATL": {
       "PG": [
         "Kingston Flemings",
+        "CJ McCollum",
         "RayJ Dennis",
         "Nickeil Alexander-Walker",
-        "Dyson Daniels",
-        "CJ McCollum"
+        "Dyson Daniels"
       ],
       "SG": [
         "Nickeil Alexander-Walker",
@@ -645,23 +645,23 @@
       "PG": [
         "Ryan Rollins",
         "Brayden Burries",
-        "Caris LeVert",
         "Kasparas Jakučionis",
+        "Caris LeVert",
         "Cormac Ryan"
       ],
       "SG": [
         "Tyler Herro",
-        "AJ Green",
         "Kasparas Jakučionis",
+        "AJ Green",
         "Brayden Burries",
         "Caris LeVert"
       ],
       "SF": [
         "Jaime Jaquez Jr.",
+        "AJ Green",
         "Nate Ament",
-        "Caris LeVert",
         "Ousmane Dieng",
-        "AJ Green"
+        "Kasparas Jakučionis"
       ],
       "PF": [
         "Kyle Kuzma",
@@ -672,8 +672,8 @@
       ],
       "C": [
         "Kel'el Ware",
-        "Pete Nance",
         "Jericho Sims",
+        "Pete Nance",
         "Ousmane Dieng",
         "Bogoljub Marković"
       ]
@@ -776,16 +776,16 @@
       ],
       "PF": [
         "Alex Caruso",
-        "Jaylin Williams",
         "Aday Mara",
         "Kenrich Williams",
-        "Nique Clifford"
+        "Nique Clifford",
+        "Micah Peavy"
       ],
       "C": [
         "Isaiah Hartenstein",
         "Aday Mara",
-        "Jaylin Williams",
         "Kenrich Williams",
+        "Jaylin Williams",
         "Thomas Sorber"
       ]
     },
@@ -801,8 +801,8 @@
         "Desmond Bane",
         "Kevin Porter Jr.",
         "Anthony Black",
-        "Jamal Cain",
-        "Jase Richardson"
+        "Jevon Carter",
+        "Jamal Cain"
       ],
       "SF": [
         "Tristan da Silva",
@@ -852,8 +852,8 @@
         "Miles Bridges",
         "Ryan Dunn",
         "Dillon Brooks",
-        "Jordan Goodwin",
-        "Koa Peat"
+        "Rasheer Fleming",
+        "Jordan Goodwin"
       ],
       "C": [
         "Khaman Maluach",
@@ -880,10 +880,10 @@
       ],
       "SF": [
         "Toumani Camara",
+        "Gary Trent Jr.",
         "Jrue Holiday",
         "Sidy Cissoko",
-        "Deni Avdija",
-        "Chris Youngblood"
+        "Deni Avdija"
       ],
       "PF": [
         "Deni Avdija",
@@ -895,9 +895,9 @@
       "C": [
         "Donovan Clingan",
         "Robert Williams III",
+        "Micah Potter",
         "Branden Carlson",
-        "Yang Hansen",
-        "Micah Potter"
+        "Yang Hansen"
       ]
     },
     "SAS": {
@@ -939,15 +939,15 @@
     "TOR": {
       "PG": [
         "Immanuel Quickley",
-        "Ja'Kobe Walter",
         "Jamal Shead",
+        "Ja'Kobe Walter",
         "Malachi Smith",
         "Jaden Bradley"
       ],
       "SG": [
-        "Jamal Shead",
-        "Alijah Martin",
         "Ja'Kobe Walter",
+        "Alijah Martin",
+        "Jamal Shead",
         "RJ Barrett",
         "Malachi Smith"
       ],
@@ -959,8 +959,8 @@
         "Scottie Barnes"
       ],
       "PF": [
-        "Allen Graves",
         "Collin Murray-Boyles",
+        "Allen Graves",
         "Jamison Battle",
         "Kyle Anderson",
         "RJ Barrett"
@@ -993,14 +993,14 @@
         "Ace Bailey",
         "Brice Sensabaugh",
         "Svi Mykhailiuk",
-        "Josh Green"
+        "Josh Okogie"
       ],
       "PF": [
         "Jaren Jackson Jr.",
         "Brice Sensabaugh",
-        "Kyle Filipowski",
         "Lauri Markkanen",
-        "Josh Okogie"
+        "Josh Okogie",
+        "Ace Bailey"
       ],
       "C": [
         "Jusuf Nurkić",
@@ -1013,30 +1013,30 @@
     "WAS": {
       "PG": [
         "Trae Young",
-        "Tre Johnson",
         "Bub Carrington",
+        "Tre Johnson",
         "Tre Mann"
       ],
       "SG": [
         "Kyshawn George",
-        "Bilal Coulibaly",
         "Tre Johnson",
+        "Bilal Coulibaly",
         "Will Riley",
         "Bub Carrington"
       ],
       "SF": [
         "AJ Dybantsa",
-        "Khris Middleton",
         "Bilal Coulibaly",
         "Will Riley",
-        "Kyshawn George"
+        "Kyshawn George",
+        "Tre Johnson"
       ],
       "PF": [
         "Anthony Davis",
         "Will Riley",
-        "Khris Middleton",
         "AJ Dybantsa",
-        "Bilal Coulibaly"
+        "Bilal Coulibaly",
+        "Khris Middleton"
       ],
       "C": [
         "Alex Sarr",
@@ -1384,10 +1384,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 118,
+    "totalInjuries": 117,
     "playingTodayInjuries": 26,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 137,
+    "hoverIndexedPlayers": 136,
     "lastNightGames": 12,
     "depthChartsCount": 24,
     "oddsGamesCount": 4
@@ -1810,6 +1810,70 @@
       "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
     },
     {
+      "player": "CJ McCollum",
+      "yahooId": "5161",
+      "nbaTeam": "ATL",
+      "positions": "PG,SG",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 112,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 06:17",
+      "ts": 1798496220.0,
+      "comment": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls."
+    },
+    {
+      "player": "Coby White",
+      "yahooId": "6169",
+      "nbaTeam": "CHA",
+      "positions": "PG,SG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 119,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 06:17",
+      "ts": 1798496220.0,
+      "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+    },
+    {
+      "player": "Naz Reid",
+      "yahooId": "6253",
+      "nbaTeam": "CHA",
+      "positions": "PF,C",
+      "owner": "Booker能吧",
+      "teamId": 3,
+      "isAvailable": false,
+      "rank": 158,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 06:15",
+      "ts": 1798496100.0,
+      "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
+    },
+    {
+      "player": "Darius Garland",
+      "yahooId": "6167",
+      "nbaTeam": "LAC",
+      "positions": "PG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 142,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 06:06",
+      "ts": 1798495560.0,
+      "comment": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
+    },
+    {
       "player": "Jaime Jaquez Jr.",
       "yahooId": "10092",
       "nbaTeam": "MIL",
@@ -1874,22 +1938,6 @@
       "comment": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports."
     },
     {
-      "player": "CJ McCollum",
-      "yahooId": "5161",
-      "nbaTeam": "ATL",
-      "positions": "PG,SG",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 112,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 23:34",
-      "ts": 1798472040.0,
-      "comment": "Atlanta recalled McCollum (calf) from the G League's College Park Skyhawks on Sunday."
-    },
-    {
       "player": "LeBron James",
       "yahooId": "3704",
       "nbaTeam": "PHI",
@@ -1922,22 +1970,6 @@
       "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver."
     },
     {
-      "player": "Darius Garland",
-      "yahooId": "6167",
-      "nbaTeam": "LAC",
-      "positions": "PG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 142,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:28",
-      "ts": 1798471680.0,
-      "comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia."
-    },
-    {
       "player": "Aaron Nesmith",
       "yahooId": "6406",
       "nbaTeam": "IND",
@@ -1952,22 +1984,6 @@
       "updatedAt": "12/28 23:28",
       "ts": 1798471680.0,
       "comment": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
-    },
-    {
-      "player": "Brandon Ingram",
-      "yahooId": "5601",
-      "nbaTeam": "LAC",
-      "positions": "SG,SF,PF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 186,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:28",
-      "ts": 1798471680.0,
-      "comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers."
     },
     {
       "player": "Victor Wembanyama",
@@ -2048,38 +2064,6 @@
       "updatedAt": "12/28 23:18",
       "ts": 1798471080.0,
       "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
-    },
-    {
-      "player": "Coby White",
-      "yahooId": "6169",
-      "nbaTeam": "CHA",
-      "positions": "PG,SG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 119,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:18",
-      "ts": 1798471080.0,
-      "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
-    },
-    {
-      "player": "Naz Reid",
-      "yahooId": "6253",
-      "nbaTeam": "CHA",
-      "positions": "PF,C",
-      "owner": "Booker能吧",
-      "teamId": 3,
-      "isAvailable": false,
-      "rank": 158,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:18",
-      "ts": 1798471080.0,
-      "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat."
     },
     {
       "player": "Donovan Clingan",
@@ -2402,6 +2386,54 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Corey Kispert",
+      "yahooId": "6557",
+      "nbaTeam": "ATL",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 244,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 06:20",
+      "ts": 1798496400.0,
+      "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
+    },
+    {
+      "player": "Isaiah Jackson",
+      "yahooId": "6564",
+      "nbaTeam": "LAC",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 178,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 06:09",
+      "ts": 1798495740.0,
+      "comment": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com."
+    },
+    {
+      "player": "Baba Miller",
+      "yahooId": "10623",
+      "nbaTeam": "LAC",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 311,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 06:07",
+      "ts": 1798495620.0,
+      "comment": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
+    },
+    {
       "player": "Kyle Kuzma",
       "yahooId": "5840",
       "nbaTeam": "MIL",
@@ -2514,22 +2546,6 @@
       "comment": "Murray (back) is out for Sunday's game against the Lakers."
     },
     {
-      "player": "Baba Miller",
-      "yahooId": "10623",
-      "nbaTeam": "LAC",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 311,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:30",
-      "ts": 1798471800.0,
-      "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports."
-    },
-    {
       "player": "Johnny Furphy",
       "yahooId": "10305",
       "nbaTeam": "IND",
@@ -2544,22 +2560,6 @@
       "updatedAt": "12/28 23:28",
       "ts": 1798471680.0,
       "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports."
-    },
-    {
-      "player": "Corey Kispert",
-      "yahooId": "6557",
-      "nbaTeam": "ATL",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 244,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:27",
-      "ts": 1798471620.0,
-      "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
     },
     {
       "player": "Jordan McLaughlin",
@@ -2688,22 +2688,6 @@
       "updatedAt": "12/28 07:21",
       "ts": 1798413660.0,
       "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
-    },
-    {
-      "player": "Isaiah Jackson",
-      "yahooId": "6564",
-      "nbaTeam": "LAC",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 178,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 05:23",
-      "ts": 1798406580.0,
-      "comment": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia."
     },
     {
       "player": "Quinten Post",
@@ -3612,6 +3596,46 @@
       },
       "news": []
     },
+    "cj mccollum": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 06:17",
+        "comment": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls."
+      },
+      "news": []
+    },
+    "coby white": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 06:17",
+        "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+      },
+      "news": []
+    },
+    "naz reid": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 06:15",
+        "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
+      },
+      "news": []
+    },
+    "darius garland": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 06:06",
+        "comment": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
+      },
+      "news": []
+    },
     "jaime jaquez jr.": {
       "pregame": {
         "status": "Out",
@@ -3678,16 +3702,6 @@
         }
       ]
     },
-    "cj mccollum": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 23:34",
-        "comment": "Atlanta recalled McCollum (calf) from the G League's College Park Skyhawks on Sunday."
-      },
-      "news": []
-    },
     "lebron james": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3725,16 +3739,6 @@
       },
       "news": []
     },
-    "darius garland": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:28",
-        "comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia."
-      },
-      "news": []
-    },
     "aaron nesmith": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3742,16 +3746,6 @@
         "playingToday": false,
         "updatedAt": "12/28 23:28",
         "comment": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
-      },
-      "news": []
-    },
-    "brandon ingram": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:28",
-        "comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers."
       },
       "news": []
     },
@@ -3837,26 +3831,6 @@
         "playingToday": false,
         "updatedAt": "12/28 23:18",
         "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
-      },
-      "news": []
-    },
-    "coby white": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:18",
-        "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
-      },
-      "news": []
-    },
-    "naz reid": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:18",
-        "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat."
       },
       "news": []
     },
@@ -4069,6 +4043,36 @@
       },
       "news": []
     },
+    "corey kispert": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 06:20",
+        "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
+      },
+      "news": []
+    },
+    "isaiah jackson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 06:09",
+        "comment": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com."
+      },
+      "news": []
+    },
+    "baba miller": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 06:07",
+        "comment": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
+      },
+      "news": []
+    },
     "kyle kuzma": {
       "pregame": {
         "status": "Out",
@@ -4148,16 +4152,6 @@
       },
       "news": []
     },
-    "baba miller": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:30",
-        "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports."
-      },
-      "news": []
-    },
     "johnny furphy": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4165,16 +4159,6 @@
         "playingToday": false,
         "updatedAt": "12/28 23:28",
         "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports."
-      },
-      "news": []
-    },
-    "corey kispert": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:27",
-        "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
       },
       "news": []
     },
@@ -4255,16 +4239,6 @@
         "playingToday": false,
         "updatedAt": "12/28 07:21",
         "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
-      },
-      "news": []
-    },
-    "isaiah jackson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 05:23",
-        "comment": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia."
       },
       "news": []
     },
