@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 17:17 (TST)",
+  "updatedAt": "2026-12-28 17:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -57,7 +57,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Jarace Walker",
           "status": "fa",
-          "rank": 362
+          "rank": 353
         }
       ],
       "scope": "fa"
@@ -80,7 +80,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gui Santos",
           "status": "fa",
-          "rank": 252
+          "rank": 240
         }
       ],
       "scope": "rostered"
@@ -121,7 +121,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 334
+          "rank": 332
         }
       ],
       "scope": "fa"
@@ -168,7 +168,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 246
+          "rank": 243
         }
       ],
       "scope": "rostered"
@@ -203,7 +203,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 257
+          "rank": 261
         }
       ],
       "scope": "fa"
@@ -382,12 +382,12 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Chucky Hepburn",
           "status": "fa",
-          "rank": 565
+          "rank": 566
         },
         {
           "player": "Kobe Bufkin",
           "status": "fa",
-          "rank": 488
+          "rank": 491
         }
       ],
       "scope": "fa"
@@ -482,12 +482,12 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 257
+          "rank": 261
         },
         {
           "player": "Spencer Jones",
           "status": "fa",
-          "rank": 356
+          "rank": 360
         }
       ],
       "scope": "rostered"
@@ -582,7 +582,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 334
+          "rank": 332
         }
       ],
       "scope": "fa"
@@ -750,7 +750,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 334
+          "rank": 332
         }
       ],
       "scope": "fa"
