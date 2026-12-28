@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 09:51 (TST)",
+  "updatedAt": "2026-12-28 10:43 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
-    "finished": 6,
+    "finished": 8,
     "live": 4,
-    "upcoming": 2,
-    "label": "12/27 GAMES · 6 完賽 · 4 進行中 / 共 12 場"
+    "upcoming": 0,
+    "label": "12/27 GAMES · 8 完賽 · 4 進行中 / 共 12 場"
   },
   "playingTeams": [
     "ATL",
@@ -108,10 +108,10 @@
       "away": "POR",
       "home": "DET",
       "tipoffTst": "12/28 08:00",
-      "state": "in",
-      "detail": "3:36 - 3rd",
-      "awayScore": "54",
-      "homeScore": "83",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "97",
+      "homeScore": "104",
       "ts": 1798416000.0
     },
     {
@@ -119,10 +119,10 @@
       "away": "ATL",
       "home": "SAS",
       "tipoffTst": "12/28 08:00",
-      "state": "in",
-      "detail": "9:30 - 4th",
-      "awayScore": "74",
-      "homeScore": "105",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "96",
+      "homeScore": "132",
       "ts": 1798416000.0
     },
     {
@@ -131,9 +131,9 @@
       "home": "DEN",
       "tipoffTst": "12/28 09:00",
       "state": "in",
-      "detail": "8:00 - 2nd",
-      "awayScore": "28",
-      "homeScore": "40",
+      "detail": "3:01 - 3rd",
+      "awayScore": "68",
+      "homeScore": "80",
       "ts": 1798419600.0
     },
     {
@@ -142,9 +142,9 @@
       "home": "GSW",
       "tipoffTst": "12/28 09:30",
       "state": "in",
-      "detail": "7:35 - 1st",
-      "awayScore": "7",
-      "homeScore": "11",
+      "detail": "Halftime",
+      "awayScore": "48",
+      "homeScore": "55",
       "ts": 1798421400.0
     },
     {
@@ -152,10 +152,10 @@
       "away": "PHI",
       "home": "LAC",
       "tipoffTst": "12/28 10:00",
-      "state": "pre",
-      "detail": "12/27 - 9:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "7:01 - 2nd",
+      "awayScore": "43",
+      "homeScore": "41",
       "ts": 1798423200.0
     },
     {
@@ -163,10 +163,10 @@
       "away": "MEM",
       "home": "LAL",
       "tipoffTst": "12/28 10:00",
-      "state": "pre",
-      "detail": "12/27 - 9:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "10:43 - 2nd",
+      "awayScore": "34",
+      "homeScore": "25",
       "ts": 1798423200.0
     }
   ],
@@ -507,13 +507,29 @@
     ]
   },
   "summary": {
-    "totalInjuries": 114,
-    "playingTodayInjuries": 100,
-    "playingTodayRostered": 37,
-    "hoverIndexedPlayers": 129,
+    "totalInjuries": 115,
+    "playingTodayInjuries": 101,
+    "playingTodayRostered": 38,
+    "hoverIndexedPlayers": 130,
     "lastNightGames": 8
   },
   "injuries": [
+    {
+      "player": "Donovan Clingan",
+      "yahooId": "10285",
+      "nbaTeam": "POR",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 28,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 10:15",
+      "ts": 1798424100.0,
+      "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
+    },
     {
       "player": "Luka Dončić",
       "yahooId": "6014",
@@ -2340,6 +2356,16 @@
     }
   ],
   "hoverByPlayer": {
+    "donovan clingan": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 10:15",
+        "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
+      },
+      "news": []
+    },
     "luka dončić": {
       "pregame": {
         "status": "Out",
