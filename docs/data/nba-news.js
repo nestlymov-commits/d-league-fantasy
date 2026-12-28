@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 12:11 (TST)",
+  "updatedAt": "2026-12-28 13:24 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 28,
+  "rosteredHits": 29,
   "faHits": 6,
   "items": [
     {
@@ -171,6 +171,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Tyrese Maxey: Goes for 39 in win",
+      "summary": "Maxey recorded 39 points (15-24 FG, 7-14 3Pt, 2-2 FT), eight assists, five rebounds, three steals and one block in 38 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
+      "publishedAt": "12/27 16:52",
+      "ts": 1798361520.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Tyrese Maxey",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Austin Reaves: Goes for 40 in win",
+      "summary": "Reaves recorded 40 points (14-22 FG, 4-8 3Pt, 8-9 FT), nine assists, three rebounds and one steal in 36 minutes during Sunday's 110-98 win over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
+      "publishedAt": "12/27 16:47",
+      "ts": 1798361220.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Austin Reaves",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephen Curry: Suffers knee hyperextension",
+      "summary": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/27 16:32",
+      "ts": 1798360320.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Ausar Thompson: Flirts with triple-double",
       "summary": "Thompson recorded 10 points (3-13 FG, 4-6 FT), 15 rebounds, nine assists, two blocks and one steal across 37 minutes during Sunday's 104-97 win over Portland. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
@@ -204,53 +258,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Deni Avdija: Poor efficiency continues",
-      "summary": "Avdija totaled 13 points (4-12 FG, 0-4 3Pt, 5-11 FT), nine rebounds, five assists and one block over 35 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
-      "publishedAt": "12/27 15:34",
-      "ts": 1798356840.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Deni Avdija",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Miller: Scores 33 in win",
-      "summary": "Miller recorded 33 points (10-20 FG, 4-10 3Pt, 9-9 FT), five rebounds and four assists in 36 minutes during Sunday's 129-123 win over the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
-      "publishedAt": "12/27 15:21",
-      "ts": 1798356060.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Miller",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Darius Acuff: Goes for 37 in loss",
-      "summary": "Acuff recorded 37 points (13-24 FG, 4-7 3Pt, 7-8 FT), five assists and one steal in 36 minutes during Sunday's 122-117 loss to the Jazz. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
-      "publishedAt": "12/27 15:19",
-      "ts": 1798355940.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
