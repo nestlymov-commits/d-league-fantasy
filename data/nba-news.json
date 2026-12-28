@@ -1,14 +1,89 @@
 {
-  "updatedAt": "2026-12-28 13:24 (TST)",
+  "updatedAt": "2026-12-28 15:31 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 41,
+  "totalItems": 42,
   "rosteredHits": 29,
-  "faHits": 6,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Dereck Lively II On Track For January Return",
+      "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
+      "url": "https://basketball.realgm.com/wiretap/289126/Dereck-Lively-II-On-Track-For-January-Return",
+      "publishedAt": "12/28 14:01",
+      "ts": 1798437690.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Dereck Lively II",
+          "status": "fa",
+          "rank": 726
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Jazz Not 'Discouraging' Trade Discussions Involving Lauri Markkanen",
+      "summary": "The Utah Jazz are not actively \"discouraging\" trade discussions involving Lauri Markkanen, sources told Marc Stein of The Stein Line. Stein adds that the Jazz have also yet to officially open up trade talks for Markkanen. Markkanen has missed time this season ",
+      "url": "https://basketball.realgm.com/wiretap/289125/Jazz-Not-Discouraging-Trade-Discussions-Involving-Lauri-Markkanen",
+      "publishedAt": "12/28 13:53",
+      "ts": 1798437237.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Lauri Markkanen",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Pacers Looking To Upgrade Center Depth",
+      "summary": "The Indiana Pacers are looking to upgrade their center depth ahead of the trade deadline, according to Marc Stein of The Stein Line. Stein reported earlier in December that the team was interested in trading for a veteran wing, with Jarace Walker and Ben Shepp",
+      "url": "https://basketball.realgm.com/wiretap/289124/Pacers-Looking-To-Upgrade-Center-Depth",
+      "publishedAt": "12/28 13:38",
+      "ts": 1798436288.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Jarace Walker",
+          "status": "fa",
+          "rank": 362
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Jonathan Kuminga Leaves Wolves' Loss With Shoulder Injury",
+      "summary": "Jonathan Kuminga left the Minnesota Timberwolves' 105-104 loss to the Golden State Warriors on Sunday night with a right shoulder injury. Kuminga ran into Gui Santos while navigating a screen in the third quarter before grabbing his shoulder. Kuminga had 11 po",
+      "url": "https://basketball.realgm.com/wiretap/289123/Jonathan-Kuminga-Leaves-Wolves-Loss-With-Shoulder-Injury",
+      "publishedAt": "12/28 13:29",
+      "ts": 1798435775.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jonathan Kuminga",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        },
+        {
+          "player": "Gui Santos",
+          "status": "fa",
+          "rank": 252
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
@@ -495,24 +570,6 @@
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "LeBron James Considered Retirement Before Signing With 76ers",
-      "summary": "LeBron James considered retiring after a frustrating final season with the Los Angeles Lakers before he signed with the Philadelphia 76ers during the 2026 offseason, according to people in his inner circle who spoke to The New Yorker. \"He was saying he was don",
-      "url": "https://basketball.realgm.com/wiretap/289106/LeBron-James-Considered-Retirement-Before-Signing-With-76ers",
-      "publishedAt": "12/26 07:02",
-      "ts": 1798239768.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
       "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
@@ -520,23 +577,6 @@
       "publishedAt": "12/26 06:26",
       "ts": 1798237584.0,
       "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 334
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Gary Trent Jr Signs With Trail Blazers After Release From Bucks",
-      "summary": "Gary Trent Jr. has signed with the Portland Trail Blazers after being waived by the Milwaukee Bucks. The Bucks \"terminated\" the contract of Trent, which will bring their partnership to an end in the wake of the team and player being penalized for cap circumven",
-      "url": "https://basketball.realgm.com/wiretap/289104/Gary-Trent-Jr-Signs-With-Trail-Blazers-After-Release-From-Bucks",
-      "publishedAt": "12/26 05:21",
-      "ts": 1798233685.0,
-      "category": "transaction",
       "matchedPlayers": [
         {
           "player": "Gary Trent Jr.",
@@ -582,24 +622,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
-      "summary": "Anthony Edwards has started on-court workouts and is looking to return sometime in mid-to-late January, sources told Shams Charania of ESPN. Edwards, who last played on October 26, underwent a minimally invasive procedure to alleviate right knee pain on Octobe",
-      "url": "https://basketball.realgm.com/wiretap/289103/Anthony-Edwards-Starts-On-Court-Workouts-Targets-Mid-To-Late-January-Return",
-      "publishedAt": "12/25 15:12",
-      "ts": 1798182727.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Edwards",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"

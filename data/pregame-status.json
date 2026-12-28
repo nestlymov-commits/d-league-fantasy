@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 15:23 (TST)",
+  "updatedAt": "2026-12-28 15:31 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -406,7 +406,7 @@
     "totalInjuries": 119,
     "playingTodayInjuries": 27,
     "playingTodayRostered": 9,
-    "hoverIndexedPlayers": 134,
+    "hoverIndexedPlayers": 137,
     "lastNightGames": 12
   },
   "injuries": [
@@ -2351,7 +2351,16 @@
         "updatedAt": "12/28 11:12",
         "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/28 13:29",
+          "title": "Jonathan Kuminga Leaves Wolves' Loss With Shoulder Injury",
+          "summary": "Jonathan Kuminga left the Minnesota Timberwolves' 105-104 loss to the Golden State Warriors on Sunday night with a right shoulder injury. Kuminga ran into Gui Santos while navigating a screen in the third quarter before grabbing his shoulder. Kuminga had 11 po",
+          "url": "https://basketball.realgm.com/wiretap/289123/Jonathan-Kuminga-Leaves-Wolves-Loss-With-Shoulder-Injury"
+        }
+      ]
     },
     "rui hachimura": {
       "pregame": {
@@ -2401,14 +2410,6 @@
         "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
       },
       "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/25 15:12",
-          "title": "Anthony Edwards Starts On-Court Workouts, Targets Mid-To-Late January Return",
-          "summary": "Anthony Edwards has started on-court workouts and is looking to return sometime in mid-to-late January, sources told Shams Charania of ESPN. Edwards, who last played on October 26, underwent a minimally invasive procedure to alleviate right knee pain on Octobe",
-          "url": "https://basketball.realgm.com/wiretap/289103/Anthony-Edwards-Starts-On-Court-Workouts-Targets-Mid-To-Late-January-Return"
-        },
         {
           "category": "news",
           "source": "CBS Sports",
@@ -3232,7 +3233,16 @@
         "updatedAt": "12/28 02:55",
         "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday."
       },
-      "news": []
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/28 14:01",
+          "title": "Dereck Lively II On Track For January Return",
+          "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
+          "url": "https://basketball.realgm.com/wiretap/289126/Dereck-Lively-II-On-Track-For-January-Return"
+        }
+      ]
     },
     "taurean prince": {
       "pregame": {
@@ -3653,6 +3663,45 @@
         "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
       },
       "news": []
+    },
+    "lauri markkanen": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/28 13:53",
+          "title": "Jazz Not 'Discouraging' Trade Discussions Involving Lauri Markkanen",
+          "summary": "The Utah Jazz are not actively \"discouraging\" trade discussions involving Lauri Markkanen, sources told Marc Stein of The Stein Line. Stein adds that the Jazz have also yet to officially open up trade talks for Markkanen. Markkanen has missed time this season ",
+          "url": "https://basketball.realgm.com/wiretap/289125/Jazz-Not-Discouraging-Trade-Discussions-Involving-Lauri-Markkanen"
+        }
+      ]
+    },
+    "jarace walker": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/28 13:38",
+          "title": "Pacers Looking To Upgrade Center Depth",
+          "summary": "The Indiana Pacers are looking to upgrade their center depth ahead of the trade deadline, according to Marc Stein of The Stein Line. Stein reported earlier in December that the team was interested in trading for a veteran wing, with Jarace Walker and Ben Shepp",
+          "url": "https://basketball.realgm.com/wiretap/289124/Pacers-Looking-To-Upgrade-Center-Depth"
+        }
+      ]
+    },
+    "gui santos": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/28 13:29",
+          "title": "Jonathan Kuminga Leaves Wolves' Loss With Shoulder Injury",
+          "summary": "Jonathan Kuminga left the Minnesota Timberwolves' 105-104 loss to the Golden State Warriors on Sunday night with a right shoulder injury. Kuminga ran into Gui Santos while navigating a screen in the third quarter before grabbing his shoulder. Kuminga had 11 po",
+          "url": "https://basketball.realgm.com/wiretap/289123/Jonathan-Kuminga-Leaves-Wolves-Loss-With-Shoulder-Injury"
+        }
+      ]
     },
     "karl-anthony towns": {
       "pregame": null,

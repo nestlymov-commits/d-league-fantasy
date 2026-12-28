@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 9,
     "completedWeeks": 8,
-    "lastUpdated": "2026-12-28 14:49 (TST)",
+    "lastUpdated": "2026-12-28 15:30 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-28 14:49 (TST)",
-    "matchupsUpdatedAt": "2026-12-28 14:49 (TST)"
+    "statusNote": "Week 9 進行中｜對戰比分同步：2026-12-28 15:30 (TST)",
+    "matchupsUpdatedAt": "2026-12-28 15:30 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -702,7 +702,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "4612",
           "nbaTeam": "GSW",
           "positions": "PG",
-          "status": null,
+          "status": "O",
           "isKeeper": false,
           "rank": 4,
           "preRank": 9,
@@ -10211,7 +10211,7 @@ window.__DLEAGUE_DATA__ = {
     }
   ],
   "faPool": {
-    "updatedAt": "2026-12-28 11:59 (TST)",
+    "updatedAt": "2026-12-28 15:30 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -10752,7 +10752,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "W (Dec 29)",
         "rank": 177,
-        "pctRos": 22,
+        "pctRos": 21,
         "fgm": 4.0,
         "fga": 6.2,
         "fgPct": 0.644,
@@ -10821,7 +10821,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 181,
-        "pctRos": 20,
+        "pctRos": 19,
         "fgm": 2.0,
         "fga": 2.9,
         "fgPct": 0.702,
@@ -11557,7 +11557,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 230,
-        "pctRos": 3,
+        "pctRos": 2,
         "fgm": 2.3,
         "fga": 5.8,
         "fgPct": 0.402,
@@ -11899,7 +11899,7 @@ window.__DLEAGUE_DATA__ = {
         "yahooId": "5069",
         "nbaTeam": "GSW",
         "positions": "PF,C",
-        "status": null,
+        "status": "O",
         "availability": "FA",
         "rank": 246,
         "pctRos": 21,
