@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 23:59 (TST)",
+  "updatedAt": "2026-12-29 01:03 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -135,90 +135,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Desmond Bane: Hits three triples in win",
-      "summary": "Bane ended Sunday's 113-92 win over Milwaukee with 19 points (6-11 FG, 3-8 3Pt, 4-4 FT), three rebounds, three assists and one steal in 29 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-      "publishedAt": "12/28 15:49",
-      "ts": 1798444140.0,
+      "title": "Amen Thompson: Double-doubles in loss",
+      "summary": "Thompson amassed 11 points (3-6 FG, 0-1 3Pt, 5-6 FT), 10 rebounds, two assists and one steal across 32 minutes before fouling out of Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931",
+      "publishedAt": "12/28 16:48",
+      "ts": 1798447680.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Desmond Bane",
+          "player": "Amen Thompson",
           "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Walker Kessler: Grabs 11 boards, blocks four shots",
-      "summary": "Kessler chipped in five points (2-4 FG, 1-2 FT), 11 rebounds, three assists and four blocks over 34 minutes during Sunday's 110-98 victory over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
-      "publishedAt": "12/28 15:48",
-      "ts": 1798444080.0,
+      "title": "Kevin Durant: Adds 18 points in loss",
+      "summary": "Durant registered 18 points (6-14 FG, 0-2 3Pt, 6-6 FT), four rebounds, three assists and one block in 36 minutes during Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
+      "publishedAt": "12/28 16:44",
+      "ts": 1798447440.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Walker Kessler",
+          "player": "Kevin Durant",
           "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "VJ Edgecombe: Strong all-around performance Sunday",
-      "summary": "Edgecombe ended with 16 points (6-11 FG, 4-7 3Pt), five rebounds, four assists, one block and one steal across 37 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "publishedAt": "12/28 15:40",
-      "ts": 1798443600.0,
+      "title": "Lauri Markkanen: Paces Utah in win",
+      "summary": "Markkanen supplied 25 points (7-13 FG, 6-11 3Pt, 5-5 FT), four rebounds, three assists, two blocks and one steal in 38 minutes during Sunday's 122-117 victory over Sacramento. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+      "publishedAt": "12/28 16:15",
+      "ts": 1798445700.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "VJ Edgecombe",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jaylen Brown: Another quiet scoring outing",
-      "summary": "Brown accumulated 12 points (4-13 FG, 0-2 3Pt, 4-4 FT), eight rebounds, one assist and two steals in 31 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
-      "publishedAt": "12/28 15:38",
-      "ts": 1798443480.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jaylen Brown",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Joel Embiid: Posts double-double in return",
-      "summary": "Embiid accumulated 16 points (5-14 FG, 1-4 3Pt, 5-6 FT), 10 rebounds and four assists over 31 minutes during Sunday's 119-117 victory over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "publishedAt": "12/28 15:36",
-      "ts": 1798443360.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Joel Embiid",
+          "player": "Lauri Markkanen",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Keyonte George: Double-doubles in victory",
+      "summary": "George produced 21 points (9-23 FG, 1-10 3Pt, 2-2 FT), 14 assists, one rebound and one steal over 38 minutes during Sunday's 122-117 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/keyonte-george-5899",
+      "publishedAt": "12/28 16:12",
+      "ts": 1798445520.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Keyonte George",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Domantas Sabonis: Stuffs stat sheet in loss",
+      "summary": "Sabonis provided 25 points (10-10 FG, 2-2 3Pt, 3-4 FT), 12 rebounds, seven assists and two steals in 29 minutes during Sunday's 122-117 loss to Utah. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+      "publishedAt": "12/28 15:59",
+      "ts": 1798444740.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Domantas Sabonis",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
