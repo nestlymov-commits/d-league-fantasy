@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 19:03 (TST)",
+  "updatedAt": "2026-12-28 19:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -87,72 +87,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Evan Mobley: Solid with 17/6 line",
-      "summary": "Mobley posted 17 points (7-14 FG, 0-3 3Pt, 3-6 FT), six rebounds, four assists, two blocks and one steal over 33 minutes during Sunday's 123-104 win over Washington. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/evan-mobley-5355",
-      "publishedAt": "12/28 11:01",
-      "ts": 1798426860.0,
+      "title": "Julius Randle: Leads team with 23 points",
+      "summary": "Randle totaled 23 points (9-21 FG, 3-3 3Pt, 2-4 FT), seven rebounds and two assists in 30 minutes during Sunday's 115-106 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/julius-randle-3574",
+      "publishedAt": "12/28 11:56",
+      "ts": 1798430160.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Evan Mobley",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "James Harden: Pours in 29 points",
-      "summary": "Harden contributed 29 points (9-15 FG, 2-8 3Pt, 9-9 FT), five rebounds, seven assists and two steals across 36 minutes during Sunday's 123-104 win over the Wizards. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/james-harden-3018",
-      "publishedAt": "12/28 10:59",
-      "ts": 1798426740.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "James Harden",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "AJ Dybantsa: Regresses with 12 points",
-      "summary": "Dybantsa accumulated 12 points (5-12 FG, 0-2 3Pt, 2-2 FT), four rebounds, three assists and one steal in 32 minutes during Sunday's 123-104 loss to Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
-      "publishedAt": "12/28 10:57",
-      "ts": 1798426620.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "AJ Dybantsa",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Anthony Davis: Double-doubles in return",
-      "summary": "Davis recorded 22 points (10-17 FG, 2-4 3Pt), 10 rebounds, one assist and one block in 34 minutes during Sunday's 123-104 loss to Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/28 10:48",
-      "ts": 1798426080.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
+          "player": "Julius Randle",
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Karl-Anthony Towns: Rolls with another double-double",
+      "summary": "Towns amassed 24 points (7-10 FG, 2-3 3Pt, 8-8 FT), 13 rebounds and four assists in 35 minutes during Sunday's 115-106 win over the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+      "publishedAt": "12/28 11:55",
+      "ts": 1798430100.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "OG Anunoby: Goes for 14 points in victory",
+      "summary": "Anunoby notched 14 points (6-9 FG, 2-5 3Pt, 0-1 FT), two rebounds, one assist, three blocks and one steal across 26 minutes during Sunday's 115-106 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
+      "publishedAt": "12/28 11:53",
+      "ts": 1798429980.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "OG Anunoby",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Brunson: Sizzles after brief exit",
+      "summary": "Brunson accumulated 27 points (9-20 FG, 1-5 3Pt, 8-9 FT), three rebounds, seven assists and two steals in 36 minutes during Sunday's 115-106 win over the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/28 11:51",
+      "ts": 1798429860.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Davion Mitchell: Tepid scoring in defeat",
+      "summary": "Mitchell finished Sunday's 129-123 loss to the Hornets with 11 points (5-9 FG, 1-4 3Pt), two rebounds and six assists in 37 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
+      "publishedAt": "12/28 11:36",
+      "ts": 1798428960.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Davion Mitchell",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
@@ -312,24 +330,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Tyrese Maxey: Goes for 39 in win",
-      "summary": "Maxey recorded 39 points (15-24 FG, 7-14 3Pt, 2-2 FT), eight assists, five rebounds, three steals and one block in 38 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
-      "publishedAt": "12/27 16:52",
-      "ts": 1798361520.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Tyrese Maxey",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
