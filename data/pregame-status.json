@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 02:49 (TST)",
+  "updatedAt": "2026-12-29 02:55 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -1388,7 +1388,7 @@
     "totalInjuries": 121,
     "playingTodayInjuries": 28,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 140,
+    "hoverIndexedPlayers": 139,
     "lastNightGames": 12,
     "depthChartsCount": 24,
     "oddsGamesCount": 4
@@ -2419,6 +2419,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Kyle Kuzma",
+      "yahooId": "5840",
+      "nbaTeam": "MIL",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 249,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 02:36",
+      "ts": 1798482960.0,
+      "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
+    },
+    {
       "player": "Tyler Nickel",
       "yahooId": "10625",
       "nbaTeam": "NYK",
@@ -2801,22 +2817,6 @@
       "updatedAt": "12/27 07:28",
       "ts": 1798327680.0,
       "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
-    },
-    {
-      "player": "Kyle Kuzma",
-      "yahooId": "5840",
-      "nbaTeam": "MIL",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 249,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/27 06:28",
-      "ts": 1798324080.0,
-      "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
     },
     {
       "player": "Mohamed Diawara",
@@ -3988,7 +3988,16 @@
         "updatedAt": "12/26 07:27",
         "comment": "Irving (knee) has been ruled out for Saturday's game against the Suns."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 18:46",
+          "title": "Kyrie Irving: Still considered day-to-day",
+          "summary": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186"
+        }
+      ]
     },
     "keegan murray": {
       "pregame": {
@@ -4126,6 +4135,16 @@
         "playingToday": false,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "kyle kuzma": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 02:36",
+        "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
       },
       "news": []
     },
@@ -4375,16 +4394,6 @@
         "playingToday": false,
         "updatedAt": "12/27 07:28",
         "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
-      },
-      "news": []
-    },
-    "kyle kuzma": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/27 06:28",
-        "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
       },
       "news": []
     },
@@ -4836,19 +4845,6 @@
           "title": "Keyonte George: Double-doubles in victory",
           "summary": "George produced 21 points (9-23 FG, 1-10 3Pt, 2-2 FT), 14 assists, one rebound and one steal over 38 minutes during Sunday's 122-117 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/keyonte-george-5899"
-        }
-      ]
-    },
-    "domantas sabonis": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/28 15:59",
-          "title": "Domantas Sabonis: Stuffs stat sheet in loss",
-          "summary": "Sabonis provided 25 points (10-10 FG, 2-2 3Pt, 3-4 FT), 12 rebounds, seven assists and two steals in 29 minutes during Sunday's 122-117 loss to Utah. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
         }
       ]
     },

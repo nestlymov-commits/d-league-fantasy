@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 01:55 (TST)",
+  "updatedAt": "2026-12-29 02:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -135,6 +135,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Kyrie Irving: Still considered day-to-day",
+      "summary": "Head coach Dusty May said Monday that Irving (knee) is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
+      "publishedAt": "12/28 18:46",
+      "ts": 1798454760.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyrie Irving",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Amen Thompson: Double-doubles in loss",
       "summary": "Thompson amassed 11 points (3-6 FG, 0-1 3Pt, 5-6 FT), 10 rebounds, two assists and one steal across 32 minutes before fouling out of Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931",
@@ -201,24 +219,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Domantas Sabonis: Stuffs stat sheet in loss",
-      "summary": "Sabonis provided 25 points (10-10 FG, 2-2 3Pt, 3-4 FT), 12 rebounds, seven assists and two steals in 29 minutes during Sunday's 122-117 loss to Utah. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
-      "publishedAt": "12/28 15:59",
-      "ts": 1798444740.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Domantas Sabonis",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
