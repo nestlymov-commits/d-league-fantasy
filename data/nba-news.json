@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 18:05 (TST)",
+  "updatedAt": "2026-12-28 19:03 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -80,6 +80,78 @@
           "player": "Gui Santos",
           "status": "fa",
           "rank": 240
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Evan Mobley: Solid with 17/6 line",
+      "summary": "Mobley posted 17 points (7-14 FG, 0-3 3Pt, 3-6 FT), six rebounds, four assists, two blocks and one steal over 33 minutes during Sunday's 123-104 win over Washington. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/evan-mobley-5355",
+      "publishedAt": "12/28 11:01",
+      "ts": 1798426860.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Evan Mobley",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "James Harden: Pours in 29 points",
+      "summary": "Harden contributed 29 points (9-15 FG, 2-8 3Pt, 9-9 FT), five rebounds, seven assists and two steals across 36 minutes during Sunday's 123-104 win over the Wizards. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/james-harden-3018",
+      "publishedAt": "12/28 10:59",
+      "ts": 1798426740.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "James Harden",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "AJ Dybantsa: Regresses with 12 points",
+      "summary": "Dybantsa accumulated 12 points (5-12 FG, 0-2 3Pt, 2-2 FT), four rebounds, three assists and one steal in 32 minutes during Sunday's 123-104 loss to Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
+      "publishedAt": "12/28 10:57",
+      "ts": 1798426620.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "AJ Dybantsa",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Double-doubles in return",
+      "summary": "Davis recorded 22 points (10-17 FG, 2-4 3Pt), 10 rebounds, one assist and one block in 34 minutes during Sunday's 123-104 loss to Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/28 10:48",
+      "ts": 1798426080.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -257,78 +329,6 @@
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Austin Reaves: Goes for 40 in win",
-      "summary": "Reaves recorded 40 points (14-22 FG, 4-8 3Pt, 8-9 FT), nine assists, three rebounds and one steal in 36 minutes during Sunday's 110-98 win over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
-      "publishedAt": "12/27 16:47",
-      "ts": 1798361220.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Austin Reaves",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Suffers knee hyperextension",
-      "summary": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/27 16:32",
-      "ts": 1798360320.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ausar Thompson: Flirts with triple-double",
-      "summary": "Thompson recorded 10 points (3-13 FG, 4-6 FT), 15 rebounds, nine assists, two blocks and one steal across 37 minutes during Sunday's 104-97 win over Portland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
-      "publishedAt": "12/27 15:41",
-      "ts": 1798357260.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Ausar Thompson",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jamal Murray: Goes for 38 in win",
-      "summary": "Murray recorded 38 points (14-25 FG, 4-9 3Pt, 6-7 FT), four rebounds, three assists and two steals in 36 minutes during Sunday's 125-102 win over the Pacers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-      "publishedAt": "12/27 15:37",
-      "ts": 1798357020.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jamal Murray",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
