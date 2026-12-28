@@ -1,15 +1,38 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 03:56 (TST)",
+  "updatedAt": "2026-12-29 04:53 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 28,
+  "rosteredHits": 29,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+      "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
+      "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/",
+      "publishedAt": "12/29 04:28",
+      "ts": 1798489729.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        },
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 261
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "DeMar DeRozan, Nuggets Part Ways On Contract Release",
@@ -152,6 +175,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Jonathan Kuminga: Out Monday",
+      "summary": "Kuminga (shoulder) has been ruled out for Monday's game at Denver. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jonathan-kuminga-5287",
+      "publishedAt": "12/28 20:09",
+      "ts": 1798459740.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jonathan Kuminga",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Paolo Banchero: Remains without timetable",
       "summary": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/paolo-banchero-5700",
@@ -171,7 +212,7 @@ window.__DLEAGUE_NEWS__ = {
     {
       "source": "Rotowire",
       "title": "Scottie Barnes: Resumes on-court activities",
-      "summary": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com. Visit RotoWire.com for more analysis on this update.",
+      "summary": "Barnes (knee) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390",
       "publishedAt": "12/28 19:10",
       "ts": 1798456200.0,
@@ -215,24 +256,6 @@ window.__DLEAGUE_NEWS__ = {
       "matchedPlayers": [
         {
           "player": "Amen Thompson",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kevin Durant: Adds 18 points in loss",
-      "summary": "Durant registered 18 points (6-14 FG, 0-2 3Pt, 6-6 FT), four rebounds, three assists and one block in 36 minutes during Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
-      "publishedAt": "12/28 16:44",
-      "ts": 1798447440.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Kevin Durant",
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
@@ -746,17 +769,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Knicks mock trade deadline: Four potential deals for reigning champions, including reunion with an old friend",
-      "summary": "Amid a disappointing title defense, the Knicks appear poised for a major shakeup at the deadline",
-      "url": "https://www.cbssports.com/nba/news/knicks-mock-trade-deadline-2026-27/",
-      "publishedAt": "12/23 21:45",
-      "ts": 1798033539.0,
-      "category": "transaction",
-      "matchedPlayers": [],
-      "scope": "nba"
     }
   ]
 };
