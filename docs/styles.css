@@ -1366,12 +1366,25 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
 .daily-matchup-mini:hover { border-color: rgba(245, 158, 11, 0.42); }
 .daily-matchup-mini.focused-team { border-color: rgba(56, 189, 248, 0.6); background: rgba(56, 189, 248, 0.07); }
 .subtab-bar {
+  position: sticky;
+  top: var(--header-h, 108px);
+  z-index: 25;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
   flex-wrap: wrap;
-  margin-bottom: 16px;
+  background: rgba(9, 13, 22, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  padding: 8px 0;
+  margin: -6px 0 14px;
+}
+.subtab-bar .segmented {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+.subtab-bar .segmented button {
+  white-space: nowrap;
 }
 
 .report-card-preview {
@@ -1495,14 +1508,24 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
   .subtab-bar {
     position: sticky;
     top: 0;
-    z-index: 18;
-    background: rgba(9, 13, 22, 0.92);
-    backdrop-filter: blur(10px);
-    padding: 8px 0;
-    margin-left: -4px;
-    margin-right: -4px;
-    padding-left: 4px;
-    padding-right: 4px;
+    z-index: 25;
+    background: rgba(9, 13, 22, 0.94);
+    backdrop-filter: blur(12px);
+    padding: 8px 4px;
+    margin: 0 -4px 12px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .subtab-bar::-webkit-scrollbar { display: none; }
+  .subtab-bar .segmented {
+    flex-wrap: nowrap;
+    width: max-content;
+  }
+  .subtab-bar .segmented button {
+    flex-shrink: 0;
+    white-space: nowrap;
   }
 }
 @media (max-width: 480px) {
@@ -2054,4 +2077,69 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
     grid-template-columns: 1fr;
   }
 }
+
+/* Unified sub-tab polish, collapsible simulator & Wave C badges */
+.sim-collapse {
+  padding: 0;
+  overflow: hidden;
+}
+.sim-collapse > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 13px 16px;
+  font-weight: 800;
+  font-size: 0.94rem;
+  color: var(--text-main);
+  user-select: none;
+}
+.sim-collapse > summary::-webkit-details-marker { display: none; }
+.sim-collapse > summary .sim-collapse-hint::after {
+  content: "展開詳情 ▾";
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #38bdf8;
+  white-space: nowrap;
+}
+.sim-collapse[open] > summary {
+  border-bottom: 1px solid var(--border);
+}
+.sim-collapse[open] > summary .sim-collapse-hint::after {
+  content: "收合 ▴";
+  color: var(--text-muted);
+}
+.sim-collapse > .sim-collapse-body {
+  padding: 14px 16px 16px;
+}
+.game-env-pill {
+  font-family: var(--font-num);
+  font-size: 0.71rem;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+.depth-badge {
+  font-size: 0.71rem;
+  padding: 1px 6px;
+  white-space: nowrap;
+}
+.subtab-meta-badge {
+  display: inline-block;
+  margin-left: 4px;
+  padding: 0 5px;
+  border-radius: 999px;
+  font-size: 0.69rem;
+  font-family: var(--font-num);
+  background: rgba(245, 158, 11, 0.2);
+  color: #fcd34d;
+  line-height: 1.45;
+}
+.table-wrap thead th {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+
 

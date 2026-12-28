@@ -63,7 +63,12 @@ TX_RE = re.compile(
     re.I,
 )
 NON_NBA_URL_RE = re.compile(
-    r"/(?:nfl|wnba|mlb|nhl|college-football|college-basketball|soccer|golf|tennis|mma|boxing|betting)/",
+    r"/(?:nfl|wnba|mlb|nhl|college-football|college-basketball|soccer|golf|tennis|mma|boxing|betting|prediction|picks|odds|sportsbook|promo)/",
+    re.I,
+)
+PROMO_NOISE_RE = re.compile(
+    r"\b(?:kalshi|polymarket|promo code|bonus bets?|betting odds|draftkings|fanduel|betmgm|caesars sportsbook|"
+    r"best bets|parlay picks?|against the spread|moneyline picks?|odds,\s*picks|picks,\s*odds)\b",
     re.I,
 )
 NON_NBA_TXT_RE = re.compile(
@@ -89,7 +94,10 @@ def classify_category(title: str, summary: str) -> str:
 def is_nba_item(title: str, summary: str, url: str) -> bool:
     if url and NON_NBA_URL_RE.search(url):
         return False
-    if NON_NBA_TXT_RE.search(f"{title} {summary}"):
+    blob = f"{title} {summary}"
+    if PROMO_NOISE_RE.search(blob):
+        return False
+    if NON_NBA_TXT_RE.search(blob):
         return False
     return True
 

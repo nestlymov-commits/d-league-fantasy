@@ -25,5 +25,5 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Run Chris Live + Repo + npm Audit Security Gate
-        run: python scripts/chris_security_audit.py --live --npm-audit
+      - name: Run Chris Live + Repo + npm Audit + Threat Intel Security Gate
+        run: python scripts/chris_security_audit.py --live --npm-audit --intel

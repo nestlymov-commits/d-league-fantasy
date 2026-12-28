@@ -38,6 +38,8 @@ DOCS_DATA_DIR = ROOT / "docs" / "data"
 ESPN_INJURIES_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={yyyymmdd}"
 ESPN_SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={event_id}"
+ESPN_TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams"
+ESPN_DEPTHCHART_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}/depthcharts"
 
 ESPN_TO_YAHOO = {
     "GS": "GSW",
@@ -90,6 +92,46 @@ def fmt_tst(iso_str: str) -> tuple[str, float]:
         return iso_str[:16], 0.0
 
 
+def parse_game_env(comp: dict) -> dict | None:
+    """Extract pure game-pace environment indicators (O/U total & spread margin) from ESPN scoreboard competition odds."""
+    odds_list = comp.get("odds") or []
+    if not odds_list or not isinstance(odds_list[0], dict):
+        return None
+    odds = odds_list[0]
+    ou = None
+    try:
+        if odds.get("overUnder") is not None:
+            ou = round(float(odds["overUnder"]), 1)
+    except (TypeError, ValueError):
+        ou = None
+    spread = None
+    try:
+        if odds.get("spread") is not None:
+            spread = round(float(odds["spread"]), 1)
+    except (TypeError, ValueError):
+        spread = None
+    if spread is None:
+        details = str(odds.get("details") or "")
+        m = re.search(r"([+-]?\d+(?:\.\d+)?)\s*$", details.strip())
+        if m:
+            try:
+                spread = round(float(m.group(1)), 1)
+            except ValueError:
+                spread = None
+    if ou is None and spread is None:
+        return None
+    abs_spread = round(abs(spread), 1) if spread is not None else None
+    pace_tier = "high" if (ou is not None and ou >= 234.0) else ("low" if (ou is not None and ou <= 216.0) else "normal")
+    blowout_risk = bool(abs_spread is not None and abs_spread >= 12.5)
+    return {
+        "overUnder": ou,
+        "spread": spread,
+        "absSpread": abs_spread,
+        "paceTier": pace_tier,
+        "blowoutRisk": blowout_risk,
+    }
+
+
 def fetch_slate(target_dt: datetime) -> tuple[str, list[dict], set[str]]:
     """Fetch NBA games for target_dt (rolling up to 7 days ahead across holidays/All-Star breaks)."""
     for offset in range(7):
@@ -125,6 +167,7 @@ def fetch_slate(target_dt: datetime) -> tuple[str, list[dict], set[str]]:
                 "awayScore": away.get("score") if st.get("state") != "pre" else None,
                 "homeScore": home.get("score") if st.get("state") != "pre" else None,
                 "ts": ts,
+                "gameEnv": parse_game_env(comp),
             })
         games.sort(key=lambda g: g["ts"])
         # If today's entire slate is already Final ('post'), automatically roll forward to next upcoming game day
@@ -250,6 +293,103 @@ def fetch_last_night_top_performers(
     return {"dateEst": "", "gamesCount": 0, "topPerformers": []}
 
 
+def fetch_depth_charts(
+    target_abbrs: set[str],
+    exact_lookup: dict[str, dict],
+    nosuf_lookup: dict[str, dict],
+) -> dict[str, dict[str, list[str]]]:
+    """Fetch ESPN NBA team depth charts for target teams; individual team failures fail silently."""
+    if not target_abbrs:
+        return {}
+    try:
+        teams_raw = json.loads(fetch_html(ESPN_TEAMS_URL))
+    except Exception:
+        return {}
+    id_by_abbr: dict[str, str] = {}
+    for sp in teams_raw.get("sports", []):
+        for lg in sp.get("leagues", []):
+            for t_wrap in lg.get("teams", []):
+                t = t_wrap.get("team") or {}
+                abbr = norm_abbr(t.get("abbreviation", ""))
+                tid = str(t.get("id") or "").strip()
+                if abbr and tid and abbr in target_abbrs:
+                    id_by_abbr[abbr] = tid
+
+    def _norm_player(raw_name: str) -> str:
+        if not raw_name:
+            return ""
+        matched = exact_lookup.get(norm_name(raw_name)) or nosuf_lookup.get(norm_name_no_suffix(raw_name))
+        return matched["player"] if matched else raw_name
+
+    def load_one(item: tuple[str, str]) -> tuple[str, dict[str, list[str]]]:
+        abbr, tid = item
+        try:
+            dc = json.loads(fetch_html(ESPN_DEPTHCHART_URL.format(team_id=tid)))
+        except Exception:
+            return abbr, {}
+        out: dict[str, list[str]] = {}
+        for grp in dc.get("depthchart", []) or dc.get("items", []):
+            positions = grp.get("positions") or {}
+            if not isinstance(positions, dict):
+                continue
+            for pos_key, pos_obj in positions.items():
+                pos_lbl = str(pos_key or "").upper().strip()
+                if pos_lbl not in {"PG", "SG", "SF", "PF", "C"}:
+                    continue
+                names: list[str] = []
+                for ath_entry in (pos_obj or {}).get("athletes", [])[:5]:
+                    raw_nm = ""
+                    if isinstance(ath_entry, dict):
+                        ath_obj = ath_entry.get("athlete") if isinstance(ath_entry.get("athlete"), dict) else ath_entry
+                        raw_nm = str(ath_obj.get("displayName") or ath_entry.get("displayName") or "").strip()
+                    if raw_nm:
+                        nm = _norm_player(raw_nm)
+                        if nm and nm not in names:
+                            names.append(nm)
+                if names and pos_lbl not in out:
+                    out[pos_lbl] = names
+        return abbr, out
+
+    result: dict[str, dict[str, list[str]]] = {}
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for abbr, chart in pool.map(load_one, sorted(id_by_abbr.items())):
+            if chart:
+                result[abbr] = chart
+    return result
+
+
+def build_team_game_env(games: list[dict]) -> dict[str, dict]:
+    """Index per-team game environment (O/U total, spread, pace tier, blowout risk) for today's slate."""
+    env_map: dict[str, dict] = {}
+    for g in games:
+        ge = g.get("gameEnv")
+        if not ge:
+            continue
+        away = g.get("away") or ""
+        home = g.get("home") or ""
+        if away:
+            env_map[away] = {
+                "opponent": home,
+                "isHome": False,
+                "overUnder": ge.get("overUnder"),
+                "spread": ge.get("spread"),
+                "absSpread": ge.get("absSpread"),
+                "paceTier": ge.get("paceTier", "normal"),
+                "blowoutRisk": bool(ge.get("blowoutRisk")),
+            }
+        if home:
+            env_map[home] = {
+                "opponent": away,
+                "isHome": True,
+                "overUnder": ge.get("overUnder"),
+                "spread": ge.get("spread"),
+                "absSpread": ge.get("absSpread"),
+                "paceTier": ge.get("paceTier", "normal"),
+                "blowoutRisk": bool(ge.get("blowoutRisk")),
+            }
+    return env_map
+
+
 def main() -> None:
     now_tst = datetime.now(TST).strftime("%Y-%m-%d %H:%M (TST)")
     now_nba = datetime.now(NBA_TZ)
@@ -317,6 +457,15 @@ def main() -> None:
         )
     )
 
+    # Fetch ESPN Depth Charts for today's teams + teams with key Out/Doubtful players
+    dc_targets = set(playing_teams)
+    for x in injuries:
+        if x["nbaTeam"] and re.search(r"\b(out|doubtful|ofs|suspend)\b", x["status"], re.I):
+            if x["rank"] is None or x["rank"] <= 200:
+                dc_targets.add(x["nbaTeam"])
+    depth_charts = fetch_depth_charts(dc_targets, exact_lookup, nosuf_lookup)
+    team_game_env = build_team_game_env(games)
+
     # Build fast hover index by player name (lowercase) merging pre-game injury status + latest RSS news
     hover_by_player: dict[str, dict] = {}
     for inj in injuries:
@@ -379,6 +528,8 @@ def main() -> None:
         },
         "playingTeams": sorted(playing_teams),
         "games": games,
+        "teamGameEnv": team_game_env,
+        "depthCharts": depth_charts,
         "lastNight": last_night,
         "summary": {
             "totalInjuries": len(injuries),
@@ -386,6 +537,8 @@ def main() -> None:
             "playingTodayRostered": playing_rostered_inj,
             "hoverIndexedPlayers": len(hover_by_player),
             "lastNightGames": last_night.get("gamesCount", 0),
+            "depthChartsCount": len(depth_charts),
+            "oddsGamesCount": sum(1 for g in games if g.get("gameEnv")),
         },
         "injuries": injuries,
         "hoverByPlayer": hover_by_player,
@@ -404,7 +557,8 @@ def main() -> None:
     )
 
     print(
-        f"PREGAME_SYNC_OK slate={slate_date} games={len(games)} injuries={len(injuries)} "
+        f"PREGAME_SYNC_OK slate={slate_date} games={len(games)} odds={payload['summary']['oddsGamesCount']} "
+        f"depth_charts={len(depth_charts)} injuries={len(injuries)} "
         f"playing_rostered_inj={playing_rostered_inj} hover_players={len(hover_by_player)} at={now_tst}"
     )
 
