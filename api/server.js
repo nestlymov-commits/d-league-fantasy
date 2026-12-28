@@ -6,7 +6,7 @@ const zlib = require("zlib");
 const express = require("express");
 const { initializeApp, getApps } = require("firebase-admin/app");
 const { getFirestore } = require("firebase-admin/firestore");
-const { LeagueError, fetchPublicYahooLeague } = require("./yahooParser");
+const { LeagueError, fetchPublicYahooLeague, fetchPublicYahooWeekMatchups } = require("./yahooParser");
 
 const app = express();
 app.disable("x-powered-by");
@@ -68,6 +68,11 @@ const MAX_PAYLOAD_BYTES = 850 * 1024; // stay safely below Firestore 1 MiB doc l
 
 const l1Cache = new Map();
 const inFlight = new Map();
+const WEEK_CACHE_COLLECTION = "league_week_cache";
+const WEEK_CACHE_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days for completed historical weeks
+const MAX_WEEK_L1_ENTRIES = 40;
+const weekL1Cache = new Map();
+const weekInFlight = new Map();
 
 let firestoreDb = null;
 let firestoreWarned = false;
@@ -396,6 +401,140 @@ app.get("/api/league", async (req, res) => {
     return res.status(502).json({
       error: "YAHOO_FETCH_FAILED",
       message: "目前無法連線 Yahoo Fantasy 讀取該聯盟資料，請稍後再試。",
+    });
+  }
+});
+
+function pruneWeekL1Cache() {
+  const now = Date.now();
+  for (const [k, v] of weekL1Cache.entries()) {
+    if (!v || v.expiresAt <= now) weekL1Cache.delete(k);
+  }
+  while (weekL1Cache.size > MAX_WEEK_L1_ENTRIES) {
+    const oldest = weekL1Cache.keys().next().value;
+    if (oldest === undefined) break;
+    weekL1Cache.delete(oldest);
+  }
+}
+
+async function getWeekMatchupsCoalesced(leagueId, week) {
+  const key = `${leagueId}_w${week}`;
+  if (weekInFlight.has(key)) {
+    const shared = await weekInFlight.get(key);
+    return { cached: true, week, matchups: shared.matchups };
+  }
+  const job = (async () => {
+    const now = Date.now();
+    const mem = weekL1Cache.get(key);
+    if (mem && mem.expiresAt > now) {
+      return { cached: true, matchups: mem.matchups };
+    }
+    const db = getDb();
+    if (db) {
+      try {
+        const snap = await db.collection(WEEK_CACHE_COLLECTION).doc(key).get();
+        if (snap.exists) {
+          const doc = snap.data();
+          if (doc && Number(doc.expiresAt) > now && typeof doc.payloadJson === "string") {
+            const parsed = JSON.parse(doc.payloadJson);
+            weekL1Cache.set(key, { matchups: parsed, expiresAt: Number(doc.expiresAt) });
+            pruneWeekL1Cache();
+            return { cached: true, matchups: parsed };
+          }
+        }
+      } catch (err) {
+        console.warn(`[WARN] Week cache read failed (${key}): ${err.message}`);
+      }
+    }
+    if (activeScrapes >= MAX_CONCURRENT_SCRAPES) {
+      throw new LeagueError("SERVER_BUSY", 503, "目前同時查詢的公開聯盟較多，請稍候 10 秒再試。");
+    }
+    activeScrapes += 1;
+    let resData;
+    let leagueCurWeek = null;
+    try {
+      const leagueEntry = l1Cache.get(leagueId);
+      const cachedSettings = leagueEntry?.data?.settings || null;
+      leagueCurWeek = leagueEntry?.data?.meta?.currentWeek ?? null;
+      resData = await fetchPublicYahooWeekMatchups(leagueId, week, { settings: cachedSettings });
+    } finally {
+      activeScrapes = Math.max(0, activeScrapes - 1);
+    }
+    const matchups = Array.isArray(resData.matchups) ? resData.matchups : [];
+    const hasCompletedBox = matchups.some((m) => m.statsA != null || m.scoreA > 0 || m.scoreB > 0);
+    const isOngoingOrFuture = leagueCurWeek != null && Number(week) >= Number(leagueCurWeek);
+    const canPersistLong = matchups.length > 0 && hasCompletedBox && !isOngoingOrFuture;
+    const expiresAt = Date.now() + (canPersistLong ? WEEK_CACHE_TTL_MS : 60 * 1000);
+    weekL1Cache.set(key, { matchups, expiresAt });
+    pruneWeekL1Cache();
+    if (db && canPersistLong) {
+      const payloadJson = JSON.stringify(matchups);
+      if (Buffer.byteLength(payloadJson, "utf8") <= MAX_PAYLOAD_BYTES) {
+        try {
+          await db.collection(WEEK_CACHE_COLLECTION).doc(key).set({
+            leagueId: String(leagueId),
+            week: Number(week),
+            fetchedAt: Date.now(),
+            expiresAt,
+            payloadJson,
+          });
+        } catch (err) {
+          console.warn(`[WARN] Week cache write failed (${key}): ${err.message}`);
+        }
+      }
+    }
+    return { cached: false, matchups };
+  })();
+
+  weekInFlight.set(key, job);
+  try {
+    const out = await job;
+    return { cached: out.cached, week, matchups: out.matchups };
+  } finally {
+    weekInFlight.delete(key);
+  }
+}
+
+app.get("/api/matchups", async (req, res) => {
+  const clientIp = req.ip || req.socket?.remoteAddress || "unknown";
+  if (!consumeRateSlot(leagueHits, clientIp, LEAGUE_MAX_PER_WINDOW, LEAGUE_WINDOW_MS)) {
+    res.setHeader("Retry-After", "60");
+    return res.status(429).json({
+      error: "RATE_LIMITED",
+      message: "查詢過於頻繁，請稍候 1 分鐘再試。",
+    });
+  }
+  const leagueId = String(req.query.id || "").trim();
+  if (!/^\d{1,10}$/.test(leagueId)) {
+    return res.status(400).json({
+      error: "INVALID_LEAGUE_ID",
+      message: "請輸入有效的純數字 Yahoo League ID（1～10 碼）。",
+    });
+  }
+  const rawWeek = String(req.query.week || "").trim();
+  const week = /^\d{1,2}$/.test(rawWeek) ? Number.parseInt(rawWeek, 10) : NaN;
+  if (!Number.isFinite(week) || week < 1 || week > 30) {
+    return res.status(400).json({
+      error: "INVALID_WEEK",
+      message: "請輸入有效的週次（1～30）。",
+    });
+  }
+  try {
+    const result = await getWeekMatchupsCoalesced(leagueId, week);
+    res.setHeader("Cache-Control", "public, max-age=300");
+    return sendJsonMaybeGzip(req, res, result);
+  } catch (err) {
+    if (err instanceof LeagueError) {
+      if (err.status === 503) res.setHeader("Retry-After", "10");
+      return res.status(err.status).json({
+        error: err.code,
+        message: err.message,
+      });
+    }
+    console.error(`[ERROR] /api/matchups?id=${leagueId}&week=${week}:`, err);
+    return res.status(502).json({
+      error: "YAHOO_FETCH_FAILED",
+      message: "目前無法讀取該歷史週次對戰資料，請稍後再試。",
     });
   }
 });

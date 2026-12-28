@@ -98,6 +98,9 @@
     trendFocusId: null,
     matchupWeek: 9,
     matchupViewMode: "live", // "live" | "projected"
+    matchupWeekLoading: null,
+    loadedExternalWeeks: new Set(),
+    externalWeekError: null,
     analyticsMode: "profile", // "profile" | "h2h" | "heatmap" | "zscore" | "trade" | "stream"
     streamTeamId: null,
     streamMovesLeft: 4, // 1..4 remaining weekly adds
@@ -2538,7 +2541,7 @@
     const wk = state.matchupWeek;
     const isLiveWeek = wk === curWk;
 
-    const hasWeeklyHistory = Array.isArray(weeklyMatchups) && weeklyMatchups.length > 0;
+    const hasWeeklyHistory = (Array.isArray(weeklyMatchups) && weeklyMatchups.length > 0) || (!rules.isDLeague && !rules.isSeasonLong && !meta.isPreDraft && curWk > 1);
     const weekChips = hasWeeklyHistory
       ? Array.from({ length: curWk }, (_, i) => curWk - i).map((w) =>
           `<button class="week-chip ${wk === w ? "active" : ""} ${w === curWk ? "live" : ""}" data-mweek="${w}">Week ${w}</button>`
@@ -2625,46 +2628,52 @@
       }).join("");
     } else {
       const list = (weeklyMatchups || []).filter((m) => m.week === wk);
-      cardsHtml = list.length ? list.map((m) => {
-        const a = getTeamById(m.teamAId);
-        const b = getTeamById(m.teamBId);
-        const winnerBadge = m.scoreA > m.scoreB
-          ? `<span class="pill pill-green">${esc(a.name)} 勝</span>`
-          : m.scoreB > m.scoreA
-            ? `<span class="pill pill-amber">${esc(b.name)} 勝</span>`
-            : `<span class="pill pill-slate">平手</span>`;
-        return `
-          <article class="matchup-card">
-            <div class="matchup-top">
-              <span class="pill pill-slate">Week ${wk} 完賽紀錄</span>
-              ${winnerBadge}
-            </div>
-            <div class="matchup-versus">
-              <div class="matchup-team">
-                <div class="matchup-team-head">${avatarImg(a)}<span class="matchup-team-name">${esc(a.name)}</span></div>
+      if (!rules.isDLeague && state.matchupWeekLoading === wk) {
+        cardsHtml = `<div class="panel" style="grid-column:1/-1;text-align:center;color:var(--text-muted);padding:28px;">⏳ 正在按需抓取 Week ${wk} 公開對戰盒狀數據…</div>`;
+      } else if (!rules.isDLeague && state.externalWeekError && !list.length) {
+        cardsHtml = `<div class="panel" style="grid-column:1/-1;text-align:center;color:#fda4af;padding:24px;">⚠️ ${esc(state.externalWeekError)}</div>`;
+      } else {
+        cardsHtml = list.length ? list.map((m) => {
+          const a = getTeamById(m.teamAId);
+          const b = getTeamById(m.teamBId);
+          const winnerBadge = m.scoreA > m.scoreB
+            ? `<span class="pill pill-green">${esc(a.name)} 勝</span>`
+            : m.scoreB > m.scoreA
+              ? `<span class="pill pill-amber">${esc(b.name)} 勝</span>`
+              : `<span class="pill pill-slate">平手</span>`;
+          return `
+            <article class="matchup-card">
+              <div class="matchup-top">
+                <span class="pill pill-slate">Week ${wk} 完賽紀錄</span>
+                ${winnerBadge}
               </div>
-              <div class="matchup-score-box">
-                <div class="matchup-score-num"><span class="text-blue">${m.scoreA}</span> - <span class="text-accent">${m.scoreB}</span></div>
-                <div class="matchup-score-sub">最終 ${rules.catLabel}${m.ties ? `｜${m.ties} 平` : ""}</div>
+              <div class="matchup-versus">
+                <div class="matchup-team">
+                  <div class="matchup-team-head">${avatarImg(a)}<span class="matchup-team-name">${esc(a.name)}</span></div>
+                </div>
+                <div class="matchup-score-box">
+                  <div class="matchup-score-num"><span class="text-blue">${m.scoreA}</span> - <span class="text-accent">${m.scoreB}</span></div>
+                  <div class="matchup-score-sub">最終 ${rules.isPoints ? "FPTS" : rules.catLabel}${m.ties ? `｜${m.ties} 平` : ""}</div>
+                </div>
+                <div class="matchup-team right">
+                  <div class="matchup-team-head">${avatarImg(b)}<span class="matchup-team-name">${esc(b.name)}</span></div>
+                </div>
               </div>
-              <div class="matchup-team right">
-                <div class="matchup-team-head">${avatarImg(b)}<span class="matchup-team-name">${esc(b.name)}</span></div>
+              ${m.statsA && m.statsB ? buildBoxScoreTable(a, b, m.statsA, m.statsB) : `<div class="muted-xs" style="padding:8px 0;">Yahoo 未提供該場歷史盒狀數據，可點下方開啟 Yahoo 歷史對戰頁。</div>`}
+              <div class="matchup-actions">
+                <button class="btn" data-compare-pair="${a.id},${b.id}">⚔️ 比較這兩隊</button>
+                <a class="btn" href="${esc(safeHttpUrl(m.matchupUrl || `${meta.yahooUrl}/matchup?week=${wk}&mid1=${a.id}&mid2=${b.id}`, ALLOWED_YAHOO_HOSTS) || "https://basketball.fantasysports.yahoo.com/nba")}" target="_blank" rel="noopener noreferrer">Yahoo 歷史對戰頁 ↗</a>
               </div>
-            </div>
-            ${buildBoxScoreTable(a, b, m.statsA, m.statsB)}
-            <div class="matchup-actions">
-              <button class="btn" data-compare-pair="${a.id},${b.id}">⚔️ 比較這兩隊</button>
-              <a class="btn" href="${esc(safeHttpUrl(`${meta.yahooUrl}/matchup?week=${wk}&mid1=${a.id}&mid2=${b.id}`, ALLOWED_YAHOO_HOSTS) || "https://basketball.fantasysports.yahoo.com/nba")}" target="_blank" rel="noopener noreferrer">Yahoo 歷史對戰頁 ↗</a>
-            </div>
-          </article>`;
-      }).join("") : `<div class="panel" style="grid-column:1/-1;text-align:center;color:var(--text-muted);">目前尚未歸檔 Week ${wk} 的歷史對戰盒狀數據（外部公開聯盟即時抓取本週對戰與累積戰績）。</div>`;
+            </article>`;
+        }).join("") : `<div class="panel" style="grid-column:1/-1;text-align:center;color:var(--text-muted);">目前尚未歸檔 Week ${wk} 的歷史對戰盒狀數據。</div>`;
+      }
     }
 
     return `
       <div class="section-head">
         <div>
           <h2 class="section-title">${isLiveWeek ? `Week ${wk} 即時對戰＆週日結算預測${helpTip(`結算預測公式：目前累積實戰數據 + 剩餘比賽日現役球員場均預期產出（每日嚴格套用 ${rules.starterSlots} 先發上限、排除 ${rules.hasIlPlus ? "IL/IL+" : "IL"} 與 Out 傷兵、GTD/Q 折算 0.65 場、進行中比賽折算 0.5 場，並以真實 FGM/FGA 與 FTM/FTA 加權重算命中率）。`)}` : `Week ${wk} 歷史戰況回顧`}</h2>
-          <p class="section-sub">${isLiveWeek ? esc(meta.statusNote) : `已完整收錄 Week 1～Week ${meta.completedWeeks || Math.max(1, curWk - 1)} 共 ${(weeklyMatchups || []).length} 場完整 9-Cat 單週盒狀數據（含 FGM/A、FTM/A）。`}</p>
+          <p class="section-sub">${isLiveWeek ? esc(meta.statusNote) : (rules.isDLeague ? `已完整收錄 Week 1～Week ${meta.completedWeeks || Math.max(1, curWk - 1)} 共 ${(weeklyMatchups || []).length} 場完整 9-Cat 單週盒狀數據（含 FGM/A、FTM/A）。` : `按需載入公開聯盟 Week ${wk} 歷史對戰盒狀數據（後端快取 7 天）。`)}</p>
         </div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
           ${isLiveWeek ? `
@@ -7199,8 +7208,17 @@
     // Matchup week & projection mode switchers
     root.querySelectorAll("[data-mweek]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.matchupWeek = Number(btn.dataset.mweek);
-        render();
+        const w = Number(btn.dataset.mweek);
+        state.matchupWeek = w;
+        state.externalWeekError = null;
+        const rules = getLeagueRules();
+        const curWk = state.data?.meta?.currentWeek || 1;
+        const hasWeek = (state.data?.weeklyMatchups || []).some((m) => m.week === w);
+        if (!rules.isDLeague && w < curWk && !hasWeek && !state.loadedExternalWeeks.has(w)) {
+          fetchExternalWeekMatchups(state.activeLeagueId, w);
+        } else {
+          render();
+        }
       });
     });
     root.querySelectorAll("#matchupViewSwitch button").forEach((btn) => {
@@ -8240,6 +8258,36 @@
       + data.teams.map((t) => `<option value="${t.id}">🎯 聚焦：#${t.rank} ${esc(t.name)}</option>`).join("");
   }
 
+  async function fetchExternalWeekMatchups(leagueId, week) {
+    state.matchupWeekLoading = week;
+    state.externalWeekError = null;
+    render();
+    try {
+      const qs = `id=${encodeURIComponent(leagueId)}&week=${encodeURIComponent(week)}`;
+      const resp = await fetch(`${PUBLIC_LEAGUE_API_BASE}/api/matchups?${qs}`, { cache: "no-store" });
+      let json = null;
+      try { json = await resp.json(); } catch {}
+      if (!resp.ok) {
+        throw new Error(json?.message || `讀取 Week ${week} 歷史對戰失敗（HTTP ${resp.status}）。`);
+      }
+      const list = Array.isArray(json?.matchups) ? json.matchups : [];
+      if (state.activeLeagueId === String(leagueId) && state.data) {
+        const existing = (state.data.weeklyMatchups || []).filter((m) => m.week !== Number(week));
+        state.data.weeklyMatchups = [...existing, ...list];
+        state.loadedExternalWeeks.add(Number(week));
+      }
+    } catch (err) {
+      if (state.activeLeagueId === String(leagueId)) {
+        state.externalWeekError = err.message || `無法載入 Week ${week} 歷史對戰。`;
+      }
+    } finally {
+      if (state.activeLeagueId === String(leagueId) && state.matchupWeekLoading === week) {
+        state.matchupWeekLoading = null;
+      }
+      render();
+    }
+  }
+
   function applyLoadedLeagueData(leagueId, data, cacheInfo = null, updateUrl = true) {
     data.teams.sort((a, b) => a.rank - b.rank);
     state.activeLeagueId = String(leagueId);
@@ -8254,6 +8302,9 @@
     state.zPosFilter = "ALL";
     state.matchupWeek = data.meta.currentWeek || 1;
     state.matchupViewMode = "live";
+    state.matchupWeekLoading = null;
+    state.loadedExternalWeeks.clear();
+    state.externalWeekError = null;
     state.waiverDropPlayer = null;
     state.waiverAddPlayer = null;
     state.tradeSendA.clear();
@@ -8406,7 +8457,7 @@
             <summary>❓ 怎麼找到 League ID 或把聯盟設為公開？</summary>
             <ul style="margin:8px 0 0 18px;">
               <li><strong>找 League ID</strong>：打開 Yahoo 聯盟首頁，網址 <code>/nba/<strong>123456</strong></code> 最後那串純數字就是 ID。</li>
-              <li><strong>公開設定</strong>：私人聯盟目前無法讀取，需由盟主至 <code>League → Settings → Edit League Settings</code> 開啟 <strong>Make League Publicly Viewable</strong>。</li>
+              <li><strong>公開設定</strong>：私人聯盟目前無法讀取，需由盟主至 <code>League → Settings → Edit League Settings</code> 開啟 <strong>Make League Publicly Viewable</strong>。 <button type="button" class="btn btn-xs" id="copyCommishGuideBtn" style="margin-left:4px;">📋 複製給盟主的設定步驟</button></li>
               <li><strong>支援賽制</strong>：支援 <strong>H2H Categories</strong>（自動適應 8～12 項與 <code>One Win</code>）、<strong>H2H Points</strong>（自動抓取積分權重）與 <strong>Rotisserie</strong>（Roto 積分矩陣），亦適配 <code>IL/IL+</code> 與 <code>Daily - Today / Tomorrow</code>。</li>
               <li><strong>快取與隱私</strong>：後端快取 15 分鐘避免對 Yahoo 過度請求，個人「聚焦隊伍」設定只存在你的瀏覽器（<code>localStorage</code>），依聯盟分開記錄。</li>
             </ul>
@@ -8416,6 +8467,12 @@
     `;
     modal.hidden = false;
     document.getElementById("closeLeagueModalBtn")?.addEventListener("click", closeLeagueModal);
+    document.getElementById("copyCommishGuideBtn")?.addEventListener("click", () => {
+      copyTextToClipboard(
+        "請盟主協助開啟聯盟公開檢視（僅供戰情室讀取公開戰績，不會露出私人資料）：\n1. 進入 Yahoo Fantasy League → Commissioner Tools（或 League）→ Settings\n2. 點選 Edit League Settings → 將 Make League Publicly Viewable 設為 Yes\n3. 儲存後把聯盟網址中的 /nba/數字 ID 傳給盟友即可！",
+        "已複製給盟主的 Yahoo 公開設定步驟！"
+      );
+    });
     modal.querySelectorAll("[data-quick-league]").forEach((btn) => {
       btn.addEventListener("click", () => switchLeague(btn.dataset.quickLeague, { updateUrl: true }));
     });

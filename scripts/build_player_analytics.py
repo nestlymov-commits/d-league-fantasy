@@ -200,6 +200,8 @@ def main() -> None:
     for ek in ("tpa", "oreb", "dreb", "pf"):
         evals = [float(ext.get(ek) or 0.0) for ext in base_ext_rows if ext.get(ek) is not None]
         ext_cat_params[ek] = mean_std(evals) if len(evals) >= 20 else (0.0, 1.0)
+    base_min_vals = [m for m in (parse_mpg_float(p.get("mpg")) for p in baseline) if m is not None]
+    ext_cat_params["min"] = mean_std(base_min_vals) if len(base_min_vals) >= 20 else (0.0, 1.0)
 
     # 2. Score all 744 players + compute Buy Low / Sell High vs Recent 3 Prior Seasons
     z_players: list[dict] = []
@@ -213,6 +215,7 @@ def main() -> None:
         has_stats = p.get("pts") is not None and (p.get("gp") or 0) > 0
 
         ext = cur_season_ext.get(lookup_key, {})
+        cur_min_num = parse_mpg_float(p.get("mpg"))
         if has_stats:
             fga = float(p.get("fga") or 0.0)
             fta = float(p.get("fta") or 0.0)
@@ -238,6 +241,9 @@ def main() -> None:
                     em, es = ext_cat_params[ek]
                     eraw_z = (float(ext[ek]) - em) / es
                     z_map[ek] = round(-eraw_z if ek == "pf" else eraw_z, 2)
+            if cur_min_num is not None:
+                mm, ms = ext_cat_params["min"]
+                z_map["min"] = round((cur_min_num - mm) / ms, 2)
         else:
             z_map = None
             z_total = None
@@ -373,6 +379,7 @@ def main() -> None:
             "blk": p.get("blk"),
             "to": p.get("to"),
             "pf": ext.get("pf"),
+            "min": round(cur_min_num, 1) if cur_min_num is not None else None,
         })
 
     # Assign Z-Score overall rank among active players

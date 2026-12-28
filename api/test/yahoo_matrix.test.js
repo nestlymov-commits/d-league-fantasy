@@ -12,6 +12,7 @@ const {
   parseRosterHtml,
   parseFaPageHtml,
   parseMatchupBoxscoreHtml,
+  parseScoreboardPairings,
   parseTransactionsHtml,
   computeSeasonDerived,
 } = require("../yahooParser");
@@ -450,5 +451,20 @@ describe("Yahoo Multi-League HTML Contract Matrix (12 Official Scenarios)", () =
       () => loadHtmlSafe(oversizedHtml),
       (err) => err instanceof LeagueError && err.code === "YAHOO_FETCH_FAILED" && err.status === 502
     );
+  });
+
+  it("13. Scoreboard pairings parser: extracts deduplicated matchups for target week only", () => {
+    const html = `
+      <div>
+        <a href="/nba/999999/matchup?week=7&mid1=1&mid2=4">W7 M1</a>
+        <a href="/nba/999999/matchup?week=7&mid1=4&mid2=1">W7 M1 dup</a>
+        <a href="/nba/999999/matchup?week=7&mid1=2&mid2=3">W7 M2</a>
+        <a href="/nba/999999/matchup?week=8&mid1=1&mid2=2">W8 M1</a>
+      </div>
+    `;
+    const w7 = parseScoreboardPairings(html, 7);
+    assert.equal(w7.length, 2);
+    assert.deepEqual(w7[0], { week: 7, teamAId: 1, teamBId: 4 });
+    assert.deepEqual(w7[1], { week: 7, teamAId: 2, teamBId: 3 });
   });
 });

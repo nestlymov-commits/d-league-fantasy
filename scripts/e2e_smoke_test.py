@@ -467,9 +467,11 @@ def main() -> None:
             page.click("#openLeagueModalBtn")
             page.wait_for_timeout(180)
             lm_txt = page.inner_text("#leagueModal")
-            if "Make League Publicly Viewable" not in lm_txt:
-                content_errors.append("[leagueModal] missing public-league guidance text")
+            if "Make League Publicly Viewable" not in lm_txt or page.locator("#copyCommishGuideBtn").count() == 0:
+                content_errors.append("[leagueModal] missing public-league guidance text or copyCommishGuideBtn")
             else:
+                page.click("#copyCommishGuideBtn")
+                page.wait_for_timeout(80)
                 print("  [OK] leagueModal:opened")
             page.fill("#leagueIdInput", "https://basketball.fantasysports.yahoo.com/nba/999999")
             page.click("#submitLeagueBtn")
@@ -494,6 +496,44 @@ def main() -> None:
             if "暫無逐週歷史排名軌跡圖" not in st_txt or "剩餘" not in st_txt:
                 content_errors.append("[multiLeague:standings] missing bump fallback or English deadline countdown")
             check_view("multiLeague:standings:8cat")
+
+            # Verify on-demand historical week fetch (/api/matchups) on external league
+            hist_mock = {
+                "cached": False,
+                "week": 9,
+                "matchups": [
+                    {
+                        "week": 9,
+                        "teamAId": 1,
+                        "teamBId": 2,
+                        "scoreA": 6,
+                        "scoreB": 2,
+                        "ties": 0,
+                        "statsA": mock_teams[0]["stats"],
+                        "statsB": mock_teams[1]["stats"],
+                        "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/999999/matchup?week=9&mid1=1&mid2=2",
+                    }
+                ],
+            }
+            page.route(
+                "**/api/matchups?id=999999&week=9*",
+                lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(hist_mock)),
+            )
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(180)
+            page.click('#leagueSubSwitch button[data-lsub="matchups"]')
+            page.wait_for_timeout(180)
+            w9_btn = page.locator('.week-selector-bar button[data-mweek="9"]')
+            if w9_btn.count() == 0:
+                content_errors.append("[multiLeague:matchups] missing Week 9 historical chip")
+            else:
+                w9_btn.click()
+                page.wait_for_timeout(250)
+                w9_txt = page.inner_text("#appRoot")
+                if "Week 9 完賽紀錄" not in w9_txt or "6 - 2" not in w9_txt:
+                    content_errors.append("[multiLeague:matchups:week9] failed to render on-demand historical matchup")
+                else:
+                    print("  [OK] multiLeague:matchups:on_demand_week9")
 
             page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(200)

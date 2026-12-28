@@ -1637,17 +1637,121 @@ async function fetchPublicYahooLeague(leagueId) {
   };
 }
 
+function parseScoreboardPairings(html, targetWeek) {
+  const $ = loadHtmlSafe(html);
+  const wNum = Number.parseInt(String(targetWeek), 10);
+  const pairings = [];
+  const seen = new Set();
+  $('a[href*="matchup?week="]').each((_, aEl) => {
+    const href = $(aEl).attr("href") || "";
+    const wm = /week=(\d+)/.exec(href);
+    const m1 = /mid1=(\d+)/.exec(href);
+    const m2 = /mid2=(\d+)/.exec(href);
+    if (!wm || !m1 || !m2) return;
+    const w = Number.parseInt(wm[1], 10);
+    if (Number.isFinite(wNum) && w !== wNum) return;
+    const a = Number.parseInt(m1[1], 10);
+    const b = Number.parseInt(m2[1], 10);
+    if (!Number.isFinite(a) || !Number.isFinite(b) || a === b) return;
+    const key = `${w}:${Math.min(a, b)}:${Math.max(a, b)}`;
+    if (seen.has(key)) return;
+    seen.add(key);
+    pairings.push({ week: w, teamAId: a, teamBId: b });
+  });
+  return pairings.slice(0, 16);
+}
+
+async function fetchPublicYahooWeekMatchups(leagueId, week, opts = {}) {
+  const wk = Number.parseInt(String(week), 10);
+  if (!Number.isFinite(wk) || wk < 1 || wk > 30) {
+    throw new LeagueError("INVALID_WEEK", 400, "無效的週次參數（需為 1～30 的整數）。");
+  }
+  const baseUrl = `${YAHOO_BASE}/${leagueId}`;
+  let settings = opts.settings || null;
+  const scoreboardRes = await fetchYahooHtml(`${baseUrl}/scoreboard?week=${wk}`).catch(() => ({ html: "", finalUrl: "" }));
+  if (scoreboardRes.html && isPrivateOrNotFoundHtml(scoreboardRes.html, scoreboardRes.finalUrl)) {
+    throw new LeagueError(
+      "PRIVATE_OR_NOT_FOUND",
+      404,
+      "此 Yahoo 聯盟尚未公開或找不到該歷史週次。"
+    );
+  }
+  let pairings = scoreboardRes.html ? parseScoreboardPairings(scoreboardRes.html, wk) : [];
+  if (!pairings.length) {
+    const fallbackRes = await fetchYahooHtml(`${baseUrl}?week=${wk}`).catch(() => ({ html: "", finalUrl: "" }));
+    if (fallbackRes.html && isPrivateOrNotFoundHtml(fallbackRes.html, fallbackRes.finalUrl)) {
+      throw new LeagueError("PRIVATE_OR_NOT_FOUND", 404, "此 Yahoo 聯盟尚未公開或找不到該歷史週次。");
+    }
+    if (fallbackRes.html) pairings = parseScoreboardPairings(fallbackRes.html, wk);
+  }
+  if (!pairings.length) {
+    return { leagueId: String(leagueId), week: wk, matchups: [] };
+  }
+  if (!settings) {
+    const { seasonLabel } = getCurrentSeasonInfo();
+    const sRes = await fetchYahooHtml(`${baseUrl}/settings`).catch(() => ({ html: "" }));
+    if (sRes.html) {
+      try {
+        settings = parseSettingsHtml(sRes.html, leagueId, seasonLabel);
+      } catch {
+        settings = null;
+      }
+    }
+  }
+  const categories = settings?.categories || [];
+  const isPoints = Boolean(settings?.isPoints);
+  const pointWeights = settings?.pointWeights || null;
+
+  const matchups = await mapWithConcurrency(pairings, 4, async (pair) => {
+    const matchupUrl = safeHttpUrl(`${baseUrl}/matchup?week=${wk}&mid1=${pair.teamAId}&mid2=${pair.teamBId}`, ALLOWED_YAHOO_HOSTS);
+    try {
+      const r = await fetchYahooHtml(matchupUrl);
+      const parsed = parseMatchupBoxscoreHtml(r.html, pair, categories, isPoints, pointWeights);
+      if (parsed) {
+        return {
+          week: wk,
+          teamAId: parsed.teamAId,
+          teamBId: parsed.teamBId,
+          scoreA: parsed.scoreA,
+          scoreB: parsed.scoreB,
+          ties: parsed.ties || 0,
+          statsA: parsed.liveStatsA || null,
+          statsB: parsed.liveStatsB || null,
+          matchupUrl,
+        };
+      }
+    } catch {
+      // Fallback below
+    }
+    return {
+      week: wk,
+      teamAId: pair.teamAId,
+      teamBId: pair.teamBId,
+      scoreA: 0,
+      scoreB: 0,
+      ties: 0,
+      statsA: null,
+      statsB: null,
+      matchupUrl,
+    };
+  });
+
+  return { leagueId: String(leagueId), week: wk, matchups };
+}
+
 module.exports = {
   LeagueError,
   normalizeRosterSlot,
   loadHtmlSafe,
   fetchPublicYahooLeague,
+  fetchPublicYahooWeekMatchups,
   parseSettingsHtml,
   parseHomeHtml,
   parseHeadToHeadTable,
   parseRosterHtml,
   parseFaPageHtml,
   parseMatchupBoxscoreHtml,
+  parseScoreboardPairings,
   parseTransactionsHtml,
   computeSeasonDerived,
 };
