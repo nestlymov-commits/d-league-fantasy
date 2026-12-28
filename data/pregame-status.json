@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 09:12 (TST)",
+  "updatedAt": "2026-12-28 09:51 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
-    "finished": 1,
-    "live": 8,
-    "upcoming": 3,
-    "label": "12/27 GAMES · 1 完賽 · 8 進行中 / 共 12 場"
+    "finished": 6,
+    "live": 4,
+    "upcoming": 2,
+    "label": "12/27 GAMES · 6 完賽 · 4 進行中 / 共 12 場"
   },
   "playingTeams": [
     "ATL",
@@ -53,10 +53,10 @@
       "away": "WAS",
       "home": "CLE",
       "tipoffTst": "12/28 07:00",
-      "state": "in",
-      "detail": "5:05 - 4th",
-      "awayScore": "96",
-      "homeScore": "105",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "104",
+      "homeScore": "123",
       "ts": 1798412400.0
     },
     {
@@ -64,10 +64,10 @@
       "away": "CHA",
       "home": "MIA",
       "tipoffTst": "12/28 07:00",
-      "state": "in",
-      "detail": "6:11 - 4th",
-      "awayScore": "112",
-      "homeScore": "95",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "129",
+      "homeScore": "123",
       "ts": 1798412400.0
     },
     {
@@ -75,10 +75,10 @@
       "away": "BKN",
       "home": "NYK",
       "tipoffTst": "12/28 07:00",
-      "state": "in",
-      "detail": "8:02 - 4th",
-      "awayScore": "90",
-      "homeScore": "96",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "106",
+      "homeScore": "115",
       "ts": 1798412400.0
     },
     {
@@ -86,10 +86,10 @@
       "away": "MIL",
       "home": "ORL",
       "tipoffTst": "12/28 07:00",
-      "state": "in",
-      "detail": "6:08 - 4th",
-      "awayScore": "79",
-      "homeScore": "100",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "92",
+      "homeScore": "113",
       "ts": 1798412400.0
     },
     {
@@ -97,10 +97,10 @@
       "away": "UTA",
       "home": "SAC",
       "tipoffTst": "12/28 07:00",
-      "state": "in",
-      "detail": "4:21 - 4th",
-      "awayScore": "106",
-      "homeScore": "105",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "122",
+      "homeScore": "117",
       "ts": 1798412400.0
     },
     {
@@ -109,9 +109,9 @@
       "home": "DET",
       "tipoffTst": "12/28 08:00",
       "state": "in",
-      "detail": "1:29 - 2nd",
-      "awayScore": "37",
-      "homeScore": "60",
+      "detail": "3:36 - 3rd",
+      "awayScore": "54",
+      "homeScore": "83",
       "ts": 1798416000.0
     },
     {
@@ -120,9 +120,9 @@
       "home": "SAS",
       "tipoffTst": "12/28 08:00",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "41",
-      "homeScore": "65",
+      "detail": "9:30 - 4th",
+      "awayScore": "74",
+      "homeScore": "105",
       "ts": 1798416000.0
     },
     {
@@ -131,9 +131,9 @@
       "home": "DEN",
       "tipoffTst": "12/28 09:00",
       "state": "in",
-      "detail": "10:51 - 1st",
-      "awayScore": "0",
-      "homeScore": "5",
+      "detail": "8:00 - 2nd",
+      "awayScore": "28",
+      "homeScore": "40",
       "ts": 1798419600.0
     },
     {
@@ -141,10 +141,10 @@
       "away": "MIN",
       "home": "GSW",
       "tipoffTst": "12/28 09:30",
-      "state": "pre",
-      "detail": "12/27 - 8:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "7:35 - 1st",
+      "awayScore": "7",
+      "homeScore": "11",
       "ts": 1798421400.0
     },
     {
@@ -507,29 +507,13 @@
     ]
   },
   "summary": {
-    "totalInjuries": 117,
-    "playingTodayInjuries": 103,
-    "playingTodayRostered": 39,
-    "hoverIndexedPlayers": 130,
+    "totalInjuries": 114,
+    "playingTodayInjuries": 100,
+    "playingTodayRostered": 37,
+    "hoverIndexedPlayers": 129,
     "lastNightGames": 8
   },
   "injuries": [
-    {
-      "player": "Joel Embiid",
-      "yahooId": "5294",
-      "nbaTeam": "PHI",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 37,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/28 08:37",
-      "ts": 1798418220.0,
-      "comment": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers."
-    },
     {
       "player": "Luka Dončić",
       "yahooId": "6014",
@@ -545,22 +529,6 @@
       "updatedAt": "12/28 08:10",
       "ts": 1798416600.0,
       "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
-    },
-    {
-      "player": "Austin Reaves",
-      "yahooId": "6606",
-      "nbaTeam": "LAL",
-      "positions": "PG,SG,SF",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 39,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 08:07",
-      "ts": 1798416420.0,
-      "comment": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
     },
     {
       "player": "Rui Hachimura",
@@ -1139,6 +1107,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Kris Murray",
+      "yahooId": "10119",
+      "nbaTeam": "MEM",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 229,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 09:14",
+      "ts": 1798420440.0,
+      "comment": "Murray (back) is out for Sunday's game against the Lakers."
+    },
+    {
       "player": "Will Riley",
       "yahooId": "10449",
       "nbaTeam": "WAS",
@@ -1150,9 +1134,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/28 09:03",
-      "ts": 1798419780.0,
-      "comment": "Riley will come off the bench during Sunday's game against the Cavaliers."
+      "updatedAt": "12/28 09:02",
+      "ts": 1798419720.0,
+      "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
     },
     {
       "player": "Josh Okogie",
@@ -1267,22 +1251,6 @@
       "comment": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia."
     },
     {
-      "player": "Scotty Pippen Jr.",
-      "yahooId": "6757",
-      "nbaTeam": "MEM",
-      "positions": "PG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 278,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 05:10",
-      "ts": 1798405800.0,
-      "comment": "Pippen (back) is listed as questionable for Sunday's game against the Lakers."
-    },
-    {
       "player": "Quinten Post",
       "yahooId": "10308",
       "nbaTeam": "MEM",
@@ -1297,22 +1265,6 @@
       "updatedAt": "12/28 05:08",
       "ts": 1798405680.0,
       "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
-    },
-    {
-      "player": "Kris Murray",
-      "yahooId": "10119",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 229,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 05:06",
-      "ts": 1798405560.0,
-      "comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers."
     },
     {
       "player": "Jordan McLaughlin",
@@ -2388,16 +2340,6 @@
     }
   ],
   "hoverByPlayer": {
-    "joel embiid": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/28 08:37",
-        "comment": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers."
-      },
-      "news": []
-    },
     "luka dončić": {
       "pregame": {
         "status": "Out",
@@ -2422,33 +2364,6 @@
           "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
           "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
           "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 08:07",
-        "comment": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 12:07",
-          "title": "Austin Reaves: Questionable vs. Memphis",
-          "summary": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -2566,7 +2481,16 @@
         "updatedAt": "12/28 02:36",
         "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/28 08:50",
+          "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
+          "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
+          "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries"
+        }
+      ]
     },
     "jalen duren": {
       "pregame": {
@@ -2890,13 +2814,23 @@
       },
       "news": []
     },
+    "kris murray": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 09:14",
+        "comment": "Murray (back) is out for Sunday's game against the Lakers."
+      },
+      "news": []
+    },
     "will riley": {
       "pregame": {
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/28 09:03",
-        "comment": "Riley will come off the bench during Sunday's game against the Cavaliers."
+        "updatedAt": "12/28 09:02",
+        "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
       },
       "news": []
     },
@@ -2970,16 +2904,6 @@
       },
       "news": []
     },
-    "scotty pippen jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 05:10",
-        "comment": "Pippen (back) is listed as questionable for Sunday's game against the Lakers."
-      },
-      "news": []
-    },
     "quinten post": {
       "pregame": {
         "status": "Out",
@@ -2987,16 +2911,6 @@
         "playingToday": true,
         "updatedAt": "12/28 05:08",
         "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
-      },
-      "news": []
-    },
-    "kris murray": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 05:06",
-        "comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers."
       },
       "news": []
     },
@@ -3696,6 +3610,53 @@
       },
       "news": []
     },
+    "ausar thompson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/28 08:50",
+          "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
+          "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
+          "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries"
+        }
+      ]
+    },
+    "stephen curry": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/28 08:33",
+          "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
+          "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
+          "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 12:36",
+          "title": "Stephen Curry: Available Sunday",
+          "summary": "Curry (elbow) is available for Sunday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+        }
+      ]
+    },
+    "draymond green": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/28 08:33",
+          "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
+          "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
+          "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It"
+        }
+      ]
+    },
     "michael porter jr.": {
       "pregame": null,
       "news": [
@@ -3743,16 +3704,24 @@
         }
       ]
     },
-    "stephen curry": {
+    "austin reaves": {
       "pregame": null,
       "news": [
         {
           "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/27 12:36",
-          "title": "Stephen Curry: Available Sunday",
-          "summary": "Curry (elbow) is available for Sunday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+          "publishedAt": "12/27 12:07",
+          "title": "Austin Reaves: Questionable vs. Memphis",
+          "summary": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -3847,19 +3816,6 @@
           "title": "Gary Trent Jr Signs With Trail Blazers After Release From Bucks",
           "summary": "Gary Trent Jr. has signed with the Portland Trail Blazers after being waived by the Milwaukee Bucks. The Bucks \"terminated\" the contract of Trent, which will bring their partnership to an end in the wake of the team and player being penalized for cap circumven",
           "url": "https://basketball.realgm.com/wiretap/289104/Gary-Trent-Jr-Signs-With-Trail-Blazers-After-Release-From-Bucks"
-        }
-      ]
-    },
-    "drew peterson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/25 01:54",
-          "title": "Drew Peterson Waived By Bulls",
-          "summary": "Drew Peterson has been waived by the Chicago Bulls. Peterson appeared in two games with the Bulls this season. Peterson had been playing for the Windy City Bulls of the G League. In 14 G League games, the 6-foot-8 forward has averaged 18.4 points, 7.9 rebounds",
-          "url": "https://basketball.realgm.com/wiretap/289099/Drew-Peterson-Waived-By-Bulls"
         }
       ]
     },
