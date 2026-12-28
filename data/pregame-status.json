@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 04:40 (TST)",
+  "updatedAt": "2026-12-29 05:44 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -86,7 +86,7 @@
       "homeScore": null,
       "ts": 1798515000.0,
       "gameEnv": {
-        "overUnder": 229.5,
+        "overUnder": 230.5,
         "spread": -5.5,
         "absSpread": 5.5,
         "paceTier": "normal",
@@ -152,7 +152,7 @@
     "MIN": {
       "opponent": "DEN",
       "isHome": false,
-      "overUnder": 229.5,
+      "overUnder": 230.5,
       "spread": -5.5,
       "absSpread": 5.5,
       "paceTier": "normal",
@@ -161,7 +161,7 @@
     "DEN": {
       "opponent": "MIN",
       "isHome": true,
-      "overUnder": 229.5,
+      "overUnder": 230.5,
       "spread": -5.5,
       "absSpread": 5.5,
       "paceTier": "normal",
@@ -172,9 +172,9 @@
     "ATL": {
       "PG": [
         "Kingston Flemings",
+        "RayJ Dennis",
         "Nickeil Alexander-Walker",
         "Dyson Daniels",
-        "RayJ Dennis",
         "CJ McCollum"
       ],
       "SG": [
@@ -189,14 +189,14 @@
         "Luguentz Dort",
         "Corey Kispert",
         "Nickeil Alexander-Walker",
-        "Dorian Finney-Smith"
+        "Jalen Wilson"
       ],
       "PF": [
         "Jalen Johnson",
         "Zuby Ejiofor",
         "Luguentz Dort",
         "Corey Kispert",
-        "Dorian Finney-Smith"
+        "Jalen Wilson"
       ],
       "C": [
         "Onyeka Okongwu",
@@ -209,31 +209,31 @@
     "BKN": {
       "PG": [
         "Mikel Brown Jr.",
-        "Jordan Poole",
         "Egor Dëmin",
+        "Jordan Poole",
         "Keon Ellis",
         "Ben Saraf"
       ],
       "SG": [
         "Trey Murphy III",
+        "Keon Ellis",
         "Egor Dëmin",
         "Jordan Poole",
-        "Keon Ellis",
         "Mikel Brown Jr."
       ],
       "SF": [
         "Danny Wolf",
-        "Keon Ellis",
         "Noah Clowney",
+        "Keon Ellis",
         "Trey Murphy III",
         "Josh Minott"
       ],
       "PF": [
         "Julius Randle",
+        "Tyler Bilodeau",
         "Noah Clowney",
-        "Danny Wolf",
-        "Trey Murphy III",
-        "Josh Minott"
+        "Joshua Jefferson",
+        "Danny Wolf"
       ],
       "C": [
         "Day'Ron Sharpe",
@@ -252,8 +252,8 @@
       ],
       "SG": [
         "Jordan Walsh",
-        "Hugo González",
         "Payton Pritchard",
+        "Hugo González",
         "Baylor Scheierman",
         "Derrick White"
       ],
@@ -262,7 +262,7 @@
         "Baylor Scheierman",
         "Sam Hauser",
         "Paul George",
-        "Hugo González"
+        "Jordan Walsh"
       ],
       "PF": [
         "Paul George",
@@ -337,10 +337,10 @@
       ],
       "PF": [
         "Matas Buzelis",
-        "Noa Essengue",
         "Patrick Williams",
+        "Noa Essengue",
         "Caleb Wilson",
-        "Dailyn Swain"
+        "Jalen Smith"
       ],
       "C": [
         "Jalen Smith",
@@ -353,16 +353,16 @@
     "CLE": {
       "PG": [
         "James Harden",
-        "Tyrese Proctor",
+        "Craig Porter Jr.",
         "Meleek Thomas",
-        "Craig Porter Jr."
+        "Tyrese Proctor"
       ],
       "SG": [
         "Donovan Mitchell",
         "Meleek Thomas",
         "Sam Merrill",
         "Jaylon Tyson",
-        "Tyrese Proctor"
+        "Craig Porter Jr."
       ],
       "SF": [
         "Sam Merrill",
@@ -374,8 +374,8 @@
       "PF": [
         "Evan Mobley",
         "Jaylon Tyson",
-        "Mario Hezonja",
         "Peyton Watson",
+        "Mario Hezonja",
         "Nae'Qwan Tomlin"
       ],
       "C": [
@@ -391,21 +391,21 @@
         "Kyrie Irving",
         "Walter Clayton Jr.",
         "Cooper Flagg",
-        "Marcus Sasser",
-        "Sergio De Larrea"
+        "Sergio De Larrea",
+        "Marcus Sasser"
       ],
       "SG": [
         "Caleb Martin",
-        "Zaccharie Risacher",
         "Max Christie",
+        "Zaccharie Risacher",
         "Jett Howard",
         "Sergio De Larrea"
       ],
       "SF": [
         "Cooper Flagg",
+        "Zaccharie Risacher",
         "Naji Marshall",
         "Max Christie",
-        "Zaccharie Risacher",
         "Caleb Martin"
       ],
       "PF": [
@@ -438,23 +438,23 @@
       ],
       "SF": [
         "Cameron Johnson",
+        "Derrick Jones Jr.",
         "Christian Braun",
         "Julian Strawther",
-        "Spencer Jones",
-        "Alpha Diallo"
+        "Bryce Hopkins"
       ],
       "PF": [
         "Rui Hachimura",
         "Derrick Jones Jr.",
-        "Trevon Brazile",
         "Cameron Johnson",
-        "Marvin Bagley III"
+        "Marvin Bagley III",
+        "Bryce Hopkins"
       ],
       "C": [
         "Nikola Jokić",
         "Marvin Bagley III",
-        "Trevon Brazile",
-        "DaRon Holmes II"
+        "DaRon Holmes II",
+        "Trevon Brazile"
       ]
     },
     "DET": {
@@ -473,10 +473,10 @@
       ],
       "SF": [
         "Duncan Robinson",
+        "Javonte Green",
         "Ausar Thompson",
         "Isaiah Joe",
-        "Ronald Holland II",
-        "Kevin Huerter"
+        "Ronald Holland II"
       ],
       "PF": [
         "Ausar Thompson",
@@ -524,8 +524,8 @@
       ],
       "C": [
         "Draymond Green",
-        "Charles Bassey",
         "Al Horford",
+        "Charles Bassey",
         "Graham Ike",
         "Kristaps Porziņģis"
       ]
@@ -534,16 +534,16 @@
       "PG": [
         "Andrew Nembhard",
         "T.J. McConnell",
-        "Braden Smith",
         "Blake Wesley",
+        "Braden Smith",
         "Quenton Jackson"
       ],
       "SG": [
         "Aaron Nesmith",
-        "Braden Smith",
+        "Blake Wesley",
         "Andrew Nembhard",
         "Kelly Oubre Jr.",
-        "Blake Wesley"
+        "Johnny Furphy"
       ],
       "SF": [
         "Kelly Oubre Jr.",
@@ -570,8 +570,8 @@
     "LAC": {
       "PG": [
         "Darius Garland",
-        "Keaton Wagler",
         "Jalen Pickett",
+        "Keaton Wagler",
         "Bradley Beal",
         "Jordan Miller"
       ],
@@ -591,16 +591,16 @@
       ],
       "PF": [
         "Aaron Gordon",
-        "Kobe Sanders",
-        "Gradey Dick",
         "Baba Miller",
+        "Gradey Dick",
+        "Kobe Sanders",
         "Max Strus"
       ],
       "C": [
         "Brook Lopez",
-        "Isaiah Jackson",
         "Yanic Konan Niederhauser",
         "Baba Miller",
+        "Isaiah Jackson",
         "Zeke Nnaji"
       ]
     },
@@ -614,10 +614,10 @@
       ],
       "SG": [
         "Cedric Coward",
-        "Jahmai Mashack",
         "Scotty Pippen Jr.",
         "Javon Small",
-        "Cam Spencer"
+        "Cam Spencer",
+        "Jahmai Mashack"
       ],
       "SF": [
         "Jaylen Wells",
@@ -666,9 +666,9 @@
       "PF": [
         "Kyle Kuzma",
         "Ousmane Dieng",
+        "Pete Nance",
         "Nate Ament",
-        "Kel'el Ware",
-        "Pete Nance"
+        "Kel'el Ware"
       ],
       "C": [
         "Kel'el Ware",
@@ -681,31 +681,31 @@
     "MIN": {
       "PG": [
         "LaMelo Ball",
-        "Terrence Shannon Jr.",
         "Bones Hyland",
         "Donte DiVincenzo",
+        "Terrence Shannon Jr.",
         "Zyon Pullin"
       ],
       "SG": [
         "Ayo Dosunmu",
+        "Donte DiVincenzo",
         "Bones Hyland",
         "Terrence Shannon Jr.",
-        "Donte DiVincenzo",
         "Jaylen Clark"
       ],
       "SF": [
-        "Jonathan Kuminga",
-        "Donte DiVincenzo",
-        "Zyon Pullin",
         "Jaden McDaniels",
-        "Ayo Dosunmu"
+        "Jaylen Clark",
+        "Donte DiVincenzo",
+        "Terrence Shannon Jr.",
+        "Zyon Pullin"
       ],
       "PF": [
-        "Jaden McDaniels",
         "Trey Lyles",
-        "Jonathan Kuminga",
+        "Jaden McDaniels",
         "Terrence Shannon Jr.",
-        "Johni Broome"
+        "Johni Broome",
+        "Cody Williams"
       ],
       "C": [
         "Rudy Gobert",
@@ -735,7 +735,7 @@
         "Herbert Jones",
         "Saddiq Bey",
         "Bryce McGowens",
-        "Jaron Pierre Jr."
+        "Bennedict Mathurin"
       ],
       "PF": [
         "Zion Williamson",
@@ -1384,7 +1384,7 @@
     ]
   },
   "summary": {
-    "totalInjuries": 119,
+    "totalInjuries": 118,
     "playingTodayInjuries": 26,
     "playingTodayRostered": 8,
     "hoverIndexedPlayers": 137,
@@ -1405,9 +1405,9 @@
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/29 04:09",
-      "ts": 1798488540.0,
-      "comment": "Kuminga (shoulder) has been ruled out for Monday's game at Denver."
+      "updatedAt": "12/29 05:23",
+      "ts": 1798492980.0,
+      "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
     },
     {
       "player": "Rui Hachimura",
@@ -1810,6 +1810,22 @@
       "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
     },
     {
+      "player": "Jaime Jaquez Jr.",
+      "yahooId": "10092",
+      "nbaTeam": "MIL",
+      "positions": "SG,SF,PF",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 184,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 04:51",
+      "ts": 1798491060.0,
+      "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
+    },
+    {
       "player": "Nic Claxton",
       "yahooId": "6219",
       "nbaTeam": "CHI",
@@ -2162,22 +2178,6 @@
       "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
     },
     {
-      "player": "Jaime Jaquez Jr.",
-      "yahooId": "10092",
-      "nbaTeam": "MIL",
-      "positions": "SG,SF,PF",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 184,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/27 06:22",
-      "ts": 1798323720.0,
-      "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
-    },
-    {
       "player": "Cade Cunningham",
       "yahooId": "6512",
       "nbaTeam": "DET",
@@ -2402,6 +2402,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Kyle Kuzma",
+      "yahooId": "5840",
+      "nbaTeam": "MIL",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 249,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 04:49",
+      "ts": 1798490940.0,
+      "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
+    },
+    {
       "player": "Jonathan Isaac",
       "yahooId": "5768",
       "nbaTeam": "ORL",
@@ -2432,22 +2448,6 @@
       "updatedAt": "12/29 03:19",
       "ts": 1798485540.0,
       "comment": "Richardson (concussion) is questionable for Tuesday's game against the Hornets."
-    },
-    {
-      "player": "Kyle Kuzma",
-      "yahooId": "5840",
-      "nbaTeam": "MIL",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 249,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/29 02:36",
-      "ts": 1798482960.0,
-      "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
     },
     {
       "player": "Tyler Nickel",
@@ -2640,22 +2640,6 @@
       "updatedAt": "12/28 23:24",
       "ts": 1798471440.0,
       "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday."
-    },
-    {
-      "player": "Ousmane Dieng",
-      "yahooId": "6701",
-      "nbaTeam": "MIL",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 287,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:20",
-      "ts": 1798471200.0,
-      "comment": "Dieng (finger) won't play in Sunday's game against the Magic."
     },
     {
       "player": "Will Riley",
@@ -3304,10 +3288,18 @@
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/29 04:09",
-        "comment": "Kuminga (shoulder) has been ruled out for Monday's game at Denver."
+        "updatedAt": "12/29 05:23",
+        "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
       },
       "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 20:09",
+          "title": "Jonathan Kuminga: Out Monday",
+          "summary": "Kuminga (shoulder) has been ruled out for Monday's game at Denver. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jonathan-kuminga-5287"
+        },
         {
           "category": "injury",
           "source": "RealGM",
@@ -3339,10 +3331,18 @@
       "news": [
         {
           "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 04:46",
+          "title": "Scottie Barnes Resumes On-Court Work In Return From Knee Strain",
+          "summary": "Scottie Barnes has resumed on-court activities as he works his way back from a right knee strain, the Toronto Raptors announced on Monday. The Raptors will provide another update in one week as his return date has not yet been determined. Barnes has been out s",
+          "url": "https://basketball.realgm.com/wiretap/289133/Scottie-Barnes-Resumes-On-Court-Work-In-Return-From-Knee-Strain"
+        },
+        {
+          "category": "injury",
           "source": "Rotowire",
           "publishedAt": "12/28 19:10",
           "title": "Scottie Barnes: Resumes on-court activities",
-          "summary": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com. Visit RotoWire.com for more analysis on this update.",
+          "summary": "Barnes (knee) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390"
         }
       ]
@@ -3612,6 +3612,16 @@
       },
       "news": []
     },
+    "jaime jaquez jr.": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 04:51",
+        "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
+      },
+      "news": []
+    },
     "nic claxton": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3761,14 +3771,6 @@
           "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
           "summary": "The San Antonio Spurs have ruled out Victor Wembanyama for Sunday's game against the Atlanta Hawks with a sprained left ankle. Wembanyama had been listed as doubtful. Wembanyama was hurt in the Spurs' 93-91 Christmas Day win over the New York Knicks. He rolled",
           "url": "https://basketball.realgm.com/wiretap/289118/Victor-Wembanyama-Out-Against-Hawks-With-Sprained-Left-Ankle"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/27 00:24",
-          "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
-          "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
-          "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-NBA-Finals-Loss-To-Knicks-Left-Definitely-Big-Scars"
         }
       ]
     },
@@ -3915,16 +3917,6 @@
         "playingToday": false,
         "updatedAt": "12/27 08:30",
         "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
-      },
-      "news": []
-    },
-    "jaime jaquez jr.": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/27 06:22",
-        "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
       },
       "news": []
     },
@@ -4077,6 +4069,16 @@
       },
       "news": []
     },
+    "kyle kuzma": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 04:49",
+        "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
+      },
+      "news": []
+    },
     "jonathan isaac": {
       "pregame": {
         "status": "Out",
@@ -4094,16 +4096,6 @@
         "playingToday": false,
         "updatedAt": "12/29 03:19",
         "comment": "Richardson (concussion) is questionable for Tuesday's game against the Hornets."
-      },
-      "news": []
-    },
-    "kyle kuzma": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/29 02:36",
-        "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
       },
       "news": []
     },
@@ -4233,16 +4225,6 @@
         "playingToday": false,
         "updatedAt": "12/28 23:24",
         "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday."
-      },
-      "news": []
-    },
-    "ousmane dieng": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:20",
-        "comment": "Dieng (finger) won't play in Sunday's game against the Magic."
       },
       "news": []
     },
@@ -4646,9 +4628,64 @@
       },
       "news": []
     },
+    "brandon miller": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/29 04:33",
+          "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
+          "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
+          "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10"
+        }
+      ]
+    },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/29 04:33",
+          "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
+          "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
+          "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/28 23:14",
+          "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
+          "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
+          "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
+        }
+      ]
+    },
+    "aaron gordon": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 04:28",
+          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
+          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
+        }
+      ]
+    },
     "demar derozan": {
       "pregame": null,
       "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 04:28",
+          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
+          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
+        },
         {
           "category": "transaction",
           "source": "RealGM",
@@ -4656,14 +4693,6 @@
           "title": "DeMar DeRozan, Nuggets Part Ways On Contract Release",
           "summary": "DeMar DeRozan and the Denver Nuggets are parting ways through a contract release, sources told ESPN. The move ends DeRozan's time in Denver after 26 games. DeRozan had been away from the Nuggets since last week while the sides worked toward a separation. Denve",
           "url": "https://basketball.realgm.com/wiretap/289131/DeMar-DeRozan-Nuggets-Part-Ways-On-Contract-Release"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/28 21:42",
-          "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
-          "summary": "Here's what's going on around the league on Sunday, Dec. 27",
-          "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/"
         }
       ]
     },
@@ -4709,27 +4738,6 @@
         }
       ]
     },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/28 23:14",
-          "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
-          "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
-          "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/27 22:13",
-          "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
-          "summary": "Cooper Flagg will play his 100th career NBA game on Tuesday, a week after turning 20. The Dallas Mavericks second-year star ranks fifth in the NBA with a 27.1 PER this season. Flagg is averaging 27.6 points, 6.9 rebounds and 8.2 assists in his second season. H",
-          "url": "https://basketball.realgm.com/wiretap/289116/Cooper-Flaggs-Month-By-Month-PER-Ahead-Of-100th-Game"
-        }
-      ]
-    },
     "lauri markkanen": {
       "pregame": null,
       "news": [
@@ -4761,27 +4769,6 @@
           "title": "Amen Thompson: Double-doubles in loss",
           "summary": "Thompson amassed 11 points (3-6 FG, 0-1 3Pt, 5-6 FT), 10 rebounds, two assists and one steal across 32 minutes before fouling out of Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/amen-thompson-5931"
-        }
-      ]
-    },
-    "kevin durant": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/28 16:44",
-          "title": "Kevin Durant: Adds 18 points in loss",
-          "summary": "Durant registered 18 points (6-14 FG, 0-2 3Pt, 6-6 FT), four rebounds, three assists and one block in 36 minutes during Sunday's 119-102 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 21:42",
-          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
-          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
     },
@@ -4884,19 +4871,6 @@
         }
       ]
     },
-    "caleb wilson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/27 04:35",
-          "title": "Caleb Wilson Upgraded To Probable For Saturday Return",
-          "summary": "Chicago Bulls rookie forward Caleb Wilson has been upgraded to play on Saturday when his team hosts the Detroit Pistons. Wilson has been out since November 11 when he fractured his right hand in a loss to the San Antonio Spurs. Wilson had started Chicago's fir",
-          "url": "https://basketball.realgm.com/wiretap/289112/Caleb-Wilson-Upgraded-To-Probable-For-Saturday-Return"
-        }
-      ]
-    },
     "nikola jokić": {
       "pregame": null,
       "news": [
@@ -4907,6 +4881,19 @@
           "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
           "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+        }
+      ]
+    },
+    "kevin durant": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 21:42",
+          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
+          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
     },

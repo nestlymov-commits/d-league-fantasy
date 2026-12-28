@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 04:53 (TST)",
+  "updatedAt": "2026-12-29 05:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,48 @@
   "rosteredHits": 29,
   "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Scottie Barnes Resumes On-Court Work In Return From Knee Strain",
+      "summary": "Scottie Barnes has resumed on-court activities as he works his way back from a right knee strain, the Toronto Raptors announced on Monday. The Raptors will provide another update in one week as his return date has not yet been determined. Barnes has been out s",
+      "url": "https://basketball.realgm.com/wiretap/289133/Scottie-Barnes-Resumes-On-Court-Work-In-Return-From-Knee-Strain",
+      "publishedAt": "12/29 04:46",
+      "ts": 1798490807.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Scottie Barnes",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
+      "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
+      "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10",
+      "publishedAt": "12/29 04:33",
+      "ts": 1798490037.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Miller",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        },
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
@@ -539,24 +581,6 @@
       "scope": "fa"
     },
     {
-      "source": "RealGM",
-      "title": "Caleb Wilson Upgraded To Probable For Saturday Return",
-      "summary": "Chicago Bulls rookie forward Caleb Wilson has been upgraded to play on Saturday when his team hosts the Detroit Pistons. Wilson has been out since November 11 when he fractured his right hand in a loss to the San Antonio Spurs. Wilson had started Chicago's fir",
-      "url": "https://basketball.realgm.com/wiretap/289112/Caleb-Wilson-Upgraded-To-Probable-For-Saturday-Return",
-      "publishedAt": "12/27 04:35",
-      "ts": 1798317311.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Caleb Wilson",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
       "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
@@ -588,24 +612,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Victor Wembanyama Says NBA Finals Loss To Knicks Left 'Definitely Big Scars'",
-      "summary": "Victor Wembanyama wasn't going to pretend that the San Antonio Spurs didn't have extra motivation to beat the New York Knicks on Christmas Day. Wembanyama said the Spurs are still dealing with losing to the Knicks in the 2026 NBA Finals. \"Definitely big scars,",
-      "url": "https://basketball.realgm.com/wiretap/289111/Victor-Wembanyama-Says-NBA-Finals-Loss-To-Knicks-Left-Definitely-Big-Scars",
-      "publishedAt": "12/27 00:24",
-      "ts": 1798302270.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
