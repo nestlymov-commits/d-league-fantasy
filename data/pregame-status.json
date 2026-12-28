@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 21:03 (TST)",
+  "updatedAt": "2026-12-28 21:50 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -30,7 +30,14 @@
       "detail": "12/28 - 7:30 PM EST",
       "awayScore": null,
       "homeScore": null,
-      "ts": 1798504200.0
+      "ts": 1798504200.0,
+      "gameEnv": {
+        "overUnder": 223.5,
+        "spread": -4.5,
+        "absSpread": 4.5,
+        "paceTier": "normal",
+        "blowoutRisk": false
+      }
     },
     {
       "id": "401910208",
@@ -41,7 +48,14 @@
       "detail": "12/28 - 8:00 PM EST",
       "awayScore": null,
       "homeScore": null,
-      "ts": 1798506000.0
+      "ts": 1798506000.0,
+      "gameEnv": {
+        "overUnder": 221.5,
+        "spread": -10.5,
+        "absSpread": 10.5,
+        "paceTier": "normal",
+        "blowoutRisk": false
+      }
     },
     {
       "id": "401910209",
@@ -52,7 +66,14 @@
       "detail": "12/28 - 9:00 PM EST",
       "awayScore": null,
       "homeScore": null,
-      "ts": 1798509600.0
+      "ts": 1798509600.0,
+      "gameEnv": {
+        "overUnder": 219.5,
+        "spread": -9.5,
+        "absSpread": 9.5,
+        "paceTier": "normal",
+        "blowoutRisk": false
+      }
     },
     {
       "id": "401910210",
@@ -63,9 +84,1080 @@
       "detail": "12/28 - 10:30 PM EST",
       "awayScore": null,
       "homeScore": null,
-      "ts": 1798515000.0
+      "ts": 1798515000.0,
+      "gameEnv": {
+        "overUnder": 231.5,
+        "spread": -5.5,
+        "absSpread": 5.5,
+        "paceTier": "normal",
+        "blowoutRisk": false
+      }
     }
   ],
+  "teamGameEnv": {
+    "NOP": {
+      "opponent": "TOR",
+      "isHome": false,
+      "overUnder": 223.5,
+      "spread": -4.5,
+      "absSpread": 4.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    },
+    "TOR": {
+      "opponent": "NOP",
+      "isHome": true,
+      "overUnder": 223.5,
+      "spread": -4.5,
+      "absSpread": 4.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    },
+    "CLE": {
+      "opponent": "BOS",
+      "isHome": false,
+      "overUnder": 221.5,
+      "spread": -10.5,
+      "absSpread": 10.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    },
+    "BOS": {
+      "opponent": "CLE",
+      "isHome": true,
+      "overUnder": 221.5,
+      "spread": -10.5,
+      "absSpread": 10.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    },
+    "GSW": {
+      "opponent": "PHX",
+      "isHome": false,
+      "overUnder": 219.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    },
+    "PHX": {
+      "opponent": "GSW",
+      "isHome": true,
+      "overUnder": 219.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    },
+    "MIN": {
+      "opponent": "DEN",
+      "isHome": false,
+      "overUnder": 231.5,
+      "spread": -5.5,
+      "absSpread": 5.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    },
+    "DEN": {
+      "opponent": "MIN",
+      "isHome": true,
+      "overUnder": 231.5,
+      "spread": -5.5,
+      "absSpread": 5.5,
+      "paceTier": "normal",
+      "blowoutRisk": false
+    }
+  },
+  "depthCharts": {
+    "ATL": {
+      "PG": [
+        "Kingston Flemings",
+        "Nickeil Alexander-Walker",
+        "Dyson Daniels",
+        "RayJ Dennis",
+        "CJ McCollum"
+      ],
+      "SG": [
+        "Nickeil Alexander-Walker",
+        "Corey Kispert",
+        "Dyson Daniels",
+        "Luguentz Dort",
+        "Jalen Wilson"
+      ],
+      "SF": [
+        "Dyson Daniels",
+        "Luguentz Dort",
+        "Corey Kispert",
+        "Nickeil Alexander-Walker",
+        "Dorian Finney-Smith"
+      ],
+      "PF": [
+        "Jalen Johnson",
+        "Zuby Ejiofor",
+        "Luguentz Dort",
+        "Corey Kispert",
+        "Dorian Finney-Smith"
+      ],
+      "C": [
+        "Onyeka Okongwu",
+        "Jock Landale",
+        "Zuby Ejiofor",
+        "Dorian Finney-Smith",
+        "Rafael Castro"
+      ]
+    },
+    "BKN": {
+      "PG": [
+        "Mikel Brown Jr.",
+        "Jordan Poole",
+        "Egor Dëmin",
+        "Keon Ellis",
+        "Ben Saraf"
+      ],
+      "SG": [
+        "Trey Murphy III",
+        "Egor Dëmin",
+        "Jordan Poole",
+        "Keon Ellis",
+        "Mikel Brown Jr."
+      ],
+      "SF": [
+        "Danny Wolf",
+        "Keon Ellis",
+        "Noah Clowney",
+        "Trey Murphy III",
+        "Josh Minott"
+      ],
+      "PF": [
+        "Julius Randle",
+        "Noah Clowney",
+        "Danny Wolf",
+        "Trey Murphy III",
+        "Josh Minott"
+      ],
+      "C": [
+        "Day'Ron Sharpe",
+        "Grant Nelson",
+        "Moritz Wagner",
+        "Danny Wolf",
+        "Josh Minott"
+      ]
+    },
+    "BOS": {
+      "PG": [
+        "Derrick White",
+        "Payton Pritchard",
+        "Mike Conley",
+        "Devin Carter"
+      ],
+      "SG": [
+        "Jordan Walsh",
+        "Hugo González",
+        "Payton Pritchard",
+        "Baylor Scheierman",
+        "Derrick White"
+      ],
+      "SF": [
+        "Jayson Tatum",
+        "Baylor Scheierman",
+        "Sam Hauser",
+        "Paul George",
+        "Hugo González"
+      ],
+      "PF": [
+        "Paul George",
+        "Sam Hauser",
+        "Jayson Tatum",
+        "Baylor Scheierman",
+        "Hugo González"
+      ],
+      "C": [
+        "Neemias Queta",
+        "Mitchell Robinson",
+        "Luka Garza",
+        "Chris Cenac Jr.",
+        "Amari Williams"
+      ]
+    },
+    "CHA": {
+      "PG": [
+        "Coby White",
+        "Christian Anderson Jr.",
+        "Dennis Schröder",
+        "Kylan Boswell"
+      ],
+      "SG": [
+        "Grayson Allen",
+        "Dennis Schröder",
+        "Sion James",
+        "Brandon Miller",
+        "Coby White"
+      ],
+      "SF": [
+        "Brandon Miller",
+        "Grant Williams",
+        "Grayson Allen",
+        "Tidjane Salaün",
+        "Sion James"
+      ],
+      "PF": [
+        "Naz Reid",
+        "Tidjane Salaün",
+        "Grant Williams",
+        "Sion James",
+        "Royce O'Neale"
+      ],
+      "C": [
+        "Moussa Diabaté",
+        "Ryan Kalkbrenner",
+        "Naz Reid",
+        "Hannes Steinbach",
+        "PJ Hall"
+      ]
+    },
+    "CHI": {
+      "PG": [
+        "Josh Giddey",
+        "Tre Jones",
+        "Jaylin Sellers"
+      ],
+      "SG": [
+        "Norman Powell",
+        "Buddy Hield",
+        "Isaac Okoro",
+        "Tre Jones",
+        "Jordan Hawkins"
+      ],
+      "SF": [
+        "Isaac Okoro",
+        "Patrick Williams",
+        "Norman Powell",
+        "Buddy Hield",
+        "Noa Essengue"
+      ],
+      "PF": [
+        "Matas Buzelis",
+        "Noa Essengue",
+        "Patrick Williams",
+        "Dailyn Swain",
+        "Jalen Smith"
+      ],
+      "C": [
+        "Jalen Smith",
+        "Nic Claxton",
+        "Zach Collins",
+        "Leonard Miller",
+        "Tobe Awaka"
+      ]
+    },
+    "CLE": {
+      "PG": [
+        "James Harden",
+        "Tyrese Proctor",
+        "Meleek Thomas",
+        "Craig Porter Jr."
+      ],
+      "SG": [
+        "Donovan Mitchell",
+        "Meleek Thomas",
+        "Sam Merrill",
+        "Jaylon Tyson",
+        "Tyrese Proctor"
+      ],
+      "SF": [
+        "Sam Merrill",
+        "Peyton Watson",
+        "Meleek Thomas",
+        "Jaylon Tyson",
+        "Mario Hezonja"
+      ],
+      "PF": [
+        "Evan Mobley",
+        "Jaylon Tyson",
+        "Mario Hezonja",
+        "Peyton Watson",
+        "Nae'Qwan Tomlin"
+      ],
+      "C": [
+        "Jarrett Allen",
+        "Thomas Bryant",
+        "Evan Mobley",
+        "Khalifa Diop",
+        "Ernest Udeh Jr."
+      ]
+    },
+    "DAL": {
+      "PG": [
+        "Kyrie Irving",
+        "Walter Clayton Jr.",
+        "Cooper Flagg",
+        "Marcus Sasser",
+        "Sergio De Larrea"
+      ],
+      "SG": [
+        "Caleb Martin",
+        "Zaccharie Risacher",
+        "Max Christie",
+        "Jett Howard",
+        "Sergio De Larrea"
+      ],
+      "SF": [
+        "Cooper Flagg",
+        "Naji Marshall",
+        "Max Christie",
+        "Zaccharie Risacher",
+        "Caleb Martin"
+      ],
+      "PF": [
+        "Morez Johnson Jr.",
+        "Santi Aldama",
+        "Naji Marshall",
+        "Caleb Martin",
+        "Cooper Flagg"
+      ],
+      "C": [
+        "Daniel Gafford",
+        "Morez Johnson Jr.",
+        "Santi Aldama",
+        "Moussa Cisse",
+        "P.J. Washington"
+      ]
+    },
+    "DEN": {
+      "PG": [
+        "Jamal Murray",
+        "Kris Dunn",
+        "RJ Nembhard Jr.",
+        "Tyus Jones"
+      ],
+      "SG": [
+        "Christian Braun",
+        "Julian Strawther",
+        "Cameron Johnson",
+        "Spencer Jones",
+        "DeMar DeRozan"
+      ],
+      "SF": [
+        "Cameron Johnson",
+        "Christian Braun",
+        "Julian Strawther",
+        "Spencer Jones",
+        "Alpha Diallo"
+      ],
+      "PF": [
+        "Rui Hachimura",
+        "Derrick Jones Jr.",
+        "Trevon Brazile",
+        "Cameron Johnson",
+        "Marvin Bagley III"
+      ],
+      "C": [
+        "Nikola Jokić",
+        "Marvin Bagley III",
+        "Trevon Brazile",
+        "DaRon Holmes II"
+      ]
+    },
+    "DET": {
+      "PG": [
+        "Daniss Jenkins",
+        "Ebuka Okorie",
+        "Elijah Harkless",
+        "Cade Cunningham"
+      ],
+      "SG": [
+        "Duncan Robinson",
+        "Kevin Huerter",
+        "Isaiah Joe",
+        "Daniss Jenkins",
+        "Chaz Lanier"
+      ],
+      "SF": [
+        "Ausar Thompson",
+        "Isaiah Joe",
+        "Ronald Holland II",
+        "Kevin Huerter",
+        "Duncan Robinson"
+      ],
+      "PF": [
+        "John Collins",
+        "Ausar Thompson",
+        "Ronald Holland II",
+        "Javonte Green",
+        "Isaac Jones"
+      ],
+      "C": [
+        "Jalen Duren",
+        "Paul Reed",
+        "Tolu Smith",
+        "John Collins",
+        "Ugonna Onyenso"
+      ]
+    },
+    "GSW": {
+      "PG": [
+        "Stephen Curry",
+        "Brandon Williams",
+        "De'Anthony Melton",
+        "Brandin Podziemski",
+        "Will Richard"
+      ],
+      "SG": [
+        "Brandin Podziemski",
+        "De'Anthony Melton",
+        "Gary Payton II",
+        "Will Richard",
+        "Gui Santos"
+      ],
+      "SF": [
+        "Gui Santos",
+        "Will Richard",
+        "Gary Payton II",
+        "Georges Niang",
+        "Yaxel Lendeborg"
+      ],
+      "PF": [
+        "Yaxel Lendeborg",
+        "Georges Niang",
+        "Al Horford",
+        "Draymond Green",
+        "Gui Santos"
+      ],
+      "C": [
+        "Draymond Green",
+        "Charles Bassey",
+        "Al Horford",
+        "Graham Ike",
+        "Kristaps Porziņģis"
+      ]
+    },
+    "IND": {
+      "PG": [
+        "Andrew Nembhard",
+        "T.J. McConnell",
+        "Braden Smith",
+        "Blake Wesley",
+        "Quenton Jackson"
+      ],
+      "SG": [
+        "Aaron Nesmith",
+        "Braden Smith",
+        "Andrew Nembhard",
+        "Kelly Oubre Jr.",
+        "Blake Wesley"
+      ],
+      "SF": [
+        "Jalen Slawson",
+        "Kelly Oubre Jr.",
+        "Aaron Nesmith",
+        "Johnny Furphy",
+        "Jarace Walker"
+      ],
+      "PF": [
+        "Pascal Siakam",
+        "Obi Toppin",
+        "Kelly Oubre Jr.",
+        "Jarace Walker",
+        "Larry Nance Jr."
+      ],
+      "C": [
+        "Ivica Zubac",
+        "Larry Nance Jr.",
+        "Jay Huff",
+        "Obi Toppin",
+        "Pascal Siakam"
+      ]
+    },
+    "LAC": {
+      "PG": [
+        "Darius Garland",
+        "Keaton Wagler",
+        "Jalen Pickett",
+        "Bradley Beal",
+        "Jordan Miller"
+      ],
+      "SG": [
+        "Brandon Ingram",
+        "Keaton Wagler",
+        "Kobe Sanders",
+        "Gradey Dick",
+        "Max Strus"
+      ],
+      "SF": [
+        "Max Strus",
+        "Kobe Sanders",
+        "Gradey Dick",
+        "Brandon Ingram",
+        "Nick Martinelli"
+      ],
+      "PF": [
+        "Aaron Gordon",
+        "Kobe Sanders",
+        "Gradey Dick",
+        "Baba Miller",
+        "Max Strus"
+      ],
+      "C": [
+        "Brook Lopez",
+        "Isaiah Jackson",
+        "Yanic Konan Niederhauser",
+        "Baba Miller",
+        "Zeke Nnaji"
+      ]
+    },
+    "LAL": {
+      "PG": [
+        "Luka Dončić",
+        "Collin Sexton",
+        "Austin Reaves",
+        "Bronny James"
+      ],
+      "SG": [
+        "Austin Reaves",
+        "Quentin Grimes",
+        "Collin Sexton",
+        "Ziaire Williams",
+        "Matisse Thybulle"
+      ],
+      "SF": [
+        "Matisse Thybulle",
+        "Ziaire Williams",
+        "Quentin Grimes",
+        "Jake LaRavia",
+        "Cameron Carr"
+      ],
+      "PF": [
+        "Jake LaRavia",
+        "Adou Thiero",
+        "Jarred Vanderbilt",
+        "Ziaire Williams",
+        "Sandro Mamukelashvili"
+      ],
+      "C": [
+        "Walker Kessler",
+        "Sandro Mamukelashvili",
+        "Jarred Vanderbilt",
+        "Kevon Looney",
+        "Carson Cooper"
+      ]
+    },
+    "MEM": {
+      "PG": [
+        "Cam Spencer",
+        "Javon Small",
+        "Scotty Pippen Jr.",
+        "Jahmai Mashack",
+        "Ty Jerome"
+      ],
+      "SG": [
+        "Cedric Coward",
+        "Jahmai Mashack",
+        "Scotty Pippen Jr.",
+        "Javon Small",
+        "Cam Spencer"
+      ],
+      "SF": [
+        "Jaylen Wells",
+        "Jerami Grant",
+        "Taylor Hendricks",
+        "Olivier-Maxence Prosper",
+        "Cam Spencer"
+      ],
+      "PF": [
+        "Cameron Boozer",
+        "Kris Murray",
+        "Taylor Hendricks",
+        "Jerami Grant",
+        "Olivier-Maxence Prosper"
+      ],
+      "C": [
+        "Zach Edey",
+        "Isaiah Stewart",
+        "Quinten Post",
+        "Taylor Hendricks",
+        "Olivier-Maxence Prosper"
+      ]
+    },
+    "MIL": {
+      "PG": [
+        "Ryan Rollins",
+        "Brayden Burries",
+        "Caris LeVert",
+        "Kasparas Jakučionis",
+        "Cormac Ryan"
+      ],
+      "SG": [
+        "Tyler Herro",
+        "AJ Green",
+        "Kasparas Jakučionis",
+        "Brayden Burries",
+        "Caris LeVert"
+      ],
+      "SF": [
+        "Jaime Jaquez Jr.",
+        "Nate Ament",
+        "Caris LeVert",
+        "Ousmane Dieng",
+        "AJ Green"
+      ],
+      "PF": [
+        "Kyle Kuzma",
+        "Ousmane Dieng",
+        "Nate Ament",
+        "Kel'el Ware",
+        "Pete Nance"
+      ],
+      "C": [
+        "Kel'el Ware",
+        "Pete Nance",
+        "Jericho Sims",
+        "Ousmane Dieng",
+        "Bogoljub Marković"
+      ]
+    },
+    "MIN": {
+      "PG": [
+        "LaMelo Ball",
+        "Terrence Shannon Jr.",
+        "Bones Hyland",
+        "Donte DiVincenzo",
+        "Zyon Pullin"
+      ],
+      "SG": [
+        "Ayo Dosunmu",
+        "Bones Hyland",
+        "Terrence Shannon Jr.",
+        "Donte DiVincenzo",
+        "Jaylen Clark"
+      ],
+      "SF": [
+        "Jonathan Kuminga",
+        "Donte DiVincenzo",
+        "Zyon Pullin",
+        "Jaden McDaniels",
+        "Ayo Dosunmu"
+      ],
+      "PF": [
+        "Jaden McDaniels",
+        "Trey Lyles",
+        "Jonathan Kuminga",
+        "Terrence Shannon Jr.",
+        "Johni Broome"
+      ],
+      "C": [
+        "Rudy Gobert",
+        "Joan Beringer",
+        "Trey Lyles",
+        "Johni Broome",
+        "Rocco Zikarsky"
+      ]
+    },
+    "NOP": {
+      "PG": [
+        "Jeremiah Fears",
+        "Bryce McGowens",
+        "Jalen Green",
+        "Terance Mann",
+        "AJ Johnson"
+      ],
+      "SG": [
+        "Jalen Green",
+        "Saddiq Bey",
+        "Bryce McGowens",
+        "Bennedict Mathurin",
+        "Terance Mann"
+      ],
+      "SF": [
+        "Michael Porter Jr.",
+        "Herbert Jones",
+        "Saddiq Bey",
+        "Bryce McGowens",
+        "Jaron Pierre Jr."
+      ],
+      "PF": [
+        "Zion Williamson",
+        "Trendon Watford",
+        "Derik Queen",
+        "Saddiq Bey",
+        "Michael Porter Jr."
+      ],
+      "C": [
+        "Yves Missi",
+        "Derik Queen",
+        "DeAndre Jordan",
+        "Trendon Watford",
+        "Zion Williamson"
+      ]
+    },
+    "OKC": {
+      "PG": [
+        "Shai Gilgeous-Alexander",
+        "Nikola Topić",
+        "Bennett Stirtz",
+        "Jared McCain",
+        "Cason Wallace"
+      ],
+      "SG": [
+        "Jared McCain",
+        "Bennett Stirtz",
+        "Nique Clifford",
+        "Nikola Topić",
+        "Alex Caruso"
+      ],
+      "SF": [
+        "Kenrich Williams",
+        "Nique Clifford",
+        "Alex Caruso",
+        "Micah Peavy",
+        "Josh Dix"
+      ],
+      "PF": [
+        "Alex Caruso",
+        "Jaylin Williams",
+        "Aday Mara",
+        "Kenrich Williams",
+        "Nique Clifford"
+      ],
+      "C": [
+        "Isaiah Hartenstein",
+        "Aday Mara",
+        "Jaylin Williams",
+        "Kenrich Williams",
+        "Thomas Sorber"
+      ]
+    },
+    "ORL": {
+      "PG": [
+        "Jalen Suggs",
+        "Jevon Carter",
+        "Kevin Porter Jr.",
+        "Anthony Black",
+        "Jase Richardson"
+      ],
+      "SG": [
+        "Desmond Bane",
+        "Kevin Porter Jr.",
+        "Anthony Black",
+        "Jamal Cain",
+        "Jase Richardson"
+      ],
+      "SF": [
+        "Tristan da Silva",
+        "Anthony Black",
+        "Jamal Cain",
+        "Desmond Bane",
+        "Franz Wagner"
+      ],
+      "PF": [
+        "Wendell Carter Jr.",
+        "Tristan da Silva",
+        "Nikola Vučević",
+        "Jamal Cain",
+        "Colin Castleton"
+      ],
+      "C": [
+        "Nikola Vučević",
+        "Colin Castleton",
+        "Wendell Carter Jr.",
+        "Izaiyah Nelson",
+        "Goga Bitadze"
+      ]
+    },
+    "PHI": {
+      "PG": [
+        "Tyrese Maxey",
+        "Anfernee Simons",
+        "VJ Edgecombe",
+        "Kentavious Caldwell-Pope",
+        "Labaron Philon Jr."
+      ],
+      "SG": [
+        "VJ Edgecombe",
+        "Kentavious Caldwell-Pope",
+        "Anfernee Simons",
+        "Jaylen Brown",
+        "Labaron Philon Jr."
+      ],
+      "SF": [
+        "Jaylen Brown",
+        "Dean Wade",
+        "Kentavious Caldwell-Pope",
+        "Jabari Walker",
+        "LeBron James"
+      ],
+      "PF": [
+        "LeBron James",
+        "Dominick Barlow",
+        "Dean Wade",
+        "Jabari Walker",
+        "Justin Edwards"
+      ],
+      "C": [
+        "Joel Embiid",
+        "Adem Bona",
+        "Dominick Barlow",
+        "Jabari Walker",
+        "Tacko Fall"
+      ]
+    },
+    "PHX": {
+      "PG": [
+        "Dejounte Murray",
+        "Collin Gillespie",
+        "Luke Kennard",
+        "Jordan Goodwin",
+        "Devin Booker"
+      ],
+      "SG": [
+        "Devin Booker",
+        "Luke Kennard",
+        "Jordan Goodwin",
+        "Collin Gillespie",
+        "Dejounte Murray"
+      ],
+      "SF": [
+        "Dillon Brooks",
+        "Jordan Goodwin",
+        "Luke Kennard",
+        "Ryan Dunn",
+        "Rasheer Fleming"
+      ],
+      "PF": [
+        "Miles Bridges",
+        "Ryan Dunn",
+        "Dillon Brooks",
+        "Jordan Goodwin",
+        "Koa Peat"
+      ],
+      "C": [
+        "Khaman Maluach",
+        "Oso Ighodaro",
+        "Duop Reath",
+        "Drew Timme",
+        "Koa Peat"
+      ]
+    },
+    "POR": {
+      "PG": [
+        "Ja Morant",
+        "Jrue Holiday",
+        "Scoot Henderson",
+        "Deni Avdija",
+        "Damian Lillard"
+      ],
+      "SG": [
+        "Jayson Kent",
+        "Scoot Henderson",
+        "Sidy Cissoko",
+        "Jrue Holiday",
+        "Ja Morant"
+      ],
+      "SF": [
+        "Toumani Camara",
+        "Jrue Holiday",
+        "Sidy Cissoko",
+        "Deni Avdija",
+        "Chris Youngblood"
+      ],
+      "PF": [
+        "Deni Avdija",
+        "Sidy Cissoko",
+        "Micah Potter",
+        "Jayson Kent",
+        "Robert Williams III"
+      ],
+      "C": [
+        "Donovan Clingan",
+        "Robert Williams III",
+        "Branden Carlson",
+        "Yang Hansen",
+        "Micah Potter"
+      ]
+    },
+    "SAC": {
+      "PG": [
+        "Darius Acuff Jr.",
+        "Gabe Vincent",
+        "Emanuel Sharp",
+        "Malik Monk",
+        "Sean Pedulla"
+      ],
+      "SG": [
+        "Zach LaVine",
+        "Emanuel Sharp",
+        "Darius Acuff Jr.",
+        "Gabe Vincent",
+        "Malik Monk"
+      ],
+      "SF": [
+        "De'Andre Hunter",
+        "Malik Monk",
+        "Keegan Murray",
+        "Leaky Black",
+        "Daeqwon Plowden"
+      ],
+      "PF": [
+        "Keegan Murray",
+        "Precious Achiuwa",
+        "De'Andre Hunter",
+        "Leaky Black",
+        "Daeqwon Plowden"
+      ],
+      "C": [
+        "Domantas Sabonis",
+        "Maxime Raynaud",
+        "Dylan Cardwell",
+        "Precious Achiuwa",
+        "Jonathan Mogbo"
+      ]
+    },
+    "SAS": {
+      "PG": [
+        "Dylan Harper",
+        "Jordan McLaughlin",
+        "Ja'Kobi Gillespie",
+        "David Jones Garcia",
+        "De'Aaron Fox"
+      ],
+      "SG": [
+        "Stephon Castle",
+        "Harrison Barnes",
+        "Julian Champagnie",
+        "Dylan Harper",
+        "Jordan McLaughlin"
+      ],
+      "SF": [
+        "Julian Champagnie",
+        "Carter Bryant",
+        "Harrison Barnes",
+        "Devin Vassell",
+        "David Jones Garcia"
+      ],
+      "PF": [
+        "Devin Vassell",
+        "Tobias Harris",
+        "Harrison Barnes",
+        "Carter Bryant",
+        "Julian Champagnie"
+      ],
+      "C": [
+        "Victor Wembanyama",
+        "Luke Kornet",
+        "Tarris Reed Jr.",
+        "Jayden Quaintance"
+      ]
+    },
+    "TOR": {
+      "PG": [
+        "Immanuel Quickley",
+        "Ja'Kobe Walter",
+        "Jamal Shead",
+        "Malachi Smith",
+        "Jaden Bradley"
+      ],
+      "SG": [
+        "Jamal Shead",
+        "Alijah Martin",
+        "Ja'Kobe Walter",
+        "RJ Barrett",
+        "Malachi Smith"
+      ],
+      "SF": [
+        "RJ Barrett",
+        "Jamison Battle",
+        "Allen Graves",
+        "Ja'Kobe Walter",
+        "Scottie Barnes"
+      ],
+      "PF": [
+        "Allen Graves",
+        "Collin Murray-Boyles",
+        "Jamison Battle",
+        "Kyle Anderson",
+        "RJ Barrett"
+      ],
+      "C": [
+        "Jakob Poeltl",
+        "Collin Murray-Boyles",
+        "Trayce Jackson-Davis",
+        "Jamison Battle",
+        "Nate Bittle"
+      ]
+    },
+    "UTA": {
+      "PG": [
+        "Keyonte George",
+        "Cam Thomas",
+        "Isaiah Collier",
+        "Chucky Hepburn",
+        "Darryn Peterson"
+      ],
+      "SG": [
+        "Darryn Peterson",
+        "Svi Mykhailiuk",
+        "Brice Sensabaugh",
+        "Cam Thomas",
+        "Ace Bailey"
+      ],
+      "SF": [
+        "Lauri Markkanen",
+        "Ace Bailey",
+        "Brice Sensabaugh",
+        "Svi Mykhailiuk",
+        "Josh Green"
+      ],
+      "PF": [
+        "Jaren Jackson Jr.",
+        "Brice Sensabaugh",
+        "Kyle Filipowski",
+        "Lauri Markkanen",
+        "Josh Okogie"
+      ],
+      "C": [
+        "Jusuf Nurkić",
+        "Jaxson Hayes",
+        "Jaren Jackson Jr.",
+        "Kyle Filipowski",
+        "Mo Bamba"
+      ]
+    },
+    "WAS": {
+      "PG": [
+        "Trae Young",
+        "Tre Johnson",
+        "Bub Carrington",
+        "Tre Mann"
+      ],
+      "SG": [
+        "Kyshawn George",
+        "Bilal Coulibaly",
+        "Tre Johnson",
+        "Will Riley",
+        "Bub Carrington"
+      ],
+      "SF": [
+        "AJ Dybantsa",
+        "Khris Middleton",
+        "Bilal Coulibaly",
+        "Will Riley",
+        "Kyshawn George"
+      ],
+      "PF": [
+        "Anthony Davis",
+        "Will Riley",
+        "Khris Middleton",
+        "AJ Dybantsa",
+        "Bilal Coulibaly"
+      ],
+      "C": [
+        "Alex Sarr",
+        "Anthony Davis",
+        "Deandre Ayton",
+        "Anthony Gill",
+        "Felix Okpara"
+      ]
+    }
+  },
   "lastNight": {
     "dateEst": "2026-12-27",
     "gamesCount": 12,
@@ -407,7 +1499,9 @@
     "playingTodayInjuries": 27,
     "playingTodayRostered": 8,
     "hoverIndexedPlayers": 138,
-    "lastNightGames": 12
+    "lastNightGames": 12,
+    "depthChartsCount": 27,
+    "oddsGamesCount": 4
   },
   "injuries": [
     {
