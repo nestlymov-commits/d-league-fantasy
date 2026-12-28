@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 07:47 (TST)",
+  "updatedAt": "2026-12-28 08:38 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
     "finished": 1,
-    "live": 5,
-    "upcoming": 6,
-    "label": "12/27 GAMES · 1 完賽 · 5 進行中 / 共 12 場"
+    "live": 7,
+    "upcoming": 4,
+    "label": "12/27 GAMES · 1 完賽 · 7 進行中 / 共 12 場"
   },
   "playingTeams": [
     "ATL",
@@ -54,9 +54,9 @@
       "home": "CLE",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "8:35 - 2nd",
-      "awayScore": "37",
-      "homeScore": "35",
+      "detail": "6:27 - 3rd",
+      "awayScore": "59",
+      "homeScore": "72",
       "ts": 1798412400.0
     },
     {
@@ -65,9 +65,9 @@
       "home": "MIA",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "7:38 - 2nd",
-      "awayScore": "36",
-      "homeScore": "56",
+      "detail": "6:36 - 3rd",
+      "awayScore": "76",
+      "homeScore": "77",
       "ts": 1798412400.0
     },
     {
@@ -76,9 +76,9 @@
       "home": "NYK",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "10:06 - 2nd",
-      "awayScore": "40",
-      "homeScore": "36",
+      "detail": "8:19 - 3rd",
+      "awayScore": "65",
+      "homeScore": "66",
       "ts": 1798412400.0
     },
     {
@@ -87,9 +87,9 @@
       "home": "ORL",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "8:25 - 2nd",
-      "awayScore": "31",
-      "homeScore": "35",
+      "detail": "6:22 - 3rd",
+      "awayScore": "55",
+      "homeScore": "74",
       "ts": 1798412400.0
     },
     {
@@ -98,9 +98,9 @@
       "home": "SAC",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "7:57 - 2nd",
-      "awayScore": "50",
-      "homeScore": "34",
+      "detail": "3:59 - 3rd",
+      "awayScore": "86",
+      "homeScore": "82",
       "ts": 1798412400.0
     },
     {
@@ -108,10 +108,10 @@
       "away": "POR",
       "home": "DET",
       "tipoffTst": "12/28 08:00",
-      "state": "pre",
-      "detail": "12/27 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "14",
+      "homeScore": "34",
       "ts": 1798416000.0
     },
     {
@@ -119,10 +119,10 @@
       "away": "ATL",
       "home": "SAS",
       "tipoffTst": "12/28 08:00",
-      "state": "pre",
-      "detail": "12/27 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "11:01 - 2nd",
+      "awayScore": "19",
+      "homeScore": "30",
       "ts": 1798416000.0
     },
     {
@@ -507,13 +507,61 @@
     ]
   },
   "summary": {
-    "totalInjuries": 117,
-    "playingTodayInjuries": 103,
-    "playingTodayRostered": 40,
-    "hoverIndexedPlayers": 133,
+    "totalInjuries": 119,
+    "playingTodayInjuries": 105,
+    "playingTodayRostered": 42,
+    "hoverIndexedPlayers": 134,
     "lastNightGames": 8
   },
   "injuries": [
+    {
+      "player": "Jalen Brunson",
+      "yahooId": "6044",
+      "nbaTeam": "NYK",
+      "positions": "PG",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 71,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 08:15",
+      "ts": 1798416900.0,
+      "comment": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports."
+    },
+    {
+      "player": "Luka Dončić",
+      "yahooId": "6014",
+      "nbaTeam": "LAL",
+      "positions": "PG,SG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 3,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 08:10",
+      "ts": 1798416600.0,
+      "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
+    },
+    {
+      "player": "Austin Reaves",
+      "yahooId": "6606",
+      "nbaTeam": "LAL",
+      "positions": "PG,SG,SF",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 39,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 08:07",
+      "ts": 1798416420.0,
+      "comment": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
+    },
     {
       "player": "Rui Hachimura",
       "yahooId": "6171",
@@ -817,22 +865,6 @@
       "updatedAt": "12/27 09:16",
       "ts": 1798334160.0,
       "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
-    },
-    {
-      "player": "Luka Dončić",
-      "yahooId": "6014",
-      "nbaTeam": "LAL",
-      "positions": "PG,SG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 3,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 09:11",
-      "ts": 1798333860.0,
-      "comment": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis."
     },
     {
       "player": "Stephen Curry",
@@ -1155,6 +1187,70 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Josh Okogie",
+      "yahooId": "6031",
+      "nbaTeam": "UTA",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 339,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 08:32",
+      "ts": 1798417920.0,
+      "comment": "Okogie finished Tuesday's 132-107 victory over the Clippers with nine points (4-6 FG, 1-3 3Pt), two rebounds, four assists and two steals over 22 minutes."
+    },
+    {
+      "player": "Baba Miller",
+      "yahooId": "10623",
+      "nbaTeam": "LAC",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 311,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 08:17",
+      "ts": 1798417020.0,
+      "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports."
+    },
+    {
+      "player": "Cameron Carr",
+      "yahooId": "10597",
+      "nbaTeam": "LAL",
+      "positions": "SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 455,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 08:10",
+      "ts": 1798416600.0,
+      "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
+    },
+    {
+      "player": "Johnny Furphy",
+      "yahooId": "10305",
+      "nbaTeam": "IND",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 467,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/28 07:52",
+      "ts": 1798415520.0,
+      "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports."
+    },
+    {
       "player": "Alex Caruso",
       "yahooId": "5754",
       "nbaTeam": "OKC",
@@ -1185,22 +1281,6 @@
       "updatedAt": "12/28 06:20",
       "ts": 1798410000.0,
       "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
-    },
-    {
-      "player": "Baba Miller",
-      "yahooId": "10623",
-      "nbaTeam": "LAC",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 311,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 05:26",
-      "ts": 1798406760.0,
-      "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports."
     },
     {
       "player": "Isaiah Jackson",
@@ -1281,38 +1361,6 @@
       "updatedAt": "12/28 04:52",
       "ts": 1798404720.0,
       "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta."
-    },
-    {
-      "player": "T.J. McConnell",
-      "yahooId": "5582",
-      "nbaTeam": "IND",
-      "positions": "PG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 197,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 04:24",
-      "ts": 1798403040.0,
-      "comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets."
-    },
-    {
-      "player": "Johnny Furphy",
-      "yahooId": "10305",
-      "nbaTeam": "IND",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 467,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 04:21",
-      "ts": 1798402860.0,
-      "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets."
     },
     {
       "player": "Corey Kispert",
@@ -1473,22 +1521,6 @@
       "updatedAt": "12/27 09:18",
       "ts": 1798334280.0,
       "comment": "Beringer (knee) has been ruled out for Sunday's game against the Warriors."
-    },
-    {
-      "player": "Cameron Carr",
-      "yahooId": "10597",
-      "nbaTeam": "LAL",
-      "positions": "SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 455,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 09:13",
-      "ts": 1798333980.0,
-      "comment": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies."
     },
     {
       "player": "De'Anthony Melton",
@@ -2388,6 +2420,62 @@
     }
   ],
   "hoverByPlayer": {
+    "jalen brunson": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 08:15",
+        "comment": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports."
+      },
+      "news": []
+    },
+    "luka dončić": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 08:10",
+        "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/25 12:13",
+          "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
+          "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
+          "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
+        }
+      ]
+    },
+    "austin reaves": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 08:07",
+        "comment": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
+        }
+      ]
+    },
     "rui hachimura": {
       "pregame": {
         "status": "Out",
@@ -2620,33 +2708,6 @@
         "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
       },
       "news": []
-    },
-    "luka dončić": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 09:11",
-        "comment": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/25 12:13",
-          "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
-          "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
-          "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
-        }
-      ]
     },
     "stephen curry": {
       "pregame": {
@@ -2883,6 +2944,46 @@
       },
       "news": []
     },
+    "josh okogie": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 08:32",
+        "comment": "Okogie finished Tuesday's 132-107 victory over the Clippers with nine points (4-6 FG, 1-3 3Pt), two rebounds, four assists and two steals over 22 minutes."
+      },
+      "news": []
+    },
+    "baba miller": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 08:17",
+        "comment": "Miller (foot) has been ruled out for Sunday's game against the 76ers, Tomer Azarly of ClutchPoints.com reports."
+      },
+      "news": []
+    },
+    "cameron carr": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 08:10",
+        "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
+      },
+      "news": []
+    },
+    "johnny furphy": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/28 07:52",
+        "comment": "Furphy (knee) is out for Sunday's game against the Nuggets, Jeremiah Johnson of FanDuel Sports Network Indiana reports."
+      },
+      "news": []
+    },
     "alex caruso": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2900,16 +3001,6 @@
         "playingToday": true,
         "updatedAt": "12/28 06:20",
         "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
-      },
-      "news": []
-    },
-    "baba miller": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 05:26",
-        "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports."
       },
       "news": []
     },
@@ -2960,26 +3051,6 @@
         "playingToday": true,
         "updatedAt": "12/28 04:52",
         "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta."
-      },
-      "news": []
-    },
-    "t.j. mcconnell": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 04:24",
-        "comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets."
-      },
-      "news": []
-    },
-    "johnny furphy": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 04:21",
-        "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets."
       },
       "news": []
     },
@@ -3089,16 +3160,6 @@
         "playingToday": true,
         "updatedAt": "12/27 09:18",
         "comment": "Beringer (knee) has been ruled out for Sunday's game against the Warriors."
-      },
-      "news": []
-    },
-    "cameron carr": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 09:13",
-        "comment": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies."
       },
       "news": []
     },
@@ -3874,19 +3935,6 @@
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
