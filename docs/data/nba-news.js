@@ -1,15 +1,92 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 23:00 (TST)",
+  "updatedAt": "2026-12-28 23:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 28,
-  "faHits": 7,
+  "rosteredHits": 29,
+  "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
+      "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/",
+      "publishedAt": "12/28 23:24",
+      "ts": 1798471460.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        },
+        {
+          "player": "Josh Hart",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
+      "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
+      "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271",
+      "publishedAt": "12/28 23:14",
+      "ts": 1798470895.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
+      "summary": "After years of rumors, could this finally be the cycle we see the Jazz move on?",
+      "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/",
+      "publishedAt": "12/28 23:12",
+      "ts": 1798470773.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Lauri Markkanen",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "NBA Net Rating Rankings, Week 10: Celtics, Spurs Tied For No. 1; Nuggets Jump 10 Spots",
+      "summary": "The Denver Nuggets posted the biggest gain in Net Rating over the past week, improving from -1.0 to +2.2 and climbing from No. 20 to No. 10. The Charlotte Hornets improved from -5.4 to -3.5, while the Orlando Magic went from -0.3 to +1.4. The Boston Celtics an",
+      "url": "https://basketball.realgm.com/wiretap/289129/NBA-Net-Rating-Rankings-Week-10-Celtics-Spurs-Tied-For-No-1;-Nuggets-Jump-10-Spots",
+      "publishedAt": "12/28 22:49",
+      "ts": 1798469376.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "Stephen Curry To Undergo MRI On Hyperextended Right Knee",
@@ -58,36 +135,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Brandin Podziemski: Struggles with outside shot Sunday",
-      "summary": "Podziemski chipped in 12 points (4-17 FG, 2-11 3Pt, 2-2 FT), three rebounds, four assists and three steals across 36 minutes during Sunday's 105-104 victory over the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
-      "publishedAt": "12/28 14:53",
-      "ts": 1798440780.0,
+      "title": "Desmond Bane: Hits three triples in win",
+      "summary": "Bane ended Sunday's 113-92 win over Milwaukee with 19 points (6-11 FG, 3-8 3Pt, 4-4 FT), three rebounds, three assists and one steal in 29 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
+      "publishedAt": "12/28 15:49",
+      "ts": 1798444140.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Brandin Podziemski",
+          "player": "Desmond Bane",
           "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Yaxel Lendeborg: Dominant double-double in win",
-      "summary": "Lendeborg totaled 28 points (9-16 FG, 4-7 3Pt, 6-6 FT), 11 rebounds, four assists, one block and one steal across 34 minutes during Sunday's 105-104 win over the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
-      "publishedAt": "12/28 14:51",
-      "ts": 1798440660.0,
+      "title": "Walker Kessler: Grabs 11 boards, blocks four shots",
+      "summary": "Kessler chipped in five points (2-4 FG, 1-2 FT), 11 rebounds, three assists and four blocks over 34 minutes during Sunday's 110-98 victory over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
+      "publishedAt": "12/28 15:48",
+      "ts": 1798444080.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Walker Kessler",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "VJ Edgecombe: Strong all-around performance Sunday",
+      "summary": "Edgecombe ended with 16 points (6-11 FG, 4-7 3Pt), five rebounds, four assists, one block and one steal across 37 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "publishedAt": "12/28 15:40",
+      "ts": 1798443600.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "VJ Edgecombe",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jaylen Brown: Another quiet scoring outing",
+      "summary": "Brown accumulated 12 points (4-13 FG, 0-2 3Pt, 4-4 FT), eight rebounds, one assist and two steals in 31 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "12/28 15:38",
+      "ts": 1798443480.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Joel Embiid: Posts double-double in return",
+      "summary": "Embiid accumulated 16 points (5-14 FG, 1-4 3Pt, 5-6 FT), 10 rebounds and four assists over 31 minutes during Sunday's 119-117 victory over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
+      "publishedAt": "12/28 15:36",
+      "ts": 1798443360.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Yaxel Lendeborg",
+          "player": "Joel Embiid",
           "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -164,53 +295,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Trey Murphy: Muted presence in defeat",
-      "summary": "Murphy notched nine points (4-11 FG, 0-4 3Pt, 1-2 FT), three rebounds and one steal in 26 minutes during Sunday's 115-106 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-      "publishedAt": "12/28 12:04",
-      "ts": 1798430640.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Day'Ron Sharpe: Posts 11 points in loss",
-      "summary": "Sharpe posted 11 points (5-6 FG, 1-2 3Pt), eight rebounds and six assists in 28 minutes during Sunday's 115-106 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
-      "publishedAt": "12/28 11:58",
-      "ts": 1798430280.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Day'Ron Sharpe",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Julius Randle: Leads team with 23 points",
-      "summary": "Randle totaled 23 points (9-21 FG, 3-3 3Pt, 2-4 FT), seven rebounds and two assists in 30 minutes during Sunday's 115-106 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/julius-randle-3574",
-      "publishedAt": "12/28 11:56",
-      "ts": 1798430160.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Julius Randle",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -540,42 +624,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Karl-Anthony Towns 'Surprised' By How Quickly Knicks Extension Came Together",
-      "summary": "Karl-Anthony Towns laughed when asked if he was surprised by how quickly his four-year, $220 million extension with the New York Knicks came together on Christmas Eve. The deal came together after talks stalled before the start of the season. \"I was surprised,",
-      "url": "https://basketball.realgm.com/wiretap/289109/Karl-Anthony-Towns-Surprised-By-How-Quickly-Knicks-Extension-Came-Together",
-      "publishedAt": "12/26 09:50",
-      "ts": 1798249802.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Rich Paul: LeBron James Could Play 'Another Year' Or 'Maybe Three'",
-      "summary": "LeBron James is taking the rest of his career one season at a time, his agent, Rich Paul, told The New Yorker. James' longtime trainer believes he could physically play well into his mid-40s. \"I think he's looking at it as 'Hey, maybe I play another year, mayb",
-      "url": "https://basketball.realgm.com/wiretap/289108/Rich-Paul-LeBron-James-Could-Play-Another-Year-Or-Maybe-Three",
-      "publishedAt": "12/26 07:08",
-      "ts": 1798240102.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
       "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
@@ -720,41 +768,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
-      "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
-      "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
-      "publishedAt": "12/23 08:07",
-      "ts": 1797984479.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 332
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
-      "summary": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
-      "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
-      "publishedAt": "12/23 06:38",
-      "ts": 1797979115.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
