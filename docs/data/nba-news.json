@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28 19:57 (TST)",
+  "updatedAt": "2026-12-28 21:03 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 42,
-  "rosteredHits": 29,
+  "rosteredHits": 28,
   "faHits": 7,
   "items": [
     {
@@ -78,8 +78,38 @@
         },
         {
           "player": "Gui Santos",
-          "status": "fa",
-          "rank": 240
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Trey Murphy: Muted presence in defeat",
+      "summary": "Murphy notched nine points (4-11 FG, 0-4 3Pt, 1-2 FT), three rebounds and one steal in 26 minutes during Sunday's 115-106 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+      "publishedAt": "12/28 12:04",
+      "ts": 1798430640.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Day'Ron Sharpe: Posts 11 points in loss",
+      "summary": "Sharpe posted 11 points (5-6 FG, 1-2 3Pt), eight rebounds and six assists in 28 minutes during Sunday's 115-106 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dayron-sharpe-5418",
+      "publishedAt": "12/28 11:58",
+      "ts": 1798430280.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Day'Ron Sharpe",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
@@ -134,42 +164,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Brunson: Sizzles after brief exit",
-      "summary": "Brunson accumulated 27 points (9-20 FG, 1-5 3Pt, 8-9 FT), three rebounds, seven assists and two steals in 36 minutes during Sunday's 115-106 win over the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/28 11:51",
-      "ts": 1798429860.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Davion Mitchell: Tepid scoring in defeat",
-      "summary": "Mitchell finished Sunday's 129-123 loss to the Hornets with 11 points (5-9 FG, 1-4 3Pt), two rebounds and six assists in 37 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
-      "publishedAt": "12/28 11:36",
-      "ts": 1798428960.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Davion Mitchell",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"

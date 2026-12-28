@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 18:05 (TST)",
+  "updatedAt": "2026-12-28 21:03 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -6676,9 +6676,9 @@
       "nbaTeam": "MIN",
       "positions": "PG,SG",
       "status": "O",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
+      "owner": "W (Dec 30)",
+      "teamId": null,
+      "isAvailable": true,
       "rank": 129,
       "gp": 29,
       "mpg": "17:54",
@@ -12287,9 +12287,9 @@
       "nbaTeam": "GSW",
       "positions": "SF,PF",
       "status": "",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
       "rank": 240,
       "gp": 29,
       "mpg": "21:24",
@@ -14674,7 +14674,7 @@
       "zRank": 282
     },
     {
-      "player": "Christian Anderson",
+      "player": "Christian Anderson Jr.",
       "yahooId": "10575",
       "nbaTeam": "CHA",
       "positions": "PG",

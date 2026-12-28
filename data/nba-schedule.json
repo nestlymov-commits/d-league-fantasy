@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 18:04 (TST)",
+  "updatedAt": "2026-12-28 21:03 (TST)",
   "todayEst": "2026-12-28",
   "currentWeek": 10,
   "source": "ESPN Public 2026-27 NBA Official Regular Season Schedule",
@@ -2024,6 +2024,25 @@
         "total": 143
       },
       {
+        "teamId": 10,
+        "teamName": "結束バンド",
+        "rank": 7,
+        "activeCount": 13,
+        "w21": 42,
+        "w22": 52,
+        "w23": 49,
+        "byWeek": {
+          "18": 43,
+          "19": 47,
+          "20": 46,
+          "21": 42,
+          "22": 52,
+          "23": 49,
+          "24": 0
+        },
+        "total": 143
+      },
+      {
         "teamId": 11,
         "teamName": "謙卑的鐵匠",
         "rank": 8,
@@ -2056,25 +2075,6 @@
           "20": 47,
           "21": 45,
           "22": 48,
-          "23": 49,
-          "24": 0
-        },
-        "total": 142
-      },
-      {
-        "teamId": 10,
-        "teamName": "結束バンド",
-        "rank": 7,
-        "activeCount": 13,
-        "w21": 42,
-        "w22": 51,
-        "w23": 49,
-        "byWeek": {
-          "18": 42,
-          "19": 46,
-          "20": 47,
-          "21": 42,
-          "22": 51,
           "23": 49,
           "24": 0
         },
@@ -2129,7 +2129,7 @@
       "status": "",
       "availability": "FA",
       "rank": 104,
-      "pctRos": 52,
+      "pctRos": 53,
       "remGames": 4,
       "remLightGames": 2,
       "remB2b": 1,
@@ -2177,7 +2177,7 @@
       "status": "",
       "availability": "FA",
       "rank": 211,
-      "pctRos": 6,
+      "pctRos": 7,
       "remGames": 4,
       "remLightGames": 3,
       "remB2b": 1,
@@ -2393,7 +2393,7 @@
       "status": "",
       "availability": "FA",
       "rank": 125,
-      "pctRos": 23,
+      "pctRos": 24,
       "remGames": 4,
       "remLightGames": 1,
       "remB2b": 1,
@@ -2777,7 +2777,7 @@
       "status": "",
       "availability": "FA",
       "rank": 201,
-      "pctRos": 10,
+      "pctRos": 11,
       "remGames": 4,
       "remLightGames": 1,
       "remB2b": 1,
