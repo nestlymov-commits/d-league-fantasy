@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 08:38 (TST)",
+  "updatedAt": "2026-12-28 09:12 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
     "finished": 1,
-    "live": 7,
-    "upcoming": 4,
-    "label": "12/27 GAMES · 1 完賽 · 7 進行中 / 共 12 場"
+    "live": 8,
+    "upcoming": 3,
+    "label": "12/27 GAMES · 1 完賽 · 8 進行中 / 共 12 場"
   },
   "playingTeams": [
     "ATL",
@@ -54,9 +54,9 @@
       "home": "CLE",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "6:27 - 3rd",
-      "awayScore": "59",
-      "homeScore": "72",
+      "detail": "5:05 - 4th",
+      "awayScore": "96",
+      "homeScore": "105",
       "ts": 1798412400.0
     },
     {
@@ -65,9 +65,9 @@
       "home": "MIA",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "6:36 - 3rd",
-      "awayScore": "76",
-      "homeScore": "77",
+      "detail": "6:11 - 4th",
+      "awayScore": "112",
+      "homeScore": "95",
       "ts": 1798412400.0
     },
     {
@@ -76,9 +76,9 @@
       "home": "NYK",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "8:19 - 3rd",
-      "awayScore": "65",
-      "homeScore": "66",
+      "detail": "8:02 - 4th",
+      "awayScore": "90",
+      "homeScore": "96",
       "ts": 1798412400.0
     },
     {
@@ -87,9 +87,9 @@
       "home": "ORL",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "6:22 - 3rd",
-      "awayScore": "55",
-      "homeScore": "74",
+      "detail": "6:08 - 4th",
+      "awayScore": "79",
+      "homeScore": "100",
       "ts": 1798412400.0
     },
     {
@@ -98,9 +98,9 @@
       "home": "SAC",
       "tipoffTst": "12/28 07:00",
       "state": "in",
-      "detail": "3:59 - 3rd",
-      "awayScore": "86",
-      "homeScore": "82",
+      "detail": "4:21 - 4th",
+      "awayScore": "106",
+      "homeScore": "105",
       "ts": 1798412400.0
     },
     {
@@ -109,9 +109,9 @@
       "home": "DET",
       "tipoffTst": "12/28 08:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "14",
-      "homeScore": "34",
+      "detail": "1:29 - 2nd",
+      "awayScore": "37",
+      "homeScore": "60",
       "ts": 1798416000.0
     },
     {
@@ -120,9 +120,9 @@
       "home": "SAS",
       "tipoffTst": "12/28 08:00",
       "state": "in",
-      "detail": "11:01 - 2nd",
-      "awayScore": "19",
-      "homeScore": "30",
+      "detail": "Halftime",
+      "awayScore": "41",
+      "homeScore": "65",
       "ts": 1798416000.0
     },
     {
@@ -130,10 +130,10 @@
       "away": "IND",
       "home": "DEN",
       "tipoffTst": "12/28 09:00",
-      "state": "pre",
-      "detail": "12/27 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "10:51 - 1st",
+      "awayScore": "0",
+      "homeScore": "5",
       "ts": 1798419600.0
     },
     {
@@ -507,28 +507,28 @@
     ]
   },
   "summary": {
-    "totalInjuries": 119,
-    "playingTodayInjuries": 105,
-    "playingTodayRostered": 42,
-    "hoverIndexedPlayers": 134,
+    "totalInjuries": 117,
+    "playingTodayInjuries": 103,
+    "playingTodayRostered": 39,
+    "hoverIndexedPlayers": 130,
     "lastNightGames": 8
   },
   "injuries": [
     {
-      "player": "Jalen Brunson",
-      "yahooId": "6044",
-      "nbaTeam": "NYK",
-      "positions": "PG",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
+      "player": "Joel Embiid",
+      "yahooId": "5294",
+      "nbaTeam": "PHI",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
       "isAvailable": false,
-      "rank": 71,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
+      "rank": 37,
+      "status": "Out",
+      "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "12/28 08:15",
-      "ts": 1798416900.0,
-      "comment": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports."
+      "updatedAt": "12/28 08:37",
+      "ts": 1798418220.0,
+      "comment": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers."
     },
     {
       "player": "Luka Dončić",
@@ -835,54 +835,6 @@
       "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
     },
     {
-      "player": "Jonathan Kuminga",
-      "yahooId": "6549",
-      "nbaTeam": "MIN",
-      "positions": "SF,PF",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 202,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 09:23",
-      "ts": 1798334580.0,
-      "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State."
-    },
-    {
-      "player": "Joel Embiid",
-      "yahooId": "5294",
-      "nbaTeam": "PHI",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 37,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/27 09:16",
-      "ts": 1798334160.0,
-      "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/27 08:52",
-      "ts": 1798332720.0,
-      "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
-    },
-    {
       "player": "Jaime Jaquez Jr.",
       "yahooId": "10092",
       "nbaTeam": "MIL",
@@ -1187,6 +1139,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Will Riley",
+      "yahooId": "10449",
+      "nbaTeam": "WAS",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 327,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 09:03",
+      "ts": 1798419780.0,
+      "comment": "Riley will come off the bench during Sunday's game against the Cavaliers."
+    },
+    {
       "player": "Josh Okogie",
       "yahooId": "6031",
       "nbaTeam": "UTA",
@@ -1198,9 +1166,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/28 08:32",
-      "ts": 1798417920.0,
-      "comment": "Okogie finished Tuesday's 132-107 victory over the Clippers with nine points (4-6 FG, 1-3 3Pt), two rebounds, four assists and two steals over 22 minutes."
+      "updatedAt": "12/28 08:34",
+      "ts": 1798418040.0,
+      "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
     },
     {
       "player": "Baba Miller",
@@ -2420,13 +2388,13 @@
     }
   ],
   "hoverByPlayer": {
-    "jalen brunson": {
+    "joel embiid": {
       "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
+        "status": "Out",
+        "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "12/28 08:15",
-        "comment": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports."
+        "updatedAt": "12/28 08:37",
+        "comment": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers."
       },
       "news": []
     },
@@ -2441,19 +2409,19 @@
       "news": [
         {
           "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 12:11",
+          "title": "Luka Doncic: Sidelined again Sunday",
+          "summary": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
+        },
+        {
+          "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/25 12:13",
           "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
           "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
           "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -2466,6 +2434,14 @@
         "comment": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
       },
       "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 12:07",
+          "title": "Austin Reaves: Questionable vs. Memphis",
+          "summary": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
+        },
         {
           "category": "news",
           "source": "CBS Sports",
@@ -2686,36 +2662,6 @@
         "playingToday": true,
         "updatedAt": "12/27 09:44",
         "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
-      },
-      "news": []
-    },
-    "jonathan kuminga": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 09:23",
-        "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State."
-      },
-      "news": []
-    },
-    "joel embiid": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/27 09:16",
-        "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
-      },
-      "news": []
-    },
-    "stephen curry": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/27 08:52",
-        "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
       },
       "news": []
     },
@@ -2944,13 +2890,23 @@
       },
       "news": []
     },
+    "will riley": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 09:03",
+        "comment": "Riley will come off the bench during Sunday's game against the Cavaliers."
+      },
+      "news": []
+    },
     "josh okogie": {
       "pregame": {
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/28 08:32",
-        "comment": "Okogie finished Tuesday's 132-107 victory over the Clippers with nine points (4-6 FG, 1-3 3Pt), two rebounds, four assists and two steals over 22 minutes."
+        "updatedAt": "12/28 08:34",
+        "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
       },
       "news": []
     },
@@ -3766,55 +3722,37 @@
         }
       ]
     },
-    "jared mccain": {
+    "jalen brunson": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/27 11:06",
-          "title": "Jared McCain: Paces OKC in victory",
-          "summary": "McCain supplied 29 points (10-16 FG, 5-9 3Pt, 4-7 FT), five rebounds and five assists across 31 minutes in Sunday's 119-102 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266"
+          "publishedAt": "12/27 12:41",
+          "title": "Jalen Brunson: Returns to Sunday's contest",
+          "summary": "Brunson (undisclosed) returned and started the second half of Sunday's game against the Nets, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 12:16",
+          "title": "Jalen Brunson: Heads to locker room Sunday",
+          "summary": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
         }
       ]
     },
-    "alperen şengün": {
+    "stephen curry": {
       "pregame": null,
       "news": [
         {
-          "category": "lineup",
+          "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/27 11:06",
-          "title": "Alperen Sengun: Records monster double-double in loss",
-          "summary": "Sengun tallied 36 points (13-27 FG, 1-5 3Pt, 9-10 FT), 18 rebounds, four assists, two steals and two blocks across 40 minutes during Sunday's 119-102 loss to Oklahoma City. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404"
-        }
-      ]
-    },
-    "stephon castle": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/27 11:04",
-          "title": "Stephon Castle: Good to go Sunday",
-          "summary": "Castle (biceps) is available for Sunday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250"
-        }
-      ]
-    },
-    "brayden burries": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/27 10:44",
-          "title": "Brayden Burries: Not starting Sunday",
-          "summary": "Burries won't start Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967"
+          "publishedAt": "12/27 12:36",
+          "title": "Stephen Curry: Available Sunday",
+          "summary": "Curry (elbow) is available for Sunday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
         }
       ]
     },

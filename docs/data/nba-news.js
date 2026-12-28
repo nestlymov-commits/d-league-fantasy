@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 07:44 (TST)",
+  "updatedAt": "2026-12-28 09:12 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 27,
+  "rosteredHits": 28,
   "faHits": 7,
   "items": [
     {
@@ -83,51 +83,15 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Jared McCain: Paces OKC in victory",
-      "summary": "McCain supplied 29 points (10-16 FG, 5-9 3Pt, 4-7 FT), five rebounds and five assists across 31 minutes in Sunday's 119-102 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
-      "publishedAt": "12/27 11:06",
-      "ts": 1798340760.0,
+      "title": "Jalen Brunson: Returns to Sunday's contest",
+      "summary": "Brunson (undisclosed) returned and started the second half of Sunday's game against the Nets, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/27 12:41",
+      "ts": 1798346460.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Jared McCain",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alperen Sengun: Records monster double-double in loss",
-      "summary": "Sengun tallied 36 points (13-27 FG, 1-5 3Pt, 9-10 FT), 18 rebounds, four assists, two steals and two blocks across 40 minutes during Sunday's 119-102 loss to Oklahoma City. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
-      "publishedAt": "12/27 11:06",
-      "ts": 1798340760.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Alperen Şengün",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephon Castle: Good to go Sunday",
-      "summary": "Castle (biceps) is available for Sunday's game against the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
-      "publishedAt": "12/27 11:04",
-      "ts": 1798340640.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Stephon Castle",
+          "player": "Jalen Brunson",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
@@ -137,15 +101,15 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Brayden Burries: Not starting Sunday",
-      "summary": "Burries won't start Sunday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967",
-      "publishedAt": "12/27 10:44",
-      "ts": 1798339440.0,
-      "category": "news",
+      "title": "Stephen Curry: Available Sunday",
+      "summary": "Curry (elbow) is available for Sunday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/27 12:36",
+      "ts": 1798346160.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Brayden Burries",
+          "player": "Stephen Curry",
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
@@ -155,14 +119,57 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Trey Murphy: Under minutes restriction Sunday",
-      "summary": "Murphy is available but will be under a minutes restriction during Sunday's game against the Knicks, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-      "publishedAt": "12/27 09:43",
-      "ts": 1798335780.0,
-      "category": "lineup",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "title": "Jalen Brunson: Heads to locker room Sunday",
+      "summary": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/27 12:16",
+      "ts": 1798344960.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Luka Doncic: Sidelined again Sunday",
+      "summary": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/27 12:11",
+      "ts": 1798344660.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Austin Reaves: Questionable vs. Memphis",
+      "summary": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
+      "publishedAt": "12/27 12:07",
+      "ts": 1798344420.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Austin Reaves",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "RealGM",
