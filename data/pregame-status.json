@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 18:53 (TST)",
+  "updatedAt": "2026-12-28 20:56 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -406,7 +406,7 @@
     "totalInjuries": 119,
     "playingTodayInjuries": 27,
     "playingTodayRostered": 9,
-    "hoverIndexedPlayers": 137,
+    "hoverIndexedPlayers": 139,
     "lastNightGames": 12
   },
   "injuries": [
@@ -2332,14 +2332,6 @@
           "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
           "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
           "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 16:32",
-          "title": "Stephen Curry: Suffers knee hyperextension",
-          "summary": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
         }
       ]
     },
@@ -3703,9 +3695,30 @@
         }
       ]
     },
+    "julius randle": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:56",
+          "title": "Julius Randle: Leads team with 23 points",
+          "summary": "Randle totaled 23 points (9-21 FG, 3-3 3Pt, 2-4 FT), seven rebounds and two assists in 30 minutes during Sunday's 115-106 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/julius-randle-3574"
+        }
+      ]
+    },
     "karl-anthony towns": {
       "pregame": null,
       "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:55",
+          "title": "Karl-Anthony Towns: Rolls with another double-double",
+          "summary": "Towns amassed 24 points (7-10 FG, 2-3 3Pt, 8-8 FT), 13 rebounds and four assists in 35 minutes during Sunday's 115-106 win over the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741"
+        },
         {
           "category": "transaction",
           "source": "RealGM",
@@ -3713,14 +3726,45 @@
           "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
           "summary": "Josh Hart joked that he \"might be playing for free next year\" after Karl-Anthony Towns became the latest New York Knicks star to take a discount on a contract. Hart is now the only Knicks starter eligible for an extension, and he wants one. \"Jalen (Brunson) to",
           "url": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit"
-        },
+        }
+      ]
+    },
+    "og anunoby": {
+      "pregame": null,
+      "news": [
         {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/27 05:26",
-          "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
-          "summary": "Karl-Anthony Towns' four-year, $220 million extension with the New York Knicks will rise each season and doesn't have a no trade kicker, a source tells The Athletic. The structure saves the Knicks money in the short term and gives them more flexibility. The de",
-          "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season"
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:53",
+          "title": "OG Anunoby: Goes for 14 points in victory",
+          "summary": "Anunoby notched 14 points (6-9 FG, 2-5 3Pt, 0-1 FT), two rebounds, one assist, three blocks and one steal across 26 minutes during Sunday's 115-106 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121"
+        }
+      ]
+    },
+    "jalen brunson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:51",
+          "title": "Jalen Brunson: Sizzles after brief exit",
+          "summary": "Brunson accumulated 27 points (9-20 FG, 1-5 3Pt, 8-9 FT), three rebounds, seven assists and two steals in 36 minutes during Sunday's 115-106 win over the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+        }
+      ]
+    },
+    "davion mitchell": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:36",
+          "title": "Davion Mitchell: Tepid scoring in defeat",
+          "summary": "Mitchell finished Sunday's 129-123 loss to the Hornets with 11 points (5-9 FG, 1-4 3Pt), two rebounds and six assists in 37 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354"
         }
       ]
     },
@@ -3768,14 +3812,6 @@
           "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
           "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
           "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries"
-        },
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/27 15:41",
-          "title": "Ausar Thompson: Flirts with triple-double",
-          "summary": "Thompson recorded 10 points (3-13 FG, 4-6 FT), 15 rebounds, nine assists, two blocks and one steal across 37 minutes during Sunday's 104-97 win over Portland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932"
         }
       ]
     },
@@ -3802,53 +3838,6 @@
           "title": "Cooper Flagg's Month-By-Month PER Ahead Of 100th Game",
           "summary": "Cooper Flagg will play his 100th career NBA game on Tuesday, a week after turning 20. The Dallas Mavericks second-year star ranks fifth in the NBA with a 27.1 PER this season. Flagg is averaging 27.6 points, 6.9 rebounds and 8.2 assists in his second season. H",
           "url": "https://basketball.realgm.com/wiretap/289116/Cooper-Flaggs-Month-By-Month-PER-Ahead-Of-100th-Game"
-        }
-      ]
-    },
-    "tyrese maxey": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/27 16:52",
-          "title": "Tyrese Maxey: Goes for 39 in win",
-          "summary": "Maxey recorded 39 points (15-24 FG, 7-14 3Pt, 2-2 FT), eight assists, five rebounds, three steals and one block in 38 minutes during Sunday's 119-117 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/27 16:47",
-          "title": "Austin Reaves: Goes for 40 in win",
-          "summary": "Reaves recorded 40 points (14-22 FG, 4-8 3Pt, 8-9 FT), nine assists, three rebounds and one steal in 36 minutes during Sunday's 110-98 win over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
-        }
-      ]
-    },
-    "jamal murray": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/27 15:37",
-          "title": "Jamal Murray: Goes for 38 in win",
-          "summary": "Murray recorded 38 points (14-25 FG, 4-9 3Pt, 6-7 FT), four rebounds, three assists and two steals in 36 minutes during Sunday's 125-102 win over the Pacers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882"
         }
       ]
     },
@@ -3914,6 +3903,19 @@
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
+        }
+      ]
+    },
+    "austin reaves": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
