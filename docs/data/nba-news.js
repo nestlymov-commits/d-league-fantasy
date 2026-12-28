@@ -1,15 +1,43 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-28 21:19 (TST)",
+  "updatedAt": "2026-12-28 21:50 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 42,
+  "totalItems": 40,
   "rosteredHits": 28,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
+      "summary": "Here's what's going on around the league on Sunday, Dec. 27",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
+      "publishedAt": "12/28 21:42",
+      "ts": 1798465378.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 261
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Ranking NBA's biggest winners and losers of the week: Celtics ebbing and flowing; Heat can't get it right",
+      "summary": "Meanwhile, the Nuggets put up an undefeated week and the Bucks, well, we'll talk about the Bucks",
+      "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-celtics-nuggets-hornets-bucks-trail-blazers-heat-dec-28/",
+      "publishedAt": "12/28 21:41",
+      "ts": 1798465317.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "Dereck Lively II On Track For January Return",
@@ -274,23 +302,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
-      "summary": "Here's what's going on around the league on Sunday, Dec. 27",
-      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-warriors-nuggets-demar-derozan/",
-      "publishedAt": "12/28 05:10",
-      "ts": 1798405810.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 261
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "RealGM",
@@ -583,28 +594,6 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "CBS Sports",
-      "title": "76ers vs. Lakers picks, odds, prediction, NBA Christmas Day: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-      "summary": "Here's how users can make NBA predictions for 76ers vs. Lakers on Christmas Day",
-      "url": "https://www.cbssports.com/prediction/news/76ers-lakers-picks-odds-prediction-nba-christmas-day-use-kalshi-promo-code-cbssports-for-55-bonus/",
-      "publishedAt": "12/26 04:27",
-      "ts": 1798230430.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-      "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
-      "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
-      "publishedAt": "12/25 23:46",
-      "ts": 1798213590.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
       "title": "NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more",
       "summary": "We have an NBA Finals rematch, the return of LeBron James and more on the calendar",
       "url": "https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/",
@@ -748,17 +737,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA approves Las Vegas expansion team: What to know about 31st team, from expansion draft to where fees go",
-      "summary": "Las Vegas is getting a team and Seattle is still on the clock, so what does that mean for everyone else?",
-      "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
-      "publishedAt": "12/23 06:40",
-      "ts": 1797979214.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "CBS Sports",
