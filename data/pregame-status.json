@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28 10:43 (TST)",
+  "updatedAt": "2026-12-28 11:48 (TST)",
   "slateDateEst": "2026-12-27",
   "gamesCount": 12,
   "isLightNight": false,
   "slateProgress": {
     "total": 12,
-    "finished": 8,
-    "live": 4,
+    "finished": 9,
+    "live": 3,
     "upcoming": 0,
-    "label": "12/27 GAMES · 8 完賽 · 4 進行中 / 共 12 場"
+    "label": "12/27 GAMES · 9 完賽 · 3 進行中 / 共 12 場"
   },
   "playingTeams": [
     "ATL",
@@ -130,10 +130,10 @@
       "away": "IND",
       "home": "DEN",
       "tipoffTst": "12/28 09:00",
-      "state": "in",
-      "detail": "3:01 - 3rd",
-      "awayScore": "68",
-      "homeScore": "80",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "102",
+      "homeScore": "125",
       "ts": 1798419600.0
     },
     {
@@ -142,9 +142,9 @@
       "home": "GSW",
       "tipoffTst": "12/28 09:30",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "48",
-      "homeScore": "55",
+      "detail": "2:25 - 4th",
+      "awayScore": "101",
+      "homeScore": "100",
       "ts": 1798421400.0
     },
     {
@@ -153,9 +153,9 @@
       "home": "LAC",
       "tipoffTst": "12/28 10:00",
       "state": "in",
-      "detail": "7:01 - 2nd",
-      "awayScore": "43",
-      "homeScore": "41",
+      "detail": "11:57 - 4th",
+      "awayScore": "89",
+      "homeScore": "85",
       "ts": 1798423200.0
     },
     {
@@ -164,9 +164,9 @@
       "home": "LAL",
       "tipoffTst": "12/28 10:00",
       "state": "in",
-      "detail": "10:43 - 2nd",
-      "awayScore": "34",
-      "homeScore": "25",
+      "detail": "3:42 - 3rd",
+      "awayScore": "67",
+      "homeScore": "78",
       "ts": 1798423200.0
     }
   ],
@@ -507,13 +507,29 @@
     ]
   },
   "summary": {
-    "totalInjuries": 115,
-    "playingTodayInjuries": 101,
-    "playingTodayRostered": 38,
-    "hoverIndexedPlayers": 130,
+    "totalInjuries": 116,
+    "playingTodayInjuries": 102,
+    "playingTodayRostered": 39,
+    "hoverIndexedPlayers": 133,
     "lastNightGames": 8
   },
   "injuries": [
+    {
+      "player": "Jonathan Kuminga",
+      "yahooId": "6549",
+      "nbaTeam": "MIN",
+      "positions": "SF,PF",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 202,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/28 11:12",
+      "ts": 1798427520.0,
+      "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury."
+    },
     {
       "player": "Donovan Clingan",
       "yahooId": "10285",
@@ -2356,6 +2372,16 @@
     }
   ],
   "hoverByPlayer": {
+    "jonathan kuminga": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/28 11:12",
+        "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury."
+      },
+      "news": []
+    },
     "donovan clingan": {
       "pregame": {
         "status": "Day-To-Day",
@@ -2364,7 +2390,16 @@
         "updatedAt": "12/28 10:15",
         "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/27 14:16",
+          "title": "Donovan Clingan: Won't return Sunday",
+          "summary": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
+        }
+      ]
     },
     "luka dončić": {
       "pregame": {
@@ -2377,19 +2412,19 @@
       "news": [
         {
           "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 12:11",
-          "title": "Luka Doncic: Sidelined again Sunday",
-          "summary": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
-        },
-        {
-          "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/25 12:13",
           "title": "Luka Doncic To Miss Christmas Game Vs. 76ers With Thigh Contusion",
           "summary": "Luka Doncic will miss the Los Angeles Lakers' Christmas Day game against the Philadelphia 76ers with a right thigh contusion. Doncic's absence takes away from LeBron James' return to Los Angeles, one of the most anticipated games on the Lakers' schedule . Donc",
           "url": "https://basketball.realgm.com/wiretap/289102/Luka-Doncic-To-Miss-Christmas-Game-Vs-76ers-With-Thigh-Contusion"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -3659,14 +3694,6 @@
           "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
           "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
           "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/27 12:36",
-          "title": "Stephen Curry: Available Sunday",
-          "summary": "Curry (elbow) is available for Sunday's game against the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
         }
       ]
     },
@@ -3709,24 +3736,42 @@
         }
       ]
     },
-    "jalen brunson": {
+    "trae young": {
       "pregame": null,
       "news": [
         {
-          "category": "news",
+          "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/27 12:41",
-          "title": "Jalen Brunson: Returns to Sunday's contest",
-          "summary": "Brunson (undisclosed) returned and started the second half of Sunday's game against the Nets, C.J. Holmes of the New York Daily News reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
-        },
+          "publishedAt": "12/27 13:59",
+          "title": "Trae Young: Tallies 16th double-double of season",
+          "summary": "Young finished Sunday's 123-104 loss to Cleveland with 24 points (9-21 FG, 5-11 3Pt, 1-1 FT), five rebounds, 13 assists and one steal across 34 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
+        }
+      ]
+    },
+    "cameron boozer": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/27 13:40",
+          "title": "Cameron Boozer: Rejoining starting five Sunday",
+          "summary": "Boozer will start Sunday's game against the Lakers, Daniel Starkand of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923"
+        }
+      ]
+    },
+    "joel embiid": {
+      "pregame": null,
+      "news": [
         {
           "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/27 12:16",
-          "title": "Jalen Brunson: Heads to locker room Sunday",
-          "summary": "Brunson went back to the locker room during Sunday's game against the Nets due to an undisclosed injury, Erik Slater of ClutchPoints.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+          "publishedAt": "12/27 13:34",
+          "title": "Joel Embiid: Will play Sunday",
+          "summary": "Embiid (ankle) is available for Sunday's game against the Clippers, Adam Aaronson of PhillyVoice.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
         }
       ]
     },
@@ -3736,9 +3781,9 @@
         {
           "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/27 12:07",
-          "title": "Austin Reaves: Questionable vs. Memphis",
-          "summary": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+          "publishedAt": "12/27 13:22",
+          "title": "Austin Reaves: Will play Sunday",
+          "summary": "Reaves (illness) is available for Sunday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
         },
         {
