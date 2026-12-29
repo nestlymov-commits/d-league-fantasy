@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-30 04:55 (TST)",
+  "updatedAt": "2026-12-30 05:46 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 41,
-  "rosteredHits": 31,
+  "totalItems": 40,
+  "rosteredHits": 30,
   "faHits": 7,
   "items": [
     {
@@ -315,75 +315,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Anthony Davis: Headed to Golden State",
-      "summary": "The Wizards are trading Davis to the Warriors on Tuesday in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/29 18:28",
-      "ts": 1798540080.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
-        {
-          "player": "Kristaps Porziņģis",
-          "status": "fa",
-          "rank": 597
-        },
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        },
-        {
-          "player": "Moses Moody",
-          "status": "fa",
-          "rank": 621
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jaylen Brown: Questionable for Tuesday",
-      "summary": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
-      "publishedAt": "12/29 18:06",
-      "ts": 1798538760.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jaylen Brown",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Damian Lillard: Cleared to return Tuesday",
-      "summary": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports. Visit RotoWire.com for more analysis on this upda",
-      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
-      "publishedAt": "12/29 17:47",
-      "ts": 1798537620.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Damian Lillard",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
       "summary": "The Los Angeles Lakers upgraded Luka Doncic to questionable ahead of their matchup against the Houston Rockets on Tuesday. Doncic suffered a right quad injury on December 23 and has missed two games. Doncic can only miss ten more games this year before he is n",
@@ -443,6 +374,42 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Iffy for Wednesday",
+      "summary": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "12/29 09:32",
+      "ts": 1798507920.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Immanuel Quickley",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Damian Lillard: Will play Tuesday",
+      "summary": "Lillard (calf) is available for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
+      "publishedAt": "12/29 09:08",
+      "ts": 1798506480.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Damian Lillard",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Stephen Curry Day-To-Day With Bone Bruise In Right Knee",
       "summary": "Stephen Curry has a bone bruise in his right knee and will not play for the Golden State Warriors against the Phoenix Suns on Monday. The team is listing Curry as day-to-day. An MRI and CT scan revealed the bruise after Curry injured his right leg on Sunday ag",
@@ -456,6 +423,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jaylen Brown: Won't play Tuesday",
+      "summary": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "12/29 09:04",
+      "ts": 1798506240.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -811,24 +796,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA's Christmas Day slate: Expert picks for Knicks vs. Spurs, Lakers vs. 76ers and more",
-      "summary": "We have an NBA Finals rematch, the return of LeBron James and more on the calendar",
-      "url": "https://www.cbssports.com/nba/news/nba-christmas-day-2026-expert-picks-predictions/",
-      "publishedAt": "12/25 21:48",
-      "ts": 1798206508.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
