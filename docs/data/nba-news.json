@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 01:00 (TST)",
+  "updatedAt": "2026-12-30 01:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -14,8 +14,8 @@
       "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
       "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
       "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
-      "publishedAt": "12/30 00:00",
-      "ts": 1798560004.0,
+      "publishedAt": "12/30 01:30",
+      "ts": 1798565415.0,
       "category": "news",
       "matchedPlayers": [
         {
@@ -123,6 +123,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Damian Lillard: Cleared to return Tuesday",
+      "summary": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports. Visit RotoWire.com for more analysis on this upda",
+      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
+      "publishedAt": "12/29 17:47",
+      "ts": 1798537620.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Damian Lillard",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Darius Garland: Downgraded to doubtful",
+      "summary": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/29 17:44",
+      "ts": 1798537440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Darius Garland",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Toumani Camara: Double-double with six triples",
       "summary": "Camara posted 24 points (8-20 FG, 6-14 3Pt, 2-2 FT), 11 rebounds and three assists across 37 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/toumani-camara-5987",
@@ -171,42 +207,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandin Podziemski: Connects on three triples",
-      "summary": "Podziemski finished with 15 points (6-12 FG, 3-7 3Pt), one assist and one steal in 31 minutes during Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
-      "publishedAt": "12/29 15:46",
-      "ts": 1798530360.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandin Podziemski",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Murray-Boyles: Grabs 13 boards in win",
-      "summary": "Murray-Boyles registered 14 points (6-11 FG, 0-1 3Pt, 2-4 FT), 13 rebounds, two assists and two steals across 30 minutes during Monday's 108-95 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "publishedAt": "12/29 15:43",
-      "ts": 1798530180.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Collin Murray-Boyles",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
