@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 17:57 (TST)",
+  "updatedAt": "2026-12-29 18:51 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -79,8 +79,8 @@
       "ts": 1798588800.0,
       "gameEnv": {
         "overUnder": 224.5,
-        "spread": -7.5,
-        "absSpread": 7.5,
+        "spread": -6.5,
+        "absSpread": 6.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -235,8 +235,8 @@
       "opponent": "IND",
       "isHome": false,
       "overUnder": 224.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
+      "spread": -6.5,
+      "absSpread": 6.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -244,8 +244,8 @@
       "opponent": "LAC",
       "isHome": true,
       "overUnder": 224.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
+      "spread": -6.5,
+      "absSpread": 6.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
