@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 05:46 (TST)",
+  "updatedAt": "2026-12-30 06:26 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -1647,10 +1647,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 118,
-    "playingTodayInjuries": 72,
-    "playingTodayRostered": 30,
-    "hoverIndexedPlayers": 132,
+    "totalInjuries": 116,
+    "playingTodayInjuries": 68,
+    "playingTodayRostered": 28,
+    "hoverIndexedPlayers": 130,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -1751,38 +1751,6 @@
       "updatedAt": "12/30 01:43",
       "ts": 1798566180.0,
       "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
-    },
-    {
-      "player": "CJ McCollum",
-      "yahooId": "5161",
-      "nbaTeam": "ATL",
-      "positions": "PG,SG",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 114,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/30 01:06",
-      "ts": 1798563960.0,
-      "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports."
-    },
-    {
-      "player": "Nic Claxton",
-      "yahooId": "6219",
-      "nbaTeam": "CHI",
-      "positions": "C",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 171,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 00:19",
-      "ts": 1798561140.0,
-      "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta."
     },
     {
       "player": "Donovan Clingan",
@@ -2169,22 +2137,6 @@
       "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
     },
     {
-      "player": "Zach Collins",
-      "yahooId": "5823",
-      "nbaTeam": "CHI",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 342,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 00:21",
-      "ts": 1798561260.0,
-      "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta."
-    },
-    {
       "player": "Cameron Carr",
       "yahooId": "10597",
       "nbaTeam": "LAL",
@@ -2343,22 +2295,6 @@
       "updatedAt": "12/29 06:38",
       "ts": 1798497480.0,
       "comment": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers."
-    },
-    {
-      "player": "Corey Kispert",
-      "yahooId": "6557",
-      "nbaTeam": "ATL",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 240,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 06:20",
-      "ts": 1798496400.0,
-      "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
     },
     {
       "player": "Kyle Kuzma",
@@ -2809,6 +2745,22 @@
       "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
     },
     {
+      "player": "Kyshawn George",
+      "yahooId": "10272",
+      "nbaTeam": "WAS",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 45,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 06:08",
+      "ts": 1798582080.0,
+      "comment": "George (groin) is questionable for Wednesday's game against Toronto."
+    },
+    {
       "player": "Saddiq Bey",
       "yahooId": "6411",
       "nbaTeam": "NOP",
@@ -2985,22 +2937,6 @@
       "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
     },
     {
-      "player": "Kyshawn George",
-      "yahooId": "10272",
-      "nbaTeam": "WAS",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 45,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:18",
-      "ts": 1798471080.0,
-      "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
-    },
-    {
       "player": "Cade Cunningham",
       "yahooId": "6512",
       "nbaTeam": "DET",
@@ -3095,6 +3031,54 @@
       "updatedAt": "12/11 09:02",
       "ts": 1796950920.0,
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+    },
+    {
+      "player": "Nate Bittle",
+      "yahooId": "10677",
+      "nbaTeam": "TOR",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 296,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 06:06",
+      "ts": 1798581960.0,
+      "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
+    },
+    {
+      "player": "Will Riley",
+      "yahooId": "10449",
+      "nbaTeam": "WAS",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 329,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 06:06",
+      "ts": 1798581960.0,
+      "comment": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto."
+    },
+    {
+      "player": "Devin Carter",
+      "yahooId": "10293",
+      "nbaTeam": "BOS",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 496,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 05:46",
+      "ts": 1798580760.0,
+      "comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site."
     },
     {
       "player": "Tolu Smith",
@@ -3319,22 +3303,6 @@
       "updatedAt": "12/28 12:40",
       "ts": 1798432800.0,
       "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
-    },
-    {
-      "player": "Will Riley",
-      "yahooId": "10449",
-      "nbaTeam": "WAS",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 329,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 09:02",
-      "ts": 1798419720.0,
-      "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
     },
     {
       "player": "Josh Okogie",
@@ -3629,26 +3597,6 @@
         "playingToday": true,
         "updatedAt": "12/30 01:43",
         "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
-      },
-      "news": []
-    },
-    "cj mccollum": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/30 01:06",
-        "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports."
-      },
-      "news": []
-    },
-    "nic claxton": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 00:19",
-        "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta."
       },
       "news": []
     },
@@ -3953,16 +3901,6 @@
       },
       "news": []
     },
-    "zach collins": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 00:21",
-        "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta."
-      },
-      "news": []
-    },
     "cameron carr": {
       "pregame": {
         "status": "Out",
@@ -4080,16 +4018,6 @@
           "url": "https://basketball.realgm.com/wiretap/289124/Pacers-Looking-To-Upgrade-Center-Depth"
         }
       ]
-    },
-    "corey kispert": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 06:20",
-        "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
-      },
-      "news": []
     },
     "kyle kuzma": {
       "pregame": {
@@ -4380,6 +4308,16 @@
       },
       "news": []
     },
+    "kyshawn george": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 06:08",
+        "comment": "George (groin) is questionable for Wednesday's game against Toronto."
+      },
+      "news": []
+    },
     "saddiq bey": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4560,16 +4498,6 @@
       },
       "news": []
     },
-    "kyshawn george": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:18",
-        "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
-      },
-      "news": []
-    },
     "cade cunningham": {
       "pregame": {
         "status": "Out",
@@ -4627,6 +4555,36 @@
         "playingToday": false,
         "updatedAt": "12/11 09:02",
         "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+      },
+      "news": []
+    },
+    "nate bittle": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 06:06",
+        "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
+      },
+      "news": []
+    },
+    "will riley": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 06:06",
+        "comment": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto."
+      },
+      "news": []
+    },
+    "devin carter": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 05:46",
+        "comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site."
       },
       "news": []
     },
@@ -4802,16 +4760,6 @@
         "playingToday": false,
         "updatedAt": "12/28 12:40",
         "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
-      },
-      "news": []
-    },
-    "will riley": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 09:02",
-        "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
       },
       "news": []
     },
