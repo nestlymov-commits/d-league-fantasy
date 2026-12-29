@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 23:54 (TST)",
+  "updatedAt": "2026-12-30 00:49 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -78,9 +78,9 @@
       "homeScore": null,
       "ts": 1798588800.0,
       "gameEnv": {
-        "overUnder": 224.5,
-        "spread": -7.5,
-        "absSpread": 7.5,
+        "overUnder": 223.5,
+        "spread": -8.5,
+        "absSpread": 8.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -96,7 +96,7 @@
       "homeScore": null,
       "ts": 1798592400.0,
       "gameEnv": {
-        "overUnder": 231.5,
+        "overUnder": 230.5,
         "spread": 1.5,
         "absSpread": 1.5,
         "paceTier": "normal",
@@ -168,7 +168,7 @@
       "homeScore": null,
       "ts": 1798599600.0,
       "gameEnv": {
-        "overUnder": 228.5,
+        "overUnder": 231.5,
         "spread": 9.5,
         "absSpread": 9.5,
         "paceTier": "normal",
@@ -234,25 +234,25 @@
     "LAC": {
       "opponent": "IND",
       "isHome": false,
-      "overUnder": 224.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
+      "overUnder": 223.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "IND": {
       "opponent": "LAC",
       "isHome": true,
-      "overUnder": 224.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
+      "overUnder": 223.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "MIA": {
       "opponent": "DAL",
       "isHome": false,
-      "overUnder": 231.5,
+      "overUnder": 230.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
@@ -261,7 +261,7 @@
     "DAL": {
       "opponent": "MIA",
       "isHome": true,
-      "overUnder": 231.5,
+      "overUnder": 230.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
@@ -324,7 +324,7 @@
     "PHI": {
       "opponent": "SAC",
       "isHome": false,
-      "overUnder": 228.5,
+      "overUnder": 231.5,
       "spread": 9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -333,7 +333,7 @@
     "SAC": {
       "opponent": "PHI",
       "isHome": true,
-      "overUnder": 228.5,
+      "overUnder": 231.5,
       "spread": 9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -921,15 +921,15 @@
         "Jaylen Clark"
       ],
       "SF": [
-        "Jaden McDaniels",
         "Jaylen Clark",
-        "Donte DiVincenzo",
         "Terrence Shannon Jr.",
+        "Cody Williams",
+        "Donte DiVincenzo",
         "Zyon Pullin"
       ],
       "PF": [
-        "Trey Lyles",
         "Jaden McDaniels",
+        "Trey Lyles",
         "Terrence Shannon Jr.",
         "Johni Broome",
         "Cody Williams"
@@ -1095,22 +1095,22 @@
         "Ja Morant",
         "Jrue Holiday",
         "Scoot Henderson",
-        "Deni Avdija",
-        "Damian Lillard"
+        "Damian Lillard",
+        "Deni Avdija"
       ],
       "SG": [
-        "Jayson Kent",
+        "Damian Lillard",
         "Scoot Henderson",
+        "Jayson Kent",
         "Sidy Cissoko",
-        "Jrue Holiday",
-        "Ja Morant"
+        "Gary Trent Jr."
       ],
       "SF": [
         "Toumani Camara",
         "Gary Trent Jr.",
-        "Jrue Holiday",
         "Sidy Cissoko",
-        "Deni Avdija"
+        "Deni Avdija",
+        "Jayson Kent"
       ],
       "PF": [
         "Deni Avdija",
@@ -1648,15 +1648,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 113,
-    "playingTodayInjuries": 70,
+    "totalInjuries": 114,
+    "playingTodayInjuries": 71,
     "playingTodayRostered": 28,
-    "hoverIndexedPlayers": 131,
+    "hoverIndexedPlayers": 132,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
   },
   "injuries": [
+    {
+      "player": "Nic Claxton",
+      "yahooId": "6219",
+      "nbaTeam": "CHI",
+      "positions": "C",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 171,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 00:19",
+      "ts": 1798561140.0,
+      "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta."
+    },
     {
       "player": "Donovan Clingan",
       "yahooId": "10285",
@@ -1914,22 +1930,6 @@
       "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
     },
     {
-      "player": "Nic Claxton",
-      "yahooId": "6219",
-      "nbaTeam": "CHI",
-      "positions": "C",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 171,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 04:13",
-      "ts": 1798488780.0,
-      "comment": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks."
-    },
-    {
       "player": "Paolo Banchero",
       "yahooId": "6691",
       "nbaTeam": "ORL",
@@ -2104,6 +2104,22 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Zach Collins",
+      "yahooId": "5823",
+      "nbaTeam": "CHI",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 342,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 00:21",
+      "ts": 1798561260.0,
+      "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta."
     },
     {
       "player": "Cameron Carr",
@@ -3467,6 +3483,16 @@
     }
   ],
   "hoverByPlayer": {
+    "nic claxton": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 00:19",
+        "comment": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta."
+      },
+      "news": []
+    },
     "donovan clingan": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3679,16 +3705,6 @@
       },
       "news": []
     },
-    "nic claxton": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 04:13",
-        "comment": "Claxton (left midfoot sprain) is questionable for Tuesday's game against the Hawks."
-      },
-      "news": []
-    },
     "paolo banchero": {
       "pregame": {
         "status": "Out",
@@ -3814,6 +3830,16 @@
         "playingToday": true,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "zach collins": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 00:21",
+        "comment": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta."
       },
       "news": []
     },
