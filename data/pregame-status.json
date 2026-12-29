@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 13:03 (TST)",
+  "updatedAt": "2026-12-29 13:50 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -186,9 +186,9 @@
       "homeScore": null,
       "ts": 1798601400.0,
       "gameEnv": {
-        "overUnder": 225.5,
-        "spread": 1.5,
-        "absSpread": 1.5,
+        "overUnder": 226.5,
+        "spread": 2.5,
+        "absSpread": 2.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -342,18 +342,18 @@
     "HOU": {
       "opponent": "LAL",
       "isHome": false,
-      "overUnder": 225.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
+      "overUnder": 226.5,
+      "spread": 2.5,
+      "absSpread": 2.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "LAL": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 225.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
+      "overUnder": 226.5,
+      "spread": 2.5,
+      "absSpread": 2.5,
       "paceTier": "normal",
       "blowoutRisk": false
     }
