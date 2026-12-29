@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29 10:53 (TST)",
+  "updatedAt": "2026-12-29 12:55 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
   "slateProgress": {
     "total": 4,
-    "finished": 0,
-    "live": 3,
-    "upcoming": 1,
-    "label": "12/28 GAMES · 3 進行中 / 共 4 場"
+    "finished": 3,
+    "live": 1,
+    "upcoming": 0,
+    "label": "12/28 GAMES · 3 完賽 · 1 進行中 / 共 4 場"
   },
   "playingTeams": [
     "BOS",
@@ -26,10 +26,10 @@
       "away": "NOP",
       "home": "TOR",
       "tipoffTst": "12/29 08:30",
-      "state": "in",
-      "detail": "2:59 - 4th",
-      "awayScore": "85",
-      "homeScore": "105",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "95",
+      "homeScore": "108",
       "ts": 1798504200.0,
       "gameEnv": null
     },
@@ -38,10 +38,10 @@
       "away": "CLE",
       "home": "BOS",
       "tipoffTst": "12/29 09:00",
-      "state": "in",
-      "detail": "3:51 - 3rd",
-      "awayScore": "82",
-      "homeScore": "80",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "120",
+      "homeScore": "134",
       "ts": 1798506000.0,
       "gameEnv": null
     },
@@ -50,10 +50,10 @@
       "away": "GSW",
       "home": "PHX",
       "tipoffTst": "12/29 10:00",
-      "state": "in",
-      "detail": "6:43 - 2nd",
-      "awayScore": "33",
-      "homeScore": "36",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "107",
+      "homeScore": "110",
       "ts": 1798509600.0,
       "gameEnv": null
     },
@@ -62,40 +62,15 @@
       "away": "MIN",
       "home": "DEN",
       "tipoffTst": "12/29 11:30",
-      "state": "pre",
-      "detail": "12/28 - 10:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "Halftime",
+      "awayScore": "68",
+      "homeScore": "49",
       "ts": 1798515000.0,
-      "gameEnv": {
-        "overUnder": 230.5,
-        "spread": -6.5,
-        "absSpread": 6.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     }
   ],
-  "teamGameEnv": {
-    "MIN": {
-      "opponent": "DEN",
-      "isHome": false,
-      "overUnder": 230.5,
-      "spread": -6.5,
-      "absSpread": 6.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "DEN": {
-      "opponent": "MIN",
-      "isHome": true,
-      "overUnder": 230.5,
-      "spread": -6.5,
-      "absSpread": 6.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    }
-  },
+  "teamGameEnv": {},
   "depthCharts": {
     "ATL": {
       "PG": [
@@ -1349,13 +1324,13 @@
     ]
   },
   "summary": {
-    "totalInjuries": 111,
-    "playingTodayInjuries": 24,
+    "totalInjuries": 112,
+    "playingTodayInjuries": 25,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 127,
+    "hoverIndexedPlayers": 130,
     "lastNightGames": 12,
     "depthChartsCount": 25,
-    "oddsGamesCount": 1
+    "oddsGamesCount": 0
   },
   "injuries": [
     {
@@ -1485,6 +1460,22 @@
       "updatedAt": "12/11 09:02",
       "ts": 1796950920.0,
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+    },
+    {
+      "player": "Will Richard",
+      "yahooId": "10485",
+      "nbaTeam": "GSW",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 270,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/29 11:54",
+      "ts": 1798516440.0,
+      "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness."
     },
     {
       "player": "Trevon Brazile",
@@ -3144,7 +3135,16 @@
         "updatedAt": "12/29 10:05",
         "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 14:05",
+          "title": "Rui Hachimura: Won't play Monday",
+          "summary": "Hachimura (illness) is out for Monday's matchup with Minnesota. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/rui-hachimura-4778"
+        }
+      ]
     },
     "stephen curry": {
       "pregame": {
@@ -3267,6 +3267,25 @@
         "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
       },
       "news": []
+    },
+    "will richard": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/29 11:54",
+        "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 15:54",
+          "title": "Will Richard: Won't return Monday",
+          "summary": "Richard won't return to Monday's game against the Suns due to lower back soreness. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/will-richard-6625"
+        }
+      ]
     },
     "trevon brazile": {
       "pregame": {
@@ -3445,16 +3464,7 @@
         "updatedAt": "12/29 09:29",
         "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 13:29",
-          "title": "Donovan Clingan: Questionable for Tuesday",
-          "summary": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
-        }
-      ]
+      "news": []
     },
     "damian lillard": {
       "pregame": {
@@ -3464,16 +3474,7 @@
         "updatedAt": "12/29 09:24",
         "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 13:25",
-          "title": "Damian Lillard: Upgraded to questionable for Tuesday",
-          "summary": "Lillard (calf) is questionable to play in Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304"
-        }
-      ]
+      "news": []
     },
     "luka dončić": {
       "pregame": {
@@ -3493,12 +3494,12 @@
           "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
         },
         {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 13:19",
-          "title": "Luka Doncic: Questionable vs. Houston",
-          "summary": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/24 05:00",
+          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
+          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -3522,20 +3523,20 @@
       },
       "news": [
         {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 13:09",
-          "title": "LeBron James: Iffy for Tuesday",
-          "summary": "James (back) is listed as questionable for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
-        },
-        {
           "category": "news",
           "source": "CBS Sports",
           "publishedAt": "12/27 00:27",
           "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
           "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
           "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
+        },
+        {
+          "category": "lineup",
+          "source": "CBS Sports",
+          "publishedAt": "12/26 22:14",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
+          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         }
       ]
     },
@@ -4544,16 +4545,42 @@
         }
       ]
     },
-    "charles bassey": {
+    "zion williamson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/28 15:23",
+          "title": "Zion Williamson: Scores 12 points over 30 minutes",
+          "summary": "Williamson finished with 12 points (4-6 FG, 4-5 FT), three rebounds, two assists and four turnovers across 30 minutes in Monday's 108-95 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
+        }
+      ]
+    },
+    "rj barrett": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/28 15:16",
+          "title": "RJ Barrett: Scores 27 points with five dimes",
+          "summary": "Barrett produced 27 points (10-20 FG, 1-5 3Pt, 6-11 FT), four rebounds, five assists, one block and six turnovers across 36 minutes in Monday's 108-95 victory over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/rj-barrett-4767"
+        }
+      ]
+    },
+    "cody williams": {
       "pregame": null,
       "news": [
         {
           "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/28 13:45",
-          "title": "Charles Bassey: Starting Monday",
-          "summary": "Bassey will start Monday against the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/charles-bassey-4833"
+          "publishedAt": "12/28 14:14",
+          "title": "Cody Williams: Starting Monday",
+          "summary": "Williams will start Monday against the Nuggets, Alan Horton of the Timberwolves Radio Network reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cody-williams-6259"
         }
       ]
     },
