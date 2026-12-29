@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 05:05 (TST)",
+  "updatedAt": "2026-12-30 05:09 (TST)",
   "source": "ESPN Public NBA Career Regular Season Averages (matched to Yahoo 744-player pool)",
   "totalPoolCount": 744,
   "completedCount": 744,
@@ -1029,7 +1029,7 @@
       "espnId": "3936299",
       "nbaTeam": "DEN",
       "positions": "PG",
-      "currentRank": 6,
+      "currentRank": 5,
       "owner": "新波瀬輔",
       "seasonsCount": 10,
       "seasons": [
@@ -1315,7 +1315,7 @@
       "espnId": "3112335",
       "nbaTeam": "DEN",
       "positions": "C",
-      "currentRank": 5,
+      "currentRank": 6,
       "owner": "結束バンド",
       "seasonsCount": 12,
       "seasons": [
@@ -1651,7 +1651,7 @@
       "espnId": "6583",
       "nbaTeam": "WAS",
       "positions": "PF,C",
-      "currentRank": 8,
+      "currentRank": 7,
       "owner": "會長Jason🔩",
       "seasonsCount": 15,
       "seasons": [
@@ -2112,7 +2112,7 @@
       "espnId": "4594268",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
-      "currentRank": 7,
+      "currentRank": 8,
       "owner": "MARS",
       "seasonsCount": 7,
       "seasons": [
@@ -2870,7 +2870,7 @@
       "espnId": "3136195",
       "nbaTeam": "NYK",
       "positions": "PF,C",
-      "currentRank": 10,
+      "currentRank": 11,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 12,
       "seasons": [
@@ -3392,7 +3392,7 @@
       "espnId": "4278073",
       "nbaTeam": "OKC",
       "positions": "PG",
-      "currentRank": 11,
+      "currentRank": 10,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 9,
       "seasons": [
@@ -4100,7 +4100,7 @@
       "espnId": "4065648",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
-      "currentRank": 16,
+      "currentRank": 19,
       "owner": "MARS",
       "seasonsCount": 10,
       "seasons": [
@@ -4386,7 +4386,7 @@
       "espnId": "4432166",
       "nbaTeam": "DET",
       "positions": "PG,SG",
-      "currentRank": 17,
+      "currentRank": 16,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 6,
       "seasons": [
@@ -4858,7 +4858,7 @@
       "espnId": "3032977",
       "nbaTeam": "MIA",
       "positions": "PF,C",
-      "currentRank": 21,
+      "currentRank": 20,
       "owner": "新波瀬輔",
       "seasonsCount": 14,
       "seasons": [
@@ -5244,7 +5244,7 @@
       "espnId": "4871144",
       "nbaTeam": "HOU",
       "positions": "PF,C",
-      "currentRank": 20,
+      "currentRank": 17,
       "owner": "Booker能吧",
       "seasonsCount": 6,
       "seasons": [
@@ -5591,7 +5591,7 @@
       "espnId": "4431671",
       "nbaTeam": "MIN",
       "positions": "SF",
-      "currentRank": 25,
+      "currentRank": 23,
       "owner": "Ball don’t lie",
       "seasonsCount": 7,
       "seasons": [
@@ -5802,7 +5802,7 @@
       "espnId": "3908809",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
-      "currentRank": 19,
+      "currentRank": 21,
       "owner": "Booker能吧",
       "seasonsCount": 10,
       "seasons": [
@@ -6088,7 +6088,7 @@
       "espnId": "4066457",
       "nbaTeam": "LAL",
       "positions": "PG,SG,SF",
-      "currentRank": 30,
+      "currentRank": 29,
       "owner": "Safe Chess",
       "seasonsCount": 6,
       "seasons": [
@@ -6460,7 +6460,7 @@
       "espnId": "4433136",
       "nbaTeam": "LAL",
       "positions": "C",
-      "currentRank": 23,
+      "currentRank": 25,
       "owner": "Ball don’t lie",
       "seasonsCount": 5,
       "seasons": [
@@ -6732,7 +6732,7 @@
       "espnId": "4251",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
-      "currentRank": 39,
+      "currentRank": 28,
       "owner": "我只有七塊錢",
       "seasonsCount": 17,
       "seasons": [
@@ -7279,7 +7279,7 @@
       "espnId": "4684742",
       "nbaTeam": "DET",
       "positions": "SG,SF,PF",
-      "currentRank": 29,
+      "currentRank": 31,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 4,
       "seasons": [
@@ -7415,7 +7415,7 @@
       "espnId": "4397688",
       "nbaTeam": "BKN",
       "positions": "SG,SF",
-      "currentRank": 34,
+      "currentRank": 36,
       "owner": "結束バンド",
       "seasonsCount": 6,
       "seasons": [
@@ -7651,7 +7651,7 @@
       "espnId": "4397002",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
-      "currentRank": 57,
+      "currentRank": 50,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 6,
       "seasons": [
@@ -7887,7 +7887,7 @@
       "espnId": "4395628",
       "nbaTeam": "NOP",
       "positions": "PF,C",
-      "currentRank": 27,
+      "currentRank": 34,
       "owner": "新波瀬輔",
       "seasonsCount": 7,
       "seasons": [
@@ -8409,7 +8409,7 @@
       "espnId": "6442",
       "nbaTeam": "DAL",
       "positions": "PG,SG",
-      "currentRank": 36,
+      "currentRank": 38,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 15,
       "seasons": [
@@ -8870,7 +8870,7 @@
       "espnId": "3992",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
-      "currentRank": 31,
+      "currentRank": 35,
       "owner": "結束バンド",
       "seasonsCount": 18,
       "seasons": [
@@ -10067,7 +10067,7 @@
       "espnId": "5124612",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
-      "currentRank": 38,
+      "currentRank": 39,
       "owner": "MARS",
       "seasonsCount": 2,
       "seasons": [
@@ -10153,7 +10153,7 @@
       "espnId": "4066320",
       "nbaTeam": "ORL",
       "positions": "SG,SF",
-      "currentRank": 28,
+      "currentRank": 27,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 7,
       "seasons": [
@@ -10364,7 +10364,7 @@
       "espnId": "3136193",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
-      "currentRank": 37,
+      "currentRank": 30,
       "owner": "我只有七塊錢",
       "seasonsCount": 12,
       "seasons": [
@@ -11336,7 +11336,7 @@
       "espnId": "4431680",
       "nbaTeam": "ATL",
       "positions": "C",
-      "currentRank": 35,
+      "currentRank": 37,
       "owner": "結束バンド",
       "seasonsCount": 7,
       "seasons": [
@@ -11547,7 +11547,7 @@
       "espnId": "5041935",
       "nbaTeam": "MEM",
       "positions": "PF,C",
-      "currentRank": 92,
+      "currentRank": 91,
       "owner": "JANE DOE",
       "seasonsCount": 1,
       "seasons": [
@@ -12019,7 +12019,7 @@
       "espnId": "4395630",
       "nbaTeam": "SAS",
       "positions": "SG,SF",
-      "currentRank": 51,
+      "currentRank": 53,
       "owner": "會長Jason🔩",
       "seasonsCount": 7,
       "seasons": [
@@ -12516,7 +12516,7 @@
       "espnId": "4066383",
       "nbaTeam": "PHX",
       "positions": "PF",
-      "currentRank": 43,
+      "currentRank": 47,
       "owner": "會長Jason🔩",
       "seasonsCount": 8,
       "seasons": [
@@ -12752,7 +12752,7 @@
       "espnId": "4278104",
       "nbaTeam": "NOP",
       "positions": "SG,SF,PF",
-      "currentRank": 63,
+      "currentRank": 64,
       "owner": "新波瀬輔",
       "seasonsCount": 8,
       "seasons": [
@@ -13038,7 +13038,7 @@
       "espnId": "3934719",
       "nbaTeam": "NYK",
       "positions": "SF,PF",
-      "currentRank": 66,
+      "currentRank": 67,
       "owner": "MARS",
       "seasonsCount": 10,
       "seasons": [
@@ -13560,7 +13560,7 @@
       "espnId": "4065733",
       "nbaTeam": "MEM",
       "positions": "PG,SG",
-      "currentRank": 47,
+      "currentRank": 43,
       "owner": "新波瀬輔",
       "seasonsCount": 8,
       "seasons": [
@@ -13796,7 +13796,7 @@
       "espnId": "4433083",
       "nbaTeam": "MEM",
       "positions": "PG,SG",
-      "currentRank": 41,
+      "currentRank": 40,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 3,
       "seasons": [
@@ -13907,7 +13907,7 @@
       "espnId": "5174563",
       "nbaTeam": "WAS",
       "positions": "SG,SF,PF",
-      "currentRank": 44,
+      "currentRank": 45,
       "owner": "新波瀬輔",
       "seasonsCount": 3,
       "seasons": [
@@ -14018,7 +14018,7 @@
       "espnId": "4278053",
       "nbaTeam": "MIA",
       "positions": "PG",
-      "currentRank": 70,
+      "currentRank": 71,
       "owner": "新波瀬輔",
       "seasonsCount": 6,
       "seasons": [
@@ -14751,7 +14751,7 @@
       "espnId": "4433249",
       "nbaTeam": "CHA",
       "positions": "PF,C",
-      "currentRank": 60,
+      "currentRank": 62,
       "owner": "新波瀬輔",
       "seasonsCount": 5,
       "seasons": [
@@ -14912,7 +14912,7 @@
       "espnId": "4432639",
       "nbaTeam": "HOU",
       "positions": "PF,C",
-      "currentRank": 53,
+      "currentRank": 52,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 5,
       "seasons": [
@@ -15073,7 +15073,7 @@
       "espnId": "4431767",
       "nbaTeam": "DEN",
       "positions": "SG,SF,PF",
-      "currentRank": 71,
+      "currentRank": 61,
       "owner": "會長Jason🔩",
       "seasonsCount": 5,
       "seasons": [
@@ -15234,7 +15234,7 @@
       "espnId": "4397189",
       "nbaTeam": "CHI",
       "positions": "PF,C",
-      "currentRank": 59,
+      "currentRank": 58,
       "owner": "結束バンド",
       "seasonsCount": 7,
       "seasons": [
@@ -15495,7 +15495,7 @@
       "espnId": "4845367",
       "nbaTeam": "SAS",
       "positions": "PG,SG,SF",
-      "currentRank": 73,
+      "currentRank": 75,
       "owner": "Ball don’t lie",
       "seasonsCount": 3,
       "seasons": [
@@ -15606,7 +15606,7 @@
       "espnId": "4432816",
       "nbaTeam": "MIN",
       "positions": "PG",
-      "currentRank": 55,
+      "currentRank": 59,
       "owner": "我只有七塊錢",
       "seasonsCount": 7,
       "seasons": [
@@ -15817,7 +15817,7 @@
       "espnId": "4277905",
       "nbaTeam": "WAS",
       "positions": "PG",
-      "currentRank": 52,
+      "currentRank": 51,
       "owner": "MARS",
       "seasonsCount": 9,
       "seasons": [
@@ -16128,7 +16128,7 @@
       "espnId": "3149673",
       "nbaTeam": "IND",
       "positions": "PF,C",
-      "currentRank": 62,
+      "currentRank": 63,
       "owner": "我只有七塊錢",
       "seasonsCount": 11,
       "seasons": [
@@ -16489,7 +16489,7 @@
       "espnId": "5093267",
       "nbaTeam": "TOR",
       "positions": "PF,C",
-      "currentRank": 40,
+      "currentRank": 41,
       "owner": "Booker能吧",
       "seasonsCount": 2,
       "seasons": [
@@ -16575,7 +16575,7 @@
       "espnId": "3078576",
       "nbaTeam": "BOS",
       "positions": "PG,SG",
-      "currentRank": 50,
+      "currentRank": 55,
       "owner": "Booker能吧",
       "seasonsCount": 10,
       "seasons": [
@@ -16911,7 +16911,7 @@
       "espnId": "6606",
       "nbaTeam": "POR",
       "positions": "PG",
-      "currentRank": 77,
+      "currentRank": 74,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 14,
       "seasons": [
@@ -17297,7 +17297,7 @@
       "espnId": "4395724",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
-      "currentRank": 58,
+      "currentRank": 57,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 7,
       "seasons": [
@@ -17558,7 +17558,7 @@
       "espnId": "4701230",
       "nbaTeam": "ATL",
       "positions": "SF,PF",
-      "currentRank": 72,
+      "currentRank": 73,
       "owner": "MARS",
       "seasonsCount": 6,
       "seasons": [
@@ -18080,7 +18080,7 @@
       "espnId": "4066328",
       "nbaTeam": "CLE",
       "positions": "C",
-      "currentRank": 64,
+      "currentRank": 66,
       "owner": "新波瀬輔",
       "seasonsCount": 10,
       "seasons": [
@@ -18502,7 +18502,7 @@
       "espnId": "5095151",
       "nbaTeam": "CHI",
       "positions": "PF",
-      "currentRank": 113,
+      "currentRank": 118,
       "owner": "我只有七塊錢",
       "seasonsCount": 1,
       "seasons": [
@@ -18563,7 +18563,7 @@
       "espnId": "3157465",
       "nbaTeam": "DET",
       "positions": "SG,SF",
-      "currentRank": 100,
+      "currentRank": 98,
       "owner": "MARS",
       "seasonsCount": 9,
       "seasons": [
@@ -18824,7 +18824,7 @@
       "espnId": "3907498",
       "nbaTeam": "LAL",
       "positions": "SG,SF",
-      "currentRank": 76,
+      "currentRank": 77,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 8,
       "seasons": [
@@ -19110,7 +19110,7 @@
       "espnId": "4684740",
       "nbaTeam": "HOU",
       "positions": "PG,SG,SF",
-      "currentRank": 98,
+      "currentRank": 100,
       "owner": "會長Jason🔩",
       "seasonsCount": 4,
       "seasons": [
@@ -19407,7 +19407,7 @@
       "espnId": "3934672",
       "nbaTeam": "NYK",
       "positions": "PG",
-      "currentRank": 74,
+      "currentRank": 72,
       "owner": "Ball don’t lie",
       "seasonsCount": 9,
       "seasons": [
@@ -19879,7 +19879,7 @@
       "espnId": "4873138",
       "nbaTeam": "UTA",
       "positions": "SF,PF",
-      "currentRank": 68,
+      "currentRank": 70,
       "owner": "Booker能吧",
       "seasonsCount": 2,
       "seasons": [
@@ -19965,7 +19965,7 @@
       "espnId": "4395725",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
-      "currentRank": 93,
+      "currentRank": 92,
       "owner": "結束バンド",
       "seasonsCount": 8,
       "seasons": [
@@ -20201,7 +20201,7 @@
       "espnId": "4222252",
       "nbaTeam": "OKC",
       "positions": "C",
-      "currentRank": 81,
+      "currentRank": 82,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 9,
       "seasons": [
@@ -20512,7 +20512,7 @@
       "espnId": "4395702",
       "nbaTeam": "DET",
       "positions": "SG,SF",
-      "currentRank": 67,
+      "currentRank": 68,
       "owner": "新波瀬輔",
       "seasonsCount": 7,
       "seasons": [
@@ -20723,7 +20723,7 @@
       "espnId": "4433192",
       "nbaTeam": "HOU",
       "positions": "SG,SF,PF",
-      "currentRank": 82,
+      "currentRank": 81,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 5,
       "seasons": [
@@ -20884,7 +20884,7 @@
       "espnId": "5175737",
       "nbaTeam": "GSW",
       "positions": "SF,PF",
-      "currentRank": 86,
+      "currentRank": 102,
       "owner": "我只有七塊錢",
       "seasonsCount": 1,
       "seasons": [
@@ -20945,7 +20945,7 @@
       "espnId": "5142620",
       "nbaTeam": "SAC",
       "positions": "PG",
-      "currentRank": 90,
+      "currentRank": 89,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 1,
       "seasons": [
@@ -21006,7 +21006,7 @@
       "espnId": "3155942",
       "nbaTeam": "SAC",
       "positions": "PF,C",
-      "currentRank": 75,
+      "currentRank": 76,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 11,
       "seasons": [
@@ -21367,7 +21367,7 @@
       "espnId": "5105623",
       "nbaTeam": "MIL",
       "positions": "C",
-      "currentRank": 91,
+      "currentRank": 90,
       "owner": "Safe Chess",
       "seasonsCount": 3,
       "seasons": [
@@ -21478,7 +21478,7 @@
       "espnId": "3133628",
       "nbaTeam": "MIL",
       "positions": "C",
-      "currentRank": 95,
+      "currentRank": 94,
       "owner": "會長Jason🔩",
       "seasonsCount": 12,
       "seasons": [
@@ -21814,7 +21814,7 @@
       "espnId": "3064514",
       "nbaTeam": "BKN",
       "positions": "PF",
-      "currentRank": 108,
+      "currentRank": 110,
       "owner": "會長Jason🔩",
       "seasonsCount": 13,
       "seasons": [
@@ -22175,7 +22175,7 @@
       "espnId": "3135045",
       "nbaTeam": "CHA",
       "positions": "SG,SF",
-      "currentRank": 105,
+      "currentRank": 107,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 9,
       "seasons": [
@@ -22436,7 +22436,7 @@
       "espnId": "4432907",
       "nbaTeam": "WAS",
       "positions": "SF,PF",
-      "currentRank": 99,
+      "currentRank": 97,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -22672,7 +22672,7 @@
       "espnId": "4278078",
       "nbaTeam": "DAL",
       "positions": "PF,C",
-      "currentRank": 97,
+      "currentRank": 99,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 8,
       "seasons": [
@@ -22958,7 +22958,7 @@
       "espnId": "3995",
       "nbaTeam": "POR",
       "positions": "PG,SG",
-      "currentRank": 84,
+      "currentRank": 83,
       "owner": "JANE DOE",
       "seasonsCount": 18,
       "seasons": [
@@ -23444,7 +23444,7 @@
       "espnId": "4277847",
       "nbaTeam": "ORL",
       "positions": "C",
-      "currentRank": 102,
+      "currentRank": 103,
       "owner": "我只有七塊錢",
       "seasonsCount": 9,
       "seasons": [
@@ -23755,7 +23755,7 @@
       "espnId": "4279888",
       "nbaTeam": "POR",
       "positions": "PG",
-      "currentRank": 89,
+      "currentRank": 88,
       "owner": "結束バンド",
       "seasonsCount": 8,
       "seasons": [
@@ -23991,7 +23991,7 @@
       "espnId": "3917376",
       "nbaTeam": "PHI",
       "positions": "SG,SF,PF",
-      "currentRank": 118,
+      "currentRank": 121,
       "owner": "Ball don’t lie",
       "seasonsCount": 11,
       "seasons": [
@@ -24302,7 +24302,7 @@
       "espnId": "5107199",
       "nbaTeam": "DET",
       "positions": "PG,SG",
-      "currentRank": 106,
+      "currentRank": 104,
       "owner": "結束バンド",
       "seasonsCount": 3,
       "seasons": [
@@ -24549,7 +24549,7 @@
       "espnId": "4711294",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
-      "currentRank": 88,
+      "currentRank": 87,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 3,
       "seasons": [
@@ -24660,7 +24660,7 @@
       "espnId": "4712849",
       "nbaTeam": "ORL",
       "positions": "PG,SG,SF",
-      "currentRank": 83,
+      "currentRank": 84,
       "owner": "Booker能吧",
       "seasonsCount": 4,
       "seasons": [
@@ -24796,7 +24796,7 @@
       "espnId": "4066336",
       "nbaTeam": "UTA",
       "positions": "SF,PF",
-      "currentRank": 45,
+      "currentRank": 44,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 10,
       "seasons": [
@@ -25082,7 +25082,7 @@
       "espnId": "4683021",
       "nbaTeam": "POR",
       "positions": "SG,SF,PF",
-      "currentRank": 126,
+      "currentRank": 129,
       "owner": "新波瀬輔",
       "seasonsCount": 7,
       "seasons": [
@@ -25404,7 +25404,7 @@
       "espnId": "4709138",
       "nbaTeam": "GSW",
       "positions": "PG,SG",
-      "currentRank": 61,
+      "currentRank": 60,
       "owner": "JANE DOE",
       "seasonsCount": 4,
       "seasons": [
@@ -25540,7 +25540,7 @@
       "espnId": "3448",
       "nbaTeam": "LAC",
       "positions": "C",
-      "currentRank": 87,
+      "currentRank": 86,
       "owner": "Ball don’t lie",
       "seasonsCount": 19,
       "seasons": [
@@ -26051,7 +26051,7 @@
       "espnId": "5041955",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
-      "currentRank": 107,
+      "currentRank": 108,
       "owner": "Ball don’t lie",
       "seasonsCount": 1,
       "seasons": [
@@ -26112,7 +26112,7 @@
       "espnId": "4397136",
       "nbaTeam": "NOP",
       "positions": "SF,PF",
-      "currentRank": 104,
+      "currentRank": 95,
       "owner": "JANE DOE",
       "seasonsCount": 6,
       "seasons": [
@@ -26348,7 +26348,7 @@
       "espnId": "4900671",
       "nbaTeam": "OKC",
       "positions": "PG,SG,SF",
-      "currentRank": 109,
+      "currentRank": 111,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -26459,7 +26459,7 @@
       "espnId": "3133603",
       "nbaTeam": "IND",
       "positions": "SF,PF",
-      "currentRank": 111,
+      "currentRank": 113,
       "owner": "我只有七塊錢",
       "seasonsCount": 12,
       "seasons": [
@@ -26845,7 +26845,7 @@
       "espnId": "2490149",
       "nbaTeam": "ATL",
       "positions": "PG,SG",
-      "currentRank": 112,
+      "currentRank": 114,
       "owner": "新波瀬輔",
       "seasonsCount": 14,
       "seasons": [
@@ -27331,7 +27331,7 @@
       "espnId": "4431736",
       "nbaTeam": "POR",
       "positions": "SF,PF",
-      "currentRank": 94,
+      "currentRank": 93,
       "owner": "Booker能吧",
       "seasonsCount": 4,
       "seasons": [
@@ -27467,7 +27467,7 @@
       "espnId": "4592479",
       "nbaTeam": "SAS",
       "positions": "SF,PF",
-      "currentRank": 115,
+      "currentRank": 116,
       "owner": "JANE DOE",
       "seasonsCount": 5,
       "seasons": [
@@ -27678,7 +27678,7 @@
       "espnId": "4066436",
       "nbaTeam": "GSW",
       "positions": "PG,SG",
-      "currentRank": 114,
+      "currentRank": 117,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -27939,7 +27939,7 @@
       "espnId": "3134908",
       "nbaTeam": "TOR",
       "positions": "C",
-      "currentRank": 120,
+      "currentRank": 115,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 11,
       "seasons": [
@@ -28300,7 +28300,7 @@
       "espnId": "4395651",
       "nbaTeam": "CHA",
       "positions": "PG,SG",
-      "currentRank": 119,
+      "currentRank": 120,
       "owner": "MARS",
       "seasonsCount": 8,
       "seasons": [
@@ -29033,7 +29033,7 @@
       "espnId": "6475",
       "nbaTeam": "MIA",
       "positions": "SG,SF",
-      "currentRank": 110,
+      "currentRank": 109,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 14,
       "seasons": [
@@ -29419,7 +29419,7 @@
       "espnId": "4593803",
       "nbaTeam": "OKC",
       "positions": "SF,PF",
-      "currentRank": 122,
+      "currentRank": 123,
       "owner": "Safe Chess",
       "seasonsCount": 5,
       "seasons": [
@@ -29580,7 +29580,7 @@
       "espnId": "3062679",
       "nbaTeam": "NYK",
       "positions": "SG,SF,PF",
-      "currentRank": 123,
+      "currentRank": 124,
       "owner": "Safe Chess",
       "seasonsCount": 10,
       "seasons": [
@@ -29966,7 +29966,7 @@
       "espnId": "4432158",
       "nbaTeam": "CLE",
       "positions": "PF,C",
-      "currentRank": 116,
+      "currentRank": 112,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 6,
       "seasons": [
@@ -30152,7 +30152,7 @@
       "espnId": "4278585",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
-      "currentRank": 134,
+      "currentRank": 135,
       "owner": "我只有七塊錢",
       "seasonsCount": 4,
       "seasons": [
@@ -30288,7 +30288,7 @@
       "espnId": "4592492",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
-      "currentRank": 129,
+      "currentRank": 127,
       "owner": "W (Dec 30)",
       "seasonsCount": 6,
       "seasons": [
@@ -30710,7 +30710,7 @@
       "espnId": "3936099",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
-      "currentRank": 125,
+      "currentRank": 150,
       "owner": "Ball don’t lie",
       "seasonsCount": 11,
       "seasons": [
@@ -31121,7 +31121,7 @@
       "espnId": "3138196",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
-      "currentRank": 121,
+      "currentRank": 139,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 8,
       "seasons": [
@@ -31407,7 +31407,7 @@
       "espnId": "3138160",
       "nbaTeam": "DAL",
       "positions": "SF,PF",
-      "currentRank": 131,
+      "currentRank": 130,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
@@ -31693,7 +31693,7 @@
       "espnId": "3913176",
       "nbaTeam": "LAC",
       "positions": "SG,SF,PF",
-      "currentRank": 186,
+      "currentRank": 184,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 11,
       "seasons": [
@@ -32340,7 +32340,7 @@
       "espnId": "4278402",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
-      "currentRank": 149,
+      "currentRank": 137,
       "owner": "JANE DOE",
       "seasonsCount": 6,
       "seasons": [
@@ -32576,7 +32576,7 @@
       "espnId": "3147657",
       "nbaTeam": "NYK",
       "positions": "SF,PF",
-      "currentRank": 127,
+      "currentRank": 125,
       "owner": "Safe Chess",
       "seasonsCount": 9,
       "seasons": [
@@ -32887,7 +32887,7 @@
       "espnId": "2990984",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
-      "currentRank": 139,
+      "currentRank": 138,
       "owner": "FA",
       "seasonsCount": 11,
       "seasons": [
@@ -33398,7 +33398,7 @@
       "espnId": "4600663",
       "nbaTeam": "MEM",
       "positions": "C",
-      "currentRank": 136,
+      "currentRank": 134,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 3,
       "seasons": [
@@ -33509,7 +33509,7 @@
       "espnId": "6440",
       "nbaTeam": "SAS",
       "positions": "PF",
-      "currentRank": 103,
+      "currentRank": 105,
       "owner": "FA",
       "seasonsCount": 16,
       "seasons": [
@@ -34145,7 +34145,7 @@
       "espnId": "4397077",
       "nbaTeam": "UTA",
       "positions": "C",
-      "currentRank": 128,
+      "currentRank": 126,
       "owner": "Safe Chess",
       "seasonsCount": 8,
       "seasons": [
@@ -34381,7 +34381,7 @@
       "espnId": "4066259",
       "nbaTeam": "SAS",
       "positions": "PG",
-      "currentRank": 148,
+      "currentRank": 146,
       "owner": "Safe Chess",
       "seasonsCount": 10,
       "seasons": [
@@ -34717,7 +34717,7 @@
       "espnId": "3102530",
       "nbaTeam": "UTA",
       "positions": "C",
-      "currentRank": 151,
+      "currentRank": 153,
       "owner": "Ball don’t lie",
       "seasonsCount": 13,
       "seasons": [
@@ -35439,7 +35439,7 @@
       "espnId": "4592829",
       "nbaTeam": "IND",
       "positions": "PG,SG",
-      "currentRank": 147,
+      "currentRank": 149,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -35600,7 +35600,7 @@
       "espnId": "4396907",
       "nbaTeam": "LAC",
       "positions": "PG",
-      "currentRank": 142,
+      "currentRank": 141,
       "owner": "MARS",
       "seasonsCount": 8,
       "seasons": [
@@ -35886,7 +35886,7 @@
       "espnId": "4711272",
       "nbaTeam": "HOU",
       "positions": "PG,SG",
-      "currentRank": 167,
+      "currentRank": 168,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -35997,7 +35997,7 @@
       "espnId": "4702382",
       "nbaTeam": "ORL",
       "positions": "SF,PF",
-      "currentRank": 130,
+      "currentRank": 128,
       "owner": "Safe Chess",
       "seasonsCount": 3,
       "seasons": [
@@ -36108,7 +36108,7 @@
       "espnId": "5041951",
       "nbaTeam": "CLE",
       "positions": "SG",
-      "currentRank": 197,
+      "currentRank": 178,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -36169,7 +36169,7 @@
       "espnId": "2595516",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
-      "currentRank": 146,
+      "currentRank": 148,
       "owner": "Ball don’t lie",
       "seasonsCount": 12,
       "seasons": [
@@ -36866,7 +36866,7 @@
       "espnId": "4066757",
       "nbaTeam": "CLE",
       "positions": "SG,SF",
-      "currentRank": 135,
+      "currentRank": 131,
       "owner": "結束バンド",
       "seasonsCount": 7,
       "seasons": [
@@ -37077,7 +37077,7 @@
       "espnId": "3908845",
       "nbaTeam": "DET",
       "positions": "PF,C",
-      "currentRank": 160,
+      "currentRank": 158,
       "owner": "我只有七塊錢",
       "seasonsCount": 10,
       "seasons": [
@@ -37363,7 +37363,7 @@
       "espnId": "5174983",
       "nbaTeam": "OKC",
       "positions": "C",
-      "currentRank": 117,
+      "currentRank": 119,
       "owner": "Safe Chess",
       "seasonsCount": 1,
       "seasons": [
@@ -37835,7 +37835,7 @@
       "espnId": "4591725",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
-      "currentRank": 140,
+      "currentRank": 142,
       "owner": "結束バンド",
       "seasonsCount": 5,
       "seasons": [
@@ -38157,7 +38157,7 @@
       "espnId": "4277919",
       "nbaTeam": "UTA",
       "positions": "C",
-      "currentRank": 175,
+      "currentRank": 173,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -38568,7 +38568,7 @@
       "espnId": "4684272",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
-      "currentRank": 180,
+      "currentRank": 192,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 3,
       "seasons": [
@@ -38679,7 +38679,7 @@
       "espnId": "3155526",
       "nbaTeam": "PHX",
       "positions": "SF,PF",
-      "currentRank": 156,
+      "currentRank": 155,
       "owner": "結束バンド",
       "seasonsCount": 10,
       "seasons": [
@@ -38965,7 +38965,7 @@
       "espnId": "4869780",
       "nbaTeam": "NOP",
       "positions": "PF,C",
-      "currentRank": 153,
+      "currentRank": 166,
       "owner": "Ball don’t lie",
       "seasonsCount": 2,
       "seasons": [
@@ -39051,7 +39051,7 @@
       "espnId": "4395712",
       "nbaTeam": "IND",
       "positions": "PG,SG",
-      "currentRank": 198,
+      "currentRank": 200,
       "owner": "Safe Chess",
       "seasonsCount": 5,
       "seasons": [
@@ -39212,7 +39212,7 @@
       "espnId": "2991139",
       "nbaTeam": "DEN",
       "positions": "PG,SG",
-      "currentRank": 124,
+      "currentRank": 122,
       "owner": "結束バンド",
       "seasonsCount": 11,
       "seasons": [
@@ -39573,8 +39573,8 @@
       "espnId": "5211175",
       "nbaTeam": "DAL",
       "positions": "SF,PF",
-      "currentRank": 152,
-      "owner": "W (Dec 29)",
+      "currentRank": 154,
+      "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
         {
@@ -39684,7 +39684,7 @@
       "espnId": "4397183",
       "nbaTeam": "ATL",
       "positions": "SG,SF",
-      "currentRank": 157,
+      "currentRank": 156,
       "owner": "W (Dec 30)",
       "seasonsCount": 6,
       "seasons": [
@@ -39870,7 +39870,7 @@
       "espnId": "4432165",
       "nbaTeam": "ORL",
       "positions": "PG,SG",
-      "currentRank": 141,
+      "currentRank": 145,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 6,
       "seasons": [
@@ -40056,7 +40056,7 @@
       "espnId": "5144091",
       "nbaTeam": "NOP",
       "positions": "PG,SG",
-      "currentRank": 150,
+      "currentRank": 140,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 2,
       "seasons": [
@@ -40142,7 +40142,7 @@
       "espnId": "5082206",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
-      "currentRank": 145,
+      "currentRank": 147,
       "owner": "JANE DOE",
       "seasonsCount": 1,
       "seasons": [
@@ -40203,7 +40203,7 @@
       "espnId": "3907497",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
-      "currentRank": 209,
+      "currentRank": 190,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 10,
       "seasons": [
@@ -40540,7 +40540,7 @@
       "nbaTeam": "GSW",
       "positions": "C",
       "currentRank": 169,
-      "owner": "W (Dec 29)",
+      "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
         {
@@ -40911,7 +40911,7 @@
       "espnId": "4683692",
       "nbaTeam": "OKC",
       "positions": "PG,SG,SF",
-      "currentRank": 155,
+      "currentRank": 159,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -41047,7 +41047,7 @@
       "espnId": "4433137",
       "nbaTeam": "LAL",
       "positions": "SG,SF",
-      "currentRank": 166,
+      "currentRank": 167,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -41233,7 +41233,7 @@
       "espnId": "4066354",
       "nbaTeam": "BOS",
       "positions": "PG",
-      "currentRank": 168,
+      "currentRank": 151,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 7,
       "seasons": [
@@ -41605,7 +41605,7 @@
       "espnId": "5203685",
       "nbaTeam": "PHX",
       "positions": "C",
-      "currentRank": 193,
+      "currentRank": 186,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -41691,7 +41691,7 @@
       "espnId": "5101761",
       "nbaTeam": "BKN",
       "positions": "PG",
-      "currentRank": 190,
+      "currentRank": 194,
       "owner": "會長Jason🔩",
       "seasonsCount": 1,
       "seasons": [
@@ -41752,7 +41752,7 @@
       "espnId": "4065804",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
-      "currentRank": 192,
+      "currentRank": 188,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -42024,7 +42024,7 @@
       "espnId": "4397424",
       "nbaTeam": "BOS",
       "positions": "C",
-      "currentRank": 154,
+      "currentRank": 152,
       "owner": "Booker能吧",
       "seasonsCount": 6,
       "seasons": [
@@ -42210,7 +42210,7 @@
       "espnId": "4683778",
       "nbaTeam": "OKC",
       "positions": "PG,SG",
-      "currentRank": 138,
+      "currentRank": 136,
       "owner": "鵝城縣長馬邦德",
       "seasonsCount": 3,
       "seasons": [
@@ -42607,7 +42607,7 @@
       "espnId": "3914044",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
-      "currentRank": 174,
+      "currentRank": 172,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -42918,7 +42918,7 @@
       "espnId": "4066372",
       "nbaTeam": "DET",
       "positions": "SG,SF",
-      "currentRank": 173,
+      "currentRank": 174,
       "owner": "我只有七塊錢",
       "seasonsCount": 9,
       "seasons": [
@@ -43279,7 +43279,7 @@
       "espnId": "4396971",
       "nbaTeam": "CHA",
       "positions": "PF,C",
-      "currentRank": 158,
+      "currentRank": 157,
       "owner": "Booker能吧",
       "seasonsCount": 8,
       "seasons": [
@@ -43726,7 +43726,7 @@
       "espnId": "4871145",
       "nbaTeam": "CHI",
       "positions": "PG,SG",
-      "currentRank": 181,
+      "currentRank": 180,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 6,
       "seasons": [
@@ -43912,7 +43912,7 @@
       "espnId": "4592691",
       "nbaTeam": "LAL",
       "positions": "SF,PF",
-      "currentRank": 183,
+      "currentRank": 187,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -44123,7 +44123,7 @@
       "espnId": "4278594",
       "nbaTeam": "DAL",
       "positions": "SG,SF,PF",
-      "currentRank": 195,
+      "currentRank": 198,
       "owner": "FA",
       "seasonsCount": 7,
       "seasons": [
@@ -44334,7 +44334,7 @@
       "espnId": "5142718",
       "nbaTeam": "WAS",
       "positions": "SF",
-      "currentRank": 159,
+      "currentRank": 162,
       "owner": "JANE DOE",
       "seasonsCount": 1,
       "seasons": [
@@ -44395,7 +44395,7 @@
       "espnId": "3912848",
       "nbaTeam": "PHI",
       "positions": "SF,PF",
-      "currentRank": 172,
+      "currentRank": 175,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
@@ -44631,7 +44631,7 @@
       "espnId": "4432170",
       "nbaTeam": "LAC",
       "positions": "C",
-      "currentRank": 178,
+      "currentRank": 181,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -44867,7 +44867,7 @@
       "espnId": "4277961",
       "nbaTeam": "UTA",
       "positions": "PF,C",
-      "currentRank": 213,
+      "currentRank": 214,
       "owner": "MARS",
       "seasonsCount": 9,
       "seasons": [
@@ -45314,7 +45314,7 @@
       "espnId": "4065732",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
-      "currentRank": 189,
+      "currentRank": 193,
       "owner": "Ball don’t lie",
       "seasonsCount": 8,
       "seasons": [
@@ -45650,7 +45650,7 @@
       "espnId": "4432848",
       "nbaTeam": "MIL",
       "positions": "SG,SF,PF",
-      "currentRank": 184,
+      "currentRank": 183,
       "owner": "Safe Chess",
       "seasonsCount": 4,
       "seasons": [
@@ -45786,7 +45786,7 @@
       "espnId": "4397014",
       "nbaTeam": "LAL",
       "positions": "SG,SF",
-      "currentRank": 214,
+      "currentRank": 213,
       "owner": "MARS",
       "seasonsCount": 6,
       "seasons": [
@@ -46072,7 +46072,7 @@
       "espnId": "5241364",
       "nbaTeam": "OKC",
       "positions": "PG",
-      "currentRank": 188,
+      "currentRank": 189,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -46244,7 +46244,7 @@
       "espnId": "5279133",
       "nbaTeam": "MIN",
       "positions": "PF,C",
-      "currentRank": 191,
+      "currentRank": 195,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -46330,7 +46330,7 @@
       "espnId": "4431679",
       "nbaTeam": "SAC",
       "positions": "PF,C",
-      "currentRank": 194,
+      "currentRank": 197,
       "owner": "Safe Chess",
       "seasonsCount": 7,
       "seasons": [
@@ -46591,7 +46591,7 @@
       "espnId": "4396909",
       "nbaTeam": "IND",
       "positions": "SG,SF",
-      "currentRank": 162,
+      "currentRank": 160,
       "owner": "JANE DOE",
       "seasonsCount": 7,
       "seasons": [
@@ -46802,7 +46802,7 @@
       "espnId": "4278355",
       "nbaTeam": "IND",
       "positions": "SF,PF",
-      "currentRank": 182,
+      "currentRank": 179,
       "owner": "FA",
       "seasonsCount": 7,
       "seasons": [
@@ -47360,7 +47360,7 @@
       "espnId": "3195",
       "nbaTeam": "BOS",
       "positions": "PG",
-      "currentRank": 216,
+      "currentRank": 215,
       "owner": "FA",
       "seasonsCount": 20,
       "seasons": [
@@ -48704,7 +48704,7 @@
       "espnId": "4395650",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
-      "currentRank": 200,
+      "currentRank": 201,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -48815,7 +48815,7 @@
       "espnId": "3064290",
       "nbaTeam": "LAC",
       "positions": "PF,C",
-      "currentRank": 215,
+      "currentRank": 216,
       "owner": "MARS",
       "seasonsCount": 13,
       "seasons": [
@@ -49226,7 +49226,7 @@
       "espnId": "3059319",
       "nbaTeam": "MIA",
       "positions": "SG,SF,PF",
-      "currentRank": 212,
+      "currentRank": 209,
       "owner": "Safe Chess",
       "seasonsCount": 13,
       "seasons": [
@@ -49687,7 +49687,7 @@
       "espnId": "4433247",
       "nbaTeam": "MIN",
       "positions": "SF,PF",
-      "currentRank": 187,
+      "currentRank": 191,
       "owner": "謙卑的鐵匠",
       "seasonsCount": 6,
       "seasons": [
@@ -49923,7 +49923,7 @@
       "espnId": "4594327",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
-      "currentRank": 203,
+      "currentRank": 204,
       "owner": "一哭二鬧三上優雅",
       "seasonsCount": 5,
       "seasons": [
@@ -50084,7 +50084,7 @@
       "espnId": "4397020",
       "nbaTeam": "ATL",
       "positions": "SG,SF",
-      "currentRank": 179,
+      "currentRank": 182,
       "owner": "W (Dec 30)",
       "seasonsCount": 8,
       "seasons": [
@@ -50320,7 +50320,7 @@
       "espnId": "4431687",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
-      "currentRank": 208,
+      "currentRank": 207,
       "owner": "FA",
       "seasonsCount": 7,
       "seasons": [
@@ -50531,7 +50531,7 @@
       "espnId": "4593841",
       "nbaTeam": "BOS",
       "positions": "SG,SF",
-      "currentRank": 211,
+      "currentRank": 210,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -50778,7 +50778,7 @@
       "espnId": "2530530",
       "nbaTeam": "IND",
       "positions": "PG",
-      "currentRank": 207,
+      "currentRank": 208,
       "owner": "FA",
       "seasonsCount": 12,
       "seasons": [
@@ -51400,7 +51400,7 @@
       "espnId": "4278580",
       "nbaTeam": "LAL",
       "positions": "PF,C",
-      "currentRank": 227,
+      "currentRank": 226,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -51636,7 +51636,7 @@
       "espnId": "4395625",
       "nbaTeam": "TOR",
       "positions": "SG,SF,PF",
-      "currentRank": 232,
+      "currentRank": 254,
       "owner": "JANE DOE",
       "seasonsCount": 8,
       "seasons": [
@@ -51922,7 +51922,7 @@
       "espnId": "4431893",
       "nbaTeam": "TOR",
       "positions": "SF,PF",
-      "currentRank": 210,
+      "currentRank": 211,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -52033,7 +52033,7 @@
       "espnId": "4576086",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
-      "currentRank": 247,
+      "currentRank": 265,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -53338,7 +53338,7 @@
       "espnId": "4712896",
       "nbaTeam": "BKN",
       "positions": "PF,C",
-      "currentRank": 236,
+      "currentRank": 233,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -53474,7 +53474,7 @@
       "espnId": "5149115",
       "nbaTeam": "TOR",
       "positions": "PF",
-      "currentRank": 253,
+      "currentRank": 238,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -53535,7 +53535,7 @@
       "espnId": "4781746",
       "nbaTeam": "MEM",
       "positions": "PG,SG",
-      "currentRank": 224,
+      "currentRank": 222,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -53707,7 +53707,7 @@
       "espnId": "3064482",
       "nbaTeam": "MIA",
       "positions": "PF,C",
-      "currentRank": 226,
+      "currentRank": 227,
       "owner": "FA",
       "seasonsCount": 12,
       "seasons": [
@@ -54093,7 +54093,7 @@
       "espnId": "4432241",
       "nbaTeam": "TOR",
       "positions": "PG",
-      "currentRank": 241,
+      "currentRank": 243,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -54204,7 +54204,7 @@
       "espnId": "5149077",
       "nbaTeam": "ATL",
       "positions": "PG",
-      "currentRank": 222,
+      "currentRank": 223,
       "owner": "Ball don’t lie",
       "seasonsCount": 1,
       "seasons": [
@@ -54265,7 +54265,7 @@
       "espnId": "5061589",
       "nbaTeam": "NOP",
       "positions": "C",
-      "currentRank": 257,
+      "currentRank": 241,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -54512,7 +54512,7 @@
       "espnId": "4432822",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
-      "currentRank": 246,
+      "currentRank": 245,
       "owner": "FA",
       "seasonsCount": 7,
       "seasons": [
@@ -54723,7 +54723,7 @@
       "espnId": "4398207",
       "nbaTeam": "IND",
       "positions": "SF,PF",
-      "currentRank": 235,
+      "currentRank": 234,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -54834,7 +54834,7 @@
       "espnId": "4280151",
       "nbaTeam": "ATL",
       "positions": "SG,SF",
-      "currentRank": 244,
+      "currentRank": 240,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -55070,7 +55070,7 @@
       "espnId": "4065778",
       "nbaTeam": "LAC",
       "positions": "SF,PF",
-      "currentRank": 204,
+      "currentRank": 203,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
@@ -55306,7 +55306,7 @@
       "espnId": "4431823",
       "nbaTeam": "NYK",
       "positions": "PG,SG",
-      "currentRank": 237,
+      "currentRank": 235,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -55492,7 +55492,7 @@
       "espnId": "3150844",
       "nbaTeam": "BKN",
       "positions": "C",
-      "currentRank": 273,
+      "currentRank": 274,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -55828,7 +55828,7 @@
       "espnId": "4698719",
       "nbaTeam": "DEN",
       "positions": "PF",
-      "currentRank": 239,
+      "currentRank": 237,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -55889,7 +55889,7 @@
       "espnId": "4432847",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
-      "currentRank": 238,
+      "currentRank": 236,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -56000,7 +56000,7 @@
       "espnId": "4432181",
       "nbaTeam": "DEN",
       "positions": "SG,SF",
-      "currentRank": 201,
+      "currentRank": 212,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -56136,7 +56136,7 @@
       "espnId": "3136196",
       "nbaTeam": "MIN",
       "positions": "PF",
-      "currentRank": 233,
+      "currentRank": 239,
       "owner": "FA",
       "seasonsCount": 11,
       "seasons": [
@@ -56497,7 +56497,7 @@
       "espnId": "4351852",
       "nbaTeam": "BOS",
       "positions": "C",
-      "currentRank": 234,
+      "currentRank": 246,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -56758,7 +56758,7 @@
       "espnId": "3213",
       "nbaTeam": "GSW",
       "positions": "PF,C",
-      "currentRank": 252,
+      "currentRank": 248,
       "owner": "FA",
       "seasonsCount": 20,
       "seasons": [
@@ -57294,7 +57294,7 @@
       "espnId": "6589",
       "nbaTeam": "GSW",
       "positions": "PF,C",
-      "currentRank": 243,
+      "currentRank": 244,
       "owner": "FA",
       "seasonsCount": 15,
       "seasons": [
@@ -58127,7 +58127,7 @@
       "espnId": "5211176",
       "nbaTeam": "CHA",
       "positions": "PF,C",
-      "currentRank": 251,
+      "currentRank": 249,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -58238,7 +58238,7 @@
       "espnId": "5107157",
       "nbaTeam": "MIA",
       "positions": "SG",
-      "currentRank": 256,
+      "currentRank": 255,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -58299,7 +58299,7 @@
       "espnId": "4593125",
       "nbaTeam": "DAL",
       "positions": "PF",
-      "currentRank": 259,
+      "currentRank": 257,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -58485,7 +58485,7 @@
       "espnId": "4395723",
       "nbaTeam": "SAS",
       "positions": "SF,PF",
-      "currentRank": 254,
+      "currentRank": 252,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
@@ -58982,7 +58982,7 @@
       "espnId": "4897262",
       "nbaTeam": "GSW",
       "positions": "SG,SF",
-      "currentRank": 270,
+      "currentRank": 268,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -59068,7 +59068,7 @@
       "espnId": "4896372",
       "nbaTeam": "DAL",
       "positions": "PG,SG",
-      "currentRank": 298,
+      "currentRank": 300,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -59204,7 +59204,7 @@
       "espnId": "3134907",
       "nbaTeam": "MIL",
       "positions": "SF,PF",
-      "currentRank": 249,
+      "currentRank": 256,
       "owner": "FA",
       "seasonsCount": 10,
       "seasons": [
@@ -59540,7 +59540,7 @@
       "espnId": "3978",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
-      "currentRank": 261,
+      "currentRank": 259,
       "owner": "FA",
       "seasonsCount": 18,
       "seasons": [
@@ -60387,7 +60387,7 @@
       "espnId": "4898371",
       "nbaTeam": "SAC",
       "positions": "C",
-      "currentRank": 248,
+      "currentRank": 247,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -60473,7 +60473,7 @@
       "espnId": "4351851",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
-      "currentRank": 245,
+      "currentRank": 242,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -60784,7 +60784,7 @@
       "espnId": "3934723",
       "nbaTeam": "CLE",
       "positions": "C",
-      "currentRank": 272,
+      "currentRank": 285,
       "owner": "FA",
       "seasonsCount": 10,
       "seasons": [
@@ -61170,7 +61170,7 @@
       "espnId": "4898010",
       "nbaTeam": "CHI",
       "positions": "SG",
-      "currentRank": 223,
+      "currentRank": 224,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -61231,7 +61231,7 @@
       "espnId": "4702670",
       "nbaTeam": "BKN",
       "positions": "PF",
-      "currentRank": 297,
+      "currentRank": 299,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -61614,7 +61614,7 @@
       "espnId": "4601023",
       "nbaTeam": "PHX",
       "positions": "C",
-      "currentRank": 275,
+      "currentRank": 270,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -61725,7 +61725,7 @@
       "espnId": "4397040",
       "nbaTeam": "GSW",
       "positions": "PG",
-      "currentRank": 242,
+      "currentRank": 232,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -61886,7 +61886,7 @@
       "espnId": "5254165",
       "nbaTeam": "LAC",
       "positions": "SG",
-      "currentRank": 280,
+      "currentRank": 279,
       "owner": "會長Jason🔩",
       "seasonsCount": 1,
       "seasons": [
@@ -61947,7 +61947,7 @@
       "espnId": "4997536",
       "nbaTeam": "GSW",
       "positions": "SF,PF",
-      "currentRank": 240,
+      "currentRank": 251,
       "owner": "結束バンド",
       "seasonsCount": 4,
       "seasons": [
@@ -62083,7 +62083,7 @@
       "espnId": "4066218",
       "nbaTeam": "CHA",
       "positions": "PF,C",
-      "currentRank": 267,
+      "currentRank": 269,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
@@ -62369,7 +62369,7 @@
       "espnId": "4683689",
       "nbaTeam": "BOS",
       "positions": "SF,PF",
-      "currentRank": 269,
+      "currentRank": 267,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -62505,7 +62505,7 @@
       "espnId": "4397233",
       "nbaTeam": "MIL",
       "positions": "SF,PF",
-      "currentRank": 324,
+      "currentRank": 323,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -62691,7 +62691,7 @@
       "espnId": "4888725",
       "nbaTeam": "PHX",
       "positions": "SF,PF",
-      "currentRank": 281,
+      "currentRank": 262,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -62802,7 +62802,7 @@
       "espnId": "4277848",
       "nbaTeam": "DEN",
       "positions": "PF,C",
-      "currentRank": 282,
+      "currentRank": 280,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -63263,7 +63263,7 @@
       "espnId": "4997528",
       "nbaTeam": "MIA",
       "positions": "PF,C",
-      "currentRank": 309,
+      "currentRank": 307,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -63835,7 +63835,7 @@
       "espnId": "2580365",
       "nbaTeam": "IND",
       "positions": "PF,C",
-      "currentRank": 316,
+      "currentRank": 313,
       "owner": "FA",
       "seasonsCount": 12,
       "seasons": [
@@ -64271,7 +64271,7 @@
       "espnId": "5214640",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
-      "currentRank": 255,
+      "currentRank": 253,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -64357,7 +64357,7 @@
       "espnId": "4702352",
       "nbaTeam": "LAC",
       "positions": "SG,SF",
-      "currentRank": 268,
+      "currentRank": 271,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -64443,7 +64443,7 @@
       "espnId": "3442",
       "nbaTeam": "NOP",
       "positions": "C",
-      "currentRank": 329,
+      "currentRank": 332,
       "owner": "FA",
       "seasonsCount": 19,
       "seasons": [
@@ -65115,7 +65115,7 @@
       "espnId": "4702134",
       "nbaTeam": "CLE",
       "positions": "PF,C",
-      "currentRank": 292,
+      "currentRank": 289,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -65201,7 +65201,7 @@
       "espnId": "5106058",
       "nbaTeam": "SAC",
       "positions": "SG",
-      "currentRank": 301,
+      "currentRank": 303,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -65262,7 +65262,7 @@
       "espnId": "5060701",
       "nbaTeam": "CHA",
       "positions": "PG",
-      "currentRank": 300,
+      "currentRank": 301,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -65323,7 +65323,7 @@
       "espnId": "4997538",
       "nbaTeam": "NOP",
       "positions": "PF,C",
-      "currentRank": 288,
+      "currentRank": 315,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -65434,7 +65434,7 @@
       "espnId": "4684806",
       "nbaTeam": "MEM",
       "positions": "PF,C",
-      "currentRank": 285,
+      "currentRank": 283,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -65620,7 +65620,7 @@
       "espnId": "4431684",
       "nbaTeam": "TOR",
       "positions": "C",
-      "currentRank": 290,
+      "currentRank": 293,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -66128,7 +66128,7 @@
       "espnId": "6585",
       "nbaTeam": "NYK",
       "positions": "C",
-      "currentRank": 291,
+      "currentRank": 292,
       "owner": "FA",
       "seasonsCount": 15,
       "seasons": [
@@ -66689,7 +66689,7 @@
       "espnId": "4683750",
       "nbaTeam": "CHI",
       "positions": "SG,SF",
-      "currentRank": 310,
+      "currentRank": 308,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -66825,7 +66825,7 @@
       "espnId": "3134903",
       "nbaTeam": "GSW",
       "positions": "SG,SF",
-      "currentRank": 294,
+      "currentRank": 291,
       "owner": "FA",
       "seasonsCount": 11,
       "seasons": [
@@ -67236,7 +67236,7 @@
       "espnId": "3032976",
       "nbaTeam": "MIN",
       "positions": "C",
-      "currentRank": 307,
+      "currentRank": 286,
       "owner": "JANE DOE",
       "seasonsCount": 14,
       "seasons": [
@@ -67622,7 +67622,7 @@
       "espnId": "5023693",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
-      "currentRank": 308,
+      "currentRank": 320,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -67708,7 +67708,7 @@
       "espnId": "4277843",
       "nbaTeam": "MIL",
       "positions": "SG,SF",
-      "currentRank": 332,
+      "currentRank": 331,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -68019,7 +68019,7 @@
       "espnId": "4702177",
       "nbaTeam": "BKN",
       "positions": "SG,SF",
-      "currentRank": 296,
+      "currentRank": 298,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -68230,7 +68230,7 @@
       "espnId": "5106262",
       "nbaTeam": "ATL",
       "positions": "PF",
-      "currentRank": 293,
+      "currentRank": 294,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -68291,7 +68291,7 @@
       "espnId": "3913174",
       "nbaTeam": "PHX",
       "positions": "SG,SF",
-      "currentRank": 306,
+      "currentRank": 317,
       "owner": "FA",
       "seasonsCount": 10,
       "seasons": [
@@ -68677,7 +68677,7 @@
       "espnId": "4701233",
       "nbaTeam": "CLE",
       "positions": "PG,SG",
-      "currentRank": 299,
+      "currentRank": 290,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -69124,7 +69124,7 @@
       "espnId": "4433225",
       "nbaTeam": "NYK",
       "positions": "PG,SG",
-      "currentRank": 320,
+      "currentRank": 319,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -69235,7 +69235,7 @@
       "espnId": "4683935",
       "nbaTeam": "IND",
       "positions": "PG,SG",
-      "currentRank": 366,
+      "currentRank": 365,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -69446,7 +69446,7 @@
       "espnId": "5044385",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
-      "currentRank": 278,
+      "currentRank": 276,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -69632,7 +69632,7 @@
       "espnId": "3133602",
       "nbaTeam": "UTA",
       "positions": "SG,SF",
-      "currentRank": 303,
+      "currentRank": 304,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -70204,7 +70204,7 @@
       "espnId": "3146557",
       "nbaTeam": "ATL",
       "positions": "C",
-      "currentRank": 289,
+      "currentRank": 288,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -70440,7 +70440,7 @@
       "espnId": "6478",
       "nbaTeam": "ORL",
       "positions": "C",
-      "currentRank": 276,
+      "currentRank": 275,
       "owner": "新波瀬輔",
       "seasonsCount": 16,
       "seasons": [
@@ -70976,7 +70976,7 @@
       "espnId": "5061568",
       "nbaTeam": "SAS",
       "positions": "SF,PF",
-      "currentRank": 279,
+      "currentRank": 278,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -71062,7 +71062,7 @@
       "espnId": "4432582",
       "nbaTeam": "DAL",
       "positions": "SG,SF",
-      "currentRank": 284,
+      "currentRank": 281,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -71409,7 +71409,7 @@
       "espnId": "2583632",
       "nbaTeam": "CHA",
       "positions": "SF,PF",
-      "currentRank": 314,
+      "currentRank": 312,
       "owner": "FA",
       "seasonsCount": 10,
       "seasons": [
@@ -71745,7 +71745,7 @@
       "espnId": "4065731",
       "nbaTeam": "IND",
       "positions": "C",
-      "currentRank": 274,
+      "currentRank": 273,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -71931,7 +71931,7 @@
       "espnId": "3064560",
       "nbaTeam": "SAS",
       "positions": "C",
-      "currentRank": 286,
+      "currentRank": 284,
       "owner": "FA",
       "seasonsCount": 10,
       "seasons": [
@@ -72342,7 +72342,7 @@
       "espnId": "2990992",
       "nbaTeam": "HOU",
       "positions": "PG,SG",
-      "currentRank": 304,
+      "currentRank": 306,
       "owner": "FA",
       "seasonsCount": 13,
       "seasons": [
@@ -72753,7 +72753,7 @@
       "espnId": "4066262",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
-      "currentRank": 315,
+      "currentRank": 311,
       "owner": "FA",
       "seasonsCount": 10,
       "seasons": [
@@ -73039,7 +73039,7 @@
       "espnId": "4277813",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
-      "currentRank": 317,
+      "currentRank": 297,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -73311,7 +73311,7 @@
       "espnId": "4277951",
       "nbaTeam": "BOS",
       "positions": "C",
-      "currentRank": 312,
+      "currentRank": 314,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -73497,7 +73497,7 @@
       "espnId": "4683678",
       "nbaTeam": "POR",
       "positions": "PG",
-      "currentRank": 283,
+      "currentRank": 282,
       "owner": "Booker能吧",
       "seasonsCount": 4,
       "seasons": [
@@ -73805,7 +73805,7 @@
       "espnId": "5075626",
       "nbaTeam": "LAC",
       "positions": "PF",
-      "currentRank": 311,
+      "currentRank": 309,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -74152,7 +74152,7 @@
       "espnId": "4592979",
       "nbaTeam": "MIN",
       "positions": "PG,SG",
-      "currentRank": 342,
+      "currentRank": 343,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -74263,7 +74263,7 @@
       "espnId": "4432247",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
-      "currentRank": 357,
+      "currentRank": 362,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -74374,7 +74374,7 @@
       "espnId": "2991235",
       "nbaTeam": "HOU",
       "positions": "C",
-      "currentRank": 393,
+      "currentRank": 394,
       "owner": "FA",
       "seasonsCount": 13,
       "seasons": [
@@ -74735,7 +74735,7 @@
       "espnId": "4277869",
       "nbaTeam": "NYK",
       "positions": "PG",
-      "currentRank": 313,
+      "currentRank": 310,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -74971,7 +74971,7 @@
       "espnId": "4592427",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
-      "currentRank": 360,
+      "currentRank": 357,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -75168,7 +75168,7 @@
       "espnId": "4845374",
       "nbaTeam": "WAS",
       "positions": "PG,SG",
-      "currentRank": 319,
+      "currentRank": 316,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -75279,7 +75279,7 @@
       "espnId": "4683747",
       "nbaTeam": "CLE",
       "positions": "SG,SF,PF",
-      "currentRank": 336,
+      "currentRank": 334,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -75390,7 +75390,7 @@
       "espnId": "5164559",
       "nbaTeam": "MIL",
       "positions": "SF",
-      "currentRank": 331,
+      "currentRank": 330,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -75451,7 +75451,7 @@
       "espnId": "4397114",
       "nbaTeam": "MIL",
       "positions": "PG,SG",
-      "currentRank": 373,
+      "currentRank": 375,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -75537,7 +75537,7 @@
       "espnId": "4280245",
       "nbaTeam": "PHX",
       "positions": "PG",
-      "currentRank": 335,
+      "currentRank": 346,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -76009,7 +76009,7 @@
       "espnId": "5060631",
       "nbaTeam": "LAL",
       "positions": "SF,PF",
-      "currentRank": 359,
+      "currentRank": 360,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -76256,7 +76256,7 @@
       "espnId": "5105550",
       "nbaTeam": "MEM",
       "positions": "SF,PF,C",
-      "currentRank": 346,
+      "currentRank": 344,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -76392,7 +76392,7 @@
       "espnId": "3032979",
       "nbaTeam": "CHA",
       "positions": "PG,SG",
-      "currentRank": 262,
+      "currentRank": 261,
       "owner": "新波瀬輔",
       "seasonsCount": 14,
       "seasons": [
@@ -77003,7 +77003,7 @@
       "espnId": "4433149",
       "nbaTeam": "GSW",
       "positions": "PG",
-      "currentRank": 355,
+      "currentRank": 347,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -77425,7 +77425,7 @@
       "espnId": "4278077",
       "nbaTeam": "LAL",
       "positions": "PF,C",
-      "currentRank": 334,
+      "currentRank": 335,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -77872,7 +77872,7 @@
       "espnId": "4703396",
       "nbaTeam": "GSW",
       "positions": "PF",
-      "currentRank": 345,
+      "currentRank": 337,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -77933,7 +77933,7 @@
       "espnId": "4702656",
       "nbaTeam": "TOR",
       "positions": "PG,SG",
-      "currentRank": 367,
+      "currentRank": 355,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -78019,7 +78019,7 @@
       "espnId": "4278129",
       "nbaTeam": "WAS",
       "positions": "C",
-      "currentRank": 339,
+      "currentRank": 338,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -78280,7 +78280,7 @@
       "espnId": "4431785",
       "nbaTeam": "MEM",
       "positions": "PG",
-      "currentRank": 271,
+      "currentRank": 272,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -78441,7 +78441,7 @@
       "espnId": "5105555",
       "nbaTeam": "CHI",
       "positions": "PF",
-      "currentRank": 337,
+      "currentRank": 336,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -78502,7 +78502,7 @@
       "espnId": "4065663",
       "nbaTeam": "UTA",
       "positions": "SG,SF",
-      "currentRank": 338,
+      "currentRank": 339,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -78813,7 +78813,7 @@
       "espnId": "4397784",
       "nbaTeam": "TOR",
       "positions": "SG",
-      "currentRank": 352,
+      "currentRank": 369,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -78960,7 +78960,7 @@
       "espnId": "5175647",
       "nbaTeam": "BOS",
       "positions": "SG,SF",
-      "currentRank": 343,
+      "currentRank": 358,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -79046,7 +79046,7 @@
       "espnId": "4066650",
       "nbaTeam": "CHI",
       "positions": "C",
-      "currentRank": 344,
+      "currentRank": 342,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -79904,7 +79904,7 @@
       "espnId": "4433174",
       "nbaTeam": "SAC",
       "positions": "PF,C",
-      "currentRank": 358,
+      "currentRank": 361,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -80248,7 +80248,7 @@
       "espnId": "4432827",
       "nbaTeam": "HOU",
       "positions": "PF,C",
-      "currentRank": 394,
+      "currentRank": 393,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -80384,7 +80384,7 @@
       "espnId": null,
       "nbaTeam": "LAC",
       "positions": "C",
-      "currentRank": 364,
+      "currentRank": 366,
       "owner": "FA",
       "seasonsCount": 0,
       "seasons": [],
@@ -80397,7 +80397,7 @@
       "espnId": "2990969",
       "nbaTeam": "GSW",
       "positions": "PF",
-      "currentRank": 374,
+      "currentRank": 352,
       "owner": "FA",
       "seasonsCount": 10,
       "seasons": [
@@ -81066,7 +81066,7 @@
       "espnId": "4683934",
       "nbaTeam": "MEM",
       "positions": "PG,SG,SF",
-      "currentRank": 365,
+      "currentRank": 367,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -81152,7 +81152,7 @@
       "espnId": "4066993",
       "nbaTeam": "MIA",
       "positions": "PG,SG",
-      "currentRank": 347,
+      "currentRank": 345,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -81363,7 +81363,7 @@
       "espnId": "4397449",
       "nbaTeam": "DET",
       "positions": "PG,SG",
-      "currentRank": 362,
+      "currentRank": 364,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -81474,7 +81474,7 @@
       "espnId": "4432808",
       "nbaTeam": "NYK",
       "positions": "C",
-      "currentRank": 386,
+      "currentRank": 385,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -81710,7 +81710,7 @@
       "espnId": "3899664",
       "nbaTeam": "MIA",
       "positions": "SF,PF",
-      "currentRank": 385,
+      "currentRank": 384,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -82007,7 +82007,7 @@
       "espnId": "4703889",
       "nbaTeam": "POR",
       "positions": "SF",
-      "currentRank": 387,
+      "currentRank": 386,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -82093,7 +82093,7 @@
       "espnId": "5242502",
       "nbaTeam": "BKN",
       "positions": "SG",
-      "currentRank": 380,
+      "currentRank": 376,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -82179,7 +82179,7 @@
       "espnId": "5174655",
       "nbaTeam": "BKN",
       "positions": "PF",
-      "currentRank": 377,
+      "currentRank": 379,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -82265,7 +82265,7 @@
       "espnId": "4066399",
       "nbaTeam": "POR",
       "positions": "PF,C",
-      "currentRank": 383,
+      "currentRank": 381,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -82451,7 +82451,7 @@
       "espnId": "2991043",
       "nbaTeam": "MIL",
       "positions": "SG,SF",
-      "currentRank": 384,
+      "currentRank": 383,
       "owner": "FA",
       "seasonsCount": 11,
       "seasons": [
@@ -82912,7 +82912,7 @@
       "espnId": "4433629",
       "nbaTeam": "DEN",
       "positions": "PG",
-      "currentRank": 381,
+      "currentRank": 388,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -83084,7 +83084,7 @@
       "espnId": "4687718",
       "nbaTeam": "BKN",
       "positions": "SF,PF",
-      "currentRank": 390,
+      "currentRank": 389,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -83295,7 +83295,7 @@
       "espnId": "4702384",
       "nbaTeam": "OKC",
       "positions": "SG,SF",
-      "currentRank": 376,
+      "currentRank": 377,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -83431,7 +83431,7 @@
       "espnId": "5289900",
       "nbaTeam": "NYK",
       "positions": "PF",
-      "currentRank": 392,
+      "currentRank": 390,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -83739,7 +83739,7 @@
       "espnId": "5211983",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
-      "currentRank": 403,
+      "currentRank": 405,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -83911,7 +83911,7 @@
       "espnId": "4683634",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
-      "currentRank": 397,
+      "currentRank": 411,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -84122,7 +84122,7 @@
       "espnId": "5144126",
       "nbaTeam": "WAS",
       "positions": "SF,PF",
-      "currentRank": 330,
+      "currentRank": 329,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -84380,7 +84380,7 @@
       "espnId": "4432586",
       "nbaTeam": "TOR",
       "positions": "C",
-      "currentRank": 265,
+      "currentRank": 296,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -84441,7 +84441,7 @@
       "espnId": "5105592",
       "nbaTeam": "DEN",
       "positions": "SF,PF",
-      "currentRank": 388,
+      "currentRank": 423,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -84577,7 +84577,7 @@
       "espnId": "4683766",
       "nbaTeam": "UTA",
       "positions": "PG,SG",
-      "currentRank": 406,
+      "currentRank": 407,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -84688,7 +84688,7 @@
       "espnId": "6609",
       "nbaTeam": "WAS",
       "positions": "SF,PF",
-      "currentRank": 410,
+      "currentRank": 412,
       "owner": "FA",
       "seasonsCount": 15,
       "seasons": [
@@ -85199,7 +85199,7 @@
       "espnId": "5217746",
       "nbaTeam": "POR",
       "positions": "C",
-      "currentRank": 419,
+      "currentRank": 421,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -85285,7 +85285,7 @@
       "espnId": "3135046",
       "nbaTeam": "DEN",
       "positions": "PG",
-      "currentRank": 447,
+      "currentRank": 433,
       "owner": "FA",
       "seasonsCount": 12,
       "seasons": [
@@ -85696,7 +85696,7 @@
       "espnId": "4397251",
       "nbaTeam": "BOS",
       "positions": "SF",
-      "currentRank": 401,
+      "currentRank": 403,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -85993,7 +85993,7 @@
       "espnId": "4897449",
       "nbaTeam": "GSW",
       "positions": "PF",
-      "currentRank": 405,
+      "currentRank": 392,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -86104,7 +86104,7 @@
       "espnId": "4397882",
       "nbaTeam": "DET",
       "positions": "C",
-      "currentRank": 413,
+      "currentRank": 419,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -86215,7 +86215,7 @@
       "espnId": "5258459",
       "nbaTeam": "DET",
       "positions": "PG",
-      "currentRank": 361,
+      "currentRank": 359,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -86337,7 +86337,7 @@
       "espnId": "5105800",
       "nbaTeam": "OKC",
       "positions": "SG",
-      "currentRank": 402,
+      "currentRank": 404,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -86398,7 +86398,7 @@
       "espnId": "4431752",
       "nbaTeam": "IND",
       "positions": "SF,PF",
-      "currentRank": 412,
+      "currentRank": 413,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -86584,7 +86584,7 @@
       "espnId": "6578",
       "nbaTeam": "SAS",
       "positions": "PF",
-      "currentRank": 437,
+      "currentRank": 439,
       "owner": "FA",
       "seasonsCount": 15,
       "seasons": [
@@ -87045,7 +87045,7 @@
       "espnId": "3155535",
       "nbaTeam": "LAL",
       "positions": "PF,C",
-      "currentRank": 418,
+      "currentRank": 415,
       "owner": "FA",
       "seasonsCount": 12,
       "seasons": [
@@ -87381,7 +87381,7 @@
       "espnId": "4595400",
       "nbaTeam": "MEM",
       "positions": "SF,PF,C",
-      "currentRank": 433,
+      "currentRank": 434,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -87517,7 +87517,7 @@
       "espnId": "5105832",
       "nbaTeam": "LAC",
       "positions": "SF",
-      "currentRank": 411,
+      "currentRank": 410,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -87578,7 +87578,7 @@
       "espnId": "5099752",
       "nbaTeam": "PHI",
       "positions": "SG,SF",
-      "currentRank": 379,
+      "currentRank": 380,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -87764,7 +87764,7 @@
       "espnId": "2488653",
       "nbaTeam": "SAC",
       "positions": "C",
-      "currentRank": 417,
+      "currentRank": 418,
       "owner": "FA",
       "seasonsCount": 14,
       "seasons": [
@@ -88300,7 +88300,7 @@
       "espnId": "4873201",
       "nbaTeam": "ATL",
       "positions": "PF,C",
-      "currentRank": 415,
+      "currentRank": 417,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -88386,7 +88386,7 @@
       "espnId": "4697268",
       "nbaTeam": "MIL",
       "positions": "PG,SG,SF",
-      "currentRank": 422,
+      "currentRank": 420,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -88608,7 +88608,7 @@
       "espnId": "3907823",
       "nbaTeam": "NOP",
       "positions": "SG,SF",
-      "currentRank": 420,
+      "currentRank": 402,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
@@ -88944,7 +88944,7 @@
       "espnId": "4565698",
       "nbaTeam": "DEN",
       "positions": "SF",
-      "currentRank": 407,
+      "currentRank": 395,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -89005,7 +89005,7 @@
       "espnId": "4277922",
       "nbaTeam": "MIL",
       "positions": "PF,C",
-      "currentRank": 423,
+      "currentRank": 424,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -89241,7 +89241,7 @@
       "espnId": "4578893",
       "nbaTeam": "POR",
       "positions": "SG,SF",
-      "currentRank": 424,
+      "currentRank": 425,
       "owner": "FA",
       "seasonsCount": 6,
       "seasons": [
@@ -89477,7 +89477,7 @@
       "espnId": "4683742",
       "nbaTeam": "NOP",
       "positions": "C",
-      "currentRank": 428,
+      "currentRank": 426,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -90110,7 +90110,7 @@
       "espnId": "2990962",
       "nbaTeam": "DET",
       "positions": "SF,PF",
-      "currentRank": 425,
+      "currentRank": 429,
       "owner": "FA",
       "seasonsCount": 11,
       "seasons": [
@@ -90471,7 +90471,7 @@
       "espnId": "4706557",
       "nbaTeam": "POR",
       "positions": "SG",
-      "currentRank": 431,
+      "currentRank": 430,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -90607,7 +90607,7 @@
       "espnId": "4278572",
       "nbaTeam": "ORL",
       "positions": "SG,SF",
-      "currentRank": 404,
+      "currentRank": 406,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -90768,7 +90768,7 @@
       "espnId": "4592435",
       "nbaTeam": "POR",
       "positions": "C",
-      "currentRank": 436,
+      "currentRank": 437,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -90879,7 +90879,7 @@
       "espnId": "4897943",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
-      "currentRank": 446,
+      "currentRank": 445,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -90990,7 +90990,7 @@
       "espnId": "4592714",
       "nbaTeam": "PHX",
       "positions": "PG,SG",
-      "currentRank": 421,
+      "currentRank": 422,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -91126,7 +91126,7 @@
       "espnId": "5106261",
       "nbaTeam": "CLE",
       "positions": "C",
-      "currentRank": 427,
+      "currentRank": 435,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -91187,7 +91187,7 @@
       "espnId": "4711297",
       "nbaTeam": "PHI",
       "positions": "SF,PF",
-      "currentRank": 426,
+      "currentRank": 427,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -91709,7 +91709,7 @@
       "espnId": "4432107",
       "nbaTeam": "DAL",
       "positions": "PG",
-      "currentRank": 429,
+      "currentRank": 428,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -91845,7 +91845,7 @@
       "espnId": "4873090",
       "nbaTeam": "PHI",
       "positions": "PG",
-      "currentRank": 435,
+      "currentRank": 436,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -91906,7 +91906,7 @@
       "espnId": "5231919",
       "nbaTeam": "MEM",
       "positions": "SF",
-      "currentRank": 442,
+      "currentRank": 440,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -91967,7 +91967,7 @@
       "espnId": "4845363",
       "nbaTeam": "LAC",
       "positions": "SG,SF",
-      "currentRank": 441,
+      "currentRank": 442,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -92350,7 +92350,7 @@
       "espnId": "4684793",
       "nbaTeam": "UTA",
       "positions": "PF,C",
-      "currentRank": 434,
+      "currentRank": 438,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -92461,7 +92461,7 @@
       "espnId": "4433159",
       "nbaTeam": "OKC",
       "positions": "SG,SF",
-      "currentRank": 443,
+      "currentRank": 446,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -92672,7 +92672,7 @@
       "espnId": "3137259",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
-      "currentRank": 430,
+      "currentRank": 431,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
@@ -92958,7 +92958,7 @@
       "espnId": "4397689",
       "nbaTeam": "CHI",
       "positions": "SF,PF",
-      "currentRank": 323,
+      "currentRank": 324,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -93416,7 +93416,7 @@
       "espnId": "4431734",
       "nbaTeam": "CLE",
       "positions": "SF",
-      "currentRank": 445,
+      "currentRank": 447,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -93563,7 +93563,7 @@
       "espnId": "4593043",
       "nbaTeam": "POR",
       "positions": "SG",
-      "currentRank": 451,
+      "currentRank": 450,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -93860,7 +93860,7 @@
       "espnId": "4712862",
       "nbaTeam": "NOP",
       "positions": "PF",
-      "currentRank": 454,
+      "currentRank": 452,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -93982,7 +93982,7 @@
       "espnId": "4278076",
       "nbaTeam": "MIA",
       "positions": "C",
-      "currentRank": 452,
+      "currentRank": 451,
       "owner": "FA",
       "seasonsCount": 7,
       "seasons": [
@@ -94293,7 +94293,7 @@
       "espnId": "4701225",
       "nbaTeam": "CHA",
       "positions": "C",
-      "currentRank": 457,
+      "currentRank": 455,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -94454,7 +94454,7 @@
       "espnId": "4701208",
       "nbaTeam": "DAL",
       "positions": "C",
-      "currentRank": 475,
+      "currentRank": 478,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -94540,7 +94540,7 @@
       "espnId": "5105817",
       "nbaTeam": "LAL",
       "positions": "C",
-      "currentRank": 459,
+      "currentRank": 460,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -94651,7 +94651,7 @@
       "espnId": "5106040",
       "nbaTeam": "DAL",
       "positions": "PF",
-      "currentRank": 458,
+      "currentRank": 457,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -94773,7 +94773,7 @@
       "espnId": "2993874",
       "nbaTeam": "TOR",
       "positions": "SF,PF",
-      "currentRank": 467,
+      "currentRank": 459,
       "owner": "FA",
       "seasonsCount": 13,
       "seasons": [
@@ -95259,7 +95259,7 @@
       "espnId": "5107818",
       "nbaTeam": "DET",
       "positions": "PF,C",
-      "currentRank": 460,
+      "currentRank": 458,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -95481,7 +95481,7 @@
       "espnId": "4279318",
       "nbaTeam": "SAC",
       "positions": "SG,SF",
-      "currentRank": 438,
+      "currentRank": 441,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -95592,7 +95592,7 @@
       "espnId": "4432737",
       "nbaTeam": "TOR",
       "positions": "PG",
-      "currentRank": 469,
+      "currentRank": 479,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -95653,7 +95653,7 @@
       "espnId": "5106283",
       "nbaTeam": "BOS",
       "positions": "SF",
-      "currentRank": 372,
+      "currentRank": 373,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -95714,7 +95714,7 @@
       "espnId": "5113969",
       "nbaTeam": "LAL",
       "positions": "SG",
-      "currentRank": 455,
+      "currentRank": 454,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -95775,7 +95775,7 @@
       "espnId": "4065673",
       "nbaTeam": "UTA",
       "positions": "C",
-      "currentRank": 471,
+      "currentRank": 469,
       "owner": "FA",
       "seasonsCount": 9,
       "seasons": [
@@ -96136,7 +96136,7 @@
       "espnId": null,
       "nbaTeam": "CLE",
       "positions": "SF",
-      "currentRank": 473,
+      "currentRank": 471,
       "owner": "FA",
       "seasonsCount": 0,
       "seasons": [],
@@ -96149,7 +96149,7 @@
       "espnId": "4593034",
       "nbaTeam": "ORL",
       "positions": "SG",
-      "currentRank": 464,
+      "currentRank": 467,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -96235,7 +96235,7 @@
       "espnId": "4868423",
       "nbaTeam": "LAL",
       "positions": "PG,SG,SF",
-      "currentRank": 470,
+      "currentRank": 468,
       "owner": "FA",
       "seasonsCount": 5,
       "seasons": [
@@ -96446,7 +96446,7 @@
       "espnId": "4433607",
       "nbaTeam": "DEN",
       "positions": "PF,C",
-      "currentRank": 472,
+      "currentRank": 475,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -96593,7 +96593,7 @@
       "espnId": "5159925",
       "nbaTeam": "OKC",
       "positions": "PG",
-      "currentRank": 395,
+      "currentRank": 397,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -96679,7 +96679,7 @@
       "espnId": "4431714",
       "nbaTeam": "ATL",
       "positions": "SF,PF",
-      "currentRank": 375,
+      "currentRank": 372,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -96815,7 +96815,7 @@
       "espnId": "4431690",
       "nbaTeam": "LAC",
       "positions": "PF,C",
-      "currentRank": 440,
+      "currentRank": 443,
       "owner": "FA",
       "seasonsCount": 7,
       "seasons": [
@@ -97026,7 +97026,7 @@
       "espnId": "5105806",
       "nbaTeam": "DAL",
       "positions": "SG,SF",
-      "currentRank": 476,
+      "currentRank": 477,
       "owner": "FA",
       "seasonsCount": 4,
       "seasons": [
@@ -97395,7 +97395,7 @@
       "espnId": "4683774",
       "nbaTeam": "LAL",
       "positions": "PG,SG",
-      "currentRank": 465,
+      "currentRank": 464,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -97506,7 +97506,7 @@
       "espnId": "4596528",
       "nbaTeam": "MEM",
       "positions": "C",
-      "currentRank": 479,
+      "currentRank": 482,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -97703,7 +97703,7 @@
       "espnId": "5105337",
       "nbaTeam": "SAS",
       "positions": "PF",
-      "currentRank": 482,
+      "currentRank": 483,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -97764,7 +97764,7 @@
       "espnId": "5105977",
       "nbaTeam": "PHX",
       "positions": "PF,C",
-      "currentRank": 450,
+      "currentRank": 476,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -97850,7 +97850,7 @@
       "espnId": "4065813",
       "nbaTeam": "DEN",
       "positions": "SF",
-      "currentRank": 477,
+      "currentRank": 473,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -98122,7 +98122,7 @@
       "espnId": "4433569",
       "nbaTeam": "MIN",
       "positions": "C",
-      "currentRank": 439,
+      "currentRank": 401,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -98849,7 +98849,7 @@
       "espnId": "4838721",
       "nbaTeam": "NYK",
       "positions": "SF",
-      "currentRank": 494,
+      "currentRank": 493,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -98910,7 +98910,7 @@
       "espnId": "4433144",
       "nbaTeam": "PHI",
       "positions": "PG,SG",
-      "currentRank": 493,
+      "currentRank": 494,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -99107,7 +99107,7 @@
       "espnId": "4433188",
       "nbaTeam": "BOS",
       "positions": "PG,SG",
-      "currentRank": 497,
+      "currentRank": 496,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -99218,7 +99218,7 @@
       "espnId": "4895758",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
-      "currentRank": 483,
+      "currentRank": 465,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -99329,7 +99329,7 @@
       "espnId": "5170947",
       "nbaTeam": "NOP",
       "positions": "PG,SG",
-      "currentRank": 499,
+      "currentRank": 498,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -99540,7 +99540,7 @@
       "espnId": "5037873",
       "nbaTeam": "BKN",
       "positions": "PG,SG",
-      "currentRank": 498,
+      "currentRank": 499,
       "owner": "FA",
       "seasonsCount": 2,
       "seasons": [
@@ -99898,7 +99898,7 @@
       "espnId": "5061585",
       "nbaTeam": "MIN",
       "positions": "SG",
-      "currentRank": 478,
+      "currentRank": 472,
       "owner": "FA",
       "seasonsCount": 1,
       "seasons": [
@@ -100278,7 +100278,7 @@
       "espnId": "5157066",
       "nbaTeam": "IND",
       "positions": "SG,SF",
-      "currentRank": 468,
+      "currentRank": 470,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -111229,7 +111229,7 @@
       "espnId": "4279143",
       "nbaTeam": "TOR",
       "positions": "PG",
-      "currentRank": 369,
+      "currentRank": 374,
       "owner": "FA",
       "seasonsCount": 0,
       "seasons": [],
@@ -113328,7 +113328,7 @@
       "espnId": "4684443",
       "nbaTeam": "ATL",
       "positions": "C",
-      "currentRank": 496,
+      "currentRank": 497,
       "owner": "FA",
       "seasonsCount": 0,
       "seasons": [],
@@ -125520,7 +125520,7 @@
       "espnId": "5105553",
       "nbaTeam": "HOU",
       "positions": "SF,PF",
-      "currentRank": 389,
+      "currentRank": 387,
       "owner": "FA",
       "seasonsCount": 3,
       "seasons": [
@@ -126807,7 +126807,7 @@
       "espnId": "3934673",
       "nbaTeam": "MIN",
       "positions": "SG,SF",
-      "currentRank": 137,
+      "currentRank": 106,
       "owner": "FA",
       "seasonsCount": 8,
       "seasons": [
