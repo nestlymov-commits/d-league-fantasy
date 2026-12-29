@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 06:26 (TST)",
+  "updatedAt": "2026-12-30 07:08 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -42,10 +42,10 @@
       "homeScore": null,
       "ts": 1798588800.0,
       "gameEnv": {
-        "overUnder": 233.5,
+        "overUnder": 234.5,
         "spread": -5.5,
         "absSpread": 5.5,
-        "paceTier": "normal",
+        "paceTier": "high",
         "blowoutRisk": false
       }
     },
@@ -78,9 +78,9 @@
       "homeScore": null,
       "ts": 1798588800.0,
       "gameEnv": {
-        "overUnder": 221.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
+        "overUnder": 220.5,
+        "spread": -9.5,
+        "absSpread": 9.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -97,8 +97,8 @@
       "ts": 1798592400.0,
       "gameEnv": {
         "overUnder": 230.5,
-        "spread": 1.5,
-        "absSpread": 1.5,
+        "spread": 2.5,
+        "absSpread": 2.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -198,19 +198,19 @@
     "CHI": {
       "opponent": "ATL",
       "isHome": false,
-      "overUnder": 233.5,
+      "overUnder": 234.5,
       "spread": -5.5,
       "absSpread": 5.5,
-      "paceTier": "normal",
+      "paceTier": "high",
       "blowoutRisk": false
     },
     "ATL": {
       "opponent": "CHI",
       "isHome": true,
-      "overUnder": 233.5,
+      "overUnder": 234.5,
       "spread": -5.5,
       "absSpread": 5.5,
-      "paceTier": "normal",
+      "paceTier": "high",
       "blowoutRisk": false
     },
     "ORL": {
@@ -234,18 +234,18 @@
     "LAC": {
       "opponent": "IND",
       "isHome": false,
-      "overUnder": 221.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 220.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "IND": {
       "opponent": "LAC",
       "isHome": true,
-      "overUnder": 221.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 220.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -253,8 +253,8 @@
       "opponent": "DAL",
       "isHome": false,
       "overUnder": 230.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
+      "spread": 2.5,
+      "absSpread": 2.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -262,8 +262,8 @@
       "opponent": "MIA",
       "isHome": true,
       "overUnder": 230.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
+      "spread": 2.5,
+      "absSpread": 2.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -599,12 +599,12 @@
       "PF": [
         "Ausar Thompson",
         "Ronald Holland II",
-        "John Collins",
         "Javonte Green",
-        "Isaac Jones"
+        "Isaac Jones",
+        "John Collins"
       ],
       "C": [
-        "John Collins",
+        "Jalen Duren",
         "Paul Reed",
         "Tolu Smith",
         "Ugonna Onyenso",
@@ -1647,15 +1647,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 116,
-    "playingTodayInjuries": 68,
-    "playingTodayRostered": 28,
-    "hoverIndexedPlayers": 130,
+    "totalInjuries": 111,
+    "playingTodayInjuries": 62,
+    "playingTodayRostered": 25,
+    "hoverIndexedPlayers": 127,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
   },
   "injuries": [
+    {
+      "player": "Darius Garland",
+      "yahooId": "6167",
+      "nbaTeam": "LAC",
+      "positions": "PG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 141,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/30 06:50",
+      "ts": 1798584600.0,
+      "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
+    },
     {
       "player": "Jaylen Brown",
       "yahooId": "5602",
@@ -1735,22 +1751,6 @@
       "updatedAt": "12/30 02:08",
       "ts": 1798567680.0,
       "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
-    },
-    {
-      "player": "Darius Garland",
-      "yahooId": "6167",
-      "nbaTeam": "LAC",
-      "positions": "PG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 141,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 01:43",
-      "ts": 1798566180.0,
-      "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
     },
     {
       "player": "Donovan Clingan",
@@ -1879,54 +1879,6 @@
       "updatedAt": "12/29 06:51",
       "ts": 1798498260.0,
       "comment": "Washington (finger) will remain on the inactive list for Tuesday's game against the Heat."
-    },
-    {
-      "player": "Moussa Diabaté",
-      "yahooId": "6733",
-      "nbaTeam": "CHA",
-      "positions": "PF,C",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 62,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/29 06:34",
-      "ts": 1798497240.0,
-      "comment": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando."
-    },
-    {
-      "player": "Pascal Siakam",
-      "yahooId": "5658",
-      "nbaTeam": "IND",
-      "positions": "PF,C",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 63,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 06:19",
-      "ts": 1798496340.0,
-      "comment": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers."
-    },
-    {
-      "player": "Naz Reid",
-      "yahooId": "6253",
-      "nbaTeam": "CHA",
-      "positions": "PF,C",
-      "owner": "Booker能吧",
-      "teamId": 3,
-      "isAvailable": false,
-      "rank": 157,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 06:15",
-      "ts": 1798496100.0,
-      "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -2105,38 +2057,6 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
-      "player": "Baba Miller",
-      "yahooId": "10623",
-      "nbaTeam": "LAC",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 309,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 01:51",
-      "ts": 1798566660.0,
-      "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana."
-    },
-    {
-      "player": "Isaiah Jackson",
-      "yahooId": "6564",
-      "nbaTeam": "LAC",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 181,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/30 01:47",
-      "ts": 1798566420.0,
-      "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
-    },
-    {
       "player": "Cameron Carr",
       "yahooId": "10597",
       "nbaTeam": "LAL",
@@ -2279,22 +2199,6 @@
       "updatedAt": "12/29 06:58",
       "ts": 1798498680.0,
       "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
-    },
-    {
-      "player": "Jarace Walker",
-      "yahooId": "10103",
-      "nbaTeam": "IND",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 353,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 06:38",
-      "ts": 1798497480.0,
-      "comment": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers."
     },
     {
       "player": "Kyle Kuzma",
@@ -3033,6 +2937,38 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Landry Shamet",
+      "yahooId": "6037",
+      "nbaTeam": "NYK",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 172,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 06:38",
+      "ts": 1798583880.0,
+      "comment": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz."
+    },
+    {
+      "player": "Miles McBride",
+      "yahooId": "6578",
+      "nbaTeam": "NYK",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 235,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 06:34",
+      "ts": 1798583640.0,
+      "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
+    },
+    {
       "player": "Nate Bittle",
       "yahooId": "10677",
       "nbaTeam": "TOR",
@@ -3385,22 +3321,6 @@
       "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
     },
     {
-      "player": "Miles McBride",
-      "yahooId": "6578",
-      "nbaTeam": "NYK",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 235,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/27 05:36",
-      "ts": 1798320960.0,
-      "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
-    },
-    {
       "player": "Josh Green",
       "yahooId": "6410",
       "nbaTeam": "UTA",
@@ -3514,6 +3434,16 @@
     }
   ],
   "hoverByPlayer": {
+    "darius garland": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/30 06:50",
+        "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
+      },
+      "news": []
+    },
     "jaylen brown": {
       "pregame": {
         "status": "Out",
@@ -3536,7 +3466,7 @@
           "source": "Rotowire",
           "publishedAt": "12/29 09:04",
           "title": "Jaylen Brown: Won't play Tuesday",
-          "summary": "Brown (left hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com. Visit RotoWire.com for more analysis on this update.",
+          "summary": "Brown (hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894"
         }
       ]
@@ -3569,16 +3499,7 @@
         "updatedAt": "12/30 03:29",
         "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 19:30",
-          "title": "Coby White: Will be re-evaluated in two weeks",
-          "summary": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
-        }
-      ]
+      "news": []
     },
     "ryan rollins": {
       "pregame": {
@@ -3587,16 +3508,6 @@
         "playingToday": true,
         "updatedAt": "12/30 02:08",
         "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
-      },
-      "news": []
-    },
-    "darius garland": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 01:43",
-        "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
       },
       "news": []
     },
@@ -3732,36 +3643,6 @@
       },
       "news": []
     },
-    "moussa diabaté": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/29 06:34",
-        "comment": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando."
-      },
-      "news": []
-    },
-    "pascal siakam": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 06:19",
-        "comment": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers."
-      },
-      "news": []
-    },
-    "naz reid": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 06:15",
-        "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
-      },
-      "news": []
-    },
     "jaime jaquez jr.": {
       "pregame": {
         "status": "Out",
@@ -3881,26 +3762,6 @@
       },
       "news": []
     },
-    "baba miller": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 01:51",
-        "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana."
-      },
-      "news": []
-    },
-    "isaiah jackson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/30 01:47",
-        "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
-      },
-      "news": []
-    },
     "cameron carr": {
       "pregame": {
         "status": "Out",
@@ -3999,25 +3860,6 @@
         "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
       },
       "news": []
-    },
-    "jarace walker": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 06:38",
-        "comment": "Walker (illness) is listed as questionable for Tuesday's game against the Clippers."
-      },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/28 13:38",
-          "title": "Pacers Looking To Upgrade Center Depth",
-          "summary": "The Indiana Pacers are looking to upgrade their center depth ahead of the trade deadline, according to Marc Stein of The Stein Line. Stein reported earlier in December that the team was interested in trading for a veteran wing, with Jarace Walker and Ben Shepp",
-          "url": "https://basketball.realgm.com/wiretap/289124/Pacers-Looking-To-Upgrade-Center-Depth"
-        }
-      ]
     },
     "kyle kuzma": {
       "pregame": {
@@ -4316,7 +4158,16 @@
         "updatedAt": "12/30 06:08",
         "comment": "George (groin) is questionable for Wednesday's game against Toronto."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 10:08",
+          "title": "Kyshawn George: Iffy for Wednesday",
+          "summary": "George (groin) is questionable for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
+        }
+      ]
     },
     "saddiq bey": {
       "pregame": {
@@ -4355,16 +4206,7 @@
         "updatedAt": "12/30 04:49",
         "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 20:49",
-          "title": "Jalen Duren: Questionable for Wednesday",
-          "summary": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703"
-        }
-      ]
+      "news": []
     },
     "anthony davis": {
       "pregame": {
@@ -4378,18 +4220,18 @@
         {
           "category": "transaction",
           "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
           "publishedAt": "12/30 04:21",
           "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
           "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/30 03:54",
-          "title": "Anthony Davis, Warriors Interested In Long-Term Deal After Trade",
-          "summary": "Anthony Davis is eligible to sign a three-year extension worth up to $198 million with the Golden State Warriors following his trade from the Washington Wizards. Davis and the Warriors are both interested in a long-term partnership, sources told ESPN. But no e",
-          "url": "https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade"
         }
       ]
     },
@@ -4425,18 +4267,18 @@
         {
           "category": "transaction",
           "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
           "publishedAt": "12/30 04:21",
           "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
           "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 09:05",
-          "title": "Stephen Curry Day-To-Day With Bone Bruise In Right Knee",
-          "summary": "Stephen Curry has a bone bruise in his right knee and will not play for the Golden State Warriors against the Phoenix Suns on Monday. The team is listing Curry as day-to-day. An MRI and CT scan revealed the bruise after Curry injured his right leg on Sunday ag",
-          "url": "https://basketball.realgm.com/wiretap/289135/Stephen-Curry-Day-To-Day-With-Bone-Bruise-In-Right-Knee"
         }
       ]
     },
@@ -4555,6 +4397,26 @@
         "playingToday": false,
         "updatedAt": "12/11 09:02",
         "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+      },
+      "news": []
+    },
+    "landry shamet": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 06:38",
+        "comment": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz."
+      },
+      "news": []
+    },
+    "miles mcbride": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 06:34",
+        "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
       },
       "news": []
     },
@@ -4813,16 +4675,6 @@
       },
       "news": []
     },
-    "miles mcbride": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/27 05:36",
-        "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
-      },
-      "news": []
-    },
     "josh green": {
       "pregame": {
         "status": "Out",
@@ -4892,6 +4744,32 @@
         "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
       },
       "news": []
+    },
+    "yaxel lendeborg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        }
+      ]
+    },
+    "aj dybantsa": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        }
+      ]
     },
     "cooper flagg": {
       "pregame": null,
@@ -5037,6 +4915,19 @@
         }
       ]
     },
+    "pascal siakam": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 10:26",
+          "title": "Pascal Siakam: Good to go Tuesday",
+          "summary": "Siakam (personal) will play in Tuesday's game against the Clippers, Alex Golden of SI.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
+        }
+      ]
+    },
     "brandon miller": {
       "pregame": null,
       "news": [
@@ -5105,29 +4996,16 @@
         }
       ]
     },
-    "nikola jokić": {
+    "jarace walker": {
       "pregame": null,
       "news": [
         {
-          "category": "lineup",
-          "source": "CBS Sports",
-          "publishedAt": "12/26 22:14",
-          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
-          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
-          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-        }
-      ]
-    },
-    "gary trent jr.": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/26 06:26",
-          "title": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
-          "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
-          "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/"
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/28 13:38",
+          "title": "Pacers Looking To Upgrade Center Depth",
+          "summary": "The Indiana Pacers are looking to upgrade their center depth ahead of the trade deadline, according to Marc Stein of The Stein Line. Stein reported earlier in December that the team was interested in trading for a veteran wing, with Jarace Walker and Ben Shepp",
+          "url": "https://basketball.realgm.com/wiretap/289124/Pacers-Looking-To-Upgrade-Center-Depth"
         }
       ]
     }
