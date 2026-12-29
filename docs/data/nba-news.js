@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 17:08 (TST)",
+  "updatedAt": "2026-12-29 17:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -64,7 +64,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Aaron Wiggins",
           "status": "fa",
-          "rank": 157
+          "rank": 156
         }
       ],
       "scope": "rostered"
@@ -165,7 +165,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 261
+          "rank": 259
         }
       ],
       "scope": "rostered"
@@ -182,7 +182,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 261
+          "rank": 259
         }
       ],
       "scope": "fa"
@@ -294,7 +294,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 261
+          "rank": 259
         }
       ],
       "scope": "fa"
@@ -512,7 +512,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 332
+          "rank": 331
         }
       ],
       "scope": "fa"
@@ -559,7 +559,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 243
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -654,7 +654,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Gary Trent Jr.",
           "status": "fa",
-          "rank": 332
+          "rank": 331
         }
       ],
       "scope": "fa"
