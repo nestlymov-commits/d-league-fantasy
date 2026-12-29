@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30 03:59 (TST)",
+  "updatedAt": "2026-12-30 04:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 42,
-  "rosteredHits": 33,
-  "faHits": 6,
+  "totalItems": 41,
+  "rosteredHits": 31,
+  "faHits": 7,
   "items": [
     {
       "source": "CBS Sports",
-      "title": "Anthony Davis trade grades: Warriors push the chips in and give Stephen Curry one last shot",
+      "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
       "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
       "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
-      "publishedAt": "12/30 03:51",
-      "ts": 1798573917.0,
+      "publishedAt": "12/30 04:21",
+      "ts": 1798575669.0,
       "category": "transaction",
       "matchedPlayers": [
         {
@@ -44,6 +44,41 @@
           "player": "Moses Moody",
           "status": "fa",
           "rank": 621
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Draymond Green Cannot Return To Warriors This Season",
+      "summary": "Draymond Green cannot re-sign with the Golden State Warriors this season, even if he is waived following his trade to the Washington Wizards. Two separate NBA rules prevent a reunion. The first rule applies to every team as a player who is traded and then waiv",
+      "url": "https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season",
+      "publishedAt": "12/30 03:56",
+      "ts": 1798574202.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Anthony Davis, Warriors Interested In Long-Term Deal After Trade",
+      "summary": "Anthony Davis is eligible to sign a three-year extension worth up to $198 million with the Golden State Warriors following his trade from the Washington Wizards. Davis and the Warriors are both interested in a long-term partnership, sources told ESPN. But no e",
+      "url": "https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade",
+      "publishedAt": "12/30 03:54",
+      "ts": 1798574068.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -121,39 +156,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Warriors Acquire Anthony Davis From Wizards For Draymond Green, Porzingis, 2032 FRP",
-      "summary": "Anthony Davis is being traded from the Washington Wizards to the Golden State Warriors, sources told ESPN. The Wizards will receive Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. The deal pairs Davis with Stephen Curr",
-      "url": "https://basketball.realgm.com/wiretap/289143/Warriors-Acquire-Anthony-Davis-From-Wizards-For-Draymond-Green-Porzingis-2032-FRP",
-      "publishedAt": "12/30 02:32",
-      "ts": 1798569141.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
-        {
-          "player": "Kristaps Porziņģis",
-          "status": "fa",
-          "rank": 597
-        },
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        },
-        {
-          "player": "Moses Moody",
-          "status": "fa",
-          "rank": 621
         }
       ],
       "scope": "rostered"
@@ -277,6 +279,24 @@
     },
     {
       "source": "Rotowire",
+      "title": "Jalen Duren: Questionable for Wednesday",
+      "summary": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
+      "publishedAt": "12/29 20:49",
+      "ts": 1798548540.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Duren",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Coby White: Will be re-evaluated in two weeks",
       "summary": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
@@ -358,24 +378,6 @@
           "status": "rostered",
           "teamId": 11,
           "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Darius Garland: Downgraded to doubtful",
-      "summary": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "publishedAt": "12/29 17:44",
-      "ts": 1798537440.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Darius Garland",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -731,54 +733,6 @@
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Jonathan Kuminga Leaves Wolves' Loss With Shoulder Injury",
-      "summary": "Jonathan Kuminga left the Minnesota Timberwolves' 105-104 loss to the Golden State Warriors on Sunday night with a right shoulder injury. Kuminga ran into Gui Santos while navigating a screen in the third quarter before grabbing his shoulder. Kuminga had 11 po",
-      "url": "https://basketball.realgm.com/wiretap/289123/Jonathan-Kuminga-Leaves-Wolves-Loss-With-Shoulder-Injury",
-      "publishedAt": "12/28 13:29",
-      "ts": 1798435775.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jonathan Kuminga",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        },
-        {
-          "player": "Gui Santos",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Josh Hart Hopes For Extension With Knicks, Ready To 'Sacrifice A Little Bit'",
-      "summary": "Josh Hart joked that he \"might be playing for free next year\" after Karl-Anthony Towns became the latest New York Knicks star to take a discount on a contract. Hart is now the only Knicks starter eligible for an extension, and he wants one. \"Jalen (Brunson) to",
-      "url": "https://basketball.realgm.com/wiretap/289122/Josh-Hart-Hopes-For-Extension-With-Knicks-Ready-To-Sacrifice-A-Little-Bit",
-      "publishedAt": "12/28 10:33",
-      "ts": 1798425236.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        },
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
