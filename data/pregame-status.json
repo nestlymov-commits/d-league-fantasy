@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 18:51 (TST)",
+  "updatedAt": "2026-12-29 20:54 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -42,7 +42,7 @@
       "homeScore": null,
       "ts": 1798588800.0,
       "gameEnv": {
-        "overUnder": 232.5,
+        "overUnder": 233.5,
         "spread": -5.5,
         "absSpread": 5.5,
         "paceTier": "normal",
@@ -96,7 +96,7 @@
       "homeScore": null,
       "ts": 1798592400.0,
       "gameEnv": {
-        "overUnder": 232.5,
+        "overUnder": 233.5,
         "spread": 1.5,
         "absSpread": 1.5,
         "paceTier": "normal",
@@ -132,7 +132,7 @@
       "homeScore": null,
       "ts": 1798592400.0,
       "gameEnv": {
-        "overUnder": 224.5,
+        "overUnder": 225.5,
         "spread": -12.5,
         "absSpread": 12.5,
         "paceTier": "normal",
@@ -186,7 +186,7 @@
       "homeScore": null,
       "ts": 1798601400.0,
       "gameEnv": {
-        "overUnder": 225.5,
+        "overUnder": 226.5,
         "spread": 3.5,
         "absSpread": 3.5,
         "paceTier": "normal",
@@ -198,7 +198,7 @@
     "CHI": {
       "opponent": "ATL",
       "isHome": false,
-      "overUnder": 232.5,
+      "overUnder": 233.5,
       "spread": -5.5,
       "absSpread": 5.5,
       "paceTier": "normal",
@@ -207,7 +207,7 @@
     "ATL": {
       "opponent": "CHI",
       "isHome": true,
-      "overUnder": 232.5,
+      "overUnder": 233.5,
       "spread": -5.5,
       "absSpread": 5.5,
       "paceTier": "normal",
@@ -252,7 +252,7 @@
     "MIA": {
       "opponent": "DAL",
       "isHome": false,
-      "overUnder": 232.5,
+      "overUnder": 233.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
@@ -261,7 +261,7 @@
     "DAL": {
       "opponent": "MIA",
       "isHome": true,
-      "overUnder": 232.5,
+      "overUnder": 233.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
@@ -288,7 +288,7 @@
     "MIL": {
       "opponent": "OKC",
       "isHome": false,
-      "overUnder": 224.5,
+      "overUnder": 225.5,
       "spread": -12.5,
       "absSpread": 12.5,
       "paceTier": "normal",
@@ -297,7 +297,7 @@
     "OKC": {
       "opponent": "MIL",
       "isHome": true,
-      "overUnder": 224.5,
+      "overUnder": 225.5,
       "spread": -12.5,
       "absSpread": 12.5,
       "paceTier": "normal",
@@ -342,7 +342,7 @@
     "HOU": {
       "opponent": "LAL",
       "isHome": false,
-      "overUnder": 225.5,
+      "overUnder": 226.5,
       "spread": 3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
@@ -351,7 +351,7 @@
     "LAL": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 225.5,
+      "overUnder": 226.5,
       "spread": 3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
