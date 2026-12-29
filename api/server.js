@@ -7,6 +7,11 @@ const express = require("express");
 const { initializeApp, getApps } = require("firebase-admin/app");
 const { getFirestore } = require("firebase-admin/firestore");
 const { LeagueError, fetchPublicYahooLeague, fetchPublicYahooWeekMatchups } = require("./yahooParser");
+const {
+  SHORT_WEEK_CACHE_TTL_MS,
+  resolveTrustedLeagueMeta,
+  shouldPersistWeekMatchups,
+} = require("./weekCachePolicy");
 
 const app = express();
 app.disable("x-powered-by");
@@ -421,13 +426,18 @@ async function getWeekMatchupsCoalesced(leagueId, week) {
   const key = `${leagueId}_w${week}`;
   if (weekInFlight.has(key)) {
     const shared = await weekInFlight.get(key);
-    return { cached: true, week, matchups: shared.matchups };
+    return {
+      cached: true,
+      persistLong: Boolean(shared.persistLong),
+      week,
+      matchups: shared.matchups,
+    };
   }
   const job = (async () => {
     const now = Date.now();
     const mem = weekL1Cache.get(key);
     if (mem && mem.expiresAt > now) {
-      return { cached: true, matchups: mem.matchups };
+      return { cached: true, persistLong: Boolean(mem.persistLong), matchups: mem.matchups };
     }
     const db = getDb();
     if (db) {
@@ -437,35 +447,31 @@ async function getWeekMatchupsCoalesced(leagueId, week) {
           const doc = snap.data();
           if (doc && Number(doc.expiresAt) > now && typeof doc.payloadJson === "string") {
             const parsed = JSON.parse(doc.payloadJson);
-            weekL1Cache.set(key, { matchups: parsed, expiresAt: Number(doc.expiresAt) });
+            weekL1Cache.set(key, { matchups: parsed, expiresAt: Number(doc.expiresAt), persistLong: true });
             pruneWeekL1Cache();
-            return { cached: true, matchups: parsed };
+            return { cached: true, persistLong: true, matchups: parsed };
           }
         }
       } catch (err) {
         console.warn(`[WARN] Week cache read failed (${key}): ${err.message}`);
       }
     }
+    const leagueEntry = await readCache(leagueId);
+    const { settings: cachedSettings, currentWeek: leagueCurWeek } = resolveTrustedLeagueMeta(leagueEntry);
     if (activeScrapes >= MAX_CONCURRENT_SCRAPES) {
       throw new LeagueError("SERVER_BUSY", 503, "目前同時查詢的公開聯盟較多，請稍候 10 秒再試。");
     }
     activeScrapes += 1;
     let resData;
-    let leagueCurWeek = null;
     try {
-      const leagueEntry = l1Cache.get(leagueId);
-      const cachedSettings = leagueEntry?.data?.settings || null;
-      leagueCurWeek = leagueEntry?.data?.meta?.currentWeek ?? null;
       resData = await fetchPublicYahooWeekMatchups(leagueId, week, { settings: cachedSettings });
     } finally {
       activeScrapes = Math.max(0, activeScrapes - 1);
     }
     const matchups = Array.isArray(resData.matchups) ? resData.matchups : [];
-    const hasCompletedBox = matchups.some((m) => m.statsA != null || m.scoreA > 0 || m.scoreB > 0);
-    const isOngoingOrFuture = leagueCurWeek != null && Number(week) >= Number(leagueCurWeek);
-    const canPersistLong = matchups.length > 0 && hasCompletedBox && !isOngoingOrFuture;
-    const expiresAt = Date.now() + (canPersistLong ? WEEK_CACHE_TTL_MS : 60 * 1000);
-    weekL1Cache.set(key, { matchups, expiresAt });
+    const canPersistLong = shouldPersistWeekMatchups({ week, leagueCurWeek, matchups });
+    const expiresAt = Date.now() + (canPersistLong ? WEEK_CACHE_TTL_MS : SHORT_WEEK_CACHE_TTL_MS);
+    weekL1Cache.set(key, { matchups, expiresAt, persistLong: canPersistLong });
     pruneWeekL1Cache();
     if (db && canPersistLong) {
       const payloadJson = JSON.stringify(matchups);
@@ -483,13 +489,18 @@ async function getWeekMatchupsCoalesced(leagueId, week) {
         }
       }
     }
-    return { cached: false, matchups };
+    return { cached: false, persistLong: canPersistLong, matchups };
   })();
 
   weekInFlight.set(key, job);
   try {
     const out = await job;
-    return { cached: out.cached, week, matchups: out.matchups };
+    return {
+      cached: out.cached,
+      persistLong: Boolean(out.persistLong),
+      week,
+      matchups: out.matchups,
+    };
   } finally {
     weekInFlight.delete(key);
   }
@@ -521,8 +532,12 @@ app.get("/api/matchups", async (req, res) => {
   }
   try {
     const result = await getWeekMatchupsCoalesced(leagueId, week);
-    res.setHeader("Cache-Control", "public, max-age=300");
-    return sendJsonMaybeGzip(req, res, result);
+    res.setHeader("Cache-Control", result.persistLong ? "public, max-age=300" : "public, max-age=60");
+    return sendJsonMaybeGzip(req, res, {
+      cached: result.cached,
+      week: result.week,
+      matchups: result.matchups,
+    });
   } catch (err) {
     if (err instanceof LeagueError) {
       if (err.status === 503) res.setHeader("Retry-After", "10");
