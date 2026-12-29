@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 12:10 (TST)",
+  "updatedAt": "2026-12-29 13:03 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 28,
-  "faHits": 8,
+  "rosteredHits": 30,
+  "faHits": 6,
   "items": [
     {
       "source": "RealGM",
@@ -253,88 +253,90 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Will Richard: Won't return Monday",
-      "summary": "Richard won't return to Monday's game against the Suns due to lower back soreness. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/will-richard-6625",
-      "publishedAt": "12/28 15:54",
-      "ts": 1798444440.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Will Richard",
-          "status": "fa",
-          "rank": 270
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Zion Williamson: Scores 12 points over 30 minutes",
-      "summary": "Williamson finished with 12 points (4-6 FG, 4-5 FT), three rebounds, two assists and four turnovers across 30 minutes in Monday's 108-95 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-      "publishedAt": "12/28 15:23",
-      "ts": 1798442580.0,
+      "title": "Yaxel Lendeborg: Scores 16 points on 20 shots in loss",
+      "summary": "Lendeborg registered 16 points (7-20 FG, 1-7 3Pt, 1-2 FT), four rebounds, four assists, two steals and six turnovers across 32 minutes in Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
+      "publishedAt": "12/28 16:58",
+      "ts": 1798448280.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Zion Williamson",
+          "player": "Yaxel Lendeborg",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "RJ Barrett: Scores 27 points with five dimes",
-      "summary": "Barrett produced 27 points (10-20 FG, 1-5 3Pt, 6-11 FT), four rebounds, five assists, one block and six turnovers across 36 minutes in Monday's 108-95 victory over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/rj-barrett-4767",
-      "publishedAt": "12/28 15:16",
-      "ts": 1798442160.0,
+      "title": "Derrick White: Dishes out seven assists",
+      "summary": "White posted 12 points (4-10 FG, 2-5 3Pt, 2-2 FT), three rebounds and seven assists in 33 minutes during Monday's 134-120 win over the Cavaliers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
+      "publishedAt": "12/28 16:56",
+      "ts": 1798448160.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "RJ Barrett",
+          "player": "Derrick White",
           "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 3,
+          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Cody Williams: Starting Monday",
-      "summary": "Williams will start Monday against the Nuggets, Alan Horton of the Timberwolves Radio Network reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cody-williams-6259",
-      "publishedAt": "12/28 14:14",
-      "ts": 1798438440.0,
-      "category": "lineup",
+      "title": "Jayson Tatum: Posts 22 points, seven assists",
+      "summary": "Tatum notched 22 points (6-17 FG, 2-8 3Pt, 8-10 FT), four rebounds and seven assists in 34 minutes during Monday's 134-120 win over the Cavaliers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+      "publishedAt": "12/28 16:51",
+      "ts": 1798447860.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Cody Williams",
-          "status": "fa",
-          "rank": 483
+          "player": "Jayson Tatum",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
         }
       ],
-      "scope": "fa"
+      "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Rui Hachimura: Won't play Monday",
-      "summary": "Hachimura (illness) is out for Monday's matchup with Minnesota. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/rui-hachimura-4778",
-      "publishedAt": "12/28 14:05",
-      "ts": 1798437900.0,
+      "title": "Collin Gillespie: Plays through ankle tweak",
+      "summary": "Gillespie recorded 11 points (4-10 FG, 2-7 3Pt, 1-1 FT), two assists and one steal over 17 minutes in Monday's 110-107 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732",
+      "publishedAt": "12/28 16:49",
+      "ts": 1798447740.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Rui Hachimura",
+          "player": "Collin Gillespie",
           "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Paul George: Scores 20 points, adds five steals",
+      "summary": "George registered 20 points (8-16 FG, 4-8 3Pt), eight rebounds, six assists, five steals and one block in 35 minutes during Monday's 134-120 win over Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
+      "publishedAt": "12/28 16:48",
+      "ts": 1798447680.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Paul George",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
