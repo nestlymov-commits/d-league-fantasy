@@ -170,8 +170,12 @@ async function main() {
     }
   }
 
+  const coveredFormats = new Set(results.filter((r) => r.status === "PASS").map((r) => r.format).filter(Boolean));
+  const coverageLine = `CANARY_COVERAGE formats_covered=${coveredFormats.size}/6 [${[...coveredFormats].sort().join(", ")}]`;
   const lines = [
     "### Layer 3 Multi-League Public Yahoo Canary Report",
+    "",
+    `- **賽制覆蓋**：\`${coveredFormats.size}/6\`（${[...coveredFormats].sort().join("、") || "無"}）`,
     "",
     "| League ID | Label | Format | Teams | FA | Status | Invariants |",
     "| :--- | :--- | :--- | ---: | ---: | :---: | :--- |",
@@ -182,6 +186,7 @@ async function main() {
   }
   const md = lines.join("\n") + "\n";
   console.log(md);
+  console.log(coverageLine);
 
   const summaryFile = process.env.GITHUB_STEP_SUMMARY;
   if (summaryFile) {

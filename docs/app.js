@@ -54,7 +54,14 @@
 
   const DEFAULT_LEAGUE_ID = "1116";
   const UNIVERSAL_LEAGUE_ID = "nba";
-  const CUSTOM_ROSTER_KEY = "baskethub_custom_roster_v1";
+  const BH = (typeof window !== "undefined" && window.__BASKETHUB__) || {};
+  const CUSTOM_ROSTER_KEY = BH.CUSTOM_ROSTER_KEY || "baskethub_custom_roster_v1";
+  const loadCustomRosterNames = BH.loadCustomRosterNames || (() => []);
+  const saveCustomRosterNames = BH.saveCustomRosterNames || ((arr) => arr || []);
+  const matchPlayersFromPool = BH.matchPlayersFromPool || (() => ({ matched: [], unmatched: [] }));
+  const aggregateRosterAvgStats = BH.aggregateRosterAvgStats || (() => ({}));
+  const encodeCompareHash = BH.encodeCompareHash || (() => "");
+  const decodeCompareHash = BH.decodeCompareHash || (() => null);
   const PUBLIC_LEAGUE_API_BASE = "https://fb-yahoo-baskethub.cloud.run";
   const RECENT_LEAGUES_KEY = "dleague_recent_leagues_v1";
   const isBasketHubHost = () => (
@@ -141,6 +148,9 @@
     tradeTeamBId: null,
     tradeSendA: new Set(),
     tradeSendB: new Set(),
+    freeCompareA: new Set(),
+    freeCompareB: new Set(),
+    pendingCompareHash: null,
     waiverTeamId: null,
     waiverDropPlayer: null,
     waiverAddPlayer: null,
@@ -3213,11 +3223,11 @@
         </div>
       </div>`;
 
-    if (rules.isUniversal && (state.analyticsMode === "h2h" || state.analyticsMode === "heatmap" || state.analyticsMode === "trade")) {
+    if (rules.isUniversal && (state.analyticsMode === "h2h" || state.analyticsMode === "heatmap")) {
       return `${modeBar}
         <section class="panel" style="padding:20px;">
           <h3 class="section-title">🌐 此功能需要多隊聯盟資料</h3>
-          <p class="section-sub" style="margin:8px 0 14px;">目前為「BasketHub 全 NBA 通用模式」（僅含你的自訂陣容，無對手陣容）。貼上任何公開 Yahoo 聯盟 ID 即可立即解鎖 1v1 捉對、全聯盟熱力圖與自動交易速配！</p>
+          <p class="section-sub" style="margin:8px 0 14px;">目前為「BasketHub 全 NBA 通用模式」（僅含你的自訂陣容，無對手陣容）。貼上任何公開 Yahoo 聯盟 ID 即可立即解鎖 1v1 捉對與全聯盟熱力圖！</p>
           <div class="flex-wrap-gap">
             <button type="button" class="btn btn-primary" data-open-league-modal="1">🌐 匯入公開 Yahoo 聯盟</button>
             <button type="button" class="btn" data-open-zscore="1">🧮 前往全 NBA Z-Score 排行</button>
@@ -3232,7 +3242,7 @@
     }
 
     if (state.analyticsMode === "trade") {
-      return `${modeBar}${renderTradeCalculator(analytics)}`;
+      return `${modeBar}${rules.isUniversal ? renderFreeTradeComparator() : renderTradeCalculator(analytics)}`;
     }
 
     if (state.analyticsMode === "zscore") {
@@ -4827,6 +4837,200 @@
     };
   }
 
+  function getFreeComparePool() {
+    const ap = state.baseDatasets.allPlayers?.players || state.allPlayers?.players || [];
+    const zp = state.playerAnalytics?.zPlayers || state.baseDatasets.playerAnalytics?.zPlayers || [];
+    const zById = new Map();
+    const zByName = new Map();
+    for (const z of zp) {
+      if (z.yahooId) zById.set(String(z.yahooId), z);
+      if (z.player) zByName.set(String(z.player).toLowerCase(), z);
+    }
+    const src = ap.length ? ap : zp;
+    return src.map((p) => {
+      const z = (p.yahooId && zById.get(String(p.yahooId))) || zByName.get(String(p.player || "").toLowerCase()) || null;
+      const avg = p.avg || {
+        fgm: p.fgm ?? null, fga: p.fga ?? null, fgPct: p.fgPct ?? null,
+        ftm: p.ftm ?? null, fta: p.fta ?? null, ftPct: p.ftPct ?? null,
+        tpm: p.tpm ?? null, tpa: p.tpa ?? null, pts: p.pts ?? null,
+        reb: p.reb ?? null, oreb: p.oreb ?? null, dreb: p.dreb ?? null,
+        ast: p.ast ?? null, st: p.st ?? null, blk: p.blk ?? null,
+        to: p.to ?? null, pf: p.pf ?? null,
+      };
+      return {
+        ...p,
+        avg,
+        zTotal: z?.zTotal ?? null,
+      };
+    });
+  }
+
+  function renderFreeTradeComparator() {
+    const pool = getFreeComparePool();
+    const byName = new Map(pool.map((p) => [String(p.player || ""), p]));
+    const sideAPlayers = [...state.freeCompareA].map((nm) => byName.get(nm)).filter(Boolean);
+    const sideBPlayers = [...state.freeCompareB].map((nm) => byName.get(nm)).filter(Boolean);
+    const pkgA = sumPlayersWeighted(sideAPlayers);
+    const pkgB = sumPlayersWeighted(sideBPlayers);
+    const hasSelection = sideAPlayers.length > 0 || sideBPlayers.length > 0;
+
+    const zSum = (arr) => {
+      let total = 0;
+      let hasAny = false;
+      for (const p of arr) {
+        if (p.zTotal != null && Number.isFinite(Number(p.zTotal))) {
+          total += Number(p.zTotal);
+          hasAny = true;
+        }
+      }
+      return hasAny ? total : null;
+    };
+    const zA = zSum(sideAPlayers);
+    const zB = zSum(sideBPlayers);
+    const zDiff = zA != null && zB != null ? zB - zA : null;
+
+    let bWinCats = 0, bLoseCats = 0, evenCats = 0;
+    const gainChips = [];
+    const lossChips = [];
+    const rowsHtml = hasSelection ? CATS.map((cat) => {
+      const punted = state.tradePuntCats.has(cat.key);
+      const va = pkgA[cat.key];
+      const vb = pkgB[cat.key];
+      const isPct = cat.key === "fgPct" || cat.key === "ftPct" || cat.key === "tpPct";
+      const fmtVal = (v) => (v == null ? "—" : isPct ? Number(v).toFixed(3).replace(/^0/, "") : Number(v).toFixed(1));
+      const diffRaw = va != null && vb != null ? vb - va : null;
+      const cmp = compareCatValues(cat, vb, va);
+      if (!punted) {
+        if (cmp > 0) { bWinCats++; gainChips.push(cat.label); }
+        else if (cmp < 0) { bLoseCats++; lossChips.push(cat.label); }
+        else evenCats++;
+      }
+      const diffColor = punted ? "var(--text-muted)" : (cmp > 0 ? "#34d399" : cmp < 0 ? "#fb7185" : "var(--text-muted)");
+      const diffTxt = diffRaw == null
+        ? "—"
+        : isPct
+          ? `${diffRaw >= 0 ? "+" : ""}${(diffRaw * 100).toFixed(1)}%`
+          : `${diffRaw >= 0 ? "+" : ""}${diffRaw.toFixed(1)}`;
+      return `
+        <tr style="${punted ? "opacity:0.5;" : ""}">
+          <td class="align-left"><strong>${esc(cat.label)}</strong>${punted ? ` <span class="pill pill-slate">Punt</span>` : ""}</td>
+          <td class="num">${fmtVal(va)}</td>
+          <td class="num">${fmtVal(vb)}</td>
+          <td class="num" style="font-weight:700;color:${diffColor};">${diffTxt}</td>
+        </tr>`;
+    }).join("") : "";
+
+    const totalDec = Math.max(1, bWinCats + bLoseCats);
+    const winPct = ((bWinCats / totalDec) * 100).toFixed(0);
+    const lossPct = ((bLoseCats / totalDec) * 100).toFixed(0);
+    const verdictCls = bWinCats > bLoseCats ? "" : bWinCats < bLoseCats ? "verdict-neg" : "verdict-even";
+    const verdictLabel = bWinCats > bLoseCats ? "偏向方案 B" : bWinCats < bLoseCats ? "偏向方案 A" : "五五波";
+
+    const puntChipsHtml = CATS.map((cat) => {
+      const active = state.tradePuntCats.has(cat.key);
+      return `<button type="button" class="punt-chip ${active ? "active" : ""}" data-tpunt-cat="${esc(cat.key)}">${active ? "✕ " : ""}${esc(cat.label)}</button>`;
+    }).join("");
+
+    const renderSideChips = (side, arr) => arr.length
+      ? arr.map((p) => `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 10px;border-radius:10px;background:rgba(15,23,42,0.78);border:1px solid var(--border);margin-top:6px;">
+            <div style="min-width:0;">
+              <strong>${esc(p.player)}</strong>
+              <span class="muted-xs" style="margin-left:6px;">${esc(p.nbaTeam || "")} · ${esc(p.positions || "")}${p.rank != null ? ` · #${p.rank}` : ""}${p.zTotal != null ? ` · Z ${Number(p.zTotal) >= 0 ? "+" : ""}${Number(p.zTotal).toFixed(2)}` : ""}</span>
+            </div>
+            <button type="button" class="btn btn-xs" data-fcmp-remove="${side}|${esc(p.player)}" aria-label="移除 ${esc(p.player)}">✕</button>
+          </div>`).join("")
+      : `<div class="muted-xs" style="padding:10px 0;">尚未選擇球員（最多 6 人），請使用上方搜尋框加入。</div>`;
+
+    return `
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">⚖️ 全 NBA 自由交易／球員比較器${helpTip("免綁定公開聯盟即可從全 NBA 744 位球員任選 1～6 人對比；命中率以真實出手量（FGM/FGA、FTM/FTA）加權重算，支援 URL Hash 一鍵分享還原。")}</h2>
+          <p class="section-sub">支援私人聯盟跨隊評估交易籌碼、比較 FA 撿人目標，點「複製分析連結」即可把這組對比直接傳給盟友！</p>
+        </div>
+        <div class="flex-wrap-gap">
+          <button type="button" class="btn btn-primary" id="copyCompareShareBtn" ${hasSelection ? "" : "disabled"}>🔗 複製分析連結</button>
+          <button type="button" class="btn" id="clearFreeCmpBtn">清除雙邊</button>
+        </div>
+      </div>
+
+      <div class="trade-grid">
+        <section class="panel mb-0">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+            <strong>方案 A（送出／陣容 A）</strong>
+            <span class="pill pill-blue">${sideAPlayers.length} 人${pkgA.avgRank ? `｜均排 #${pkgA.avgRank.toFixed(0)}` : ""}</span>
+          </div>
+          <div class="global-search-wrap" style="width:100%;">
+            <input id="freeCmpSearchA" class="input-control" style="width:100%;" type="search" placeholder="🔍 搜尋並加入球員至方案 A…" autocomplete="off" aria-label="搜尋加入方案 A 球員" />
+            <div class="global-search-dropdown" id="freeCmpDropA" hidden></div>
+          </div>
+          <div style="margin-top:8px;">${renderSideChips("A", sideAPlayers)}</div>
+        </section>
+
+        <section class="panel mb-0">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap;">
+            <strong>方案 B（換回／陣容 B）</strong>
+            <span class="pill pill-amber">${sideBPlayers.length} 人${pkgB.avgRank ? `｜均排 #${pkgB.avgRank.toFixed(0)}` : ""}</span>
+          </div>
+          <div class="global-search-wrap" style="width:100%;">
+            <input id="freeCmpSearchB" class="input-control" style="width:100%;" type="search" placeholder="🔍 搜尋並加入球員至方案 B…" autocomplete="off" aria-label="搜尋加入方案 B 球員" />
+            <div class="global-search-dropdown" id="freeCmpDropB" hidden></div>
+          </div>
+          <div style="margin-top:8px;">${renderSideChips("B", sideBPlayers)}</div>
+        </section>
+      </div>
+
+      <section class="panel" style="margin-top:16px;">
+        <div class="section-head" style="margin-bottom:10px;">
+          <div>
+            <h3 class="section-title">🎯 Punt 策略篩選（排除比項）</h3>
+            <p class="section-sub">點選你放棄的比項，一句話判讀與勝負項數會即時重算。</p>
+          </div>
+          ${state.tradePuntCats.size ? `<button type="button" class="btn btn-xs" id="clearTradePuntBtn">重設全項</button>` : ""}
+        </div>
+        <div class="punt-row" style="display:flex;flex-wrap:wrap;gap:6px;">${puntChipsHtml}</div>
+      </section>
+
+      ${hasSelection ? `
+        <section class="panel" style="margin-top:16px;">
+          <div class="verdict-banner ${verdictCls}">
+            <div style="flex:1;min-width:220px;">
+              <div style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;">
+                <span style="font-size:0.84rem;font-weight:700;">📋 一句話判讀（以方案 B 相對方案 A${state.tradePuntCats.size ? ` · Punt ${state.tradePuntCats.size}` : ""}）</span>
+                <span class="verdict-score-num" style="color:${bWinCats > bLoseCats ? "#34d399" : bWinCats < bLoseCats ? "#fb7185" : "#fbbf24"};">B 勝 ${bWinCats} / 負 ${bLoseCats}${evenCats ? ` / 平 ${evenCats}` : ""}</span>
+                ${zDiff != null ? `<span class="pill ${zDiff >= 0 ? "pill-green" : "pill-red"}">Z 淨差 ${zDiff >= 0 ? "+" : ""}${zDiff.toFixed(2)}</span>` : ""}
+              </div>
+              <div class="verdict-meter" aria-hidden="true">
+                <div class="verdict-meter-win" style="width:${bWinCats + bLoseCats ? winPct : 50}%;"></div>
+                <div class="verdict-meter-loss" style="width:${bWinCats + bLoseCats ? lossPct : 50}%;"></div>
+              </div>
+              <div class="verdict-chips">
+                ${gainChips.slice(0, 4).map((x) => `<span class="pill pill-green">B+ ${esc(x)}</span>`).join("")}
+                ${lossChips.slice(0, 4).map((x) => `<span class="pill pill-red">A+ ${esc(x)}</span>`).join("")}
+              </div>
+            </div>
+            <span class="pill ${bWinCats > bLoseCats ? "pill-green" : bWinCats < bLoseCats ? "pill-red" : "pill-amber"}">${verdictLabel}</span>
+          </div>
+          ${sideAPlayers.length !== sideBPlayers.length && sideAPlayers.length > 0 && sideBPlayers.length > 0
+            ? `<div style="margin-top:10px;padding:9px 12px;border-radius:10px;background:rgba(245,158,11,0.1);border:1px solid rgba(245,158,11,0.35);font-size:0.8rem;color:#fde68a;">⚠️ <strong>${sideAPlayers.length} 換 ${sideBPlayers.length}</strong> 不等量比較：人數較多的一方將需釋出多餘名額，建議將補進的 FA 一起加入人數較少方評估。</div>`
+            : ""}
+          <div class="table-wrap" style="margin-top:12px;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th class="align-left">比項</th>
+                  <th>方案 A（${sideAPlayers.length} 人）</th>
+                  <th>方案 B（${sideBPlayers.length} 人）</th>
+                  <th>B vs A 淨差</th>
+                </tr>
+              </thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+          </div>
+        </section>` : `<section class="panel" style="margin-top:16px;text-align:center;color:var(--text-muted);padding:24px;">請於上方搜尋框加入球員（例如 <strong>Nikola Jokic</strong> vs <strong>Stephen Curry</strong>）即可開始加權比對並產生可分享連結。</section>`}
+    `;
+  }
+
   function renderTradeCalculator(analytics) {
     const { teams } = state.data;
     const rules = getLeagueRules();
@@ -5031,7 +5235,10 @@
         <div>
           <h2 class="section-title">⚖️ 加權 ${rules.catLabel} 交易試算機${helpTip("支援 1v1、2v1、3v2；命中率以真實出手量（FGM/FGA、FTM/FTA）加權重算，並可套用 Punt 策略。")}</h2>
         </div>
-        <button class="btn" id="clearTradeBtn">清除所有勾選</button>
+        <div class="flex-wrap-gap">
+          <button type="button" class="btn btn-primary" id="copyTradeShareBtn" ${hasSelection ? "" : "disabled"}>🔗 複製分析連結</button>
+          <button class="btn" id="clearTradeBtn">清除所有勾選</button>
+        </div>
       </div>
 
       ${tradeFinderHtml}
@@ -7664,7 +7871,106 @@
     document.getElementById("clearTradeBtn")?.addEventListener("click", () => {
       state.tradeSendA.clear();
       state.tradeSendB.clear();
+      if (window.location.hash.startsWith("#cmp=")) {
+        window.history?.replaceState?.({}, "", `${window.location.pathname}${window.location.search}`);
+      }
       render();
+    });
+    const shareCompareIds = (sideAIds, sideBIds, toastMsg) => {
+      const hash = encodeCompareHash({ sideAIds, sideBIds, puntCats: [...state.tradePuntCats] });
+      if (!hash) {
+        showToast("請至少加入一位擁有 Yahoo ID 的球員再分享");
+        return;
+      }
+      const nextUrl = `${window.location.pathname}${window.location.search}${hash}`;
+      try { window.history?.replaceState?.({}, "", nextUrl); } catch {}
+      copyTextToClipboard(`${window.location.origin}${nextUrl}`, toastMsg);
+    };
+    document.getElementById("copyTradeShareBtn")?.addEventListener("click", () => {
+      const tA = getTeamById(state.tradeTeamAId);
+      const tB = getTeamById(state.tradeTeamBId);
+      const idsA = (tA?.roster || []).filter((p) => state.tradeSendA.has(p.player) && p.yahooId).map((p) => String(p.yahooId));
+      const idsB = (tB?.roster || []).filter((p) => state.tradeSendB.has(p.player) && p.yahooId).map((p) => String(p.yahooId));
+      shareCompareIds(idsA, idsB, "已複製交易試算分享連結！");
+    });
+    document.getElementById("copyCompareShareBtn")?.addEventListener("click", () => {
+      const pool = getFreeComparePool();
+      const byName = new Map(pool.map((p) => [String(p.player || ""), p]));
+      const idsA = [...state.freeCompareA].map((nm) => byName.get(nm)?.yahooId).filter(Boolean).map(String);
+      const idsB = [...state.freeCompareB].map((nm) => byName.get(nm)?.yahooId).filter(Boolean).map(String);
+      shareCompareIds(idsA, idsB, "已複製球員／交易比較分享連結！");
+    });
+    document.getElementById("clearFreeCmpBtn")?.addEventListener("click", () => {
+      state.freeCompareA.clear();
+      state.freeCompareB.clear();
+      if (window.location.hash.startsWith("#cmp=")) {
+        window.history?.replaceState?.({}, "", `${window.location.pathname}${window.location.search}`);
+      }
+      render();
+    });
+    root.querySelectorAll("[data-fcmp-remove]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const raw = String(btn.dataset.fcmpRemove || "");
+        const sep = raw.indexOf("|");
+        if (sep < 0) return;
+        const side = raw.slice(0, sep);
+        const nm = raw.slice(sep + 1);
+        (side === "A" ? state.freeCompareA : state.freeCompareB).delete(nm);
+        render();
+      });
+    });
+    [["A", "freeCmpSearchA", "freeCmpDropA"], ["B", "freeCmpSearchB", "freeCmpDropB"]].forEach(([side, inputId, dropId]) => {
+      const inp = document.getElementById(inputId);
+      const drop = document.getElementById(dropId);
+      if (!inp || !drop) return;
+      const pool = getFreeComparePool();
+      const targetSet = side === "A" ? state.freeCompareA : state.freeCompareB;
+      const renderCmpDrop = (qRaw) => {
+        const q = String(qRaw || "").trim().toLowerCase();
+        if (!q) { drop.hidden = true; return; }
+        const matches = pool
+          .filter((p) => {
+            const nm = String(p.player || "");
+            if (!nm || targetSet.has(nm)) return false;
+            return nm.toLowerCase().includes(q)
+              || String(p.nbaTeam || "").toLowerCase().includes(q)
+              || String(p.player || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().includes(q);
+          })
+          .slice(0, 8);
+        if (!matches.length) {
+          drop.innerHTML = `<div class="gs-empty">找不到符合「${esc(qRaw)}」的球員</div>`;
+          drop.hidden = false;
+          return;
+        }
+        drop.innerHTML = matches.map((p) => `
+          <button type="button" class="gs-item" data-fcmp-add="${side}|${esc(p.player)}">
+            <div><strong>${esc(p.player)}</strong> <span class="muted-xs">${esc(p.nbaTeam || "")} · ${esc(p.positions || "")}</span></div>
+            <span class="pill pill-slate">#${p.rank ?? "—"}</span>
+          </button>`).join("");
+        drop.hidden = false;
+        drop.querySelectorAll("[data-fcmp-add]").forEach((optBtn) => {
+          optBtn.addEventListener("click", () => {
+            const raw = String(optBtn.dataset.fcmpAdd || "");
+            const sep = raw.indexOf("|");
+            if (sep < 0) return;
+            const s = raw.slice(0, sep);
+            const nm = raw.slice(sep + 1);
+            const dst = s === "A" ? state.freeCompareA : state.freeCompareB;
+            if (dst.size >= 6) {
+              showToast("單邊最多比較 6 位球員");
+              return;
+            }
+            dst.add(nm);
+            drop.hidden = true;
+            render();
+          });
+        });
+      };
+      let composing = false;
+      inp.addEventListener("compositionstart", () => { composing = true; });
+      inp.addEventListener("compositionend", (e) => { composing = false; renderCmpDrop(e.target.value); });
+      inp.addEventListener("input", (e) => { if (!composing && !e.isComposing) renderCmpDrop(e.target.value); });
+      inp.addEventListener("focus", (e) => { if (e.target.value.trim()) renderCmpDrop(e.target.value); });
     });
 
     // Rosters & Player Rankings
@@ -8526,120 +8832,63 @@
       applyLeagueOwnershipOverlay();
     }
     rebuildPlayerLookups();
+    if (state.pendingCompareHash) {
+      applyPendingCompareHash();
+      return;
+    }
     // Refresh #appRoot only if not currently blocked waiting on analytics
     if (state.activeTab !== "analytics") render();
     const searchInput = document.getElementById("globalPlayerSearch");
     if (searchInput && searchInput.value.trim()) searchInput.dispatchEvent(new Event("input"));
   }
 
-  function loadCustomRosterNames() {
-    try {
-      const raw = localStorage.getItem(CUSTOM_ROSTER_KEY);
-      if (!raw) return [];
-      const arr = JSON.parse(raw);
-      return Array.isArray(arr) ? arr.map((s) => String(s || "").trim()).filter(Boolean).slice(0, 30) : [];
-    } catch {
-      return [];
-    }
-  }
+  function applyPendingCompareHash() {
+    const parsed = state.pendingCompareHash;
+    if (!parsed) return;
+    const pool = state.baseDatasets.allPlayers?.players || state.allPlayers?.players || [];
+    if (!pool.length) return;
+    state.pendingCompareHash = null;
+    const byId = new Map(pool.filter((p) => p.yahooId).map((p) => [String(p.yahooId), p]));
+    const playersA = (parsed.sideAIds || []).map((id) => byId.get(String(id))).filter(Boolean);
+    const playersB = (parsed.sideBIds || []).map((id) => byId.get(String(id))).filter(Boolean);
+    if (!playersA.length && !playersB.length) return;
 
-  function saveCustomRosterNames(names) {
-    const clean = [];
-    const seen = new Set();
-    for (const raw of names || []) {
-      const nm = String(raw || "").trim();
-      const key = nm.toLowerCase();
-      if (!nm || seen.has(key)) continue;
-      seen.add(key);
-      clean.push(nm);
-      if (clean.length >= 30) break;
-    }
-    try { localStorage.setItem(CUSTOM_ROSTER_KEY, JSON.stringify(clean)); } catch {}
-    return clean;
-  }
+    state.freeCompareA = new Set(playersA.map((p) => p.player));
+    state.freeCompareB = new Set(playersB.map((p) => p.player));
+    state.tradePuntCats = new Set(parsed.puntCats || []);
 
-  function normalizePlayerMatchKey(raw) {
-    return String(raw || "")
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .replace(/[^a-z0-9\s]/g, " ")
-      .replace(/\s+/g, " ")
-      .trim();
-  }
-
-  function stripNameSuffix(norm) {
-    return String(norm || "").replace(/\s+(?:jr|sr|ii|iii|iv|v)$/i, "").trim();
-  }
-
-  function matchPlayersFromPool(rawNames, pool) {
-    const list = Array.isArray(pool) ? pool : [];
-    const exactMap = new Map();
-    const nosufMap = new Map();
-    for (const p of list) {
-      const nk = normalizePlayerMatchKey(p.player);
-      if (!nk) continue;
-      if (!exactMap.has(nk)) exactMap.set(nk, p);
-      const ns = stripNameSuffix(nk);
-      if (ns && !nosufMap.has(ns)) nosufMap.set(ns, p);
-    }
-    const matched = [];
-    const unmatched = [];
-    const seenIds = new Set();
-    for (const raw of rawNames || []) {
-      const label = String(raw || "").trim();
-      if (!label) continue;
-      const nk = normalizePlayerMatchKey(label);
-      if (!nk) continue;
-      let hit = exactMap.get(nk) || nosufMap.get(stripNameSuffix(nk)) || null;
-      if (!hit && nk.length >= 4) {
-        const cands = list.filter((p) => normalizePlayerMatchKey(p.player).includes(nk));
-        if (cands.length === 1) hit = cands[0];
-      }
-      if (hit) {
-        const dedupKey = hit.yahooId ? `id:${hit.yahooId}` : `nm:${normalizePlayerMatchKey(hit.player)}`;
-        if (!seenIds.has(dedupKey)) {
-          seenIds.add(dedupKey);
-          matched.push(hit);
+    const rules = getLeagueRules();
+    let matchedLeagueTeams = false;
+    if (!rules.isUniversal && (state.data?.teams || []).length >= 2) {
+      const findTeamId = (p) => {
+        for (const t of state.data.teams) {
+          if ((t.roster || []).some((rp) => (p.yahooId && rp.yahooId && String(rp.yahooId) === String(p.yahooId)) || rp.player === p.player)) {
+            return t.id;
+          }
         }
-      } else {
-        unmatched.push(label);
+        return null;
+      };
+      const tIdsA = [...new Set(playersA.map(findTeamId))];
+      const tIdsB = [...new Set(playersB.map(findTeamId))];
+      const validA = !playersA.length || (tIdsA.length === 1 && tIdsA[0] != null);
+      const validB = !playersB.length || (tIdsB.length === 1 && tIdsB[0] != null);
+      const distinct = !playersA.length || !playersB.length || tIdsA[0] !== tIdsB[0];
+      if (validA && validB && distinct && (tIdsA[0] != null || tIdsB[0] != null)) {
+        if (tIdsA[0] != null) state.tradeTeamAId = tIdsA[0];
+        if (tIdsB[0] != null) state.tradeTeamBId = tIdsB[0];
+        state.tradeSendA = new Set(playersA.map((p) => p.player));
+        state.tradeSendB = new Set(playersB.map((p) => p.player));
+        matchedLeagueTeams = true;
       }
     }
-    return { matched, unmatched };
-  }
-
-  function aggregateRosterAvgStats(roster) {
-    const totals = { fgm: 0, fga: 0, ftm: 0, fta: 0, tpm: 0, pts: 0, reb: 0, ast: 0, st: 0, blk: 0, to: 0 };
-    for (const p of roster || []) {
-      const a = p.avg || p;
-      totals.fgm += Number(a.fgm) || 0;
-      totals.fga += Number(a.fga) || 0;
-      totals.ftm += Number(a.ftm) || 0;
-      totals.fta += Number(a.fta) || 0;
-      totals.tpm += Number(a.tpm) || 0;
-      totals.pts += Number(a.pts) || 0;
-      totals.reb += Number(a.reb) || 0;
-      totals.ast += Number(a.ast) || 0;
-      totals.st += Number(a.st) || 0;
-      totals.blk += Number(a.blk) || 0;
-      totals.to += Number(a.to) || 0;
+    if (!rules.isUniversal && !matchedLeagueTeams) {
+      const uData = buildUniversalNbaLeagueData();
+      applyLoadedLeagueData(UNIVERSAL_LEAGUE_ID, uData, null, false);
     }
-    return {
-      fgm: Number(totals.fgm.toFixed(1)),
-      fga: Number(totals.fga.toFixed(1)),
-      fgPct: totals.fga > 0 ? Number((totals.fgm / totals.fga).toFixed(3)) : 0,
-      ftm: Number(totals.ftm.toFixed(1)),
-      fta: Number(totals.fta.toFixed(1)),
-      ftPct: totals.fta > 0 ? Number((totals.ftm / totals.fta).toFixed(3)) : 0,
-      tpm: Number(totals.tpm.toFixed(1)),
-      pts: Number(totals.pts.toFixed(1)),
-      reb: Number(totals.reb.toFixed(1)),
-      ast: Number(totals.ast.toFixed(1)),
-      st: Number(totals.st.toFixed(1)),
-      blk: Number(totals.blk.toFixed(1)),
-      to: Number(totals.to.toFixed(1)),
-    };
+    state.activeTab = "analytics";
+    state.analyticsMode = "trade";
+    ensurePlayerAnalytics().then(() => render());
+    render();
   }
 
   function buildUniversalNbaLeagueData() {
@@ -9323,6 +9572,7 @@
     setupGlobalSearch();
 
     try {
+      state.pendingCompareHash = decodeCompareHash(window.location.hash);
       const urlLeagueRaw = (new URLSearchParams(window.location.search).get("league") || "").trim().toLowerCase();
       const urlLeagueId = urlLeagueRaw === UNIVERSAL_LEAGUE_ID
         ? UNIVERSAL_LEAGUE_ID

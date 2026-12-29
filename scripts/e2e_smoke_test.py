@@ -1121,6 +1121,48 @@ def main() -> None:
                 page.set_viewport_size({"width": 1440, "height": 900})
                 print("  [OK] universalNba:baskethub_custom_roster")
 
+                # Sprint 1B: Free player/trade comparator + URL hash (#cmp=) share/restore
+                page.click('#mainTabs button[data-tab="analytics"]')
+                page.wait_for_timeout(160)
+                page.click('#analyticsModeSwitch button[data-amode="trade"]')
+                page.wait_for_timeout(200)
+                if page.locator("#freeCmpSearchA").count() == 0 or page.locator("#freeCmpSearchB").count() == 0:
+                    content_errors.append("[universalNba:free_compare] missing #freeCmpSearchA or #freeCmpSearchB")
+                else:
+                    page.fill("#freeCmpSearchA", "Nikola Jokic")
+                    page.wait_for_timeout(150)
+                    page.locator("#freeCmpDropA [data-fcmp-add]").first.click()
+                    page.wait_for_timeout(180)
+                    page.fill("#freeCmpSearchB", "Stephen Curry")
+                    page.wait_for_timeout(150)
+                    page.locator("#freeCmpDropB [data-fcmp-add]").first.click()
+                    page.wait_for_timeout(220)
+                    verdict_txt = page.inner_text("#appRoot")
+                    if "一句話判讀" not in verdict_txt or "NaN" in verdict_txt:
+                        content_errors.append("[universalNba:free_compare] verdict banner missing or contains NaN")
+                    page.click("#copyCompareShareBtn")
+                    page.wait_for_timeout(160)
+                    saved_hash = page.evaluate("window.location.hash || ''")
+                    if not saved_hash.startswith("#cmp=a:") or "|b:" not in saved_hash:
+                        content_errors.append(f"[universalNba:free_compare] unexpected share hash='{saved_hash}'")
+                    else:
+                        page.goto(f"http://127.0.0.1:{port}/index.html?league=nba{saved_hash}", wait_until="domcontentloaded")
+                        page.wait_for_timeout(600)
+                        restored_txt = page.inner_text("#appRoot")
+                        if (
+                            ("Jokić" not in restored_txt and "Jokic" not in restored_txt)
+                            or "Stephen Curry" not in restored_txt
+                            or "一句話判讀" not in restored_txt
+                        ):
+                            content_errors.append("[universalNba:free_compare] hash restore did not show both players and verdict")
+                    page.set_viewport_size({"width": 390, "height": 844})
+                    page.wait_for_timeout(180)
+                    fc_sw = page.evaluate("document.documentElement.scrollWidth")
+                    if fc_sw > 391:
+                        content_errors.append(f"[universalNba:free_compare:mobile:390x844] horizontal overflow scrollWidth={fc_sw}")
+                    page.set_viewport_size({"width": 1440, "height": 900})
+                    print("  [OK] universalNba:free_compare_url_share")
+
             page.click("#returnDLeagueBtn")
             page.wait_for_timeout(300)
             if page.inner_text("#brandLeagueTitle").strip() != "D-LEAGUE" or "12 隊 H2H 9-Cat" not in page.inner_text("#brandLeagueSub"):
