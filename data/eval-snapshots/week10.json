@@ -1,0 +1,552 @@
+{
+  "week": 10,
+  "season": "2026-27",
+  "capturedAt": "2026-12-29 22:34 (TST)",
+  "scheduleTodayEst": "2026-12-29",
+  "matchups": [
+    {
+      "teamAId": 1,
+      "teamBId": 6,
+      "teamAName": "會長Jason🔩",
+      "teamBName": "MARS",
+      "projectedA": {
+        "fgm": 253.8,
+        "fga": 533.5,
+        "ftm": 143.4,
+        "fta": 176.8,
+        "tpm": 62.8,
+        "pts": 713.8,
+        "reb": 256.2,
+        "ast": 147.3,
+        "st": 47.9,
+        "blk": 22.9,
+        "to": 78.8,
+        "fgPct": 0.4757,
+        "ftPct": 0.8111
+      },
+      "projectedB": {
+        "fgm": 194.06,
+        "fga": 428.99,
+        "ftm": 117.15,
+        "fta": 148.47,
+        "tpm": 67.48,
+        "pts": 573.19,
+        "reb": 170.83,
+        "ast": 145.21,
+        "st": 35.35,
+        "blk": 23.07,
+        "to": 76.68,
+        "fgPct": 0.4524,
+        "ftPct": 0.789
+      },
+      "predictedScoreA": 6,
+      "predictedScoreB": 3,
+      "predictedTies": 0,
+      "predictedWinner": "A",
+      "predictedCatWinners": {
+        "fgPct": "A",
+        "ftPct": "A",
+        "tpm": "B",
+        "pts": "A",
+        "reb": "A",
+        "ast": "A",
+        "st": "A",
+        "blk": "B",
+        "to": "B"
+      }
+    },
+    {
+      "teamAId": 2,
+      "teamBId": 4,
+      "teamAName": "Ball don’t lie",
+      "teamBName": "JANE DOE",
+      "projectedA": {
+        "fgm": 254.42,
+        "fga": 525.93,
+        "ftm": 125.96,
+        "fta": 168.25,
+        "tpm": 61.37,
+        "pts": 695.37,
+        "reb": 245.61,
+        "ast": 156.25,
+        "st": 41.03,
+        "blk": 33.39,
+        "to": 87.04,
+        "fgPct": 0.4838,
+        "ftPct": 0.7486
+      },
+      "projectedB": {
+        "fgm": 227.36,
+        "fga": 497.08,
+        "ftm": 125.76,
+        "fta": 175.0,
+        "tpm": 72.78,
+        "pts": 652.3,
+        "reb": 266.7,
+        "ast": 141.18,
+        "st": 45.12,
+        "blk": 23.8,
+        "to": 77.04,
+        "fgPct": 0.4574,
+        "ftPct": 0.7186
+      },
+      "predictedScoreA": 5,
+      "predictedScoreB": 4,
+      "predictedTies": 0,
+      "predictedWinner": "A",
+      "predictedCatWinners": {
+        "fgPct": "A",
+        "ftPct": "A",
+        "tpm": "B",
+        "pts": "A",
+        "reb": "B",
+        "ast": "A",
+        "st": "B",
+        "blk": "A",
+        "to": "B"
+      }
+    },
+    {
+      "teamAId": 3,
+      "teamBId": 12,
+      "teamAName": "Booker能吧",
+      "teamBName": "鵝城縣長馬邦德",
+      "projectedA": {
+        "fgm": 235.1,
+        "fga": 502.5,
+        "ftm": 112.5,
+        "fta": 145.7,
+        "tpm": 61.0,
+        "pts": 643.2,
+        "reb": 240.6,
+        "ast": 146.1,
+        "st": 45.1,
+        "blk": 26.4,
+        "to": 84.0,
+        "fgPct": 0.4679,
+        "ftPct": 0.7721
+      },
+      "projectedB": {
+        "fgm": 261.1,
+        "fga": 579.9,
+        "ftm": 127.8,
+        "fta": 150.3,
+        "tpm": 89.1,
+        "pts": 739.1,
+        "reb": 214.0,
+        "ast": 165.2,
+        "st": 36.0,
+        "blk": 23.3,
+        "to": 97.2,
+        "fgPct": 0.4503,
+        "ftPct": 0.8503
+      },
+      "predictedScoreA": 5,
+      "predictedScoreB": 4,
+      "predictedTies": 0,
+      "predictedWinner": "A",
+      "predictedCatWinners": {
+        "fgPct": "A",
+        "ftPct": "B",
+        "tpm": "B",
+        "pts": "B",
+        "reb": "A",
+        "ast": "B",
+        "st": "A",
+        "blk": "A",
+        "to": "A"
+      }
+    },
+    {
+      "teamAId": 5,
+      "teamBId": 10,
+      "teamAName": "Safe Chess",
+      "teamBName": "結束バンド",
+      "projectedA": {
+        "fgm": 190.7,
+        "fga": 399.5,
+        "ftm": 86.7,
+        "fta": 110.8,
+        "tpm": 53.9,
+        "pts": 520.8,
+        "reb": 193.5,
+        "ast": 117.3,
+        "st": 32.9,
+        "blk": 26.4,
+        "to": 62.5,
+        "fgPct": 0.4773,
+        "ftPct": 0.7825
+      },
+      "projectedB": {
+        "fgm": 216.5,
+        "fga": 473.3,
+        "ftm": 101.5,
+        "fta": 122.0,
+        "tpm": 81.4,
+        "pts": 614.6,
+        "reb": 207.0,
+        "ast": 178.5,
+        "st": 46.2,
+        "blk": 18.4,
+        "to": 85.6,
+        "fgPct": 0.4574,
+        "ftPct": 0.832
+      },
+      "predictedScoreA": 3,
+      "predictedScoreB": 6,
+      "predictedTies": 0,
+      "predictedWinner": "B",
+      "predictedCatWinners": {
+        "fgPct": "A",
+        "ftPct": "B",
+        "tpm": "B",
+        "pts": "B",
+        "reb": "B",
+        "ast": "B",
+        "st": "B",
+        "blk": "A",
+        "to": "A"
+      }
+    },
+    {
+      "teamAId": 7,
+      "teamBId": 9,
+      "teamAName": "一哭二鬧三上優雅",
+      "teamBName": "新波瀬輔",
+      "projectedA": {
+        "fgm": 172.86,
+        "fga": 377.29,
+        "ftm": 79.11,
+        "fta": 101.51,
+        "tpm": 50.89,
+        "pts": 477.4,
+        "reb": 187.62,
+        "ast": 154.06,
+        "st": 36.9,
+        "blk": 15.93,
+        "to": 70.33,
+        "fgPct": 0.4581,
+        "ftPct": 0.7793
+      },
+      "projectedB": {
+        "fgm": 242.58,
+        "fga": 505.51,
+        "ftm": 130.99,
+        "fta": 170.86,
+        "tpm": 65.58,
+        "pts": 680.32,
+        "reb": 212.57,
+        "ast": 161.59,
+        "st": 38.35,
+        "blk": 25.94,
+        "to": 83.16,
+        "fgPct": 0.4799,
+        "ftPct": 0.7666
+      },
+      "predictedScoreA": 2,
+      "predictedScoreB": 7,
+      "predictedTies": 0,
+      "predictedWinner": "B",
+      "predictedCatWinners": {
+        "fgPct": "B",
+        "ftPct": "A",
+        "tpm": "B",
+        "pts": "B",
+        "reb": "B",
+        "ast": "B",
+        "st": "B",
+        "blk": "B",
+        "to": "A"
+      }
+    },
+    {
+      "teamAId": 8,
+      "teamBId": 11,
+      "teamAName": "我只有七塊錢",
+      "teamBName": "謙卑的鐵匠",
+      "projectedA": {
+        "fgm": 268.51,
+        "fga": 576.81,
+        "ftm": 114.14,
+        "fta": 143.52,
+        "tpm": 97.68,
+        "pts": 748.54,
+        "reb": 210.49,
+        "ast": 156.82,
+        "st": 55.27,
+        "blk": 28.3,
+        "to": 86.11,
+        "fgPct": 0.4655,
+        "ftPct": 0.7952
+      },
+      "projectedB": {
+        "fgm": 248.2,
+        "fga": 512.1,
+        "ftm": 105.0,
+        "fta": 131.5,
+        "tpm": 78.7,
+        "pts": 680.4,
+        "reb": 267.6,
+        "ast": 152.7,
+        "st": 46.8,
+        "blk": 27.1,
+        "to": 82.5,
+        "fgPct": 0.4847,
+        "ftPct": 0.7985
+      },
+      "predictedScoreA": 5,
+      "predictedScoreB": 4,
+      "predictedTies": 0,
+      "predictedWinner": "A",
+      "predictedCatWinners": {
+        "fgPct": "B",
+        "ftPct": "B",
+        "tpm": "A",
+        "pts": "A",
+        "reb": "B",
+        "ast": "A",
+        "st": "A",
+        "blk": "A",
+        "to": "B"
+      }
+    }
+  ],
+  "nextManUp": [
+    {
+      "injuredStar": "Chet Holmgren",
+      "nbaTeam": "OKC",
+      "backupPlayer": "Isaiah Hartenstein",
+      "yahooId": "5856",
+      "baselineMpg": 27.4,
+      "baselinePts": 8.6,
+      "isAvailable": false
+    },
+    {
+      "injuredStar": "Chet Holmgren",
+      "nbaTeam": "OKC",
+      "backupPlayer": "Kenrich Williams",
+      "yahooId": "6076",
+      "baselineMpg": 23.43,
+      "baselinePts": 8.7,
+      "isAvailable": true
+    },
+    {
+      "injuredStar": "Tyrese Haliburton",
+      "nbaTeam": "IND",
+      "backupPlayer": "Andrew Nembhard",
+      "yahooId": "6721",
+      "baselineMpg": 32.17,
+      "baselinePts": 12.5,
+      "isAvailable": false
+    },
+    {
+      "injuredStar": "Tyrese Haliburton",
+      "nbaTeam": "IND",
+      "backupPlayer": "Aaron Nesmith",
+      "yahooId": "6406",
+      "baselineMpg": 29.03,
+      "baselinePts": 13.6,
+      "isAvailable": false
+    },
+    {
+      "injuredStar": "Franz Wagner",
+      "nbaTeam": "ORL",
+      "backupPlayer": "Desmond Bane",
+      "yahooId": "6422",
+      "baselineMpg": 34.1,
+      "baselinePts": 19.8,
+      "isAvailable": false
+    },
+    {
+      "injuredStar": "Franz Wagner",
+      "nbaTeam": "ORL",
+      "backupPlayer": "Tristan da Silva",
+      "yahooId": "10275",
+      "baselineMpg": 30.47,
+      "baselinePts": 14.1,
+      "isAvailable": false
+    },
+    {
+      "injuredStar": "Kyrie Irving",
+      "nbaTeam": "DAL",
+      "backupPlayer": "Walter Clayton Jr.",
+      "yahooId": "10461",
+      "baselineMpg": 15.97,
+      "baselinePts": 6.9,
+      "isAvailable": true
+    },
+    {
+      "injuredStar": "Kyrie Irving",
+      "nbaTeam": "DAL",
+      "backupPlayer": "Cooper Flagg",
+      "yahooId": "10468",
+      "baselineMpg": 35.33,
+      "baselinePts": 27.6,
+      "isAvailable": false
+    }
+  ],
+  "buyLow": [
+    {
+      "player": "Josh Hart",
+      "yahooId": "5843",
+      "curFg": 0.392,
+      "carFg": 0.487,
+      "fgDelta": -9.5,
+      "devScore": -8.52
+    },
+    {
+      "player": "Aaron Gordon",
+      "yahooId": "5295",
+      "curFg": 0.414,
+      "carFg": 0.537,
+      "fgDelta": -12.3,
+      "devScore": -8.52
+    },
+    {
+      "player": "Myles Turner",
+      "yahooId": "5471",
+      "curFg": 0.394,
+      "carFg": 0.486,
+      "fgDelta": -9.2,
+      "devScore": -8.27
+    },
+    {
+      "player": "Andrew Nembhard",
+      "yahooId": "6721",
+      "curFg": 0.379,
+      "carFg": 0.46,
+      "fgDelta": -8.1,
+      "devScore": -7.79
+    },
+    {
+      "player": "Joel Embiid",
+      "yahooId": "5294",
+      "curFg": 0.409,
+      "carFg": 0.5,
+      "fgDelta": -9.1,
+      "devScore": -7.73
+    },
+    {
+      "player": "Rui Hachimura",
+      "yahooId": "6171",
+      "curFg": 0.448,
+      "carFg": 0.52,
+      "fgDelta": -7.2,
+      "devScore": -7.21
+    },
+    {
+      "player": "John Collins",
+      "yahooId": "5832",
+      "curFg": 0.498,
+      "carFg": 0.535,
+      "fgDelta": -3.7,
+      "devScore": -7.06
+    },
+    {
+      "player": "Naz Reid",
+      "yahooId": "6253",
+      "curFg": 0.401,
+      "carFg": 0.466,
+      "fgDelta": -6.5,
+      "devScore": -7.0
+    },
+    {
+      "player": "Shai Gilgeous-Alexander",
+      "yahooId": "6022",
+      "curFg": 0.464,
+      "carFg": 0.535,
+      "fgDelta": -7.1,
+      "devScore": -6.89
+    },
+    {
+      "player": "Jonathan Kuminga",
+      "yahooId": "6549",
+      "curFg": 0.454,
+      "carFg": 0.496,
+      "fgDelta": -4.2,
+      "devScore": -6.54
+    }
+  ],
+  "sellHigh": [
+    {
+      "player": "Ziaire Williams",
+      "yahooId": "6552",
+      "curFg": 0.511,
+      "carFg": 0.411,
+      "fgDelta": 10.0,
+      "devScore": 8.37
+    },
+    {
+      "player": "Moussa Diabaté",
+      "yahooId": "6733",
+      "curFg": 0.634,
+      "carFg": 0.616,
+      "fgDelta": 1.8,
+      "devScore": 5.66
+    },
+    {
+      "player": "Kyshawn George",
+      "yahooId": "10272",
+      "curFg": 0.471,
+      "carFg": 0.409,
+      "fgDelta": 6.2,
+      "devScore": 5.61
+    },
+    {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "curFg": 0.495,
+      "carFg": 0.455,
+      "fgDelta": 4.0,
+      "devScore": 5.59
+    },
+    {
+      "player": "Alperen Şengün",
+      "yahooId": "6558",
+      "curFg": 0.558,
+      "carFg": 0.518,
+      "fgDelta": 4.0,
+      "devScore": 5.37
+    },
+    {
+      "player": "Ausar Thompson",
+      "yahooId": "10096",
+      "curFg": 0.527,
+      "carFg": 0.52,
+      "fgDelta": 0.7,
+      "devScore": 5.22
+    },
+    {
+      "player": "Ja Morant",
+      "yahooId": "6164",
+      "curFg": 0.481,
+      "carFg": 0.446,
+      "fgDelta": 3.5,
+      "devScore": 4.91
+    },
+    {
+      "player": "Tari Eason",
+      "yahooId": "6707",
+      "curFg": 0.506,
+      "carFg": 0.452,
+      "fgDelta": 5.4,
+      "devScore": 4.56
+    },
+    {
+      "player": "Dillon Brooks",
+      "yahooId": "5858",
+      "curFg": 0.49,
+      "carFg": 0.43,
+      "fgDelta": 6.0,
+      "devScore": 3.52
+    },
+    {
+      "player": "Alex Caruso",
+      "yahooId": "5754",
+      "curFg": 0.457,
+      "carFg": 0.454,
+      "fgDelta": 0.3,
+      "devScore": 3.21
+    }
+  ]
+}

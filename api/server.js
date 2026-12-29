@@ -675,6 +675,10 @@ app.use("/data", (_req, res) => {
   res.status(404).json({ error: "NOT_FOUND", message: "Data file not found." });
 });
 
+app.get("/nba", (_req, res) => {
+  return res.redirect(302, "/?league=nba");
+});
+
 app.get("/l/:leagueId", (req, res) => {
   const leagueId = String(req.params.leagueId || "").trim();
   if (/^\d{1,10}$/.test(leagueId)) {

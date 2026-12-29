@@ -99,6 +99,14 @@ jobs:
       - name: Run weekly ops report & snapshot generator
         run: python scripts/weekly_ops.py --mode "${{ steps.mode.outputs.effective }}"
 
+      - name: Run prediction backtest snapshot / evaluation
+        run: |
+          if [ "${{ steps.mode.outputs.effective }}" = "rollover" ]; then
+            python scripts/eval_predictions.py --mode evaluate
+          else
+            python scripts/eval_predictions.py --mode snapshot
+          fi
+
       - name: Run TONY strict data audit gate
         run: python scripts/audit_data.py --strict
 

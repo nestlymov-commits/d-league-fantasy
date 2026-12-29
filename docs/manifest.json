@@ -1,7 +1,7 @@
 {
-  "name": "D-League Fantasy Basketball",
-  "short_name": "D-League",
-  "description": "Yahoo Fantasy Basketball D-League（2026–27 賽季）12 隊 H2H 9-Cat 今日 GM 戰情室、賽前傷兵速報、週日結算預測與策略分析工具。",
+  "name": "BasketHub — NBA Fantasy 戰情室",
+  "short_name": "BasketHub",
+  "description": "免費中文 NBA Fantasy 全方位戰情室：全 NBA 744 球員 Z-Score、賽前傷兵與盤口 O/U、私人聯盟自訂陣容與公開 Yahoo 聯盟一鍵匯入。",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
