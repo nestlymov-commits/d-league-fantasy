@@ -5211,8 +5211,8 @@
             <div class="player-cell">
               ${playerAvatar(p.player, p.nbaTeam, "sm")}
               <div>
-                <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                  ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill pill-amber">${esc(p.status)}</span>` : ""}
+                <div style="font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                  ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill pill-amber">${esc(p.status)}</span>` : ""}${renderGameEnvBadges(p.nbaTeam)}
                 </div>
                 <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank}${playerExtLinks(p.player, p.yahooId)}</div>
               </div>
@@ -5241,7 +5241,7 @@
 
       const gridRows = grid.teams.map((r) => `
         <tr>
-          <td class="align-left"><div style="display:flex;align-items:center;gap:7px;">${playerAvatar(r.team, r.team, "sm")}<strong>${esc(r.team)}</strong></div></td>
+          <td class="align-left"><div style="display:flex;align-items:center;gap:7px;flex-wrap:wrap;">${playerAvatar(r.team, r.team, "sm")}<strong>${esc(r.team)}</strong>${state.schedWeekMode === "current" ? renderGameEnvBadges(r.team) : ""}</div></td>
           <td class="num"><strong style="color:${r.games >= 4 ? "#34d399" : r.games <= 2 ? "#fb7185" : "inherit"};">${r.games}</strong></td>
           <td class="num"><span class="pill ${r.remGames >= 3 ? "pill-green" : r.remGames <= 1 ? "pill-slate" : "pill-blue"}">${r.remGames}</span></td>
           <td class="num">${r.lightGames > 0 ? `<span class="pill pill-amber">${r.lightGames}</span>` : "0"}</td>
@@ -5296,7 +5296,7 @@
           <div class="section-head">
             <div>
               <h3 class="section-title">🔥 本週剩餘最佳 Streaming FA 推薦榜（Top ${streamers.length}）</h3>
-              <p class="section-sub">綜合「本週剩餘場數 + 輕賽日（≤6 場，先發不卡位）+ B2B 連戰 + Yahoo 排名」排序，幫你把${rules.maxMoves === null ? "每週撿人" : `每週 ${esc(rules.maxMovesLabel)} 撿人`}配額用到極致！</p>
+              <p class="section-sub">綜合「本週剩餘場數 + 輕賽日（≤6 場，先發不卡位）+ B2B 連戰 + Yahoo 排名」排序，並標註今日 ESPN 盤口高分（🔥 O/U）與大讓分風險（⚠️ 分差），幫你把${rules.maxMoves === null ? "每週撿人" : `每週 ${esc(rules.maxMovesLabel)} 撿人`}配額用到極致！</p>
             </div>
             <span class="pill pill-blue">賽程基準（EST）：${esc(sched.todayEst)}</span>
           </div>
