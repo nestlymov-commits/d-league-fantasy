@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29 09:52 (TST)",
+  "updatedAt": "2026-12-29 10:53 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
   "slateProgress": {
     "total": 4,
     "finished": 0,
-    "live": 2,
-    "upcoming": 2,
-    "label": "12/28 GAMES · 2 進行中 / 共 4 場"
+    "live": 3,
+    "upcoming": 1,
+    "label": "12/28 GAMES · 3 進行中 / 共 4 場"
   },
   "playingTeams": [
     "BOS",
@@ -27,9 +27,9 @@
       "home": "TOR",
       "tipoffTst": "12/29 08:30",
       "state": "in",
-      "detail": "Halftime",
-      "awayScore": "52",
-      "homeScore": "55",
+      "detail": "2:59 - 4th",
+      "awayScore": "85",
+      "homeScore": "105",
       "ts": 1798504200.0,
       "gameEnv": null
     },
@@ -39,9 +39,9 @@
       "home": "BOS",
       "tipoffTst": "12/29 09:00",
       "state": "in",
-      "detail": "8:09 - 2nd",
-      "awayScore": "32",
-      "homeScore": "38",
+      "detail": "3:51 - 3rd",
+      "awayScore": "82",
+      "homeScore": "80",
       "ts": 1798506000.0,
       "gameEnv": null
     },
@@ -50,18 +50,12 @@
       "away": "GSW",
       "home": "PHX",
       "tipoffTst": "12/29 10:00",
-      "state": "pre",
-      "detail": "12/28 - 9:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "6:43 - 2nd",
+      "awayScore": "33",
+      "homeScore": "36",
       "ts": 1798509600.0,
-      "gameEnv": {
-        "overUnder": 219.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910210",
@@ -83,24 +77,6 @@
     }
   ],
   "teamGameEnv": {
-    "GSW": {
-      "opponent": "PHX",
-      "isHome": false,
-      "overUnder": 219.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "PHX": {
-      "opponent": "GSW",
-      "isHome": true,
-      "overUnder": 219.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "MIN": {
       "opponent": "DEN",
       "isHome": false,
@@ -1379,9 +1355,25 @@
     "hoverIndexedPlayers": 127,
     "lastNightGames": 12,
     "depthChartsCount": 25,
-    "oddsGamesCount": 2
+    "oddsGamesCount": 1
   },
   "injuries": [
+    {
+      "player": "Rui Hachimura",
+      "yahooId": "6171",
+      "nbaTeam": "DEN",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 143,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/29 10:05",
+      "ts": 1798509900.0,
+      "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+    },
     {
       "player": "Stephen Curry",
       "yahooId": "4612",
@@ -1413,22 +1405,6 @@
       "updatedAt": "12/29 05:23",
       "ts": 1798492980.0,
       "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
-    },
-    {
-      "player": "Rui Hachimura",
-      "yahooId": "6171",
-      "nbaTeam": "DEN",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 143,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 04:06",
-      "ts": 1798488360.0,
-      "comment": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
     },
     {
       "player": "Scottie Barnes",
@@ -3160,6 +3136,16 @@
     }
   ],
   "hoverByPlayer": {
+    "rui hachimura": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/29 10:05",
+        "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+      },
+      "news": []
+    },
     "stephen curry": {
       "pregame": {
         "status": "Out",
@@ -3213,16 +3199,6 @@
           "url": "https://basketball.realgm.com/wiretap/289123/Jonathan-Kuminga-Leaves-Wolves-Loss-With-Shoulder-Injury"
         }
       ]
-    },
-    "rui hachimura": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 04:06",
-        "comment": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
-      },
-      "news": []
     },
     "scottie barnes": {
       "pregame": {
