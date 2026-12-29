@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 15:17 (TST)",
+  "updatedAt": "2026-12-29 15:24 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -114,7 +114,7 @@
       "homeScore": null,
       "ts": 1798592400.0,
       "gameEnv": {
-        "overUnder": 218.5,
+        "overUnder": 217.5,
         "spread": 4.5,
         "absSpread": 4.5,
         "paceTier": "normal",
@@ -270,7 +270,7 @@
     "SAS": {
       "opponent": "MEM",
       "isHome": false,
-      "overUnder": 218.5,
+      "overUnder": 217.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -279,7 +279,7 @@
     "MEM": {
       "opponent": "SAS",
       "isHome": true,
-      "overUnder": 218.5,
+      "overUnder": 217.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -1651,7 +1651,7 @@
     "totalInjuries": 113,
     "playingTodayInjuries": 70,
     "playingTodayRostered": 28,
-    "hoverIndexedPlayers": 133,
+    "hoverIndexedPlayers": 132,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -3485,7 +3485,16 @@
         "updatedAt": "12/29 09:24",
         "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 13:47",
+          "title": "Damian Lillard Upgraded To Questionable For Tuesday Matchup",
+          "summary": "The Portland Trail Blazers upgraded Damian Lillard to questionable for Tuesday's game against the Brooklyn Nets. Lillard has missed the last 14 games with a right calf injury. Lillard is averaging 20.9 points and 4.2 assists on the year. The Blazers are curren",
+          "url": "https://basketball.realgm.com/wiretap/289137/Damian-Lillard-Upgraded-To-Questionable-For-Tuesday-Matchup"
+        }
+      ]
     },
     "luka dončić": {
       "pregame": {
@@ -3497,20 +3506,20 @@
       },
       "news": [
         {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 13:54",
+          "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
+          "summary": "The Los Angeles Lakers upgraded Luka Doncic to questionable ahead of their matchup against the Houston Rockets on Tuesday. Doncic suffered a right quad injury on December 23 and has missed two games. Doncic can only miss ten more games this year before he is n",
+          "url": "https://basketball.realgm.com/wiretap/289138/Luka-Doncic-Upgraded-To-Questionable-Versus-Rockets-On-Tuesday"
+        },
+        {
           "category": "news",
           "source": "RealGM",
           "publishedAt": "12/28 23:14",
           "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
           "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
           "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
         }
       ]
     },
@@ -3559,7 +3568,16 @@
         "updatedAt": "12/29 07:10",
         "comment": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 13:45",
+          "title": "Jalen Johnson To Be Re-Evaluated In 7-10 Days With Sprained Left Ankle",
+          "summary": "Jalen Johnson will be re-evaluated in 7-10 days as he recovers from a sprained left ankle, the Atlanta Hawks announced on Monday. Johnson, who was injured on December 12, has progressed to on-court activities. The team also announced that Aaron Wiggins will be",
+          "url": "https://basketball.realgm.com/wiretap/289136/Jalen-Johnson-To-Be-Re-Evaluated-In-7-10-Days-With-Sprained-Left-Ankle"
+        }
+      ]
     },
     "victor wembanyama": {
       "pregame": {
@@ -3857,7 +3875,16 @@
         "updatedAt": "12/29 07:11",
         "comment": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 13:45",
+          "title": "Jalen Johnson To Be Re-Evaluated In 7-10 Days With Sprained Left Ankle",
+          "summary": "Jalen Johnson will be re-evaluated in 7-10 days as he recovers from a sprained left ankle, the Atlanta Hawks announced on Monday. Johnson, who was injured on December 12, has progressed to on-court activities. The team also announced that Aaron Wiggins will be",
+          "url": "https://basketball.realgm.com/wiretap/289136/Jalen-Johnson-To-Be-Re-Evaluated-In-7-10-Days-With-Sprained-Left-Ankle"
+        }
+      ]
     },
     "mouhamed gueye": {
       "pregame": {
@@ -4387,16 +4414,7 @@
         "updatedAt": "12/27 06:11",
         "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/27 06:14",
-          "title": "Cade Cunningham Out At Least Two More Weeks",
-          "summary": "The Detroit Pistons announced that Cade Cunningham will be out at least two more weeks. Cunningham is recovering from right knee tendinopathy. The Pistons said Cunningham is responding positivley. Cunningham last played on November 22. He's missed Detroit's la",
-          "url": "https://basketball.realgm.com/wiretap/289115/Cade-Cunningham-Out-At-Least-Two-More-Weeks"
-        }
-      ]
+      "news": []
     },
     "darryn peterson": {
       "pregame": {
@@ -4986,19 +5004,6 @@
           "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
           "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
           "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries"
-        }
-      ]
-    },
-    "michael porter jr.": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/28 00:24",
-          "title": "Michael Porter Jr Non-Committal About Future With Pelicans",
-          "summary": "New Orleans Pelicans forward Michael Porter Jr. was back in Brooklyn to face his former team on Saturday. Naturally, Porter was asked about his future with the Pelicans, given he can be a free agent this summer. Porter is taking a wait-and-see approach to what",
-          "url": "https://basketball.realgm.com/wiretap/289117/Michael-Porter-Jr-Non-Committal-About-Future-With-Pelicans"
         }
       ]
     },
