@@ -1,15 +1,39 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 23:59 (TST)",
+  "updatedAt": "2026-12-30 01:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 27,
+  "rosteredHits": 29,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+      "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
+      "publishedAt": "12/30 00:00",
+      "ts": 1798560004.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        },
+        {
+          "player": "Jayson Tatum",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "DeMar DeRozan Gave Up Salary In Buyout From Nuggets",
@@ -100,6 +124,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Toumani Camara: Double-double with six triples",
+      "summary": "Camara posted 24 points (8-20 FG, 6-14 3Pt, 2-2 FT), 11 rebounds and three assists across 37 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/toumani-camara-5987",
+      "publishedAt": "12/29 16:45",
+      "ts": 1798533900.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Toumani Camara",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Devin Booker: Drops 32 points in victory",
+      "summary": "Booker accumulated 32 points (12-19 FG, 5-10 3Pt, 3-4 FT), one rebound, four assists and one steal over 39 minutes during Monday's 110-107 victory over the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+      "publishedAt": "12/29 16:10",
+      "ts": 1798531800.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Devin Booker",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Dejounte Murray: Best scoring effort with Suns",
+      "summary": "Murray amassed 23 points (10-18 FG, 3-6 3Pt), two rebounds, six assists and three steals over 29 minutes during Monday's 110-107 win over Golden State. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
+      "publishedAt": "12/29 16:03",
+      "ts": 1798531380.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Dejounte Murray",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Brandin Podziemski: Connects on three triples",
       "summary": "Podziemski finished with 15 points (6-12 FG, 3-7 3Pt), one assist and one steal in 31 minutes during Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
@@ -130,53 +208,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 3,
           "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Immanuel Quickley: Delivers double-double",
-      "summary": "Quickley finished with 23 points (8-15 FG, 3-8 3Pt, 4-8 FT), four rebounds, 10 assists and two steals over 30 minutes during Monday's 108-95 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "12/29 15:40",
-      "ts": 1798530000.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Immanuel Quickley",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Michael Porter: Limited offensive impact",
-      "summary": "Porter logged 10 points (4-6 FG, 2-3 3Pt) and two assists over 25 minutes during Monday's 108-95 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
-      "publishedAt": "12/29 15:37",
-      "ts": 1798529820.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jeremiah Fears: Leads team in assists",
-      "summary": "Fears ended Monday's 108-95 loss to the Raptors with 14 points (5-12 FG, 0-3 3Pt, 4-5 FT), four rebounds, six assists and one block over 29 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
-      "publishedAt": "12/29 15:27",
-      "ts": 1798529220.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jeremiah Fears",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -722,17 +753,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "A holiday gift idea for every NBA team: Blockbuster trades, better health, a little luck and more",
-      "summary": "With Christmas on the horizon, here's what all 30 teams should be asking for from Santa this year",
-      "url": "https://www.cbssports.com/nba/news/nba-christmas-wish-list-2026/",
-      "publishedAt": "12/24 21:30",
-      "ts": 1798119016.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     }
   ]
 };
