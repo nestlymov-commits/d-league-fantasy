@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 22:50 (TST)",
+  "updatedAt": "2026-12-29 23:54 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -96,7 +96,7 @@
       "homeScore": null,
       "ts": 1798592400.0,
       "gameEnv": {
-        "overUnder": 233.5,
+        "overUnder": 231.5,
         "spread": 1.5,
         "absSpread": 1.5,
         "paceTier": "normal",
@@ -114,9 +114,9 @@
       "homeScore": null,
       "ts": 1798592400.0,
       "gameEnv": {
-        "overUnder": 217.5,
-        "spread": 4.5,
-        "absSpread": 4.5,
+        "overUnder": 218.5,
+        "spread": 3.5,
+        "absSpread": 3.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -252,7 +252,7 @@
     "MIA": {
       "opponent": "DAL",
       "isHome": false,
-      "overUnder": 233.5,
+      "overUnder": 231.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
@@ -261,7 +261,7 @@
     "DAL": {
       "opponent": "MIA",
       "isHome": true,
-      "overUnder": 233.5,
+      "overUnder": 231.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
@@ -270,18 +270,18 @@
     "SAS": {
       "opponent": "MEM",
       "isHome": false,
-      "overUnder": 217.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
+      "overUnder": 218.5,
+      "spread": 3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "MEM": {
       "opponent": "SAS",
       "isHome": true,
-      "overUnder": 217.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
+      "overUnder": 218.5,
+      "spread": 3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -1651,7 +1651,7 @@
     "totalInjuries": 113,
     "playingTodayInjuries": 70,
     "playingTodayRostered": 28,
-    "hoverIndexedPlayers": 132,
+    "hoverIndexedPlayers": 131,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -2789,9 +2789,25 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": false,
-      "updatedAt": "12/29 12:42",
-      "ts": 1798519320.0,
-      "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports."
+      "updatedAt": "12/29 23:42",
+      "ts": 1798558920.0,
+      "comment": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes."
+    },
+    {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "nbaTeam": "GSW",
+      "positions": "PG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 4,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 23:23",
+      "ts": 1798557780.0,
+      "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
     },
     {
       "player": "Rui Hachimura",
@@ -2808,22 +2824,6 @@
       "updatedAt": "12/29 10:05",
       "ts": 1798509900.0,
       "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 08:40",
-      "ts": 1798504800.0,
-      "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
     },
     {
       "player": "Jonathan Kuminga",
@@ -3018,6 +3018,54 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Jaylen Clark",
+      "yahooId": "10086",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 362,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 23:28",
+      "ts": 1798558080.0,
+      "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
+    },
+    {
+      "player": "Draymond Green",
+      "yahooId": "5069",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 244,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 23:24",
+      "ts": 1798557840.0,
+      "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
+    },
+    {
+      "player": "Al Horford",
+      "yahooId": "4245",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 248,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 23:23",
+      "ts": 1798557780.0,
+      "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
+    },
+    {
       "player": "Will Richard",
       "yahooId": "10485",
       "nbaTeam": "GSW",
@@ -3026,11 +3074,11 @@
       "teamId": null,
       "isAvailable": true,
       "rank": 268,
-      "status": "Out",
-      "statusAbbr": "O",
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
       "playingToday": false,
-      "updatedAt": "12/29 11:54",
-      "ts": 1798516440.0,
+      "updatedAt": "12/29 23:08",
+      "ts": 1798556880.0,
       "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness."
     },
     {
@@ -3098,22 +3146,6 @@
       "comment": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
     },
     {
-      "player": "Jaylen Clark",
-      "yahooId": "10086",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 362,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 04:11",
-      "ts": 1798488660.0,
-      "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
-    },
-    {
       "player": "Bones Hyland",
       "yahooId": "6568",
       "nbaTeam": "MIN",
@@ -3162,22 +3194,6 @@
       "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
     },
     {
-      "player": "Draymond Green",
-      "yahooId": "5069",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 244,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 12:58",
-      "ts": 1798433880.0,
-      "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
-    },
-    {
       "player": "De'Anthony Melton",
       "yahooId": "6057",
       "nbaTeam": "GSW",
@@ -3192,22 +3208,6 @@
       "updatedAt": "12/28 12:40",
       "ts": 1798432800.0,
       "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
-    },
-    {
-      "player": "Al Horford",
-      "yahooId": "4245",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 248,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 12:38",
-      "ts": 1798432680.0,
-      "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
     },
     {
       "player": "Will Riley",
@@ -3587,16 +3587,7 @@
         "updatedAt": "12/29 07:03",
         "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/28 05:40",
-          "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
-          "summary": "The San Antonio Spurs have ruled out Victor Wembanyama for Sunday's game against the Atlanta Hawks with a sprained left ankle. Wembanyama had been listed as doubtful. Wembanyama was hurt in the Spurs' 93-91 Christmas Day win over the New York Knicks. He rolled",
-          "url": "https://basketball.realgm.com/wiretap/289118/Victor-Wembanyama-Out-Against-Hawks-With-Sprained-Left-Ankle"
-        }
-      ]
+      "news": []
     },
     "kyrie irving": {
       "pregame": {
@@ -3765,7 +3756,16 @@
         "updatedAt": "12/19 08:26",
         "comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 21:49",
+          "title": "Heat Have Shown Interest In Aaron Nesmith",
+          "summary": "The Indiana Pacers were hoping to see several weeks with their roster relatively whole before making decisions on trades. Unfortunately, Tyrese Haliburton went down again with another hamstring strain that will stretch into January. Now, Indiana has to sort ou",
+          "url": "https://basketball.realgm.com/wiretap/289141/Heat-Have-Shown-Interest-In-Aaron-Nesmith"
+        }
+      ]
     },
     "de'aaron fox": {
       "pregame": {
@@ -4269,27 +4269,17 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": false,
-        "updatedAt": "12/29 12:42",
-        "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports."
-      },
-      "news": []
-    },
-    "rui hachimura": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 10:05",
-        "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+        "updatedAt": "12/29 23:42",
+        "comment": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes."
       },
       "news": []
     },
     "stephen curry": {
       "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
         "playingToday": false,
-        "updatedAt": "12/29 08:40",
+        "updatedAt": "12/29 23:23",
         "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
       },
       "news": [
@@ -4310,6 +4300,16 @@
           "url": "https://basketball.realgm.com/wiretap/289127/Stephen-Curry-To-Undergo-MRI-On-Hyperextended-Right-Knee"
         }
       ]
+    },
+    "rui hachimura": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 10:05",
+        "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+      },
+      "news": []
     },
     "jonathan kuminga": {
       "pregame": {
@@ -4365,16 +4365,7 @@
         "updatedAt": "12/28 23:26",
         "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/28 08:50",
-          "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
-          "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
-          "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries"
-        }
-      ]
+      "news": []
     },
     "jusuf nurkić": {
       "pregame": {
@@ -4434,16 +4425,7 @@
         "updatedAt": "12/25 03:06",
         "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
       },
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 00:01",
-          "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
-          "summary": "The Timberwolves forward spoke with CBS Sports about his development, winning without Ant and more",
-          "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/"
-        }
-      ]
+      "news": []
     },
     "dillon brooks": {
       "pregame": {
@@ -4475,12 +4457,42 @@
       },
       "news": []
     },
+    "jaylen clark": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 23:28",
+        "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
+      },
+      "news": []
+    },
+    "draymond green": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 23:24",
+        "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
+      },
+      "news": []
+    },
+    "al horford": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 23:23",
+        "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
+      },
+      "news": []
+    },
     "will richard": {
       "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
         "playingToday": false,
-        "updatedAt": "12/29 11:54",
+        "updatedAt": "12/29 23:08",
         "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness."
       },
       "news": []
@@ -4525,16 +4537,6 @@
       },
       "news": []
     },
-    "jaylen clark": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 04:11",
-        "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
-      },
-      "news": []
-    },
     "bones hyland": {
       "pregame": {
         "status": "Out",
@@ -4565,25 +4567,6 @@
       },
       "news": []
     },
-    "draymond green": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 12:58",
-        "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/28 08:33",
-          "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
-          "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
-          "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It"
-        }
-      ]
-    },
     "de'anthony melton": {
       "pregame": {
         "status": "Out",
@@ -4591,16 +4574,6 @@
         "playingToday": false,
         "updatedAt": "12/28 12:40",
         "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
-      },
-      "news": []
-    },
-    "al horford": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 12:38",
-        "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
       },
       "news": []
     },
@@ -4764,6 +4737,160 @@
       },
       "news": []
     },
+    "demar derozan": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/29 23:00",
+          "title": "DeMar DeRozan Gave Up Salary In Buyout From Nuggets",
+          "summary": "Veteran wing DeMar DeRozan reportedly gave up the remainder of his salary for this in order to secure his release from the Denver Nuggets. DeRozan signed a one-year, veteran minimum deal with the Nuggets this offseason. That deal came with a cap and tax hit of",
+          "url": "https://basketball.realgm.com/wiretap/289142/DeMar-DeRozan-Gave-Up-Salary-In-Buyout-From-Nuggets"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 04:28",
+          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
+          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
+        }
+      ]
+    },
+    "jaylen brown": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 21:55",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        }
+      ]
+    },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 21:55",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/29 04:33",
+          "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
+          "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
+          "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10"
+        }
+      ]
+    },
+    "aaron nesmith": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 21:49",
+          "title": "Heat Have Shown Interest In Aaron Nesmith",
+          "summary": "The Indiana Pacers were hoping to see several weeks with their roster relatively whole before making decisions on trades. Unfortunately, Tyrese Haliburton went down again with another hamstring strain that will stretch into January. Now, Indiana has to sort ou",
+          "url": "https://basketball.realgm.com/wiretap/289141/Heat-Have-Shown-Interest-In-Aaron-Nesmith"
+        }
+      ]
+    },
+    "aaron gordon": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/29 21:34",
+          "title": "Aaron Gordon Open To Being Traded To Playoff Team",
+          "summary": "Veteran forward Aaron Gordon's stay in Los Angeles might not be a long one. Gordon is open to being re-traded by the LA Clippers, as long as he lands with a playoff team. The Clippers acquired Gordon, Zeke Nnaji and future first- and second-round picks for Rui",
+          "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 04:28",
+          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
+          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
+        }
+      ]
+    },
+    "zeke nnaji": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/29 21:34",
+          "title": "Aaron Gordon Open To Being Traded To Playoff Team",
+          "summary": "Veteran forward Aaron Gordon's stay in Los Angeles might not be a long one. Gordon is open to being re-traded by the LA Clippers, as long as he lands with a playoff team. The Clippers acquired Gordon, Zeke Nnaji and future first- and second-round picks for Rui",
+          "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team"
+        }
+      ]
+    },
+    "brandin podziemski": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 15:46",
+          "title": "Brandin Podziemski: Connects on three triples",
+          "summary": "Podziemski finished with 15 points (6-12 FG, 3-7 3Pt), one assist and one steal in 31 minutes during Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
+        }
+      ]
+    },
+    "collin murray-boyles": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 15:43",
+          "title": "Collin Murray-Boyles: Grabs 13 boards in win",
+          "summary": "Murray-Boyles registered 14 points (6-11 FG, 0-1 3Pt, 2-4 FT), 13 rebounds, two assists and two steals across 30 minutes during Monday's 108-95 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585"
+        }
+      ]
+    },
+    "immanuel quickley": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/29 15:40",
+          "title": "Immanuel Quickley: Delivers double-double",
+          "summary": "Quickley finished with 23 points (8-15 FG, 3-8 3Pt, 4-8 FT), four rebounds, 10 assists and two steals over 30 minutes during Monday's 108-95 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
+        }
+      ]
+    },
+    "jeremiah fears": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 15:27",
+          "title": "Jeremiah Fears: Leads team in assists",
+          "summary": "Fears ended Monday's 108-95 loss to the Raptors with 14 points (5-12 FG, 0-3 3Pt, 4-5 FT), four rebounds, six assists and one block over 29 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546"
+        }
+      ]
+    },
     "brandon miller": {
       "pregame": null,
       "news": [
@@ -4774,61 +4901,6 @@
           "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
           "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
           "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10"
-        }
-      ]
-    },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/29 04:33",
-          "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
-          "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
-          "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/28 23:14",
-          "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
-          "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
-          "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
-        }
-      ]
-    },
-    "aaron gordon": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 04:28",
-          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        }
-      ]
-    },
-    "demar derozan": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 04:28",
-          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/29 03:16",
-          "title": "DeMar DeRozan, Nuggets Part Ways On Contract Release",
-          "summary": "DeMar DeRozan and the Denver Nuggets are parting ways through a contract release, sources told ESPN. The move ends DeRozan's time in Denver after 26 games. DeRozan had been away from the Nuggets since last week while the sides worked toward a separation. Denve",
-          "url": "https://basketball.realgm.com/wiretap/289131/DeMar-DeRozan-Nuggets-Part-Ways-On-Contract-Release"
         }
       ]
     },
@@ -4895,71 +4967,6 @@
         }
       ]
     },
-    "yaxel lendeborg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/28 16:58",
-          "title": "Yaxel Lendeborg: Scores 16 points on 20 shots in loss",
-          "summary": "Lendeborg registered 16 points (7-20 FG, 1-7 3Pt, 1-2 FT), four rebounds, four assists, two steals and six turnovers across 32 minutes in Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562"
-        }
-      ]
-    },
-    "derrick white": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/28 16:56",
-          "title": "Derrick White: Dishes out seven assists",
-          "summary": "White posted 12 points (4-10 FG, 2-5 3Pt, 2-2 FT), three rebounds and seven assists in 33 minutes during Monday's 134-120 win over the Cavaliers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/derrick-white-4195"
-        }
-      ]
-    },
-    "jayson tatum": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/28 16:51",
-          "title": "Jayson Tatum: Posts 22 points, seven assists",
-          "summary": "Tatum notched 22 points (6-17 FG, 2-8 3Pt, 8-10 FT), four rebounds and seven assists in 34 minutes during Monday's 134-120 win over the Cavaliers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108"
-        }
-      ]
-    },
-    "collin gillespie": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 16:49",
-          "title": "Collin Gillespie: Plays through ankle tweak",
-          "summary": "Gillespie recorded 11 points (4-10 FG, 2-7 3Pt, 1-1 FT), two assists and one steal over 17 minutes in Monday's 110-107 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732"
-        }
-      ]
-    },
-    "paul george": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/28 16:48",
-          "title": "Paul George: Scores 20 points, adds five steals",
-          "summary": "George registered 20 points (8-16 FG, 4-8 3Pt), eight rebounds, six assists, five steals and one block in 35 minutes during Monday's 134-120 win over Cleveland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/paul-george-3114"
-        }
-      ]
-    },
     "gui santos": {
       "pregame": null,
       "news": [
@@ -4994,19 +5001,6 @@
         }
       ]
     },
-    "ausar thompson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/28 08:50",
-          "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
-          "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
-          "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries"
-        }
-      ]
-    },
     "nikola jokić": {
       "pregame": null,
       "news": [
@@ -5030,32 +5024,6 @@
           "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
           "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
           "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
-        }
-      ]
-    },
-    "jaden mcdaniels": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 00:01",
-          "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
-          "summary": "The Timberwolves forward spoke with CBS Sports about his development, winning without Ant and more",
-          "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/"
         }
       ]
     }

@@ -1,15 +1,32 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 23:03 (TST)",
+  "updatedAt": "2026-12-29 23:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 40,
-  "rosteredHits": 30,
-  "faHits": 6,
+  "totalItems": 38,
+  "rosteredHits": 27,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "DeMar DeRozan Gave Up Salary In Buyout From Nuggets",
+      "summary": "Veteran wing DeMar DeRozan reportedly gave up the remainder of his salary for this in order to secure his release from the Denver Nuggets. DeRozan signed a one-year, veteran minimum deal with the Nuggets this offseason. That deal came with a cap and tax hit of",
+      "url": "https://basketball.realgm.com/wiretap/289142/DeMar-DeRozan-Gave-Up-Salary-In-Buyout-From-Nuggets",
+      "publishedAt": "12/29 23:00",
+      "ts": 1798556415.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 259
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
@@ -83,90 +100,83 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Christian Braun: Perfect from three-point range",
-      "summary": "Braun produced 16 points (6-12 FG, 4-4 3Pt), four rebounds, three assists, two blocks and one steal in 35 minutes during Monday's 113-101 loss to the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/christian-braun-5710",
-      "publishedAt": "12/29 14:35",
-      "ts": 1798526100.0,
+      "title": "Brandin Podziemski: Connects on three triples",
+      "summary": "Podziemski finished with 15 points (6-12 FG, 3-7 3Pt), one assist and one steal in 31 minutes during Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
+      "publishedAt": "12/29 15:46",
+      "ts": 1798530360.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Christian Braun",
+          "player": "Brandin Podziemski",
           "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Jamal Murray: Falls one assist shy of double-double",
-      "summary": "Murray had 19 points (7-21 FG, 1-5 3Pt, 4-4 FT), four rebounds, nine assists, two blocks and two steals in 37 minutes during Monday's 113-101 loss to the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-      "publishedAt": "12/29 14:34",
-      "ts": 1798526040.0,
+      "title": "Collin Murray-Boyles: Grabs 13 boards in win",
+      "summary": "Murray-Boyles registered 14 points (6-11 FG, 0-1 3Pt, 2-4 FT), 13 rebounds, two assists and two steals across 30 minutes during Monday's 108-95 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
+      "publishedAt": "12/29 15:43",
+      "ts": 1798530180.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Collin Murray-Boyles",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Delivers double-double",
+      "summary": "Quickley finished with 23 points (8-15 FG, 3-8 3Pt, 4-8 FT), four rebounds, 10 assists and two steals over 30 minutes during Monday's 108-95 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "12/29 15:40",
+      "ts": 1798530000.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Jamal Murray",
+          "player": "Immanuel Quickley",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Nikola Jokic: Pours in game-high 32 points",
-      "summary": "Jokic supplied 32 points (12-26 FG, 4-8 3Pt, 4-5 FT), seven rebounds, two assists and two steals over 36 minutes during Monday's 113-101 loss to the Timberwolves. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
-      "publishedAt": "12/29 14:33",
-      "ts": 1798525980.0,
+      "title": "Michael Porter: Limited offensive impact",
+      "summary": "Porter logged 10 points (4-6 FG, 2-3 3Pt) and two assists over 25 minutes during Monday's 108-95 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
+      "publishedAt": "12/29 15:37",
+      "ts": 1798529820.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jeremiah Fears: Leads team in assists",
+      "summary": "Fears ended Monday's 108-95 loss to the Raptors with 14 points (5-12 FG, 0-3 3Pt, 4-5 FT), four rebounds, six assists and one block over 29 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
+      "publishedAt": "12/29 15:27",
+      "ts": 1798529220.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Nikola Jokić",
+          "player": "Jeremiah Fears",
           "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LaMelo Ball: Hands out seven assists",
-      "summary": "Ball provided 14 points (5-13 FG, 2-8 3Pt, 2-2 FT), three rebounds, seven assists and two steals in 27 minutes during Monday's 113-101 victory over Denver. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
-      "publishedAt": "12/29 14:31",
-      "ts": 1798525860.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LaMelo Ball",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ayo Dosunmu: Delivers strong two-way performance",
-      "summary": "Dosunmu notched 16 points (6-15 FG, 2-6 3Pt, 2-2 FT), nine rebounds, four assists, three blocks and one steal in 33 minutes during Monday's 113-101 victory over the Nuggets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
-      "publishedAt": "12/29 14:29",
-      "ts": 1798525740.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Ayo Dosunmu",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -589,30 +599,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "fa"
     },
     {
-      "source": "RealGM",
-      "title": "Ausar Thompson To Play Some Center While Pistons Deal With Frontcourt Injuries",
-      "summary": "The Detroit Pistons injury issues got worse when John Collins was injured on Saturday. That has J.B. Bickerstaff looking at Ausar Thompson to play some small-ball center minutes. \"It forces teams to make difficult decisions if you play at the right tempo becau",
-      "url": "https://basketball.realgm.com/wiretap/289120/Ausar-Thompson-To-Play-Some-Center-While-Pistons-Deal-With-Frontcourt-Injuries",
-      "publishedAt": "12/28 08:50",
-      "ts": 1798419003.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Ausar Thompson",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        },
-        {
-          "player": "John Collins",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
       "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
@@ -747,41 +733,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done",
-      "summary": "Silver detailed the league's expansion process and why they needed to get Las Vegas taken care of before Seattle",
-      "url": "https://www.cbssports.com/nba/news/adam-silver-explains-nba-vegas-expansion-before-seattle/",
-      "publishedAt": "12/24 07:21",
-      "ts": 1798068093.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-      "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/",
-      "publishedAt": "12/24 05:00",
-      "ts": 1798059644.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Austin Reaves",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        },
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
