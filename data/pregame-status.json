@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29 08:22 (TST)",
+  "updatedAt": "2026-12-29 09:52 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
   "slateProgress": {
     "total": 4,
     "finished": 0,
-    "live": 0,
-    "upcoming": 4,
-    "label": "12/28 GAMES · 0/4 尚未開打"
+    "live": 2,
+    "upcoming": 2,
+    "label": "12/28 GAMES · 2 進行中 / 共 4 場"
   },
   "playingTeams": [
     "BOS",
@@ -26,36 +26,24 @@
       "away": "NOP",
       "home": "TOR",
       "tipoffTst": "12/29 08:30",
-      "state": "pre",
-      "detail": "12/28 - 7:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "Halftime",
+      "awayScore": "52",
+      "homeScore": "55",
       "ts": 1798504200.0,
-      "gameEnv": {
-        "overUnder": 223.5,
-        "spread": -4.5,
-        "absSpread": 4.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910208",
       "away": "CLE",
       "home": "BOS",
       "tipoffTst": "12/29 09:00",
-      "state": "pre",
-      "detail": "12/28 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "8:09 - 2nd",
+      "awayScore": "32",
+      "homeScore": "38",
       "ts": 1798506000.0,
-      "gameEnv": {
-        "overUnder": 221.5,
-        "spread": -9.5,
-        "absSpread": 9.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910209",
@@ -68,9 +56,9 @@
       "homeScore": null,
       "ts": 1798509600.0,
       "gameEnv": {
-        "overUnder": 220.5,
-        "spread": -9.5,
-        "absSpread": 9.5,
+        "overUnder": 219.5,
+        "spread": -8.5,
+        "absSpread": 8.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -95,57 +83,21 @@
     }
   ],
   "teamGameEnv": {
-    "NOP": {
-      "opponent": "TOR",
-      "isHome": false,
-      "overUnder": 223.5,
-      "spread": -4.5,
-      "absSpread": 4.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "TOR": {
-      "opponent": "NOP",
-      "isHome": true,
-      "overUnder": 223.5,
-      "spread": -4.5,
-      "absSpread": 4.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "CLE": {
-      "opponent": "BOS",
-      "isHome": false,
-      "overUnder": 221.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "BOS": {
-      "opponent": "CLE",
-      "isHome": true,
-      "overUnder": 221.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "GSW": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 220.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
+      "overUnder": 219.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "PHX": {
       "opponent": "GSW",
       "isHome": true,
-      "overUnder": 220.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
+      "overUnder": 219.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -282,7 +234,7 @@
     "CHA": {
       "PG": [
         "Coby White",
-        "Christian Anderson Jr.",
+        "Christian Anderson",
         "Dennis Schröder",
         "Kylan Boswell"
       ],
@@ -900,6 +852,43 @@
         "Yang Hansen"
       ]
     },
+    "SAC": {
+      "PG": [
+        "Darius Acuff Jr.",
+        "Gabe Vincent",
+        "Emanuel Sharp",
+        "Malik Monk",
+        "Sean Pedulla"
+      ],
+      "SG": [
+        "Zach LaVine",
+        "Emanuel Sharp",
+        "Darius Acuff Jr.",
+        "Gabe Vincent",
+        "Malik Monk"
+      ],
+      "SF": [
+        "De'Andre Hunter",
+        "Malik Monk",
+        "Daeqwon Plowden",
+        "Keegan Murray",
+        "Leaky Black"
+      ],
+      "PF": [
+        "Keegan Murray",
+        "Precious Achiuwa",
+        "Leaky Black",
+        "Daeqwon Plowden",
+        "De'Andre Hunter"
+      ],
+      "C": [
+        "Domantas Sabonis",
+        "Maxime Raynaud",
+        "Dylan Cardwell",
+        "Precious Achiuwa",
+        "Jonathan Mogbo"
+      ]
+    },
     "SAS": {
       "PG": [
         "Dylan Harper",
@@ -1387,12 +1376,28 @@
     "totalInjuries": 111,
     "playingTodayInjuries": 24,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 128,
+    "hoverIndexedPlayers": 127,
     "lastNightGames": 12,
-    "depthChartsCount": 24,
-    "oddsGamesCount": 4
+    "depthChartsCount": 25,
+    "oddsGamesCount": 2
   },
   "injuries": [
+    {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "nbaTeam": "GSW",
+      "positions": "PG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 4,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/29 08:40",
+      "ts": 1798504800.0,
+      "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
+    },
     {
       "player": "Jonathan Kuminga",
       "yahooId": "6549",
@@ -1440,22 +1445,6 @@
       "updatedAt": "12/29 03:09",
       "ts": 1798484940.0,
       "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/28 12:31",
-      "ts": 1798432260.0,
-      "comment": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports."
     },
     {
       "player": "Anthony Edwards",
@@ -1778,6 +1767,86 @@
       "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
     },
     {
+      "player": "Donovan Clingan",
+      "yahooId": "10285",
+      "nbaTeam": "POR",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 26,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 09:29",
+      "ts": 1798507740.0,
+      "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
+    },
+    {
+      "player": "Damian Lillard",
+      "yahooId": "5012",
+      "nbaTeam": "POR",
+      "positions": "PG",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 77,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 09:24",
+      "ts": 1798507440.0,
+      "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
+    },
+    {
+      "player": "Luka Dončić",
+      "yahooId": "6014",
+      "nbaTeam": "LAL",
+      "positions": "PG,SG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 3,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 09:19",
+      "ts": 1798507140.0,
+      "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets."
+    },
+    {
+      "player": "Joel Embiid",
+      "yahooId": "5294",
+      "nbaTeam": "PHI",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 48,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 09:14",
+      "ts": 1798506840.0,
+      "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings."
+    },
+    {
+      "player": "LeBron James",
+      "yahooId": "3704",
+      "nbaTeam": "PHI",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 32,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 09:08",
+      "ts": 1798506480.0,
+      "comment": "James (back) is listed as questionable for Tuesday's game against the Kings."
+    },
+    {
       "player": "Jalen Johnson",
       "yahooId": "6562",
       "nbaTeam": "ATL",
@@ -1986,38 +2055,6 @@
       "comment": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte."
     },
     {
-      "player": "LeBron James",
-      "yahooId": "3704",
-      "nbaTeam": "PHI",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 32,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:28",
-      "ts": 1798471680.0,
-      "comment": "James (back) has been ruled out for Sunday's game against the Clippers."
-    },
-    {
-      "player": "Luka Dončić",
-      "yahooId": "6014",
-      "nbaTeam": "LAL",
-      "positions": "PG,SG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 3,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:27",
-      "ts": 1798471620.0,
-      "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
-    },
-    {
       "player": "John Collins",
       "yahooId": "5832",
       "nbaTeam": "DET",
@@ -2064,22 +2101,6 @@
       "updatedAt": "12/28 23:18",
       "ts": 1798471080.0,
       "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
-    },
-    {
-      "player": "Donovan Clingan",
-      "yahooId": "10285",
-      "nbaTeam": "POR",
-      "positions": "C",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 26,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 10:15",
-      "ts": 1798424100.0,
-      "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
     },
     {
       "player": "Jalen Duren",
@@ -2210,22 +2231,6 @@
       "comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
     },
     {
-      "player": "Damian Lillard",
-      "yahooId": "5012",
-      "nbaTeam": "POR",
-      "positions": "PG",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 77,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/16 04:08",
-      "ts": 1797365280.0,
-      "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN."
-    },
-    {
       "player": "De'Aaron Fox",
       "yahooId": "5767",
       "nbaTeam": "SAS",
@@ -2304,6 +2309,38 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Cameron Carr",
+      "yahooId": "10597",
+      "nbaTeam": "LAL",
+      "positions": "SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 455,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 09:14",
+      "ts": 1798506840.0,
+      "comment": "Carr (hip) is out for Tuesday's game against the Rockets."
+    },
+    {
+      "player": "Leaky Black",
+      "yahooId": "10152",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 200,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 08:58",
+      "ts": 1798505880.0,
+      "comment": "Black (ankle) won't play in Tuesday's game against the 76ers."
     },
     {
       "player": "Quinten Post",
@@ -2562,22 +2599,6 @@
       "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday."
     },
     {
-      "player": "Cameron Carr",
-      "yahooId": "10597",
-      "nbaTeam": "LAL",
-      "positions": "SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 455,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:55",
-      "ts": 1798473300.0,
-      "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
-    },
-    {
       "player": "Tolu Smith",
       "yahooId": "10418",
       "nbaTeam": "DET",
@@ -2592,38 +2613,6 @@
       "updatedAt": "12/28 23:26",
       "ts": 1798471560.0,
       "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
-    },
-    {
-      "player": "Robert Williams III",
-      "yahooId": "6038",
-      "nbaTeam": "POR",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 170,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:25",
-      "ts": 1798471500.0,
-      "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit."
-    },
-    {
-      "player": "Leaky Black",
-      "yahooId": "10152",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 200,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:25",
-      "ts": 1798471500.0,
-      "comment": "Black (ankle) won't play in Sunday's game against the Jazz."
     },
     {
       "player": "Will Riley",
@@ -3171,6 +3160,33 @@
     }
   ],
   "hoverByPlayer": {
+    "stephen curry": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/29 08:40",
+        "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 09:05",
+          "title": "Stephen Curry Day-To-Day With Bone Bruise In Right Knee",
+          "summary": "Stephen Curry has a bone bruise in his right knee and will not play for the Golden State Warriors against the Phoenix Suns on Monday. The team is listing Curry as day-to-day. An MRI and CT scan revealed the bruise after Curry injured his right leg on Sunday ag",
+          "url": "https://basketball.realgm.com/wiretap/289135/Stephen-Curry-Day-To-Day-With-Bone-Bruise-In-Right-Knee"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/28 21:57",
+          "title": "Stephen Curry To Undergo MRI On Hyperextended Right Knee",
+          "summary": "Golden State Warriors star Stephen Curry will undergo an MRI on his hyperextended right knee and will sit out Monday night's game in Phoenix. Curry was hurt late in Sunday's 105-104 win over the Minnesota Timberwolves but returned to finish the game. With the ",
+          "url": "https://basketball.realgm.com/wiretap/289127/Stephen-Curry-To-Undergo-MRI-On-Hyperextended-Right-Knee"
+        }
+      ]
+    },
     "jonathan kuminga": {
       "pregame": {
         "status": "Out",
@@ -3224,33 +3240,6 @@
           "title": "Scottie Barnes Resumes On-Court Work In Return From Knee Strain",
           "summary": "Scottie Barnes has resumed on-court activities as he works his way back from a right knee strain, the Toronto Raptors announced on Monday. The Raptors will provide another update in one week as his return date has not yet been determined. Barnes has been out s",
           "url": "https://basketball.realgm.com/wiretap/289133/Scottie-Barnes-Resumes-On-Court-Work-In-Return-From-Knee-Strain"
-        }
-      ]
-    },
-    "stephen curry": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/28 12:31",
-        "comment": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slater of ESPN.com reports."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/28 21:57",
-          "title": "Stephen Curry To Undergo MRI On Hyperextended Right Knee",
-          "summary": "Golden State Warriors star Stephen Curry will undergo an MRI on his hyperextended right knee and will sit out Monday night's game in Phoenix. Curry was hurt late in Sunday's 105-104 win over the Minnesota Timberwolves but returned to finish the game. With the ",
-          "url": "https://basketball.realgm.com/wiretap/289127/Stephen-Curry-To-Undergo-MRI-On-Hyperextended-Right-Knee"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/28 08:33",
-          "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
-          "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
-          "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It"
         }
       ]
     },
@@ -3472,6 +3461,108 @@
       },
       "news": []
     },
+    "donovan clingan": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 09:29",
+        "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 13:29",
+          "title": "Donovan Clingan: Questionable for Tuesday",
+          "summary": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
+        }
+      ]
+    },
+    "damian lillard": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 09:24",
+        "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 13:25",
+          "title": "Damian Lillard: Upgraded to questionable for Tuesday",
+          "summary": "Lillard (calf) is questionable to play in Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304"
+        }
+      ]
+    },
+    "luka dončić": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 09:19",
+        "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/28 23:14",
+          "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
+          "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
+          "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 13:19",
+          "title": "Luka Doncic: Questionable vs. Houston",
+          "summary": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
+        }
+      ]
+    },
+    "joel embiid": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 09:14",
+        "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings."
+      },
+      "news": []
+    },
+    "lebron james": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 09:08",
+        "comment": "James (back) is listed as questionable for Tuesday's game against the Kings."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 13:09",
+          "title": "LeBron James: Iffy for Tuesday",
+          "summary": "James (back) is listed as questionable for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/27 00:27",
+          "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
+          "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
+        }
+      ]
+    },
     "jalen johnson": {
       "pregame": {
         "status": "Out",
@@ -3480,16 +3571,7 @@
         "updatedAt": "12/29 07:10",
         "comment": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 11:11",
-          "title": "Jalen Johnson: Will be re-evaluated in 7-10 days",
-          "summary": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-johnson-5329"
-        }
-      ]
+      "news": []
     },
     "victor wembanyama": {
       "pregame": {
@@ -3500,14 +3582,6 @@
         "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
       },
       "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 11:04",
-          "title": "Victor Wembanyama: Listed as questionable for Tuesday",
-          "summary": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
-        },
         {
           "category": "injury",
           "source": "RealGM",
@@ -3526,16 +3600,7 @@
         "updatedAt": "12/29 06:51",
         "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 10:51",
-          "title": "Kyrie Irving: Ruled out for Tuesday",
-          "summary": "Irving (left knee injury management) is out for Tuesday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186"
-        }
-      ]
+      "news": []
     },
     "p.j. washington": {
       "pregame": {
@@ -3646,60 +3711,6 @@
         }
       ]
     },
-    "lebron james": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:28",
-        "comment": "James (back) has been ruled out for Sunday's game against the Clippers."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/27 00:27",
-          "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
-          "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
-        },
-        {
-          "category": "lineup",
-          "source": "CBS Sports",
-          "publishedAt": "12/26 22:14",
-          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
-          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
-          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-        }
-      ]
-    },
-    "luka dončić": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:27",
-        "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/28 23:14",
-          "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
-          "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
-          "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 05:00",
-          "title": "NBA Power Rankings: Lakers continue to cement contender status behind league's most dynamic duo",
-          "summary": "Luka Dončić and Austin Reaves are combining for more than 62 points per game as the Lakers continue to walk a tightrope",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-lakers-luka-doncic-austin-reaves/"
-        }
-      ]
-    },
     "john collins": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3736,16 +3747,6 @@
         "playingToday": false,
         "updatedAt": "12/28 23:18",
         "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
-      },
-      "news": []
-    },
-    "donovan clingan": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 10:15",
-        "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
       },
       "news": []
     },
@@ -3838,16 +3839,6 @@
       },
       "news": []
     },
-    "damian lillard": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/16 04:08",
-        "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN."
-      },
-      "news": []
-    },
     "de'aaron fox": {
       "pregame": {
         "status": "Out",
@@ -3895,6 +3886,26 @@
         "playingToday": false,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "cameron carr": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 09:14",
+        "comment": "Carr (hip) is out for Tuesday's game against the Rockets."
+      },
+      "news": []
+    },
+    "leaky black": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 08:58",
+        "comment": "Black (ankle) won't play in Tuesday's game against the 76ers."
       },
       "news": []
     },
@@ -4076,16 +4087,6 @@
         }
       ]
     },
-    "cameron carr": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:55",
-        "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
-      },
-      "news": []
-    },
     "tolu smith": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4093,26 +4094,6 @@
         "playingToday": false,
         "updatedAt": "12/28 23:26",
         "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
-      },
-      "news": []
-    },
-    "robert williams iii": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:25",
-        "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit."
-      },
-      "news": []
-    },
-    "leaky black": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:25",
-        "comment": "Black (ankle) won't play in Sunday's game against the Jazz."
       },
       "news": []
     },
@@ -4587,6 +4568,19 @@
         }
       ]
     },
+    "charles bassey": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/28 13:45",
+          "title": "Charles Bassey: Starting Monday",
+          "summary": "Bassey will start Monday against the Suns. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/charles-bassey-4833"
+        }
+      ]
+    },
     "gui santos": {
       "pregame": null,
       "news": [
@@ -4597,32 +4591,6 @@
           "title": "Jonathan Kuminga Leaves Wolves' Loss With Shoulder Injury",
           "summary": "Jonathan Kuminga left the Minnesota Timberwolves' 105-104 loss to the Golden State Warriors on Sunday night with a right shoulder injury. Kuminga ran into Gui Santos while navigating a screen in the third quarter before grabbing his shoulder. Kuminga had 11 po",
           "url": "https://basketball.realgm.com/wiretap/289123/Jonathan-Kuminga-Leaves-Wolves-Loss-With-Shoulder-Injury"
-        }
-      ]
-    },
-    "shai gilgeous-alexander": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 11:24",
-          "title": "Shai Gilgeous-Alexander: Off injury report for Tuesday",
-          "summary": "Gilgeous-Alexander (ankle) is not listed on the injury report for Tuesday's game against the Bucks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387"
-        }
-      ]
-    },
-    "alex caruso": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 11:22",
-          "title": "Alex Caruso: Will return Tuesday",
-          "summary": "Caruso (left ankle soreness) is available for Tuesday's game against Milwaukee, per Justin Martinez of The Oklahoman. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
         }
       ]
     },

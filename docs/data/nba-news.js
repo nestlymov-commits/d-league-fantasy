@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 07:51 (TST)",
+  "updatedAt": "2026-12-29 09:52 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,24 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 29,
   "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Stephen Curry Day-To-Day With Bone Bruise In Right Knee",
+      "summary": "Stephen Curry has a bone bruise in his right knee and will not play for the Golden State Warriors against the Phoenix Suns on Monday. The team is listing Curry as day-to-day. An MRI and CT scan revealed the bruise after Curry injured his right leg on Sunday ag",
+      "url": "https://basketball.realgm.com/wiretap/289135/Stephen-Curry-Day-To-Day-With-Bone-Bruise-In-Right-Knee",
+      "publishedAt": "12/29 09:05",
+      "ts": 1798506328.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Jonathan Kuminga Expected To Miss 3-4 Weeks With Shoulder Sprain",
@@ -269,6 +287,23 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Charles Bassey: Starting Monday",
+      "summary": "Bassey will start Monday against the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/charles-bassey-4833",
+      "publishedAt": "12/28 13:45",
+      "ts": 1798436700.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Charles Bassey",
+          "status": "fa",
+          "rank": 169
+        }
+      ],
+      "scope": "fa"
+    },
+    {
       "source": "RealGM",
       "title": "Pacers Looking To Upgrade Center Depth",
       "summary": "The Indiana Pacers are looking to upgrade their center depth ahead of the trade deadline, according to Marc Stein of The Stein Line. Stein reported earlier in December that the team was interested in trading for a veteran wing, with Jarace Walker and Ben Shepp",
@@ -311,15 +346,33 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Shai Gilgeous-Alexander: Off injury report for Tuesday",
-      "summary": "Gilgeous-Alexander (ankle) is not listed on the injury report for Tuesday's game against the Bucks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
-      "publishedAt": "12/28 11:24",
-      "ts": 1798428240.0,
+      "title": "Donovan Clingan: Questionable for Tuesday",
+      "summary": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
+      "publishedAt": "12/28 13:29",
+      "ts": 1798435740.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Shai Gilgeous-Alexander",
+          "player": "Donovan Clingan",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Damian Lillard: Upgraded to questionable for Tuesday",
+      "summary": "Lillard (calf) is questionable to play in Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
+      "publishedAt": "12/28 13:25",
+      "ts": 1798435500.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Damian Lillard",
           "status": "rostered",
           "teamId": 11,
           "teamName": "謙卑的鐵匠"
@@ -329,71 +382,36 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Alex Caruso: Will return Tuesday",
-      "summary": "Caruso (left ankle soreness) is available for Tuesday's game against Milwaukee, per Justin Martinez of The Oklahoman. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
-      "publishedAt": "12/28 11:22",
-      "ts": 1798428120.0,
+      "title": "Luka Doncic: Questionable vs. Houston",
+      "summary": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/28 13:19",
+      "ts": 1798435140.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Alex Caruso",
-          "status": "fa",
-          "rank": 132
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Johnson: Will be re-evaluated in 7-10 days",
-      "summary": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-johnson-5329",
-      "publishedAt": "12/28 11:11",
-      "ts": 1798427460.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Johnson",
+          "player": "Luka Dončić",
           "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Victor Wembanyama: Listed as questionable for Tuesday",
-      "summary": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/28 11:04",
-      "ts": 1798427040.0,
+      "title": "LeBron James: Iffy for Tuesday",
+      "summary": "James (back) is listed as questionable for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/28 13:09",
+      "ts": 1798434540.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Victor Wembanyama",
+          "player": "LeBron James",
           "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kyrie Irving: Ruled out for Tuesday",
-      "summary": "Irving (left knee injury management) is out for Tuesday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
-      "publishedAt": "12/28 10:51",
-      "ts": 1798426260.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kyrie Irving",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -554,24 +572,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Karl-Anthony Towns' Extension Starts At Lowest Salary For Next Season",
-      "summary": "Karl-Anthony Towns' four-year, $220 million extension with the New York Knicks will rise each season and doesn't have a no trade kicker, a source tells The Athletic. The structure saves the Knicks money in the short term and gives them more flexibility. The de",
-      "url": "https://basketball.realgm.com/wiretap/289114/Karl-Anthony-Towns-Extension-Starts-At-Lowest-Salary-For-Next-Season",
-      "publishedAt": "12/27 05:26",
-      "ts": 1798320417.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
