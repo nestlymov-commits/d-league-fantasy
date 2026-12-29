@@ -174,6 +174,36 @@ def main() -> None:
                             btn.click()
                             page.wait_for_timeout(200)
                             check_view(f"market:waivers:{sub}")
+                            if sub == "radar":
+                                sim_loc = page.locator("#waiverSimDetails")
+                                if sim_loc.count() == 0:
+                                    content_errors.append("[market:waivers:radar] missing #waiverSimDetails")
+                                else:
+                                    init_open = page.eval_on_selector("#waiverSimDetails", "el => Boolean(el && el.open)")
+                                    page.click("#waiverSimDetails > summary")
+                                    page.wait_for_timeout(120)
+                                    after_collapse = page.eval_on_selector("#waiverSimDetails", "el => Boolean(el && el.open)")
+                                    tpm_chip = page.locator('#waiverPresetChips button[data-wpreset="tpm"]')
+                                    if tpm_chip.count() > 0:
+                                        tpm_chip.click()
+                                        page.wait_for_timeout(150)
+                                    after_rerender = page.eval_on_selector("#waiverSimDetails", "el => Boolean(el && el.open)")
+                                    all_chip = page.locator('#waiverPresetChips button[data-wpreset="all"]')
+                                    if all_chip.count() > 0:
+                                        all_chip.click()
+                                        page.wait_for_timeout(120)
+                                    sim_add_btn = page.locator("[data-sim-add]").first
+                                    after_sim_add = True
+                                    if sim_add_btn.count() > 0:
+                                        sim_add_btn.click()
+                                        page.wait_for_timeout(150)
+                                        after_sim_add = page.eval_on_selector("#waiverSimDetails", "el => Boolean(el && el.open)")
+                                    if not init_open or after_collapse or after_rerender or not after_sim_add:
+                                        content_errors.append(
+                                            f"[market:waivers:radar:sim_collapse_persist] init={init_open} collapse={after_collapse} rerender={after_rerender} sim_add={after_sim_add}"
+                                        )
+                                    else:
+                                        print("  [OK] market:waivers:radar:sim_collapse_persist")
                             if sub == "form":
                                 fwin = page.locator('#formWindowSwitch button[data-fwin="l14"]')
                                 if fwin.count() > 0:
@@ -579,6 +609,18 @@ def main() -> None:
                     content_errors.append("[multiLeague:radar] missing FAB bidding guidance banner or waiverTimeDays")
                 else:
                     print("  [OK] multiLeague:radar:fab_hint")
+                ext_desk_sim_open = page.eval_on_selector("#waiverSimDetails", "el => Boolean(el && el.open)")
+                page.set_viewport_size({"width": 390, "height": 844})
+                radar_btn.click()
+                page.wait_for_timeout(150)
+                mob_sim_open = page.eval_on_selector("#waiverSimDetails", "el => Boolean(el && el.open)")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                if not ext_desk_sim_open or mob_sim_open:
+                    content_errors.append(
+                        f"[multiLeague:radar:mobile_default_collapsed] desk_open={ext_desk_sim_open} mob_open={mob_sim_open}"
+                    )
+                else:
+                    print("  [OK] multiLeague:radar:mobile_default_collapsed")
             else:
                 content_errors.append("[multiLeague:radar] radar tab button missing")
             for wsub in ("trends", "tx", "schedule"):

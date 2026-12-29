@@ -146,7 +146,7 @@
     waiverSearch: "",
     waiverScope: "top75", // "top75" | "all"
     waiverLimit: 25,
-    waiverSimOpen: false,
+    waiverSimOpen: null, // null = responsive default (open >760px, collapsed <=760px); true/false = explicit user state
     todayInjExpanded: false,
     newsExpanded: false,
     nmuFaOnly: true,
@@ -5769,6 +5769,10 @@
       ["il", "🏥 傷兵可直塞 IL"],
     ];
 
+    const isWaiverSimOpen = state.waiverSimOpen === null
+      ? (typeof window === "undefined" || window.innerWidth > 760)
+      : Boolean(state.waiverSimOpen);
+
     return `
       ${topToolbar}
       <section class="panel" style="padding:12px 16px;margin-bottom:16px;background:linear-gradient(135deg,rgba(16,185,129,0.08),rgba(245,158,11,0.07));border-color:rgba(16,185,129,0.28);">
@@ -5795,7 +5799,7 @@
             💰 <strong>FAB / FAAB 預算競標聯盟</strong>：剛被釋出進入 Waiver（${esc(settings?.waiverTimeDays ?? 1)} 天）的球員須採盲標出價；建議保留預算給高 ROS%／傷兵回歸的關鍵戰力，日常補場 Streaming 盡量以 <strong>$0</strong> 或自由球員（FA）時段撿取。
           </div>
         </section>` : ""}
-      <details class="panel sim-collapse" id="waiverSimDetails" style="margin-bottom:16px;" ${(typeof window === "undefined" || window.innerWidth > 760 || state.waiverSimOpen) ? "open" : ""}>
+      <details class="panel sim-collapse" id="waiverSimDetails" style="margin-bottom:16px;" ${isWaiverSimOpen ? "open" : ""}>
         <summary>
           <span>🎯 抓放試算機（${rules.isHighScore ? "Optimal Starter Peak Δ" : `Drop vs Add 加權 ${esc(rules.catLabel)}`}）</span>
           <span class="sim-collapse-hint"></span>
@@ -7639,9 +7643,16 @@
       state.waiverLimit = 10000;
       render();
     });
-    document.getElementById("waiverSimDetails")?.addEventListener("toggle", (e) => {
-      state.waiverSimOpen = Boolean(e.target.open);
-    });
+    const waiverSimEl = document.getElementById("waiverSimDetails");
+    if (waiverSimEl) {
+      const initSimOpen = Boolean(waiverSimEl.open);
+      waiverSimEl.addEventListener("toggle", (e) => {
+        const nextOpen = Boolean(e.target.open);
+        // Ignore the synthetic initial `toggle` task queued by HTML parser for `<details open>`
+        if (state.waiverSimOpen === null && nextOpen === initSimOpen) return;
+        state.waiverSimOpen = nextOpen;
+      });
+    }
     document.getElementById("waiverTeamSelect")?.addEventListener("change", (e) => {
       state.waiverTeamId = Number(e.target.value);
       state.waiverDropPlayer = null;
@@ -8429,7 +8440,7 @@
     state.todaySubTab = "brief";
     state.keepersSubTab = "rules";
     if (rules.isSeasonLong) state.leagueSubTab = "standings";
-    state.waiverSimOpen = false;
+    state.waiverSimOpen = null;
     state.streamMovesLeft = rules.plannerMaxMoves;
     state.streamWeekTarget = rules.isWeeklyLock ? "next" : "current";
     state.hsStreamStrategy = "balanced";
