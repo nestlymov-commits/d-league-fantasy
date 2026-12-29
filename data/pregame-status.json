@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 02:51 (TST)",
+  "updatedAt": "2026-12-30 02:57 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -1647,10 +1647,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 116,
+    "totalInjuries": 117,
     "playingTodayInjuries": 73,
     "playingTodayRostered": 30,
-    "hoverIndexedPlayers": 134,
+    "hoverIndexedPlayers": 132,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -3081,6 +3081,22 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Kristaps Porziņģis",
+      "yahooId": "5464",
+      "nbaTeam": "GSW",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 597,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 02:50",
+      "ts": 1798570200.0,
+      "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic."
+    },
+    {
       "player": "Moses Moody",
       "yahooId": "6556",
       "nbaTeam": "GSW",
@@ -3540,6 +3556,14 @@
           "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
           "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 18:06",
+          "title": "Jaylen Brown: Questionable for Tuesday",
+          "summary": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894"
         }
       ]
     },
@@ -3554,19 +3578,19 @@
       "news": [
         {
           "category": "injury",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 02:02",
+          "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
+          "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
+          "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/"
+        },
+        {
+          "category": "injury",
           "source": "Rotowire",
           "publishedAt": "12/29 17:47",
           "title": "Damian Lillard: Cleared to return Tuesday",
           "summary": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports. Visit RotoWire.com for more analysis on this upda",
           "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 13:47",
-          "title": "Damian Lillard Upgraded To Questionable For Tuesday Matchup",
-          "summary": "The Portland Trail Blazers upgraded Damian Lillard to questionable for Tuesday's game against the Brooklyn Nets. Lillard has missed the last 14 games with a right calf injury. Lillard is averaging 20.9 points and 4.2 assists on the year. The Blazers are curren",
-          "url": "https://basketball.realgm.com/wiretap/289137/Damian-Lillard-Upgraded-To-Questionable-For-Tuesday-Matchup"
         }
       ]
     },
@@ -3790,16 +3814,7 @@
         "updatedAt": "12/29 03:21",
         "comment": "Banchero (ankle) has been ruled out for Tuesday's game at Charlotte."
       },
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 21:42",
-          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
-          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
-        }
-      ]
+      "news": []
     },
     "jalen smith": {
       "pregame": {
@@ -4375,7 +4390,16 @@
         "updatedAt": "12/30 02:41",
         "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 18:28",
+          "title": "Anthony Davis: Headed to Golden State",
+          "summary": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this updat",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
     },
     "john collins": {
       "pregame": {
@@ -4570,6 +4594,25 @@
       },
       "news": []
     },
+    "kristaps porziņģis": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 02:50",
+        "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 18:28",
+          "title": "Anthony Davis: Headed to Golden State",
+          "summary": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this updat",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
+    },
     "moses moody": {
       "pregame": {
         "status": "Out",
@@ -4578,7 +4621,16 @@
         "updatedAt": "12/30 02:35",
         "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 18:28",
+          "title": "Anthony Davis: Headed to Golden State",
+          "summary": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this updat",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
     },
     "draymond green": {
       "pregame": {
@@ -4588,7 +4640,16 @@
         "updatedAt": "12/30 02:30",
         "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 18:28",
+          "title": "Anthony Davis: Headed to Golden State",
+          "summary": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this updat",
+          "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297"
+        }
+      ]
     },
     "jaylen clark": {
       "pregame": {
@@ -4968,32 +5029,6 @@
         }
       ]
     },
-    "devin booker": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/29 16:10",
-          "title": "Devin Booker: Drops 32 points in victory",
-          "summary": "Booker accumulated 32 points (12-19 FG, 5-10 3Pt, 3-4 FT), one rebound, four assists and one steal over 39 minutes during Monday's 110-107 victory over the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/devin-booker-3711"
-        }
-      ]
-    },
-    "dejounte murray": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 16:03",
-          "title": "Dejounte Murray: Best scoring effort with Suns",
-          "summary": "Murray amassed 23 points (10-18 FG, 3-6 3Pt), two rebounds, six assists and three steals over 29 minutes during Monday's 110-107 win over Golden State. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856"
-        }
-      ]
-    },
     "brandon miller": {
       "pregame": null,
       "news": [
@@ -5114,19 +5149,6 @@
           "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
           "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
           "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
-        }
-      ]
-    },
-    "kevin durant": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/24 21:42",
-          "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
-          "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/"
         }
       ]
     }

@@ -1,15 +1,44 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-30 01:56 (TST)",
+  "updatedAt": "2026-12-30 02:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
+  "totalItems": 39,
   "rosteredHits": 29,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
+      "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
+      "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/",
+      "publishedAt": "12/30 02:02",
+      "ts": 1798567347.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Damian Lillard",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "NBA rumors: 'Annoyed' Knicks sending message to players with trade buzz? Plus latest on Pacers, Magic, more",
+      "summary": "The Knicks have struggled after winning the title and may have been trying to light a fire under their own players",
+      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-pacers-magic-aaron-gordon/",
+      "publishedAt": "12/30 01:50",
+      "ts": 1798566642.0,
+      "category": "transaction",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "CBS Sports",
       "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
@@ -124,6 +153,57 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Anthony Davis: Headed to Golden State",
+      "summary": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis (illness/personal), Moses Moody (knee) and an unprotected 2032 first-round pick, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this updat",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/29 18:28",
+      "ts": 1798540080.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Kristaps Porziņģis",
+          "status": "fa",
+          "rank": 597
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        },
+        {
+          "player": "Moses Moody",
+          "status": "fa",
+          "rank": 621
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jaylen Brown: Questionable for Tuesday",
+      "summary": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "12/29 18:06",
+      "ts": 1798538760.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Damian Lillard: Cleared to return Tuesday",
       "summary": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports. Visit RotoWire.com for more analysis on this upda",
       "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
@@ -172,42 +252,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 3,
           "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Devin Booker: Drops 32 points in victory",
-      "summary": "Booker accumulated 32 points (12-19 FG, 5-10 3Pt, 3-4 FT), one rebound, four assists and one steal over 39 minutes during Monday's 110-107 victory over the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
-      "publishedAt": "12/29 16:10",
-      "ts": 1798531800.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Devin Booker",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Dejounte Murray: Best scoring effort with Suns",
-      "summary": "Murray amassed 23 points (10-18 FG, 3-6 3Pt), two rebounds, six assists and three steals over 29 minutes during Monday's 110-107 win over Golden State. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
-      "publishedAt": "12/29 16:03",
-      "ts": 1798531380.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Dejounte Murray",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -715,36 +759,6 @@ window.__DLEAGUE_NEWS__ = {
       "ts": 1798206508.0,
       "category": "news",
       "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "LeBron James backs away from youth basketball league after Kevin Durant Nike drama",
-      "summary": "Paolo Banchero will reportedly also end his involvement with the Futures Basketball League, a direct competitor to Nike's Elite Youth Basketball League",
-      "url": "https://www.cbssports.com/nba/news/lebron-james-nike-futures-basketball-league-kevin-durant-paolo-banchero/",
-      "publishedAt": "12/24 21:42",
-      "ts": 1798119725.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Paolo Banchero",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        },
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
         {
           "player": "LeBron James",
           "status": "rostered",
