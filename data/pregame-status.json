@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 00:49 (TST)",
+  "updatedAt": "2026-12-30 02:51 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -60,7 +60,7 @@
       "homeScore": null,
       "ts": 1798588800.0,
       "gameEnv": {
-        "overUnder": 203.5,
+        "overUnder": 202.5,
         "spread": -1.5,
         "absSpread": 1.5,
         "paceTier": "low",
@@ -78,9 +78,9 @@
       "homeScore": null,
       "ts": 1798588800.0,
       "gameEnv": {
-        "overUnder": 223.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
+        "overUnder": 221.5,
+        "spread": -9.5,
+        "absSpread": 9.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -150,9 +150,9 @@
       "homeScore": null,
       "ts": 1798599600.0,
       "gameEnv": {
-        "overUnder": 221.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
+        "overUnder": 223.5,
+        "spread": -9.5,
+        "absSpread": 9.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -168,9 +168,9 @@
       "homeScore": null,
       "ts": 1798599600.0,
       "gameEnv": {
-        "overUnder": 231.5,
-        "spread": 9.5,
-        "absSpread": 9.5,
+        "overUnder": 229.5,
+        "spread": 8.5,
+        "absSpread": 8.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -186,9 +186,9 @@
       "homeScore": null,
       "ts": 1798601400.0,
       "gameEnv": {
-        "overUnder": 226.5,
-        "spread": 3.5,
-        "absSpread": 3.5,
+        "overUnder": 225.5,
+        "spread": 1.5,
+        "absSpread": 1.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -216,7 +216,7 @@
     "ORL": {
       "opponent": "CHA",
       "isHome": false,
-      "overUnder": 203.5,
+      "overUnder": 202.5,
       "spread": -1.5,
       "absSpread": 1.5,
       "paceTier": "low",
@@ -225,7 +225,7 @@
     "CHA": {
       "opponent": "ORL",
       "isHome": true,
-      "overUnder": 203.5,
+      "overUnder": 202.5,
       "spread": -1.5,
       "absSpread": 1.5,
       "paceTier": "low",
@@ -234,18 +234,18 @@
     "LAC": {
       "opponent": "IND",
       "isHome": false,
-      "overUnder": 223.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 221.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "IND": {
       "opponent": "LAC",
       "isHome": true,
-      "overUnder": 223.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 221.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -306,54 +306,54 @@
     "BKN": {
       "opponent": "POR",
       "isHome": false,
-      "overUnder": 221.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 223.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "POR": {
       "opponent": "BKN",
       "isHome": true,
-      "overUnder": 221.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 223.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "PHI": {
       "opponent": "SAC",
       "isHome": false,
-      "overUnder": 231.5,
-      "spread": 9.5,
-      "absSpread": 9.5,
+      "overUnder": 229.5,
+      "spread": 8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "SAC": {
       "opponent": "PHI",
       "isHome": true,
-      "overUnder": 231.5,
-      "spread": 9.5,
-      "absSpread": 9.5,
+      "overUnder": 229.5,
+      "spread": 8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "HOU": {
       "opponent": "LAL",
       "isHome": false,
-      "overUnder": 226.5,
-      "spread": 3.5,
-      "absSpread": 3.5,
+      "overUnder": 225.5,
+      "spread": 1.5,
+      "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "LAL": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 226.5,
-      "spread": 3.5,
-      "absSpread": 3.5,
+      "overUnder": 225.5,
+      "spread": 1.5,
+      "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
     }
@@ -637,15 +637,14 @@
         "Yaxel Lendeborg",
         "Georges Niang",
         "Al Horford",
-        "Draymond Green",
-        "Gui Santos"
+        "Gui Santos",
+        "Graham Ike"
       ],
       "C": [
-        "Draymond Green",
+        "Anthony Davis",
         "Al Horford",
         "Charles Bassey",
-        "Graham Ike",
-        "Kristaps Porziņģis"
+        "Graham Ike"
       ]
     },
     "HOU": {
@@ -1296,7 +1295,7 @@
         "Tre Johnson"
       ],
       "PF": [
-        "Anthony Davis",
+        "Draymond Green",
         "Will Riley",
         "AJ Dybantsa",
         "Bilal Coulibaly",
@@ -1304,8 +1303,8 @@
       ],
       "C": [
         "Alex Sarr",
-        "Anthony Davis",
         "Deandre Ayton",
+        "Draymond Green",
         "Anthony Gill",
         "Felix Okpara"
       ]
@@ -1648,15 +1647,95 @@
     ]
   },
   "summary": {
-    "totalInjuries": 114,
-    "playingTodayInjuries": 71,
-    "playingTodayRostered": 28,
-    "hoverIndexedPlayers": 132,
+    "totalInjuries": 116,
+    "playingTodayInjuries": 73,
+    "playingTodayRostered": 30,
+    "hoverIndexedPlayers": 134,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
   },
   "injuries": [
+    {
+      "player": "Ryan Rollins",
+      "yahooId": "6734",
+      "nbaTeam": "MIL",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 142,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/30 02:08",
+      "ts": 1798567680.0,
+      "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
+    },
+    {
+      "player": "Jaylen Brown",
+      "yahooId": "5602",
+      "nbaTeam": "PHI",
+      "positions": "SG,SF,PF",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 121,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 02:06",
+      "ts": 1798567560.0,
+      "comment": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+    },
+    {
+      "player": "Damian Lillard",
+      "yahooId": "5012",
+      "nbaTeam": "POR",
+      "positions": "PG",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 74,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/30 01:46",
+      "ts": 1798566360.0,
+      "comment": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports."
+    },
+    {
+      "player": "Darius Garland",
+      "yahooId": "6167",
+      "nbaTeam": "LAC",
+      "positions": "PG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 141,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 01:43",
+      "ts": 1798566180.0,
+      "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
+    },
+    {
+      "player": "CJ McCollum",
+      "yahooId": "5161",
+      "nbaTeam": "ATL",
+      "positions": "PG,SG",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 114,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/30 01:06",
+      "ts": 1798563960.0,
+      "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports."
+    },
     {
       "player": "Nic Claxton",
       "yahooId": "6219",
@@ -1688,22 +1767,6 @@
       "updatedAt": "12/29 09:29",
       "ts": 1798507740.0,
       "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
-    },
-    {
-      "player": "Damian Lillard",
-      "yahooId": "5012",
-      "nbaTeam": "POR",
-      "positions": "PG",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 74,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/29 09:24",
-      "ts": 1798507440.0,
-      "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
     },
     {
       "player": "Luka Dončić",
@@ -1866,22 +1929,6 @@
       "comment": "White (groin) won't play Tuesday against the Magic."
     },
     {
-      "player": "CJ McCollum",
-      "yahooId": "5161",
-      "nbaTeam": "ATL",
-      "positions": "PG,SG",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 114,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/29 06:17",
-      "ts": 1798496220.0,
-      "comment": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls."
-    },
-    {
       "player": "Naz Reid",
       "yahooId": "6253",
       "nbaTeam": "CHA",
@@ -1896,22 +1943,6 @@
       "updatedAt": "12/29 06:15",
       "ts": 1798496100.0,
       "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
-    },
-    {
-      "player": "Darius Garland",
-      "yahooId": "6167",
-      "nbaTeam": "LAC",
-      "positions": "PG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 141,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 06:06",
-      "ts": 1798495560.0,
-      "comment": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -2106,6 +2137,38 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Baba Miller",
+      "yahooId": "10623",
+      "nbaTeam": "LAC",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 309,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 01:51",
+      "ts": 1798566660.0,
+      "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana."
+    },
+    {
+      "player": "Isaiah Jackson",
+      "yahooId": "6564",
+      "nbaTeam": "LAC",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 181,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/30 01:47",
+      "ts": 1798566420.0,
+      "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
+    },
+    {
       "player": "Zach Collins",
       "yahooId": "5823",
       "nbaTeam": "CHI",
@@ -2296,38 +2359,6 @@
       "updatedAt": "12/29 06:20",
       "ts": 1798496400.0,
       "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
-    },
-    {
-      "player": "Isaiah Jackson",
-      "yahooId": "6564",
-      "nbaTeam": "LAC",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 181,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/29 06:09",
-      "ts": 1798495740.0,
-      "comment": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com."
-    },
-    {
-      "player": "Baba Miller",
-      "yahooId": "10623",
-      "nbaTeam": "LAC",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 309,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 06:07",
-      "ts": 1798495620.0,
-      "comment": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
     },
     {
       "player": "Kyle Kuzma",
@@ -2794,6 +2825,38 @@
       "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
     },
     {
+      "player": "Anthony Davis",
+      "yahooId": "5007",
+      "nbaTeam": "WAS",
+      "positions": "PF,C",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 7,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 02:41",
+      "ts": 1798569660.0,
+      "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
+    },
+    {
+      "player": "John Collins",
+      "yahooId": "5832",
+      "nbaTeam": "DET",
+      "positions": "PF,C",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 158,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 02:12",
+      "ts": 1798567920.0,
+      "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports."
+    },
+    {
       "player": "Derrick Jones Jr.",
       "yahooId": "5747",
       "nbaTeam": "DEN",
@@ -2872,22 +2935,6 @@
       "updatedAt": "12/29 03:09",
       "ts": 1798484940.0,
       "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com."
-    },
-    {
-      "player": "John Collins",
-      "yahooId": "5832",
-      "nbaTeam": "DET",
-      "positions": "PF,C",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 158,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:26",
-      "ts": 1798471560.0,
-      "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
     },
     {
       "player": "Jusuf Nurkić",
@@ -3034,6 +3081,38 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Moses Moody",
+      "yahooId": "6556",
+      "nbaTeam": "GSW",
+      "positions": "SG,SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 621,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 02:35",
+      "ts": 1798569300.0,
+      "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
+    },
+    {
+      "player": "Draymond Green",
+      "yahooId": "5069",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 244,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 02:30",
+      "ts": 1798569000.0,
+      "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
+    },
+    {
       "player": "Jaylen Clark",
       "yahooId": "10086",
       "nbaTeam": "MIN",
@@ -3048,22 +3127,6 @@
       "updatedAt": "12/29 23:28",
       "ts": 1798558080.0,
       "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
-    },
-    {
-      "player": "Draymond Green",
-      "yahooId": "5069",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 244,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/29 23:24",
-      "ts": 1798557840.0,
-      "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
     },
     {
       "player": "Al Horford",
@@ -3402,38 +3465,6 @@
       "comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
     },
     {
-      "player": "Moses Moody",
-      "yahooId": "6556",
-      "nbaTeam": "GSW",
-      "positions": "SG,SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 621,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/11 09:09",
-      "ts": 1796951340.0,
-      "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
-    },
-    {
-      "player": "Kristaps Porziņģis",
-      "yahooId": "5464",
-      "nbaTeam": "GSW",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 597,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "11/07 05:26",
-      "ts": 1794000360.0,
-      "comment": "Porzingis announced on his social media that he's stepping away from basketball."
-    },
-    {
       "player": "Justin Champagnie",
       "yahooId": "6632",
       "nbaTeam": "WAS",
@@ -3483,6 +3514,91 @@
     }
   ],
   "hoverByPlayer": {
+    "ryan rollins": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/30 02:08",
+        "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
+      },
+      "news": []
+    },
+    "jaylen brown": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 02:06",
+        "comment": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 21:55",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        }
+      ]
+    },
+    "damian lillard": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/30 01:46",
+        "comment": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 17:47",
+          "title": "Damian Lillard: Cleared to return Tuesday",
+          "summary": "Lillard (calf), who remains listed as questionable, has been cleared to return to game action by the NBA's Fitness-to-Play Panel and is aiming to return Tuesday against the Nets, Chris Haynes of NBA TV reports. Visit RotoWire.com for more analysis on this upda",
+          "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/29 13:47",
+          "title": "Damian Lillard Upgraded To Questionable For Tuesday Matchup",
+          "summary": "The Portland Trail Blazers upgraded Damian Lillard to questionable for Tuesday's game against the Brooklyn Nets. Lillard has missed the last 14 games with a right calf injury. Lillard is averaging 20.9 points and 4.2 assists on the year. The Blazers are curren",
+          "url": "https://basketball.realgm.com/wiretap/289137/Damian-Lillard-Upgraded-To-Questionable-For-Tuesday-Matchup"
+        }
+      ]
+    },
+    "darius garland": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 01:43",
+        "comment": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 17:44",
+          "title": "Darius Garland: Downgraded to doubtful",
+          "summary": "Garland (ankle) has been downgraded to doubtful for Tuesday's game against Indiana, per the Clippers' official injury report. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
+        }
+      ]
+    },
+    "cj mccollum": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/30 01:06",
+        "comment": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports."
+      },
+      "news": []
+    },
     "nic claxton": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3502,25 +3618,6 @@
         "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
       },
       "news": []
-    },
-    "damian lillard": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/29 09:24",
-        "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 13:47",
-          "title": "Damian Lillard Upgraded To Questionable For Tuesday Matchup",
-          "summary": "The Portland Trail Blazers upgraded Damian Lillard to questionable for Tuesday's game against the Brooklyn Nets. Lillard has missed the last 14 games with a right calf injury. Lillard is averaging 20.9 points and 4.2 assists on the year. The Blazers are curren",
-          "url": "https://basketball.realgm.com/wiretap/289137/Damian-Lillard-Upgraded-To-Questionable-For-Tuesday-Matchup"
-        }
-      ]
     },
     "luka dončić": {
       "pregame": {
@@ -3665,16 +3762,6 @@
       },
       "news": []
     },
-    "cj mccollum": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/29 06:17",
-        "comment": "McCollum (calf) is listed as questionable for Tuesday's game against the Bulls."
-      },
-      "news": []
-    },
     "naz reid": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3682,16 +3769,6 @@
         "playingToday": true,
         "updatedAt": "12/29 06:15",
         "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
-      },
-      "news": []
-    },
-    "darius garland": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 06:06",
-        "comment": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
       },
       "news": []
     },
@@ -3833,6 +3910,26 @@
       },
       "news": []
     },
+    "baba miller": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 01:51",
+        "comment": "Miller (foot) has been upgraded to probable for Tuesday's game at Indiana."
+      },
+      "news": []
+    },
+    "isaiah jackson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/30 01:47",
+        "comment": "Jackson (illness) has been upgraded to probable for Tuesday's game against Indiana, per the Clippers' official injury report."
+      },
+      "news": []
+    },
     "zach collins": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3968,26 +4065,6 @@
         "playingToday": true,
         "updatedAt": "12/29 06:20",
         "comment": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago."
-      },
-      "news": []
-    },
-    "isaiah jackson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/29 06:09",
-        "comment": "Jackson (illness) is listed as questionable for Tuesday's game against the Pacers, per Tomer Azarly of ClutchPoints.com."
-      },
-      "news": []
-    },
-    "baba miller": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 06:07",
-        "comment": "Miller (foot) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com."
       },
       "news": []
     },
@@ -4290,6 +4367,26 @@
       },
       "news": []
     },
+    "anthony davis": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 02:41",
+        "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
+      },
+      "news": []
+    },
+    "john collins": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 02:12",
+        "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports."
+      },
+      "news": []
+    },
     "derrick jones jr.": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4383,16 +4480,6 @@
         }
       ]
     },
-    "john collins": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:26",
-        "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
-      },
-      "news": []
-    },
     "jusuf nurkić": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4483,13 +4570,13 @@
       },
       "news": []
     },
-    "jaylen clark": {
+    "moses moody": {
       "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
+        "status": "Out",
+        "statusAbbr": "O",
         "playingToday": false,
-        "updatedAt": "12/29 23:28",
-        "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
+        "updatedAt": "12/30 02:35",
+        "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
       },
       "news": []
     },
@@ -4498,8 +4585,18 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": false,
-        "updatedAt": "12/29 23:24",
-        "comment": "Green will not play in Monday's game against the Suns, Danny Emerman of SFStandard.com reports."
+        "updatedAt": "12/30 02:30",
+        "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
+      },
+      "news": []
+    },
+    "jaylen clark": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 23:28",
+        "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
       },
       "news": []
     },
@@ -4713,26 +4810,6 @@
       },
       "news": []
     },
-    "moses moody": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/11 09:09",
-        "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
-      },
-      "news": []
-    },
-    "kristaps porziņģis": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "11/07 05:26",
-        "comment": "Porzingis announced on his social media that he's stepping away from basketball."
-      },
-      "news": []
-    },
     "justin champagnie": {
       "pregame": {
         "status": "Out",
@@ -4763,6 +4840,32 @@
       },
       "news": []
     },
+    "giannis antetokounmpo": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 01:30",
+          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
+        }
+      ]
+    },
+    "jayson tatum": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 01:30",
+          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
+        }
+      ]
+    },
     "demar derozan": {
       "pregame": null,
       "news": [
@@ -4781,19 +4884,6 @@
           "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
           "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
           "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        }
-      ]
-    },
-    "jaylen brown": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 21:55",
-          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
         }
       ]
     },
@@ -4865,55 +4955,42 @@
         }
       ]
     },
-    "brandin podziemski": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 15:46",
-          "title": "Brandin Podziemski: Connects on three triples",
-          "summary": "Podziemski finished with 15 points (6-12 FG, 3-7 3Pt), one assist and one steal in 31 minutes during Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
-        }
-      ]
-    },
-    "collin murray-boyles": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 15:43",
-          "title": "Collin Murray-Boyles: Grabs 13 boards in win",
-          "summary": "Murray-Boyles registered 14 points (6-11 FG, 0-1 3Pt, 2-4 FT), 13 rebounds, two assists and two steals across 30 minutes during Monday's 108-95 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585"
-        }
-      ]
-    },
-    "immanuel quickley": {
+    "toumani camara": {
       "pregame": null,
       "news": [
         {
           "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/29 15:40",
-          "title": "Immanuel Quickley: Delivers double-double",
-          "summary": "Quickley finished with 23 points (8-15 FG, 3-8 3Pt, 4-8 FT), four rebounds, 10 assists and two steals over 30 minutes during Monday's 108-95 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
+          "publishedAt": "12/29 16:45",
+          "title": "Toumani Camara: Double-double with six triples",
+          "summary": "Camara posted 24 points (8-20 FG, 6-14 3Pt, 2-2 FT), 11 rebounds and three assists across 37 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/toumani-camara-5987"
         }
       ]
     },
-    "jeremiah fears": {
+    "devin booker": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/29 16:10",
+          "title": "Devin Booker: Drops 32 points in victory",
+          "summary": "Booker accumulated 32 points (12-19 FG, 5-10 3Pt, 3-4 FT), one rebound, four assists and one steal over 39 minutes during Monday's 110-107 victory over the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/devin-booker-3711"
+        }
+      ]
+    },
+    "dejounte murray": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/29 15:27",
-          "title": "Jeremiah Fears: Leads team in assists",
-          "summary": "Fears ended Monday's 108-95 loss to the Raptors with 14 points (5-12 FG, 0-3 3Pt, 4-5 FT), four rebounds, six assists and one block over 29 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546"
+          "publishedAt": "12/29 16:03",
+          "title": "Dejounte Murray: Best scoring effort with Suns",
+          "summary": "Murray amassed 23 points (10-18 FG, 3-6 3Pt), two rebounds, six assists and three steals over 29 minutes during Monday's 110-107 win over Golden State. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856"
         }
       ]
     },
