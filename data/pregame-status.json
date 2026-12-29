@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 07:08 (TST)",
+  "updatedAt": "2026-12-30 07:50 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -115,8 +115,8 @@
       "ts": 1798592400.0,
       "gameEnv": {
         "overUnder": 218.5,
-        "spread": 3.5,
-        "absSpread": 3.5,
+        "spread": 4.5,
+        "absSpread": 4.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -186,9 +186,9 @@
       "homeScore": null,
       "ts": 1798601400.0,
       "gameEnv": {
-        "overUnder": 224.5,
-        "spread": 1.5,
-        "absSpread": 1.5,
+        "overUnder": 223.5,
+        "spread": 3.5,
+        "absSpread": 3.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -271,8 +271,8 @@
       "opponent": "MEM",
       "isHome": false,
       "overUnder": 218.5,
-      "spread": 3.5,
-      "absSpread": 3.5,
+      "spread": 4.5,
+      "absSpread": 4.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -280,8 +280,8 @@
       "opponent": "SAS",
       "isHome": true,
       "overUnder": 218.5,
-      "spread": 3.5,
-      "absSpread": 3.5,
+      "spread": 4.5,
+      "absSpread": 4.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -342,18 +342,18 @@
     "HOU": {
       "opponent": "LAL",
       "isHome": false,
-      "overUnder": 224.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
+      "overUnder": 223.5,
+      "spread": 3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "LAL": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 224.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
+      "overUnder": 223.5,
+      "spread": 3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     }
@@ -1650,7 +1650,7 @@
     "totalInjuries": 111,
     "playingTodayInjuries": 62,
     "playingTodayRostered": 25,
-    "hoverIndexedPlayers": 127,
+    "hoverIndexedPlayers": 128,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -2649,6 +2649,22 @@
       "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
     },
     {
+      "player": "Anthony Davis",
+      "yahooId": "5007",
+      "nbaTeam": "GSW",
+      "positions": "PF,C",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 7,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 07:25",
+      "ts": 1798586700.0,
+      "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
+    },
+    {
       "player": "Kyshawn George",
       "yahooId": "10272",
       "nbaTeam": "WAS",
@@ -2711,22 +2727,6 @@
       "updatedAt": "12/30 04:49",
       "ts": 1798577340.0,
       "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans."
-    },
-    {
-      "player": "Anthony Davis",
-      "yahooId": "5007",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 7,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/30 02:41",
-      "ts": 1798569660.0,
-      "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
     },
     {
       "player": "John Collins",
@@ -3442,7 +3442,16 @@
         "updatedAt": "12/30 06:50",
         "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 10:51",
+          "title": "Darius Garland: Ruled out Tuesday",
+          "summary": "Garland (ankle) has been ruled out for Tuesday's game at Indiana. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
+        }
+      ]
     },
     "jaylen brown": {
       "pregame": {
@@ -3460,14 +3469,6 @@
           "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
           "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 09:04",
-          "title": "Jaylen Brown: Won't play Tuesday",
-          "summary": "Brown (hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894"
         }
       ]
     },
@@ -4150,6 +4151,33 @@
       },
       "news": []
     },
+    "anthony davis": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 07:25",
+        "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
+      },
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 07:15",
+          "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+          "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
+          "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        }
+      ]
+    },
     "kyshawn george": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4187,16 +4215,7 @@
         "updatedAt": "12/30 05:31",
         "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 09:32",
-          "title": "Immanuel Quickley: Iffy for Wednesday",
-          "summary": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
-        }
-      ]
+      "news": []
     },
     "jalen duren": {
       "pregame": {
@@ -4207,33 +4226,6 @@
         "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans."
       },
       "news": []
-    },
-    "anthony davis": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/30 02:41",
-        "comment": "The Wizards are trading Davis to the Warriors in exchange for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick, Shams Charania of ESPN reports."
-      },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 06:32",
-          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 04:21",
-          "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
-          "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
-        }
-      ]
     },
     "john collins": {
       "pregame": {
@@ -4510,18 +4502,18 @@
         {
           "category": "transaction",
           "source": "CBS Sports",
+          "publishedAt": "12/30 07:15",
+          "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+          "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
+          "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
           "publishedAt": "12/30 04:21",
           "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
           "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/30 03:56",
-          "title": "Draymond Green Cannot Return To Warriors This Season",
-          "summary": "Draymond Green cannot re-sign with the Golden State Warriors this season, even if he is waived following his trade to the Washington Wizards. Two separate NBA rules prevent a reunion. The first rule applies to every team as a player who is traded and then waiv",
-          "url": "https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season"
         }
       ]
     },
@@ -4912,6 +4904,19 @@
           "title": "Aaron Gordon Open To Being Traded To Playoff Team",
           "summary": "Veteran forward Aaron Gordon's stay in Los Angeles might not be a long one. Gordon is open to being re-traded by the LA Clippers, as long as he lands with a playoff team. The Clippers acquired Gordon, Zeke Nnaji and future first- and second-round picks for Rui",
           "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team"
+        }
+      ]
+    },
+    "naz reid": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 10:54",
+          "title": "Naz Reid: Good to go Tuesday",
+          "summary": "Reid (knee) is available for Tuesday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/naz-reid-4806"
         }
       ]
     },
