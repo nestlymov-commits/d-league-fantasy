@@ -53,8 +53,13 @@
   let CATS = DEFAULT_CATS.slice();
 
   const DEFAULT_LEAGUE_ID = "1116";
+  const UNIVERSAL_LEAGUE_ID = "nba";
+  const CUSTOM_ROSTER_KEY = "baskethub_custom_roster_v1";
   const PUBLIC_LEAGUE_API_BASE = "https://fb-yahoo-baskethub.cloud.run";
   const RECENT_LEAGUES_KEY = "dleague_recent_leagues_v1";
+  const isBasketHubHost = () => (
+    typeof window !== "undefined" && /(?:^|\.)cloud\.run$/i.test(window.location.hostname || "")
+  );
 
   const PALETTE = [
     "#fbbf24", "#38bdf8", "#34d399", "#f472b6", "#a78bfa", "#fb923c",
@@ -279,6 +284,7 @@
     const teams = Array.isArray(data.teams) ? data.teams : [];
     const leagueId = String(meta.leagueId || state.activeLeagueId || DEFAULT_LEAGUE_ID);
     const isDLeague = leagueId === DEFAULT_LEAGUE_ID;
+    const isUniversal = leagueId === UNIVERSAL_LEAGUE_ID;
     const rawScoringStr = String(settings.rawScoringType || settings.scoringType || "");
     const isHighScore = Boolean(settings.isHighScore || settings.scoringFormat === "high_score" || /\bhigh\s*score\b/i.test(rawScoringStr));
     const isRoto = Boolean(!isHighScore && (settings.isRoto || settings.scoringFormat === "roto" || /\b(roto|rotisserie)\b/i.test(rawScoringStr)));
@@ -350,8 +356,9 @@
     const keeperEnabled = Boolean(settings.keeperEnabled || isDLeague);
     return {
       leagueId,
-      leagueName: meta.leagueName || (isDLeague ? "D-League" : `Yahoo League ${leagueId}`),
+      leagueName: meta.leagueName || (isDLeague ? "D-League" : (isUniversal ? "BasketHub 全 NBA 戰情室" : `Yahoo League ${leagueId}`)),
       isDLeague,
+      isUniversal,
       isOneWin,
       isPoints,
       isPointsOnly,
@@ -437,6 +444,24 @@
   function buildExternalLeagueBanner() {
     const rules = getLeagueRules();
     if (rules.isDLeague) return "";
+    if (rules.isUniversal) {
+      const myCount = (state.data?.teams?.[0]?.roster || []).length;
+      return `
+        <div class="external-league-banner" id="externalLeagueBanner">
+          <div class="external-league-banner-info">
+            <span class="pill pill-amber">🏀 BasketHub 全 NBA 通用模式</span>
+            <span class="pill pill-blue">我的陣容 ${myCount} 人（純本機）</span>
+            <span class="pill pill-slate">744 球員即時底庫</span>
+            <span class="muted-xs">私人 Yahoo / ESPN / Sleeper 玩家免公開聯盟即可使用</span>
+          </div>
+          <div class="external-league-banner-actions">
+            <button type="button" class="btn btn-xs btn-primary" id="openCustomRosterBtn">✏️ 編輯我的陣容</button>
+            <button type="button" class="btn btn-xs" id="bannerSwitchLeagueBtn">🌐 匯入公開 Yahoo 聯盟</button>
+            <button type="button" class="btn btn-xs" id="copyLeagueShareBtn">📋 複製分享連結</button>
+            <button type="button" class="btn btn-xs" id="returnDLeagueBtn">🏠 D-League (#1116)</button>
+          </div>
+        </div>`;
+    }
     const c = state.externalCacheInfo;
     const cacheTxt = c
       ? (c.cached ? `快取快照（${Math.max(1, Math.round((c.cacheAgeSec || 0) / 60))} 分鐘前更新）` : "剛剛即時抓取")
@@ -1143,14 +1168,21 @@
       }
     }
 
-    // 2. Pre-game injuries (prioritize playing today & D-League rostered; strict focusTeam filter without cross-team fallback)
-    const relevantInj = (pg.injuries || []).filter((x) => {
-      if (focusTeam) return x.teamId === focusTeam.id;
-      return x.playingToday && !x.isAvailable;
-    });
-    const allInj = focusTeam
-      ? relevantInj
-      : (relevantInj.length ? relevantInj : (pg.injuries || []).filter((x) => !x.isAvailable));
+    // 2. Pre-game injuries (prioritize playing today & rostered; universal mode prioritizes custom roster then today's NBA slate)
+    let allInj;
+    if (rules.isUniversal) {
+      const myInj = (pg.injuries || []).filter((x) => !x.isAvailable);
+      const otherToday = (pg.injuries || []).filter((x) => x.isAvailable && x.playingToday);
+      allInj = myInj.length || otherToday.length ? [...myInj, ...otherToday] : (pg.injuries || []);
+    } else {
+      const relevantInj = (pg.injuries || []).filter((x) => {
+        if (focusTeam) return x.teamId === focusTeam.id;
+        return x.playingToday && !x.isAvailable;
+      });
+      allInj = focusTeam
+        ? relevantInj
+        : (relevantInj.length ? relevantInj : (pg.injuries || []).filter((x) => !x.isAvailable));
+    }
     const shownInj = state.todayInjExpanded ? allInj.slice(0, 20) : allInj.slice(0, 5);
     const hasMoreInj = allInj.length > 5;
 
@@ -1323,7 +1355,33 @@
 
     // 6. Scheme 1: Yahoo-style "My Matchup" Hero Card (neutral quick-picker when focusTeam is unset)
     let heroHtml = "";
-    if (!focusTeam) {
+    if (rules.isUniversal) {
+      const myRoster = teams[0]?.roster || [];
+      const myPlaying = myRoster.filter((p) => !isIlSlot(p.slot) && !isNaSlot(p.slot) && !isOutStatus(p.status) && p.status !== "NA" && playingSet.has(p.nbaTeam)).length;
+      const myInjCount = myRoster.filter((p) => isOutStatus(p.status) || isQStatus(p.status)).length;
+      heroHtml = `
+        <section class="my-matchup-hero" id="todayHeroSec">
+          <div class="hero-matchup-top">
+            <div>
+              <h2 class="section-title">🏀 BasketHub 全 NBA 戰情室</h2>
+              <p class="section-sub">免綁定公開聯盟即可使用全 NBA 744 球員即時傷兵、盤口 O/U、賽程密度與 Z-Score 分析；私人 Yahoo / ESPN / Sleeper 玩家可貼上名單啟用個人陣容追蹤（僅存本機 <code>localStorage</code>）。</p>
+            </div>
+          </div>
+          <div class="hero-actions-row" style="margin-top:10px;">
+            <div class="flex-wrap-gap">
+              <span class="pill pill-amber">📅 ${esc(pg.slateDateEst || "今日")} · ${pg.gamesCount || 0} 場</span>
+              ${myRoster.length
+                ? `<span class="pill pill-blue">我的陣容 ${myRoster.length} 人</span><span class="pill pill-green">🏀 今日出賽 ${myPlaying}</span>${myInjCount ? `<span class="pill pill-red">🚑 傷兵異動 ${myInjCount}</span>` : ""}`
+                : `<span class="pill pill-slate">尚未匯入個人陣容</span>`}
+            </div>
+            <div class="flex-wrap-gap">
+              <button type="button" class="btn btn-primary" data-open-custom-roster="1">✏️ ${myRoster.length ? "管理我的陣容" : "建立我的陣容"}</button>
+              <button type="button" class="btn" data-open-league-modal="1">🌐 匯入公開 Yahoo 聯盟</button>
+              <button type="button" class="btn" data-open-zscore="1">🧮 9-Cat Z-Score 排行</button>
+            </div>
+          </div>
+        </section>`;
+    } else if (!focusTeam) {
       const pickerChips = teams.map((t) => `<button type="button" class="quick-jump-chip" data-focus-pick="${t.id}">#${t.rank} ${esc(t.name)}</button>`).join("");
       heroHtml = `
         <section class="my-matchup-hero" id="todayHeroSec">
@@ -1470,7 +1528,7 @@
     const hsGlobalBanner = (rules.isHighScore && !focusTeam)
       ? `<div class="hs-danger-strip" role="alert" style="margin-bottom:14px;">🚨 <strong>High Score 不可逆歸零提醒</strong>：本盟採「每位先發取當週單場最高分」制。<strong>已出賽並打出高分的先發切勿移至板凳或釋出</strong>，否則該場高分將永久歸零！</div>`
       : "";
-    const preDraftBanner = (meta.isPreDraft || (teams.length > 0 && teams.every((t) => !(t.roster || []).length)))
+    const preDraftBanner = (!rules.isUniversal && (meta.isPreDraft || (teams.length > 0 && teams.every((t) => !(t.roster || []).length))))
       ? `<section class="panel" style="margin-bottom:16px;border-color:rgba(245,158,11,0.45);background:rgba(245,158,11,0.08);"><h3 class="section-title">🗓 選秀前／待開季公開聯盟</h3><p class="section-sub">此聯盟目前尚未完成選秀或尚無球員名單與比賽紀錄。完成選秀並開季後，點擊頂部「🔄 重新整理」即可同步即時戰績與推薦分析。</p></section>`
       : "";
 
@@ -1484,7 +1542,7 @@
             <p class="section-sub">📅 ${esc(pg.slateDateEst || "—")} · <strong>${pg.gamesCount}</strong> 場${pg.isLightNight ? ` <span class="pill pill-amber">⭐ 輕賽日</span>` : ""}</p>
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
-            ${!rules.isRoto ? `<button type="button" class="btn" id="openReportCardBtn" style="padding:5px 10px;font-size:0.75rem;">🖼️ 戰報圖卡</button>` : ""}
+            ${(!rules.isRoto && !rules.isUniversal) ? `<button type="button" class="btn" id="openReportCardBtn" style="padding:5px 10px;font-size:0.75rem;">🖼️ 戰報圖卡</button>` : ""}
             ${progPill}
             <span class="pill pill-slate">🕒 ${esc(pg.updatedAt)}</span>
           </div>
@@ -1529,7 +1587,19 @@
     if (state.todaySubTab === "recap") {
       return `
         ${preDraftBanner}
-        ${rules.isRoto ? `
+        ${rules.isUniversal ? `
+          <section class="panel" id="todayMatchupsSec" style="margin-bottom:16px;">
+            <div class="section-head">
+              <div>
+                <h3 class="section-title">🌐 匯入公開 Yahoo 聯盟，解鎖即時對戰比分</h3>
+                <p class="section-sub">全 NBA 通用模式已即時提供昨夜 Top 10 球星與最新動態；貼上任何公開 Yahoo 聯盟 ID 即可同步本週即時對戰、週日結算預測與戰報圖卡。</p>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <button type="button" class="btn btn-primary" data-open-league-modal="1">🌐 匯入公開聯盟</button>
+                <button type="button" class="btn" data-open-custom-roster="1">✏️ 編輯我的陣容</button>
+              </div>
+            </div>
+          </section>` : rules.isRoto ? `
           <section class="panel" id="todayMatchupsSec" style="margin-bottom:16px;">
             <div class="section-head">
               <div><h3 class="section-title">🏆 Roto 總積分領先榜（Top 4）</h3></div>
@@ -3142,6 +3212,20 @@
           <p class="section-sub">${rules.isHighScore ? `Yahoo High Score 客製引擎：最適 ${rules.starterSlots} 先發排陣、單週最高分期望值 Peak(k)、爆發天花板排行、巨星集中交易試算與短板升級模擬。` : rules.isPoints ? `積分賽制戰力分析：單隊 FPTS 結構、1v1 總分對決、全聯盟積分戰力表、FPTS/G 排行與交易／補場最佳化。` : `中立全聯盟分析：單隊診斷、1v1 捉對、${rules.numTeams} 隊熱力圖與偵察報告、Hashtag 級權重 Z-Score 排行與自動交易速配。`}</p>
         </div>
       </div>`;
+
+    if (rules.isUniversal && (state.analyticsMode === "h2h" || state.analyticsMode === "heatmap" || state.analyticsMode === "trade")) {
+      return `${modeBar}
+        <section class="panel" style="padding:20px;">
+          <h3 class="section-title">🌐 此功能需要多隊聯盟資料</h3>
+          <p class="section-sub" style="margin:8px 0 14px;">目前為「BasketHub 全 NBA 通用模式」（僅含你的自訂陣容，無對手陣容）。貼上任何公開 Yahoo 聯盟 ID 即可立即解鎖 1v1 捉對、全聯盟熱力圖與自動交易速配！</p>
+          <div class="flex-wrap-gap">
+            <button type="button" class="btn btn-primary" data-open-league-modal="1">🌐 匯入公開 Yahoo 聯盟</button>
+            <button type="button" class="btn" data-open-zscore="1">🧮 前往全 NBA Z-Score 排行</button>
+            <button type="button" class="btn" data-open-stream="1">⚡ 4 次補場最佳化</button>
+            <button type="button" class="btn" data-open-custom-roster="1">✏️ 編輯我的陣容</button>
+          </div>
+        </section>`;
+    }
 
     if (state.analyticsMode === "stream") {
       return `${modeBar}${renderStreamingOptimizer(analytics)}`;
@@ -6802,6 +6886,31 @@
     }
   }
 
+  function renderUniversalLeagueGuide() {
+    const myCount = (state.data?.teams?.[0]?.roster || []).length;
+    return `
+      <section class="panel" style="padding:22px;">
+        <h2 class="section-title">🌐 匯入聯盟，或管理你的私人自訂陣容</h2>
+        <p class="section-sub" style="margin:8px 0 16px;">目前為 <strong>BasketHub 全 NBA 通用模式</strong>，未綁定特定公開聯盟，因此暫無戰績榜與對戰配對。你可以選擇以下任一方式開始使用：</p>
+        <div class="two-col-grid">
+          <div class="panel mb-0" style="background:rgba(15,23,42,0.72);">
+            <h3 class="section-title">1️⃣ 公開 Yahoo 聯盟一鍵匯入</h3>
+            <p class="section-sub" style="margin:6px 0 12px;">支援 H2H Categories（8～12 項 / One Win）、H2H Points、High Score、Points Only 與 Rotisserie，自動同步即時戰績、對戰預測與聯盟 FA 狀態。</p>
+            <button type="button" class="btn btn-primary" data-open-league-modal="1">🌐 輸入 Yahoo League ID</button>
+          </div>
+          <div class="panel mb-0" style="background:rgba(15,23,42,0.72);">
+            <h3 class="section-title">2️⃣ 私人聯盟自訂陣容（Yahoo / ESPN / Sleeper）</h3>
+            <p class="section-sub" style="margin:6px 0 12px;">不用要求盟主公開聯盟！直接貼上你的球員名單（目前 <strong>${myCount} 人</strong>，純存本機 <code>localStorage</code>），即可在今日戰情與市場中優先追蹤你的傷兵與補場目標。</p>
+            <button type="button" class="btn" data-open-custom-roster="1">✏️ ${myCount ? "編輯我的陣容" : "貼上我的陣容"}</button>
+          </div>
+        </div>
+        <div style="margin-top:16px;padding:12px 14px;border-radius:10px;background:rgba(245,158,11,0.08);border:1px dashed rgba(245,158,11,0.38);display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:0.82rem;">
+          <span>想先體驗完整 12 隊 H2H 9-Cat 即時戰情室範例？</span>
+          <button type="button" class="btn btn-xs" data-return-dleague="1">🏠 瀏覽示範聯盟 D-League (#1116)</button>
+        </div>
+      </section>`;
+  }
+
   function render() {
     const root = document.getElementById("appRoot");
     if (!state.data || !root) return;
@@ -6809,18 +6918,28 @@
 
     const rules = getLeagueRules();
     const titleEl = document.getElementById("brandLeagueTitle");
-    if (titleEl) titleEl.textContent = rules.isDLeague ? "D-LEAGUE" : rules.leagueName;
+    if (titleEl) titleEl.textContent = rules.isUniversal ? "BASKETHUB" : (rules.isDLeague ? "D-LEAGUE" : rules.leagueName);
     const subEl = document.getElementById("brandLeagueSub");
-    if (subEl) subEl.textContent = `Yahoo Fantasy Basketball · ${rules.numTeams} 隊 ${rules.formatLabel} 聯盟中心`;
+    if (subEl) subEl.textContent = rules.isUniversal
+      ? "NBA Fantasy 全方位戰情室 · 全 NBA 744 球員通用模式"
+      : `Yahoo Fantasy Basketball · ${rules.numTeams} 隊 ${rules.formatLabel} 聯盟中心`;
     const footEl = document.getElementById("footerLeagueLine");
-    if (footEl) footEl.textContent = `${rules.leagueName} Fantasy Basketball（League ID: ${rules.leagueId}）｜全站採公開中立視角，檢視隊伍設定僅存於個人本機瀏覽器。`;
-    document.title = `${rules.isDLeague ? "D-League" : rules.leagueName} Fantasy Basketball｜${state.data.meta.season || "2026–27"} 聯盟官網與 GM 戰情室`;
+    if (footEl) footEl.textContent = rules.isUniversal
+      ? "BasketHub — NBA Fantasy 全方位戰情室｜免費公開中立工具，個人自訂名單與設定僅存於本機瀏覽器。"
+      : `${rules.leagueName} Fantasy Basketball（League ID: ${rules.leagueId}）｜全站採公開中立視角，檢視隊伍設定僅存於個人本機瀏覽器。`;
+    const focusSel = document.getElementById("globalTeamFocus");
+    if (focusSel) focusSel.style.display = rules.isUniversal ? "none" : "";
+    document.title = rules.isUniversal
+      ? "BasketHub — NBA Fantasy 全方位戰情室｜2026–27 傷兵・賽程・Z-Score・抓放分析"
+      : `${rules.isDLeague ? "D-League" : rules.leagueName} Fantasy Basketball｜${state.data.meta.season || "2026–27"} 聯盟官網與 GM 戰情室`;
     document.getElementById("seasonPill").textContent = state.data.meta.season;
     document.getElementById("weekPill").textContent = `Week ${state.data.meta.currentWeek}`;
     const updShort = String(state.data.meta.lastUpdated || "").replace(/^\d{4}-/, "").replace(" (TST)", "");
     document.getElementById("updateBadge").textContent = `🕒 ${updShort}`;
     document.getElementById("yahooLeagueLink").href = safeHttpUrl(state.data.meta.yahooUrl, ALLOWED_YAHOO_HOSTS) || "https://basketball.fantasysports.yahoo.com/nba";
-    document.getElementById("footerMeta").textContent = `聯盟同步：${state.data.meta.lastUpdated}｜比分：${state.data.meta.matchupsUpdatedAt || state.data.meta.lastUpdated}`;
+    document.getElementById("footerMeta").textContent = rules.isUniversal
+      ? `全 NBA 底庫更新：${state.data.meta.lastUpdated || "同步中"}`
+      : `聯盟同步：${state.data.meta.lastUpdated}｜比分：${state.data.meta.matchupsUpdatedAt || state.data.meta.lastUpdated}`;
 
     document.querySelectorAll("#mainTabs .nav-tab").forEach((btn) => {
       const isAct = btn.dataset.tab === state.activeTab;
@@ -6841,7 +6960,9 @@
         </div>`;
       root.innerHTML = extBanner + subBar + renderTodayHub(analytics);
     } else if (state.activeTab === "league") {
-      if (rules.isSeasonLong) {
+      if (rules.isUniversal) {
+        root.innerHTML = extBanner + renderUniversalLeagueGuide();
+      } else if (rules.isSeasonLong) {
         state.leagueSubTab = "standings";
         root.innerHTML = extBanner + renderStandings(analytics);
       } else {
@@ -7009,22 +7130,51 @@
     const root = document.getElementById("appRoot");
 
     document.getElementById("copyLeagueShareBtn")?.addEventListener("click", async () => {
+      const onBasketHub = isBasketHubHost();
       const isRootShortHost = (window.location.pathname === "/" || window.location.pathname === "/index.html")
         && !window.location.hostname.endsWith("github.io");
-      const shareUrl = isRootShortHost
-        ? (state.activeLeagueId === DEFAULT_LEAGUE_ID
+      let shareUrl;
+      if (onBasketHub && isRootShortHost) {
+        shareUrl = state.activeLeagueId === UNIVERSAL_LEAGUE_ID
           ? `${window.location.origin}/`
-          : `${window.location.origin}/l/${encodeURIComponent(state.activeLeagueId)}`)
-        : `${window.location.origin}${window.location.pathname}?league=${encodeURIComponent(state.activeLeagueId)}`;
-      try { await navigator.clipboard.writeText(shareUrl); showToast("已複製聯盟分享連結！"); }
+          : `${window.location.origin}/l/${encodeURIComponent(state.activeLeagueId)}`;
+      } else if (isRootShortHost) {
+        shareUrl = state.activeLeagueId === DEFAULT_LEAGUE_ID
+          ? `${window.location.origin}/`
+          : state.activeLeagueId === UNIVERSAL_LEAGUE_ID
+            ? `${window.location.origin}/?league=nba`
+            : `${window.location.origin}/l/${encodeURIComponent(state.activeLeagueId)}`;
+      } else {
+        shareUrl = state.activeLeagueId === DEFAULT_LEAGUE_ID
+          ? `${window.location.origin}${window.location.pathname}`
+          : `${window.location.origin}${window.location.pathname}?league=${encodeURIComponent(state.activeLeagueId)}`;
+      }
+      try { await navigator.clipboard.writeText(shareUrl); showToast("已複製分享連結！"); }
       catch { showToast(`分享連結：${shareUrl}`); }
     });
     document.getElementById("refreshExternalLeagueBtn")?.addEventListener("click", () => {
       switchLeague(state.activeLeagueId, { forceRefresh: true, updateUrl: false });
     });
     document.getElementById("bannerSwitchLeagueBtn")?.addEventListener("click", openLeagueModal);
-    document.getElementById("returnDLeagueBtn")?.addEventListener("click", () => {
-      switchLeague(DEFAULT_LEAGUE_ID, { updateUrl: true });
+    document.getElementById("openCustomRosterBtn")?.addEventListener("click", openCustomRosterModal);
+    root.querySelectorAll("[data-open-custom-roster]").forEach((btn) => {
+      btn.addEventListener("click", openCustomRosterModal);
+    });
+    root.querySelectorAll("[data-open-league-modal]").forEach((btn) => {
+      btn.addEventListener("click", openLeagueModal);
+    });
+    root.querySelectorAll("[data-open-zscore]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        navigateWithSecondary(() => {
+          state.activeTab = "analytics";
+          state.analyticsMode = "zscore";
+        }, true);
+      });
+    });
+    root.querySelectorAll("#returnDLeagueBtn, [data-return-dleague]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        switchLeague(DEFAULT_LEAGUE_ID, { updateUrl: true });
+      });
     });
     document.getElementById("extKeepersBackBtn")?.addEventListener("click", () => {
       switchLeague(DEFAULT_LEAGUE_ID, { updateUrl: true });
@@ -8370,7 +8520,9 @@
     state.trends = trends;
     state.recentForm = recentForm;
     state.secondaryLoaded = true;
-    if (state.data && !getLeagueRules().isDLeague) {
+    if (state.activeLeagueId === UNIVERSAL_LEAGUE_ID) {
+      refreshUniversalDataFromBase();
+    } else if (state.data && !getLeagueRules().isDLeague) {
       applyLeagueOwnershipOverlay();
     }
     rebuildPlayerLookups();
@@ -8378,6 +8530,305 @@
     if (state.activeTab !== "analytics") render();
     const searchInput = document.getElementById("globalPlayerSearch");
     if (searchInput && searchInput.value.trim()) searchInput.dispatchEvent(new Event("input"));
+  }
+
+  function loadCustomRosterNames() {
+    try {
+      const raw = localStorage.getItem(CUSTOM_ROSTER_KEY);
+      if (!raw) return [];
+      const arr = JSON.parse(raw);
+      return Array.isArray(arr) ? arr.map((s) => String(s || "").trim()).filter(Boolean).slice(0, 30) : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveCustomRosterNames(names) {
+    const clean = [];
+    const seen = new Set();
+    for (const raw of names || []) {
+      const nm = String(raw || "").trim();
+      const key = nm.toLowerCase();
+      if (!nm || seen.has(key)) continue;
+      seen.add(key);
+      clean.push(nm);
+      if (clean.length >= 30) break;
+    }
+    try { localStorage.setItem(CUSTOM_ROSTER_KEY, JSON.stringify(clean)); } catch {}
+    return clean;
+  }
+
+  function normalizePlayerMatchKey(raw) {
+    return String(raw || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9\s]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  function stripNameSuffix(norm) {
+    return String(norm || "").replace(/\s+(?:jr|sr|ii|iii|iv|v)$/i, "").trim();
+  }
+
+  function matchPlayersFromPool(rawNames, pool) {
+    const list = Array.isArray(pool) ? pool : [];
+    const exactMap = new Map();
+    const nosufMap = new Map();
+    for (const p of list) {
+      const nk = normalizePlayerMatchKey(p.player);
+      if (!nk) continue;
+      if (!exactMap.has(nk)) exactMap.set(nk, p);
+      const ns = stripNameSuffix(nk);
+      if (ns && !nosufMap.has(ns)) nosufMap.set(ns, p);
+    }
+    const matched = [];
+    const unmatched = [];
+    const seenIds = new Set();
+    for (const raw of rawNames || []) {
+      const label = String(raw || "").trim();
+      if (!label) continue;
+      const nk = normalizePlayerMatchKey(label);
+      if (!nk) continue;
+      let hit = exactMap.get(nk) || nosufMap.get(stripNameSuffix(nk)) || null;
+      if (!hit && nk.length >= 4) {
+        const cands = list.filter((p) => normalizePlayerMatchKey(p.player).includes(nk));
+        if (cands.length === 1) hit = cands[0];
+      }
+      if (hit) {
+        const dedupKey = hit.yahooId ? `id:${hit.yahooId}` : `nm:${normalizePlayerMatchKey(hit.player)}`;
+        if (!seenIds.has(dedupKey)) {
+          seenIds.add(dedupKey);
+          matched.push(hit);
+        }
+      } else {
+        unmatched.push(label);
+      }
+    }
+    return { matched, unmatched };
+  }
+
+  function aggregateRosterAvgStats(roster) {
+    const totals = { fgm: 0, fga: 0, ftm: 0, fta: 0, tpm: 0, pts: 0, reb: 0, ast: 0, st: 0, blk: 0, to: 0 };
+    for (const p of roster || []) {
+      const a = p.avg || p;
+      totals.fgm += Number(a.fgm) || 0;
+      totals.fga += Number(a.fga) || 0;
+      totals.ftm += Number(a.ftm) || 0;
+      totals.fta += Number(a.fta) || 0;
+      totals.tpm += Number(a.tpm) || 0;
+      totals.pts += Number(a.pts) || 0;
+      totals.reb += Number(a.reb) || 0;
+      totals.ast += Number(a.ast) || 0;
+      totals.st += Number(a.st) || 0;
+      totals.blk += Number(a.blk) || 0;
+      totals.to += Number(a.to) || 0;
+    }
+    return {
+      fgm: Number(totals.fgm.toFixed(1)),
+      fga: Number(totals.fga.toFixed(1)),
+      fgPct: totals.fga > 0 ? Number((totals.fgm / totals.fga).toFixed(3)) : 0,
+      ftm: Number(totals.ftm.toFixed(1)),
+      fta: Number(totals.fta.toFixed(1)),
+      ftPct: totals.fta > 0 ? Number((totals.ftm / totals.fta).toFixed(3)) : 0,
+      tpm: Number(totals.tpm.toFixed(1)),
+      pts: Number(totals.pts.toFixed(1)),
+      reb: Number(totals.reb.toFixed(1)),
+      ast: Number(totals.ast.toFixed(1)),
+      st: Number(totals.st.toFixed(1)),
+      blk: Number(totals.blk.toFixed(1)),
+      to: Number(totals.to.toFixed(1)),
+    };
+  }
+
+  function buildUniversalNbaLeagueData() {
+    const pool = state.baseDatasets.allPlayers?.players || state.baseDatasets.playerAnalytics?.zPlayers || [];
+    const savedNames = loadCustomRosterNames();
+    const { matched } = matchPlayersFromPool(savedNames, pool);
+    const matchedKeys = new Set(matched.map((p) => String(p.player || "").toLowerCase()));
+    const rosterEntries = matched.map((p) => ({
+      slot: "Util",
+      player: p.player,
+      yahooId: p.yahooId || null,
+      nbaTeam: p.nbaTeam || "",
+      positions: p.positions || "",
+      status: p.status || null,
+      isKeeper: false,
+      rank: p.rank ?? null,
+      preRank: p.preRank ?? null,
+      pctRos: p.pctRos ?? null,
+      avg: p.avg || {
+        fgm: p.fgm ?? null, fga: p.fga ?? null, fgPct: p.fgPct ?? null,
+        ftm: p.ftm ?? null, fta: p.fta ?? null, ftPct: p.ftPct ?? null,
+        tpm: p.tpm ?? null, pts: p.pts ?? null, reb: p.reb ?? null,
+        ast: p.ast ?? null, st: p.st ?? null, blk: p.blk ?? null, to: p.to ?? null,
+      },
+    }));
+    const faPlayers = pool
+      .filter((p) => p.player && !matchedKeys.has(String(p.player).toLowerCase()))
+      .slice(0, 75)
+      .map((p) => ({
+        ...p,
+        owner: "FA",
+        teamId: null,
+        isAvailable: true,
+        availability: "FA",
+        avg: p.avg || {
+          fgm: p.fgm ?? null, fga: p.fga ?? null, fgPct: p.fgPct ?? null,
+          ftm: p.ftm ?? null, fta: p.fta ?? null, ftPct: p.ftPct ?? null,
+          tpm: p.tpm ?? null, pts: p.pts ?? null, reb: p.reb ?? null,
+          ast: p.ast ?? null, st: p.st ?? null, blk: p.blk ?? null, to: p.to ?? null,
+        },
+      }));
+    const curWk = state.baseDatasets.schedule?.currentWeek || 10;
+    const updAt = state.baseDatasets.allPlayers?.updatedAt || state.baseDatasets.pregame?.updatedAt || "";
+    return {
+      meta: {
+        leagueName: "BasketHub 全 NBA 戰情室",
+        platform: "Universal NBA Fantasy",
+        season: "2026-27",
+        leagueId: UNIVERSAL_LEAGUE_ID,
+        yahooUrl: "https://basketball.fantasysports.yahoo.com/nba",
+        currentWeek: curWk,
+        completedWeeks: Math.max(0, curWk - 1),
+        lastUpdated: updAt,
+        matchupsUpdatedAt: updAt,
+        statusNote: "全 NBA 744 球員即時情報｜支援私人聯盟自訂名單（純本機儲存）與公開 Yahoo 聯盟一鍵匯入",
+        isExternal: true,
+        isUniversal: true,
+      },
+      settings: {
+        scoringType: "Head-to-Head - Categories (9-Cat)",
+        numTeams: 12,
+        categories: ["FG%", "FT%", "3PTM", "PTS", "REB", "AST", "ST", "BLK", "TO"],
+        rosterPositions: ["PG", "SG", "G", "SF", "PF", "F", "C", "C", "FC", "Util", "Util", "BN", "BN", "IL", "IL"],
+        maxAcquisitionsPerWeek: 4,
+        weeklyDeadline: "Daily - Today",
+        waiverType: "Standard",
+        waiverTimeDays: 2,
+        allowInjuredDirectToIl: true,
+        tradeDeadline: "—",
+        tradeReview: "League",
+        allowDraftPickTrades: false,
+        keeperEnabled: false,
+        playoffTeams: 6,
+        playoffWeeks: [21, 22, 23],
+        playoffEndDate: "—",
+        playoffReseeding: true,
+        playoffTiebreaker: "Higher seed wins",
+      },
+      teams: [
+        {
+          id: 1,
+          rank: 1,
+          name: "我的自訂陣容",
+          wins: 0,
+          losses: 0,
+          ties: 0,
+          pct: 0,
+          gb: 0,
+          moves: 0,
+          stats: aggregateRosterAvgStats(rosterEntries),
+          catRecords: {},
+          keepers: [],
+          weeklyHistory: [],
+          roster: rosterEntries,
+        },
+      ],
+      faPool: { updatedAt: updAt, count: faPlayers.length, players: faPlayers },
+      week9Matchups: [],
+      weeklyMatchups: [],
+      transactions: [],
+      trades: [],
+      tradedPicks: [],
+      leagueLore: null,
+      archivedSeasons: [],
+      multiYearKeepers: [],
+    };
+  }
+
+  function refreshUniversalDataFromBase() {
+    if (state.activeLeagueId !== UNIVERSAL_LEAGUE_ID) return;
+    state.data = buildUniversalNbaLeagueData();
+    applyLeagueOwnershipOverlay();
+    rebuildPlayerLookups();
+  }
+
+  function closeCustomRosterModal() {
+    const modal = document.getElementById("customRosterModal");
+    if (modal) modal.hidden = true;
+  }
+
+  function openCustomRosterModal() {
+    const modal = document.getElementById("customRosterModal");
+    if (!modal) return;
+    const pool = state.baseDatasets.allPlayers?.players || state.baseDatasets.playerAnalytics?.zPlayers || [];
+    const currentNames = loadCustomRosterNames();
+    modal.innerHTML = `
+      <div class="modal-card league-modal-card" role="dialog" aria-modal="true" aria-labelledby="customRosterTitle">
+        <div class="modal-head">
+          <div>
+            <h2 id="customRosterTitle" style="font-size:1.08rem;font-weight:800;">✏️ 管理我的自訂陣容（純本機儲存）</h2>
+            <p class="muted-xs">適用於私人 Yahoo / ESPN / Sleeper 聯盟；資料僅儲存在你的瀏覽器 <code>localStorage</code>，絕不會上傳伺服器。</p>
+          </div>
+          <button type="button" class="btn" id="closeCustomRosterModalBtn" aria-label="關閉自訂陣容視窗">✕ 關閉</button>
+        </div>
+        <div class="modal-body">
+          <label for="customRosterTextarea" style="font-size:0.84rem;font-weight:700;display:block;margin-bottom:6px;">貼上英文球員姓名（每行一位或逗號分隔，最多 30 人）</label>
+          <textarea id="customRosterTextarea" class="input-control" rows="7" style="width:100%;font-family:inherit;line-height:1.5;resize:vertical;" placeholder="Nikola Jokic&#10;Stephen Curry&#10;Chet Holmgren"></textarea>
+          <div id="customRosterPreview" style="margin-top:10px;font-size:0.8rem;line-height:1.6;"></div>
+          <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap;">
+            <button type="button" class="btn" id="clearCustomRosterBtn">🗑️ 清空名單</button>
+            <button type="button" class="btn btn-primary" id="saveCustomRosterBtn">💾 儲存我的陣容</button>
+          </div>
+        </div>
+      </div>`;
+    modal.hidden = false;
+    const ta = document.getElementById("customRosterTextarea");
+    const preview = document.getElementById("customRosterPreview");
+    if (ta) ta.value = currentNames.join("\n");
+
+    const renderPreview = () => {
+      if (!preview || !ta) return;
+      const lines = ta.value.split(/[\n,;，；]+/).map((s) => s.trim()).filter(Boolean);
+      if (!lines.length) {
+        preview.innerHTML = `<span class="text-muted">尚未輸入球員名單。</span>`;
+        return;
+      }
+      if (!pool.length) {
+        preview.innerHTML = `<span class="text-muted">⏳ 球員底庫載入中，儲存後將於載入完成時自動比對。</span>`;
+        return;
+      }
+      const { matched, unmatched } = matchPlayersFromPool(lines, pool);
+      const matchedHtml = matched.map((p) => `<span class="pill pill-green" style="margin:2px;">✓ ${esc(p.player)} (${esc(p.nbaTeam)} · ${esc(p.positions)})</span>`).join("");
+      const missHtml = unmatched.length
+        ? `<div style="margin-top:6px;color:#fda4af;">⚠️ 找不到：${unmatched.map(esc).join("、")}</div>`
+        : "";
+      preview.innerHTML = `<div style="margin-bottom:4px;"><strong>已配對 ${matched.length} 人</strong>（支援去重音與省略 Jr./III）：</div><div>${matchedHtml || `<span class="text-muted">—</span>`}</div>${missHtml}`;
+    };
+    renderPreview();
+    ta?.addEventListener("input", renderPreview);
+    document.getElementById("closeCustomRosterModalBtn")?.addEventListener("click", closeCustomRosterModal);
+    document.getElementById("clearCustomRosterBtn")?.addEventListener("click", () => {
+      if (ta) ta.value = "";
+      renderPreview();
+    });
+    document.getElementById("saveCustomRosterBtn")?.addEventListener("click", () => {
+      const lines = (ta?.value || "").split(/[\n,;，；]+/).map((s) => s.trim()).filter(Boolean);
+      const { matched } = pool.length ? matchPlayersFromPool(lines, pool) : { matched: [] };
+      const toSave = matched.length ? matched.map((p) => p.player) : lines;
+      const saved = saveCustomRosterNames(toSave);
+      if (state.activeLeagueId !== UNIVERSAL_LEAGUE_ID) {
+        switchLeague(UNIVERSAL_LEAGUE_ID, { updateUrl: true });
+      } else {
+        refreshUniversalDataFromBase();
+        render();
+      }
+      closeCustomRosterModal();
+      showToast(saved.length ? `已儲存我的自訂陣容（${saved.length} 人，僅存本機）` : "已清空自訂陣容");
+    });
+    setTimeout(() => ta?.focus(), 40);
   }
 
   async function fetchExternalLeague(leagueId, forceRefresh = false) {
@@ -8492,11 +8943,22 @@
     applyLeagueOwnershipOverlay();
     rebuildPlayerLookups();
 
-    if (!rules.isDLeague) saveRecentLeague(leagueId, rules.leagueName, rules.catLabel);
+    if (rules.isUniversal) {
+      state.analyticsMode = "zscore";
+      state.rosterViewMode = "allnba";
+    }
+    if (!rules.isDLeague && !rules.isUniversal) saveRecentLeague(leagueId, rules.leagueName, rules.catLabel);
     if (updateUrl && typeof window !== "undefined" && window.history?.replaceState) {
-      const nextUrl = rules.isDLeague
-        ? window.location.pathname
-        : `${window.location.pathname}?league=${encodeURIComponent(leagueId)}`;
+      let nextUrl;
+      if (isBasketHubHost()) {
+        nextUrl = rules.isUniversal
+          ? window.location.pathname
+          : `${window.location.pathname}?league=${encodeURIComponent(leagueId)}`;
+      } else {
+        nextUrl = rules.isDLeague
+          ? window.location.pathname
+          : `${window.location.pathname}?league=${encodeURIComponent(leagueId)}`;
+      }
       window.history.replaceState({}, "", nextUrl);
     }
   }
@@ -8506,7 +8968,9 @@
     const statusBox = document.getElementById("leagueModalStatus");
     const progressTimers = [];
     if (statusBox) {
-      if (lid === DEFAULT_LEAGUE_ID) {
+      if (lid === UNIVERSAL_LEAGUE_ID) {
+        statusBox.innerHTML = `<div class="league-loading-box">⏳ 正在切換至 BasketHub 全 NBA 通用模式…</div>`;
+      } else if (lid === DEFAULT_LEAGUE_ID) {
         statusBox.innerHTML = `<div class="league-loading-box">⏳ 正在載入 D-League 靜態快照…</div>`;
       } else {
         statusBox.innerHTML = `
@@ -8535,7 +8999,9 @@
     try {
       let data = null;
       let cacheInfo = null;
-      if (lid === DEFAULT_LEAGUE_ID) {
+      if (lid === UNIVERSAL_LEAGUE_ID) {
+        data = buildUniversalNbaLeagueData();
+      } else if (lid === DEFAULT_LEAGUE_ID) {
         data = await loadData();
       } else {
         const res = await fetchExternalLeague(lid, forceRefresh);
@@ -8546,7 +9012,13 @@
       closeLeagueModal();
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
-      showToast(lid === DEFAULT_LEAGUE_ID ? "已切回 D-League (#1116)" : `已載入「${getLeagueRules().leagueName}」(${getLeagueRules().formatLabel})`);
+      showToast(
+        lid === UNIVERSAL_LEAGUE_ID
+          ? "已切換至 BasketHub 全 NBA 通用模式"
+          : lid === DEFAULT_LEAGUE_ID
+            ? "已切回 D-League (#1116)"
+            : `已載入「${getLeagueRules().leagueName}」(${getLeagueRules().formatLabel})`
+      );
       return true;
     } catch (err) {
       if (statusBox) {
@@ -8596,7 +9068,8 @@
           <div style="margin-top:12px;">
             <div style="font-size:0.78rem;color:var(--text-muted);font-weight:700;">快速切換：</div>
             <div class="league-recent-list">
-              <button type="button" class="league-recent-chip ${rules.isDLeague ? "is-active" : ""}" data-quick-league="1116">🏠 D-League (#1116 · 預設)</button>
+              <button type="button" class="league-recent-chip ${rules.isUniversal ? "is-active" : ""}" data-quick-league="nba">🏀 BasketHub 全 NBA 通用模式（免聯盟 ID）</button>
+              <button type="button" class="league-recent-chip ${rules.isDLeague ? "is-active" : ""}" data-quick-league="1116">🏠 D-League (#1116)</button>
               ${recentHtml}
             </div>
           </div>
@@ -8826,13 +9299,16 @@
     document.getElementById("leagueModal")?.addEventListener("click", (e) => {
       if (e.target.id === "leagueModal") closeLeagueModal();
     });
+    document.getElementById("customRosterModal")?.addEventListener("click", (e) => {
+      if (e.target.id === "customRosterModal") closeCustomRosterModal();
+    });
     const popEl = document.getElementById("playerPopover");
     if (popEl) {
       popEl.addEventListener("mouseenter", () => clearTimeout(_popoverHideTimer));
       popEl.addEventListener("mouseleave", () => { _popoverHideTimer = setTimeout(hidePlayerPopover, 180); });
     }
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape") { closeCareerModal(); closeReportCardModal(); closeGlossaryModal(); closeLeagueModal(); hidePlayerPopover(); }
+      if (e.key === "Escape") { closeCareerModal(); closeReportCardModal(); closeGlossaryModal(); closeLeagueModal(); closeCustomRosterModal(); hidePlayerPopover(); }
     });
 
     const focusSel = document.getElementById("globalTeamFocus");
@@ -8847,8 +9323,12 @@
     setupGlobalSearch();
 
     try {
-      const urlLeagueRaw = new URLSearchParams(window.location.search).get("league");
-      const urlLeagueId = urlLeagueRaw && /^\d{1,10}$/.test(urlLeagueRaw.trim()) ? urlLeagueRaw.trim() : DEFAULT_LEAGUE_ID;
+      const urlLeagueRaw = (new URLSearchParams(window.location.search).get("league") || "").trim().toLowerCase();
+      const urlLeagueId = urlLeagueRaw === UNIVERSAL_LEAGUE_ID
+        ? UNIVERSAL_LEAGUE_ID
+        : /^\d{1,10}$/.test(urlLeagueRaw)
+          ? urlLeagueRaw
+          : (isBasketHubHost() ? UNIVERSAL_LEAGUE_ID : DEFAULT_LEAGUE_ID);
 
       // Phase 1: Critical core datasets ONLY for blazing-fast mobile first paint
       const [schedule, pregame] = await Promise.all([loadSchedule(), loadPregame()]);
@@ -8860,15 +9340,17 @@
       let loadedLeagueId = urlLeagueId;
       let data = null;
       let cacheInfo = null;
-      if (urlLeagueId !== DEFAULT_LEAGUE_ID) {
+      if (urlLeagueId === UNIVERSAL_LEAGUE_ID) {
+        data = buildUniversalNbaLeagueData();
+      } else if (urlLeagueId !== DEFAULT_LEAGUE_ID) {
         try {
           const ext = await fetchExternalLeague(urlLeagueId, false);
           data = ext.data;
           cacheInfo = { cached: Boolean(ext.cached), cacheAgeSec: ext.cacheAgeSec || 0 };
         } catch (extErr) {
-          loadedLeagueId = DEFAULT_LEAGUE_ID;
-          data = await loadData();
-          setTimeout(() => showToast(`公開聯盟 #${urlLeagueId} 載入失敗，已退回 D-League：${extErr.message}`), 200);
+          loadedLeagueId = isBasketHubHost() ? UNIVERSAL_LEAGUE_ID : DEFAULT_LEAGUE_ID;
+          data = loadedLeagueId === UNIVERSAL_LEAGUE_ID ? buildUniversalNbaLeagueData() : await loadData();
+          setTimeout(() => showToast(`公開聯盟 #${urlLeagueId} 載入失敗，已退回預設首頁：${extErr.message}`), 200);
         }
       } else {
         data = await loadData();

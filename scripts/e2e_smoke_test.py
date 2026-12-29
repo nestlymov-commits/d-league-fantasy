@@ -1079,6 +1079,48 @@ def main() -> None:
             page.click("#closeLeagueModalBtn")
             page.wait_for_timeout(120)
 
+            # BasketHub 1B Universal NBA Mode + Private League Custom Roster E2E check
+            page.click("#openLeagueModalBtn")
+            page.wait_for_timeout(150)
+            nba_chip = page.locator('button[data-quick-league="nba"]')
+            if nba_chip.count() == 0:
+                content_errors.append("[universalNba] missing nba quick-switch chip in leagueModal")
+            else:
+                nba_chip.click()
+                page.wait_for_timeout(250)
+                if page.inner_text("#brandLeagueTitle").strip() != "BASKETHUB":
+                    content_errors.append("[universalNba] brandLeagueTitle did not switch to BASKETHUB")
+                if page.locator("#externalLeagueBanner").count() == 0:
+                    content_errors.append("[universalNba] missing #externalLeagueBanner")
+                page.click("#openCustomRosterBtn")
+                page.wait_for_timeout(160)
+                page.fill("#customRosterTextarea", "Nikola Jokic\nStephen Curry\nChet Holmgren")
+                page.wait_for_timeout(120)
+                page.click("#saveCustomRosterBtn")
+                page.wait_for_timeout(250)
+                saved_raw = page.evaluate("localStorage.getItem('baskethub_custom_roster_v1') || '[]'")
+                banner_txt = page.inner_text("#externalLeagueBanner")
+                if "3 人" not in banner_txt or ("Nikola Jokić" not in saved_raw and "Nikola Jokic" not in saved_raw) or "Stephen Curry" not in saved_raw or "Chet Holmgren" not in saved_raw:
+                    content_errors.append(f"[universalNba:custom_roster] failed save banner='{banner_txt[:80]}' storage='{saved_raw}'")
+                for utab in ("today", "league", "market", "analytics", "keepers"):
+                    page.click(f'#mainTabs button[data-tab="{utab}"]')
+                    page.wait_for_timeout(180)
+                    u_txt = page.inner_text("#appRoot")
+                    for leaked in ("MARS", "新波瀬輔", "我只有七塊錢", "JANE DOE", "會長Jason"):
+                        if leaked in u_txt:
+                            content_errors.append(f"[universalNba:{utab}] leaked D-League token '{leaked}'")
+                    if utab == "analytics" and "9-Cat 權重排行" not in u_txt and "Z-Score" not in u_txt:
+                        content_errors.append("[universalNba:analytics] expected default zscore view")
+                    check_view(f"universalNba:{utab}")
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.click('#mainTabs button[data-tab="today"]')
+                page.wait_for_timeout(180)
+                u_sw = page.evaluate("document.documentElement.scrollWidth")
+                if u_sw > 391:
+                    content_errors.append(f"[universalNba:mobile:390x844] horizontal overflow scrollWidth={u_sw}")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                print("  [OK] universalNba:baskethub_custom_roster")
+
             page.click("#returnDLeagueBtn")
             page.wait_for_timeout(300)
             if page.inner_text("#brandLeagueTitle").strip() != "D-LEAGUE" or "12 隊 H2H 9-Cat" not in page.inner_text("#brandLeagueSub"):
