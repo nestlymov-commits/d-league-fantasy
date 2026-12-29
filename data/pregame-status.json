@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 07:20 (TST)",
+  "updatedAt": "2026-12-29 08:22 (TST)",
   "slateDateEst": "2026-12-28",
   "gamesCount": 4,
   "isLightNight": true,
@@ -68,7 +68,7 @@
       "homeScore": null,
       "ts": 1798509600.0,
       "gameEnv": {
-        "overUnder": 219.5,
+        "overUnder": 220.5,
         "spread": -9.5,
         "absSpread": 9.5,
         "paceTier": "normal",
@@ -134,7 +134,7 @@
     "GSW": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": -9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -143,7 +143,7 @@
     "PHX": {
       "opponent": "GSW",
       "isHome": true,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": -9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -1384,10 +1384,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 116,
-    "playingTodayInjuries": 26,
+    "totalInjuries": 111,
+    "playingTodayInjuries": 24,
     "playingTodayRostered": 8,
-    "hoverIndexedPlayers": 131,
+    "hoverIndexedPlayers": 128,
     "lastNightGames": 12,
     "depthChartsCount": 24,
     "oddsGamesCount": 4
@@ -1618,22 +1618,6 @@
       "comment": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets."
     },
     {
-      "player": "Nate Bittle",
-      "yahooId": "10677",
-      "nbaTeam": "TOR",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 265,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 01:03",
-      "ts": 1798477380.0,
-      "comment": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans."
-    },
-    {
       "player": "Draymond Green",
       "yahooId": "5069",
       "nbaTeam": "GSW",
@@ -1680,22 +1664,6 @@
       "updatedAt": "12/28 12:38",
       "ts": 1798432680.0,
       "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
-    },
-    {
-      "player": "Jamison Battle",
-      "yahooId": "10391",
-      "nbaTeam": "TOR",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 210,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/28 05:21",
-      "ts": 1798406460.0,
-      "comment": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
     },
     {
       "player": "Trayce Jackson-Davis",
@@ -1810,6 +1778,22 @@
       "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
     },
     {
+      "player": "Jalen Johnson",
+      "yahooId": "6562",
+      "nbaTeam": "ATL",
+      "positions": "SF,PF",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 72,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 07:10",
+      "ts": 1798499400.0,
+      "comment": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports."
+    },
+    {
       "player": "Victor Wembanyama",
       "yahooId": "10094",
       "nbaTeam": "SAS",
@@ -1872,22 +1856,6 @@
       "updatedAt": "12/29 06:34",
       "ts": 1798497240.0,
       "comment": "Diabate (concussion-like symptoms) is listed as probable for Tuesday's game against Orlando."
-    },
-    {
-      "player": "Jalen Johnson",
-      "yahooId": "6562",
-      "nbaTeam": "ATL",
-      "positions": "SF,PF",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 72,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 06:30",
-      "ts": 1798497000.0,
-      "comment": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls."
     },
     {
       "player": "Pascal Siakam",
@@ -2114,38 +2082,6 @@
       "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
     },
     {
-      "player": "Shai Gilgeous-Alexander",
-      "yahooId": "6022",
-      "nbaTeam": "OKC",
-      "positions": "PG",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 11,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 07:21",
-      "ts": 1798413660.0,
-      "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
-    },
-    {
-      "player": "Isaiah Hartenstein",
-      "yahooId": "5856",
-      "nbaTeam": "OKC",
-      "positions": "PF,C",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 81,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 07:21",
-      "ts": 1798413660.0,
-      "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
-    },
-    {
       "player": "Jalen Duren",
       "yahooId": "6703",
       "nbaTeam": "DET",
@@ -2370,6 +2306,86 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Quinten Post",
+      "yahooId": "10308",
+      "nbaTeam": "MEM",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 400,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 07:28",
+      "ts": 1798500480.0,
+      "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
+    },
+    {
+      "player": "Kris Murray",
+      "yahooId": "10119",
+      "nbaTeam": "MEM",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 230,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/29 07:21",
+      "ts": 1798500060.0,
+      "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs."
+    },
+    {
+      "player": "Jaylin Williams",
+      "yahooId": "6724",
+      "nbaTeam": "OKC",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 391,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 07:19",
+      "ts": 1798499940.0,
+      "comment": "Williams (illness) is out for Tuesday's game against the Bucks."
+    },
+    {
+      "player": "Aaron Wiggins",
+      "yahooId": "6597",
+      "nbaTeam": "ATL",
+      "positions": "SG,SF",
+      "owner": "W (Dec 30)",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 157,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 07:11",
+      "ts": 1798499460.0,
+      "comment": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network."
+    },
+    {
+      "player": "Mouhamed Gueye",
+      "yahooId": "10069",
+      "nbaTeam": "ATL",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 718,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/29 07:11",
+      "ts": 1798499460.0,
+      "comment": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports."
+    },
+    {
       "player": "Jordan McLaughlin",
       "yahooId": "6133",
       "nbaTeam": "SAS",
@@ -2562,22 +2578,6 @@
       "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
     },
     {
-      "player": "Kris Murray",
-      "yahooId": "10119",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 230,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:48",
-      "ts": 1798472880.0,
-      "comment": "Murray (back) is out for Sunday's game against the Lakers."
-    },
-    {
       "player": "Tolu Smith",
       "yahooId": "10418",
       "nbaTeam": "DET",
@@ -2626,22 +2626,6 @@
       "comment": "Black (ankle) won't play in Sunday's game against the Jazz."
     },
     {
-      "player": "Mouhamed Gueye",
-      "yahooId": "10069",
-      "nbaTeam": "ATL",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 718,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 23:24",
-      "ts": 1798471440.0,
-      "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday."
-    },
-    {
       "player": "Will Riley",
       "yahooId": "10449",
       "nbaTeam": "WAS",
@@ -2674,38 +2658,6 @@
       "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
     },
     {
-      "player": "Alex Caruso",
-      "yahooId": "5754",
-      "nbaTeam": "OKC",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 132,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 07:21",
-      "ts": 1798413660.0,
-      "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
-    },
-    {
-      "player": "Quinten Post",
-      "yahooId": "10308",
-      "nbaTeam": "MEM",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 400,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 05:08",
-      "ts": 1798405680.0,
-      "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
-    },
-    {
       "player": "Taurean Prince",
       "yahooId": "5643",
       "nbaTeam": "DET",
@@ -2736,22 +2688,6 @@
       "updatedAt": "12/28 01:43",
       "ts": 1798393380.0,
       "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
-    },
-    {
-      "player": "Jaylin Williams",
-      "yahooId": "6724",
-      "nbaTeam": "OKC",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 391,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/27 07:28",
-      "ts": 1798327680.0,
-      "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
     },
     {
       "player": "Mohamed Diawara",
@@ -2864,22 +2800,6 @@
       "updatedAt": "12/21 04:01",
       "ts": 1797796860.0,
       "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
-    },
-    {
-      "player": "Aaron Wiggins",
-      "yahooId": "6597",
-      "nbaTeam": "ATL",
-      "positions": "SG,SF",
-      "owner": "W (Dec 30)",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 157,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/20 05:43",
-      "ts": 1797716580.0,
-      "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
     },
     {
       "player": "Ajay Mitchell",
@@ -3443,16 +3363,6 @@
       },
       "news": []
     },
-    "nate bittle": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 01:03",
-        "comment": "Bittle (shin) has been downgraded to probable for Monday's game against New Orleans."
-      },
-      "news": []
-    },
     "draymond green": {
       "pregame": {
         "status": "Out",
@@ -3489,16 +3399,6 @@
         "playingToday": true,
         "updatedAt": "12/28 12:38",
         "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
-      },
-      "news": []
-    },
-    "jamison battle": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/28 05:21",
-        "comment": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
       },
       "news": []
     },
@@ -3572,6 +3472,25 @@
       },
       "news": []
     },
+    "jalen johnson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 07:10",
+        "comment": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:11",
+          "title": "Jalen Johnson: Will be re-evaluated in 7-10 days",
+          "summary": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-johnson-5329"
+        }
+      ]
+    },
     "victor wembanyama": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3581,6 +3500,14 @@
         "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
       },
       "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:04",
+          "title": "Victor Wembanyama: Listed as questionable for Tuesday",
+          "summary": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
+        },
         {
           "category": "injury",
           "source": "RealGM",
@@ -3630,25 +3557,6 @@
       },
       "news": []
     },
-    "jalen johnson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 06:30",
-        "comment": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 10:30",
-          "title": "Jalen Johnson: Remains sidelined for Tuesday",
-          "summary": "Johnson (ankle) has been ruled out for Tuesday's game against the Bulls. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-johnson-5329"
-        }
-      ]
-    },
     "pascal siakam": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3657,16 +3565,7 @@
         "updatedAt": "12/29 06:19",
         "comment": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 10:19",
-          "title": "Pascal Siakam: Listed as questionable for Tuesday",
-          "summary": "Siakam (personal reasons) is questionable for Tuesday's game against the Clippers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
-        }
-      ]
+      "news": []
     },
     "coby white": {
       "pregame": {
@@ -3676,16 +3575,7 @@
         "updatedAt": "12/29 06:18",
         "comment": "White (groin) won't play Tuesday against the Magic."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/28 10:18",
-          "title": "Coby White: Ruled out for Tuesday",
-          "summary": "White (groin) won't play Tuesday against the Magic. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/coby-white-4801"
-        }
-      ]
+      "news": []
     },
     "cj mccollum": {
       "pregame": {
@@ -3705,16 +3595,7 @@
         "updatedAt": "12/29 06:15",
         "comment": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando."
       },
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/28 10:15",
-          "title": "Naz Reid: Listed probable for Tuesday",
-          "summary": "Reid (right patellar tendinopathy) is probable for Tuesday's game against Orlando. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/naz-reid-4806"
-        }
-      ]
+      "news": []
     },
     "darius garland": {
       "pregame": {
@@ -3868,26 +3749,6 @@
       },
       "news": []
     },
-    "shai gilgeous-alexander": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 07:21",
-        "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
-      },
-      "news": []
-    },
-    "isaiah hartenstein": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 07:21",
-        "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
-      },
-      "news": []
-    },
     "jalen duren": {
       "pregame": {
         "status": "Out",
@@ -4037,6 +3898,56 @@
       },
       "news": []
     },
+    "quinten post": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 07:28",
+        "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
+      },
+      "news": []
+    },
+    "kris murray": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/29 07:21",
+        "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs."
+      },
+      "news": []
+    },
+    "jaylin williams": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 07:19",
+        "comment": "Williams (illness) is out for Tuesday's game against the Bucks."
+      },
+      "news": []
+    },
+    "aaron wiggins": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 07:11",
+        "comment": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network."
+      },
+      "news": []
+    },
+    "mouhamed gueye": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/29 07:11",
+        "comment": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports."
+      },
+      "news": []
+    },
     "jordan mclaughlin": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4175,16 +4086,6 @@
       },
       "news": []
     },
-    "kris murray": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:48",
-        "comment": "Murray (back) is out for Sunday's game against the Lakers."
-      },
-      "news": []
-    },
     "tolu smith": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4215,16 +4116,6 @@
       },
       "news": []
     },
-    "mouhamed gueye": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 23:24",
-        "comment": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Sunday."
-      },
-      "news": []
-    },
     "will riley": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4245,26 +4136,6 @@
       },
       "news": []
     },
-    "alex caruso": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 07:21",
-        "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
-      },
-      "news": []
-    },
-    "quinten post": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 05:08",
-        "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
-      },
-      "news": []
-    },
     "taurean prince": {
       "pregame": {
         "status": "Out",
@@ -4282,16 +4153,6 @@
         "playingToday": false,
         "updatedAt": "12/28 01:43",
         "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
-      },
-      "news": []
-    },
-    "jaylin williams": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/27 07:28",
-        "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
       },
       "news": []
     },
@@ -4362,16 +4223,6 @@
         "playingToday": false,
         "updatedAt": "12/21 04:01",
         "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
-      },
-      "news": []
-    },
-    "aaron wiggins": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/20 05:43",
-        "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
       },
       "news": []
     },
@@ -4746,6 +4597,32 @@
           "title": "Jonathan Kuminga Leaves Wolves' Loss With Shoulder Injury",
           "summary": "Jonathan Kuminga left the Minnesota Timberwolves' 105-104 loss to the Golden State Warriors on Sunday night with a right shoulder injury. Kuminga ran into Gui Santos while navigating a screen in the third quarter before grabbing his shoulder. Kuminga had 11 po",
           "url": "https://basketball.realgm.com/wiretap/289123/Jonathan-Kuminga-Leaves-Wolves-Loss-With-Shoulder-Injury"
+        }
+      ]
+    },
+    "shai gilgeous-alexander": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:24",
+          "title": "Shai Gilgeous-Alexander: Off injury report for Tuesday",
+          "summary": "Gilgeous-Alexander (ankle) is not listed on the injury report for Tuesday's game against the Bucks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387"
+        }
+      ]
+    },
+    "alex caruso": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/28 11:22",
+          "title": "Alex Caruso: Will return Tuesday",
+          "summary": "Caruso (left ankle soreness) is available for Tuesday's game against Milwaukee, per Justin Martinez of The Oklahoman. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
         }
       ]
     },
