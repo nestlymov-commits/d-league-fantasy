@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 10:02 (TST)",
+  "updatedAt": "2026-12-29 12:10 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 29,
-  "faHits": 7,
+  "rosteredHits": 28,
+  "faHits": 8,
   "items": [
     {
       "source": "RealGM",
@@ -252,6 +252,94 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "nba"
     },
     {
+      "source": "Rotowire",
+      "title": "Will Richard: Won't return Monday",
+      "summary": "Richard won't return to Monday's game against the Suns due to lower back soreness. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/will-richard-6625",
+      "publishedAt": "12/28 15:54",
+      "ts": 1798444440.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Will Richard",
+          "status": "fa",
+          "rank": 270
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Zion Williamson: Scores 12 points over 30 minutes",
+      "summary": "Williamson finished with 12 points (4-6 FG, 4-5 FT), three rebounds, two assists and four turnovers across 30 minutes in Monday's 108-95 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+      "publishedAt": "12/28 15:23",
+      "ts": 1798442580.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Zion Williamson",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "RJ Barrett: Scores 27 points with five dimes",
+      "summary": "Barrett produced 27 points (10-20 FG, 1-5 3Pt, 6-11 FT), four rebounds, five assists, one block and six turnovers across 36 minutes in Monday's 108-95 victory over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/rj-barrett-4767",
+      "publishedAt": "12/28 15:16",
+      "ts": 1798442160.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "RJ Barrett",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cody Williams: Starting Monday",
+      "summary": "Williams will start Monday against the Nuggets, Alan Horton of the Timberwolves Radio Network reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cody-williams-6259",
+      "publishedAt": "12/28 14:14",
+      "ts": 1798438440.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Cody Williams",
+          "status": "fa",
+          "rank": 483
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Rui Hachimura: Won't play Monday",
+      "summary": "Hachimura (illness) is out for Monday's matchup with Minnesota. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/rui-hachimura-4778",
+      "publishedAt": "12/28 14:05",
+      "ts": 1798437900.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Rui Hachimura",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Dereck Lively II On Track For January Return",
       "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
@@ -285,23 +373,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Charles Bassey: Starting Monday",
-      "summary": "Bassey will start Monday against the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/charles-bassey-4833",
-      "publishedAt": "12/28 13:45",
-      "ts": 1798436700.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Charles Bassey",
-          "status": "fa",
-          "rank": 169
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "RealGM",
@@ -340,78 +411,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Donovan Clingan: Questionable for Tuesday",
-      "summary": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "publishedAt": "12/28 13:29",
-      "ts": 1798435740.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Damian Lillard: Upgraded to questionable for Tuesday",
-      "summary": "Lillard (calf) is questionable to play in Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
-      "publishedAt": "12/28 13:25",
-      "ts": 1798435500.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Damian Lillard",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Luka Doncic: Questionable vs. Houston",
-      "summary": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/28 13:19",
-      "ts": 1798435140.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Iffy for Tuesday",
-      "summary": "James (back) is listed as questionable for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/28 13:09",
-      "ts": 1798434540.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
