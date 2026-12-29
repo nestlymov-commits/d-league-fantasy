@@ -1,14 +1,163 @@
 {
-  "updatedAt": "2026-12-30 03:08 (TST)",
+  "updatedAt": "2026-12-30 03:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 29,
-  "faHits": 7,
+  "totalItems": 42,
+  "rosteredHits": 33,
+  "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Anthony Davis trade grades: Warriors push the chips in and give Stephen Curry one last shot",
+      "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/",
+      "publishedAt": "12/30 03:51",
+      "ts": 1798573917.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        },
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Kristaps Porziņģis",
+          "status": "fa",
+          "rank": 597
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        },
+        {
+          "player": "Moses Moody",
+          "status": "fa",
+          "rank": 621
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+      "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
+      "publishedAt": "12/30 03:39",
+      "ts": 1798573162.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+      "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
+      "publishedAt": "12/30 03:24",
+      "ts": 1798572287.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+      "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/",
+      "publishedAt": "12/30 03:06",
+      "ts": 1798571219.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        },
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        },
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Warriors Acquire Anthony Davis From Wizards For Draymond Green, Porzingis, 2032 FRP",
+      "summary": "Anthony Davis is being traded from the Washington Wizards to the Golden State Warriors, sources told ESPN. The Wizards will receive Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. The deal pairs Davis with Stephen Curr",
+      "url": "https://basketball.realgm.com/wiretap/289143/Warriors-Acquire-Anthony-Davis-From-Wizards-For-Draymond-Green-Porzingis-2032-FRP",
+      "publishedAt": "12/30 02:32",
+      "ts": 1798569141.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Kristaps Porziņģis",
+          "status": "fa",
+          "rank": 597
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        },
+        {
+          "player": "Moses Moody",
+          "status": "fa",
+          "rank": 621
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
@@ -80,30 +229,6 @@
       "scope": "fa"
     },
     {
-      "source": "CBS Sports",
-      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-      "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
-      "publishedAt": "12/29 21:55",
-      "ts": 1798552548.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jaylen Brown",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        },
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Heat Have Shown Interest In Aaron Nesmith",
       "summary": "The Indiana Pacers were hoping to see several weeks with their roster relatively whole before making decisions on trades. Unfortunately, Tyrese Haliburton went down again with another hamstring strain that will stretch into January. Now, Indiana has to sort ou",
@@ -146,6 +271,24 @@
           "player": "Zeke Nnaji",
           "status": "fa",
           "rank": 443
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Coby White: Will be re-evaluated in two weeks",
+      "summary": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "publishedAt": "12/29 19:30",
+      "ts": 1798543800.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -233,24 +376,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Toumani Camara: Double-double with six triples",
-      "summary": "Camara posted 24 points (8-20 FG, 6-14 3Pt, 2-2 FT), 11 rebounds and three assists across 37 minutes during Sunday's 104-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/toumani-camara-5987",
-      "publishedAt": "12/29 16:45",
-      "ts": 1798533900.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Toumani Camara",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
@@ -654,23 +779,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Taylor Jenkins Calls Gary Trent Jr. Release 'Best Decision' For Bucks",
-      "summary": "Milwaukee Bucks coach Taylor Jenkins said Sunday that terminating Gary Trent Jr.'s contract was the best move for the franchise. The Bucks released Trent on Friday following the NBA's salary cap circumvention investigation. \"Never easy to say goodbye to anyone",
-      "url": "https://basketball.realgm.com/wiretap/289121/Taylor-Jenkins-Calls-Gary-Trent-Jr-Release-Best-Decision-For-Bucks",
-      "publishedAt": "12/28 10:20",
-      "ts": 1798424403.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Gary Trent Jr.",
-          "status": "fa",
-          "rank": 331
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",
