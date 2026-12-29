@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-29 22:12 (TST)",
+  "updatedAt": "2026-12-29 23:03 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,167 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 30,
   "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+      "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
+      "publishedAt": "12/29 21:55",
+      "ts": 1798552548.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Heat Have Shown Interest In Aaron Nesmith",
+      "summary": "The Indiana Pacers were hoping to see several weeks with their roster relatively whole before making decisions on trades. Unfortunately, Tyrese Haliburton went down again with another hamstring strain that will stretch into January. Now, Indiana has to sort ou",
+      "url": "https://basketball.realgm.com/wiretap/289141/Heat-Have-Shown-Interest-In-Aaron-Nesmith",
+      "publishedAt": "12/29 21:49",
+      "ts": 1798552173.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Tyrese Haliburton",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        },
+        {
+          "player": "Aaron Nesmith",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Aaron Gordon Open To Being Traded To Playoff Team",
+      "summary": "Veteran forward Aaron Gordon's stay in Los Angeles might not be a long one. Gordon is open to being re-traded by the LA Clippers, as long as he lands with a playoff team. The Clippers acquired Gordon, Zeke Nnaji and future first- and second-round picks for Rui",
+      "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team",
+      "publishedAt": "12/29 21:34",
+      "ts": 1798551276.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        },
+        {
+          "player": "Zeke Nnaji",
+          "status": "fa",
+          "rank": 443
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Christian Braun: Perfect from three-point range",
+      "summary": "Braun produced 16 points (6-12 FG, 4-4 3Pt), four rebounds, three assists, two blocks and one steal in 35 minutes during Monday's 113-101 loss to the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/christian-braun-5710",
+      "publishedAt": "12/29 14:35",
+      "ts": 1798526100.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Christian Braun",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jamal Murray: Falls one assist shy of double-double",
+      "summary": "Murray had 19 points (7-21 FG, 1-5 3Pt, 4-4 FT), four rebounds, nine assists, two blocks and two steals in 37 minutes during Monday's 113-101 loss to the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
+      "publishedAt": "12/29 14:34",
+      "ts": 1798526040.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Jamal Murray",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Nikola Jokic: Pours in game-high 32 points",
+      "summary": "Jokic supplied 32 points (12-26 FG, 4-8 3Pt, 4-5 FT), seven rebounds, two assists and two steals over 36 minutes during Monday's 113-101 loss to the Timberwolves. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/nikola-jokic-3612",
+      "publishedAt": "12/29 14:33",
+      "ts": 1798525980.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Nikola Jokić",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LaMelo Ball: Hands out seven assists",
+      "summary": "Ball provided 14 points (5-13 FG, 2-8 3Pt, 2-2 FT), three rebounds, seven assists and two steals in 27 minutes during Monday's 113-101 victory over Denver. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lamelo-ball-5151",
+      "publishedAt": "12/29 14:31",
+      "ts": 1798525860.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LaMelo Ball",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Ayo Dosunmu: Delivers strong two-way performance",
+      "summary": "Dosunmu notched 16 points (6-15 FG, 2-6 3Pt, 2-2 FT), nine rebounds, four assists, three blocks and one steal in 33 minutes during Monday's 113-101 victory over the Nuggets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
+      "publishedAt": "12/29 14:29",
+      "ts": 1798525740.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Ayo Dosunmu",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
@@ -311,96 +472,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "nba"
     },
     {
-      "source": "Rotowire",
-      "title": "Yaxel Lendeborg: Scores 16 points on 20 shots in loss",
-      "summary": "Lendeborg registered 16 points (7-20 FG, 1-7 3Pt, 1-2 FT), four rebounds, four assists, two steals and six turnovers across 32 minutes in Monday's 110-107 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
-      "publishedAt": "12/28 16:58",
-      "ts": 1798448280.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Yaxel Lendeborg",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Derrick White: Dishes out seven assists",
-      "summary": "White posted 12 points (4-10 FG, 2-5 3Pt, 2-2 FT), three rebounds and seven assists in 33 minutes during Monday's 134-120 win over the Cavaliers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
-      "publishedAt": "12/28 16:56",
-      "ts": 1798448160.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Derrick White",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jayson Tatum: Posts 22 points, seven assists",
-      "summary": "Tatum notched 22 points (6-17 FG, 2-8 3Pt, 8-10 FT), four rebounds and seven assists in 34 minutes during Monday's 134-120 win over the Cavaliers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-      "publishedAt": "12/28 16:51",
-      "ts": 1798447860.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jayson Tatum",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Gillespie: Plays through ankle tweak",
-      "summary": "Gillespie recorded 11 points (4-10 FG, 2-7 3Pt, 1-1 FT), two assists and one steal over 17 minutes in Monday's 110-107 win over the Warriors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-gillespie-5732",
-      "publishedAt": "12/28 16:49",
-      "ts": 1798447740.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Collin Gillespie",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Paul George: Scores 20 points, adds five steals",
-      "summary": "George registered 20 points (8-16 FG, 4-8 3Pt), eight rebounds, six assists, five steals and one block in 35 minutes during Monday's 134-120 win over Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
-      "publishedAt": "12/28 16:48",
-      "ts": 1798447680.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Paul George",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Dereck Lively II On Track For January Return",
       "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
@@ -534,47 +605,6 @@ window.__DLEAGUE_NEWS__ = {
         },
         {
           "player": "John Collins",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Draymond Green Volunteers To Come Off Bench, Steve Kerr Not Considering It",
-      "summary": "Golden State Warriors forward Draymond Green has volunteered to come off the bench to help his team get off to better starters. Warriors coach Steve Kerr told the media that he believes Green plays best when he shares the floor with Stephen Curry. \"I'm not tak",
-      "url": "https://basketball.realgm.com/wiretap/289119/Draymond-Green-Volunteers-To-Come-Off-Bench-Steve-Kerr-Not-Considering-It",
-      "publishedAt": "12/28 08:33",
-      "ts": 1798418021.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        },
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Victor Wembanyama Out Against Hawks With Sprained Left Ankle",
-      "summary": "The San Antonio Spurs have ruled out Victor Wembanyama for Sunday's game against the Atlanta Hawks with a sprained left ankle. Wembanyama had been listed as doubtful. Wembanyama was hurt in the Spurs' 93-91 Christmas Day win over the New York Knicks. He rolled",
-      "url": "https://basketball.realgm.com/wiretap/289118/Victor-Wembanyama-Out-Against-Hawks-With-Sprained-Left-Ankle",
-      "publishedAt": "12/28 05:40",
-      "ts": 1798407622.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
@@ -749,30 +779,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Jaden McDaniels talks Wolves success without Anthony Edwards, more as Minnesota hosts its first Christmas game",
-      "summary": "The Timberwolves forward spoke with CBS Sports about his development, winning without Ant and more",
-      "url": "https://www.cbssports.com/nba/news/jaden-mcdaniels-timberwolves-christmas-anthony-edwards/",
-      "publishedAt": "12/24 00:01",
-      "ts": 1798041682.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jaden McDaniels",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        },
-        {
-          "player": "Anthony Edwards",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
