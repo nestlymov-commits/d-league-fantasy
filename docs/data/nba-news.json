@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 06:48 (TST)",
+  "updatedAt": "2026-12-30 07:48 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,29 @@
   "rosteredHits": 30,
   "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
+      "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
+      "publishedAt": "12/30 07:15",
+      "ts": 1798586131.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
@@ -115,29 +138,6 @@
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
-      "summary": "Green is headed to Washington in the Anthony Davis exchange, but his time in the capital seems likely to be short-lived",
-      "url": "https://www.cbssports.com/nba/news/draymond-green-trade-wizards-warriors-whats-next/",
-      "publishedAt": "12/30 03:39",
-      "ts": 1798573162.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -374,6 +374,60 @@
     },
     {
       "source": "Rotowire",
+      "title": "Anthony Davis: Ruled out for Wednesday",
+      "summary": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "12/29 11:26",
+      "ts": 1798514760.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Naz Reid: Good to go Tuesday",
+      "summary": "Reid (knee) is available for Tuesday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
+      "publishedAt": "12/29 10:54",
+      "ts": 1798512840.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Naz Reid",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Darius Garland: Ruled out Tuesday",
+      "summary": "Garland (ankle) has been ruled out for Tuesday's game at Indiana. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/29 10:51",
+      "ts": 1798512660.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Darius Garland",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Pascal Siakam: Good to go Tuesday",
       "summary": "Siakam (personal) will play in Tuesday's game against the Clippers, Alex Golden of SI.com reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
@@ -409,42 +463,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Immanuel Quickley: Iffy for Wednesday",
-      "summary": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "12/29 09:32",
-      "ts": 1798507920.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Immanuel Quickley",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Damian Lillard: Will play Tuesday",
-      "summary": "Lillard (calf) is available for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/damian-lillard-3304",
-      "publishedAt": "12/29 09:08",
-      "ts": 1798506480.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Damian Lillard",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Stephen Curry Day-To-Day With Bone Bruise In Right Knee",
       "summary": "Stephen Curry has a bone bruise in his right knee and will not play for the Golden State Warriors against the Phoenix Suns on Monday. The team is listing Curry as day-to-day. An MRI and CT scan revealed the bruise after Curry injured his right leg on Sunday ag",
@@ -458,24 +476,6 @@
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jaylen Brown: Won't play Tuesday",
-      "summary": "Brown (hamstring) is out for Tuesday's game against Sacramento, per Kris Rhim of ESPN.com. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
-      "publishedAt": "12/29 09:04",
-      "ts": 1798506240.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jaylen Brown",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
