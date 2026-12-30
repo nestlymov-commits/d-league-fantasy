@@ -144,6 +144,7 @@
     dvp: null,
     dvpSort: { pos: "PG", dir: "desc" },
     waiverPer36: false,
+    startSitTeamId: null,
     regMode: "buy_low", // "buy_low" | "sell_high"
     heatmapMode: "totals", // "totals" | "records"
     heatmapSort: { col: "rank", dir: "asc" },
@@ -630,6 +631,12 @@
       : "";
 
     const rf = state.recentForm?.byPlayer?.[String(playerName || "").toLowerCase()];
+    const popPlayerObj = state.allPlayers?.players?.find((x) => x.player?.toLowerCase() === String(playerName || "").toLowerCase()) || { player: playerName, nbaTeam, positions: "" };
+    const popDvpBadge = renderDvpBadgeForPlayer(nbaTeam, popPlayerObj.positions);
+    const popMomBadge = renderMomentumPill(popPlayerObj);
+    const dvpMomHtml = (popDvpBadge || popMomBadge)
+      ? `<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">${popDvpBadge}${popMomBadge}</div>`
+      : "";
     const rfHtml = rf && (rf.l7 || rf.l14)
       ? (() => {
           const isL7 = Boolean(rf.l7);
@@ -658,6 +665,7 @@
         </div>
         <button type="button" class="btn" style="padding:2px 7px;font-size:0.75rem;" id="closePopBtn">✕</button>
       </div>
+      ${dvpMomHtml}
       ${pgHtml}${rfHtml}${newsHtml}`;
 
     pop.hidden = false;
@@ -1185,6 +1193,19 @@
     return ` <span class="pill ${info.pillClass} game-env-pill" title="${esc(tip)}">${esc(info.label)}</span>`;
   }
 
+  function renderB2bBadge(nbaTeam) {
+    const bh = window.__BASKETHUB__;
+    if (!bh?.getTodayB2bMap || !nbaTeam || !state.schedule) return "";
+    const b2b = bh.getTodayB2bMap(state.schedule)[nbaTeam];
+    if (b2b === "leg2") {
+      return ` <span class="pill pill-red game-env-pill" title="昨日已出賽、今日背靠背第 2 戰，輪休或限時風險較高">🛌 B2B第2戰</span>`;
+    }
+    if (b2b === "leg1") {
+      return ` <span class="pill pill-slate game-env-pill" title="今日出賽且明日連戰（背靠背第 1 戰）">📅 B2B連戰</span>`;
+    }
+    return "";
+  }
+
   function renderMomentumPill(playerObj) {
     const bh = window.__BASKETHUB__;
     if (!bh?.formatMomentumBadge) return "";
@@ -1328,6 +1349,7 @@
               ${playingSet.has(p.nbaTeam) ? `<span class="pill pill-green">🔥 今日</span>` : ""}
               ${renderGameEnvBadges(p.nbaTeam)}
               ${renderDvpBadgeForPlayer(p.nbaTeam, p.positions)}
+              ${renderB2bBadge(p.nbaTeam)}
               <span class="pill ${p.availability === "FA" ? "pill-green" : "pill-amber"}">${esc(p.availability || "FA")}</span>
             </div>
             <div class="mini-stat-row">
@@ -1390,6 +1412,7 @@
                   <div>
                     <strong class="text-green">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
                     ${b.depthBackupRank ? `<span class="pill pill-blue depth-badge">📊 深度表 ${esc(b.depthPos)} #${b.depthBackupRank}</span>` : ""}
+                    ${renderDvpBadgeForPlayer(b.nbaTeam, b.positions)}${renderMomentumPill(b)}
                     <span class="text-muted">(${esc(b.positions)}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""})</span>
                   </div>
                   ${b.isAvailable
@@ -1608,9 +1631,123 @@
       </section>`;
 
     if (state.todaySubTab === "action") {
+      const bh = window.__BASKETHUB__;
+      const oppMap = getTodayOppMap();
+      const b2bMap = bh?.getTodayB2bMap && sched ? bh.getTodayB2bMap(sched) : {};
+      const ssTeam = (state.startSitTeamId != null ? getTeamById(state.startSitTeamId) : null) || focusTeam || teams[0] || null;
+      const analyticsByKey = {};
+      for (const z of (analytics?.zPlayers || state.playerAnalytics?.zPlayers || [])) {
+        if (z.yahooId) analyticsByKey[String(z.yahooId)] = z;
+        if (z.player) analyticsByKey[String(z.player).toLowerCase()] = z;
+      }
+      // Find trailing categories in active team's current H2H matchup (if available)
+      const needCats = [];
+      if (!rules.isPoints && !rules.isUniversal && ssTeam) {
+        const curM = (week9Matchups || []).find((m) => m.teamAId === ssTeam.id || m.teamBId === ssTeam.id);
+        if (curM && curM.liveStatsA && curM.liveStatsB) {
+          const isA = curM.teamAId === ssTeam.id;
+          const myS = isA ? curM.liveStatsA : curM.liveStatsB;
+          const opS = isA ? curM.liveStatsB : curM.liveStatsA;
+          for (const c of CATS) {
+            const mv = Number(myS[c.key]);
+            const ov = Number(opS[c.key]);
+            if (Number.isFinite(mv) && Number.isFinite(ov)) {
+              const trailing = c.lowerBetter ? mv > ov : mv < ov;
+              if (trailing) needCats.push(c.key);
+            }
+          }
+        }
+      }
+      const ssDecisions = (ssTeam && bh?.buildStartSitDecisions)
+        ? bh.buildStartSitDecisions({
+            roster: ssTeam.roster || [],
+            playingSet,
+            oppMap,
+            b2bMap,
+            dvpData: state.dvp,
+            teamGameEnv: pg.teamGameEnv || {},
+            analyticsByKey,
+            needCats,
+            starterLimit: rules.starterSlots || 11,
+          })
+        : [];
+      const ssTeamSelectHtml = (!rules.isUniversal && teams.length > 1)
+        ? `<select id="startSitTeamSelect" class="select-control" style="padding:5px 9px;font-size:0.76rem;max-width:190px;" aria-label="選擇 Start/Sit 球隊">
+            ${teams.map((t) => `<option value="${t.id}" ${ssTeam && t.id === ssTeam.id ? "selected" : ""}>#${t.rank} ${esc(t.name)}</option>`).join("")}
+          </select>`
+        : "";
+      const ssRowsHtml = ssDecisions.length
+        ? ssDecisions.map((d) => {
+            const tierCls = d.tier === "START" ? "pill-green" : d.tier === "FLEX" ? "pill-blue" : d.tier === "SIT" ? "pill-amber" : "pill-red";
+            return `
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;background:rgba(15,23,42,0.78);border:1px solid var(--border);flex-wrap:wrap;">
+                <div class="player-cell">
+                  ${playerAvatar(d.player, d.nbaTeam, "sm")}
+                  <div>
+                    <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:0.83rem;">
+                      <span class="pill ${tierCls}">${esc(d.tierLabel)}</span>
+                      ${playerNameLink(d.player, d.yahooId)}
+                      ${d.status ? `<span class="pill pill-amber">${esc(d.status)}</span>` : ""}
+                      ${(d.slot === "IL" || d.slot === "IL+" || d.slot === "NA") ? `<span class="pill pill-red" title="此球員目前仍在 ${esc(d.slot)} 格位，需移出才算先發">${esc(d.slot)}格</span>` : ""}
+                      ${renderB2bBadge(d.nbaTeam)}
+                    </div>
+                    <div class="muted-xs">${esc(d.nbaTeam)}${d.opp ? ` vs ${esc(d.opp)}` : ""} · ${esc(d.positions)} · ${d.reasons.map((r) => esc(r)).join(" · ")}</div>
+                  </div>
+                </div>
+                ${d.tier !== "SIT_INJ" ? `<span class="pill pill-slate" style="font-family:var(--font-num);">綜合 ${d.score >= 0 ? "+" : ""}${d.score.toFixed(1)}</span>` : ""}
+              </div>`;
+          }).join("")
+        : `<p class="text-muted">${ssTeam ? "此球隊今日沒有出賽球員。" : "請先選擇或匯入球隊名單以產生 Start / Sit 建議。"}</p>`;
+
+      const projGames = bh?.buildProjectedLineups ? bh.buildProjectedLineups(pg) : [];
+      const projLineupsHtml = projGames.length
+        ? `<section class="panel" id="todayProjLineupsSec" style="margin-top:16px;">
+            <details id="projLineupsDetails" class="mobile-collapse">
+              <summary>
+                <span>📋 今日先發五人預測（Projected Starting Lineups · ${projGames.length} 場）</span>
+                <span class="mobile-collapse-hint"></span>
+              </summary>
+              <div class="nmu-grid" style="margin-top:10px;">
+                ${projGames.map((g) => `
+                  <div class="nmu-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:4px;">
+                      <strong style="font-size:0.83rem;">${esc(g.away)} @ ${esc(g.home)}</strong>
+                      <span class="dim-xs">${esc(g.tipoffTst)}</span>
+                    </div>
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:0.75rem;">
+                      ${[
+                        { abbr: g.away, list: g.awayLineup },
+                        { abbr: g.home, list: g.homeLineup },
+                      ].map((side) => `
+                        <div style="background:rgba(2,6,23,0.45);padding:6px 8px;border-radius:8px;min-width:0;">
+                          <div style="font-weight:800;color:#7dd3fc;margin-bottom:4px;">${esc(side.abbr)}${renderB2bBadge(side.abbr)}</div>
+                          ${side.list.map((s) => `
+                            <div style="display:flex;justify-content:space-between;gap:4px;padding:2px 0;">
+                              <span class="dim-xs" style="min-width:22px;">${esc(s.pos)}</span>
+                              <span style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(s.player)}${s.promoted ? " ⬆️" : ""}${s.questionable ? ` <span class="text-amber">(${esc(s.status || "Q")})</span>` : ""}</span>
+                            </div>`).join("")}
+                        </div>`).join("")}
+                    </div>
+                  </div>`).join("")}
+              </div>
+            </details>
+          </section>`
+        : "";
+
       return `
         ${preDraftBanner}
         ${hsGlobalBanner}
+        <section class="panel" id="todayStartSitSec" style="margin-bottom:16px;">
+          <div class="section-head">
+            <div>
+              <h3 class="section-title">🎯 每日 Start / Sit 決策建議卡${helpTip("綜合球員戰力、今日 DvP 防位軟硬、ESPN O/U 盤口、L7 角色動能、B2B 連戰輪休風險與本週 H2H 落後比項排序。")}</h3>
+              <p class="section-sub">${ssTeam ? `目標球隊：<strong>${esc(ssTeam.name)}</strong>${needCats.length ? ` · 優先補強：${needCats.slice(0, 3).map((ck) => esc(CATS.find((c) => c.key === ck)?.label || ck)).join("、")}` : ""}` : "請選擇球隊查看今日先發建議"}</p>
+            </div>
+            ${ssTeamSelectHtml}
+          </div>
+          <div style="display:flex;flex-direction:column;gap:7px;">${ssRowsHtml}</div>
+        </section>
+
         <section class="panel" id="todayStreamSec" style="margin-bottom:16px;">
           <div class="section-head">
             <div>
@@ -1632,6 +1769,7 @@
             </div>
             ${nmuMiniHtml}
           </section>` : `<section class="panel"><p class="text-muted">今日暫無主力缺陣替補機會。</p></section>`}
+        ${projLineupsHtml}
       `;
     }
 
@@ -4758,7 +4896,7 @@
           <div style="display:flex;align-items:center;gap:8px;">
             ${playerAvatar(m.player, m.nbaTeam, "sm")}
             <div>
-              <div style="font-weight:800;font-size:0.85rem;">${playerNameLink(m.player, m.yahooId)}</div>
+              <div style="font-weight:800;font-size:0.85rem;display:flex;align-items:center;gap:4px;flex-wrap:wrap;">${playerNameLink(m.player, m.yahooId)}${renderDvpBadgeForPlayer(m.nbaTeam, m.positions)}${renderMomentumPill(m)}</div>
               <div class="muted-xs">${esc(m.nbaTeam)} · ${esc(m.positions)}${m.rank != null ? ` · #${m.rank}` : ""}</div>
             </div>
           </div>
@@ -4786,7 +4924,7 @@
             ${playerAvatar(p.player, p.nbaTeam, "sm")}
             <div>
               <div style="font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
-                ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill ${isQStatus(p.status) ? "pill-amber" : "pill-slate"}">${esc(p.status)}</span>` : ""}${renderGameEnvBadges(p.nbaTeam)}
+                ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill ${isQStatus(p.status) ? "pill-amber" : "pill-slate"}">${esc(p.status)}</span>` : ""}${renderGameEnvBadges(p.nbaTeam)}${renderDvpBadgeForPlayer(p.nbaTeam, p.positions)}${renderMomentumPill(p)}
               </div>
               <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${p.rank != null ? ` · #${p.rank}` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
             </div>
@@ -5412,6 +5550,7 @@
                   <div>
                     <strong class="text-green">↳ ${playerNameLink(b.player, b.yahooId)}</strong>
                     ${b.depthBackupRank ? `<span class="pill pill-blue depth-badge">📊 深度表 ${esc(b.depthPos)} #${b.depthBackupRank}</span>` : ""}
+                    ${renderDvpBadgeForPlayer(b.nbaTeam, b.positions)}${renderMomentumPill(b)}
                     <span class="text-muted">(${esc(b.positions)} · #${b.rank ?? "—"}${b.mpgDelta7 != null ? ` · L7 ${b.mpgDelta7 >= 0 ? "+" : ""}${b.mpgDelta7.toFixed(1)}m` : ""}${b.l7Pts != null ? ` · ${fmtAvg(b.l7Pts)}分` : ""})</span>
                   </div>
                   ${b.isAvailable
@@ -7508,6 +7647,10 @@
     });
     document.getElementById("toggleTodayInjBtn")?.addEventListener("click", () => {
       state.todayInjExpanded = !state.todayInjExpanded;
+      render();
+    });
+    document.getElementById("startSitTeamSelect")?.addEventListener("change", (e) => {
+      state.startSitTeamId = Number(e.target.value) || null;
       render();
     });
     document.getElementById("toggleNewsBtn")?.addEventListener("click", () => {

@@ -14,6 +14,7 @@ from __future__ import annotations
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+import argparse
 import json
 import math
 import re
@@ -347,6 +348,10 @@ def build_dvp_payload(events_map: dict[str, dict], window_start_iso: str, window
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Sync 21-day rolling NBA 30-team DvP ratings.")
+    parser.add_argument("--full", action="store_true", help="Scan all 21 days of ESPN Scoreboard instead of recent 3-day incremental scan.")
+    args = parser.parse_args()
+
     pos_lookup = load_player_pos_lookup()
     now_nba = datetime.now(NBA_TZ)
     dates = []
@@ -369,15 +374,17 @@ def main() -> None:
     valid_dates = {d_iso for _, d_iso in dates}
     cache = {eid: ev for eid, ev in cache.items() if ev.get("date") in valid_dates}
 
-    # Discover completed events across 21-day window
+    # Incremental FinOps mode: when >= 100 cached events exist, only scan last 3 days
+    scan_dates = dates if (args.full or len(cache) < 100) else dates[:3]
     discovered: list[dict] = []
     with ThreadPoolExecutor(max_workers=6) as pool:
-        futs = [pool.submit(fetch_date_events, ds_api, ds_iso) for ds_api, ds_iso in dates]
+        futs = [pool.submit(fetch_date_events, ds_api, ds_iso) for ds_api, ds_iso in scan_dates]
         for fut in as_completed(futs):
             discovered.extend(fut.result())
 
     missing = [ev for ev in discovered if ev["eventId"] not in cache]
-    print(f"DvP window {window_start_iso}..{window_end_iso}: total={len(discovered)} cached={len(cache)} missing={len(missing)}")
+    mode_lbl = f"full-{len(scan_dates)}d" if len(scan_dates) > 3 else f"inc-{len(scan_dates)}d"
+    print(f"DvP window {window_start_iso}..{window_end_iso} ({mode_lbl}): scanned={len(discovered)} cached={len(cache)} missing={len(missing)}")
 
     if missing:
         with ThreadPoolExecutor(max_workers=6) as pool:

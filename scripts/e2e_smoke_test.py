@@ -1200,6 +1200,30 @@ def main() -> None:
                 page.set_viewport_size({"width": 1440, "height": 900})
                 print("  [OK] sprint2a:per36_and_dvp_matrix")
 
+            # Phase II Sprint 2B: Today Hub Start/Sit & Projected Starting Lineups
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(200)
+            action_btn = page.locator('#todaySubSwitch button[data-tsub="action"]')
+            if action_btn.count() > 0:
+                action_btn.click()
+                page.wait_for_timeout(220)
+                if page.locator("#todayStartSitSec").count() == 0:
+                    content_errors.append("[sprint2b:today] missing #todayStartSitSec")
+                if "NaN" in page.inner_text("#todayStartSitSec"):
+                    content_errors.append("[sprint2b:today] NaN inside #todayStartSitSec")
+                if page.locator("#projLineupsDetails").count() > 0:
+                    page.click("#projLineupsDetails > summary")
+                    page.wait_for_timeout(150)
+                    if "NaN" in page.inner_text("#projLineupsDetails"):
+                        content_errors.append("[sprint2b:lineups] NaN inside #projLineupsDetails")
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.wait_for_timeout(160)
+                ss_sw = page.evaluate("document.documentElement.scrollWidth")
+                if ss_sw > 391:
+                    content_errors.append(f"[sprint2b:mobile:390x844] horizontal overflow scrollWidth={ss_sw}")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                print("  [OK] sprint2b:start_sit_and_projected_lineups")
+
             browser.close()
     finally:
         httpd.shutdown()

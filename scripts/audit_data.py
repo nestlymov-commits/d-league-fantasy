@@ -164,7 +164,7 @@ def main() -> None:
     for req_key in ("meta", "settings", "teams", "week9Matchups", "weeklyMatchups", "leagueLore", "faPool"):
         if req_key not in d:
             contract_errs.append(f"league-data missing key: {req_key}")
-    for fname in ("league-data.js", "nba-news.js", "all-players.js", "trends.js", "nba-schedule.js", "player-analytics.js", "pregame-status.js", "recent-form.js"):
+    for fname in ("league-data.js", "nba-news.js", "all-players.js", "trends.js", "nba-schedule.js", "player-analytics.js", "pregame-status.js", "recent-form.js", "nba-dvp.js"):
         fp = DOCS_DATA / fname
         if not fp.exists() or fp.stat().st_size < 100:
             contract_errs.append(f"docs/data/{fname} missing or empty")

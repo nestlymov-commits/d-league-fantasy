@@ -62,6 +62,7 @@ jobs:
               "docs/js/roster-utils.js",
               "docs/js/share-codec.js",
               "docs/js/dvp-momentum.js",
+              "docs/js/start-sit-engine.js",
               "docs/data/league-data.json",
               "docs/data/pregame-status.json",
               "docs/data/nba-dvp.json",
@@ -88,8 +89,9 @@ jobs:
           if eval_path.exists():
               try:
                   ev = json.loads(eval_path.read_text(encoding="utf-8"))
-                  entries = ev.get("entries") if isinstance(ev, dict) else (ev if isinstance(ev, list) else [])
-                  eval_lines.append(f"- 已累積回測週數：**{len(entries)}** 筆")
+                  entries = (ev.get("weeks") if isinstance(ev, dict) else None) or (ev.get("entries") if isinstance(ev, dict) else None) or (ev if isinstance(ev, list) else [])
+                  snaps = ev.get("snapshotWeeks") or [] if isinstance(ev, dict) else []
+                  eval_lines.append(f"- 已累積結算回測週數：**{len(entries)}** 筆（基準快照週次：{snaps}）")
                   if entries:
                       last = entries[-1]
                       eval_lines.append(f"- 最新結算週次：Week {last.get('week', '?')}（{last.get('evaluatedAt', last.get('updatedAt', 'N/A'))}）")

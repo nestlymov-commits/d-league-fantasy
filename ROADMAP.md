@@ -54,8 +54,8 @@ flowchart LR
 ### Phase II｜NBA Fantasy 資訊維度深化（第 5–10 週・資訊護城河期）
 - [x] **DvP（Defense vs. Position）對手防位強弱表**，整合進今日賽程與 Streaming FA 推薦（`scripts/sync_dvp.py` + `nba-dvp.json`）。
 - [x] **上場時間／球權斜率與 Per-36**（L7 / L14 `MPG` 斜率、`FGA/min`、`usgProxy` 動能指標與 Per-36 一鍵切換）。
-- [ ] **B2B 連戰與輪休風險警示**，搭配 **Projected Starting Lineups（先發五人預測）** 與傷兵回歸時間線。
-- [ ] **每日 Start / Sit 決策建議卡**（滿賽日依落後比項＋DvP＋盤口 O/U 排序）。
+- [x] **B2B 連戰與輪休風險警示**，搭配 **Projected Starting Lineups（先發五人預測）** 與傷兵回歸時間線（`docs/js/start-sit-engine.js`）。
+- [x] **每日 Start / Sit 決策建議卡**（滿賽日依落後比項＋DvP＋盤口 O/U＋B2B 風險排序）。
 - **Phase II DoD**：`eval_predictions.py` 回測顯示新指標加入後，Streaming／NMU 命中率優於 Phase I 基準線，且雲端免費額度與 LCP 維持達標。
 
 ### Phase III｜跨平台整合與社群普及（第 11–18 週・擴散成長期）
