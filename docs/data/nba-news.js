@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 00:58 (TST)",
+  "updatedAt": "2026-12-31 01:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 32,
+  "rosteredHits": 31,
   "faHits": 5,
   "items": [
     {
@@ -153,6 +153,35 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Kyshawn George: Out for third straight game",
+      "summary": "George (groin) has been ruled out for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "publishedAt": "12/30 17:50",
+      "ts": 1798624200.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyshawn George",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Michael Porter: Late addition to injury report",
+      "summary": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
+      "publishedAt": "12/30 17:07",
+      "ts": 1798621620.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
       "title": "Giannis Antetokounmpo: Struggles with shooting efficiency",
       "summary": "Antetokounmpo had 12 points (4-15 FG, 0-2 3Pt, 4-10 FT), nine rebounds, four assists and two steals across 34 minutes during Tuesday's 115-99 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
@@ -201,42 +230,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jrue Holiday: Buries five triples off bench",
-      "summary": "Holiday recorded 23 points (8-16 FG, 5-11 3Pt, 2-2 FT), four rebounds, three assists and one steal across 30 minutes during Tuesday's 132-118 win over the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jrue-holiday-3029",
-      "publishedAt": "12/30 16:26",
-      "ts": 1798619160.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jrue Holiday",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kel'el Ware: Continues double-double streak",
-      "summary": "Ware closed Tuesday's 116-104 loss to Oklahoma City with 17 points (7-15 FG, 0-4 3Pt, 3-4 FT), 10 rebounds, four assists and one block over 36 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
-      "publishedAt": "12/30 16:18",
-      "ts": 1798618680.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Kel'el Ware",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
