@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 11:58 (TST)",
+  "updatedAt": "2026-12-30 12:55 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -109,9 +109,9 @@
       "home": "POR",
       "tipoffTst": "12/30 11:00",
       "state": "in",
-      "detail": "5:16 - 2nd",
-      "awayScore": "38",
-      "homeScore": "54",
+      "detail": "End of 3rd",
+      "awayScore": "92",
+      "homeScore": "100",
       "ts": 1798599600.0,
       "gameEnv": null
     },
@@ -121,9 +121,9 @@
       "home": "SAC",
       "tipoffTst": "12/30 11:00",
       "state": "in",
-      "detail": "6:12 - 2nd",
-      "awayScore": "47",
-      "homeScore": "24",
+      "detail": "41.6 - 3rd",
+      "awayScore": "96",
+      "homeScore": "54",
       "ts": 1798599600.0,
       "gameEnv": null
     },
@@ -133,9 +133,9 @@
       "home": "LAL",
       "tipoffTst": "12/30 11:30",
       "state": "in",
-      "detail": "4:59 - 1st",
-      "awayScore": "12",
-      "homeScore": "14",
+      "detail": "Halftime",
+      "awayScore": "59",
+      "homeScore": "60",
       "ts": 1798601400.0,
       "gameEnv": null
     }
@@ -1440,6 +1440,22 @@
   },
   "injuries": [
     {
+      "player": "Ryan Rollins",
+      "yahooId": "6734",
+      "nbaTeam": "MIL",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 142,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 11:46",
+      "ts": 1798602360.0,
+      "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
+    },
+    {
       "player": "Tari Eason",
       "yahooId": "6707",
       "nbaTeam": "HOU",
@@ -1518,22 +1534,6 @@
       "updatedAt": "12/30 03:29",
       "ts": 1798572540.0,
       "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
-    },
-    {
-      "player": "Ryan Rollins",
-      "yahooId": "6734",
-      "nbaTeam": "MIL",
-      "positions": "PG,SG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 142,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/30 02:08",
-      "ts": 1798567680.0,
-      "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
     },
     {
       "player": "Jalen Johnson",
@@ -1760,6 +1760,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Kyle Kuzma",
+      "yahooId": "5840",
+      "nbaTeam": "MIL",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 256,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 11:46",
+      "ts": 1798602360.0,
+      "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
+    },
+    {
       "player": "Kris Murray",
       "yahooId": "10119",
       "nbaTeam": "MEM",
@@ -1886,22 +1902,6 @@
       "updatedAt": "12/29 06:58",
       "ts": 1798498680.0,
       "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
-    },
-    {
-      "player": "Kyle Kuzma",
-      "yahooId": "5840",
-      "nbaTeam": "MIL",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 256,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/29 04:49",
-      "ts": 1798490940.0,
-      "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
     },
     {
       "player": "Jonathan Isaac",
@@ -3089,6 +3089,16 @@
     }
   ],
   "hoverByPlayer": {
+    "ryan rollins": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 11:46",
+        "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
+      },
+      "news": []
+    },
     "tari eason": {
       "pregame": {
         "status": "Out",
@@ -3145,16 +3155,6 @@
         "playingToday": true,
         "updatedAt": "12/30 03:29",
         "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
-      },
-      "news": []
-    },
-    "ryan rollins": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/30 02:08",
-        "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
       },
       "news": []
     },
@@ -3316,6 +3316,16 @@
       },
       "news": []
     },
+    "kyle kuzma": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 11:46",
+        "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
+      },
+      "news": []
+    },
     "kris murray": {
       "pregame": {
         "status": "Out",
@@ -3402,16 +3412,6 @@
         "playingToday": true,
         "updatedAt": "12/29 06:58",
         "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
-      },
-      "news": []
-    },
-    "kyle kuzma": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/29 04:49",
-        "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
       },
       "news": []
     },
@@ -4433,12 +4433,12 @@
           "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team"
         },
         {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 15:31",
-          "title": "Aaron Gordon: Double-doubles in defeat",
-          "summary": "Gordon supplied 21 points (8-16 FG, 1-4 3Pt, 4-4 FT), 10 rebounds and one assist across 29 minutes in Tuesday's 120-118 loss to the Pacers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/aaron-gordon-3577"
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/29 04:28",
+          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
+          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
         }
       ]
     },
@@ -4452,6 +4452,19 @@
           "title": "Aaron Gordon Open To Being Traded To Playoff Team",
           "summary": "Veteran forward Aaron Gordon's stay in Los Angeles might not be a long one. Gordon is open to being re-traded by the LA Clippers, as long as he lands with a playoff team. The Clippers acquired Gordon, Zeke Nnaji and future first- and second-round picks for Rui",
           "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team"
+        }
+      ]
+    },
+    "cedric coward": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 15:56",
+          "title": "Cedric Coward: Scores team-high 19 points in defeat",
+          "summary": "Coward registered 19 points (7-15 FG, 1-6 3Pt, 4-6 FT), six rebounds, four assists and two steals across 34 minutes during Tuesday's 123-104 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592"
         }
       ]
     },
@@ -4478,19 +4491,6 @@
           "title": "Pascal Siakam: Drops 26 points in comeback win",
           "summary": "Siakam notched 26 points (11-16 FG, 2-3 3Pt, 2-2 FT), three rebounds and three assists across 33 minutes during Tuesday's 120-118 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
-        }
-      ]
-    },
-    "dyson daniels": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 15:34",
-          "title": "Dyson Daniels: Double-doubles with five swipes",
-          "summary": "Daniels finished Tuesday's 112-111 win over Chicago with 18 points (9-14 FG), 15 rebounds, seven assists, five steals and one block in 36 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385"
         }
       ]
     },
