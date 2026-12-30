@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 01:54 (TST)",
+  "updatedAt": "2026-12-31 02:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -153,6 +153,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Klay Thompson: Drains four triples, swats three shots",
+      "summary": "Thompson accumulated 13 points (4-9 FG, 4-8 3Pt, 1-1 FT), one rebound, one assist and three blocks over 26 minutes during Tuesday's 115-99 loss to the Mavericks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
+      "publishedAt": "12/30 17:57",
+      "ts": 1798624620.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Klay Thompson",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Kyshawn George: Out for third straight game",
       "summary": "George (groin) has been ruled out for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
@@ -212,24 +230,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Donovan Clingan: Pulls down 16 rebounds Tuesday",
-      "summary": "Clingan had 13 points (5-6 FG, 3-4 FT), 16 rebounds, one assist and two blocks across 29 minutes during Tuesday's 132-118 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "publishedAt": "12/30 16:27",
-      "ts": 1798619220.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"

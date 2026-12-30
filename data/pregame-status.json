@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 02:49 (TST)",
+  "updatedAt": "2026-12-31 02:55 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -36,7 +36,7 @@
       "homeScore": null,
       "ts": 1798675200.0,
       "gameEnv": {
-        "overUnder": 218.5,
+        "overUnder": 217.5,
         "spread": -9.5,
         "absSpread": 9.5,
         "paceTier": "normal",
@@ -138,7 +138,7 @@
     "NOP": {
       "opponent": "DET",
       "isHome": false,
-      "overUnder": 218.5,
+      "overUnder": 217.5,
       "spread": -9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -147,7 +147,7 @@
     "DET": {
       "opponent": "NOP",
       "isHome": true,
-      "overUnder": 218.5,
+      "overUnder": 217.5,
       "spread": -9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -1516,9 +1516,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/31 02:35",
-      "ts": 1798655700.0,
-      "comment": "Claxton finished Tuesday's 112-111 loss to the Hawks with 12 points (3-6 FG, 6-6 FT), 10 rebounds, five assists and one block over 27 minutes."
+      "updatedAt": "12/31 02:36",
+      "ts": 1798655760.0,
+      "comment": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics."
     },
     {
       "player": "Jaxson Hayes",
@@ -1532,9 +1532,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/31 02:32",
-      "ts": 1798655520.0,
-      "comment": "Hayes accumulated 19 points (8-9 FG, 3-5 FT), seven rebounds, five assists and one block in 28 minutes during Sunday's 119-115 loss to the Cavaliers."
+      "updatedAt": "12/31 02:33",
+      "ts": 1798655580.0,
+      "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks."
     },
     {
       "player": "Kyshawn George",
@@ -3287,8 +3287,8 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/31 02:35",
-        "comment": "Claxton finished Tuesday's 112-111 loss to the Hawks with 12 points (3-6 FG, 6-6 FT), 10 rebounds, five assists and one block over 27 minutes."
+        "updatedAt": "12/31 02:36",
+        "comment": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics."
       },
       "news": []
     },
@@ -3297,8 +3297,8 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/31 02:32",
-        "comment": "Hayes accumulated 19 points (8-9 FG, 3-5 FT), seven rebounds, five assists and one block in 28 minutes during Sunday's 119-115 loss to the Cavaliers."
+        "updatedAt": "12/31 02:33",
+        "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks."
       },
       "news": []
     },
@@ -4561,6 +4561,19 @@
         }
       ]
     },
+    "klay thompson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 17:57",
+          "title": "Klay Thompson: Drains four triples, swats three shots",
+          "summary": "Thompson accumulated 13 points (4-9 FG, 4-8 3Pt, 1-1 FT), one rebound, one assist and three blocks over 26 minutes during Tuesday's 115-99 loss to the Mavericks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197"
+        }
+      ]
+    },
     "giannis antetokounmpo": {
       "pregame": null,
       "news": [
@@ -4592,19 +4605,6 @@
           "title": "Davion Mitchell: Dishes out nine assists",
           "summary": "Mitchell supplied 11 points (4-8 FG, 2-4 3Pt, 1-1 FT), four rebounds, nine assists and one steal across 37 minutes during Tuesday's 115-99 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354"
-        }
-      ]
-    },
-    "donovan clingan": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 16:27",
-          "title": "Donovan Clingan: Pulls down 16 rebounds Tuesday",
-          "summary": "Clingan had 13 points (5-6 FG, 3-4 FT), 16 rebounds, one assist and two blocks across 29 minutes during Tuesday's 132-118 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
         }
       ]
     },
