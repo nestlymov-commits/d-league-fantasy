@@ -45,10 +45,10 @@ flowchart LR
   - [x] 實作 **1B BasketHub 全 NBA 通用模式（`?league=nba` / `/nba`）** 與 **私人聯盟自訂名單（`localStorage`）**，服務非公開 Yahoo／ESPN／Sleeper 玩家。
   - [x] 補齊 Open Graph / Twitter Card 社群預覽圖（`docs/icons/og-card.png`）與更新 `docs/manifest.json`。
   - [x] 新增通用模式＋自訂名單 Playwright E2E 回歸驗證（含手機 390px 零溢位與零 D-League 資訊外洩）。
-- **Sprint 1B（後續規劃）**：
-  - [ ] 交易試算與球員比較 URL Hash 一鍵分享還原。
-  - [ ] 擴充 `api/test/canary_leagues.json`，涵蓋 H2H Cat / One Win / Points / High Score / Roto 活體公開聯盟。
-  - [ ] 零建置漸進模組化拆分 `docs/app.js`（core / math / views），控制單檔維護成本與載入速度。
+- **Sprint 1B（本次執行）**：
+  - [x] 全 NBA 自由交易／球員比較器與交易試算 URL Hash 一鍵分享還原（`#cmp=...`）。
+  - [x] `api/test/canary_runner.js` 補強 6 大官方賽制覆蓋率摘要（`CANARY_COVERAGE`），搭配每週一 Canary 監控。
+  - [x] 零建置漸進模組化第一步：抽離 `docs/js/roster-utils.js` 與 `docs/js/share-codec.js`（經典 `defer` + `window.__BASKETHUB__`，相容 `file://` 雙擊與嚴格 CSP）。
 - **Phase I DoD**：私人聯盟玩家可於 30 秒內貼上名單完成診斷；`eval-log.json` 連續產出真實結算回測數據。
 
 ### Phase II｜NBA Fantasy 資訊維度深化（第 5–10 週・資訊護城河期）

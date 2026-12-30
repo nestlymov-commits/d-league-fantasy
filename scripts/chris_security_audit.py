@@ -85,7 +85,11 @@ def check_leaks(errors: list[str]) -> None:
 
 
 def check_inline_handlers(errors: list[str]) -> None:
-    for rel in ("docs/index.html", "docs/app.js"):
+    targets = ["docs/index.html", "docs/app.js"]
+    js_dir = ROOT / "docs/js"
+    if js_dir.is_dir():
+        targets.extend(sorted(p.relative_to(ROOT).as_posix() for p in js_dir.glob("*.js")))
+    for rel in targets:
         p = ROOT / rel
         if not p.is_file():
             errors.append(f"[MISSING] {rel}")
