@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 22:52 (TST)",
+  "updatedAt": "2026-12-30 23:55 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -72,7 +72,7 @@
       "homeScore": null,
       "ts": 1798678800.0,
       "gameEnv": {
-        "overUnder": 225.5,
+        "overUnder": 226.5,
         "spread": 12.5,
         "absSpread": 12.5,
         "paceTier": "normal",
@@ -174,7 +174,7 @@
     "BOS": {
       "opponent": "CHI",
       "isHome": false,
-      "overUnder": 225.5,
+      "overUnder": 226.5,
       "spread": 12.5,
       "absSpread": 12.5,
       "paceTier": "normal",
@@ -183,7 +183,7 @@
     "CHI": {
       "opponent": "BOS",
       "isHome": true,
-      "overUnder": 225.5,
+      "overUnder": 226.5,
       "spread": 12.5,
       "absSpread": 12.5,
       "paceTier": "normal",
@@ -1495,10 +1495,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 104,
-    "playingTodayInjuries": 39,
+    "totalInjuries": 106,
+    "playingTodayInjuries": 40,
     "playingTodayRostered": 17,
-    "hoverIndexedPlayers": 124,
+    "hoverIndexedPlayers": 126,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
@@ -1775,6 +1775,22 @@
       "updatedAt": "12/11 09:02",
       "ts": 1796950920.0,
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+    },
+    {
+      "player": "Ugonna Onyenso",
+      "yahooId": "10610",
+      "nbaTeam": "DET",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 603,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/30 23:38",
+      "ts": 1798645080.0,
+      "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday."
     },
     {
       "player": "Will Richard",
@@ -2129,6 +2145,22 @@
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
     },
     {
+      "player": "Cooper Flagg",
+      "yahooId": "10468",
+      "nbaTeam": "DAL",
+      "positions": "SG,SF,PF",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 2,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 23:16",
+      "ts": 1798643760.0,
+      "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami."
+    },
+    {
       "player": "Ryan Rollins",
       "yahooId": "6734",
       "nbaTeam": "MIL",
@@ -2449,6 +2481,38 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Noah Penda",
+      "yahooId": "10479",
+      "nbaTeam": "ORL",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 552,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 23:26",
+      "ts": 1798644360.0,
+      "comment": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday."
+    },
+    {
+      "player": "Kris Murray",
+      "yahooId": "10119",
+      "nbaTeam": "MEM",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 226,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 23:04",
+      "ts": 1798643040.0,
+      "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
+    },
+    {
       "player": "Cameron Carr",
       "yahooId": "10597",
       "nbaTeam": "LAL",
@@ -2495,22 +2559,6 @@
       "updatedAt": "12/30 11:46",
       "ts": 1798602360.0,
       "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
-    },
-    {
-      "player": "Kris Murray",
-      "yahooId": "10119",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 226,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/30 08:14",
-      "ts": 1798589640.0,
-      "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
     },
     {
       "player": "Derrick Jones Jr.",
@@ -2847,22 +2895,6 @@
       "updatedAt": "12/20 03:23",
       "ts": 1797708180.0,
       "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-    },
-    {
-      "player": "Noah Penda",
-      "yahooId": "10479",
-      "nbaTeam": "ORL",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 552,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/16 06:37",
-      "ts": 1797374220.0,
-      "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland."
     },
     {
       "player": "Lawson Lovering",
@@ -3219,18 +3251,18 @@
         {
           "category": "transaction",
           "source": "CBS Sports",
-          "publishedAt": "12/30 06:32",
-          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+          "publishedAt": "12/30 22:30",
+          "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
+          "summary": "In the aftermath of the blockbuster Warriors-Wizards trade, here are four big questions for Golden State",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/"
         },
         {
           "category": "transaction",
           "source": "CBS Sports",
-          "publishedAt": "12/30 04:21",
-          "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
-          "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
         }
       ]
     },
@@ -3255,19 +3287,19 @@
       "news": [
         {
           "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/30 21:11",
-          "title": "Warriors Felt Anthony Davis' Price Had Dropped Enough To Make Trade Now",
-          "summary": "Mike Dunleavy Jr. and the Golden State Warriors traded for Anthony Davis now because they believed the Washington Wizards' asking price had fallen far enough and their own struggles called for a move, team sources told ESPN's Anthony Slater. The Warriors have ",
-          "url": "https://basketball.realgm.com/wiretap/289157/Warriors-Felt-Anthony-Davis-Price-Had-Dropped-Enough-To-Make-Trade-Now"
+          "source": "CBS Sports",
+          "publishedAt": "12/30 22:30",
+          "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
+          "summary": "In the aftermath of the blockbuster Warriors-Wizards trade, here are four big questions for Golden State",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/"
         },
         {
           "category": "transaction",
           "source": "RealGM",
-          "publishedAt": "12/30 14:00",
-          "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
-          "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
-          "url": "https://basketball.realgm.com/wiretap/289155/Warriors-Give-Wizards-Time-To-Find-Third-Team-In-Anthony-Davis-Trade"
+          "publishedAt": "12/30 22:27",
+          "title": "NBA Execs Praise Wizards' Return For Anthony Davis",
+          "summary": "The Washington Wizards are receiving positive reviews from rival scouts and executives for the timing and value of their Anthony Davis trade with the Golden State Warriors. Washington had concluded that Davis did not fit its timeline and was concerned that his",
+          "url": "https://basketball.realgm.com/wiretap/289159/NBA-Execs-Praise-Wizards-Return-For-Anthony-Davis"
         }
       ]
     },
@@ -3388,6 +3420,16 @@
         "playingToday": true,
         "updatedAt": "12/11 09:02",
         "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+      },
+      "news": []
+    },
+    "ugonna onyenso": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/30 23:38",
+        "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday."
       },
       "news": []
     },
@@ -3520,19 +3562,19 @@
       "news": [
         {
           "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 23:34",
+          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
+          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
+        },
+        {
+          "category": "transaction",
           "source": "RealGM",
           "publishedAt": "12/30 20:45",
           "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
           "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
           "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/30 11:48",
-          "title": "Wizards Open To Keeping Draymond Green If No Third Team Joins Trade",
-          "summary": "The Washington Wizards are interested in keeping Draymond Green if they cannot find another team to join their Anthony Davis trade with the Golden State Warriors, sources told The Stein Line. Washington believes Green could be a valuable mentor for its young p",
-          "url": "https://basketball.realgm.com/wiretap/289148/Wizards-Open-To-Keeping-Draymond-Green-If-No-Third-Team-Joins-Trade"
         }
       ]
     },
@@ -3646,6 +3688,33 @@
       },
       "news": []
     },
+    "cooper flagg": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 23:16",
+        "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/30 12:25",
+          "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double",
+          "summary": "Cooper Flagg injured his right arm in the fourth quarter of the Dallas Mavericks' 115-99 win over the Miami Heat on Tuesday, but X-rays taken immediately afterward were negative. Flagg was hurt when he dove to the floor and repeatedly grabbed his right elbow o",
+          "url": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 09:33",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        }
+      ]
+    },
     "ryan rollins": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3722,16 +3791,7 @@
         "updatedAt": "12/29 07:10",
         "comment": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 13:45",
-          "title": "Jalen Johnson To Be Re-Evaluated In 7-10 Days With Sprained Left Ankle",
-          "summary": "Jalen Johnson will be re-evaluated in 7-10 days as he recovers from a sprained left ankle, the Atlanta Hawks announced on Monday. Johnson, who was injured on December 12, has progressed to on-court activities. The team also announced that Aaron Wiggins will be",
-          "url": "https://basketball.realgm.com/wiretap/289136/Jalen-Johnson-To-Be-Re-Evaluated-In-7-10-Days-With-Sprained-Left-Ankle"
-        }
-      ]
+      "news": []
     },
     "kyrie irving": {
       "pregame": {
@@ -3882,6 +3942,26 @@
       },
       "news": []
     },
+    "noah penda": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 23:26",
+        "comment": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday."
+      },
+      "news": []
+    },
+    "kris murray": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 23:04",
+        "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
+      },
+      "news": []
+    },
     "cameron carr": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3909,16 +3989,6 @@
         "playingToday": false,
         "updatedAt": "12/30 11:46",
         "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
-      },
-      "news": []
-    },
-    "kris murray": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/30 08:14",
-        "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
       },
       "news": []
     },
@@ -3980,16 +4050,7 @@
         "updatedAt": "12/29 07:11",
         "comment": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad Rowland of the Locked On Podcast Network."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 13:45",
-          "title": "Jalen Johnson To Be Re-Evaluated In 7-10 Days With Sprained Left Ankle",
-          "summary": "Jalen Johnson will be re-evaluated in 7-10 days as he recovers from a sprained left ankle, the Atlanta Hawks announced on Monday. Johnson, who was injured on December 12, has progressed to on-court activities. The team also announced that Aaron Wiggins will be",
-          "url": "https://basketball.realgm.com/wiretap/289136/Jalen-Johnson-To-Be-Re-Evaluated-In-7-10-Days-With-Sprained-Left-Ankle"
-        }
-      ]
+      "news": []
     },
     "mouhamed gueye": {
       "pregame": {
@@ -4119,7 +4180,16 @@
         "updatedAt": "12/22 03:11",
         "comment": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/30 21:42",
+          "title": "Karim Lopez To Undergo Hamstring Surgery",
+          "summary": "Memphis Grizzlies rookie forward Karim Lopez is set to undergo hamstring surgery. A timeline for Lopez to return will be determined after the surgery. Lopez was injured in a G League game on December 9. He's attempted to rehab the injury since, but surgery was",
+          "url": "https://basketball.realgm.com/wiretap/289158/Karim-Lopez-To-Undergo-Hamstring-Surgery"
+        }
+      ]
     },
     "goga bitadze": {
       "pregame": {
@@ -4138,16 +4208,6 @@
         "playingToday": false,
         "updatedAt": "12/20 03:23",
         "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
-      },
-      "news": []
-    },
-    "noah penda": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/16 06:37",
-        "comment": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland."
       },
       "news": []
     },
@@ -4346,66 +4406,84 @@
       "news": [
         {
           "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 23:34",
+          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
+          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
+        },
+        {
+          "category": "transaction",
           "source": "RealGM",
           "publishedAt": "12/30 20:45",
           "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
           "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
           "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
         }
       ]
     },
-    "cooper flagg": {
+    "walker kessler": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/30 12:25",
-          "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double",
-          "summary": "Cooper Flagg injured his right arm in the fourth quarter of the Dallas Mavericks' 115-99 win over the Miami Heat on Tuesday, but X-rays taken immediately afterward were negative. Flagg was hurt when he dove to the floor and repeatedly grabbed his right elbow o",
-          "url": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 09:33",
-          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/30 15:53",
+          "title": "Walker Kessler: Dominates glass in double-double",
+          "summary": "Kessler finished with 13 points (5-6 FG, 3-4 FT), 14 rebounds, three assists and three blocks across 33 minutes during Tuesday's 131-113 victory over the Rockets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644"
         }
       ]
     },
-    "brandon miller": {
+    "austin reaves": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/30 10:59",
-          "title": "Brandon Miller: Pours in 18 points in blowout",
-          "summary": "Miller closed with 18 points (6-13 FG, 2-7 3Pt, 4-4 FT), seven rebounds, four assists and one block across 26 minutes during Tuesday's 102-79 victory over the Magic. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896"
+          "publishedAt": "12/30 15:50",
+          "title": "Austin Reaves: Delivers 19 points, seven assists",
+          "summary": "Reaves accumulated 19 points (7-15 FG, 1-3 3Pt, 4-4 FT), two rebounds and seven assists in 35 minutes during Tuesday's 131-113 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
         }
       ]
     },
-    "jalen suggs": {
+    "domantas sabonis": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/30 10:53",
-          "title": "Jalen Suggs: Tepid night in defeat",
-          "summary": "Suggs accumulated 10 points (4-11 FG, 0-3 3Pt, 2-4 FT), three rebounds, three assists and three steals across 32 minutes during Tuesday's 102-79 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-suggs-5379"
+          "publishedAt": "12/30 15:38",
+          "title": "Domantas Sabonis: Held to five points",
+          "summary": "Sabonis racked up five points (2-10 FG, 1-2 FT), 11 rebounds and two assists over 20 minutes during Tuesday's 128-85 loss to the 76ers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
+        }
+      ]
+    },
+    "stephon castle": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/30 15:35",
+          "title": "Stephon Castle: Flirts with double-double",
+          "summary": "Castle recorded 19 points (6-9 FG, 2-3 3Pt, 5-5 FT), six rebounds, eight assists and one steal in 29 minutes during Tuesday's 123-104 victory over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250"
+        }
+      ]
+    },
+    "dylan harper": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "Rotowire",
+          "publishedAt": "12/30 15:29",
+          "title": "Dylan Harper: Strong two-way showing",
+          "summary": "Harper provided 20 points (9-16 FG, 2-4 3Pt), six rebounds, six assists and two blocks across 33 minutes during Tuesday's 123-104 win over Memphis. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549"
         }
       ]
     },
@@ -4487,14 +4565,6 @@
           "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
           "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
           "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 13:47",
-          "title": "Damian Lillard Upgraded To Questionable For Tuesday Matchup",
-          "summary": "The Portland Trail Blazers upgraded Damian Lillard to questionable for Tuesday's game against the Brooklyn Nets. Lillard has missed the last 14 games with a right calf injury. Lillard is averaging 20.9 points and 4.2 assists on the year. The Blazers are curren",
-          "url": "https://basketball.realgm.com/wiretap/289137/Damian-Lillard-Upgraded-To-Questionable-For-Tuesday-Matchup"
         }
       ]
     },
@@ -4579,53 +4649,6 @@
         }
       ]
     },
-    "brandon ingram": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 19:15",
-          "title": "Brandon Ingram: Struggles with shot in loss",
-          "summary": "Ingram ended Tuesday's 120-118 loss to the Pacers with 18 points (7-19 FG, 0-4 3Pt, 4-4 FT), four rebounds, six assists and one block across 35 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861"
-        }
-      ]
-    },
-    "alperen şengün": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 18:41",
-          "title": "Alperen Sengun: Scores team-high 28 points in loss",
-          "summary": "Sengun provided 28 points (8-13 FG, 1-2 3Pt, 11-12 FT), eight rebounds, six assists and one steal across 38 minutes during Tuesday's 131-113 loss to the Lakers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404"
-        }
-      ]
-    },
-    "luka dončić": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/29 18:31",
-          "title": "Luka Doncic: Cooks for 40-point double-double",
-          "summary": "Doncic dropped 40 points (13-26 FG, 6-16 3Pt, 8-10 FT), three rebounds, 10 assists and two steals across 35 minutes during Tuesday's 131-113 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
-        },
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 13:54",
-          "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
-          "summary": "The Los Angeles Lakers upgraded Luka Doncic to questionable ahead of their matchup against the Houston Rockets on Tuesday. Doncic suffered a right quad injury on December 23 and has missed two games. Doncic can only miss ten more games this year before he is n",
-          "url": "https://basketball.realgm.com/wiretap/289138/Luka-Doncic-Upgraded-To-Questionable-Versus-Rockets-On-Tuesday"
-        }
-      ]
-    },
     "karl-anthony towns": {
       "pregame": null,
       "news": [
@@ -4670,6 +4693,19 @@
           "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
           "summary": "After years of rumors, could this finally be the cycle we see the Jazz move on?",
           "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/"
+        }
+      ]
+    },
+    "nikola jokić": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "CBS Sports",
+          "publishedAt": "12/26 22:14",
+          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
+          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         }
       ]
     }

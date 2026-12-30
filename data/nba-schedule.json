@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 20:59 (TST)",
+  "updatedAt": "2026-12-30 23:54 (TST)",
   "todayEst": "2026-12-30",
   "currentWeek": 10,
   "source": "ESPN Public 2026-27 NBA Official Regular Season Schedule",
@@ -2062,6 +2062,25 @@
         "total": 143
       },
       {
+        "teamId": 3,
+        "teamName": "Booker能吧",
+        "rank": 11,
+        "activeCount": 13,
+        "w21": 48,
+        "w22": 47,
+        "w23": 48,
+        "byWeek": {
+          "18": 41,
+          "19": 47,
+          "20": 44,
+          "21": 48,
+          "22": 47,
+          "23": 48,
+          "24": 0
+        },
+        "total": 143
+      },
+      {
         "teamId": 4,
         "teamName": "JANE DOE",
         "rank": 1,
@@ -2095,25 +2114,6 @@
           "21": 44,
           "22": 46,
           "23": 51,
-          "24": 0
-        },
-        "total": 141
-      },
-      {
-        "teamId": 3,
-        "teamName": "Booker能吧",
-        "rank": 11,
-        "activeCount": 13,
-        "w21": 47,
-        "w22": 47,
-        "w23": 47,
-        "byWeek": {
-          "18": 41,
-          "19": 46,
-          "20": 45,
-          "21": 47,
-          "22": 47,
-          "23": 47,
           "24": 0
         },
         "total": 141
@@ -2297,7 +2297,7 @@
       "status": "",
       "availability": "FA",
       "rank": 221,
-      "pctRos": 6,
+      "pctRos": 7,
       "remGames": 3,
       "remLightGames": 2,
       "remB2b": 1,
@@ -2345,7 +2345,7 @@
       "status": "P",
       "availability": "FA",
       "rank": 171,
-      "pctRos": 9,
+      "pctRos": 10,
       "remGames": 3,
       "remLightGames": 1,
       "remB2b": 1,
@@ -2585,7 +2585,7 @@
       "status": "",
       "availability": "FA",
       "rank": 227,
-      "pctRos": 0,
+      "pctRos": 1,
       "remGames": 3,
       "remLightGames": 2,
       "remB2b": 0,
@@ -3065,7 +3065,7 @@
       "status": "",
       "availability": "FA",
       "rank": 261,
-      "pctRos": 3,
+      "pctRos": 4,
       "remGames": 3,
       "remLightGames": 1,
       "remB2b": 1,
