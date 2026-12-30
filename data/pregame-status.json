@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 06:30 (TST)",
+  "updatedAt": "2026-12-31 07:13 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -55,8 +55,8 @@
       "ts": 1798677000.0,
       "gameEnv": {
         "overUnder": 218.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
+        "spread": -7.5,
+        "absSpread": 7.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -157,8 +157,8 @@
       "opponent": "TOR",
       "isHome": false,
       "overUnder": 218.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "spread": -7.5,
+      "absSpread": 7.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -166,8 +166,8 @@
       "opponent": "WAS",
       "isHome": true,
       "overUnder": 218.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "spread": -7.5,
+      "absSpread": 7.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -1495,15 +1495,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 119,
-    "playingTodayInjuries": 50,
-    "playingTodayRostered": 24,
-    "hoverIndexedPlayers": 134,
+    "totalInjuries": 115,
+    "playingTodayInjuries": 46,
+    "playingTodayRostered": 22,
+    "hoverIndexedPlayers": 131,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
   },
   "injuries": [
+    {
+      "player": "Immanuel Quickley",
+      "yahooId": "6417",
+      "nbaTeam": "TOR",
+      "positions": "PG,SG",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 53,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 07:04",
+      "ts": 1798671840.0,
+      "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
+    },
     {
       "player": "Michael Porter Jr.",
       "yahooId": "6025",
@@ -1617,22 +1633,6 @@
       "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
     },
     {
-      "player": "Nic Claxton",
-      "yahooId": "6219",
-      "nbaTeam": "CHI",
-      "positions": "C",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 173,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 02:36",
-      "ts": 1798655760.0,
-      "comment": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics."
-    },
-    {
       "player": "Jaxson Hayes",
       "yahooId": "6170",
       "nbaTeam": "UTA",
@@ -1727,38 +1727,6 @@
       "updatedAt": "12/30 07:25",
       "ts": 1798586700.0,
       "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
-    },
-    {
-      "player": "Immanuel Quickley",
-      "yahooId": "6417",
-      "nbaTeam": "TOR",
-      "positions": "PG,SG",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 53,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 05:31",
-      "ts": 1798579860.0,
-      "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca."
-    },
-    {
-      "player": "Jalen Duren",
-      "yahooId": "6703",
-      "nbaTeam": "DET",
-      "positions": "C",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 83,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/30 04:49",
-      "ts": 1798577340.0,
-      "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans."
     },
     {
       "player": "John Collins",
@@ -1921,22 +1889,6 @@
       "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
     },
     {
-      "player": "Zach Collins",
-      "yahooId": "5823",
-      "nbaTeam": "CHI",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 324,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 02:47",
-      "ts": 1798656420.0,
-      "comment": "Collins (illness) is probable for Wednesday's game against the Celtics."
-    },
-    {
       "player": "Devin Carter",
       "yahooId": "10293",
       "nbaTeam": "BOS",
@@ -2063,22 +2015,6 @@
       "updatedAt": "12/30 06:34",
       "ts": 1798583640.0,
       "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
-    },
-    {
-      "player": "Nate Bittle",
-      "yahooId": "10677",
-      "nbaTeam": "TOR",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 297,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 06:06",
-      "ts": 1798581960.0,
-      "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
     },
     {
       "player": "Tolu Smith",
@@ -2303,6 +2239,22 @@
       "updatedAt": "07/31 04:11",
       "ts": 1785442260.0,
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+    },
+    {
+      "player": "Franz Wagner",
+      "yahooId": "6550",
+      "nbaTeam": "ORL",
+      "positions": "SF,PF",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 23,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 06:34",
+      "ts": 1798670040.0,
+      "comment": "Wagner (ankle) is out for Thursday's game against the Pacers."
     },
     {
       "player": "Darius Garland",
@@ -2545,22 +2497,6 @@
       "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
     },
     {
-      "player": "Franz Wagner",
-      "yahooId": "6550",
-      "nbaTeam": "ORL",
-      "positions": "SF,PF",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 23,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 00:18",
-      "ts": 1798042680.0,
-      "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
-    },
-    {
       "player": "Tyrese Haliburton",
       "yahooId": "6404",
       "nbaTeam": "IND",
@@ -2655,6 +2591,54 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Cameron Carr",
+      "yahooId": "10597",
+      "nbaTeam": "LAL",
+      "positions": "SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 455,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/31 07:03",
+      "ts": 1798671780.0,
+      "comment": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com."
+    },
+    {
+      "player": "Jaylen Clark",
+      "yahooId": "10086",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 364,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 06:20",
+      "ts": 1798669200.0,
+      "comment": "Clark (hamstring) is out for Thursday's game against Denver."
+    },
+    {
+      "player": "Bones Hyland",
+      "yahooId": "6568",
+      "nbaTeam": "MIN",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 129,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 06:19",
+      "ts": 1798669140.0,
+      "comment": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets."
     },
     {
       "player": "Baba Miller",
@@ -2769,22 +2753,6 @@
       "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
     },
     {
-      "player": "Cameron Carr",
-      "yahooId": "10597",
-      "nbaTeam": "LAL",
-      "positions": "SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 455,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/30 14:25",
-      "ts": 1798611900.0,
-      "comment": "Carr (hip) is out for Tuesday's game against the Rockets."
-    },
-    {
       "player": "Gabe Vincent",
       "yahooId": "6353",
       "nbaTeam": "SAC",
@@ -2799,22 +2767,6 @@
       "updatedAt": "12/30 13:19",
       "ts": 1798607940.0,
       "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports."
-    },
-    {
-      "player": "Jaylen Clark",
-      "yahooId": "10086",
-      "nbaTeam": "MIN",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 364,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/29 23:28",
-      "ts": 1798558080.0,
-      "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
     },
     {
       "player": "Leaky Black",
@@ -2975,22 +2927,6 @@
       "updatedAt": "12/29 04:11",
       "ts": 1798488660.0,
       "comment": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
-    },
-    {
-      "player": "Bones Hyland",
-      "yahooId": "6568",
-      "nbaTeam": "MIN",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 129,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 04:04",
-      "ts": 1798488240.0,
-      "comment": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets."
     },
     {
       "player": "Jonathan Isaac",
@@ -3410,6 +3346,16 @@
     }
   ],
   "hoverByPlayer": {
+    "immanuel quickley": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 07:04",
+        "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
+      },
+      "news": []
+    },
     "michael porter jr.": {
       "pregame": {
         "status": "Out",
@@ -3457,16 +3403,7 @@
         "updatedAt": "12/31 05:21",
         "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 09:22",
-          "title": "Alperen Sengun: Listed as questionable Wednesday",
-          "summary": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404"
-        }
-      ]
+      "news": []
     },
     "kevin durant": {
       "pregame": {
@@ -3476,16 +3413,7 @@
         "updatedAt": "12/31 05:19",
         "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 09:20",
-          "title": "Kevin Durant: Ruled out Wednesday",
-          "summary": "Durant (rest) is out for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811"
-        }
-      ]
+      "news": []
     },
     "joel embiid": {
       "pregame": {
@@ -3523,16 +3451,6 @@
           "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
         }
       ]
-    },
-    "nic claxton": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 02:36",
-        "comment": "Claxton (left midfoot sprain) is probable for Wednesday's game against the Celtics."
-      },
-      "news": []
     },
     "jaxson hayes": {
       "pregame": {
@@ -3627,26 +3545,6 @@
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/"
         }
       ]
-    },
-    "immanuel quickley": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 05:31",
-        "comment": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca."
-      },
-      "news": []
-    },
-    "jalen duren": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/30 04:49",
-        "comment": "Duren (hamstring) is questionable for Wednesday's game against the Pelicans."
-      },
-      "news": []
     },
     "john collins": {
       "pregame": {
@@ -3749,31 +3647,21 @@
       "news": [
         {
           "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/31 05:31",
+          "title": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
+          "summary": "If the Wizards can't find a team to take Green as a third team, they will reportedly try to convince him to play the year out in Washington",
+          "url": "https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/"
+        },
+        {
+          "category": "transaction",
           "source": "RealGM",
           "publishedAt": "12/31 02:30",
           "title": "RealGM Radio: Breaking Down The Anthony Davis To The Warriors Trade",
           "summary": "The Golden State Warriors end the Draymond Green era with a stunning Anthony Davis trade. Can Steph Curry and Anthony Davis form a championship-caliber duo, or has the Warriors' window closed for good? Wes Goldberg breaks down the blockbuster deal sending Dray",
           "url": "https://basketball.realgm.com/wiretap/289161/RealGM-Radio-Breaking-Down-The-Anthony-Davis-To-The-Warriors-Trade"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 23:34",
-          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
-          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
         }
       ]
-    },
-    "zach collins": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 02:47",
-        "comment": "Collins (illness) is probable for Wednesday's game against the Celtics."
-      },
-      "news": []
     },
     "devin carter": {
       "pregame": {
@@ -3852,16 +3740,6 @@
         "playingToday": true,
         "updatedAt": "12/30 06:34",
         "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
-      },
-      "news": []
-    },
-    "nate bittle": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 06:06",
-        "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
       },
       "news": []
     },
@@ -4023,6 +3901,25 @@
       },
       "news": []
     },
+    "franz wagner": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 06:34",
+        "comment": "Wagner (ankle) is out for Thursday's game against the Pacers."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 10:35",
+          "title": "Franz Wagner: Remains sidelined",
+          "summary": "Wagner (ankle) is out for Thursday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/franz-wagner-5370"
+        }
+      ]
+    },
     "darius garland": {
       "pregame": {
         "status": "Out",
@@ -4031,7 +3928,16 @@
         "updatedAt": "12/31 06:07",
         "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 10:08",
+          "title": "Darius Garland: Questionable for Thursday",
+          "summary": "Garland (ankle) is questionable for Thursday's game in Cleveland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
+        }
+      ]
     },
     "keaton wagler": {
       "pregame": {
@@ -4208,16 +4114,6 @@
       },
       "news": []
     },
-    "franz wagner": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 00:18",
-        "comment": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
-      },
-      "news": []
-    },
     "tyrese haliburton": {
       "pregame": {
         "status": "Out",
@@ -4284,6 +4180,36 @@
         "playingToday": false,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "cameron carr": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/31 07:03",
+        "comment": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com."
+      },
+      "news": []
+    },
+    "jaylen clark": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 06:20",
+        "comment": "Clark (hamstring) is out for Thursday's game against Denver."
+      },
+      "news": []
+    },
+    "bones hyland": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 06:19",
+        "comment": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets."
       },
       "news": []
     },
@@ -4357,16 +4283,6 @@
       },
       "news": []
     },
-    "cameron carr": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/30 14:25",
-        "comment": "Carr (hip) is out for Tuesday's game against the Rockets."
-      },
-      "news": []
-    },
     "gabe vincent": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4374,16 +4290,6 @@
         "playingToday": false,
         "updatedAt": "12/30 13:19",
         "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports."
-      },
-      "news": []
-    },
-    "jaylen clark": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/29 23:28",
-        "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
       },
       "news": []
     },
@@ -4484,16 +4390,6 @@
         "playingToday": false,
         "updatedAt": "12/29 04:11",
         "comment": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
-      },
-      "news": []
-    },
-    "bones hyland": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 04:04",
-        "comment": "Hyland (right ankle sprain) is out for Monday's game against the Nuggets."
       },
       "news": []
     },
@@ -4797,19 +4693,32 @@
       "news": [
         {
           "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 20:09",
-          "title": "Jaylen Brown: Absent from injury report",
-          "summary": "Brown (hamstring) is not on the injury report for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894"
-        },
-        {
-          "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/30 13:50",
           "title": "Jaylen Brown Misses Sixers' Win Over Kings Due To Injury Management",
           "summary": "Jaylen Brown missed the Philadelphia 76ers' 128-85 win over the Sacramento Kings on Tuesday night due to left hamstring injury management. Brown has now missed 12 games on the year, including eight straight games earlier in the season with a left hamstring inj",
           "url": "https://basketball.realgm.com/wiretap/289154/Jaylen-Brown-Misses-Sixers-Win-Over-Kings-Due-To-Injury-Management"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 09:33",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        }
+      ]
+    },
+    "jalen duren": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 10:26",
+          "title": "Jalen Duren: Available to play",
+          "summary": "Duren (hamstring) is available for Wednesday's game against the Pelicans, Vincent Goodwill of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703"
         }
       ]
     },
