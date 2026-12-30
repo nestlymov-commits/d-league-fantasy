@@ -41,7 +41,7 @@ flowchart LR
 - **Sprint 1A（本次執行）**：
   - [x] 建立 `ROADMAP.md` 長期治理藍圖。
   - [x] 建立零相依預測回測引擎 `scripts/eval_predictions.py`，整合進 `weekly-ops.yml` 並產出 Week 10 基線快照。
-  - [ ] 啟用「每週一 18:00 TST 回測與 Canary 總檢」與「每月 1 日 10:00 TST Owen × Maya 健檢」排程（自主模式需使用者互動確認後啟用）。
+  - [x] 啟用「每週一 18:00 TST 回測與 Canary 總檢」與「每月 1 日 10:00 TST Owen × Maya 健檢」排程（`multi-league-canary.yml` + `monthly-owen-maya-audit.yml`）。
   - [x] 實作 **1B BasketHub 全 NBA 通用模式（`?league=nba` / `/nba`）** 與 **私人聯盟自訂名單（`localStorage`）**，服務非公開 Yahoo／ESPN／Sleeper 玩家。
   - [x] 補齊 Open Graph / Twitter Card 社群預覽圖（`docs/icons/og-card.png`）與更新 `docs/manifest.json`。
   - [x] 新增通用模式＋自訂名單 Playwright E2E 回歸驗證（含手機 390px 零溢位與零 D-League 資訊外洩）。
@@ -52,8 +52,8 @@ flowchart LR
 - **Phase I DoD**：私人聯盟玩家可於 30 秒內貼上名單完成診斷；`eval-log.json` 連續產出真實結算回測數據。
 
 ### Phase II｜NBA Fantasy 資訊維度深化（第 5–10 週・資訊護城河期）
-- [ ] **DvP（Defense vs. Position）對手防位強弱表**，整合進今日賽程與 Streaming FA 推薦。
-- [ ] **上場時間／球權斜率與 Per-36**（L3 / L7 / L14 `MPG` 與 `FGA/min` 動能指標）。
+- [x] **DvP（Defense vs. Position）對手防位強弱表**，整合進今日賽程與 Streaming FA 推薦（`scripts/sync_dvp.py` + `nba-dvp.json`）。
+- [x] **上場時間／球權斜率與 Per-36**（L7 / L14 `MPG` 斜率、`FGA/min`、`usgProxy` 動能指標與 Per-36 一鍵切換）。
 - [ ] **B2B 連戰與輪休風險警示**，搭配 **Projected Starting Lineups（先發五人預測）** 與傷兵回歸時間線。
 - [ ] **每日 Start / Sit 決策建議卡**（滿賽日依落後比項＋DvP＋盤口 O/U 排序）。
 - **Phase II DoD**：`eval_predictions.py` 回測顯示新指標加入後，Streaming／NMU 命中率優於 Phase I 基準線，且雲端免費額度與 LCP 維持達標。

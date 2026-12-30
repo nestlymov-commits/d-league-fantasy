@@ -3,6 +3,7 @@ name: Multi-League Public Yahoo Canary
 on:
   schedule:
     - cron: "0 2 * * 1" # Every Monday 10:00 TST
+    - cron: "0 10 * * 1" # Every Monday 18:00 TST (post-rollover Canary & backtest check)
   workflow_dispatch:
     inputs:
       league_ids:

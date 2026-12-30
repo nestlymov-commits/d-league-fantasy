@@ -1171,6 +1171,35 @@ def main() -> None:
                 content_errors.append("[multiLeague:return] external banner remained visible")
             print("  [OK] multiLeague:return_to_1116")
 
+            # Phase II Sprint 2A: Per-36 toggle & 30-team DvP Matrix
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(200)
+            page.click('#analyticsModeSwitch button[data-amode="zscore"]')
+            page.wait_for_timeout(200)
+            if page.locator('#zShowModeSwitch button[data-zshow="per36"]').count() == 0:
+                content_errors.append("[sprint2a:zscore] missing Per-36 toggle button")
+            else:
+                page.click('#zShowModeSwitch button[data-zshow="per36"]')
+                page.wait_for_timeout(180)
+                if "NaN" in page.inner_text("#appRoot"):
+                    content_errors.append("[sprint2a:zscore:per36] NaN rendered in Per-36 table")
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(200)
+            page.click('#marketSubTabSwitch button[data-mtab="schedule"]')
+            page.wait_for_timeout(220)
+            if page.locator("#dvpMatrixPanel").count() == 0 or page.locator("#dvpMatrixPanel tbody tr").count() != 30:
+                content_errors.append("[sprint2a:dvp] missing #dvpMatrixPanel or != 30 rows")
+            else:
+                page.click('#dvpPosSwitch button[data-dvp-pos="C"]')
+                page.wait_for_timeout(140)
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.wait_for_timeout(160)
+                dvp_sw = page.evaluate("document.documentElement.scrollWidth")
+                if dvp_sw > 391:
+                    content_errors.append(f"[sprint2a:dvp:mobile:390x844] horizontal overflow scrollWidth={dvp_sw}")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                print("  [OK] sprint2a:per36_and_dvp_matrix")
+
             browser.close()
     finally:
         httpd.shutdown()

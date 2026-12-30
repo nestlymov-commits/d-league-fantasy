@@ -132,6 +132,14 @@ def main() -> None:
     if career_path.exists():
         career_map = json.loads(career_path.read_text(encoding="utf-8")).get("players", {})
 
+    rf_path = DATA_DIR / "recent-form.json"
+    rf_by_player: dict[str, dict] = {}
+    if rf_path.exists():
+        try:
+            rf_by_player = json.loads(rf_path.read_text(encoding="utf-8")).get("byPlayer", {}) or {}
+        except Exception:
+            rf_by_player = {}
+
     # 1. Baseline pool: Top 180 active NBA players with GP >= 8 (excludes 2-3 game micro-samples)
     active_pool = [
         p for p in players
@@ -346,6 +354,46 @@ def main() -> None:
                         reg_signal = "sell_high"
                         sell_high.append(reg_entry)
 
+        # Compute minutes slope, usage density proxy & role trend (zero extra network calls)
+        momentum_obj = None
+        if has_stats and cur_min_num is not None and cur_min_num >= 5.0:
+            s_fga = float(p.get("fga") or 0.0)
+            s_fta = float(p.get("fta") or 0.0)
+            s_to = float(p.get("to") or 0.0)
+            fga_per_min = round(s_fga / cur_min_num, 3)
+            usg_proxy = round((s_fga + 0.44 * s_fta + s_to) / cur_min_num, 3)
+            rf_entry = rf_by_player.get((p.get("player") or "").lower()) or {}
+            l7 = rf_entry.get("l7") or {}
+            l14 = rf_entry.get("l14") or {}
+            l7_mpg = parse_mpg_float(l7.get("mpg"))
+            l14_mpg = parse_mpg_float(l14.get("mpg"))
+            mpg_slope7 = round(l7_mpg - cur_min_num, 1) if l7_mpg is not None else None
+            mpg_accel = round(l7_mpg - l14_mpg, 1) if (l7_mpg is not None and l14_mpg is not None) else None
+            l7_usg = None
+            if l7_mpg is not None and l7_mpg >= 5.0 and l7.get("fga") is not None:
+                l7_usg = round(
+                    (float(l7.get("fga") or 0.0) + 0.44 * float(l7.get("fta") or 0.0) + float(l7.get("to") or 0.0))
+                    / l7_mpg,
+                    3,
+                )
+            usg_delta7 = round(l7_usg - usg_proxy, 3) if l7_usg is not None else None
+            if (mpg_slope7 is not None and mpg_slope7 >= 3.5) or (usg_delta7 is not None and usg_delta7 >= 0.08):
+                role_trend = "surge"
+            elif (mpg_slope7 is not None and mpg_slope7 >= 1.5) or (usg_delta7 is not None and usg_delta7 >= 0.04):
+                role_trend = "rising"
+            elif (mpg_slope7 is not None and mpg_slope7 <= -3.0) or (usg_delta7 is not None and usg_delta7 <= -0.07):
+                role_trend = "dropping"
+            else:
+                role_trend = "steady"
+            momentum_obj = {
+                "mpgSlope7": mpg_slope7,
+                "mpgAccel": mpg_accel,
+                "roleTrend": role_trend,
+                "fgaPerMin": fga_per_min,
+                "usgProxy": usg_proxy,
+                "usgDelta7": usg_delta7,
+            }
+
         z_players.append({
             "player": p["player"],
             "yahooId": raw_yid,
@@ -361,6 +409,7 @@ def main() -> None:
             "zTotal": z_total,
             "z": z_map,
             "signal": reg_signal,
+            "momentum": momentum_obj,
             "fgm": p.get("fgm"),
             "fga": p.get("fga"),
             "fgPct": p.get("fgPct"),

@@ -248,6 +248,23 @@ def main() -> None:
         if not docs_rf_path.exists() or json.loads(docs_rf_path.read_text(encoding="utf-8")).get("updatedAt") != rf.get("updatedAt"):
             contract_errs.append("recent-form.json out of sync with docs/data/")
 
+    # 8b. NBA 30-Team DvP (Defense vs. Position) contract
+    dvp_path = ROOT / "data" / "nba-dvp.json"
+    docs_dvp_path = ROOT / "docs" / "data" / "nba-dvp.json"
+    if not dvp_path.exists():
+        contract_errs.append("Missing data/nba-dvp.json")
+    else:
+        dvp = json.loads(dvp_path.read_text(encoding="utf-8"))
+        dvp_teams = dvp.get("teams") or {}
+        if len(dvp_teams) != 30:
+            contract_errs.append(f"nba-dvp.json expected 30 teams, got {len(dvp_teams)}")
+        for pos_k in ("PG", "SG", "SF", "PF", "C"):
+            ranks = [((t_obj.get("positions") or {}).get(pos_k) or {}).get("rank") for t_obj in dvp_teams.values()]
+            if sorted(r for r in ranks if isinstance(r, int)) != list(range(1, 31)):
+                contract_errs.append(f"nba-dvp.json {pos_k} ranks not 1..30")
+        if not docs_dvp_path.exists() or json.loads(docs_dvp_path.read_text(encoding="utf-8")).get("updatedAt") != dvp.get("updatedAt"):
+            contract_errs.append("nba-dvp.json out of sync with docs/data/")
+
     for pwa_rel in ("manifest.json", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"):
         if not (ROOT / "docs" / pwa_rel).exists():
             contract_errs.append(f"Missing PWA asset docs/{pwa_rel}")

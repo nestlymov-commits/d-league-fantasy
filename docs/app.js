@@ -133,7 +133,7 @@
     zWeights: { fgPct: 1, ftPct: 1, tpm: 1, pts: 1, reb: 1, ast: 1, st: 1, blk: 1, to: 0.25 },
     zModel: "h2h", // "h2h" | "standard" | "minus1"
     zWindow: "season", // "season" | "l7" | "l14"
-    zShowMode: "stats", // "stats" | "z"
+    zShowMode: "stats", // "stats" | "per36" | "z"
     zPosFilter: "ALL",
     zNbaTeamFilter: "ALL",
     zScope: "all", // "all" | "owned" | "available"
@@ -141,6 +141,9 @@
     zSearch: "",
     zLimit: 30,
     schedWeekMode: "current", // "current" | "next"
+    dvp: null,
+    dvpSort: { pos: "PG", dir: "desc" },
+    waiverPer36: false,
     regMode: "buy_low", // "buy_low" | "sell_high"
     heatmapMode: "totals", // "totals" | "records"
     heatmapSort: { col: "rank", dir: "asc" },
@@ -1159,6 +1162,43 @@
     return out;
   }
 
+  function getTodayOppMap() {
+    const map = {};
+    for (const g of state.pregame?.games || []) {
+      if (g.away && g.home) {
+        map[g.away] = g.home;
+        map[g.home] = g.away;
+      }
+    }
+    return map;
+  }
+
+  function renderDvpBadgeForPlayer(nbaTeam, positions) {
+    const bh = window.__BASKETHUB__;
+    if (!bh?.getPlayerDvPBadge || !state.dvp || !nbaTeam) return "";
+    const opp = getTodayOppMap()[nbaTeam];
+    if (!opp) return "";
+    const info = bh.getPlayerDvPBadge(state.dvp, opp, positions);
+    if (!info) return "";
+    if (info.tier === "neutral") return "";
+    const tip = `今日對 ${opp}（近 21 天對 ${info.pos} 防守 #${info.rank}/30：場均失 ${info.pts}P / ${info.reb}R / ${info.ast}A / ${info.tpm} 3PM，對手 FG% ${fmtPct(info.fgPct)}）`;
+    return ` <span class="pill ${info.pillClass} game-env-pill" title="${esc(tip)}">${esc(info.label)}</span>`;
+  }
+
+  function renderMomentumPill(playerObj) {
+    const bh = window.__BASKETHUB__;
+    if (!bh?.formatMomentumBadge) return "";
+    let target = playerObj;
+    if (!target?.momentum && state.playerAnalytics?.zPlayers) {
+      const yid = target?.yahooId ? String(target.yahooId) : "";
+      const found = state.playerAnalytics.zPlayers.find((z) => (yid && String(z.yahooId) === yid) || z.player === target?.player);
+      if (found?.momentum) target = found;
+    }
+    const mb = bh.formatMomentumBadge(target);
+    if (!mb) return "";
+    return ` <span class="pill ${mb.pillClass}" title="${esc(mb.title)}">${esc(mb.text)}</span>`;
+  }
+
   function renderTodayHub(analytics) {
     const { teams, week9Matchups, meta } = state.data;
     const rules = getLeagueRules();
@@ -1287,6 +1327,7 @@
               ${playerNameLink(p.player, p.yahooId)}
               ${playingSet.has(p.nbaTeam) ? `<span class="pill pill-green">🔥 今日</span>` : ""}
               ${renderGameEnvBadges(p.nbaTeam)}
+              ${renderDvpBadgeForPlayer(p.nbaTeam, p.positions)}
               <span class="pill ${p.availability === "FA" ? "pill-green" : "pill-amber"}">${esc(p.availability || "FA")}</span>
             </div>
             <div class="mini-stat-row">
@@ -3518,13 +3559,26 @@
           : `<button class="team-name-btn" data-roster-team="${p.teamId}" style="font-size:0.79rem;color:#7dd3fc;">${esc(p.owner)}</button>`;
         const stBadge = isOutStatus(p.status) ? `<span class="pill pill-red">${esc(p.status)}</span>` : isQStatus(p.status) ? `<span class="pill pill-amber">${esc(p.status)}</span>` : "";
 
+        const p36 = state.zShowMode === "per36" ? window.__BASKETHUB__?.calcPer36Stats?.(p) : null;
         const statCells = CATS.map((c) => {
           const isPunted = state.zPuntCats.has(c.key) || p.autoDropKey === c.key;
           const zVal = p.z[c.key];
           const hmCls = isPunted ? "" : zHeatClass(zVal);
           let mainTxt = fmtZ(zVal);
           let volSub = "";
-          if (state.zShowMode === "stats") {
+          if (state.zShowMode === "per36") {
+            if (!p36) {
+              mainTxt = "—";
+            } else if (c.key === "fgPct" || c.key === "ftPct") {
+              mainTxt = fmtPct(p[c.key]);
+            } else if (c.key === "tpPct") {
+              mainTxt = p.tpPct != null ? fmtPct(p.tpPct) : "—";
+            } else if (c.key === "ato") {
+              mainTxt = p36.to > 0 ? fmtDecCat(p36.ast / p36.to) : "—";
+            } else {
+              mainTxt = p36[c.key] != null ? fmtAvg(p36[c.key]) : "—";
+            }
+          } else if (state.zShowMode === "stats") {
             if (c.key === "fgPct") {
               mainTxt = fmtPct(p.fgPct);
               if (p.fgm != null && p.fga != null) volSub = `<span class="cell-vol">${Number(p.fgm).toFixed(1)}/${Number(p.fga).toFixed(1)}</span>`;
@@ -3549,8 +3603,8 @@
               <div class="player-cell">
                 ${playerAvatar(p.player, p.nbaTeam, "sm")}
                 <div>
-                  <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                    ${playerNameLink(p.player, p.yahooId)}${stBadge}${winKey === "season" && (p.gp || 0) < minGp ? `<span class="pill pill-slate" title="出賽場數較少，小樣本僅供參考">${p.gp}G小樣本</span>` : ""}
+                  <div style="font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                    ${playerNameLink(p.player, p.yahooId)}${stBadge}${renderMomentumPill(p)}${winKey === "season" && (p.gp || 0) < minGp ? `<span class="pill pill-slate" title="出賽場數較少，小樣本僅供參考">${p.gp}G小樣本</span>` : ""}
                   </div>
                   <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · ${p.gp ?? "—"}G${p.mpg ? ` · ${esc(p.mpg)}m` : ""}${playerExtLinks(p.player, p.yahooId)}</div>
                 </div>
@@ -3584,6 +3638,7 @@
               </div>
               <div class="segmented" id="zShowModeSwitch">
                 <button class="${state.zShowMode === "stats" ? "active" : ""}" data-zshow="stats">數值＋量</button>
+                <button class="${state.zShowMode === "per36" ? "active" : ""}" data-zshow="per36" title="依上場時間換算每 36 分鐘產能（過濾 MPG < 10）">Per-36</button>
                 <button class="${state.zShowMode === "z" ? "active" : ""}" data-zshow="z">Z-Score</button>
               </div>
             </div>
@@ -5503,7 +5558,7 @@
               ${playerAvatar(p.player, p.nbaTeam, "sm")}
               <div>
                 <div style="font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
-                  ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill pill-amber">${esc(p.status)}</span>` : ""}${renderGameEnvBadges(p.nbaTeam)}
+                  ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill pill-amber">${esc(p.status)}</span>` : ""}${renderGameEnvBadges(p.nbaTeam)}${renderDvpBadgeForPlayer(p.nbaTeam, p.positions)}
                 </div>
                 <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank}${playerExtLinks(p.player, p.yahooId)}</div>
               </div>
@@ -5628,6 +5683,53 @@
             </table>
           </div>
         </section>
+
+        ${(() => {
+          const dvp = state.dvp;
+          const bh = window.__BASKETHUB__;
+          if (!dvp || !dvp.teams || !bh?.sortDvpTeams) return "";
+          const activePos = state.dvpSort?.pos || "PG";
+          const dir = state.dvpSort?.dir || "desc";
+          const sortedTeams = bh.sortDvpTeams(dvp, activePos, dir);
+          const posKeys = ["PG", "SG", "SF", "PF", "C"];
+          const dvpRows = sortedTeams.map((row) => {
+            const ovCls = row.overallRank <= 6 ? "pill-red" : row.overallRank >= 25 ? "pill-green" : "pill-slate";
+            const cells = posKeys.map((pk) => {
+              const info = row.positions?.[pk];
+              if (!info) return `<td class="num">—</td>`;
+              const cls = info.rank <= 6 ? "pill-red" : info.rank >= 25 ? "pill-green" : "pill-slate";
+              const tip = `${row.team} 對 ${pk} 場均失 ${info.pts}P / ${info.reb}R / ${info.ast}A / ${info.tpm} 3PM (FG% ${fmtPct(info.fgPct)})`;
+              return `<td class="num" title="${esc(tip)}"><span class="pill ${cls}">#${info.rank}</span><div class="cell-vol">${info.pts}P · ${info.reb}R</div></td>`;
+            }).join("");
+            return `
+              <tr>
+                <td class="align-left"><div style="display:flex;align-items:center;gap:6px;">${playerAvatar(row.team, row.team, "sm")}<strong>${esc(row.team)}</strong></div></td>
+                <td class="num"><span class="pill ${ovCls}">#${row.overallRank}</span></td>
+                ${cells}
+              </tr>`;
+          }).join("");
+          const sortBtns = [...posKeys, "OVERALL"].map((pk) => {
+            const lbl = pk === "OVERALL" ? "綜合" : pk;
+            const isAct = activePos === pk;
+            return `<button class="${isAct ? "active" : ""}" data-dvp-pos="${pk}">${lbl}${isAct ? (dir === "desc" ? " 🟢軟防先" : " 🔴硬仗先") : ""}</button>`;
+          }).join("");
+          return `
+            <section class="panel" id="dvpMatrixPanel">
+              <div class="section-head">
+                <div>
+                  <h3 class="section-title">🛡️ NBA 30 隊 × 5 位置 DvP 防位強弱表（近 ${dvp.windowDays || 21} 天）</h3>
+                  <p class="section-sub">🟢 #25–#30 代表對該位置防守最鬆散（對位利多，Streaming 加分）；🔴 #1–#6 代表最硬仗防線。點選位置可切換排序方向。</p>
+                </div>
+                <div class="segmented" id="dvpPosSwitch">${sortBtns}</div>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th class="align-left">NBA 隊</th><th>綜合</th><th>PG</th><th>SG</th><th>SF</th><th>PF</th><th>C</th></tr></thead>
+                  <tbody>${dvpRows}</tbody>
+                </table>
+              </div>
+            </section>`;
+        })()}
 
         <section class="panel">
           <div class="section-head">
@@ -6161,6 +6263,10 @@
               <input type="checkbox" id="waiverHealthyChk" ${state.waiverHealthyOnly ? "checked" : ""} />
               只看健康球員
             </label>
+            <div class="segmented" id="waiverPer36Switch">
+              <button class="${!state.waiverPer36 ? "active" : ""}" data-wper36="0">場均</button>
+              <button class="${state.waiverPer36 ? "active" : ""}" data-wper36="1" title="換算每 36 分鐘產能（過濾 MPG < 10）">Per-36</button>
+            </div>
           </div>
         </div>
 
@@ -6199,14 +6305,22 @@
                       ? `<span class="pill pill-slate">NA</span>`
                       : "";
                 const extraMeta = `${p.gp != null ? ` · ${p.gp}G` : ""}${p.mpg ? ` · ${p.mpg}m` : ""}`;
+                const p36 = state.waiverPer36 ? window.__BASKETHUB__?.calcPer36Stats?.(p) : null;
+                const dTpm = state.waiverPer36 ? (p36 ? p36.tpm : null) : p.tpm;
+                const dPts = state.waiverPer36 ? (p36 ? p36.pts : null) : p.pts;
+                const dReb = state.waiverPer36 ? (p36 ? p36.reb : null) : p.reb;
+                const dAst = state.waiverPer36 ? (p36 ? p36.ast : null) : p.ast;
+                const dSt = state.waiverPer36 ? (p36 ? p36.st : null) : p.st;
+                const dBlk = state.waiverPer36 ? (p36 ? p36.blk : null) : p.blk;
+                const dTo = state.waiverPer36 ? (p36 ? p36.to : null) : p.to;
                 return `
                   <tr>
                     <td class="align-left">
                       <div class="player-cell">
                         ${playerAvatar(p.player, p.nbaTeam, "md")}
                         <div>
-                          <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                            ${playerNameLink(p.player, p.yahooId)}${stBadge}
+                          <div style="font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                            ${playerNameLink(p.player, p.yahooId)}${stBadge}${renderMomentumPill(p)}
                           </div>
                           <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(extraMeta)}${playerExtLinks(p.player, p.yahooId)}</div>
                         </div>
@@ -6217,13 +6331,13 @@
                     <td class="num">${p.pctRos != null ? `${p.pctRos}%` : "—"}</td>
                     <td class="num">${fmtPct(p.fgPct)}</td>
                     <td class="num">${fmtPct(p.ftPct)}</td>
-                    <td class="num">${fmtAvg(p.tpm)}</td>
-                    <td class="num"><strong>${fmtAvg(p.pts)}</strong></td>
-                    <td class="num">${fmtAvg(p.reb)}</td>
-                    <td class="num">${fmtAvg(p.ast)}</td>
-                    <td class="num">${fmtAvg(p.st)}</td>
-                    <td class="num">${fmtAvg(p.blk)}</td>
-                    <td class="num">${fmtAvg(p.to)}</td>
+                    <td class="num">${fmtAvg(dTpm)}</td>
+                    <td class="num"><strong>${fmtAvg(dPts)}</strong></td>
+                    <td class="num">${fmtAvg(dReb)}</td>
+                    <td class="num">${fmtAvg(dAst)}</td>
+                    <td class="num">${fmtAvg(dSt)}</td>
+                    <td class="num">${fmtAvg(dBlk)}</td>
+                    <td class="num">${fmtAvg(dTo)}</td>
                     <td class="num"><button class="btn" style="padding:4px 9px;font-size:0.75rem;" data-sim-add="${esc(p.player)}">⚡ 試算</button></td>
                   </tr>`;
               }).join("")}
@@ -7636,6 +7750,24 @@
     root.querySelectorAll("#schedWeekSwitch button").forEach((btn) => {
       btn.addEventListener("click", () => { state.schedWeekMode = btn.dataset.sweek; render(); });
     });
+    root.querySelectorAll("#dvpPosSwitch button[data-dvp-pos]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const pk = btn.dataset.dvpPos;
+        if (state.dvpSort.pos === pk) {
+          state.dvpSort.dir = state.dvpSort.dir === "desc" ? "asc" : "desc";
+        } else {
+          state.dvpSort.pos = pk;
+          state.dvpSort.dir = "desc";
+        }
+        render();
+      });
+    });
+    root.querySelectorAll("#waiverPer36Switch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.waiverPer36 = btn.dataset.wper36 === "1";
+        render();
+      });
+    });
     root.querySelectorAll("#regModeSwitch button").forEach((btn) => {
       btn.addEventListener("click", () => { state.regMode = btn.dataset.regmode; render(); });
     });
@@ -8555,6 +8687,14 @@
 
   async function loadPregame() {
     return loadJsonWithFallback("./data/pregame-status.json", "./data/pregame-status.js", "__DLEAGUE_PREGAME__");
+  }
+
+  async function loadDvp() {
+    try {
+      return await loadJsonWithFallback("./data/nba-dvp.json", "./data/nba-dvp.js", "__NBA_DVP__");
+    } catch {
+      return null;
+    }
   }
 
   async function loadRecentForm() {
@@ -9581,11 +9721,12 @@
           : (isBasketHubHost() ? UNIVERSAL_LEAGUE_ID : DEFAULT_LEAGUE_ID);
 
       // Phase 1: Critical core datasets ONLY for blazing-fast mobile first paint
-      const [schedule, pregame] = await Promise.all([loadSchedule(), loadPregame()]);
+      const [schedule, pregame, dvp] = await Promise.all([loadSchedule(), loadPregame(), loadDvp()]);
       state.baseDatasets.schedule = schedule;
       state.baseDatasets.pregame = pregame;
       state.schedule = schedule;
       state.pregame = pregame;
+      state.dvp = dvp;
 
       let loadedLeagueId = urlLeagueId;
       let data = null;

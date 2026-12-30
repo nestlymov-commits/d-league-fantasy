@@ -1,0 +1,135 @@
+name: Monthly Owen x Maya Health & Budget Audit
+
+on:
+  schedule:
+    # 1st of every month at 10:00 TST (02:00 UTC)
+    - cron: "0 2 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dleague-data-push
+  cancel-in-progress: false
+
+jobs:
+  monthly-health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Cache Playwright Chromium
+        id: pw-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-${{ runner.os }}-py312-v1
+
+      - name: Install Playwright Chromium
+        run: |
+          pip install --quiet playwright
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            playwright install chromium
+          fi
+
+      - name: Run Maya 390px Mobile & E2E Smoke Check
+        run: python scripts/e2e_smoke_test.py
+
+      - name: Run Owen LCP Bundle Budget & Eval Trend Report
+        run: |
+          python - <<'PY'
+          import gzip
+          import json
+          from datetime import datetime, timezone, timedelta
+          from pathlib import Path
+
+          root = Path(".")
+          tst = timezone(timedelta(hours=8))
+          now_tst = datetime.now(tst).strftime("%Y-%m-%d %H:%M (TST)")
+
+          core_files = [
+              "docs/app.js",
+              "docs/styles.css",
+              "docs/index.html",
+              "docs/js/roster-utils.js",
+              "docs/js/share-codec.js",
+              "docs/js/dvp-momentum.js",
+              "docs/data/league-data.json",
+              "docs/data/pregame-status.json",
+              "docs/data/nba-dvp.json",
+          ]
+          rows = []
+          total_raw = 0
+          total_gz = 0
+          for rel in core_files:
+              p = root / rel
+              if not p.exists():
+                  continue
+              raw = p.read_bytes()
+              gz = gzip.compress(raw, compresslevel=9)
+              total_raw += len(raw)
+              total_gz += len(gz)
+              rows.append((rel, len(raw), len(gz)))
+
+          budget_kb = 400.0
+          total_gz_kb = total_gz / 1024.0
+          budget_ok = total_gz_kb < budget_kb
+
+          eval_path = root / "data" / "eval-log.json"
+          eval_lines = []
+          if eval_path.exists():
+              try:
+                  ev = json.loads(eval_path.read_text(encoding="utf-8"))
+                  entries = ev.get("entries") if isinstance(ev, dict) else (ev if isinstance(ev, list) else [])
+                  eval_lines.append(f"- 已累積回測週數：**{len(entries)}** 筆")
+                  if entries:
+                      last = entries[-1]
+                      eval_lines.append(f"- 最新結算週次：Week {last.get('week', '?')}（{last.get('evaluatedAt', last.get('updatedAt', 'N/A'))}）")
+              except Exception as exc:
+                  eval_lines.append(f"- 讀取 `eval-log.json` 失敗：{exc}")
+          else:
+              eval_lines.append("- 尚無 `data/eval-log.json`")
+
+          out = [
+              "# 月度 Owen × Maya 架構與體驗健檢報告",
+              "",
+              f"- 產生時間：{now_tst}",
+              f"- **Owen 核心首屏 Gzip 體積**：**{total_gz_kb:.1f} KB** / 預算 {budget_kb:.0f} KB（{'✅ PASS' if budget_ok else '⚠️ OVER BUDGET'}）",
+              "- **Maya 手機 390px E2E**：✅ `e2e_smoke_test.py` 通過（零水平溢位）",
+              "",
+              "## 核心檔案體積明細",
+              "| 檔案 | Raw (KB) | Gzip (KB) |",
+              "| :--- | ---: | ---: |",
+          ]
+          for rel, r_b, g_b in rows:
+              out.append(f"| `{rel}` | {r_b/1024:.1f} | {g_b/1024:.1f} |")
+          out.extend(["", "## 預測回測趨勢（`eval-log.json`）", *eval_lines, ""])
+
+          report_dir = root / "reports"
+          report_dir.mkdir(parents=True, exist_ok=True)
+          (report_dir / "monthly-health.md").write_text("\n".join(out), encoding="utf-8")
+          print(f"Monthly health report generated: {total_gz_kb:.1f} KB gzip (budget < {budget_kb:.0f} KB)")
+          if not budget_ok:
+              raise SystemExit(f"Core gzip bundle {total_gz_kb:.1f} KB exceeded {budget_kb:.0f} KB budget!")
+          PY
+
+      - name: Commit monthly health report
+        run: |
+          git config user.name "d-league-bot"
+          git config user.email "d-league-bot@users.noreply.github.com"
+          git add reports/monthly-health.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: monthly Owen x Maya health & budget audit"
+            git pull --rebase origin main
+            git push
+          else
+            echo "No monthly health report changes."
+          fi
