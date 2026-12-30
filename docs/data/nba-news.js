@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 03:58 (TST)",
+  "updatedAt": "2026-12-31 04:55 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 40,
-  "rosteredHits": 32,
+  "rosteredHits": 33,
   "faHits": 5,
   "items": [
     {
@@ -200,6 +200,42 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Jaylen Brown: Absent from injury report",
+      "summary": "Brown (hamstring) is not on the injury report for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "12/30 20:09",
+      "ts": 1798632540.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LeBron James: Won't play Wednesday",
+      "summary": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/30 20:04",
+      "ts": 1798632240.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Caleb Wilson: Remains limited off bench",
       "summary": "Wilson ended with eight points (3-11 FG, 2-4 3Pt), four rebounds, two assists, one block and one steal in 19 minutes during Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
@@ -251,35 +287,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kyshawn George: Out for third straight game",
-      "summary": "George (groin) has been ruled out for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
-      "publishedAt": "12/30 17:50",
-      "ts": 1798624200.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kyshawn George",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Michael Porter: Late addition to injury report",
-      "summary": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
-      "publishedAt": "12/30 17:07",
-      "ts": 1798621620.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
     },
     {
       "source": "RealGM",
