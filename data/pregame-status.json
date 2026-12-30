@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 08:36 (TST)",
+  "updatedAt": "2026-12-30 09:03 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
@@ -37,9 +37,9 @@
       "home": "ATL",
       "tipoffTst": "12/30 08:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "28",
-      "homeScore": "22",
+      "detail": "1:04 - 2nd",
+      "awayScore": "49",
+      "homeScore": "40",
       "ts": 1798588800.0,
       "gameEnv": null
     },
@@ -49,9 +49,9 @@
       "home": "CHA",
       "tipoffTst": "12/30 08:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "23",
-      "homeScore": "31",
+      "detail": "5:01 - 2nd",
+      "awayScore": "37",
+      "homeScore": "41",
       "ts": 1798588800.0,
       "gameEnv": null
     },
@@ -61,9 +61,9 @@
       "home": "IND",
       "tipoffTst": "12/30 08:00",
       "state": "in",
-      "detail": "54.9 - 1st",
-      "awayScore": "28",
-      "homeScore": "25",
+      "detail": "30.1 - 2nd",
+      "awayScore": "64",
+      "homeScore": "48",
       "ts": 1798588800.0,
       "gameEnv": null
     },
@@ -364,7 +364,7 @@
     "CHA": {
       "PG": [
         "Coby White",
-        "Christian Anderson Jr.",
+        "Christian Anderson",
         "Dennis Schröder",
         "Kylan Boswell"
       ],
@@ -1575,10 +1575,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 108,
+    "totalInjuries": 107,
     "playingTodayInjuries": 60,
     "playingTodayRostered": 24,
-    "hoverIndexedPlayers": 126,
+    "hoverIndexedPlayers": 124,
     "lastNightGames": 4,
     "depthChartsCount": 26,
     "oddsGamesCount": 6
@@ -2545,6 +2545,22 @@
       "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
     },
     {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "nbaTeam": "GSW",
+      "positions": "PG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 4,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 08:36",
+      "ts": 1798590960.0,
+      "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston."
+    },
+    {
       "player": "Jusuf Nurkić",
       "yahooId": "5327",
       "nbaTeam": "UTA",
@@ -2671,22 +2687,6 @@
       "updatedAt": "12/29 23:42",
       "ts": 1798558920.0,
       "comment": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/29 23:23",
-      "ts": 1798557780.0,
-      "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
     },
     {
       "player": "Rui Hachimura",
@@ -2831,6 +2831,38 @@
       "updatedAt": "12/11 09:02",
       "ts": 1796950920.0,
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+    },
+    {
+      "player": "Will Richard",
+      "yahooId": "10485",
+      "nbaTeam": "GSW",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 268,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/30 08:48",
+      "ts": 1798591680.0,
+      "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
+    },
+    {
+      "player": "De'Anthony Melton",
+      "yahooId": "6057",
+      "nbaTeam": "GSW",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 117,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 08:37",
+      "ts": 1798591020.0,
+      "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
     },
     {
       "player": "Landry Shamet",
@@ -2993,38 +3025,6 @@
       "comment": "Clark (hamstring) has been ruled out for Monday's game at Denver."
     },
     {
-      "player": "Al Horford",
-      "yahooId": "4245",
-      "nbaTeam": "GSW",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 248,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/29 23:23",
-      "ts": 1798557780.0,
-      "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
-    },
-    {
-      "player": "Will Richard",
-      "yahooId": "10485",
-      "nbaTeam": "GSW",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 268,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/29 23:08",
-      "ts": 1798556880.0,
-      "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness."
-    },
-    {
       "player": "Trevon Brazile",
       "yahooId": "10607",
       "nbaTeam": "DEN",
@@ -3119,22 +3119,6 @@
       "updatedAt": "12/29 00:36",
       "ts": 1798475760.0,
       "comment": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors."
-    },
-    {
-      "player": "De'Anthony Melton",
-      "yahooId": "6057",
-      "nbaTeam": "GSW",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 117,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/28 12:40",
-      "ts": 1798432800.0,
-      "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
     },
     {
       "player": "Trayce Jackson-Davis",
@@ -3322,16 +3306,7 @@
         "updatedAt": "12/30 06:50",
         "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 10:51",
-          "title": "Darius Garland: Ruled out Tuesday",
-          "summary": "Garland (ankle) has been ruled out for Tuesday's game at Indiana. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
-        }
-      ]
+      "news": []
     },
     "jaylen brown": {
       "pregame": {
@@ -3455,14 +3430,6 @@
           "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
           "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/27 00:27",
-          "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
-          "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
         }
       ]
     },
@@ -4002,6 +3969,33 @@
       },
       "news": []
     },
+    "stephen curry": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 08:36",
+        "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston."
+      },
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 04:21",
+          "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
+          "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
+        }
+      ]
+    },
     "jusuf nurkić": {
       "pregame": {
         "status": "Out",
@@ -4010,7 +4004,16 @@
         "updatedAt": "12/30 08:05",
         "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 12:06",
+          "title": "Jusuf Nurkic: Ruled out for Wednesday",
+          "summary": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580"
+        }
+      ]
     },
     "anthony davis": {
       "pregame": {
@@ -4047,16 +4050,7 @@
         "updatedAt": "12/30 06:08",
         "comment": "George (groin) is questionable for Wednesday's game against Toronto."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 10:08",
-          "title": "Kyshawn George: Iffy for Wednesday",
-          "summary": "George (groin) is questionable for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
-        }
-      ]
+      "news": []
     },
     "saddiq bey": {
       "pregame": {
@@ -4107,33 +4101,6 @@
         "comment": "Jones (groin) exited Monday's 113-101 loss to Minnesota and did not return, finishing with three points (1-1 FG, 1-2 FT) and three rebounds in six minutes."
       },
       "news": []
-    },
-    "stephen curry": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/29 23:23",
-        "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
-      },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 06:32",
-          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 04:21",
-          "title": "Anthony Davis trade grades: Warriors give Stephen Curry one last shot; Wizards back to focusing on the future",
-          "summary": "Draymond Green, Kristaps Porziņģis, Moses Moody and an unprotected 2032 first-round pick are headed back to the Wizards in the blockbuster deal",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-grades-warriors-wizards-draymond-green-kristaps-porzingis-moses-moody/"
-        }
-      ]
     },
     "rui hachimura": {
       "pregame": {
@@ -4240,6 +4207,26 @@
         "playingToday": false,
         "updatedAt": "12/11 09:02",
         "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+      },
+      "news": []
+    },
+    "will richard": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/30 08:48",
+        "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
+      },
+      "news": []
+    },
+    "de'anthony melton": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 08:37",
+        "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
       },
       "news": []
     },
@@ -4378,26 +4365,6 @@
       },
       "news": []
     },
-    "al horford": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/29 23:23",
-        "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
-      },
-      "news": []
-    },
-    "will richard": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/29 23:08",
-        "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness."
-      },
-      "news": []
-    },
     "trevon brazile": {
       "pregame": {
         "status": "Out",
@@ -4455,16 +4422,6 @@
         "playingToday": false,
         "updatedAt": "12/29 00:36",
         "comment": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors."
-      },
-      "news": []
-    },
-    "de'anthony melton": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/28 12:40",
-        "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
       },
       "news": []
     },
@@ -4656,6 +4613,14 @@
           "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
           "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 12:09",
+          "title": "Victor Wembanyama: Gets green light Tuesday",
+          "summary": "Wembanyama (ankle) is available for Tuesday's game at Memphis, Tom Orsborn of the San Antonio Express-News reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
         }
       ]
     },
@@ -4761,29 +4726,16 @@
         }
       ]
     },
-    "naz reid": {
+    "brayden burries": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/29 10:54",
-          "title": "Naz Reid: Good to go Tuesday",
-          "summary": "Reid (knee) is available for Tuesday's game against the Magic. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/naz-reid-4806"
-        }
-      ]
-    },
-    "pascal siakam": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 10:26",
-          "title": "Pascal Siakam: Good to go Tuesday",
-          "summary": "Siakam (personal) will play in Tuesday's game against the Clippers, Alex Golden of SI.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
+          "publishedAt": "12/29 12:40",
+          "title": "Brayden Burries: Starting sans Rollins",
+          "summary": "Burries will start Tuesday's game against the Thunder. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967"
         }
       ]
     },
@@ -4810,14 +4762,6 @@
           "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
           "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
           "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/27 02:26",
-          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
         }
       ]
     },
