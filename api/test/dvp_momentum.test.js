@@ -88,4 +88,21 @@ test("docs/js/dvp-momentum.js (DvP, Per-36 & Momentum helpers)", async (t) => {
     const hardFirst = sortDvpTeams(dvp, "C", "asc");
     assert.deepEqual(hardFirst.map((x) => x.team), ["BOS", "WAS"]);
   });
+
+  await t.test("5. api/server.js ALLOWED_DATA_FILES whitelists every file in docs/data/ (incl. nba-dvp)", () => {
+    const fs = require("node:fs");
+    const path = require("node:path");
+    const serverSrc = fs.readFileSync(path.join(__dirname, "..", "server.js"), "utf8");
+    const match = serverSrc.match(/const\s+ALLOWED_DATA_FILES\s*=\s*new\s+Set\(\[([\s\S]*?)\]\);/);
+    assert.ok(match, "ALLOWED_DATA_FILES Set not found in api/server.js");
+    const allowed = new Set([...match[1].matchAll(/"([^"]+)"/g)].map((m) => m[1]));
+    const docsDataFiles = fs
+      .readdirSync(path.join(__dirname, "..", "..", "docs", "data"))
+      .filter((f) => /\.(?:json|js)$/i.test(f));
+    assert.ok(docsDataFiles.includes("nba-dvp.json"), "docs/data/nba-dvp.json must exist");
+    assert.ok(docsDataFiles.includes("nba-dvp.js"), "docs/data/nba-dvp.js must exist");
+    for (const file of docsDataFiles) {
+      assert.ok(allowed.has(file), `api/server.js ALLOWED_DATA_FILES missing ${file}`);
+    }
+  });
 });

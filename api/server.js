@@ -50,6 +50,8 @@ const ALLOWED_DATA_FILES = new Set([
   "career-history.json",
   "league-data.js",
   "league-data.json",
+  "nba-dvp.js",
+  "nba-dvp.json",
   "nba-news.js",
   "nba-news.json",
   "nba-schedule.js",
