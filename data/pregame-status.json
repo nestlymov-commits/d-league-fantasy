@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 18:47 (TST)",
+  "updatedAt": "2026-12-30 20:53 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -36,7 +36,7 @@
       "homeScore": null,
       "ts": 1798675200.0,
       "gameEnv": {
-        "overUnder": 220.5,
+        "overUnder": 219.5,
         "spread": -8.5,
         "absSpread": 8.5,
         "paceTier": "normal",
@@ -54,7 +54,7 @@
       "homeScore": null,
       "ts": 1798677000.0,
       "gameEnv": {
-        "overUnder": 221.5,
+        "overUnder": 220.5,
         "spread": -8.5,
         "absSpread": 8.5,
         "paceTier": "normal",
@@ -138,7 +138,7 @@
     "NOP": {
       "opponent": "DET",
       "isHome": false,
-      "overUnder": 220.5,
+      "overUnder": 219.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -147,7 +147,7 @@
     "DET": {
       "opponent": "NOP",
       "isHome": true,
-      "overUnder": 220.5,
+      "overUnder": 219.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -156,7 +156,7 @@
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 221.5,
+      "overUnder": 220.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -165,7 +165,7 @@
     "TOR": {
       "opponent": "WAS",
       "isHome": true,
-      "overUnder": 221.5,
+      "overUnder": 220.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -1498,7 +1498,7 @@
     "totalInjuries": 104,
     "playingTodayInjuries": 39,
     "playingTodayRostered": 17,
-    "hoverIndexedPlayers": 123,
+    "hoverIndexedPlayers": 124,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
@@ -4371,6 +4371,32 @@
         }
       ]
     },
+    "brandon miller": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 10:59",
+          "title": "Brandon Miller: Pours in 18 points in blowout",
+          "summary": "Miller closed with 18 points (6-13 FG, 2-7 3Pt, 4-4 FT), seven rebounds, four assists and one block across 26 minutes during Tuesday's 102-79 victory over the Magic. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896"
+        }
+      ]
+    },
+    "jalen suggs": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 10:53",
+          "title": "Jalen Suggs: Tepid night in defeat",
+          "summary": "Suggs accumulated 10 points (4-11 FG, 0-3 3Pt, 2-4 FT), three rebounds, three assists and three steals across 32 minutes during Tuesday's 102-79 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-suggs-5379"
+        }
+      ]
+    },
     "giannis antetokounmpo": {
       "pregame": null,
       "news": [
@@ -4451,12 +4477,12 @@
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
         },
         {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/29 17:53",
-          "title": "LeBron James: Records triple-double in return",
-          "summary": "James compiled 16 points (6-10 FG, 3-6 3Pt, 1-5 FT), 10 rebounds, 11 assists and three steals across 23 minutes during Tuesday's 128-85 win over the Kings. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/27 00:27",
+          "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
+          "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
         }
       ]
     },
@@ -4606,19 +4632,6 @@
           "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
           "summary": "The Los Angeles Lakers upgraded Luka Doncic to questionable ahead of their matchup against the Houston Rockets on Tuesday. Doncic suffered a right quad injury on December 23 and has missed two games. Doncic can only miss ten more games this year before he is n",
           "url": "https://basketball.realgm.com/wiretap/289138/Luka-Doncic-Upgraded-To-Questionable-Versus-Rockets-On-Tuesday"
-        }
-      ]
-    },
-    "julius randle": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 17:42",
-          "title": "Julius Randle: Leads Nets in scoring Tuesday",
-          "summary": "Randle notched 26 points (10-20 FG, 3-5 3Pt, 3-5 FT), six rebounds, four assists and two steals across 35 minutes during Tuesday's 132-118 loss to Portland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/julius-randle-3574"
         }
       ]
     },
