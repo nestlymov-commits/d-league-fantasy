@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30 07:50 (TST)",
+  "updatedAt": "2026-12-30 08:36 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
     "finished": 0,
-    "live": 0,
-    "upcoming": 9,
-    "label": "12/29 GAMES · 0/9 尚未開打"
+    "live": 3,
+    "upcoming": 6,
+    "label": "12/29 GAMES · 3 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -36,54 +36,36 @@
       "away": "CHI",
       "home": "ATL",
       "tipoffTst": "12/30 08:00",
-      "state": "pre",
-      "detail": "12/29 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "28",
+      "homeScore": "22",
       "ts": 1798588800.0,
-      "gameEnv": {
-        "overUnder": 234.5,
-        "spread": -5.5,
-        "absSpread": 5.5,
-        "paceTier": "high",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910212",
       "away": "ORL",
       "home": "CHA",
       "tipoffTst": "12/30 08:00",
-      "state": "pre",
-      "detail": "12/29 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "23",
+      "homeScore": "31",
       "ts": 1798588800.0,
-      "gameEnv": {
-        "overUnder": 204.5,
-        "spread": -1.5,
-        "absSpread": 1.5,
-        "paceTier": "low",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910213",
       "away": "LAC",
       "home": "IND",
       "tipoffTst": "12/30 08:00",
-      "state": "pre",
-      "detail": "12/29 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "54.9 - 1st",
+      "awayScore": "28",
+      "homeScore": "25",
       "ts": 1798588800.0,
-      "gameEnv": {
-        "overUnder": 220.5,
-        "spread": -9.5,
-        "absSpread": 9.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910214",
@@ -115,8 +97,8 @@
       "ts": 1798592400.0,
       "gameEnv": {
         "overUnder": 218.5,
-        "spread": 4.5,
-        "absSpread": 4.5,
+        "spread": 5.5,
+        "absSpread": 5.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -168,7 +150,7 @@
       "homeScore": null,
       "ts": 1798599600.0,
       "gameEnv": {
-        "overUnder": 227.5,
+        "overUnder": 226.5,
         "spread": 8.5,
         "absSpread": 8.5,
         "paceTier": "normal",
@@ -195,60 +177,6 @@
     }
   ],
   "teamGameEnv": {
-    "CHI": {
-      "opponent": "ATL",
-      "isHome": false,
-      "overUnder": 234.5,
-      "spread": -5.5,
-      "absSpread": 5.5,
-      "paceTier": "high",
-      "blowoutRisk": false
-    },
-    "ATL": {
-      "opponent": "CHI",
-      "isHome": true,
-      "overUnder": 234.5,
-      "spread": -5.5,
-      "absSpread": 5.5,
-      "paceTier": "high",
-      "blowoutRisk": false
-    },
-    "ORL": {
-      "opponent": "CHA",
-      "isHome": false,
-      "overUnder": 204.5,
-      "spread": -1.5,
-      "absSpread": 1.5,
-      "paceTier": "low",
-      "blowoutRisk": false
-    },
-    "CHA": {
-      "opponent": "ORL",
-      "isHome": true,
-      "overUnder": 204.5,
-      "spread": -1.5,
-      "absSpread": 1.5,
-      "paceTier": "low",
-      "blowoutRisk": false
-    },
-    "LAC": {
-      "opponent": "IND",
-      "isHome": false,
-      "overUnder": 220.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "IND": {
-      "opponent": "LAC",
-      "isHome": true,
-      "overUnder": 220.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "MIA": {
       "opponent": "DAL",
       "isHome": false,
@@ -271,8 +199,8 @@
       "opponent": "MEM",
       "isHome": false,
       "overUnder": 218.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
+      "spread": 5.5,
+      "absSpread": 5.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -280,8 +208,8 @@
       "opponent": "SAS",
       "isHome": true,
       "overUnder": 218.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
+      "spread": 5.5,
+      "absSpread": 5.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -324,7 +252,7 @@
     "PHI": {
       "opponent": "SAC",
       "isHome": false,
-      "overUnder": 227.5,
+      "overUnder": 226.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -333,7 +261,7 @@
     "SAC": {
       "opponent": "PHI",
       "isHome": true,
-      "overUnder": 227.5,
+      "overUnder": 226.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -1647,13 +1575,13 @@
     ]
   },
   "summary": {
-    "totalInjuries": 111,
-    "playingTodayInjuries": 62,
-    "playingTodayRostered": 25,
-    "hoverIndexedPlayers": 128,
+    "totalInjuries": 108,
+    "playingTodayInjuries": 60,
+    "playingTodayRostered": 24,
+    "hoverIndexedPlayers": 126,
     "lastNightGames": 4,
     "depthChartsCount": 26,
-    "oddsGamesCount": 9
+    "oddsGamesCount": 6
   },
   "injuries": [
     {
@@ -1831,22 +1759,6 @@
       "updatedAt": "12/29 07:10",
       "ts": 1798499400.0,
       "comment": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network reports."
-    },
-    {
-      "player": "Victor Wembanyama",
-      "yahooId": "10094",
-      "nbaTeam": "SAS",
-      "positions": "C",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 1,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 07:03",
-      "ts": 1798498980.0,
-      "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
     },
     {
       "player": "Kyrie Irving",
@@ -2057,6 +1969,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Kris Murray",
+      "yahooId": "10119",
+      "nbaTeam": "MEM",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 230,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/30 08:14",
+      "ts": 1798589640.0,
+      "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
+    },
+    {
       "player": "Cameron Carr",
       "yahooId": "10597",
       "nbaTeam": "LAL",
@@ -2105,22 +2033,6 @@
       "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
     },
     {
-      "player": "Kris Murray",
-      "yahooId": "10119",
-      "nbaTeam": "MEM",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 230,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 07:21",
-      "ts": 1798500060.0,
-      "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs."
-    },
-    {
       "player": "Jaylin Williams",
       "yahooId": "6724",
       "nbaTeam": "OKC",
@@ -2167,22 +2079,6 @@
       "updatedAt": "12/29 07:11",
       "ts": 1798499460.0,
       "comment": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports."
-    },
-    {
-      "player": "Jordan McLaughlin",
-      "yahooId": "6133",
-      "nbaTeam": "SAS",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 322,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 07:05",
-      "ts": 1798499100.0,
-      "comment": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies."
     },
     {
       "player": "Tobi Lawal",
@@ -2649,6 +2545,22 @@
       "comment": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
     },
     {
+      "player": "Jusuf Nurkić",
+      "yahooId": "5327",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 153,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/30 08:05",
+      "ts": 1798589100.0,
+      "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
+    },
+    {
       "player": "Anthony Davis",
       "yahooId": "5007",
       "nbaTeam": "GSW",
@@ -2823,22 +2735,6 @@
       "updatedAt": "12/29 03:09",
       "ts": 1798484940.0,
       "comment": "Barnes (right knee strain) has resumed on-court activities as part of his return-to-play progression and will be re-evaluated in one week, per Marc J. Spears of ESPN.com."
-    },
-    {
-      "player": "Jusuf Nurkić",
-      "yahooId": "5327",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 153,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 23:24",
-      "ts": 1798471440.0,
-      "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
     },
     {
       "player": "Cade Cunningham",
@@ -3241,22 +3137,6 @@
       "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
     },
     {
-      "player": "Josh Okogie",
-      "yahooId": "6031",
-      "nbaTeam": "UTA",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 339,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/28 08:34",
-      "ts": 1798418040.0,
-      "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
-    },
-    {
       "player": "Trayce Jackson-Davis",
       "yahooId": "10080",
       "nbaTeam": "TOR",
@@ -3605,25 +3485,6 @@
         }
       ]
     },
-    "victor wembanyama": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 07:03",
-        "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        }
-      ]
-    },
     "kyrie irving": {
       "pregame": {
         "status": "Out",
@@ -3763,6 +3624,16 @@
       },
       "news": []
     },
+    "kris murray": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/30 08:14",
+        "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
+      },
+      "news": []
+    },
     "cameron carr": {
       "pregame": {
         "status": "Out",
@@ -3790,16 +3661,6 @@
         "playingToday": true,
         "updatedAt": "12/29 07:28",
         "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
-      },
-      "news": []
-    },
-    "kris murray": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 07:21",
-        "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs."
       },
       "news": []
     },
@@ -3839,16 +3700,6 @@
         "playingToday": true,
         "updatedAt": "12/29 07:11",
         "comment": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports."
-      },
-      "news": []
-    },
-    "jordan mclaughlin": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 07:05",
-        "comment": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies."
       },
       "news": []
     },
@@ -4151,6 +4002,16 @@
       },
       "news": []
     },
+    "jusuf nurkić": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/30 08:05",
+        "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
+      },
+      "news": []
+    },
     "anthony davis": {
       "pregame": {
         "status": "Out",
@@ -4321,16 +4182,6 @@
           "url": "https://basketball.realgm.com/wiretap/289133/Scottie-Barnes-Resumes-On-Court-Work-In-Return-From-Knee-Strain"
         }
       ]
-    },
-    "jusuf nurkić": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 23:24",
-        "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
-      },
-      "news": []
     },
     "cade cunningham": {
       "pregame": {
@@ -4617,16 +4468,6 @@
       },
       "news": []
     },
-    "josh okogie": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/28 08:34",
-        "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
-      },
-      "news": []
-    },
     "trayce jackson-davis": {
       "pregame": {
         "status": "Out",
@@ -4802,6 +4643,19 @@
           "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
           "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
+        }
+      ]
+    },
+    "victor wembanyama": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
         }
       ]
     },
