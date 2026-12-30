@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 21:10 (TST)",
+  "updatedAt": "2026-12-30 22:12 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,47 @@
   "rosteredHits": 33,
   "faHits": 4,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Warriors Felt Anthony Davis' Price Had Dropped Enough To Make Trade Now",
+      "summary": "Mike Dunleavy Jr. and the Golden State Warriors traded for Anthony Davis now because they believed the Washington Wizards' asking price had fallen far enough and their own struggles called for a move, team sources told ESPN's Anthony Slater. The Warriors have ",
+      "url": "https://basketball.realgm.com/wiretap/289157/Warriors-Felt-Anthony-Davis-Price-Had-Dropped-Enough-To-Make-Trade-Now",
+      "publishedAt": "12/30 21:11",
+      "ts": 1798636264.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
+      "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
+      "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team",
+      "publishedAt": "12/30 20:45",
+      "ts": 1798634729.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 245
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
@@ -636,42 +677,6 @@
           "player": "Aaron Wiggins",
           "status": "fa",
           "rank": 157
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Stephen Curry Day-To-Day With Bone Bruise In Right Knee",
-      "summary": "Stephen Curry has a bone bruise in his right knee and will not play for the Golden State Warriors against the Phoenix Suns on Monday. The team is listing Curry as day-to-day. An MRI and CT scan revealed the bruise after Curry injured his right leg on Sunday ag",
-      "url": "https://basketball.realgm.com/wiretap/289135/Stephen-Curry-Day-To-Day-With-Bone-Bruise-In-Right-Knee",
-      "publishedAt": "12/29 09:05",
-      "ts": 1798506328.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Jonathan Kuminga Expected To Miss 3-4 Weeks With Shoulder Sprain",
-      "summary": "Jonathan Kuminga is expected to be sidelined for three to four weeks with a sprained AC joint in his right shoulder, sources told ESPN. The injury leaves the Minnesota Timberwolves without one of their forwards as they deal with other absences. Kuminga ran int",
-      "url": "https://basketball.realgm.com/wiretap/289134/Jonathan-Kuminga-Expected-To-Miss-3-4-Weeks-With-Shoulder-Sprain",
-      "publishedAt": "12/29 05:19",
-      "ts": 1798492759.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jonathan Kuminga",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
