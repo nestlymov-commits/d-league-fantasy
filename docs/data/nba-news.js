@@ -1,15 +1,75 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-30 14:02 (TST)",
+  "updatedAt": "2026-12-30 15:10 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 32,
-  "faHits": 5,
+  "rosteredHits": 33,
+  "faHits": 4,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
+      "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
+      "url": "https://basketball.realgm.com/wiretap/289155/Warriors-Give-Wizards-Time-To-Find-Third-Team-In-Anthony-Davis-Trade",
+      "publishedAt": "12/30 14:00",
+      "ts": 1798610422.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Jaylen Brown Misses Sixers' Win Over Kings Due To Injury Management",
+      "summary": "Jaylen Brown missed the Philadelphia 76ers' 128-85 win over the Sacramento Kings on Tuesday night due to left hamstring injury management. Brown has now missed 12 games on the year, including eight straight games earlier in the season with a left hamstring inj",
+      "url": "https://basketball.realgm.com/wiretap/289154/Jaylen-Brown-Misses-Sixers-Win-Over-Kings-Due-To-Injury-Management",
+      "publishedAt": "12/30 13:50",
+      "ts": 1798609822.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
+      "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
+      "url": "https://basketball.realgm.com/wiretap/289153/Coby-White-Out-At-Least-2-Weeks-With-Groin-Strain;-Kon-Knueppel-Making-Progress-In-Rehab",
+      "publishedAt": "12/30 13:44",
+      "ts": 1798609492.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kon Knueppel",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        },
+        {
+          "player": "Coby White",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double",
@@ -434,6 +494,42 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Alperen Sengun: Scores team-high 28 points in loss",
+      "summary": "Sengun provided 28 points (8-13 FG, 1-2 3Pt, 11-12 FT), eight rebounds, six assists and one steal across 38 minutes during Tuesday's 131-113 loss to the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+      "publishedAt": "12/29 18:41",
+      "ts": 1798540860.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Alperen Şengün",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Luka Doncic: Cooks for 40-point double-double",
+      "summary": "Doncic dropped 40 points (13-26 FG, 6-16 3Pt, 8-10 FT), three rebounds, 10 assists and two steals across 35 minutes during Tuesday's 131-113 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/29 18:31",
+      "ts": 1798540260.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "LeBron James: Records triple-double in return",
       "summary": "James compiled 16 points (6-10 FG, 3-6 3Pt, 1-5 FT), 10 rebounds, 11 assists and three steals across 23 minutes during Tuesday's 128-85 win over the Kings. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
@@ -482,42 +578,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Matas Buzelis: Records double-double in loss",
-      "summary": "Buzelis closed with 14 points (7-17 FG, 0-8 3Pt, 0-1 FT), 10 rebounds, three assists and one steal in 32 minutes during Tuesday's 112-111 loss to Atlanta. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
-      "publishedAt": "12/29 16:28",
-      "ts": 1798532880.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Matas Buzelis",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Norman Powell: Hits for 17 points in loss",
-      "summary": "Powell ended with 17 points (6-16 FG, 3-7 3Pt, 2-3 FT), three rebounds and one block over 27 minutes during Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
-      "publishedAt": "12/29 16:27",
-      "ts": 1798532820.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Norman Powell",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -618,48 +678,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Scottie Barnes Resumes On-Court Work In Return From Knee Strain",
-      "summary": "Scottie Barnes has resumed on-court activities as he works his way back from a right knee strain, the Toronto Raptors announced on Monday. The Raptors will provide another update in one week as his return date has not yet been determined. Barnes has been out s",
-      "url": "https://basketball.realgm.com/wiretap/289133/Scottie-Barnes-Resumes-On-Court-Work-In-Return-From-Knee-Strain",
-      "publishedAt": "12/29 04:46",
-      "ts": 1798490807.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Scottie Barnes",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
-      "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
-      "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10",
-      "publishedAt": "12/29 04:33",
-      "ts": 1798490037.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Miller",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        },
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
       "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
@@ -681,23 +699,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "DeMar DeRozan, Nuggets Part Ways On Contract Release",
-      "summary": "DeMar DeRozan and the Denver Nuggets are parting ways through a contract release, sources told ESPN. The move ends DeRozan's time in Denver after 26 games. DeRozan had been away from the Nuggets since last week while the sides worked toward a separation. Denve",
-      "url": "https://basketball.realgm.com/wiretap/289131/DeMar-DeRozan-Nuggets-Part-Ways-On-Contract-Release",
-      "publishedAt": "12/29 03:16",
-      "ts": 1798485401.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 259
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",

@@ -8,10 +8,10 @@
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2026-12-30 14:42 (TST)",
+    "lastUpdated": "2026-12-30 15:09 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 10 進行中｜對戰比分同步：2026-12-30 14:42 (TST)",
-    "matchupsUpdatedAt": "2026-12-30 14:42 (TST)"
+    "statusNote": "Week 10 進行中｜對戰比分同步：2026-12-30 15:09 (TST)",
+    "matchupsUpdatedAt": "2026-12-30 15:09 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -10642,7 +10642,7 @@
     }
   ],
   "faPool": {
-    "updatedAt": "2026-12-30 11:56 (TST)",
+    "updatedAt": "2026-12-30 15:09 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -11643,7 +11643,7 @@
         "status": null,
         "availability": "FA",
         "rank": 208,
-        "pctRos": 7,
+        "pctRos": 6,
         "fgm": 3.4,
         "fga": 7.2,
         "fgPct": 0.477,
@@ -11988,7 +11988,7 @@
         "status": null,
         "availability": "W (Dec 30)",
         "rank": 228,
-        "pctRos": 18,
+        "pctRos": 17,
         "fgm": 3.4,
         "fga": 9.6,
         "fgPct": 0.351,
@@ -12057,7 +12057,7 @@
         "status": null,
         "availability": "FA",
         "rank": 232,
-        "pctRos": 6,
+        "pctRos": 7,
         "fgm": 3.7,
         "fga": 8.7,
         "fgPct": 0.425,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 11:58 (TST)",
+  "updatedAt": "2026-12-30 15:10 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -22827,7 +22827,7 @@
       "yahooId": "6353",
       "nbaTeam": "SAC",
       "positions": "PG,SG",
-      "status": "",
+      "status": "D",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,
