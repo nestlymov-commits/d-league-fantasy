@@ -1185,7 +1185,7 @@ def main() -> None:
                     content_errors.append("[sprint2a:zscore:per36] NaN rendered in Per-36 table")
             page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(200)
-            page.click('#marketSubTabSwitch button[data-mtab="schedule"]')
+            page.click('#marketSubSwitch button[data-msub="schedule"]')
             page.wait_for_timeout(220)
             if page.locator("#dvpMatrixPanel").count() == 0 or page.locator("#dvpMatrixPanel tbody tr").count() != 30:
                 content_errors.append("[sprint2a:dvp] missing #dvpMatrixPanel or != 30 rows")
