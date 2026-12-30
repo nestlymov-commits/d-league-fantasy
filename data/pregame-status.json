@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 15:10 (TST)",
+  "updatedAt": "2026-12-30 16:54 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -36,7 +36,7 @@
       "homeScore": null,
       "ts": 1798675200.0,
       "gameEnv": {
-        "overUnder": 219.5,
+        "overUnder": 220.5,
         "spread": -9.5,
         "absSpread": 9.5,
         "paceTier": "normal",
@@ -54,7 +54,7 @@
       "homeScore": null,
       "ts": 1798677000.0,
       "gameEnv": {
-        "overUnder": 220.5,
+        "overUnder": 221.5,
         "spread": -8.5,
         "absSpread": 8.5,
         "paceTier": "normal",
@@ -90,7 +90,7 @@
       "homeScore": null,
       "ts": 1798682400.0,
       "gameEnv": {
-        "overUnder": 219.5,
+        "overUnder": 218.5,
         "spread": -4.5,
         "absSpread": 4.5,
         "paceTier": "normal",
@@ -126,7 +126,7 @@
       "homeScore": null,
       "ts": 1798686000.0,
       "gameEnv": {
-        "overUnder": 219.5,
+        "overUnder": 220.5,
         "spread": 6.5,
         "absSpread": 6.5,
         "paceTier": "normal",
@@ -138,7 +138,7 @@
     "NOP": {
       "opponent": "DET",
       "isHome": false,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": -9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -147,7 +147,7 @@
     "DET": {
       "opponent": "NOP",
       "isHome": true,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": -9.5,
       "absSpread": 9.5,
       "paceTier": "normal",
@@ -156,7 +156,7 @@
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 220.5,
+      "overUnder": 221.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -165,7 +165,7 @@
     "TOR": {
       "opponent": "WAS",
       "isHome": true,
-      "overUnder": 220.5,
+      "overUnder": 221.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -192,7 +192,7 @@
     "PHI": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 219.5,
+      "overUnder": 218.5,
       "spread": -4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -201,7 +201,7 @@
     "PHX": {
       "opponent": "PHI",
       "isHome": true,
-      "overUnder": 219.5,
+      "overUnder": 218.5,
       "spread": -4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -228,7 +228,7 @@
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": 6.5,
       "absSpread": 6.5,
       "paceTier": "normal",
@@ -237,7 +237,7 @@
     "GSW": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": 6.5,
       "absSpread": 6.5,
       "paceTier": "normal",
@@ -4562,6 +4562,19 @@
         }
       ]
     },
+    "brandon ingram": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 19:15",
+          "title": "Brandon Ingram: Struggles with shot in loss",
+          "summary": "Ingram ended Tuesday's 120-118 loss to the Pacers with 18 points (7-19 FG, 0-4 3Pt, 4-4 FT), four rebounds, six assists and one block across 35 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861"
+        }
+      ]
+    },
     "alperen şengün": {
       "pregame": null,
       "news": [
@@ -4606,19 +4619,6 @@
           "title": "Julius Randle: Leads Nets in scoring Tuesday",
           "summary": "Randle notched 26 points (10-20 FG, 3-5 3Pt, 3-5 FT), six rebounds, four assists and two steals across 35 minutes during Tuesday's 132-118 loss to Portland. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/julius-randle-3574"
-        }
-      ]
-    },
-    "deni avdija": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 17:33",
-          "title": "Deni Avdija: Matches season high with 34 points",
-          "summary": "Avdija amassed 34 points (13-18 FG, 3-7 3Pt, 5-6 FT), nine rebounds, seven assists and one steal across 36 minutes during Tuesday's 132-118 win over the Nets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152"
         }
       ]
     },
