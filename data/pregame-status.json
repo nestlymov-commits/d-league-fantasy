@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 05:46 (TST)",
+  "updatedAt": "2026-12-31 06:30 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -36,9 +36,9 @@
       "homeScore": null,
       "ts": 1798675200.0,
       "gameEnv": {
-        "overUnder": 217.5,
-        "spread": -9.5,
-        "absSpread": 9.5,
+        "overUnder": 216.5,
+        "spread": -10.5,
+        "absSpread": 10.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -54,7 +54,7 @@
       "homeScore": null,
       "ts": 1798677000.0,
       "gameEnv": {
-        "overUnder": 217.5,
+        "overUnder": 218.5,
         "spread": -8.5,
         "absSpread": 8.5,
         "paceTier": "normal",
@@ -138,25 +138,25 @@
     "NOP": {
       "opponent": "DET",
       "isHome": false,
-      "overUnder": 217.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
+      "overUnder": 216.5,
+      "spread": -10.5,
+      "absSpread": 10.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "DET": {
       "opponent": "NOP",
       "isHome": true,
-      "overUnder": 217.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
+      "overUnder": 216.5,
+      "spread": -10.5,
+      "absSpread": 10.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 217.5,
+      "overUnder": 218.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -165,7 +165,7 @@
     "TOR": {
       "opponent": "WAS",
       "isHome": true,
-      "overUnder": 217.5,
+      "overUnder": 218.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -1495,15 +1495,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 117,
+    "totalInjuries": 119,
     "playingTodayInjuries": 50,
     "playingTodayRostered": 24,
-    "hoverIndexedPlayers": 132,
+    "hoverIndexedPlayers": 134,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
   },
   "injuries": [
+    {
+      "player": "Michael Porter Jr.",
+      "yahooId": "6025",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 64,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 06:08",
+      "ts": 1798668480.0,
+      "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
+    },
     {
       "player": "Tari Eason",
       "yahooId": "6707",
@@ -1663,22 +1679,6 @@
       "updatedAt": "12/31 01:12",
       "ts": 1798650720.0,
       "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
-    },
-    {
-      "player": "Michael Porter Jr.",
-      "yahooId": "6025",
-      "nbaTeam": "NOP",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 64,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 01:06",
-      "ts": 1798650360.0,
-      "comment": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit."
     },
     {
       "player": "Stephen Curry",
@@ -2305,6 +2305,54 @@
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
     },
     {
+      "player": "Darius Garland",
+      "yahooId": "6167",
+      "nbaTeam": "LAC",
+      "positions": "PG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 143,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 06:07",
+      "ts": 1798668420.0,
+      "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
+    },
+    {
+      "player": "Keaton Wagler",
+      "yahooId": "10585",
+      "nbaTeam": "LAC",
+      "positions": "SG",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 257,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/31 06:07",
+      "ts": 1798668420.0,
+      "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com."
+    },
+    {
+      "player": "Ryan Rollins",
+      "yahooId": "6734",
+      "nbaTeam": "MIL",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 144,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 05:53",
+      "ts": 1798667580.0,
+      "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+    },
+    {
       "player": "Rui Hachimura",
       "yahooId": "6171",
       "nbaTeam": "DEN",
@@ -2335,38 +2383,6 @@
       "updatedAt": "12/30 23:16",
       "ts": 1798643760.0,
       "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami."
-    },
-    {
-      "player": "Ryan Rollins",
-      "yahooId": "6734",
-      "nbaTeam": "MIL",
-      "positions": "PG,SG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 144,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/30 11:46",
-      "ts": 1798602360.0,
-      "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
-    },
-    {
-      "player": "Darius Garland",
-      "yahooId": "6167",
-      "nbaTeam": "LAC",
-      "positions": "PG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 143,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/30 06:50",
-      "ts": 1798584600.0,
-      "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
     },
     {
       "player": "Kon Knueppel",
@@ -2641,6 +2657,38 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Baba Miller",
+      "yahooId": "10623",
+      "nbaTeam": "LAC",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 295,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/31 06:10",
+      "ts": 1798668600.0,
+      "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers."
+    },
+    {
+      "player": "Kyle Kuzma",
+      "yahooId": "5840",
+      "nbaTeam": "MIL",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 251,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 05:51",
+      "ts": 1798667460.0,
+      "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+    },
+    {
       "player": "Derrick Jones Jr.",
       "yahooId": "5747",
       "nbaTeam": "DEN",
@@ -2751,22 +2799,6 @@
       "updatedAt": "12/30 13:19",
       "ts": 1798607940.0,
       "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports."
-    },
-    {
-      "player": "Kyle Kuzma",
-      "yahooId": "5840",
-      "nbaTeam": "MIL",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 251,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/30 11:46",
-      "ts": 1798602360.0,
-      "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
     },
     {
       "player": "Jaylen Clark",
@@ -3378,6 +3410,16 @@
     }
   ],
   "hoverByPlayer": {
+    "michael porter jr.": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 06:08",
+        "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
+      },
+      "news": []
+    },
     "tari eason": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3519,16 +3561,6 @@
         "playingToday": true,
         "updatedAt": "12/31 01:12",
         "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
-      },
-      "news": []
-    },
-    "michael porter jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 01:06",
-        "comment": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit."
       },
       "news": []
     },
@@ -3991,6 +4023,36 @@
       },
       "news": []
     },
+    "darius garland": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 06:07",
+        "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
+      },
+      "news": []
+    },
+    "keaton wagler": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/31 06:07",
+        "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com."
+      },
+      "news": []
+    },
+    "ryan rollins": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 05:53",
+        "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+      },
+      "news": []
+    },
     "rui hachimura": {
       "pregame": {
         "status": "Out",
@@ -4027,26 +4089,6 @@
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
         }
       ]
-    },
-    "ryan rollins": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/30 11:46",
-        "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
-      },
-      "news": []
-    },
-    "darius garland": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/30 06:50",
-        "comment": "Garland (ankle) has been ruled out for Tuesday's game at Indiana."
-      },
-      "news": []
     },
     "kon knueppel": {
       "pregame": {
@@ -4245,6 +4287,26 @@
       },
       "news": []
     },
+    "baba miller": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/31 06:10",
+        "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers."
+      },
+      "news": []
+    },
+    "kyle kuzma": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 05:51",
+        "comment": "Kuzma (right external oblique muscle strain) is out for Thursday's game against the Hawks."
+      },
+      "news": []
+    },
     "derrick jones jr.": {
       "pregame": {
         "status": "Out",
@@ -4312,16 +4374,6 @@
         "playingToday": false,
         "updatedAt": "12/30 13:19",
         "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports."
-      },
-      "news": []
-    },
-    "kyle kuzma": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/30 11:46",
-        "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
       },
       "news": []
     },
