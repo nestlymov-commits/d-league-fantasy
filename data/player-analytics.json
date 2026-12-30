@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 17:54 (TST)",
+  "updatedAt": "2026-12-30 20:59 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -16241,12 +16241,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 0.4,
-        "mpgAccel": 2.0,
+        "mpgSlope7": 0.6,
+        "mpgAccel": 2.2,
         "roleTrend": "surge",
         "fgaPerMin": 0.347,
         "usgProxy": 0.437,
-        "usgDelta7": 0.113
+        "usgDelta7": 0.107
       },
       "fgm": 3.1,
       "fga": 6.1,
@@ -16961,12 +16961,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -1.8,
-        "mpgAccel": -0.2,
+        "mpgSlope7": -2.1,
+        "mpgAccel": -0.5,
         "roleTrend": "dropping",
         "fgaPerMin": 0.294,
         "usgProxy": 0.405,
-        "usgDelta7": -0.103
+        "usgDelta7": -0.098
       },
       "fgm": 2.4,
       "fga": 6.5,

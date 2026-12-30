@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 20:53 (TST)",
+  "updatedAt": "2026-12-30 20:59 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -90,7 +90,7 @@
       "homeScore": null,
       "ts": 1798682400.0,
       "gameEnv": {
-        "overUnder": 218.5,
+        "overUnder": 219.5,
         "spread": -3.5,
         "absSpread": 3.5,
         "paceTier": "normal",
@@ -126,7 +126,7 @@
       "homeScore": null,
       "ts": 1798686000.0,
       "gameEnv": {
-        "overUnder": 220.5,
+        "overUnder": 222.5,
         "spread": 7.5,
         "absSpread": 7.5,
         "paceTier": "normal",
@@ -192,7 +192,7 @@
     "PHI": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 218.5,
+      "overUnder": 219.5,
       "spread": -3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
@@ -201,7 +201,7 @@
     "PHX": {
       "opponent": "PHI",
       "isHome": true,
-      "overUnder": 218.5,
+      "overUnder": 219.5,
       "spread": -3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
@@ -228,7 +228,7 @@
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
-      "overUnder": 220.5,
+      "overUnder": 222.5,
       "spread": 7.5,
       "absSpread": 7.5,
       "paceTier": "normal",
@@ -237,7 +237,7 @@
     "GSW": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 220.5,
+      "overUnder": 222.5,
       "spread": 7.5,
       "absSpread": 7.5,
       "paceTier": "normal",
