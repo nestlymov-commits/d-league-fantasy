@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 04:55 (TST)",
+  "updatedAt": "2026-12-31 05:46 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -235,60 +235,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Caleb Wilson: Remains limited off bench",
-      "summary": "Wilson ended with eight points (3-11 FG, 2-4 3Pt), four rebounds, two assists, one block and one steal in 19 minutes during Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
-      "publishedAt": "12/30 19:28",
-      "ts": 1798630080.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Caleb Wilson",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cameron Boozer: Held to two points in loss",
-      "summary": "Boozer finished with two points (0-4 FG, 2-2 FT), three rebounds and five assists over 25 minutes during Tuesday's 123-104 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
-      "publishedAt": "12/30 19:25",
-      "ts": 1798629900.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Cameron Boozer",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Klay Thompson: Drains four triples, swats three shots",
-      "summary": "Thompson accumulated 13 points (4-9 FG, 4-8 3Pt, 1-1 FT), one rebound, one assist and three blocks over 26 minutes during Tuesday's 115-99 loss to the Mavericks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
-      "publishedAt": "12/30 17:57",
-      "ts": 1798624620.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Klay Thompson",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
       "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
@@ -486,6 +432,60 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Fred VanVleet: Ruled out Wednesday",
+      "summary": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/fred-vanvleet-3935",
+      "publishedAt": "12/30 09:24",
+      "ts": 1798593840.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Fred VanVleet",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Alperen Sengun: Listed as questionable Wednesday",
+      "summary": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+      "publishedAt": "12/30 09:22",
+      "ts": 1798593720.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Alperen Şengün",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kevin Durant: Ruled out Wednesday",
+      "summary": "Durant (rest) is out for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
+      "publishedAt": "12/30 09:20",
+      "ts": 1798593600.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kevin Durant",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"

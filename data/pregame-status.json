@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 04:43 (TST)",
+  "updatedAt": "2026-12-31 05:46 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -54,7 +54,7 @@
       "homeScore": null,
       "ts": 1798677000.0,
       "gameEnv": {
-        "overUnder": 218.5,
+        "overUnder": 217.5,
         "spread": -8.5,
         "absSpread": 8.5,
         "paceTier": "normal",
@@ -126,9 +126,9 @@
       "homeScore": null,
       "ts": 1798686000.0,
       "gameEnv": {
-        "overUnder": 222.5,
-        "spread": 8.5,
-        "absSpread": 8.5,
+        "overUnder": 219.5,
+        "spread": 4.5,
+        "absSpread": 4.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -156,7 +156,7 @@
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 218.5,
+      "overUnder": 217.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -165,7 +165,7 @@
     "TOR": {
       "opponent": "WAS",
       "isHome": true,
-      "overUnder": 218.5,
+      "overUnder": 217.5,
       "spread": -8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -228,18 +228,18 @@
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
-      "overUnder": 222.5,
-      "spread": 8.5,
-      "absSpread": 8.5,
+      "overUnder": 219.5,
+      "spread": 4.5,
+      "absSpread": 4.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "GSW": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 222.5,
-      "spread": 8.5,
-      "absSpread": 8.5,
+      "overUnder": 219.5,
+      "spread": 4.5,
+      "absSpread": 4.5,
       "paceTier": "normal",
       "blowoutRisk": false
     }
@@ -938,6 +938,27 @@
       ]
     },
     "PHI": {
+      "PG": [
+        "Tyrese Maxey",
+        "Anfernee Simons",
+        "VJ Edgecombe",
+        "Kentavious Caldwell-Pope",
+        "Labaron Philon Jr."
+      ],
+      "SG": [
+        "VJ Edgecombe",
+        "Kentavious Caldwell-Pope",
+        "Anfernee Simons",
+        "Jaylen Brown",
+        "Labaron Philon Jr."
+      ],
+      "SF": [
+        "Jaylen Brown",
+        "Dean Wade",
+        "Kentavious Caldwell-Pope",
+        "LeBron James",
+        "Jabari Walker"
+      ],
       "PF": [
         "LeBron James",
         "Dominick Barlow",
@@ -1474,15 +1495,79 @@
     ]
   },
   "summary": {
-    "totalInjuries": 114,
-    "playingTodayInjuries": 47,
-    "playingTodayRostered": 21,
+    "totalInjuries": 117,
+    "playingTodayInjuries": 50,
+    "playingTodayRostered": 24,
     "hoverIndexedPlayers": 132,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
   },
   "injuries": [
+    {
+      "player": "Tari Eason",
+      "yahooId": "6707",
+      "nbaTeam": "HOU",
+      "positions": "SG,SF,PF",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 81,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 05:26",
+      "ts": 1798665960.0,
+      "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors."
+    },
+    {
+      "player": "Fred VanVleet",
+      "yahooId": "5727",
+      "nbaTeam": "HOU",
+      "positions": "PG",
+      "owner": "我只有七塊錢",
+      "teamId": 8,
+      "isAvailable": false,
+      "rank": 58,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 05:23",
+      "ts": 1798665780.0,
+      "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
+    },
+    {
+      "player": "Alperen Şengün",
+      "yahooId": "6558",
+      "nbaTeam": "HOU",
+      "positions": "PF,C",
+      "owner": "Booker能吧",
+      "teamId": 3,
+      "isAvailable": false,
+      "rank": 17,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 05:21",
+      "ts": 1798665660.0,
+      "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors."
+    },
+    {
+      "player": "Kevin Durant",
+      "yahooId": "4244",
+      "nbaTeam": "HOU",
+      "positions": "SG,SF,PF",
+      "owner": "會長Jason🔩",
+      "teamId": 1,
+      "isAvailable": false,
+      "rank": 43,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 05:19",
+      "ts": 1798665540.0,
+      "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
+    },
     {
       "player": "Joel Embiid",
       "yahooId": "5294",
@@ -1594,22 +1679,6 @@
       "updatedAt": "12/31 01:06",
       "ts": 1798650360.0,
       "comment": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit."
-    },
-    {
-      "player": "Tari Eason",
-      "yahooId": "6707",
-      "nbaTeam": "HOU",
-      "positions": "SG,SF,PF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 81,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 14:24",
-      "ts": 1798611840.0,
-      "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports."
     },
     {
       "player": "Stephen Curry",
@@ -1831,9 +1900,9 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/31 04:33",
-      "ts": 1798662780.0,
-      "comment": "Payton (ankle) is available for Tuesday's game against Dallas."
+      "updatedAt": "12/31 04:34",
+      "ts": 1798662840.0,
+      "comment": "Payton (knee) is questionable for Wednesday's game against Houston."
     },
     {
       "player": "Draymond Green",
@@ -3309,6 +3378,73 @@
     }
   ],
   "hoverByPlayer": {
+    "tari eason": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 05:26",
+        "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors."
+      },
+      "news": []
+    },
+    "fred vanvleet": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 05:23",
+        "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 09:24",
+          "title": "Fred VanVleet: Ruled out Wednesday",
+          "summary": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/fred-vanvleet-3935"
+        }
+      ]
+    },
+    "alperen şengün": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 05:21",
+        "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 09:22",
+          "title": "Alperen Sengun: Listed as questionable Wednesday",
+          "summary": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404"
+        }
+      ]
+    },
+    "kevin durant": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 05:19",
+        "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 09:20",
+          "title": "Kevin Durant: Ruled out Wednesday",
+          "summary": "Durant (rest) is out for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811"
+        }
+      ]
+    },
     "joel embiid": {
       "pregame": {
         "status": "Out",
@@ -3374,16 +3510,7 @@
         "updatedAt": "12/31 01:50",
         "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 17:50",
-          "title": "Kyshawn George: Out for third straight game",
-          "summary": "George (groin) has been ruled out for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
-        }
-      ]
+      "news": []
     },
     "saddiq bey": {
       "pregame": {
@@ -3402,16 +3529,6 @@
         "playingToday": true,
         "updatedAt": "12/31 01:06",
         "comment": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit."
-      },
-      "news": []
-    },
-    "tari eason": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 14:24",
-        "comment": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports."
       },
       "news": []
     },
@@ -3584,8 +3701,8 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/31 04:33",
-        "comment": "Payton (ankle) is available for Tuesday's game against Dallas."
+        "updatedAt": "12/31 04:34",
+        "comment": "Payton (knee) is questionable for Wednesday's game against Houston."
       },
       "news": []
     },
@@ -4623,48 +4740,17 @@
         }
       ]
     },
-    "caleb wilson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 19:28",
-          "title": "Caleb Wilson: Remains limited off bench",
-          "summary": "Wilson ended with eight points (3-11 FG, 2-4 3Pt), four rebounds, two assists, one block and one steal in 19 minutes during Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926"
-        }
-      ]
-    },
-    "cameron boozer": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 19:25",
-          "title": "Cameron Boozer: Held to two points in loss",
-          "summary": "Boozer finished with two points (0-4 FG, 2-2 FT), three rebounds and five assists over 25 minutes during Tuesday's 123-104 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923"
-        }
-      ]
-    },
-    "klay thompson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 17:57",
-          "title": "Klay Thompson: Drains four triples, swats three shots",
-          "summary": "Thompson accumulated 13 points (4-9 FG, 4-8 3Pt, 1-1 FT), one rebound, one assist and three blocks over 26 minutes during Tuesday's 115-99 loss to the Mavericks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197"
-        }
-      ]
-    },
     "jaylen brown": {
       "pregame": null,
       "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 20:09",
+          "title": "Jaylen Brown: Absent from injury report",
+          "summary": "Brown (hamstring) is not on the injury report for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894"
+        },
         {
           "category": "injury",
           "source": "RealGM",
@@ -4672,14 +4758,6 @@
           "title": "Jaylen Brown Misses Sixers' Win Over Kings Due To Injury Management",
           "summary": "Jaylen Brown missed the Philadelphia 76ers' 128-85 win over the Sacramento Kings on Tuesday night due to left hamstring injury management. Brown has now missed 12 games on the year, including eight straight games earlier in the season with a left hamstring inj",
           "url": "https://basketball.realgm.com/wiretap/289154/Jaylen-Brown-Misses-Sixers-Win-Over-Kings-Due-To-Injury-Management"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 09:33",
-          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
         }
       ]
     },
