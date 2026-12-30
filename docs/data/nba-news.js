@@ -1,15 +1,32 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-30 22:12 (TST)",
+  "updatedAt": "2026-12-30 23:03 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 33,
-  "faHits": 4,
+  "totalItems": 38,
+  "rosteredHits": 31,
+  "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Karim Lopez To Undergo Hamstring Surgery",
+      "summary": "Memphis Grizzlies rookie forward Karim Lopez is set to undergo hamstring surgery. A timeline for Lopez to return will be determined after the surgery. Lopez was injured in a G League game on December 9. He's attempted to rehab the injury since, but surgery was",
+      "url": "https://basketball.realgm.com/wiretap/289158/Karim-Lopez-To-Undergo-Hamstring-Surgery",
+      "publishedAt": "12/30 21:42",
+      "ts": 1798638171.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Karim Lopez",
+          "status": "fa",
+          "rank": 441
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Warriors Felt Anthony Davis' Price Had Dropped Enough To Make Trade Now",
@@ -660,29 +677,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Jalen Johnson To Be Re-Evaluated In 7-10 Days With Sprained Left Ankle",
-      "summary": "Jalen Johnson will be re-evaluated in 7-10 days as he recovers from a sprained left ankle, the Atlanta Hawks announced on Monday. Johnson, who was injured on December 12, has progressed to on-court activities. The team also announced that Aaron Wiggins will be",
-      "url": "https://basketball.realgm.com/wiretap/289136/Jalen-Johnson-To-Be-Re-Evaluated-In-7-10-Days-With-Sprained-Left-Ankle",
-      "publishedAt": "12/29 13:45",
-      "ts": 1798523138.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Johnson",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        },
-        {
-          "player": "Aaron Wiggins",
-          "status": "fa",
-          "rank": 157
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
       "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
@@ -789,24 +783,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
-      "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
-      "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/",
-      "publishedAt": "12/27 00:27",
-      "ts": 1798302444.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
