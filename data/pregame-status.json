@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 20:59 (TST)",
+  "updatedAt": "2026-12-30 22:52 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -37,8 +37,8 @@
       "ts": 1798675200.0,
       "gameEnv": {
         "overUnder": 219.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
+        "spread": -9.5,
+        "absSpread": 9.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -54,9 +54,9 @@
       "homeScore": null,
       "ts": 1798677000.0,
       "gameEnv": {
-        "overUnder": 220.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
+        "overUnder": 219.5,
+        "spread": -7.5,
+        "absSpread": 7.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -72,11 +72,11 @@
       "homeScore": null,
       "ts": 1798678800.0,
       "gameEnv": {
-        "overUnder": 224.5,
-        "spread": 11.5,
-        "absSpread": 11.5,
+        "overUnder": 225.5,
+        "spread": 12.5,
+        "absSpread": 12.5,
         "paceTier": "normal",
-        "blowoutRisk": false
+        "blowoutRisk": true
       }
     },
     {
@@ -109,8 +109,8 @@
       "ts": 1798682400.0,
       "gameEnv": {
         "overUnder": 226.5,
-        "spread": 5.5,
-        "absSpread": 5.5,
+        "spread": 4.5,
+        "absSpread": 4.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -126,7 +126,7 @@
       "homeScore": null,
       "ts": 1798686000.0,
       "gameEnv": {
-        "overUnder": 222.5,
+        "overUnder": 221.5,
         "spread": 7.5,
         "absSpread": 7.5,
         "paceTier": "normal",
@@ -139,8 +139,8 @@
       "opponent": "DET",
       "isHome": false,
       "overUnder": 219.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -148,46 +148,46 @@
       "opponent": "NOP",
       "isHome": true,
       "overUnder": 219.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 220.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 219.5,
+      "spread": -7.5,
+      "absSpread": 7.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "TOR": {
       "opponent": "WAS",
       "isHome": true,
-      "overUnder": 220.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 219.5,
+      "spread": -7.5,
+      "absSpread": 7.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "BOS": {
       "opponent": "CHI",
       "isHome": false,
-      "overUnder": 224.5,
-      "spread": 11.5,
-      "absSpread": 11.5,
+      "overUnder": 225.5,
+      "spread": 12.5,
+      "absSpread": 12.5,
       "paceTier": "normal",
-      "blowoutRisk": false
+      "blowoutRisk": true
     },
     "CHI": {
       "opponent": "BOS",
       "isHome": true,
-      "overUnder": 224.5,
-      "spread": 11.5,
-      "absSpread": 11.5,
+      "overUnder": 225.5,
+      "spread": 12.5,
+      "absSpread": 12.5,
       "paceTier": "normal",
-      "blowoutRisk": false
+      "blowoutRisk": true
     },
     "PHI": {
       "opponent": "PHX",
@@ -211,8 +211,8 @@
       "opponent": "UTA",
       "isHome": false,
       "overUnder": 226.5,
-      "spread": 5.5,
-      "absSpread": 5.5,
+      "spread": 4.5,
+      "absSpread": 4.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -220,15 +220,15 @@
       "opponent": "NYK",
       "isHome": true,
       "overUnder": 226.5,
-      "spread": 5.5,
-      "absSpread": 5.5,
+      "spread": 4.5,
+      "absSpread": 4.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
-      "overUnder": 222.5,
+      "overUnder": 221.5,
       "spread": 7.5,
       "absSpread": 7.5,
       "paceTier": "normal",
@@ -237,7 +237,7 @@
     "GSW": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 222.5,
+      "overUnder": 221.5,
       "spread": 7.5,
       "absSpread": 7.5,
       "paceTier": "normal",
@@ -3256,18 +3256,18 @@
         {
           "category": "transaction",
           "source": "RealGM",
-          "publishedAt": "12/30 14:00",
-          "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
-          "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
-          "url": "https://basketball.realgm.com/wiretap/289155/Warriors-Give-Wizards-Time-To-Find-Third-Team-In-Anthony-Davis-Trade"
+          "publishedAt": "12/30 21:11",
+          "title": "Warriors Felt Anthony Davis' Price Had Dropped Enough To Make Trade Now",
+          "summary": "Mike Dunleavy Jr. and the Golden State Warriors traded for Anthony Davis now because they believed the Washington Wizards' asking price had fallen far enough and their own struggles called for a move, team sources told ESPN's Anthony Slater. The Warriors have ",
+          "url": "https://basketball.realgm.com/wiretap/289157/Warriors-Felt-Anthony-Davis-Price-Had-Dropped-Enough-To-Make-Trade-Now"
         },
         {
           "category": "transaction",
           "source": "RealGM",
-          "publishedAt": "12/30 12:13",
-          "title": "Anthony Davis, Warriors Still Have To Negotiate Extension After Trade",
-          "summary": "Anthony Davis would prefer to decline his $62.8 million player option for 2027-28 following his trade to the Golden State Warriors and sign a multi-year extension. However, the Warriors and Davis did not negotiate an extension before the deal with the Washingt",
-          "url": "https://basketball.realgm.com/wiretap/289150/Anthony-Davis-Warriors-Still-Have-To-Negotiate-Extension-After-Trade"
+          "publishedAt": "12/30 14:00",
+          "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
+          "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
+          "url": "https://basketball.realgm.com/wiretap/289155/Warriors-Give-Wizards-Time-To-Find-Third-Team-In-Anthony-Davis-Trade"
         }
       ]
     },
@@ -3521,18 +3521,18 @@
         {
           "category": "transaction",
           "source": "RealGM",
-          "publishedAt": "12/30 11:48",
-          "title": "Wizards Open To Keeping Draymond Green If No Third Team Joins Trade",
-          "summary": "The Washington Wizards are interested in keeping Draymond Green if they cannot find another team to join their Anthony Davis trade with the Golden State Warriors, sources told The Stein Line. Washington believes Green could be a valuable mentor for its young p",
-          "url": "https://basketball.realgm.com/wiretap/289148/Wizards-Open-To-Keeping-Draymond-Green-If-No-Third-Team-Joins-Trade"
+          "publishedAt": "12/30 20:45",
+          "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
+          "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
+          "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
         },
         {
           "category": "transaction",
           "source": "RealGM",
-          "publishedAt": "12/30 11:45",
-          "title": "Draymond Green Expected To Receive Interest From Lakers, Pistons, 76ers, Celtics If Bought Out",
-          "summary": "Draymond Green is expected to draw interest from the Los Angeles Lakers, Detroit Pistons, Philadelphia 76ers and Boston Celtics if he reaches the buyout market. Green was traded by the Golden State Warriors to the Washington Wizards as part of the Anthony Davi",
-          "url": "https://basketball.realgm.com/wiretap/289147/Draymond-Green-Expected-To-Receive-Interest-From-Lakers-Pistons-76ers-Celtics-If-Bought-Out"
+          "publishedAt": "12/30 11:48",
+          "title": "Wizards Open To Keeping Draymond Green If No Third Team Joins Trade",
+          "summary": "The Washington Wizards are interested in keeping Draymond Green if they cannot find another team to join their Anthony Davis trade with the Golden State Warriors, sources told The Stein Line. Washington believes Green could be a valuable mentor for its young p",
+          "url": "https://basketball.realgm.com/wiretap/289148/Wizards-Open-To-Keeping-Draymond-Green-If-No-Third-Team-Joins-Trade"
         }
       ]
     },
@@ -3761,16 +3761,7 @@
         "updatedAt": "12/29 05:23",
         "comment": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 05:19",
-          "title": "Jonathan Kuminga Expected To Miss 3-4 Weeks With Shoulder Sprain",
-          "summary": "Jonathan Kuminga is expected to be sidelined for three to four weeks with a sprained AC joint in his right shoulder, sources told ESPN. The injury leaves the Minnesota Timberwolves without one of their forwards as they deal with other absences. Kuminga ran int",
-          "url": "https://basketball.realgm.com/wiretap/289134/Jonathan-Kuminga-Expected-To-Miss-3-4-Weeks-With-Shoulder-Sprain"
-        }
-      ]
+      "news": []
     },
     "jaime jaquez jr.": {
       "pregame": {
@@ -4350,6 +4341,27 @@
       },
       "news": []
     },
+    "lebron james": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/30 20:45",
+          "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
+          "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
+          "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        }
+      ]
+    },
     "cooper flagg": {
       "pregame": null,
       "news": [
@@ -4462,27 +4474,6 @@
           "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
           "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
-        }
-      ]
-    },
-    "lebron james": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/27 00:27",
-          "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
-          "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/"
         }
       ]
     },
