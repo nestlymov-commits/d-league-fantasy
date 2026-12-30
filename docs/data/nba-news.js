@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-30 15:10 (TST)",
+  "updatedAt": "2026-12-30 15:23 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -494,6 +494,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Brandon Ingram: Struggles with shot in loss",
+      "summary": "Ingram ended Tuesday's 120-118 loss to the Pacers with 18 points (7-19 FG, 0-4 3Pt, 4-4 FT), four rebounds, six assists and one block across 35 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
+      "publishedAt": "12/29 19:15",
+      "ts": 1798542900.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Ingram",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Alperen Sengun: Scores team-high 28 points in loss",
       "summary": "Sengun provided 28 points (8-13 FG, 1-2 3Pt, 11-12 FT), eight rebounds, six assists and one steal across 38 minutes during Tuesday's 131-113 loss to the Lakers. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
@@ -560,24 +578,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Deni Avdija: Matches season high with 34 points",
-      "summary": "Avdija amassed 34 points (13-18 FG, 3-7 3Pt, 5-6 FT), nine rebounds, seven assists and one steal across 36 minutes during Tuesday's 132-118 win over the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
-      "publishedAt": "12/29 17:33",
-      "ts": 1798536780.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Deni Avdija",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
