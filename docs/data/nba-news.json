@@ -1,14 +1,90 @@
 {
-  "updatedAt": "2026-12-30 12:05 (TST)",
+  "updatedAt": "2026-12-30 13:09 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 37,
-  "rosteredHits": 28,
+  "totalItems": 39,
+  "rosteredHits": 32,
   "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Anthony Davis, Warriors Still Have To Negotiate Extension After Trade",
+      "summary": "Anthony Davis would prefer to decline his $62.8 million player option for 2027-28 following his trade to the Golden State Warriors and sign a multi-year extension. However, the Warriors and Davis did not negotiate an extension before the deal with the Washingt",
+      "url": "https://basketball.realgm.com/wiretap/289150/Anthony-Davis-Warriors-Still-Have-To-Negotiate-Extension-After-Trade",
+      "publishedAt": "12/30 12:13",
+      "ts": 1798603983.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Anthony Davis Was Open To Trade To Warriors, Hawks, Suns, 76ers",
+      "summary": "Anthony Davis was open to being traded to the Golden State Warriors, Atlanta Hawks, Phoenix Suns or Philadelphia 76ers before the Washington Wizards agreed to a deal on Tuesday, sources told The Stein Line. Golden State was the only team in that group prepared",
+      "url": "https://basketball.realgm.com/wiretap/289149/Anthony-Davis-Was-Open-To-Trade-To-Warriors-Hawks-Suns-76ers",
+      "publishedAt": "12/30 11:52",
+      "ts": 1798602771.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Wizards Open To Keeping Draymond Green If No Third Team Joins Trade",
+      "summary": "The Washington Wizards are interested in keeping Draymond Green if they cannot find another team to join their Anthony Davis trade with the Golden State Warriors, sources told The Stein Line. Washington believes Green could be a valuable mentor for its young p",
+      "url": "https://basketball.realgm.com/wiretap/289148/Wizards-Open-To-Keeping-Draymond-Green-If-No-Third-Team-Joins-Trade",
+      "publishedAt": "12/30 11:48",
+      "ts": 1798602539.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Draymond Green Expected To Receive Interest From Lakers, Pistons, 76ers, Celtics If Bought Out",
+      "summary": "Draymond Green is expected to draw interest from the Los Angeles Lakers, Detroit Pistons, Philadelphia 76ers and Boston Celtics if he reaches the buyout market. Green was traded by the Golden State Warriors to the Washington Wizards as part of the Anthony Davi",
+      "url": "https://basketball.realgm.com/wiretap/289147/Draymond-Green-Expected-To-Receive-Interest-From-Lakers-Pistons-76ers-Celtics-If-Bought-Out",
+      "publishedAt": "12/30 11:45",
+      "ts": 1798602303.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
@@ -339,83 +415,90 @@
     },
     {
       "source": "Rotowire",
-      "title": "Victor Wembanyama: Racks up seven blocks in win",
-      "summary": "Wembanyama finished Tuesday's 123-104 win over Memphis with 25 points (8-16 FG, 3-8 3Pt, 6-8 FT), nine rebounds, seven blocks and four assists across 28 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/29 15:59",
-      "ts": 1798531140.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cedric Coward: Scores team-high 19 points in defeat",
-      "summary": "Coward registered 19 points (7-15 FG, 1-6 3Pt, 4-6 FT), six rebounds, four assists and two steals across 34 minutes during Tuesday's 123-104 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
-      "publishedAt": "12/29 15:56",
-      "ts": 1798530960.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Cedric Coward",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kevin Porter: Paces Orlando in blowout loss",
-      "summary": "Porter posted 19 points (7-13 FG, 0-2 3Pt, 5-8 FT), four assists and three rebounds across 24 minutes in Tuesday's 102-79 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kevin-porter-4773",
-      "publishedAt": "12/29 15:47",
-      "ts": 1798530420.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Josh Giddey: Triple-doubles in defeat",
-      "summary": "Giddey recorded 15 points (6-10 FG, 2-4 3Pt, 1-1 FT), 12 assists, 11 rebounds and one block across 30 minutes in Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
-      "publishedAt": "12/29 15:40",
-      "ts": 1798530000.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Josh Giddey",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Pascal Siakam: Drops 26 points in comeback win",
-      "summary": "Siakam notched 26 points (11-16 FG, 2-3 3Pt, 2-2 FT), three rebounds and three assists across 33 minutes during Tuesday's 120-118 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
-      "publishedAt": "12/29 15:40",
-      "ts": 1798530000.0,
+      "title": "Matas Buzelis: Records double-double in loss",
+      "summary": "Buzelis closed with 14 points (7-17 FG, 0-8 3Pt, 0-1 FT), 10 rebounds, three assists and one steal in 32 minutes during Tuesday's 112-111 loss to Atlanta. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
+      "publishedAt": "12/29 16:28",
+      "ts": 1798532880.0,
       "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Pascal Siakam",
+          "player": "Matas Buzelis",
           "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Norman Powell: Hits for 17 points in loss",
+      "summary": "Powell ended with 17 points (6-16 FG, 3-7 3Pt, 2-3 FT), three rebounds and one block over 27 minutes during Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
+      "publishedAt": "12/29 16:27",
+      "ts": 1798532820.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Norman Powell",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cooper Flagg: Another historic performance Tuesday",
+      "summary": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "publishedAt": "12/29 16:27",
+      "ts": 1798532820.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Onyeka Okongwu: Logs 15/8 line in victory",
+      "summary": "Okongwu chipped in 15 points (5-14 FG, 2-6 3Pt, 3-4 FT), eight rebounds, one block and one steal in 29 minutes during Tuesday's 112-111 victory over Chicago. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
+      "publishedAt": "12/29 16:22",
+      "ts": 1798532520.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Onyeka Okongwu",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Nickeil Alexander-Walker: Scores team-high 28 points",
+      "summary": "Alexander-Walker totaled 28 points (7-22 FG, 6-15 3Pt, 8-10 FT), three rebounds, three assists, two blocks and one steal across 32 minutes during Tuesday's 112-111 win over Chicago. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
+      "publishedAt": "12/29 16:20",
+      "ts": 1798532400.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Nickeil Alexander-Walker",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -664,35 +747,6 @@
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "NBA Net Rating Rankings, Week 10: Celtics, Spurs Tied For No. 1; Nuggets Jump 10 Spots",
-      "summary": "The Denver Nuggets posted the biggest gain in Net Rating over the past week, improving from -1.0 to +2.2 and climbing from No. 20 to No. 10. The Charlotte Hornets improved from -5.4 to -3.5, while the Orlando Magic went from -0.3 to +1.4. The Boston Celtics an",
-      "url": "https://basketball.realgm.com/wiretap/289129/NBA-Net-Rating-Rankings-Week-10-Celtics-Spurs-Tied-For-No-1;-Nuggets-Jump-10-Spots",
-      "publishedAt": "12/28 22:49",
-      "ts": 1798469376.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "Stephen Curry To Undergo MRI On Hyperextended Right Knee",
-      "summary": "Golden State Warriors star Stephen Curry will undergo an MRI on his hyperextended right knee and will sit out Monday night's game in Phoenix. Curry was hurt late in Sunday's 105-104 win over the Minnesota Timberwolves but returned to finish the game. With the ",
-      "url": "https://basketball.realgm.com/wiretap/289127/Stephen-Curry-To-Undergo-MRI-On-Hyperextended-Right-Knee",
-      "publishedAt": "12/28 21:57",
-      "ts": 1798466269.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "NBA rumors: Knicks target backup center, Warriors' waiting game, plus latest on DeMar DeRozan's Nuggets future",
       "summary": "Here's what's going on around the league on Sunday, Dec. 27",
@@ -721,33 +775,34 @@
       "scope": "nba"
     },
     {
-      "source": "RealGM",
-      "title": "Dereck Lively II On Track For January Return",
-      "summary": "Dereck Lively II could make his return to the Dallas Mavericks lineup sometime in January, according to Marc Stein of The Stein Line. Lively, who was cleared for scrimmages last week, was assigned to the Mavs' G League affiliate on Sunday. Lively has not playe",
-      "url": "https://basketball.realgm.com/wiretap/289126/Dereck-Lively-II-On-Track-For-January-Return",
-      "publishedAt": "12/28 14:01",
-      "ts": 1798437690.0,
+      "source": "CBS Sports",
+      "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
+      "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
+      "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
+      "publishedAt": "12/27 02:26",
+      "ts": 1798309608.0,
       "category": "transaction",
       "matchedPlayers": [
         {
-          "player": "Dereck Lively II",
-          "status": "fa",
-          "rank": 726
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
-      "scope": "fa"
+      "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Jazz Not 'Discouraging' Trade Discussions Involving Lauri Markkanen",
-      "summary": "The Utah Jazz are not actively \"discouraging\" trade discussions involving Lauri Markkanen, sources told Marc Stein of The Stein Line. Stein adds that the Jazz have also yet to officially open up trade talks for Markkanen. Markkanen has missed time this season ",
-      "url": "https://basketball.realgm.com/wiretap/289125/Jazz-Not-Discouraging-Trade-Discussions-Involving-Lauri-Markkanen",
-      "publishedAt": "12/28 13:53",
-      "ts": 1798437237.0,
-      "category": "injury",
+      "source": "CBS Sports",
+      "title": "LeBron James, Bronny make history in first NBA matchup against each other: 'It felt like the backyard'",
+      "summary": "The James duo played alongside one another with the Lakers, but now they're on opposing teams",
+      "url": "https://www.cbssports.com/nba/news/lebron-james-bronny-first-nba-matchup-lakers-76ers/",
+      "publishedAt": "12/27 00:27",
+      "ts": 1798302444.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Lauri Markkanen",
+          "player": "LeBron James",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
