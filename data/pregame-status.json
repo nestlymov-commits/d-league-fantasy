@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 00:46 (TST)",
+  "updatedAt": "2026-12-31 02:49 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -36,9 +36,9 @@
       "homeScore": null,
       "ts": 1798675200.0,
       "gameEnv": {
-        "overUnder": 219.5,
-        "spread": -8.5,
-        "absSpread": 8.5,
+        "overUnder": 218.5,
+        "spread": -9.5,
+        "absSpread": 9.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -54,9 +54,9 @@
       "homeScore": null,
       "ts": 1798677000.0,
       "gameEnv": {
-        "overUnder": 218.5,
-        "spread": -7.5,
-        "absSpread": 7.5,
+        "overUnder": 217.5,
+        "spread": -8.5,
+        "absSpread": 8.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -90,7 +90,7 @@
       "homeScore": null,
       "ts": 1798682400.0,
       "gameEnv": {
-        "overUnder": 221.5,
+        "overUnder": 222.5,
         "spread": -3.5,
         "absSpread": 3.5,
         "paceTier": "normal",
@@ -126,7 +126,7 @@
       "homeScore": null,
       "ts": 1798686000.0,
       "gameEnv": {
-        "overUnder": 222.5,
+        "overUnder": 223.5,
         "spread": 8.5,
         "absSpread": 8.5,
         "paceTier": "normal",
@@ -138,36 +138,36 @@
     "NOP": {
       "opponent": "DET",
       "isHome": false,
-      "overUnder": 219.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 218.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "DET": {
       "opponent": "NOP",
       "isHome": true,
-      "overUnder": 219.5,
-      "spread": -8.5,
-      "absSpread": 8.5,
+      "overUnder": 218.5,
+      "spread": -9.5,
+      "absSpread": 9.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 218.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
+      "overUnder": 217.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "TOR": {
       "opponent": "WAS",
       "isHome": true,
-      "overUnder": 218.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
+      "overUnder": 217.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -192,7 +192,7 @@
     "PHI": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 221.5,
+      "overUnder": 222.5,
       "spread": -3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
@@ -201,7 +201,7 @@
     "PHX": {
       "opponent": "PHI",
       "isHome": true,
-      "overUnder": 221.5,
+      "overUnder": 222.5,
       "spread": -3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
@@ -228,7 +228,7 @@
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
-      "overUnder": 222.5,
+      "overUnder": 223.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -237,7 +237,7 @@
     "GSW": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 222.5,
+      "overUnder": 223.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "normal",
@@ -1495,15 +1495,95 @@
     ]
   },
   "summary": {
-    "totalInjuries": 108,
-    "playingTodayInjuries": 41,
-    "playingTodayRostered": 17,
-    "hoverIndexedPlayers": 128,
+    "totalInjuries": 111,
+    "playingTodayInjuries": 44,
+    "playingTodayRostered": 20,
+    "hoverIndexedPlayers": 127,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
   },
   "injuries": [
+    {
+      "player": "Nic Claxton",
+      "yahooId": "6219",
+      "nbaTeam": "CHI",
+      "positions": "C",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 173,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 02:35",
+      "ts": 1798655700.0,
+      "comment": "Claxton finished Tuesday's 112-111 loss to the Hawks with 12 points (3-6 FG, 6-6 FT), 10 rebounds, five assists and one block over 27 minutes."
+    },
+    {
+      "player": "Jaxson Hayes",
+      "yahooId": "6170",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 130,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 02:32",
+      "ts": 1798655520.0,
+      "comment": "Hayes accumulated 19 points (8-9 FG, 3-5 FT), seven rebounds, five assists and one block in 28 minutes during Sunday's 119-115 loss to the Cavaliers."
+    },
+    {
+      "player": "Kyshawn George",
+      "yahooId": "10272",
+      "nbaTeam": "WAS",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 46,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 01:50",
+      "ts": 1798653000.0,
+      "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
+    },
+    {
+      "player": "Saddiq Bey",
+      "yahooId": "6411",
+      "nbaTeam": "NOP",
+      "positions": "SF,PF",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 90,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 01:12",
+      "ts": 1798650720.0,
+      "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+    },
+    {
+      "player": "Michael Porter Jr.",
+      "yahooId": "6025",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 64,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 01:06",
+      "ts": 1798650360.0,
+      "comment": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit."
+    },
     {
       "player": "Tari Eason",
       "yahooId": "6707",
@@ -1583,38 +1663,6 @@
       "updatedAt": "12/30 07:25",
       "ts": 1798586700.0,
       "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
-    },
-    {
-      "player": "Kyshawn George",
-      "yahooId": "10272",
-      "nbaTeam": "WAS",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 46,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 06:08",
-      "ts": 1798582080.0,
-      "comment": "George (groin) is questionable for Wednesday's game against Toronto."
-    },
-    {
-      "player": "Saddiq Bey",
-      "yahooId": "6411",
-      "nbaTeam": "NOP",
-      "positions": "SF,PF",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 90,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 05:34",
-      "ts": 1798580040.0,
-      "comment": "Bey (illness) is questionable for Wednesday's game against the Pistons."
     },
     {
       "player": "Immanuel Quickley",
@@ -1777,6 +1825,54 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Devin Carter",
+      "yahooId": "10293",
+      "nbaTeam": "BOS",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 498,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 02:08",
+      "ts": 1798654080.0,
+      "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
+    },
+    {
+      "player": "Will Riley",
+      "yahooId": "10449",
+      "nbaTeam": "WAS",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 333,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 01:53",
+      "ts": 1798653180.0,
+      "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+    },
+    {
+      "player": "Julian Phillips",
+      "yahooId": "10083",
+      "nbaTeam": "HOU",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 385,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 00:59",
+      "ts": 1798649940.0,
+      "comment": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports."
+    },
+    {
       "player": "Felix Okpara",
       "yahooId": "10608",
       "nbaTeam": "WAS",
@@ -1841,22 +1937,6 @@
       "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
     },
     {
-      "player": "Landry Shamet",
-      "yahooId": "6037",
-      "nbaTeam": "NYK",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 171,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 06:38",
-      "ts": 1798583880.0,
-      "comment": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz."
-    },
-    {
       "player": "Miles McBride",
       "yahooId": "6578",
       "nbaTeam": "NYK",
@@ -1887,38 +1967,6 @@
       "updatedAt": "12/30 06:06",
       "ts": 1798581960.0,
       "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
-    },
-    {
-      "player": "Will Riley",
-      "yahooId": "10449",
-      "nbaTeam": "WAS",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 333,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 06:06",
-      "ts": 1798581960.0,
-      "comment": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto."
-    },
-    {
-      "player": "Devin Carter",
-      "yahooId": "10293",
-      "nbaTeam": "BOS",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 498,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 05:46",
-      "ts": 1798580760.0,
-      "comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site."
     },
     {
       "player": "Tolu Smith",
@@ -2497,6 +2545,22 @@
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
     },
     {
+      "player": "Dereck Lively II",
+      "yahooId": "10097",
+      "nbaTeam": "DAL",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 726,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 01:41",
+      "ts": 1798652460.0,
+      "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday."
+    },
+    {
       "player": "Chris Youngblood",
       "yahooId": "10536",
       "nbaTeam": "POR",
@@ -2815,22 +2879,6 @@
       "updatedAt": "12/29 03:21",
       "ts": 1798485660.0,
       "comment": "Isaac (knee) is out for Tuesday's game against Charlotte."
-    },
-    {
-      "player": "Dereck Lively II",
-      "yahooId": "10097",
-      "nbaTeam": "DAL",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 726,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 00:06",
-      "ts": 1798473960.0,
-      "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday."
     },
     {
       "player": "Jett Howard",
@@ -3234,6 +3282,65 @@
     }
   ],
   "hoverByPlayer": {
+    "nic claxton": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 02:35",
+        "comment": "Claxton finished Tuesday's 112-111 loss to the Hawks with 12 points (3-6 FG, 6-6 FT), 10 rebounds, five assists and one block over 27 minutes."
+      },
+      "news": []
+    },
+    "jaxson hayes": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 02:32",
+        "comment": "Hayes accumulated 19 points (8-9 FG, 3-5 FT), seven rebounds, five assists and one block in 28 minutes during Sunday's 119-115 loss to the Cavaliers."
+      },
+      "news": []
+    },
+    "kyshawn george": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 01:50",
+        "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 17:50",
+          "title": "Kyshawn George: Out for third straight game",
+          "summary": "George (groin) has been ruled out for Wednesday's game against Toronto. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
+        }
+      ]
+    },
+    "saddiq bey": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 01:12",
+        "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+      },
+      "news": []
+    },
+    "michael porter jr.": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 01:06",
+        "comment": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit."
+      },
+      "news": []
+    },
     "tari eason": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3320,40 +3427,20 @@
         {
           "category": "transaction",
           "source": "CBS Sports",
+          "publishedAt": "12/31 00:30",
+          "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
+          "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
           "publishedAt": "12/30 22:30",
           "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
           "summary": "In the aftermath of the blockbuster Warriors-Wizards trade, here are four big questions for Golden State",
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/30 22:27",
-          "title": "NBA Execs Praise Wizards' Return For Anthony Davis",
-          "summary": "The Washington Wizards are receiving positive reviews from rival scouts and executives for the timing and value of their Anthony Davis trade with the Golden State Warriors. Washington had concluded that Davis did not fit its timeline and was concerned that his",
-          "url": "https://basketball.realgm.com/wiretap/289159/NBA-Execs-Praise-Wizards-Return-For-Anthony-Davis"
         }
       ]
-    },
-    "kyshawn george": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 06:08",
-        "comment": "George (groin) is questionable for Wednesday's game against Toronto."
-      },
-      "news": []
-    },
-    "saddiq bey": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 05:34",
-        "comment": "Bey (illness) is questionable for Wednesday's game against the Pistons."
-      },
-      "news": []
     },
     "immanuel quickley": {
       "pregame": {
@@ -3455,6 +3542,36 @@
       },
       "news": []
     },
+    "devin carter": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 02:08",
+        "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
+      },
+      "news": []
+    },
+    "will riley": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 01:53",
+        "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+      },
+      "news": []
+    },
+    "julian phillips": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 00:59",
+        "comment": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports."
+      },
+      "news": []
+    },
     "felix okpara": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3495,16 +3612,6 @@
       },
       "news": []
     },
-    "landry shamet": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 06:38",
-        "comment": "Shamet (calf) is listed as probable for Wednesday's game against the Jazz."
-      },
-      "news": []
-    },
     "miles mcbride": {
       "pregame": {
         "status": "Out",
@@ -3522,26 +3629,6 @@
         "playingToday": true,
         "updatedAt": "12/30 06:06",
         "comment": "Bittle (shin) is listed as questionable for Wednesday's game against the Wizards."
-      },
-      "news": []
-    },
-    "will riley": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 06:06",
-        "comment": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto."
-      },
-      "news": []
-    },
-    "devin carter": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 05:46",
-        "comment": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site."
       },
       "news": []
     },
@@ -3984,6 +4071,16 @@
       },
       "news": []
     },
+    "dereck lively ii": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 01:41",
+        "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday."
+      },
+      "news": []
+    },
     "chris youngblood": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4181,16 +4278,6 @@
         "playingToday": false,
         "updatedAt": "12/29 03:21",
         "comment": "Isaac (knee) is out for Tuesday's game against Charlotte."
-      },
-      "news": []
-    },
-    "dereck lively ii": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 00:06",
-        "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Sunday."
       },
       "news": []
     },
@@ -4474,74 +4561,17 @@
         }
       ]
     },
-    "walker kessler": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/30 15:53",
-          "title": "Walker Kessler: Dominates glass in double-double",
-          "summary": "Kessler finished with 13 points (5-6 FG, 3-4 FT), 14 rebounds, three assists and three blocks across 33 minutes during Tuesday's 131-113 victory over the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644"
-        }
-      ]
-    },
-    "austin reaves": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 15:50",
-          "title": "Austin Reaves: Delivers 19 points, seven assists",
-          "summary": "Reaves accumulated 19 points (7-15 FG, 1-3 3Pt, 4-4 FT), two rebounds and seven assists in 35 minutes during Tuesday's 131-113 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334"
-        }
-      ]
-    },
-    "domantas sabonis": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 15:38",
-          "title": "Domantas Sabonis: Held to five points",
-          "summary": "Sabonis racked up five points (2-10 FG, 1-2 FT), 11 rebounds and two assists over 20 minutes during Tuesday's 128-85 loss to the 76ers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
-        }
-      ]
-    },
-    "stephon castle": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/30 15:35",
-          "title": "Stephon Castle: Flirts with double-double",
-          "summary": "Castle recorded 19 points (6-9 FG, 2-3 3Pt, 5-5 FT), six rebounds, eight assists and one steal in 29 minutes during Tuesday's 123-104 victory over the Grizzlies. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250"
-        }
-      ]
-    },
-    "dylan harper": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "Rotowire",
-          "publishedAt": "12/30 15:29",
-          "title": "Dylan Harper: Strong two-way showing",
-          "summary": "Harper provided 20 points (9-16 FG, 2-4 3Pt), six rebounds, six assists and two blocks across 33 minutes during Tuesday's 123-104 win over Memphis. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/dylan-harper-6549"
-        }
-      ]
-    },
     "giannis antetokounmpo": {
       "pregame": null,
       "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 16:52",
+          "title": "Giannis Antetokounmpo: Struggles with shooting efficiency",
+          "summary": "Antetokounmpo had 12 points (4-15 FG, 0-2 3Pt, 4-10 FT), nine rebounds, four assists and two steals across 34 minutes during Tuesday's 115-99 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456"
+        },
         {
           "category": "news",
           "source": "RealGM",
@@ -4549,14 +4579,32 @@
           "title": "Victor Wembanyama, Giannis Antetokounmpo Lead NBA All-Star Voting",
           "summary": "Victor Wembanyama and Giannis Antetokounmpo lead their conferences in the first fan returns for the 2027 NBA All-Star Game, the league announced on Tuesday. Wembanyama has the most votes overall with 1,257,681, while Antetokounmpo is second with 1,232,560. Wem",
           "url": "https://basketball.realgm.com/wiretap/289146/Victor-Wembanyama-Giannis-Antetokounmpo-Lead-NBA-All-Star-Voting"
-        },
+        }
+      ]
+    },
+    "davion mitchell": {
+      "pregame": null,
+      "news": [
         {
           "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+          "source": "Rotowire",
+          "publishedAt": "12/30 16:47",
+          "title": "Davion Mitchell: Dishes out nine assists",
+          "summary": "Mitchell supplied 11 points (4-8 FG, 2-4 3Pt, 1-1 FT), four rebounds, nine assists and one steal across 37 minutes during Tuesday's 115-99 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354"
+        }
+      ]
+    },
+    "donovan clingan": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 16:27",
+          "title": "Donovan Clingan: Pulls down 16 rebounds Tuesday",
+          "summary": "Clingan had 13 points (5-6 FG, 3-4 FT), 16 rebounds, one assist and two blocks across 29 minutes during Tuesday's 132-118 victory over the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
         }
       ]
     },
@@ -4711,14 +4759,6 @@
           "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
           "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
           "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/27 02:26",
-          "title": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-          "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-          "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/"
         }
       ]
     },
@@ -4745,19 +4785,6 @@
           "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
           "summary": "After years of rumors, could this finally be the cycle we see the Jazz move on?",
           "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/"
-        }
-      ]
-    },
-    "nikola jokić": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "CBS Sports",
-          "publishedAt": "12/26 22:14",
-          "title": "Winners and losers of NBA's Christmas slate: LeBron James wins in LA return; Nikola Jokić posts triple-double",
-          "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
-          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         }
       ]
     }
