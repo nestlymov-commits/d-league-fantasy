@@ -1,15 +1,39 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 02:55 (TST)",
+  "updatedAt": "2026-12-31 03:04 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 31,
+  "totalItems": 40,
+  "rosteredHits": 32,
   "faHits": 5,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time",
+      "summary": "Brown Jr. entered Brooklyn's starting lineup five weeks ago and has used the promotion to crack our list",
+      "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/",
+      "publishedAt": "12/31 02:15",
+      "ts": 1798654522.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Darius Acuff Jr.",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        },
+        {
+          "player": "Mikel Brown Jr.",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
