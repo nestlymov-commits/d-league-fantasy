@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 11:58 (TST)",
+  "updatedAt": "2026-12-30 12:05 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -339,6 +339,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Victor Wembanyama: Racks up seven blocks in win",
+      "summary": "Wembanyama finished Tuesday's 123-104 win over Memphis with 25 points (8-16 FG, 3-8 3Pt, 6-8 FT), nine rebounds, seven blocks and four assists across 28 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "12/29 15:59",
+      "ts": 1798531140.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cedric Coward: Scores team-high 19 points in defeat",
+      "summary": "Coward registered 19 points (7-15 FG, 1-6 3Pt, 4-6 FT), six rebounds, four assists and two steals across 34 minutes during Tuesday's 123-104 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cedric-coward-6592",
+      "publishedAt": "12/29 15:56",
+      "ts": 1798530960.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Cedric Coward",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Kevin Porter: Paces Orlando in blowout loss",
       "summary": "Porter posted 19 points (7-13 FG, 0-2 3Pt, 5-8 FT), four assists and three rebounds across 24 minutes in Tuesday's 102-79 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/kevin-porter-4773",
@@ -380,42 +416,6 @@
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Dyson Daniels: Double-doubles with five swipes",
-      "summary": "Daniels finished Tuesday's 112-111 win over Chicago with 18 points (9-14 FG), 15 rebounds, seven assists, five steals and one block in 36 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385",
-      "publishedAt": "12/29 15:34",
-      "ts": 1798529640.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Dyson Daniels",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Aaron Gordon: Double-doubles in defeat",
-      "summary": "Gordon supplied 21 points (8-16 FG, 1-4 3Pt, 4-4 FT), 10 rebounds and one assist across 29 minutes in Tuesday's 120-118 loss to the Pacers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aaron-gordon-3577",
-      "publishedAt": "12/29 15:31",
-      "ts": 1798529460.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
