@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 13:09 (TST)",
+  "updatedAt": "2026-12-30 14:02 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,24 @@
   "rosteredHits": 32,
   "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double",
+      "summary": "Cooper Flagg injured his right arm in the fourth quarter of the Dallas Mavericks' 115-99 win over the Miami Heat on Tuesday, but X-rays taken immediately afterward were negative. Flagg was hurt when he dove to the floor and repeatedly grabbed his right elbow o",
+      "url": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double",
+      "publishedAt": "12/30 12:25",
+      "ts": 1798604729.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Anthony Davis, Warriors Still Have To Negotiate Extension After Trade",
@@ -415,6 +433,60 @@
     },
     {
       "source": "Rotowire",
+      "title": "LeBron James: Records triple-double in return",
+      "summary": "James compiled 16 points (6-10 FG, 3-6 3Pt, 1-5 FT), 10 rebounds, 11 assists and three steals across 23 minutes during Tuesday's 128-85 win over the Kings. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/29 17:53",
+      "ts": 1798537980.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Julius Randle: Leads Nets in scoring Tuesday",
+      "summary": "Randle notched 26 points (10-20 FG, 3-5 3Pt, 3-5 FT), six rebounds, four assists and two steals across 35 minutes during Tuesday's 132-118 loss to Portland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/julius-randle-3574",
+      "publishedAt": "12/29 17:42",
+      "ts": 1798537320.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Julius Randle",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Deni Avdija: Matches season high with 34 points",
+      "summary": "Avdija amassed 34 points (13-18 FG, 3-7 3Pt, 5-6 FT), nine rebounds, seven assists and one steal across 36 minutes during Tuesday's 132-118 win over the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/deni-avdija-5152",
+      "publishedAt": "12/29 17:33",
+      "ts": 1798536780.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Deni Avdija",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Matas Buzelis: Records double-double in loss",
       "summary": "Buzelis closed with 14 points (7-17 FG, 0-8 3Pt, 0-1 FT), 10 rebounds, three assists and one steal in 32 minutes during Tuesday's 112-111 loss to Atlanta. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
@@ -445,60 +517,6 @@
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cooper Flagg: Another historic performance Tuesday",
-      "summary": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "publishedAt": "12/29 16:27",
-      "ts": 1798532820.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Onyeka Okongwu: Logs 15/8 line in victory",
-      "summary": "Okongwu chipped in 15 points (5-14 FG, 2-6 3Pt, 3-4 FT), eight rebounds, one block and one steal in 29 minutes during Tuesday's 112-111 victory over Chicago. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
-      "publishedAt": "12/29 16:22",
-      "ts": 1798532520.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Onyeka Okongwu",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Nickeil Alexander-Walker: Scores team-high 28 points",
-      "summary": "Alexander-Walker totaled 28 points (7-22 FG, 6-15 3Pt, 8-10 FT), three rebounds, three assists, two blocks and one steal across 32 minutes during Tuesday's 112-111 win over Chicago. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
-      "publishedAt": "12/29 16:20",
-      "ts": 1798532400.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Nickeil Alexander-Walker",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -700,30 +718,6 @@
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
-      "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
-      "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271",
-      "publishedAt": "12/28 23:14",
-      "ts": 1798470895.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        },
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
