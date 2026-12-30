@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 17:00 (TST)",
+  "updatedAt": "2026-12-30 17:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -141,7 +141,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "rostered"
@@ -158,7 +158,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "fa"
@@ -229,7 +229,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "rostered"
@@ -299,7 +299,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         },
         {
           "player": "Moses Moody",
@@ -321,7 +321,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "fa"
@@ -439,7 +439,7 @@
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 262
         }
       ],
       "scope": "fa"
@@ -486,7 +486,7 @@
         {
           "player": "Zeke Nnaji",
           "status": "fa",
-          "rank": 443
+          "rank": 442
         }
       ],
       "scope": "rostered"
@@ -635,7 +635,7 @@
         {
           "player": "Aaron Wiggins",
           "status": "fa",
-          "rank": 156
+          "rank": 157
         }
       ],
       "scope": "rostered"
@@ -694,7 +694,7 @@
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 262
         }
       ],
       "scope": "rostered"
@@ -753,7 +753,7 @@
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 262
         }
       ],
       "scope": "fa"

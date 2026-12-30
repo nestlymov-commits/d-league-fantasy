@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-30 17:00 (TST)",
+  "updatedAt": "2026-12-30 17:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -142,7 +142,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "rostered"
@@ -159,7 +159,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "fa"
@@ -230,7 +230,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "rostered"
@@ -300,7 +300,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         },
         {
           "player": "Moses Moody",
@@ -322,7 +322,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 245
         }
       ],
       "scope": "fa"
@@ -440,7 +440,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 262
         }
       ],
       "scope": "fa"
@@ -487,7 +487,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Zeke Nnaji",
           "status": "fa",
-          "rank": 443
+          "rank": 442
         }
       ],
       "scope": "rostered"
@@ -636,7 +636,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Aaron Wiggins",
           "status": "fa",
-          "rank": 156
+          "rank": 157
         }
       ],
       "scope": "rostered"
@@ -695,7 +695,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 262
         }
       ],
       "scope": "rostered"
@@ -754,7 +754,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 259
+          "rank": 262
         }
       ],
       "scope": "fa"
