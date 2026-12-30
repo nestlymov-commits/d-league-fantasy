@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 23:55 (TST)",
+  "updatedAt": "2026-12-31 00:46 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -37,8 +37,8 @@
       "ts": 1798675200.0,
       "gameEnv": {
         "overUnder": 219.5,
-        "spread": -9.5,
-        "absSpread": 9.5,
+        "spread": -8.5,
+        "absSpread": 8.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -54,7 +54,7 @@
       "homeScore": null,
       "ts": 1798677000.0,
       "gameEnv": {
-        "overUnder": 219.5,
+        "overUnder": 218.5,
         "spread": -7.5,
         "absSpread": 7.5,
         "paceTier": "normal",
@@ -72,7 +72,7 @@
       "homeScore": null,
       "ts": 1798678800.0,
       "gameEnv": {
-        "overUnder": 226.5,
+        "overUnder": 225.5,
         "spread": 12.5,
         "absSpread": 12.5,
         "paceTier": "normal",
@@ -90,7 +90,7 @@
       "homeScore": null,
       "ts": 1798682400.0,
       "gameEnv": {
-        "overUnder": 219.5,
+        "overUnder": 221.5,
         "spread": -3.5,
         "absSpread": 3.5,
         "paceTier": "normal",
@@ -108,7 +108,7 @@
       "homeScore": null,
       "ts": 1798682400.0,
       "gameEnv": {
-        "overUnder": 226.5,
+        "overUnder": 225.5,
         "spread": 4.5,
         "absSpread": 4.5,
         "paceTier": "normal",
@@ -126,9 +126,9 @@
       "homeScore": null,
       "ts": 1798686000.0,
       "gameEnv": {
-        "overUnder": 221.5,
-        "spread": 7.5,
-        "absSpread": 7.5,
+        "overUnder": 222.5,
+        "spread": 8.5,
+        "absSpread": 8.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -139,8 +139,8 @@
       "opponent": "DET",
       "isHome": false,
       "overUnder": 219.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -148,15 +148,15 @@
       "opponent": "NOP",
       "isHome": true,
       "overUnder": 219.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
+      "spread": -8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
-      "overUnder": 219.5,
+      "overUnder": 218.5,
       "spread": -7.5,
       "absSpread": 7.5,
       "paceTier": "normal",
@@ -165,7 +165,7 @@
     "TOR": {
       "opponent": "WAS",
       "isHome": true,
-      "overUnder": 219.5,
+      "overUnder": 218.5,
       "spread": -7.5,
       "absSpread": 7.5,
       "paceTier": "normal",
@@ -174,7 +174,7 @@
     "BOS": {
       "opponent": "CHI",
       "isHome": false,
-      "overUnder": 226.5,
+      "overUnder": 225.5,
       "spread": 12.5,
       "absSpread": 12.5,
       "paceTier": "normal",
@@ -183,7 +183,7 @@
     "CHI": {
       "opponent": "BOS",
       "isHome": true,
-      "overUnder": 226.5,
+      "overUnder": 225.5,
       "spread": 12.5,
       "absSpread": 12.5,
       "paceTier": "normal",
@@ -192,7 +192,7 @@
     "PHI": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 219.5,
+      "overUnder": 221.5,
       "spread": -3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
@@ -201,7 +201,7 @@
     "PHX": {
       "opponent": "PHI",
       "isHome": true,
-      "overUnder": 219.5,
+      "overUnder": 221.5,
       "spread": -3.5,
       "absSpread": 3.5,
       "paceTier": "normal",
@@ -210,7 +210,7 @@
     "NYK": {
       "opponent": "UTA",
       "isHome": false,
-      "overUnder": 226.5,
+      "overUnder": 225.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -219,7 +219,7 @@
     "UTA": {
       "opponent": "NYK",
       "isHome": true,
-      "overUnder": 226.5,
+      "overUnder": 225.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -228,18 +228,18 @@
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
-      "overUnder": 221.5,
-      "spread": 7.5,
-      "absSpread": 7.5,
+      "overUnder": 222.5,
+      "spread": 8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "GSW": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 221.5,
-      "spread": 7.5,
-      "absSpread": 7.5,
+      "overUnder": 222.5,
+      "spread": 8.5,
+      "absSpread": 8.5,
       "paceTier": "normal",
       "blowoutRisk": false
     }
@@ -1495,10 +1495,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 106,
-    "playingTodayInjuries": 40,
+    "totalInjuries": 108,
+    "playingTodayInjuries": 41,
     "playingTodayRostered": 17,
-    "hoverIndexedPlayers": 126,
+    "hoverIndexedPlayers": 128,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
@@ -1775,6 +1775,22 @@
       "updatedAt": "12/11 09:02",
       "ts": 1796950920.0,
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+    },
+    {
+      "player": "Felix Okpara",
+      "yahooId": "10608",
+      "nbaTeam": "WAS",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 486,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 00:00",
+      "ts": 1798646400.0,
+      "comment": "Okpara (illness) is available for Friday's game against Toronto."
     },
     {
       "player": "Ugonna Onyenso",
@@ -2479,6 +2495,22 @@
       "updatedAt": "10/31 09:02",
       "ts": 1793408520.0,
       "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+    },
+    {
+      "player": "Chris Youngblood",
+      "yahooId": "10536",
+      "nbaTeam": "POR",
+      "positions": "SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 430,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/31 00:26",
+      "ts": 1798647960.0,
+      "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz."
     },
     {
       "player": "Noah Penda",
@@ -3423,6 +3455,16 @@
       },
       "news": []
     },
+    "felix okpara": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 00:00",
+        "comment": "Okpara (illness) is available for Friday's game against Toronto."
+      },
+      "news": []
+    },
     "ugonna onyenso": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3939,6 +3981,16 @@
         "playingToday": false,
         "updatedAt": "10/31 09:02",
         "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      },
+      "news": []
+    },
+    "chris youngblood": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/31 00:26",
+        "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz."
       },
       "news": []
     },
