@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 09:17 (TST)",
+  "updatedAt": "2026-12-30 11:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,54 @@
   "rosteredHits": 28,
   "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+      "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
+      "publishedAt": "12/30 09:33",
+      "ts": 1798594400.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Victor Wembanyama, Giannis Antetokounmpo Lead NBA All-Star Voting",
+      "summary": "Victor Wembanyama and Giannis Antetokounmpo lead their conferences in the first fan returns for the 2027 NBA All-Star Game, the league announced on Tuesday. Wembanyama has the most votes overall with 1,257,681, while Antetokounmpo is second with 1,232,560. Wem",
+      "url": "https://basketball.realgm.com/wiretap/289146/Victor-Wembanyama-Giannis-Antetokounmpo-Lead-NBA-All-Star-Voting",
+      "publishedAt": "12/30 09:32",
+      "ts": 1798594344.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        },
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "What's next for Draymond Green after blockbuster trade? Why veteran may not stick around long for the Wizards",
@@ -138,30 +186,6 @@
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-      "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-      "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/",
-      "publishedAt": "12/30 03:24",
-      "ts": 1798572287.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jaylen Brown",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        },
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -314,6 +338,77 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Alex Caruso: Exits to locker room",
+      "summary": "Caruso (undisclosed) exited to the locker room in the third quarter of Tuesday's game against the Bucks, Steve McGehee of News 9 Oklahoma City reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
+      "publishedAt": "12/29 14:43",
+      "ts": 1798526580.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Alex Caruso",
+          "status": "fa",
+          "rank": 132
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Joel Embiid: Will play Tuesday",
+      "summary": "Embiid (ankle) is available for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
+      "publishedAt": "12/29 14:36",
+      "ts": 1798526160.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Joel Embiid",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Luka Doncic: Available Tuesday",
+      "summary": "Doncic (quadriceps) is available for Tuesday's game against the Rockets, Trevor Lane of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/29 14:35",
+      "ts": 1798526100.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "LeBron James: Will play Tuesday",
+      "summary": "James (back) is available for Tuesday's game at Sacramento, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/29 14:30",
+      "ts": 1798525800.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
       "summary": "The Los Angeles Lakers upgraded Luka Doncic to questionable ahead of their matchup against the Houston Rockets on Tuesday. Doncic suffered a right quad injury on December 23 and has missed two games. Doncic can only miss ten more games this year before he is n",
@@ -383,78 +478,6 @@
       "matchedPlayers": [
         {
           "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brayden Burries: Starting sans Rollins",
-      "summary": "Burries will start Tuesday's game against the Thunder. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967",
-      "publishedAt": "12/29 12:40",
-      "ts": 1798519200.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Brayden Burries",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Won't play Wednesday",
-      "summary": "Curry (knee) has been ruled out for Wednesday's game against Houston. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/29 12:37",
-      "ts": 1798519020.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Victor Wembanyama: Gets green light Tuesday",
-      "summary": "Wembanyama (ankle) is available for Tuesday's game at Memphis, Tom Orsborn of the San Antonio Express-News reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/29 12:09",
-      "ts": 1798517340.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jusuf Nurkic: Ruled out for Wednesday",
-      "summary": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
-      "publishedAt": "12/29 12:06",
-      "ts": 1798517160.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jusuf Nurkić",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
@@ -737,23 +760,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Pacers Looking To Upgrade Center Depth",
-      "summary": "The Indiana Pacers are looking to upgrade their center depth ahead of the trade deadline, according to Marc Stein of The Stein Line. Stein reported earlier in December that the team was interested in trading for a veteran wing, with Jarace Walker and Ben Shepp",
-      "url": "https://basketball.realgm.com/wiretap/289124/Pacers-Looking-To-Upgrade-Center-Depth",
-      "publishedAt": "12/28 13:38",
-      "ts": 1798436288.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Jarace Walker",
-          "status": "fa",
-          "rank": 353
-        }
-      ],
-      "scope": "fa"
     }
   ]
 }
