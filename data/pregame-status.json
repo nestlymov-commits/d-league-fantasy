@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30 11:43 (TST)",
+  "updatedAt": "2026-12-30 11:58 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
-    "finished": 5,
+    "finished": 6,
     "live": 3,
-    "upcoming": 1,
-    "label": "12/29 GAMES · 5 完賽 · 3 進行中 / 共 9 場"
+    "upcoming": 0,
+    "label": "12/29 GAMES · 6 完賽 · 3 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -72,10 +72,10 @@
       "away": "MIA",
       "home": "DAL",
       "tipoffTst": "12/30 09:00",
-      "state": "in",
-      "detail": "1:10 - 4th",
+      "state": "post",
+      "detail": "Final",
       "awayScore": "99",
-      "homeScore": "112",
+      "homeScore": "115",
       "ts": 1798592400.0,
       "gameEnv": null
     },
@@ -109,9 +109,9 @@
       "home": "POR",
       "tipoffTst": "12/30 11:00",
       "state": "in",
-      "detail": "10:07 - 2nd",
-      "awayScore": "33",
-      "homeScore": "34",
+      "detail": "5:16 - 2nd",
+      "awayScore": "38",
+      "homeScore": "54",
       "ts": 1798599600.0,
       "gameEnv": null
     },
@@ -121,9 +121,9 @@
       "home": "SAC",
       "tipoffTst": "12/30 11:00",
       "state": "in",
-      "detail": "11:09 - 2nd",
-      "awayScore": "33",
-      "homeScore": "13",
+      "detail": "6:12 - 2nd",
+      "awayScore": "47",
+      "homeScore": "24",
       "ts": 1798599600.0,
       "gameEnv": null
     },
@@ -132,40 +132,15 @@
       "away": "HOU",
       "home": "LAL",
       "tipoffTst": "12/30 11:30",
-      "state": "pre",
-      "detail": "12/29 - 10:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "4:59 - 1st",
+      "awayScore": "12",
+      "homeScore": "14",
       "ts": 1798601400.0,
-      "gameEnv": {
-        "overUnder": 225.5,
-        "spread": 1.5,
-        "absSpread": 1.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     }
   ],
-  "teamGameEnv": {
-    "HOU": {
-      "opponent": "LAL",
-      "isHome": false,
-      "overUnder": 225.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "LAL": {
-      "opponent": "HOU",
-      "isHome": true,
-      "overUnder": 225.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    }
-  },
+  "teamGameEnv": {},
   "depthCharts": {
     "ATL": {
       "PG": [
@@ -1461,7 +1436,7 @@
     "hoverIndexedPlayers": 123,
     "lastNightGames": 4,
     "depthChartsCount": 26,
-    "oddsGamesCount": 1
+    "oddsGamesCount": 0
   },
   "injuries": [
     {
@@ -4375,14 +4350,6 @@
           "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
           "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        },
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 14:30",
-          "title": "LeBron James: Will play Tuesday",
-          "summary": "James (back) is available for Tuesday's game at Sacramento, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
         }
       ]
     },
@@ -4466,12 +4433,12 @@
           "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team"
         },
         {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 04:28",
-          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 15:31",
+          "title": "Aaron Gordon: Double-doubles in defeat",
+          "summary": "Gordon supplied 21 points (8-16 FG, 1-4 3Pt, 4-4 FT), 10 rebounds and one assist across 29 minutes in Tuesday's 120-118 loss to the Pacers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/aaron-gordon-3577"
         }
       ]
     },
@@ -4488,29 +4455,42 @@
         }
       ]
     },
-    "alex caruso": {
+    "josh giddey": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/29 14:43",
-          "title": "Alex Caruso: Exits to locker room",
-          "summary": "Caruso (undisclosed) exited to the locker room in the third quarter of Tuesday's game against the Bucks, Steve McGehee of News 9 Oklahoma City reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
+          "publishedAt": "12/29 15:40",
+          "title": "Josh Giddey: Triple-doubles in defeat",
+          "summary": "Giddey recorded 15 points (6-10 FG, 2-4 3Pt, 1-1 FT), 12 assists, 11 rebounds and one block across 30 minutes in Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366"
         }
       ]
     },
-    "joel embiid": {
+    "pascal siakam": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/29 14:36",
-          "title": "Joel Embiid: Will play Tuesday",
-          "summary": "Embiid (ankle) is available for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
+          "publishedAt": "12/29 15:40",
+          "title": "Pascal Siakam: Drops 26 points in comeback win",
+          "summary": "Siakam notched 26 points (11-16 FG, 2-3 3Pt, 2-2 FT), three rebounds and three assists across 33 minutes during Tuesday's 120-118 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922"
+        }
+      ]
+    },
+    "dyson daniels": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 15:34",
+          "title": "Dyson Daniels: Double-doubles with five swipes",
+          "summary": "Daniels finished Tuesday's 112-111 win over Chicago with 18 points (9-14 FG), 15 rebounds, seven assists, five steals and one block in 36 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385"
         }
       ]
     },
@@ -4518,33 +4498,20 @@
       "pregame": null,
       "news": [
         {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/29 14:35",
-          "title": "Luka Doncic: Available Tuesday",
-          "summary": "Doncic (quadriceps) is available for Tuesday's game against the Rockets, Trevor Lane of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
-        },
-        {
           "category": "injury",
           "source": "RealGM",
           "publishedAt": "12/29 13:54",
           "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
           "summary": "The Los Angeles Lakers upgraded Luka Doncic to questionable ahead of their matchup against the Houston Rockets on Tuesday. Doncic suffered a right quad injury on December 23 and has missed two games. Doncic can only miss ten more games this year before he is n",
           "url": "https://basketball.realgm.com/wiretap/289138/Luka-Doncic-Upgraded-To-Questionable-Versus-Rockets-On-Tuesday"
-        }
-      ]
-    },
-    "donovan clingan": {
-      "pregame": null,
-      "news": [
+        },
         {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 13:14",
-          "title": "Donovan Clingan: Good to go Tuesday",
-          "summary": "Clingan (ankle) is available for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/28 23:14",
+          "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
+          "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
+          "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
         }
       ]
     },

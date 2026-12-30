@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 11:00 (TST)",
+  "updatedAt": "2026-12-30 11:58 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -7,7 +7,7 @@
   ],
   "totalItems": 37,
   "rosteredHits": 28,
-  "faHits": 6,
+  "faHits": 5,
   "items": [
     {
       "source": "CBS Sports",
@@ -339,32 +339,26 @@
     },
     {
       "source": "Rotowire",
-      "title": "Alex Caruso: Exits to locker room",
-      "summary": "Caruso (undisclosed) exited to the locker room in the third quarter of Tuesday's game against the Bucks, Steve McGehee of News 9 Oklahoma City reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952",
-      "publishedAt": "12/29 14:43",
-      "ts": 1798526580.0,
+      "title": "Kevin Porter: Paces Orlando in blowout loss",
+      "summary": "Porter posted 19 points (7-13 FG, 0-2 3Pt, 5-8 FT), four assists and three rebounds across 24 minutes in Tuesday's 102-79 loss to the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kevin-porter-4773",
+      "publishedAt": "12/29 15:47",
+      "ts": 1798530420.0,
       "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Alex Caruso",
-          "status": "fa",
-          "rank": 132
-        }
-      ],
-      "scope": "fa"
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "Rotowire",
-      "title": "Joel Embiid: Will play Tuesday",
-      "summary": "Embiid (ankle) is available for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "publishedAt": "12/29 14:36",
-      "ts": 1798526160.0,
-      "category": "injury",
+      "title": "Josh Giddey: Triple-doubles in defeat",
+      "summary": "Giddey recorded 15 points (6-10 FG, 2-4 3Pt, 1-1 FT), 12 assists, 11 rebounds and one block across 30 minutes in Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
+      "publishedAt": "12/29 15:40",
+      "ts": 1798530000.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Joel Embiid",
+          "player": "Josh Giddey",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
@@ -374,36 +368,54 @@
     },
     {
       "source": "Rotowire",
-      "title": "Luka Doncic: Available Tuesday",
-      "summary": "Doncic (quadriceps) is available for Tuesday's game against the Rockets, Trevor Lane of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/29 14:35",
-      "ts": 1798526100.0,
-      "category": "news",
+      "title": "Pascal Siakam: Drops 26 points in comeback win",
+      "summary": "Siakam notched 26 points (11-16 FG, 2-3 3Pt, 2-2 FT), three rebounds and three assists across 33 minutes during Tuesday's 120-118 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/pascal-siakam-3922",
+      "publishedAt": "12/29 15:40",
+      "ts": 1798530000.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Luka Dončić",
+          "player": "Pascal Siakam",
           "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "LeBron James: Will play Tuesday",
-      "summary": "James (back) is available for Tuesday's game at Sacramento, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/29 14:30",
-      "ts": 1798525800.0,
+      "title": "Dyson Daniels: Double-doubles with five swipes",
+      "summary": "Daniels finished Tuesday's 112-111 win over Chicago with 18 points (9-14 FG), 15 rebounds, seven assists, five steals and one block in 36 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dyson-daniels-5385",
+      "publishedAt": "12/29 15:34",
+      "ts": 1798529640.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "LeBron James",
+          "player": "Dyson Daniels",
           "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Aaron Gordon: Double-doubles in defeat",
+      "summary": "Gordon supplied 21 points (8-16 FG, 1-4 3Pt, 4-4 FT), 10 rebounds and one assist across 29 minutes in Tuesday's 120-118 loss to the Pacers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/aaron-gordon-3577",
+      "publishedAt": "12/29 15:31",
+      "ts": 1798529460.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -463,24 +475,6 @@
           "player": "Aaron Wiggins",
           "status": "fa",
           "rank": 156
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Donovan Clingan: Good to go Tuesday",
-      "summary": "Clingan (ankle) is available for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "publishedAt": "12/29 13:14",
-      "ts": 1798521240.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Donovan Clingan",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
