@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 07:13 (TST)",
+  "updatedAt": "2026-12-31 07:50 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -36,7 +36,7 @@
       "homeScore": null,
       "ts": 1798675200.0,
       "gameEnv": {
-        "overUnder": 216.5,
+        "overUnder": 217.5,
         "spread": -10.5,
         "absSpread": 10.5,
         "paceTier": "normal",
@@ -138,7 +138,7 @@
     "NOP": {
       "opponent": "DET",
       "isHome": false,
-      "overUnder": 216.5,
+      "overUnder": 217.5,
       "spread": -10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -147,7 +147,7 @@
     "DET": {
       "opponent": "NOP",
       "isHome": true,
-      "overUnder": 216.5,
+      "overUnder": 217.5,
       "spread": -10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -1495,15 +1495,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 115,
-    "playingTodayInjuries": 46,
+    "totalInjuries": 113,
+    "playingTodayInjuries": 45,
     "playingTodayRostered": 22,
-    "hoverIndexedPlayers": 131,
+    "hoverIndexedPlayers": 129,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 6
   },
   "injuries": [
+    {
+      "player": "Dillon Brooks",
+      "yahooId": "5858",
+      "nbaTeam": "PHX",
+      "positions": "SF,PF",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 156,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 07:21",
+      "ts": 1798672860.0,
+      "comment": "Brooks (knee) is out for Wednesday's game against the 76ers."
+    },
     {
       "player": "Immanuel Quickley",
       "yahooId": "6417",
@@ -1809,22 +1825,6 @@
       "comment": "Peterson (adductor) will be re-evaluated in one week."
     },
     {
-      "player": "Dillon Brooks",
-      "yahooId": "5858",
-      "nbaTeam": "PHX",
-      "positions": "SF,PF",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 156,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/24 08:34",
-      "ts": 1798072440.0,
-      "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
-    },
-    {
       "player": "Kawhi Leonard",
       "yahooId": "4896",
       "nbaTeam": "TOR",
@@ -1855,6 +1855,38 @@
       "updatedAt": "12/11 09:02",
       "ts": 1796950920.0,
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+    },
+    {
+      "player": "Koa Peat",
+      "yahooId": "10584",
+      "nbaTeam": "PHX",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 450,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 07:25",
+      "ts": 1798673100.0,
+      "comment": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers."
+    },
+    {
+      "player": "Mohamed Diawara",
+      "yahooId": "10471",
+      "nbaTeam": "NYK",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 388,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 07:20",
+      "ts": 1798672800.0,
+      "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz."
     },
     {
       "player": "Gary Payton II",
@@ -2017,22 +2049,6 @@
       "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
     },
     {
-      "player": "Tolu Smith",
-      "yahooId": "10418",
-      "nbaTeam": "DET",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 417,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 04:50",
-      "ts": 1798577400.0,
-      "comment": "Smith (knee) is questionable for Wednesday's game against the Pelicans."
-    },
-    {
       "player": "Kristaps Porziņģis",
       "yahooId": "5464",
       "nbaTeam": "WAS",
@@ -2129,22 +2145,6 @@
       "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
     },
     {
-      "player": "Mohamed Diawara",
-      "yahooId": "10471",
-      "nbaTeam": "NYK",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 388,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/27 05:39",
-      "ts": 1798321140.0,
-      "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
-    },
-    {
       "player": "Josh Green",
       "yahooId": "6410",
       "nbaTeam": "UTA",
@@ -2159,22 +2159,6 @@
       "updatedAt": "12/27 04:08",
       "ts": 1798315680.0,
       "comment": "Green (ankle) was cleared to return to practice Saturday."
-    },
-    {
-      "player": "Koa Peat",
-      "yahooId": "10584",
-      "nbaTeam": "PHX",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 450,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/24 08:29",
-      "ts": 1798072140.0,
-      "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports."
     },
     {
       "player": "Justin Champagnie",
@@ -2239,6 +2223,22 @@
       "updatedAt": "07/31 04:11",
       "ts": 1785442260.0,
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+    },
+    {
+      "player": "Chet Holmgren",
+      "yahooId": "6692",
+      "nbaTeam": "OKC",
+      "positions": "PF,C",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 13,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 07:29",
+      "ts": 1798673340.0,
+      "comment": "Holmgren (knee) is out for Thursday's game against the Heat."
     },
     {
       "player": "Franz Wagner",
@@ -2577,20 +2577,52 @@
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
-      "player": "Chet Holmgren",
-      "yahooId": "6692",
-      "nbaTeam": "OKC",
-      "positions": "PF,C",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 13,
+      "player": "Jayden Quaintance",
+      "yahooId": "10594",
+      "nbaTeam": "SAS",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 599,
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": false,
-      "updatedAt": "10/31 09:02",
-      "ts": 1793408520.0,
-      "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+      "updatedAt": "12/31 07:28",
+      "ts": 1798673280.0,
+      "comment": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets."
+    },
+    {
+      "player": "Keldon Johnson",
+      "yahooId": "6217",
+      "nbaTeam": "SAS",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 256,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 07:23",
+      "ts": 1798672980.0,
+      "comment": "Johnson (hamstring) won't play Thursday against the Hornets."
+    },
+    {
+      "player": "Jaylon Tyson",
+      "yahooId": "10279",
+      "nbaTeam": "CLE",
+      "positions": "SG,SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 335,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 07:18",
+      "ts": 1798672680.0,
+      "comment": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers."
     },
     {
       "player": "Cameron Carr",
@@ -2801,22 +2833,6 @@
       "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
     },
     {
-      "player": "Jaylin Williams",
-      "yahooId": "6724",
-      "nbaTeam": "OKC",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 390,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 07:19",
-      "ts": 1798499940.0,
-      "comment": "Williams (illness) is out for Tuesday's game against the Bucks."
-    },
-    {
       "player": "Aaron Wiggins",
       "yahooId": "6597",
       "nbaTeam": "ATL",
@@ -2961,22 +2977,6 @@
       "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
     },
     {
-      "player": "Jaylon Tyson",
-      "yahooId": "10279",
-      "nbaTeam": "CLE",
-      "positions": "SG,SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 335,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 01:26",
-      "ts": 1798046760.0,
-      "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
-    },
-    {
       "player": "Maliq Brown",
       "yahooId": "10612",
       "nbaTeam": "SAS",
@@ -3057,22 +3057,6 @@
       "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
     },
     {
-      "player": "Jayden Quaintance",
-      "yahooId": "10594",
-      "nbaTeam": "SAS",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 599,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/15 06:27",
-      "ts": 1797287220.0,
-      "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
-    },
-    {
       "player": "Nae'Qwan Tomlin",
       "yahooId": "10397",
       "nbaTeam": "CLE",
@@ -3103,22 +3087,6 @@
       "updatedAt": "12/11 12:48",
       "ts": 1796964480.0,
       "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
-    },
-    {
-      "player": "Keldon Johnson",
-      "yahooId": "6217",
-      "nbaTeam": "SAS",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 256,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/11 00:22",
-      "ts": 1796919720.0,
-      "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
     },
     {
       "player": "Quenton Jackson",
@@ -3346,6 +3314,16 @@
     }
   ],
   "hoverByPlayer": {
+    "dillon brooks": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 07:21",
+        "comment": "Brooks (knee) is out for Wednesday's game against the 76ers."
+      },
+      "news": []
+    },
     "immanuel quickley": {
       "pregame": {
         "status": "Out",
@@ -3354,7 +3332,16 @@
         "updatedAt": "12/31 07:04",
         "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 11:04",
+          "title": "Immanuel Quickley: Won't play Wednesday",
+          "summary": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
+        }
+      ]
     },
     "michael porter jr.": {
       "pregame": {
@@ -3384,16 +3371,7 @@
         "updatedAt": "12/31 05:23",
         "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 09:24",
-          "title": "Fred VanVleet: Ruled out Wednesday",
-          "summary": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/fred-vanvleet-3935"
-        }
-      ]
+      "news": []
     },
     "alperen şengün": {
       "pregame": {
@@ -3596,16 +3574,6 @@
       },
       "news": []
     },
-    "dillon brooks": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/24 08:34",
-        "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
-      },
-      "news": []
-    },
     "kawhi leonard": {
       "pregame": {
         "status": "Out",
@@ -3623,6 +3591,26 @@
         "playingToday": true,
         "updatedAt": "12/11 09:02",
         "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+      },
+      "news": []
+    },
+    "koa peat": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 07:25",
+        "comment": "Peat (ankle) remains on the inactive list for Wednesday's game against the 76ers."
+      },
+      "news": []
+    },
+    "mohamed diawara": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 07:20",
+        "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz."
       },
       "news": []
     },
@@ -3743,16 +3731,6 @@
       },
       "news": []
     },
-    "tolu smith": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 04:50",
-        "comment": "Smith (knee) is questionable for Wednesday's game against the Pelicans."
-      },
-      "news": []
-    },
     "kristaps porziņģis": {
       "pregame": {
         "status": "Out",
@@ -3831,16 +3809,6 @@
       },
       "news": []
     },
-    "mohamed diawara": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/27 05:39",
-        "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
-      },
-      "news": []
-    },
     "josh green": {
       "pregame": {
         "status": "Out",
@@ -3848,16 +3816,6 @@
         "playingToday": true,
         "updatedAt": "12/27 04:08",
         "comment": "Green (ankle) was cleared to return to practice Saturday."
-      },
-      "news": []
-    },
-    "koa peat": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/24 08:29",
-        "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports."
       },
       "news": []
     },
@@ -3900,6 +3858,25 @@
         "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
       },
       "news": []
+    },
+    "chet holmgren": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 07:29",
+        "comment": "Holmgren (knee) is out for Thursday's game against the Heat."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 11:30",
+          "title": "Chet Holmgren: Ruled out for Thursday",
+          "summary": "Holmgren (knee) is out for Thursday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/chet-holmgren-5697"
+        }
+      ]
     },
     "franz wagner": {
       "pregame": {
@@ -4173,13 +4150,33 @@
       },
       "news": []
     },
-    "chet holmgren": {
+    "jayden quaintance": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": false,
-        "updatedAt": "10/31 09:02",
-        "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+        "updatedAt": "12/31 07:28",
+        "comment": "Quaintance (knee) remains on the inactive list for Thursday's game against the Hornets."
+      },
+      "news": []
+    },
+    "keldon johnson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 07:23",
+        "comment": "Johnson (hamstring) won't play Thursday against the Hornets."
+      },
+      "news": []
+    },
+    "jaylon tyson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 07:18",
+        "comment": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers."
       },
       "news": []
     },
@@ -4313,16 +4310,6 @@
       },
       "news": []
     },
-    "jaylin williams": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 07:19",
-        "comment": "Williams (illness) is out for Tuesday's game against the Bucks."
-      },
-      "news": []
-    },
     "aaron wiggins": {
       "pregame": {
         "status": "Out",
@@ -4413,16 +4400,6 @@
       },
       "news": []
     },
-    "jaylon tyson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 01:26",
-        "comment": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
-      },
-      "news": []
-    },
     "maliq brown": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4482,16 +4459,6 @@
       },
       "news": []
     },
-    "jayden quaintance": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/15 06:27",
-        "comment": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
-      },
-      "news": []
-    },
     "nae'qwan tomlin": {
       "pregame": {
         "status": "Out",
@@ -4509,16 +4476,6 @@
         "playingToday": false,
         "updatedAt": "12/11 12:48",
         "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
-      },
-      "news": []
-    },
-    "keldon johnson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/11 00:22",
-        "comment": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
       },
       "news": []
     },
