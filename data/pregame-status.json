@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30 10:41 (TST)",
+  "updatedAt": "2026-12-30 11:43 (TST)",
   "slateDateEst": "2026-12-29",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
-    "finished": 3,
+    "finished": 5,
     "live": 3,
-    "upcoming": 3,
-    "label": "12/29 GAMES · 3 完賽 · 3 進行中 / 共 9 場"
+    "upcoming": 1,
+    "label": "12/29 GAMES · 5 完賽 · 3 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -73,9 +73,9 @@
       "home": "DAL",
       "tipoffTst": "12/30 09:00",
       "state": "in",
-      "detail": "8:28 - 3rd",
-      "awayScore": "56",
-      "homeScore": "76",
+      "detail": "1:10 - 4th",
+      "awayScore": "99",
+      "homeScore": "112",
       "ts": 1798592400.0,
       "gameEnv": null
     },
@@ -84,10 +84,10 @@
       "away": "SAS",
       "home": "MEM",
       "tipoffTst": "12/30 09:00",
-      "state": "in",
-      "detail": "5:07 - 3rd",
-      "awayScore": "80",
-      "homeScore": "60",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "123",
+      "homeScore": "104",
       "ts": 1798592400.0,
       "gameEnv": null
     },
@@ -96,10 +96,10 @@
       "away": "MIL",
       "home": "OKC",
       "tipoffTst": "12/30 09:00",
-      "state": "in",
-      "detail": "2:38 - 3rd",
-      "awayScore": "70",
-      "homeScore": "84",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "104",
+      "homeScore": "116",
       "ts": 1798592400.0,
       "gameEnv": null
     },
@@ -108,36 +108,24 @@
       "away": "BKN",
       "home": "POR",
       "tipoffTst": "12/30 11:00",
-      "state": "pre",
-      "detail": "12/29 - 10:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "10:07 - 2nd",
+      "awayScore": "33",
+      "homeScore": "34",
       "ts": 1798599600.0,
-      "gameEnv": {
-        "overUnder": 223.5,
-        "spread": -9.5,
-        "absSpread": 9.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910218",
       "away": "PHI",
       "home": "SAC",
       "tipoffTst": "12/30 11:00",
-      "state": "pre",
-      "detail": "12/29 - 10:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "11:09 - 2nd",
+      "awayScore": "33",
+      "homeScore": "13",
       "ts": 1798599600.0,
-      "gameEnv": {
-        "overUnder": 228.5,
-        "spread": 10.5,
-        "absSpread": 10.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910219",
@@ -150,8 +138,8 @@
       "homeScore": null,
       "ts": 1798601400.0,
       "gameEnv": {
-        "overUnder": 226.5,
-        "spread": -1.5,
+        "overUnder": 225.5,
+        "spread": 1.5,
         "absSpread": 1.5,
         "paceTier": "normal",
         "blowoutRisk": false
@@ -159,47 +147,11 @@
     }
   ],
   "teamGameEnv": {
-    "BKN": {
-      "opponent": "POR",
-      "isHome": false,
-      "overUnder": 223.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "POR": {
-      "opponent": "BKN",
-      "isHome": true,
-      "overUnder": 223.5,
-      "spread": -9.5,
-      "absSpread": 9.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "PHI": {
-      "opponent": "SAC",
-      "isHome": false,
-      "overUnder": 228.5,
-      "spread": 10.5,
-      "absSpread": 10.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "SAC": {
-      "opponent": "PHI",
-      "isHome": true,
-      "overUnder": 228.5,
-      "spread": 10.5,
-      "absSpread": 10.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "HOU": {
       "opponent": "LAL",
       "isHome": false,
-      "overUnder": 226.5,
-      "spread": -1.5,
+      "overUnder": 225.5,
+      "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
@@ -207,8 +159,8 @@
     "LAL": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 226.5,
-      "spread": -1.5,
+      "overUnder": 225.5,
+      "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
@@ -1503,13 +1455,13 @@
     ]
   },
   "summary": {
-    "totalInjuries": 104,
-    "playingTodayInjuries": 57,
-    "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 124,
+    "totalInjuries": 103,
+    "playingTodayInjuries": 56,
+    "playingTodayRostered": 20,
+    "hoverIndexedPlayers": 123,
     "lastNightGames": 4,
     "depthChartsCount": 26,
-    "oddsGamesCount": 3
+    "oddsGamesCount": 1
   },
   "injuries": [
     {
@@ -1607,22 +1559,6 @@
       "updatedAt": "12/30 02:08",
       "ts": 1798567680.0,
       "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
-    },
-    {
-      "player": "Joel Embiid",
-      "yahooId": "5294",
-      "nbaTeam": "PHI",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 48,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/29 09:14",
-      "ts": 1798506840.0,
-      "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings."
     },
     {
       "player": "Jalen Johnson",
@@ -3210,7 +3146,7 @@
         {
           "category": "news",
           "source": "CBS Sports",
-          "publishedAt": "12/30 03:24",
+          "publishedAt": "12/30 09:33",
           "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
           "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
@@ -3244,16 +3180,6 @@
         "playingToday": true,
         "updatedAt": "12/30 02:08",
         "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
-      },
-      "news": []
-    },
-    "joel embiid": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/29 09:14",
-        "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings."
       },
       "news": []
     },
@@ -3828,16 +3754,7 @@
         "updatedAt": "12/30 08:05",
         "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 12:06",
-          "title": "Jusuf Nurkic: Ruled out for Wednesday",
-          "summary": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580"
-        }
-      ]
+      "news": []
     },
     "anthony davis": {
       "pregame": {
@@ -4359,6 +4276,69 @@
       },
       "news": []
     },
+    "cooper flagg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 09:33",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        },
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/29 04:33",
+          "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
+          "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
+          "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10"
+        }
+      ]
+    },
+    "giannis antetokounmpo": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/30 09:32",
+          "title": "Victor Wembanyama, Giannis Antetokounmpo Lead NBA All-Star Voting",
+          "summary": "Victor Wembanyama and Giannis Antetokounmpo lead their conferences in the first fan returns for the 2027 NBA All-Star Game, the league announced on Tuesday. Wembanyama has the most votes overall with 1,257,681, while Antetokounmpo is second with 1,232,560. Wem",
+          "url": "https://basketball.realgm.com/wiretap/289146/Victor-Wembanyama-Giannis-Antetokounmpo-Lead-NBA-All-Star-Voting"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        }
+      ]
+    },
+    "victor wembanyama": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/30 09:32",
+          "title": "Victor Wembanyama, Giannis Antetokounmpo Lead NBA All-Star Voting",
+          "summary": "Victor Wembanyama and Giannis Antetokounmpo lead their conferences in the first fan returns for the 2027 NBA All-Star Game, the league announced on Tuesday. Wembanyama has the most votes overall with 1,257,681, while Antetokounmpo is second with 1,232,560. Wem",
+          "url": "https://basketball.realgm.com/wiretap/289146/Victor-Wembanyama-Giannis-Antetokounmpo-Lead-NBA-All-Star-Voting"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        }
+      ]
+    },
     "yaxel lendeborg": {
       "pregame": null,
       "news": [
@@ -4385,69 +4365,6 @@
         }
       ]
     },
-    "cooper flagg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:24",
-          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/29 04:33",
-          "title": "Cooper Flagg, Brandon Miller Named NBA's Players Of Week 10",
-          "summary": "Cooper Flagg and Brandon Miller have been named the NBA's Players of the Week for Week 10. Flagg averaged 36.34 points, 7.3 rebounds and 12.3 assists as the Dallas Mavericks went 3-0. Miller averaged 25.3 points and 4.3 assists as the Charlotte Hornets went 4-",
-          "url": "https://basketball.realgm.com/wiretap/289132/Cooper-Flagg-Brandon-Miller-Named-NBAs-Players-Of-Week-10"
-        }
-      ]
-    },
-    "giannis antetokounmpo": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 01:30",
-          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
-        }
-      ]
-    },
-    "victor wembanyama": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/29 12:09",
-          "title": "Victor Wembanyama: Gets green light Tuesday",
-          "summary": "Wembanyama (ankle) is available for Tuesday's game at Memphis, Tom Orsborn of the San Antonio Express-News reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
-        }
-      ]
-    },
     "lebron james": {
       "pregame": null,
       "news": [
@@ -4458,6 +4375,14 @@
           "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
           "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        },
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 14:30",
+          "title": "LeBron James: Will play Tuesday",
+          "summary": "James (back) is available for Tuesday's game at Sacramento, Kris Rhim of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
         }
       ]
     },
@@ -4563,9 +4488,43 @@
         }
       ]
     },
+    "alex caruso": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 14:43",
+          "title": "Alex Caruso: Exits to locker room",
+          "summary": "Caruso (undisclosed) exited to the locker room in the third quarter of Tuesday's game against the Bucks, Steve McGehee of News 9 Oklahoma City reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-caruso-3952"
+        }
+      ]
+    },
+    "joel embiid": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/29 14:36",
+          "title": "Joel Embiid: Will play Tuesday",
+          "summary": "Embiid (ankle) is available for Tuesday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
+        }
+      ]
+    },
     "luka dončić": {
       "pregame": null,
       "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/29 14:35",
+          "title": "Luka Doncic: Available Tuesday",
+          "summary": "Doncic (quadriceps) is available for Tuesday's game against the Rockets, Trevor Lane of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
+        },
         {
           "category": "injury",
           "source": "RealGM",
@@ -4573,14 +4532,6 @@
           "title": "Luka Doncic Upgraded To Questionable Versus Rockets On Tuesday",
           "summary": "The Los Angeles Lakers upgraded Luka Doncic to questionable ahead of their matchup against the Houston Rockets on Tuesday. Doncic suffered a right quad injury on December 23 and has missed two games. Doncic can only miss ten more games this year before he is n",
           "url": "https://basketball.realgm.com/wiretap/289138/Luka-Doncic-Upgraded-To-Questionable-Versus-Rockets-On-Tuesday"
-        },
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/28 23:14",
-          "title": "NBA PER Rankings, Week 10: Cooper Flagg Rises To 27.1",
-          "summary": "Cooper Flagg posted the biggest gain in PER among the leaders for the second straight week, improving from 26.1 to 27.1. Flagg remains No. 5 but now trails Luka Doncic by just 0.3 for No. 4. Flagg is finishing the best individual month of his career . Nikola J",
-          "url": "https://basketball.realgm.com/wiretap/289130/NBA-PER-Rankings-Week-10-Cooper-Flagg-Rises-To-271"
         }
       ]
     },
@@ -4594,19 +4545,6 @@
           "title": "Donovan Clingan: Good to go Tuesday",
           "summary": "Clingan (ankle) is available for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254"
-        }
-      ]
-    },
-    "brayden burries": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/29 12:40",
-          "title": "Brayden Burries: Starting sans Rollins",
-          "summary": "Burries will start Tuesday's game against the Thunder. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967"
         }
       ]
     },
@@ -4667,19 +4605,6 @@
           "title": "Jazz Not 'Discouraging' Trade Discussions Involving Lauri Markkanen",
           "summary": "The Utah Jazz are not actively \"discouraging\" trade discussions involving Lauri Markkanen, sources told Marc Stein of The Stein Line. Stein adds that the Jazz have also yet to officially open up trade talks for Markkanen. Markkanen has missed time this season ",
           "url": "https://basketball.realgm.com/wiretap/289125/Jazz-Not-Discouraging-Trade-Discussions-Involving-Lauri-Markkanen"
-        }
-      ]
-    },
-    "jarace walker": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/28 13:38",
-          "title": "Pacers Looking To Upgrade Center Depth",
-          "summary": "The Indiana Pacers are looking to upgrade their center depth ahead of the trade deadline, according to Marc Stein of The Stein Line. Stein reported earlier in December that the team was interested in trading for a veteran wing, with Jarace Walker and Ben Shepp",
-          "url": "https://basketball.realgm.com/wiretap/289124/Pacers-Looking-To-Upgrade-Center-Depth"
         }
       ]
     }
