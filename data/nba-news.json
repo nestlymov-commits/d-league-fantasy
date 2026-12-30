@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 03:04 (TST)",
+  "updatedAt": "2026-12-31 03:58 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,29 @@
   "rosteredHits": 32,
   "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "RealGM Radio: Breaking Down The Anthony Davis To The Warriors Trade",
+      "summary": "The Golden State Warriors end the Draymond Green era with a stunning Anthony Davis trade. Can Steph Curry and Anthony Davis form a championship-caliber duo, or has the Warriors' window closed for good? Wes Goldberg breaks down the blockbuster deal sending Dray",
+      "url": "https://basketball.realgm.com/wiretap/289161/RealGM-Radio-Breaking-Down-The-Anthony-Davis-To-The-Warriors-Trade",
+      "publishedAt": "12/31 02:30",
+      "ts": 1798655414.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 245
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time",
@@ -176,6 +199,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Caleb Wilson: Remains limited off bench",
+      "summary": "Wilson ended with eight points (3-11 FG, 2-4 3Pt), four rebounds, two assists, one block and one steal in 19 minutes during Tuesday's 112-111 loss to the Hawks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/caleb-wilson-6926",
+      "publishedAt": "12/30 19:28",
+      "ts": 1798630080.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Caleb Wilson",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cameron Boozer: Held to two points in loss",
+      "summary": "Boozer finished with two points (0-4 FG, 2-2 FT), three rebounds and five assists over 25 minutes during Tuesday's 123-104 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cameron-boozer-6923",
+      "publishedAt": "12/30 19:25",
+      "ts": 1798629900.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Cameron Boozer",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Klay Thompson: Drains four triples, swats three shots",
       "summary": "Thompson accumulated 13 points (4-9 FG, 4-8 3Pt, 1-1 FT), one rebound, one assist and three blocks over 26 minutes during Tuesday's 115-99 loss to the Mavericks. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/klay-thompson-3197",
@@ -220,42 +279,6 @@
       "category": "injury",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Giannis Antetokounmpo: Struggles with shooting efficiency",
-      "summary": "Antetokounmpo had 12 points (4-15 FG, 0-2 3Pt, 4-10 FT), nine rebounds, four assists and two steals across 34 minutes during Tuesday's 115-99 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
-      "publishedAt": "12/30 16:52",
-      "ts": 1798620720.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Giannis Antetokounmpo",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Davion Mitchell: Dishes out nine assists",
-      "summary": "Mitchell supplied 11 points (4-8 FG, 2-4 3Pt, 1-1 FT), four rebounds, nine assists and one steal across 37 minutes during Tuesday's 115-99 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/davion-mitchell-5354",
-      "publishedAt": "12/30 16:47",
-      "ts": 1798620420.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Davion Mitchell",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
@@ -712,29 +735,6 @@
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Aaron Gordon Open To Being Traded To Playoff Team",
-      "summary": "Veteran forward Aaron Gordon's stay in Los Angeles might not be a long one. Gordon is open to being re-traded by the LA Clippers, as long as he lands with a playoff team. The Clippers acquired Gordon, Zeke Nnaji and future first- and second-round picks for Rui",
-      "url": "https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team",
-      "publishedAt": "12/29 21:34",
-      "ts": 1798551276.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        },
-        {
-          "player": "Zeke Nnaji",
-          "status": "fa",
-          "rank": 442
         }
       ],
       "scope": "rostered"
