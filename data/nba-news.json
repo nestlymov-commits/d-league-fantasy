@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 18:56 (TST)",
+  "updatedAt": "2026-12-30 19:52 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -162,6 +162,24 @@
         }
       ],
       "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandon Miller: Pours in 18 points in blowout",
+      "summary": "Miller closed with 18 points (6-13 FG, 2-7 3Pt, 4-4 FT), seven rebounds, four assists and one block across 26 minutes during Tuesday's 102-79 victory over the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "publishedAt": "12/30 10:59",
+      "ts": 1798599540.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Miller",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "Rotowire",
@@ -559,24 +577,6 @@
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Records triple-double in return",
-      "summary": "James compiled 16 points (6-10 FG, 3-6 3Pt, 1-5 FT), 10 rebounds, 11 assists and three steals across 23 minutes during Tuesday's 128-85 win over the Kings. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/29 17:53",
-      "ts": 1798537980.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
