@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30 09:03 (TST)",
+  "updatedAt": "2026-12-30 09:17 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -374,6 +374,24 @@
     },
     {
       "source": "Rotowire",
+      "title": "Donovan Clingan: Good to go Tuesday",
+      "summary": "Clingan (ankle) is available for Tuesday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
+      "publishedAt": "12/29 13:14",
+      "ts": 1798521240.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Donovan Clingan",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Brayden Burries: Starting sans Rollins",
       "summary": "Burries will start Tuesday's game against the Thunder. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/brayden-burries-6967",
@@ -440,24 +458,6 @@
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Anthony Davis: Ruled out for Wednesday",
-      "summary": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "12/29 11:26",
-      "ts": 1798514760.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
