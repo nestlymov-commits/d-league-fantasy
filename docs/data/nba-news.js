@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 01:54 (TST)",
+  "updatedAt": "2027-01-01 02:58 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -147,6 +147,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Keegan Murray: Suiting up Thursday",
+      "summary": "Murray (ankle) is available for Thursday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699",
+      "publishedAt": "12/31 18:28",
+      "ts": 1798712880.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Keegan Murray",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kyrie Irving: Won't play Friday",
+      "summary": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
+      "publishedAt": "12/31 18:28",
+      "ts": 1798712880.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyrie Irving",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Iffy for Friday",
+      "summary": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "12/31 17:52",
+      "ts": 1798710720.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Immanuel Quickley",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Cooper Flagg: Expected to miss time",
       "summary": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
@@ -177,60 +231,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 8,
           "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Tyrese Maxey: Erupts for 34 points in loss",
-      "summary": "Maxey supplied 34 points (12-23 FG, 1-8 3Pt, 9-11 FT), five rebounds, eight assists, one block and two steals across 38 minutes during Wednesday's 123-117 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
-      "publishedAt": "12/31 15:45",
-      "ts": 1798703100.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Tyrese Maxey",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Josh Giddey: Limited to 20 minutes in loss",
-      "summary": "Giddey totaled eight points (2-10 FG, 1-5 3Pt, 3-3 FT), five rebounds, six assists and one block over 20 minutes during Wednesday's 115-100 loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
-      "publishedAt": "12/31 15:34",
-      "ts": 1798702440.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Josh Giddey",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Norman Powell: Scores 17 points in loss",
-      "summary": "Powell chipped in 17 points (5-12 FG, 3-5 3Pt, 4-4 FT) and three steals over 29 minutes during Wednesday's 115-100 loss to Boston. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
-      "publishedAt": "12/31 15:27",
-      "ts": 1798702020.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Norman Powell",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
