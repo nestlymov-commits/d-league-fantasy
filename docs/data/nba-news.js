@@ -1,15 +1,61 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 22:09 (TST)",
+  "updatedAt": "2026-12-31 23:01 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 32,
+  "rosteredHits": 31,
   "faHits": 4,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Patrick Beverley Released By Boulazac Basket Dordogne In France",
+      "summary": "Veteran guard Patrick Beverley has been released by French club Boulazac Basket Dordogne. Beverley had started five games for the club and recently returned from a two-month absence. The club's statement said: \"Boulazac Basket Dordogne announces the end of its",
+      "url": "https://basketball.realgm.com/wiretap/289169/Patrick-Beverley-Released-By-Boulazac-Basket-Dordogne-In-France",
+      "publishedAt": "12/31 22:13",
+      "ts": 1798726427.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "RealGM",
+      "title": "Thunder Apply For Disabled Player Exception For Ajay Mitchell",
+      "summary": "The Oklahoma City Thunder have applied for a Disabled Player Exception for Ajay Mitchell. The Thunder lost Mitchell for the season when he tore his left ACL in a game on December 18. If approved, Oklahoma City will get a DPE worth $1.4 million, which is half o",
+      "url": "https://basketball.realgm.com/wiretap/289168/Thunder-Apply-For-Disabled-Player-Exception-For-Ajay-Mitchell",
+      "publishedAt": "12/31 21:55",
+      "ts": 1798725311.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Ajay Mitchell",
+          "status": "fa",
+          "rank": 111
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Cam Spencer Says He's 'Pretty Aware' Of 52 Players Drafted Ahead Of Him",
+      "summary": "Cam Spencer has not forgotten about the 52 players selected before him in the 2024 NBA Draft. The Memphis Grizzlies guard told Sam Yip of HoopsHype that his draft position continues to drive him in his third season. \"Yeah, I'm pretty aware of who was ahead of ",
+      "url": "https://basketball.realgm.com/wiretap/289167/Cam-Spencer-Says-Hes-Pretty-Aware-Of-52-Players-Drafted-Ahead-Of-Him",
+      "publishedAt": "12/31 21:49",
+      "ts": 1798724943.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Cam Spencer",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
@@ -537,46 +583,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Wizards Open To Keeping Draymond Green If No Third Team Joins Trade",
-      "summary": "The Washington Wizards are interested in keeping Draymond Green if they cannot find another team to join their Anthony Davis trade with the Golden State Warriors, sources told The Stein Line. Washington believes Green could be a valuable mentor for its young p",
-      "url": "https://basketball.realgm.com/wiretap/289148/Wizards-Open-To-Keeping-Draymond-Green-If-No-Third-Team-Joins-Trade",
-      "publishedAt": "12/30 11:48",
-      "ts": 1798602539.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Draymond Green Expected To Receive Interest From Lakers, Pistons, 76ers, Celtics If Bought Out",
-      "summary": "Draymond Green is expected to draw interest from the Los Angeles Lakers, Detroit Pistons, Philadelphia 76ers and Boston Celtics if he reaches the buyout market. Green was traded by the Golden State Warriors to the Washington Wizards as part of the Anthony Davi",
-      "url": "https://basketball.realgm.com/wiretap/289147/Draymond-Green-Expected-To-Receive-Interest-From-Lakers-Pistons-76ers-Celtics-If-Bought-Out",
-      "publishedAt": "12/30 11:45",
-      "ts": 1798602303.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        }
-      ],
-      "scope": "fa"
-    },
-    {
       "source": "CBS Sports",
       "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
       "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
@@ -596,30 +602,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Victor Wembanyama, Giannis Antetokounmpo Lead NBA All-Star Voting",
-      "summary": "Victor Wembanyama and Giannis Antetokounmpo lead their conferences in the first fan returns for the 2027 NBA All-Star Game, the league announced on Tuesday. Wembanyama has the most votes overall with 1,257,681, while Antetokounmpo is second with 1,232,560. Wem",
-      "url": "https://basketball.realgm.com/wiretap/289146/Victor-Wembanyama-Giannis-Antetokounmpo-Lead-NBA-All-Star-Voting",
-      "publishedAt": "12/30 09:32",
-      "ts": 1798594344.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Giannis Antetokounmpo",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        },
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
