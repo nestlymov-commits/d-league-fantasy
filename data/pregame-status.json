@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 11:42 (TST)",
+  "updatedAt": "2026-12-31 11:56 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
@@ -67,9 +67,9 @@
       "home": "PHX",
       "tipoffTst": "12/31 10:00",
       "state": "in",
-      "detail": "4:50 - 3rd",
-      "awayScore": "77",
-      "homeScore": "73",
+      "detail": "11:41 - 4th",
+      "awayScore": "90",
+      "homeScore": "92",
       "ts": 1798682400.0,
       "gameEnv": null
     },
@@ -79,9 +79,9 @@
       "home": "UTA",
       "tipoffTst": "12/31 10:00",
       "state": "in",
-      "detail": "7:09 - 3rd",
-      "awayScore": "72",
-      "homeScore": "71",
+      "detail": "3:28 - 3rd",
+      "awayScore": "78",
+      "homeScore": "80",
       "ts": 1798682400.0,
       "gameEnv": null
     },
@@ -91,9 +91,9 @@
       "home": "GSW",
       "tipoffTst": "12/31 11:00",
       "state": "in",
-      "detail": "9:50 - 2nd",
-      "awayScore": "35",
-      "homeScore": "32",
+      "detail": "2:51 - 2nd",
+      "awayScore": "47",
+      "homeScore": "49",
       "ts": 1798686000.0,
       "gameEnv": null
     }
@@ -1353,7 +1353,7 @@
     "totalInjuries": 112,
     "playingTodayInjuries": 43,
     "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 131,
+    "hoverIndexedPlayers": 130,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 0
@@ -4429,6 +4429,40 @@
         }
       ]
     },
+    "jayson tatum": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 15:48",
+          "title": "Jayson Tatum: Scores 24 points with 10 dimes",
+          "summary": "Tatum finished Wednesday's 115-100 win over Chicago with 24 points (6-14 FG, 2-8 3Pt, 10-13 FT), six rebounds, 10 assists, one steal and one block in 35 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 01:30",
+          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
+        }
+      ]
+    },
+    "alex sarr": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 15:35",
+          "title": "Alex Sarr: Scores team-high 24 points in loss",
+          "summary": "Sarr provided 24 points (10-13 FG, 2-3 3Pt, 2-2 FT), four rebounds, one assist and two blocks across 32 minutes during Wednesday's 113-100 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240"
+        }
+      ]
+    },
     "jalen duren": {
       "pregame": null,
       "news": [
@@ -4465,32 +4499,6 @@
           "title": "Malevy Leons: Starting Wednesday",
           "summary": "Leons will start Wednesday against the Rockets, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/malevy-leons-6329"
-        }
-      ]
-    },
-    "reed sheppard": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/30 14:38",
-          "title": "Reed Sheppard: Starting Wednesday",
-          "summary": "Sheppard will start Wednesday against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/reed-sheppard-6257"
-        }
-      ]
-    },
-    "alperen şengün": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 14:36",
-          "title": "Alperen Sengun: Available vs. Warriors",
-          "summary": "Sengun (hand) is available for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404"
         }
       ]
     },
@@ -4593,19 +4601,6 @@
           "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
           "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
           "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/"
-        }
-      ]
-    },
-    "jayson tatum": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 01:30",
-          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
         }
       ]
     },

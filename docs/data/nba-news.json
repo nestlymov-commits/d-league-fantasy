@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31 11:09 (TST)",
+  "updatedAt": "2026-12-31 11:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 30,
-  "faHits": 7,
+  "rosteredHits": 31,
+  "faHits": 6,
   "items": [
     {
       "source": "CBS Sports",
@@ -227,6 +227,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Jayson Tatum: Scores 24 points with 10 dimes",
+      "summary": "Tatum finished Wednesday's 115-100 win over Chicago with 24 points (6-14 FG, 2-8 3Pt, 10-13 FT), six rebounds, 10 assists, one steal and one block in 35 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+      "publishedAt": "12/30 15:48",
+      "ts": 1798616880.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jayson Tatum",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Alex Sarr: Scores team-high 24 points in loss",
+      "summary": "Sarr provided 24 points (10-13 FG, 2-3 3Pt, 2-2 FT), four rebounds, one assist and two blocks across 32 minutes during Wednesday's 113-100 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
+      "publishedAt": "12/30 15:35",
+      "ts": 1798616100.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Alex Sarr",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jalen Duren: Double-doubles in 16 minutes",
       "summary": "Duren provided 12 points (3-7 FG, 0-1 3Pt, 6-9 FT), 11 rebounds, one assist, one steal and one block over 16 minutes in Wednesday's 115-97 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
@@ -277,41 +313,6 @@
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Reed Sheppard: Starting Wednesday",
-      "summary": "Sheppard will start Wednesday against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/reed-sheppard-6257",
-      "publishedAt": "12/30 14:38",
-      "ts": 1798612680.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Reed Sheppard",
-          "status": "fa",
-          "rank": 159
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alperen Sengun: Available vs. Warriors",
-      "summary": "Sengun (hand) is available for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
-      "publishedAt": "12/30 14:36",
-      "ts": 1798612560.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Alperen Şengün",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "RealGM",
