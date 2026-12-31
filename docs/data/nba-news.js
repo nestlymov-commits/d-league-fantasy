@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 05:56 (TST)",
+  "updatedAt": "2027-01-01 06:50 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -168,60 +168,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Naz Reid: Scores 15 points in blowout loss",
-      "summary": "Reid registered 15 points (5-15 FG, 1-5 3Pt, 4-6 FT), eight rebounds, four assists and one block across 40 minutes during Thursday's 115-93 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
-      "publishedAt": "12/31 20:39",
-      "ts": 1798720740.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Naz Reid",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Victor Wembanyama: Drops 31 points in victory",
-      "summary": "Wembanyama finished Thursday's 115-93 win over the Hornets with 31 points (12-23 FG, 3-7 3Pt, 4-5 FT), 13 rebounds, four blocks, three assists and one steal across 28 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "12/31 20:36",
-      "ts": 1798720560.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "OG Anunoby: Ruled out Thursday",
-      "summary": "Anunoby (left toe sprain) is out for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
-      "publishedAt": "12/31 20:05",
-      "ts": 1798718700.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "OG Anunoby",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
       "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
@@ -305,33 +251,87 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Kyshawn George: Ruled out for Friday",
-      "summary": "George (right groin strain) is out for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
-      "publishedAt": "12/31 09:50",
-      "ts": 1798681800.0,
-      "category": "injury",
+      "title": "Donovan Mitchell: Erupts for season-high 42 points Thursday",
+      "summary": "Mitchell finished Thursday's 135-123 win over the Clippers with 42 points (16-26 FG, 3-9 3Pt, 7-7 FT), three rebounds, nine assists and two steals across 35 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
+      "publishedAt": "12/31 10:43",
+      "ts": 1798684980.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "Kyshawn George",
+          "player": "Donovan Mitchell",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 3,
+          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Brandin Podziemski: Expected to miss at least two weeks",
-      "summary": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
-      "publishedAt": "12/31 09:40",
-      "ts": 1798681200.0,
+      "title": "Darius Garland: Scores 23 points in return to Cleveland",
+      "summary": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/31 10:34",
+      "ts": 1798684440.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Darius Garland",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Nickeil Alexander-Walker: Drops 32 points in win",
+      "summary": "Alexander-Walker amassed 32 points (10-18 FG, 6-7 3Pt, 6-6 FT), nine assists, five rebounds and one steal across 35 minutes in Thursday's 128-111 win over the Bucks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
+      "publishedAt": "12/31 10:27",
+      "ts": 1798684020.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Nickeil Alexander-Walker",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kel'el Ware: Logs another double-double in loss",
+      "summary": "Ware finished Thursday's 128-111 loss to the Hawks with 29 points (12-18 FG, 5-6 3Pt), 13 rebounds, four assists, two blocks and one steal across 36 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
+      "publishedAt": "12/31 10:23",
+      "ts": 1798683780.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Kel'el Ware",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Alex Sarr: Iffy for Friday",
+      "summary": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
+      "publishedAt": "12/31 09:53",
+      "ts": 1798681980.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Brandin Podziemski",
+          "player": "Alex Sarr",
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
