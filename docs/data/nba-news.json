@@ -1,14 +1,38 @@
 {
-  "updatedAt": "2026-12-31 21:19 (TST)",
+  "updatedAt": "2026-12-31 22:09 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 33,
+  "totalItems": 38,
+  "rosteredHits": 32,
   "faHits": 4,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+      "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
+      "publishedAt": "12/31 21:46",
+      "ts": 1798724809.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        },
+        {
+          "player": "Jayson Tatum",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
@@ -758,30 +782,6 @@
     },
     {
       "source": "CBS Sports",
-      "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-      "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
-      "publishedAt": "12/30 01:30",
-      "ts": 1798565415.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Giannis Antetokounmpo",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        },
-        {
-          "player": "Jayson Tatum",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
       "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
       "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/",
@@ -799,30 +799,6 @@
           "player": "DeMar DeRozan",
           "status": "fa",
           "rank": 260
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-      "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
-      "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/",
-      "publishedAt": "12/28 23:24",
-      "ts": 1798471460.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        },
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
