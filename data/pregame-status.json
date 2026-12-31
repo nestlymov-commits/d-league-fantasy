@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 09:41 (TST)",
+  "updatedAt": "2026-12-31 10:41 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
   "slateProgress": {
     "total": 6,
-    "finished": 0,
-    "live": 3,
-    "upcoming": 3,
-    "label": "12/30 GAMES · 3 進行中 / 共 6 場"
+    "finished": 1,
+    "live": 4,
+    "upcoming": 1,
+    "label": "12/30 GAMES · 1 完賽 · 4 進行中 / 共 6 場"
   },
   "playingTeams": [
     "BOS",
@@ -30,10 +30,10 @@
       "away": "NOP",
       "home": "DET",
       "tipoffTst": "12/31 08:00",
-      "state": "in",
-      "detail": "7:09 - 3rd",
-      "awayScore": "62",
-      "homeScore": "68",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "97",
+      "homeScore": "115",
       "ts": 1798675200.0,
       "gameEnv": null
     },
@@ -43,9 +43,9 @@
       "home": "TOR",
       "tipoffTst": "12/31 08:30",
       "state": "in",
-      "detail": "2:35 - 2nd",
-      "awayScore": "48",
-      "homeScore": "59",
+      "detail": "8:02 - 4th",
+      "awayScore": "85",
+      "homeScore": "97",
       "ts": 1798677000.0,
       "gameEnv": null
     },
@@ -55,9 +55,9 @@
       "home": "CHI",
       "tipoffTst": "12/31 09:00",
       "state": "in",
-      "detail": "11:57 - 2nd",
-      "awayScore": "28",
-      "homeScore": "26",
+      "detail": "3:17 - 3rd",
+      "awayScore": "80",
+      "homeScore": "76",
       "ts": 1798678800.0,
       "gameEnv": null
     },
@@ -66,36 +66,24 @@
       "away": "PHI",
       "home": "PHX",
       "tipoffTst": "12/31 10:00",
-      "state": "pre",
-      "detail": "12/30 - 9:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "11:08 - 2nd",
+      "awayScore": "37",
+      "homeScore": "28",
       "ts": 1798682400.0,
-      "gameEnv": {
-        "overUnder": 221.5,
-        "spread": -3.5,
-        "absSpread": 3.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910224",
       "away": "NYK",
       "home": "UTA",
       "tipoffTst": "12/31 10:00",
-      "state": "pre",
-      "detail": "12/30 - 9:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "33.8 - 1st",
+      "awayScore": "44",
+      "homeScore": "29",
       "ts": 1798682400.0,
-      "gameEnv": {
-        "overUnder": 224.5,
-        "spread": 5.5,
-        "absSpread": 5.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910225",
@@ -117,42 +105,6 @@
     }
   ],
   "teamGameEnv": {
-    "PHI": {
-      "opponent": "PHX",
-      "isHome": false,
-      "overUnder": 221.5,
-      "spread": -3.5,
-      "absSpread": 3.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "PHX": {
-      "opponent": "PHI",
-      "isHome": true,
-      "overUnder": 221.5,
-      "spread": -3.5,
-      "absSpread": 3.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "NYK": {
-      "opponent": "UTA",
-      "isHome": false,
-      "overUnder": 224.5,
-      "spread": 5.5,
-      "absSpread": 5.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "UTA": {
-      "opponent": "NYK",
-      "isHome": true,
-      "overUnder": 224.5,
-      "spread": 5.5,
-      "absSpread": 5.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
@@ -1423,15 +1375,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 113,
-    "playingTodayInjuries": 44,
-    "playingTodayRostered": 22,
+    "totalInjuries": 112,
+    "playingTodayInjuries": 43,
+    "playingTodayRostered": 21,
     "hoverIndexedPlayers": 129,
     "lastNightGames": 9,
     "depthChartsCount": 25,
-    "oddsGamesCount": 3
+    "oddsGamesCount": 1
   },
   "injuries": [
+    {
+      "player": "Tari Eason",
+      "yahooId": "6707",
+      "nbaTeam": "HOU",
+      "positions": "SG,SF,PF",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 81,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 09:44",
+      "ts": 1798681440.0,
+      "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
+    },
     {
       "player": "Stephen Curry",
       "yahooId": "4612",
@@ -1513,22 +1481,6 @@
       "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
     },
     {
-      "player": "Tari Eason",
-      "yahooId": "6707",
-      "nbaTeam": "HOU",
-      "positions": "SG,SF,PF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 81,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 05:26",
-      "ts": 1798665960.0,
-      "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors."
-    },
-    {
       "player": "Fred VanVleet",
       "yahooId": "5727",
       "nbaTeam": "HOU",
@@ -1543,22 +1495,6 @@
       "updatedAt": "12/31 05:23",
       "ts": 1798665780.0,
       "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
-    },
-    {
-      "player": "Alperen Şengün",
-      "yahooId": "6558",
-      "nbaTeam": "HOU",
-      "positions": "PF,C",
-      "owner": "Booker能吧",
-      "teamId": 3,
-      "isAvailable": false,
-      "rank": 17,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 05:21",
-      "ts": 1798665660.0,
-      "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors."
     },
     {
       "player": "Kevin Durant",
@@ -3242,6 +3178,16 @@
     }
   ],
   "hoverByPlayer": {
+    "tari eason": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 09:44",
+        "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
+      },
+      "news": []
+    },
     "stephen curry": {
       "pregame": {
         "status": "Out",
@@ -3260,12 +3206,12 @@
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/"
         },
         {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 06:32",
-          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 13:26",
+          "title": "Stephen Curry: Could play Saturday",
+          "summary": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
         }
       ]
     },
@@ -3297,16 +3243,7 @@
         "updatedAt": "12/31 07:04",
         "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 11:04",
-          "title": "Immanuel Quickley: Won't play Wednesday",
-          "summary": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
-        }
-      ]
+      "news": []
     },
     "michael porter jr.": {
       "pregame": {
@@ -3318,16 +3255,6 @@
       },
       "news": []
     },
-    "tari eason": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 05:26",
-        "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors."
-      },
-      "news": []
-    },
     "fred vanvleet": {
       "pregame": {
         "status": "Out",
@@ -3335,16 +3262,6 @@
         "playingToday": true,
         "updatedAt": "12/31 05:23",
         "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
-      },
-      "news": []
-    },
-    "alperen şengün": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 05:21",
-        "comment": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors."
       },
       "news": []
     },
@@ -3814,16 +3731,7 @@
         "updatedAt": "12/31 07:29",
         "comment": "Holmgren (knee) is out for Thursday's game against the Heat."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 11:30",
-          "title": "Chet Holmgren: Ruled out for Thursday",
-          "summary": "Holmgren (knee) is out for Thursday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/chet-holmgren-5697"
-        }
-      ]
+      "news": []
     },
     "franz wagner": {
       "pregame": {
@@ -4573,6 +4481,19 @@
           "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
           "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        }
+      ]
+    },
+    "steven adams": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 13:47",
+          "title": "Steven Adams: Not expected to play Wednesday",
+          "summary": "Head coach Ime Udoka said that while Adams (back) will be available for Wednesday's game against the Warriors, he will only be deployed in an \"emergency situation,\" Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this up",
+          "url": "https://www.rotowire.com//basketball/player/steven-adams-3445"
         }
       ]
     },
