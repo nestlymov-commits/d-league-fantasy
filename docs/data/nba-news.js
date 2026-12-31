@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 17:59 (TST)",
+  "updatedAt": "2026-12-31 18:07 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -46,7 +46,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "fa"
@@ -87,7 +87,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -133,7 +133,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "fa"
@@ -156,7 +156,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -203,7 +203,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -303,7 +303,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -523,7 +523,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -540,7 +540,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "fa"
@@ -611,7 +611,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -681,7 +681,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         },
         {
           "player": "Moses Moody",
@@ -792,7 +792,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 262
+          "rank": 260
         }
       ],
       "scope": "rostered"

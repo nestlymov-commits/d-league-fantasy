@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 17:59 (TST)",
+  "updatedAt": "2026-12-31 18:07 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -45,7 +45,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "fa"
@@ -86,7 +86,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -132,7 +132,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "fa"
@@ -155,7 +155,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -202,7 +202,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -302,7 +302,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -522,7 +522,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -539,7 +539,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "fa"
@@ -610,7 +610,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         }
       ],
       "scope": "rostered"
@@ -680,7 +680,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 245
+          "rank": 244
         },
         {
           "player": "Moses Moody",
@@ -791,7 +791,7 @@
         {
           "player": "DeMar DeRozan",
           "status": "fa",
-          "rank": 262
+          "rank": 260
         }
       ],
       "scope": "rostered"

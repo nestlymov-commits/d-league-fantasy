@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31 16:33 (TST)",
+  "capturedAt": "2026-12-31 18:06 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -15,7 +15,7 @@
       "scoreB": 3,
       "ties": 0,
       "gamesPlayedA": 18,
-      "gamesRemA": 24,
+      "gamesRemA": 26,
       "gamesPlayedB": 16,
       "gamesRemB": 23,
       "statsA": {
@@ -99,9 +99,9 @@
       "scoreB": 4,
       "ties": 0,
       "gamesPlayedA": 19,
-      "gamesRemA": 21,
+      "gamesRemA": 22,
       "gamesPlayedB": 17,
-      "gamesRemB": 26,
+      "gamesRemB": 28,
       "statsA": {
         "fgm": 86,
         "fga": 199,
@@ -141,7 +141,7 @@
       "scoreB": 2,
       "ties": 2,
       "gamesPlayedA": 14,
-      "gamesRemA": 26,
+      "gamesRemA": 28,
       "gamesPlayedB": 15,
       "gamesRemB": 26,
       "statsA": {
@@ -183,9 +183,9 @@
       "scoreB": 0,
       "ties": 0,
       "gamesPlayedA": 20,
-      "gamesRemA": 14,
+      "gamesRemA": 18,
       "gamesPlayedB": 14,
-      "gamesRemB": 29,
+      "gamesRemB": 31,
       "statsA": {
         "fgm": 79,
         "fga": 162,
@@ -225,7 +225,7 @@
       "scoreB": 2,
       "ties": 0,
       "gamesPlayedA": 19,
-      "gamesRemA": 21,
+      "gamesRemA": 23,
       "gamesPlayedB": 14,
       "gamesRemB": 27,
       "statsA": {
@@ -2339,5 +2339,5 @@
     }
   ],
   "currentWeek": 10,
-  "matchupsUpdatedAt": "2026-12-31 15:19 (TST)"
+  "matchupsUpdatedAt": "2026-12-31 18:06 (TST)"
 }

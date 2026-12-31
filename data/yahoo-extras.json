@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 16:33 (TST)",
+  "updatedAt": "2026-12-31 18:06 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -94,14 +94,7 @@
           "status": "O"
         }
       ],
-      "benchedActive": [
-        {
-          "player": "Naz Reid",
-          "yahooId": "6253",
-          "nbaTeam": "CHA",
-          "status": null
-        }
-      ]
+      "benchedActive": []
     },
     {
       "teamId": 4,
@@ -190,20 +183,6 @@
           "status": null
         }
       ]
-    },
-    {
-      "teamId": 9,
-      "teamName": "新波瀬輔",
-      "outInStarter": [
-        {
-          "slot": "SF",
-          "player": "Michael Porter Jr.",
-          "yahooId": "6025",
-          "nbaTeam": "NOP",
-          "status": "O"
-        }
-      ],
-      "benchedActive": []
     },
     {
       "teamId": 10,
