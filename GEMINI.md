@@ -18,4 +18,5 @@
   - UX 視覺與體驗審查（Maya，按需唯讀）：`.agents/skills/maya-ux-critic/SKILL.md`（手機版面與資訊密度審查）
   - 雲端效能與免費額度守門（Owen，按需唯讀）：`.agents/skills/owen-sre-finops/SKILL.md`（Cloud Run／排程／LCP 巡檢）
   - 聯盟主編與週報／影片腳本（Sam，純 Skill）：`.agents/skills/sam-league-editor/SKILL.md`（寫完重要週報交 TONY 第 11 關查核）
+  - 集中維運中控室與閉環修復（排程專用）：`.agents/skills/ops-commander/SKILL.md`（零 Token 巡檢＋分級自動修復與匿名 Issue 追蹤）
 - **額度控管鐵則**：所有 Agent 先跑零 Token 腳本／CI，全綠燈即精簡結案；僅針對失敗項或 `git diff` 局部讀檔，善用輕量模型執行例行巡檢。
