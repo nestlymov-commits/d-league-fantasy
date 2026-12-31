@@ -1,14 +1,73 @@
 {
-  "updatedAt": "2026-12-31 15:13 (TST)",
+  "updatedAt": "2026-12-31 15:27 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
-  "rosteredHits": 31,
+  "totalItems": 39,
+  "rosteredHits": 32,
   "faHits": 4,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
+      "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
+      "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night",
+      "publishedAt": "12/31 14:45",
+      "ts": 1798699540.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Fred VanVleet",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        },
+        {
+          "player": "Kevin Durant",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Suns Not Interested In Draymond Green If Bought Out By Wizards",
+      "summary": "The Phoenix Suns wouldn't be interested in signing Draymond Green if he were to get bought out by the Washington Wizards, according to Duane Rankin of The Arizona Republic. Green is expected to receive interest from several teams , including the Lakers, Piston",
+      "url": "https://basketball.realgm.com/wiretap/289165/Suns-Not-Interested-In-Draymond-Green-If-Bought-Out-By-Wizards",
+      "publishedAt": "12/31 14:32",
+      "ts": 1798698755.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 245
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Anthony Davis Expected To Make Warriors Debut On Saturday",
+      "summary": "Anthony Davis is aiming to make his debut for the Golden State Warriors on Saturday against the Brooklyn Nets. With the Wizards given a Thursday deadline to expand the original deal , Davis will be able to practice with the Warriors on Friday. Davis has alread",
+      "url": "https://basketball.realgm.com/wiretap/289164/Anthony-Davis-Expected-To-Make-Warriors-Debut-On-Saturday",
+      "publishedAt": "12/31 14:26",
+      "ts": 1798698414.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
@@ -627,41 +686,6 @@
           "player": "Moses Moody",
           "status": "fa",
           "rank": 621
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Draymond Green Cannot Return To Warriors This Season",
-      "summary": "Draymond Green cannot re-sign with the Golden State Warriors this season, even if he is waived following his trade to the Washington Wizards. Two separate NBA rules prevent a reunion. The first rule applies to every team as a player who is traded and then waiv",
-      "url": "https://basketball.realgm.com/wiretap/289145/Draymond-Green-Cannot-Return-To-Warriors-This-Season",
-      "publishedAt": "12/30 03:56",
-      "ts": 1798574202.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 245
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Anthony Davis, Warriors Interested In Long-Term Deal After Trade",
-      "summary": "Anthony Davis is eligible to sign a three-year extension worth up to $198 million with the Golden State Warriors following his trade from the Washington Wizards. Davis and the Warriors are both interested in a long-term partnership, sources told ESPN. But no e",
-      "url": "https://basketball.realgm.com/wiretap/289144/Anthony-Davis-Warriors-Interested-In-Long-Term-Deal-After-Trade",
-      "publishedAt": "12/30 03:54",
-      "ts": 1798574068.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
