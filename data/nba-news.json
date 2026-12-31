@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 00:05 (TST)",
+  "updatedAt": "2027-01-01 00:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -146,6 +146,24 @@
     },
     {
       "source": "Rotowire",
+      "title": "Cooper Flagg: Expected to miss time",
+      "summary": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "publishedAt": "12/31 16:07",
+      "ts": 1798704420.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Devin Booker: Drops 36 in clutch performance",
       "summary": "Booker logged 36 points (11-20 FG, 5-9 3Pt, 9-11 FT), one rebound, six assists and one steal across 38 minutes during Wednesday's 123-117 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
@@ -212,24 +230,6 @@
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Paul George: Pours in 25 points in victory",
-      "summary": "George provided 25 points (9-15 FG, 4-7 3Pt, 3-3 FT), five rebounds, three assists and two steals in 33 minutes during Wednesday's 115-100 victory over the Bulls. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
-      "publishedAt": "12/31 15:22",
-      "ts": 1798701720.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Paul George",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
