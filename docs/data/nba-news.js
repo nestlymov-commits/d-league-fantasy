@@ -1,15 +1,38 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 12:04 (TST)",
+  "updatedAt": "2026-12-31 13:08 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
+  "totalItems": 38,
   "rosteredHits": 32,
-  "faHits": 5,
+  "faHits": 4,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
+      "summary": "Whether the Wizards go the buyout or trade route, it sounds like they won't be keeping Green",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
+      "publishedAt": "12/31 12:08",
+      "ts": 1798690135.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 245
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
@@ -228,6 +251,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Jaylen Brown: Erupts for season-high 36 points",
+      "summary": "Brown amassed 36 points (14-22 FG, 3-7 3Pt, 5-8 FT), seven rebounds, three assists, three steals and one block across 37 minutes during Wednesday's 123-117 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "12/30 16:54",
+      "ts": 1798620840.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "VJ Edgecombe: Does not return Wednesday",
+      "summary": "Edgecombe (back) did not return to Wednesday's 123-117 loss to Phoenix. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "publishedAt": "12/30 16:44",
+      "ts": 1798620240.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "VJ Edgecombe",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "VJ Edgecombe: Exits after hard fall Wednesday",
+      "summary": "Edgecombe exited Wednesday's game against the Suns after landing on his head in the fourth quarter, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "publishedAt": "12/30 16:29",
+      "ts": 1798619340.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "VJ Edgecombe",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Matas Buzelis: Scores 16 points in defeat",
       "summary": "Buzelis recorded 16 points (5-13 FG, 3-9 3Pt, 3-3 FT), seven rebounds and one assist across 29 minutes during Wednesday's 115-100 loss to Boston. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938",
@@ -258,60 +335,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alex Sarr: Scores team-high 24 points in loss",
-      "summary": "Sarr provided 24 points (10-13 FG, 2-3 3Pt, 2-2 FT), four rebounds, one assist and two blocks across 32 minutes during Wednesday's 113-100 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
-      "publishedAt": "12/30 15:35",
-      "ts": 1798616100.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Alex Sarr",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Duren: Double-doubles in 16 minutes",
-      "summary": "Duren provided 12 points (3-7 FG, 0-1 3Pt, 6-9 FT), 11 rebounds, one assist, one steal and one block over 16 minutes in Wednesday's 115-97 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
-      "publishedAt": "12/30 14:55",
-      "ts": 1798613700.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Duren",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Derik Queen: Double-doubles off bench",
-      "summary": "Queen racked up 15 points (5-7 FG, 5-7 FT), 10 rebounds, six assists and three steals in 21 minutes during Wednesday's 115-97 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/derik-queen-6541",
-      "publishedAt": "12/30 14:49",
-      "ts": 1798613340.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Derik Queen",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -735,23 +758,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "DeMar DeRozan Gave Up Salary In Buyout From Nuggets",
-      "summary": "Veteran wing DeMar DeRozan reportedly gave up the remainder of his salary for this in order to secure his release from the Denver Nuggets. DeRozan signed a one-year, veteran minimum deal with the Nuggets this offseason. That deal came with a cap and tax hit of",
-      "url": "https://basketball.realgm.com/wiretap/289142/DeMar-DeRozan-Gave-Up-Salary-In-Buyout-From-Nuggets",
-      "publishedAt": "12/29 23:00",
-      "ts": 1798556415.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 262
-        }
-      ],
-      "scope": "fa"
-    },
-    {
       "source": "CBS Sports",
       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
       "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
@@ -794,24 +800,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 5,
           "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
-      "summary": "After years of rumors, could this finally be the cycle we see the Jazz move on?",
-      "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/",
-      "publishedAt": "12/28 23:12",
-      "ts": 1798470773.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Lauri Markkanen",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
