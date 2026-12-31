@@ -381,7 +381,7 @@ app.get("/api/league", async (req, res) => {
   if (!/^\d{1,10}$/.test(leagueId)) {
     return res.status(400).json({
       error: "INVALID_LEAGUE_ID",
-      message: "請輸入有效的純數字 Yahoo League ID（1～10 碼，例如 1116）。",
+      message: "請輸入有效的純數字 Yahoo League ID（1～10 碼，例如 123456）。",
     });
   }
   const forceRefresh = req.query.refresh === "1" || req.query.refresh === "true";

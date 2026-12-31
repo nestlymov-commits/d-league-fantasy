@@ -1,17 +1,23 @@
-"""TONY Automated Playwright E2E Smoke Test for D-League Static Website (Option A 5-Tab Hub).
+"""TONY Automated Playwright E2E Smoke Test for BasketHub / D-League Static Website.
 
 Serves docs/ on an ephemeral local HTTP port, launches headless Chromium via Playwright,
-navigates across all 5 main tabs, all sub-tabs, global search, hover popover, career modal,
-and interactive Punt/Calculator flows, asserting:
-  - 0 uncaught page errors (ReferenceError, TypeError, etc.)
-  - 0 browser console errors
-  - 0 broken rendered tokens ('NaN', 'undefined', '載入資料失敗')
-  - All primary views render non-empty content
+and verifies three phases:
+  1. Default root `/` (BasketHub Universal NBA Mode): zero `#1116` / `D-League` leaks,
+     zero `league-data.js`/`league-data.json` preload, 0-player gating, custom roster unlock,
+     Free Compare `#cmp=` share/restore, Per-36 / DvP, and 390px mobile layout.
+  2. Explicit `?league=1116` (D-League full regression): all 5 main tabs, all sub-tabs,
+     global search, hover popover, career modal, report card, focus team, Keepers/HoF,
+     Sprint 2A/2B, 390px overflow, and `recentLeagues` exclusion of `"1116"`.
+  3. External mocked multi-league matrix (`999999` 8-Cat, `888888` H2H Points,
+     `555555` High Score, `444444` Points Only, `777777` Roto, `333333` 11-Cat + maxMoves=0 + NA,
+     `303030` ilSlots=0, `222222` One Win + Weekly Lock + Continuous, `111111` Pre-Draft,
+     `666666` 404 private error): capability gating negative assertions & zero D-League leaks.
 """
 from __future__ import annotations
 
 import functools
 import http.server
+import json as _json
 import re
 import socketserver
 import sys
@@ -48,6 +54,7 @@ def main() -> None:
     console_errors: list[str] = []
     content_errors: list[str] = []
     expect_422 = {"on": False}
+    track_default_reqs = {"on": True, "leaked": []}
 
     try:
         with sync_playwright() as p:
@@ -60,20 +67,18 @@ def main() -> None:
                 lambda msg: console_errors.append(msg.text)
                 if msg.type == "error"
                 and "fonts.googleapis.com" not in msg.text
+                and "fonts.googleapis.com" not in str(msg.location)
                 and not (expect_422["on"] and ("422" in msg.text or "404" in msg.text))
                 else None,
             )
 
-            url = f"http://127.0.0.1:{port}/index.html"
-            page.goto(url, wait_until="domcontentloaded", timeout=25000)
-            page.wait_for_selector("#appRoot section, #appRoot table", timeout=15000)
-            # Wait for background progressive hydration WITHOUT clicking any tab, verifying Today Hub news auto-hydrates
-            page.wait_for_timeout(900)
-            init_txt = page.inner_text("#appRoot")
-            if "全部動態 (0)" in init_txt or "目前篩選條件下沒有對應的 NBA 球員動態" in init_txt:
-                content_errors.append("[today:hydration] homepage news stayed empty after progressive load")
-            else:
-                print(f"  [OK] today:auto_hydration (chars={len(init_txt)})")
+            def on_request(req) -> None:
+                if track_default_reqs["on"]:
+                    url_low = req.url.lower()
+                    if "league-data.json" in url_low or "league-data.js" in url_low:
+                        track_default_reqs["leaked"].append(req.url)
+
+            page.on("request", on_request)
 
             def check_view(label: str) -> None:
                 body_txt = page.inner_text("#appRoot")
@@ -86,7 +91,197 @@ def main() -> None:
                     content_errors.append(f"[{label}] contains standalone NaN")
                 print(f"  [OK] {label} (chars={len(body_txt)})")
 
-            # Test global 744-player search dropdown (also exercises progressive background hydration)
+            def assert_no_dleague_leak(label: str, text: str) -> None:
+                for tok in ("1116", "D-League", "D-LEAGUE", "回到 D-League", "/nba/nba/settings", "/nba/nba/"):
+                    if tok in text:
+                        content_errors.append(f"[{label}] leaked forbidden token '{tok}'")
+
+            # =========================================================
+            # PHASE 1: Default `/` (BasketHub Universal NBA Mode)
+            # =========================================================
+            default_url = f"http://127.0.0.1:{port}/index.html"
+            page.goto(default_url, wait_until="domcontentloaded", timeout=25000)
+            page.wait_for_selector("#appRoot section, #appRoot table", timeout=15000)
+            page.wait_for_timeout(900)
+            track_default_reqs["on"] = False
+
+            if track_default_reqs["leaked"]:
+                content_errors.append(
+                    f"[default:network] unexpectedly loaded D-League data: {track_default_reqs['leaked']}"
+                )
+            else:
+                print("  [OK] default:zero_league_data_preload")
+
+            if page.inner_text("#brandLeagueTitle").strip() != "BASKETHUB":
+                content_errors.append(
+                    f"[default:brand] expected BASKETHUB, got '{page.inner_text('#brandLeagueTitle').strip()}'"
+                )
+            if "匯入聯盟" not in page.inner_text('#mainTabs button[data-tab="league"]'):
+                content_errors.append("[default:nav] league tab should contain '匯入聯盟'")
+            if "使用指南" not in page.inner_text('#mainTabs button[data-tab="keepers"]'):
+                content_errors.append("[default:nav] keepers tab should contain '使用指南'")
+
+            # Zero #1116 / D-League leaks on default root, footer, modals, and keepers guide
+            assert_no_dleague_leak("default:appRoot", page.inner_text("#appRoot"))
+            assert_no_dleague_leak("default:footer", page.inner_text("#footerLeagueLine"))
+            page.click("#openLeagueModalBtn")
+            page.wait_for_timeout(160)
+            assert_no_dleague_leak("default:leagueModal", page.inner_text("#leagueModal"))
+            page.click("#closeLeagueModalBtn")
+            page.wait_for_timeout(100)
+            page.click("#openGlossaryBtn")
+            page.wait_for_timeout(160)
+            assert_no_dleague_leak("default:glossaryModal", page.inner_text("#glossaryModal"))
+            page.click("#closeGlossaryModalBtn")
+            page.wait_for_timeout(100)
+
+            page.click('#mainTabs button[data-tab="keepers"]')
+            page.wait_for_timeout(180)
+            assert_no_dleague_leak("default:keepers_guide", page.inner_text("#appRoot"))
+            check_view("default:keepers_guide")
+
+            # Market has NO tx subtab in Universal mode
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(180)
+            if page.locator('#marketSubSwitch button[data-msub="tx"]').count() != 0:
+                content_errors.append("[default:market] tx subtab should be hidden in Universal mode")
+
+            # 0-player Analytics: only zscore & trade
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            amodes_0 = page.eval_on_selector_all(
+                "#analyticsModeSwitch button[data-amode]",
+                "els => els.map(e => e.dataset.amode)",
+            )
+            if set(amodes_0) != {"zscore", "trade"}:
+                content_errors.append(f"[default:analytics:0players] expected ['zscore','trade'], got {amodes_0}")
+            else:
+                print("  [OK] default:analytics_0players_gated")
+
+            # 0-player Today Action: custom-roster onboarding card
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(160)
+            act_btn0 = page.locator('#todaySubSwitch button[data-tsub="action"]')
+            if act_btn0.count() > 0:
+                act_btn0.click()
+                page.wait_for_timeout(180)
+                if page.locator("#todayStartSitSec [data-open-custom-roster]").count() == 0:
+                    content_errors.append("[default:today:action:0players] missing custom-roster onboarding card")
+                else:
+                    print("  [OK] default:today_action_0players_onboarding")
+
+            # Save 3 custom players -> unlock stream, Start/Sit, and waiver simulator
+            page.click("#openCustomRosterBtn")
+            page.wait_for_timeout(160)
+            page.fill("#customRosterTextarea", "Nikola Jokic\nStephen Curry\nChet Holmgren")
+            page.wait_for_timeout(120)
+            page.click("#saveCustomRosterBtn")
+            page.wait_for_timeout(250)
+            saved_raw = page.evaluate("localStorage.getItem('baskethub_custom_roster_v1') || '[]'")
+            banner_txt = page.inner_text("#externalLeagueBanner")
+            if "3 人" not in banner_txt or ("Nikola Jokić" not in saved_raw and "Nikola Jokic" not in saved_raw) or "Stephen Curry" not in saved_raw or "Chet Holmgren" not in saved_raw:
+                content_errors.append(f"[universalNba:custom_roster] failed save banner='{banner_txt[:80]}' storage='{saved_raw}'")
+
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(160)
+            if page.locator('#todaySubSwitch button[data-tsub="action"]').count() > 0:
+                page.click('#todaySubSwitch button[data-tsub="action"]')
+                page.wait_for_timeout(180)
+                if page.locator("#todayStartSitSec").count() == 0 or page.locator("#todayStartSitSec [data-open-custom-roster]").count() != 0:
+                    content_errors.append("[universalNba:custom_roster:today] Start/Sit did not unlock after saving 3 players")
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(180)
+            if page.locator('#marketSubSwitch button[data-msub="radar"]').count() > 0:
+                page.click('#marketSubSwitch button[data-msub="radar"]')
+                page.wait_for_timeout(180)
+                if page.locator("#waiverSimDetails").count() == 0:
+                    content_errors.append("[universalNba:custom_roster:radar] #waiverSimDetails did not unlock")
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            if page.locator('#analyticsModeSwitch button[data-amode="stream"]').count() == 0:
+                content_errors.append("[universalNba:custom_roster:analytics] stream subtab did not unlock")
+            for utab in ("today", "league", "market", "analytics", "keepers"):
+                page.click(f'#mainTabs button[data-tab="{utab}"]')
+                page.wait_for_timeout(160)
+                assert_no_dleague_leak(f"universalNba:{utab}", page.inner_text("#appRoot"))
+                check_view(f"universalNba:{utab}")
+
+            page.set_viewport_size({"width": 390, "height": 844})
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(180)
+            u_sw = page.evaluate("document.documentElement.scrollWidth")
+            if u_sw > 391:
+                content_errors.append(f"[universalNba:mobile:390x844] horizontal overflow scrollWidth={u_sw}")
+            page.set_viewport_size({"width": 1440, "height": 900})
+            print("  [OK] universalNba:baskethub_custom_roster_unlocked")
+
+            # Free player/trade comparator + URL hash (#cmp=) share/restore
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(160)
+            page.click('#analyticsModeSwitch button[data-amode="trade"]')
+            page.wait_for_timeout(200)
+            if page.locator("#freeCmpSearchA").count() == 0 or page.locator("#freeCmpSearchB").count() == 0:
+                content_errors.append("[universalNba:free_compare] missing #freeCmpSearchA or #freeCmpSearchB")
+            else:
+                page.fill("#freeCmpSearchA", "Nikola Jokic")
+                page.wait_for_timeout(150)
+                page.locator("#freeCmpDropA [data-fcmp-add]").first.click()
+                page.wait_for_timeout(180)
+                page.fill("#freeCmpSearchB", "Stephen Curry")
+                page.wait_for_timeout(150)
+                page.locator("#freeCmpDropB [data-fcmp-add]").first.click()
+                page.wait_for_timeout(220)
+                verdict_txt = page.inner_text("#appRoot")
+                if "一句話判讀" not in verdict_txt or "NaN" in verdict_txt:
+                    content_errors.append("[universalNba:free_compare] verdict banner missing or contains NaN")
+                page.click("#copyCompareShareBtn")
+                page.wait_for_timeout(160)
+                saved_hash = page.evaluate("window.location.hash || ''")
+                if not saved_hash.startswith("#cmp=a:") or "|b:" not in saved_hash:
+                    content_errors.append(f"[universalNba:free_compare] unexpected share hash='{saved_hash}'")
+                else:
+                    page.goto(f"http://127.0.0.1:{port}/index.html?league=nba{saved_hash}", wait_until="domcontentloaded")
+                    page.wait_for_timeout(600)
+                    restored_txt = page.inner_text("#appRoot")
+                    if (
+                        ("Jokić" not in restored_txt and "Jokic" not in restored_txt)
+                        or "Stephen Curry" not in restored_txt
+                        or "一句話判讀" not in restored_txt
+                    ):
+                        content_errors.append("[universalNba:free_compare] hash restore did not show both players and verdict")
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.wait_for_timeout(180)
+                fc_sw = page.evaluate("document.documentElement.scrollWidth")
+                if fc_sw > 391:
+                    content_errors.append(f"[universalNba:free_compare:mobile:390x844] horizontal overflow scrollWidth={fc_sw}")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                print("  [OK] universalNba:free_compare_url_share")
+
+            # =========================================================
+            # PHASE 2: Explicit `?league=1116` (Full D-League Regression)
+            # =========================================================
+            dleague_url = f"http://127.0.0.1:{port}/index.html?league=1116"
+            page.goto(dleague_url, wait_until="domcontentloaded", timeout=25000)
+            page.wait_for_selector("#appRoot section, #appRoot table", timeout=15000)
+            page.wait_for_timeout(900)
+
+            if page.inner_text("#brandLeagueTitle").strip() != "D-LEAGUE":
+                content_errors.append(
+                    f"[dleague:1116] expected brand title D-LEAGUE, got '{page.inner_text('#brandLeagueTitle').strip()}'"
+                )
+            recent_raw = page.evaluate("localStorage.getItem('dleague_recent_leagues_v1') || '[]'")
+            if '"1116"' in recent_raw or "'1116'" in recent_raw:
+                content_errors.append(f"[dleague:recentLeagues] 1116 must NOT be saved to recentLeagues: {recent_raw}")
+            else:
+                print("  [OK] dleague:recent_leagues_excludes_1116")
+
+            init_txt = page.inner_text("#appRoot")
+            if "全部動態 (0)" in init_txt or "目前篩選條件下沒有對應的 NBA 球員動態" in init_txt:
+                content_errors.append("[today:hydration] homepage news stayed empty after progressive load")
+            else:
+                print(f"  [OK] today:auto_hydration (chars={len(init_txt)})")
+
+            # Global 744-player search dropdown
             page.fill("#globalPlayerSearch", "Curry")
             page.wait_for_timeout(450)
             gs_txt = page.inner_text("#globalSearchDropdown")
@@ -97,7 +292,7 @@ def main() -> None:
             page.fill("#globalPlayerSearch", "")
             page.wait_for_timeout(120)
 
-            # Test Weekly PNG Report Card generator modal
+            # Weekly PNG Report Card generator modal
             rc_btn = page.locator("#openReportCardBtn")
             if rc_btn.count() > 0:
                 rc_btn.click()
@@ -110,7 +305,7 @@ def main() -> None:
                 page.click("#closeReportCardBtn")
                 page.wait_for_timeout(120)
 
-            # Test local-only focus team selector switching & reset to neutral
+            # Local-only focus team selector switching & reset to neutral
             page.select_option("#globalTeamFocus", index=1)
             page.wait_for_timeout(200)
             check_view("focusTeam:selected")
@@ -346,7 +541,7 @@ def main() -> None:
                             page.wait_for_timeout(160)
                             check_view(f"keepers:{ksub}")
 
-            # Quick mobile viewport smoke check (390x844 iPhone)
+            # D-League Mobile viewport smoke check (390x844 iPhone)
             page.set_viewport_size({"width": 390, "height": 844})
             for mtab in ("today", "market", "keepers"):
                 page.click(f'#mainTabs button[data-tab="{mtab}"]')
@@ -355,9 +550,64 @@ def main() -> None:
                 if sw > 391:
                     content_errors.append(f"[mobile:{mtab}:390x844] horizontal overflow scrollWidth={sw}")
                 check_view(f"mobile:{mtab}:390x844")
+            page.set_viewport_size({"width": 1440, "height": 900})
 
-            # Multi-league public war room E2E check (mocked 10-team 8-Cat + IL+ + Daily - Tomorrow)
-            import json as _json
+            # Phase II Sprint 2A: Per-36 toggle & 30-team DvP Matrix (on D-League 1116)
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(200)
+            page.click('#analyticsModeSwitch button[data-amode="zscore"]')
+            page.wait_for_timeout(200)
+            if page.locator('#zShowModeSwitch button[data-zshow="per36"]').count() == 0:
+                content_errors.append("[sprint2a:zscore] missing Per-36 toggle button")
+            else:
+                page.click('#zShowModeSwitch button[data-zshow="per36"]')
+                page.wait_for_timeout(180)
+                if "NaN" in page.inner_text("#appRoot"):
+                    content_errors.append("[sprint2a:zscore:per36] NaN rendered in Per-36 table")
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(200)
+            page.click('#marketSubSwitch button[data-msub="schedule"]')
+            page.wait_for_timeout(220)
+            if page.locator("#dvpMatrixPanel").count() == 0 or page.locator("#dvpMatrixPanel tbody tr").count() != 30:
+                content_errors.append("[sprint2a:dvp] missing #dvpMatrixPanel or != 30 rows")
+            else:
+                page.click('#dvpPosSwitch button[data-dvp-pos="C"]')
+                page.wait_for_timeout(140)
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.wait_for_timeout(160)
+                dvp_sw = page.evaluate("document.documentElement.scrollWidth")
+                if dvp_sw > 391:
+                    content_errors.append(f"[sprint2a:dvp:mobile:390x844] horizontal overflow scrollWidth={dvp_sw}")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                print("  [OK] sprint2a:per36_and_dvp_matrix")
+
+            # Phase II Sprint 2B: Today Hub Start/Sit & Projected Starting Lineups
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(200)
+            action_btn = page.locator('#todaySubSwitch button[data-tsub="action"]')
+            if action_btn.count() > 0:
+                action_btn.click()
+                page.wait_for_timeout(220)
+                if page.locator("#todayStartSitSec").count() == 0:
+                    content_errors.append("[sprint2b:today] missing #todayStartSitSec")
+                if "NaN" in page.inner_text("#todayStartSitSec"):
+                    content_errors.append("[sprint2b:today] NaN inside #todayStartSitSec")
+                if page.locator("#projLineupsDetails").count() > 0:
+                    page.click("#projLineupsDetails > summary")
+                    page.wait_for_timeout(150)
+                    if "NaN" in page.inner_text("#projLineupsDetails"):
+                        content_errors.append("[sprint2b:lineups] NaN inside #projLineupsDetails")
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.wait_for_timeout(160)
+                ss_sw = page.evaluate("document.documentElement.scrollWidth")
+                if ss_sw > 391:
+                    content_errors.append(f"[sprint2b:mobile:390x844] horizontal overflow scrollWidth={ss_sw}")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                print("  [OK] sprint2b:start_sit_and_projected_lineups")
+
+            # =========================================================
+            # PHASE 3: External Mocked Matrix (All Modes + Edge Cases)
+            # =========================================================
             mock_teams = []
             sample_names = [
                 ("Nikola Jokic", "DEN", "C", "6001"),
@@ -514,7 +764,6 @@ def main() -> None:
                 },
             }
 
-            page.set_viewport_size({"width": 1440, "height": 900})
             page.route(
                 "**/api/league?id=999999*",
                 lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(mock_payload)),
@@ -522,6 +771,7 @@ def main() -> None:
             page.click("#openLeagueModalBtn")
             page.wait_for_timeout(180)
             lm_txt = page.inner_text("#leagueModal")
+            assert_no_dleague_leak("multiLeague:leagueModal", lm_txt)
             if "Make League Publicly Viewable" not in lm_txt or page.locator("#copyCommishGuideBtn").count() == 0:
                 content_errors.append("[leagueModal] missing public-league guidance text or copyCommishGuideBtn")
             else:
@@ -532,6 +782,7 @@ def main() -> None:
             page.click("#submitLeagueBtn")
             page.wait_for_selector("#externalLeagueBanner", timeout=8000)
             page.wait_for_timeout(200)
+            assert_no_dleague_leak("multiLeague:999999:banner", page.inner_text("#externalLeagueBanner"))
             if page.inner_text("#brandLeagueTitle").strip() != "Hoops Mock 8-Cat":
                 content_errors.append("[multiLeague] brand title did not update")
             if "10 隊 H2H 8-Cat" not in page.inner_text("#brandLeagueSub"):
@@ -541,6 +792,7 @@ def main() -> None:
             page.select_option("#globalTeamFocus", "1")
             page.wait_for_timeout(180)
             hero_txt = page.inner_text("#appRoot")
+            assert_no_dleague_leak("multiLeague:999999:today", hero_txt)
             if "IL/IL+ 1/2" not in hero_txt:
                 content_errors.append("[multiLeague:today] missing IL/IL+ 1/2 badge")
             if "MARS" in hero_txt or "新波瀬輔" in hero_txt:
@@ -550,6 +802,7 @@ def main() -> None:
             page.click('#mainTabs button[data-tab="league"]')
             page.wait_for_timeout(200)
             st_txt = page.inner_text("#appRoot")
+            assert_no_dleague_leak("multiLeague:999999:standings", st_txt)
             if "剩餘" not in st_txt:
                 content_errors.append("[multiLeague:standings] missing English deadline countdown")
             page.click('#leagueSubSwitch button[data-lsub="trends"]')
@@ -605,6 +858,7 @@ def main() -> None:
                 radar_btn.click()
                 page.wait_for_timeout(180)
                 radar_txt = page.inner_text("#appRoot")
+                assert_no_dleague_leak("multiLeague:999999:radar", radar_txt)
                 if "FAB / FAAB" not in radar_txt or "2 天" not in radar_txt:
                     content_errors.append("[multiLeague:radar] missing FAB bidding guidance banner or waiverTimeDays")
                 else:
@@ -629,6 +883,7 @@ def main() -> None:
                     sub_btn.click()
                     page.wait_for_timeout(200)
                     sc_txt = page.inner_text("#appRoot")
+                    assert_no_dleague_leak(f"multiLeague:999999:{wsub}", sc_txt)
                     for leaked in ("MARS", "新波瀬輔", "我只有七塊錢", "JANE DOE", "會長Jason", "D-League 歸屬", "D-League 抓放紀錄"):
                         if leaked in sc_txt:
                             content_errors.append(f"[multiLeague:{wsub}] leaked D-League token '{leaked}'")
@@ -646,6 +901,7 @@ def main() -> None:
                     buylow_btn.click()
                     page.wait_for_timeout(200)
                     bl_txt = page.inner_text("#appRoot")
+                    assert_no_dleague_leak("multiLeague:999999:buylow", bl_txt)
                     for leaked in ("新波瀬輔", "我只有七塊錢", "JANE DOE", "D-League 歸屬"):
                         if leaked in bl_txt:
                             content_errors.append(f"[multiLeague:buylow] leaked D-League token '{leaked}'")
@@ -664,6 +920,7 @@ def main() -> None:
             page.click('#analyticsModeSwitch button[data-amode="stream"]')
             page.wait_for_timeout(200)
             stream_txt = page.inner_text("#appRoot")
+            assert_no_dleague_leak("multiLeague:999999:stream", stream_txt)
             if "Daily - Tomorrow" not in stream_txt or "明日生效" not in stream_txt:
                 content_errors.append("[multiLeague:stream] missing Daily - Tomorrow alert or day card badge")
             check_view("multiLeague:stream:tomorrow")
@@ -682,7 +939,7 @@ def main() -> None:
                 content_errors.append("[multiLeague:zscore] missing 8-Cat title")
             check_view("multiLeague:zscore:8cat")
 
-            # Verify dynamic Report Card modal filename & alt on external league
+            # Verify dynamic Report Card modal filename on external league
             page.click('#mainTabs button[data-tab="league"]')
             page.wait_for_timeout(180)
             page.click('#leagueSubSwitch button[data-lsub="matchups"]')
@@ -701,6 +958,7 @@ def main() -> None:
             page.click('#mainTabs button[data-tab="keepers"]')
             page.wait_for_timeout(200)
             kp_txt = page.inner_text("#appRoot")
+            assert_no_dleague_leak("multiLeague:999999:keepers", kp_txt)
             if "五年歷屆冠軍名人堂" in kp_txt or "Yahoo 系統核心設定速查" not in kp_txt:
                 content_errors.append("[multiLeague:keepers] failed to hide D-League HoF on external league")
             if page.locator('#keepersSubSwitch button').count() != 2:
@@ -715,6 +973,7 @@ def main() -> None:
             page.click("#openGlossaryBtn")
             page.wait_for_timeout(180)
             gl_txt = page.inner_text("#glossaryModal")
+            assert_no_dleague_leak("multiLeague:999999:glossary", gl_txt)
             if "專為台灣 D-League" in gl_txt or "Hoops Mock 8-Cat" not in gl_txt:
                 content_errors.append("[multiLeague:glossary] leaked D-League copy or missing dynamic league name")
             else:
@@ -723,13 +982,29 @@ def main() -> None:
             page.wait_for_timeout(100)
 
             # Verify localStorage isolation: external focus team 1 must NOT overwrite dleague_preferred_team_id
-            ls_state = page.evaluate("() => ({ dleague: localStorage.getItem('dleague_preferred_team_id'), ext: localStorage.getItem('dleague_preferred_team_id_999999') })")
+            ls_state = page.evaluate(
+                "() => ({ dleague: localStorage.getItem('dleague_preferred_team_id'), ext: localStorage.getItem('dleague_preferred_team_id_999999') })"
+            )
             if ls_state["dleague"] is not None or ls_state["ext"] != "1":
                 content_errors.append(f"[multiLeague:localStorage] isolation failed: {ls_state}")
             else:
                 print("  [OK] multiLeague:localStorage_isolated")
 
-            # Verify H2H Points league (#888888)
+            # Helper to switch mocked external league quickly
+            def switch_mock_league(lid, payload):
+                payload_json = _json.dumps(payload)
+                page.route(
+                    f"**/api/league?id={lid}*",
+                    lambda route: route.fulfill(status=200, content_type="application/json", body=payload_json),
+                )
+                page.click("#openLeagueModalBtn")
+                page.wait_for_timeout(140)
+                page.fill("#leagueIdInput", lid)
+                page.click("#submitLeagueBtn")
+                page.wait_for_timeout(280)
+                assert_no_dleague_leak(f"multiLeague:{lid}:banner", page.inner_text("#externalLeagueBanner"))
+
+            # H2H Points league (#888888)
             pts_payload = _json.loads(_json.dumps(mock_payload))
             pts_payload["data"]["meta"]["leagueId"] = "888888"
             pts_payload["data"]["meta"]["leagueName"] = "Mock Points League"
@@ -741,19 +1016,12 @@ def main() -> None:
                 "pointWeights": {"pts": 1, "reb": 1.2, "ast": 1.5, "st": 3, "blk": 3, "to": -1},
             })
             pts_payload["data"]["week9Matchups"][0].update({"scoreA": 812.5, "scoreB": 765.0, "ties": 0, "isPointsMatchup": True})
-            page.route(
-                "**/api/league?id=888888*",
-                lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(pts_payload)),
-            )
-            page.click("#openLeagueModalBtn")
-            page.wait_for_timeout(150)
-            page.fill("#leagueIdInput", "888888")
-            page.click("#submitLeagueBtn")
-            page.wait_for_timeout(250)
+            switch_mock_league("888888", pts_payload)
             if "H2H Points" not in page.inner_text("#brandLeagueSub"):
                 content_errors.append("[multiLeague:points] brand sub missing H2H Points")
             page.click('#mainTabs button[data-tab="today"]')
             page.wait_for_timeout(180)
+            assert_no_dleague_leak("multiLeague:888888:today", page.inner_text("#appRoot"))
             check_view("multiLeague:points:today")
             page.click('#mainTabs button[data-tab="league"]')
             page.wait_for_timeout(180)
@@ -781,21 +1049,63 @@ def main() -> None:
                 if expect_txt not in ptxt or "9-Cat 單項" in ptxt or "FG%" in ptxt:
                     content_errors.append(f"[multiLeague:points:{pmode}] expected '{expect_txt}' with no 9-Cat fallback")
                 check_view(f"multiLeague:points:{pmode}")
-
-            # Helper to switch mocked external league quickly
-            def switch_mock_league(lid, payload):
-                payload_json = _json.dumps(payload)
-                page.route(
-                    f"**/api/league?id={lid}*",
-                    lambda route: route.fulfill(status=200, content_type="application/json", body=payload_json),
-                )
-                page.click("#openLeagueModalBtn")
+            # Negative checks on Points analytics:trade & analytics:stream
+            page.click('#analyticsModeSwitch button[data-amode="trade"]')
+            page.wait_for_timeout(180)
+            pts_trade_txt = page.inner_text("#appRoot")
+            if "自動交易速配雷達" in pts_trade_txt or "FG%" in pts_trade_txt:
+                content_errors.append("[multiLeague:points:trade] leaked Trade Finder or FG%")
+            page.click('#analyticsModeSwitch button[data-amode="stream"]')
+            page.wait_for_timeout(180)
+            if "自動偵測翻盤項" in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:points:stream] leaked cat auto-detect toggle")
+            # Negative checks on Points market:radar
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(180)
+            page.click('#marketSubSwitch button[data-msub="radar"]')
+            page.wait_for_timeout(180)
+            pts_rad_txt = page.inner_text("#appRoot")
+            if "FPTS/G" not in pts_rad_txt or "高效低失誤" in pts_rad_txt:
+                content_errors.append("[multiLeague:points:radar] expected FPTS/G and no 高效低失誤")
+            # Points careerModal: shows FPTS/G instead of 9-Cat Z-Score
+            page.click('#marketSubSwitch button[data-msub="rosters"]')
+            page.wait_for_timeout(160)
+            pts_cbtn = page.locator("[data-career-id]").first
+            if pts_cbtn.count() == 0:
+                content_errors.append("[multiLeague:points:careerModal] missing [data-career-id] button")
+            else:
+                pts_cbtn.click()
+                page.wait_for_timeout(200)
+                page.click('#careerModal button[data-ptab="summary"]')
                 page.wait_for_timeout(140)
-                page.fill("#leagueIdInput", lid)
-                page.click("#submitLeagueBtn")
-                page.wait_for_timeout(280)
+                pcm_txt = page.inner_text("#careerModal")
+                if "FPTS/G" not in pcm_txt or "Z-Score 強弱指標" in pcm_txt:
+                    content_errors.append("[multiLeague:points:careerModal] expected FPTS/G without Z-Score block")
+                else:
+                    print("  [OK] multiLeague:points:careerModal_fpts")
+                page.click("#closeCareerModalBtn")
+                page.wait_for_timeout(100)
+            # Points Glossary: hides Punt by default, reveals when #modalGlossaryShowAllChk checked
+            page.click("#openGlossaryBtn")
+            page.wait_for_timeout(180)
+            gl_pts_default = page.inner_text("#glossaryModal")
+            if "Punt" in gl_pts_default:
+                content_errors.append("[multiLeague:points:glossary] Punt should be hidden by default in Points mode")
+            if page.locator("#modalGlossaryShowAllChk").count() == 0:
+                content_errors.append("[multiLeague:points:glossary] missing #modalGlossaryShowAllChk")
+            else:
+                page.check("#modalGlossaryShowAllChk")
+                page.wait_for_timeout(150)
+                if "Punt" not in page.inner_text("#glossaryModal"):
+                    content_errors.append("[multiLeague:points:glossary] checking #modalGlossaryShowAllChk should reveal Punt")
+                else:
+                    print("  [OK] multiLeague:points:glossary_show_all_toggle")
+                page.uncheck("#modalGlossaryShowAllChk")
+                page.wait_for_timeout(100)
+            page.click("#closeGlossaryModalBtn")
+            page.wait_for_timeout(100)
 
-            # 5) High Score full custom league (#555555)
+            # High Score full custom league (#555555)
             hs_payload = _json.loads(_json.dumps(mock_payload))
             hs_payload["data"]["meta"]["leagueId"] = "555555"
             hs_payload["data"]["meta"]["leagueName"] = "Yahoo High Score Lab"
@@ -834,7 +1144,11 @@ def main() -> None:
                 content_errors.append("[multiLeague:hs] brand sub missing High Score")
             page.click('#mainTabs button[data-tab="today"]')
             page.wait_for_timeout(180)
+            if page.locator('#todaySubSwitch button[data-tsub="action"]').count() > 0:
+                page.click('#todaySubSwitch button[data-tsub="action"]')
+                page.wait_for_timeout(180)
             hs_today = page.inner_text("#appRoot")
+            assert_no_dleague_leak("multiLeague:555555:today", hs_today)
             if "不可逆歸零" not in hs_today:
                 content_errors.append("[multiLeague:hs:today] missing benching-reset warning")
             check_view("multiLeague:hs:today")
@@ -860,12 +1174,16 @@ def main() -> None:
                 if hsexpect not in page.inner_text("#appRoot"):
                     content_errors.append(f"[multiLeague:hs:{hsmode}] missing '{hsexpect}'")
                 check_view(f"multiLeague:hs:{hsmode}")
-            # Toggle Boom strategy in High Score streaming
+            page.click('#analyticsModeSwitch button[data-amode="trade"]')
+            page.wait_for_timeout(180)
+            if "FG%" in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:hs:trade] leaked FG%")
+            page.click('#analyticsModeSwitch button[data-amode="stream"]')
+            page.wait_for_timeout(180)
             page.click('#hsStrategySwitch button[data-hs-strat="boom"]')
             page.wait_for_timeout(180)
             if "單場天花板（90%）最高候選 FA" not in page.inner_text("#appRoot"):
                 content_errors.append("[multiLeague:hs:stream] boom strategy toggle failed")
-            # Mobile 390px overflow check on High Score stream & profile
             page.set_viewport_size({"width": 390, "height": 844})
             page.wait_for_timeout(160)
             ov = page.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
@@ -878,25 +1196,25 @@ def main() -> None:
                 content_errors.append(f"[multiLeague:hs:mobile390:profile] horizontal overflow={ov2}px")
             page.set_viewport_size({"width": 1440, "height": 900})
             page.wait_for_timeout(140)
-            # Check High Score glossary entry
             page.click("#openGlossaryBtn")
             page.wait_for_timeout(160)
+            assert_no_dleague_leak("multiLeague:555555:glossary", page.inner_text("#glossaryModal"))
             if "High Score" not in page.inner_text("#glossaryModal"):
                 content_errors.append("[multiLeague:hs:glossary] missing High Score entry")
             page.click("#closeGlossaryModalBtn")
             page.wait_for_timeout(100)
-            # Check High Score Waivers Optimal Starter Peak
             page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(180)
             r_tab = page.locator('#marketSubSwitch button[data-msub="radar"]')
             if r_tab.count() > 0:
                 r_tab.click()
                 page.wait_for_timeout(180)
-            if "Optimal Starter Peak" not in page.inner_text("#appRoot"):
-                content_errors.append("[multiLeague:hs:waivers] missing Optimal Starter Peak label")
+            hs_rad_txt = page.inner_text("#appRoot")
+            if "Optimal Starter Peak" not in hs_rad_txt or "Peak(k)" not in hs_rad_txt or "高效低失誤" in hs_rad_txt:
+                content_errors.append("[multiLeague:hs:waivers] expected Optimal Starter Peak & Peak(k) without 高效低失誤")
             check_view("multiLeague:hs:waivers")
 
-            # 6) Points Only season-long (#444444)
+            # Points Only season-long (#444444)
             po_payload = _json.loads(_json.dumps(mock_payload))
             po_payload["data"]["meta"]["leagueId"] = "444444"
             po_payload["data"]["meta"]["leagueName"] = "Season Points Only Club"
@@ -916,6 +1234,23 @@ def main() -> None:
                 tm["pointsFor"] = 8120.5 - idx * 250
                 tm["totalPoints"] = 8120.5 - idx * 250
             switch_mock_league("444444", po_payload)
+            if "戰績榜" not in page.inner_text('#mainTabs button[data-tab="league"]'):
+                content_errors.append("[multiLeague:pointsOnly:nav] league tab should show 戰績榜")
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(160)
+            for pts_tsub in ("brief", "recap"):
+                ptb = page.locator(f'#todaySubSwitch button[data-tsub="{pts_tsub}"]')
+                if ptb.count() > 0:
+                    ptb.click()
+                    page.wait_for_timeout(160)
+                    pt_txt = page.inner_text("#appRoot")
+                    assert_no_dleague_leak(f"multiLeague:444444:today:{pts_tsub}", pt_txt)
+                    if page.locator("#openReportCardBtn").count() != 0:
+                        content_errors.append(f"[multiLeague:pointsOnly:today:{pts_tsub}] #openReportCardBtn should be hidden")
+                    if "對戰看板" in pt_txt:
+                        content_errors.append(f"[multiLeague:pointsOnly:today:{pts_tsub}] leaked 對戰看板")
+                    if pts_tsub == "recap" and "Points Only 總積分領先榜" not in pt_txt:
+                        content_errors.append("[multiLeague:pointsOnly:today:recap] missing Points Only 總積分領先榜")
             page.click('#mainTabs button[data-tab="league"]')
             page.wait_for_timeout(180)
             if page.locator("#leagueSubSwitch").count() != 0:
@@ -925,13 +1260,21 @@ def main() -> None:
             check_view("multiLeague:pointsOnly:standings")
             page.click('#mainTabs button[data-tab="analytics"]')
             page.wait_for_timeout(180)
+            if page.locator('#analyticsModeSwitch button[data-amode="h2h"]').count() != 0:
+                content_errors.append("[multiLeague:pointsOnly:analytics] h2h subtab should be hidden")
             page.click('#analyticsModeSwitch button[data-amode="heatmap"]')
             page.wait_for_timeout(180)
             if "全聯盟積分戰力總表" not in page.inner_text("#appRoot"):
                 content_errors.append("[multiLeague:pointsOnly:heatmap] missing points power table")
             check_view("multiLeague:pointsOnly:heatmap")
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(160)
+            page.click('#marketSubSwitch button[data-msub="schedule"]')
+            page.wait_for_timeout(180)
+            if "季後賽" in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:pointsOnly:schedule] leaked 季後賽 copy in season-long mode")
 
-            # 7) 11-Cat + NA slot + Max Moves = 0 (#333333)
+            # 11-Cat + NA slot + Max Moves = 0 + non-Keeper (#333333)
             c11_payload = _json.loads(_json.dumps(mock_payload))
             c11_payload["data"]["meta"]["leagueId"] = "333333"
             c11_payload["data"]["meta"]["leagueName"] = "Deep 11-Cat NA League"
@@ -940,6 +1283,7 @@ def main() -> None:
                 "scoringFormat": "h2h_cat",
                 "isPoints": False,
                 "isRoto": False,
+                "keeperEnabled": False,
                 "categories": ["FG%", "FT%", "3PTM", "3PT%", "PTS", "OREB", "REB", "AST", "A/TO", "DD", "TD"],
                 "rosterPositions": ["PG", "SG", "G", "SF", "PF", "F", "C", "Util", "BN", "BN", "IL", "NA"],
                 "maxAcquisitionsPerWeek": 0,
@@ -955,15 +1299,49 @@ def main() -> None:
                 content_errors.append("[multiLeague:11cat] missing NA slot count")
             if "鎖死撿人" in page.inner_text("#appRoot"):
                 content_errors.append("[multiLeague:11cat] NA slot falsely triggered IL lock warning")
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(160)
+            if page.locator('#todaySubSwitch button[data-tsub="action"]').count() > 0:
+                page.click('#todaySubSwitch button[data-tsub="action"]')
+                page.wait_for_timeout(160)
+                if "今日補場 FA Top 6" in page.inner_text("#appRoot"):
+                    content_errors.append("[multiLeague:333333:today] maxMoves=0 should hide 今日補場 FA Top 6")
             page.click('#mainTabs button[data-tab="analytics"]')
             page.wait_for_timeout(180)
-            page.click('#analyticsModeSwitch button[data-amode="stream"]')
+            if page.locator('#analyticsModeSwitch button[data-amode="stream"]').count() != 0:
+                content_errors.append("[multiLeague:333333:analytics] maxMoves=0 should hide stream tab")
+            page.click('#mainTabs button[data-tab="market"]')
             page.wait_for_timeout(180)
-            if "本盟每週 0 次" not in page.inner_text("#appRoot"):
-                content_errors.append("[multiLeague:11cat:stream] missing 0 moves guard")
-            check_view("multiLeague:11cat:stream_0moves")
+            page.click('#marketSubSwitch button[data-msub="radar"]')
+            page.wait_for_timeout(180)
+            if page.locator("#waiverSimDetails").count() != 0:
+                content_errors.append("[multiLeague:333333:radar] maxMoves=0 should hide #waiverSimDetails")
+            page.click('#marketSubSwitch button[data-msub="rosters"]')
+            page.wait_for_timeout(180)
+            if page.locator('[data-rfilter="keeper"]').count() != 0:
+                content_errors.append("[multiLeague:333333:rosters] non-Keeper league should hide Keeper filter")
+            check_view("multiLeague:11cat:0moves_non_keeper")
 
-            # 8) H2H One Win + Weekly - Monday + Continuous Waivers (#222222)
+            # ilSlots=0 edge case (#303030)
+            no_il_payload = _json.loads(_json.dumps(mock_payload))
+            no_il_payload["data"]["meta"]["leagueId"] = "303030"
+            no_il_payload["data"]["meta"]["leagueName"] = "No IL Slots League"
+            no_il_payload["data"]["settings"].update({
+                "rosterPositions": ["PG", "SG", "G", "SF", "PF", "F", "C", "Util", "Util", "BN", "BN"],
+                "allowInjuredDirectToIl": False,
+            })
+            switch_mock_league("303030", no_il_payload)
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(160)
+            page.click('#marketSubSwitch button[data-msub="radar"]')
+            page.wait_for_timeout(180)
+            no_il_rad_txt = page.inner_text("#appRoot")
+            if "傷兵可直塞 IL" in no_il_rad_txt or page.locator('option[value="__IL_FREE__"]').count() != 0:
+                content_errors.append("[multiLeague:303030:radar] ilSlots=0 leaked IL preset or __IL_FREE__")
+            else:
+                print("  [OK] multiLeague:303030:il_slots_0_gated")
+
+            # H2H One Win + Weekly - Monday + Continuous Waivers (#222222)
             ow_payload = _json.loads(_json.dumps(mock_payload))
             ow_payload["data"]["meta"]["leagueId"] = "222222"
             ow_payload["data"]["meta"]["leagueName"] = "Weekly One Win League"
@@ -993,7 +1371,7 @@ def main() -> None:
                 content_errors.append("[multiLeague:oneWin:market] missing Continuous Waivers banner")
             check_view("multiLeague:oneWin:market")
 
-            # 9) Pre-Draft empty rosters (#111111)
+            # Pre-Draft empty rosters (#111111)
             pd_payload = _json.loads(_json.dumps(mock_payload))
             pd_payload["data"]["meta"]["leagueId"] = "111111"
             pd_payload["data"]["meta"]["leagueName"] = "Pre-Draft Waiting Room"
@@ -1013,9 +1391,10 @@ def main() -> None:
             for tab in ("today", "league", "market", "analytics", "keepers"):
                 page.click(f'#mainTabs button[data-tab="{tab}"]')
                 page.wait_for_timeout(150)
+                assert_no_dleague_leak(f"multiLeague:preDraft:{tab}", page.inner_text("#appRoot"))
                 check_view(f"multiLeague:preDraft:{tab}")
 
-            # Verify Rotisserie (Roto) league (#777777)
+            # Rotisserie (Roto) league (#777777)
             roto_payload = _json.loads(_json.dumps(mock_payload))
             roto_payload["data"]["meta"]["leagueId"] = "777777"
             roto_payload["data"]["meta"]["leagueName"] = "Mock Roto League"
@@ -1029,15 +1408,7 @@ def main() -> None:
             roto_payload["data"]["week9Matchups"] = []
             for idx, tm in enumerate(roto_payload["data"]["teams"]):
                 tm["rotoPoints"] = 72 - idx * 4
-            page.route(
-                "**/api/league?id=777777*",
-                lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(roto_payload)),
-            )
-            page.click("#openLeagueModalBtn")
-            page.wait_for_timeout(150)
-            page.fill("#leagueIdInput", "777777")
-            page.click("#submitLeagueBtn")
-            page.wait_for_timeout(250)
+            switch_mock_league("777777", roto_payload)
             if "Rotisserie" not in page.inner_text("#brandLeagueSub"):
                 content_errors.append("[multiLeague:roto] brand sub missing Rotisserie")
             page.click('#mainTabs button[data-tab="today"]')
@@ -1055,6 +1426,25 @@ def main() -> None:
             if page.locator("#leagueSubSwitch").count() != 0:
                 content_errors.append("[multiLeague:roto] matchup sub-switch should be hidden in Roto")
             check_view("multiLeague:roto:standings")
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            if page.locator('#analyticsModeSwitch button[data-amode="h2h"]').count() != 0:
+                content_errors.append("[multiLeague:roto:analytics] h2h subtab should be hidden in Roto")
+            page.click('#analyticsModeSwitch button[data-amode="profile"]')
+            page.wait_for_timeout(180)
+            roto_prof_txt = page.inner_text("#appRoot")
+            if "H2H undefined" in roto_prof_txt or "All-Play" in roto_prof_txt or "Roto" not in roto_prof_txt:
+                content_errors.append("[multiLeague:roto:profile] expected Roto copy without H2H undefined/All-Play")
+            page.click('#analyticsModeSwitch button[data-amode="heatmap"]')
+            page.wait_for_timeout(180)
+            if page.locator("#heatmapModeSwitch").count() != 0:
+                content_errors.append("[multiLeague:roto:heatmap] #heatmapModeSwitch should be hidden in Roto")
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(160)
+            page.click('#marketSubSwitch button[data-msub="schedule"]')
+            page.wait_for_timeout(180)
+            if "季後賽" in page.inner_text("#appRoot"):
+                content_errors.append("[multiLeague:roto:schedule] leaked 季後賽 copy in Roto mode")
 
             # Verify 404 private/not-found error UX inside modal (#666666)
             page.route(
@@ -1079,150 +1469,13 @@ def main() -> None:
             page.click("#closeLeagueModalBtn")
             page.wait_for_timeout(120)
 
-            # BasketHub 1B Universal NBA Mode + Private League Custom Roster E2E check
-            page.click("#openLeagueModalBtn")
-            page.wait_for_timeout(150)
-            nba_chip = page.locator('button[data-quick-league="nba"]')
-            if nba_chip.count() == 0:
-                content_errors.append("[universalNba] missing nba quick-switch chip in leagueModal")
-            else:
-                nba_chip.click()
-                page.wait_for_timeout(250)
-                if page.inner_text("#brandLeagueTitle").strip() != "BASKETHUB":
-                    content_errors.append("[universalNba] brandLeagueTitle did not switch to BASKETHUB")
-                if page.locator("#externalLeagueBanner").count() == 0:
-                    content_errors.append("[universalNba] missing #externalLeagueBanner")
-                page.click("#openCustomRosterBtn")
-                page.wait_for_timeout(160)
-                page.fill("#customRosterTextarea", "Nikola Jokic\nStephen Curry\nChet Holmgren")
-                page.wait_for_timeout(120)
-                page.click("#saveCustomRosterBtn")
-                page.wait_for_timeout(250)
-                saved_raw = page.evaluate("localStorage.getItem('baskethub_custom_roster_v1') || '[]'")
-                banner_txt = page.inner_text("#externalLeagueBanner")
-                if "3 人" not in banner_txt or ("Nikola Jokić" not in saved_raw and "Nikola Jokic" not in saved_raw) or "Stephen Curry" not in saved_raw or "Chet Holmgren" not in saved_raw:
-                    content_errors.append(f"[universalNba:custom_roster] failed save banner='{banner_txt[:80]}' storage='{saved_raw}'")
-                for utab in ("today", "league", "market", "analytics", "keepers"):
-                    page.click(f'#mainTabs button[data-tab="{utab}"]')
-                    page.wait_for_timeout(180)
-                    u_txt = page.inner_text("#appRoot")
-                    for leaked in ("MARS", "新波瀬輔", "我只有七塊錢", "JANE DOE", "會長Jason"):
-                        if leaked in u_txt:
-                            content_errors.append(f"[universalNba:{utab}] leaked D-League token '{leaked}'")
-                    if utab == "analytics" and "9-Cat 權重排行" not in u_txt and "Z-Score" not in u_txt:
-                        content_errors.append("[universalNba:analytics] expected default zscore view")
-                    check_view(f"universalNba:{utab}")
-                page.set_viewport_size({"width": 390, "height": 844})
-                page.click('#mainTabs button[data-tab="today"]')
-                page.wait_for_timeout(180)
-                u_sw = page.evaluate("document.documentElement.scrollWidth")
-                if u_sw > 391:
-                    content_errors.append(f"[universalNba:mobile:390x844] horizontal overflow scrollWidth={u_sw}")
-                page.set_viewport_size({"width": 1440, "height": 900})
-                print("  [OK] universalNba:baskethub_custom_roster")
-
-                # Sprint 1B: Free player/trade comparator + URL hash (#cmp=) share/restore
-                page.click('#mainTabs button[data-tab="analytics"]')
-                page.wait_for_timeout(160)
-                page.click('#analyticsModeSwitch button[data-amode="trade"]')
-                page.wait_for_timeout(200)
-                if page.locator("#freeCmpSearchA").count() == 0 or page.locator("#freeCmpSearchB").count() == 0:
-                    content_errors.append("[universalNba:free_compare] missing #freeCmpSearchA or #freeCmpSearchB")
-                else:
-                    page.fill("#freeCmpSearchA", "Nikola Jokic")
-                    page.wait_for_timeout(150)
-                    page.locator("#freeCmpDropA [data-fcmp-add]").first.click()
-                    page.wait_for_timeout(180)
-                    page.fill("#freeCmpSearchB", "Stephen Curry")
-                    page.wait_for_timeout(150)
-                    page.locator("#freeCmpDropB [data-fcmp-add]").first.click()
-                    page.wait_for_timeout(220)
-                    verdict_txt = page.inner_text("#appRoot")
-                    if "一句話判讀" not in verdict_txt or "NaN" in verdict_txt:
-                        content_errors.append("[universalNba:free_compare] verdict banner missing or contains NaN")
-                    page.click("#copyCompareShareBtn")
-                    page.wait_for_timeout(160)
-                    saved_hash = page.evaluate("window.location.hash || ''")
-                    if not saved_hash.startswith("#cmp=a:") or "|b:" not in saved_hash:
-                        content_errors.append(f"[universalNba:free_compare] unexpected share hash='{saved_hash}'")
-                    else:
-                        page.goto(f"http://127.0.0.1:{port}/index.html?league=nba{saved_hash}", wait_until="domcontentloaded")
-                        page.wait_for_timeout(600)
-                        restored_txt = page.inner_text("#appRoot")
-                        if (
-                            ("Jokić" not in restored_txt and "Jokic" not in restored_txt)
-                            or "Stephen Curry" not in restored_txt
-                            or "一句話判讀" not in restored_txt
-                        ):
-                            content_errors.append("[universalNba:free_compare] hash restore did not show both players and verdict")
-                    page.set_viewport_size({"width": 390, "height": 844})
-                    page.wait_for_timeout(180)
-                    fc_sw = page.evaluate("document.documentElement.scrollWidth")
-                    if fc_sw > 391:
-                        content_errors.append(f"[universalNba:free_compare:mobile:390x844] horizontal overflow scrollWidth={fc_sw}")
-                    page.set_viewport_size({"width": 1440, "height": 900})
-                    print("  [OK] universalNba:free_compare_url_share")
-
-            page.click("#returnDLeagueBtn")
+            # Return to Universal NBA mode via #returnUniversalBtn
+            page.click("#returnUniversalBtn")
             page.wait_for_timeout(300)
-            if page.inner_text("#brandLeagueTitle").strip() != "D-LEAGUE" or "12 隊 H2H 9-Cat" not in page.inner_text("#brandLeagueSub"):
-                content_errors.append("[multiLeague:return] failed to restore D-League 1116")
-            if page.locator("#externalLeagueBanner").count() != 0:
-                content_errors.append("[multiLeague:return] external banner remained visible")
-            print("  [OK] multiLeague:return_to_1116")
-
-            # Phase II Sprint 2A: Per-36 toggle & 30-team DvP Matrix
-            page.click('#mainTabs button[data-tab="analytics"]')
-            page.wait_for_timeout(200)
-            page.click('#analyticsModeSwitch button[data-amode="zscore"]')
-            page.wait_for_timeout(200)
-            if page.locator('#zShowModeSwitch button[data-zshow="per36"]').count() == 0:
-                content_errors.append("[sprint2a:zscore] missing Per-36 toggle button")
+            if page.inner_text("#brandLeagueTitle").strip() != "BASKETHUB":
+                content_errors.append("[multiLeague:return] failed to restore BASKETHUB Universal mode")
             else:
-                page.click('#zShowModeSwitch button[data-zshow="per36"]')
-                page.wait_for_timeout(180)
-                if "NaN" in page.inner_text("#appRoot"):
-                    content_errors.append("[sprint2a:zscore:per36] NaN rendered in Per-36 table")
-            page.click('#mainTabs button[data-tab="market"]')
-            page.wait_for_timeout(200)
-            page.click('#marketSubSwitch button[data-msub="schedule"]')
-            page.wait_for_timeout(220)
-            if page.locator("#dvpMatrixPanel").count() == 0 or page.locator("#dvpMatrixPanel tbody tr").count() != 30:
-                content_errors.append("[sprint2a:dvp] missing #dvpMatrixPanel or != 30 rows")
-            else:
-                page.click('#dvpPosSwitch button[data-dvp-pos="C"]')
-                page.wait_for_timeout(140)
-                page.set_viewport_size({"width": 390, "height": 844})
-                page.wait_for_timeout(160)
-                dvp_sw = page.evaluate("document.documentElement.scrollWidth")
-                if dvp_sw > 391:
-                    content_errors.append(f"[sprint2a:dvp:mobile:390x844] horizontal overflow scrollWidth={dvp_sw}")
-                page.set_viewport_size({"width": 1440, "height": 900})
-                print("  [OK] sprint2a:per36_and_dvp_matrix")
-
-            # Phase II Sprint 2B: Today Hub Start/Sit & Projected Starting Lineups
-            page.click('#mainTabs button[data-tab="today"]')
-            page.wait_for_timeout(200)
-            action_btn = page.locator('#todaySubSwitch button[data-tsub="action"]')
-            if action_btn.count() > 0:
-                action_btn.click()
-                page.wait_for_timeout(220)
-                if page.locator("#todayStartSitSec").count() == 0:
-                    content_errors.append("[sprint2b:today] missing #todayStartSitSec")
-                if "NaN" in page.inner_text("#todayStartSitSec"):
-                    content_errors.append("[sprint2b:today] NaN inside #todayStartSitSec")
-                if page.locator("#projLineupsDetails").count() > 0:
-                    page.click("#projLineupsDetails > summary")
-                    page.wait_for_timeout(150)
-                    if "NaN" in page.inner_text("#projLineupsDetails"):
-                        content_errors.append("[sprint2b:lineups] NaN inside #projLineupsDetails")
-                page.set_viewport_size({"width": 390, "height": 844})
-                page.wait_for_timeout(160)
-                ss_sw = page.evaluate("document.documentElement.scrollWidth")
-                if ss_sw > 391:
-                    content_errors.append(f"[sprint2b:mobile:390x844] horizontal overflow scrollWidth={ss_sw}")
-                page.set_viewport_size({"width": 1440, "height": 900})
-                print("  [OK] sprint2b:start_sit_and_projected_lineups")
+                print("  [OK] multiLeague:return_to_universal")
 
             browser.close()
     finally:
