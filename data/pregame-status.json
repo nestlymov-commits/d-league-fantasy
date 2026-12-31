@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-01 01:46 (TST)",
+  "updatedAt": "2027-01-01 03:07 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
     "finished": 0,
-    "live": 0,
-    "upcoming": 9,
-    "label": "12/31 GAMES · 0/9 尚未開打"
+    "live": 1,
+    "upcoming": 8,
+    "label": "12/31 GAMES · 1 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -36,18 +36,12 @@
       "away": "SAS",
       "home": "CHA",
       "tipoffTst": "01/01 02:00",
-      "state": "pre",
-      "detail": "12/31 - 1:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "1:06 - 2nd",
+      "awayScore": "49",
+      "homeScore": "56",
       "ts": 1798740000.0,
-      "gameEnv": {
-        "overUnder": 204.5,
-        "spread": 8.5,
-        "absSpread": 8.5,
-        "paceTier": "low",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910227",
@@ -96,9 +90,9 @@
       "homeScore": null,
       "ts": 1798747200.0,
       "gameEnv": {
-        "overUnder": 217.5,
-        "spread": -2.5,
-        "absSpread": 2.5,
+        "overUnder": 216.5,
+        "spread": -1.5,
+        "absSpread": 1.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -168,7 +162,7 @@
       "homeScore": null,
       "ts": 1798765200.0,
       "gameEnv": {
-        "overUnder": 227.5,
+        "overUnder": 226.5,
         "spread": -2.5,
         "absSpread": 2.5,
         "paceTier": "normal",
@@ -195,24 +189,6 @@
     }
   ],
   "teamGameEnv": {
-    "SAS": {
-      "opponent": "CHA",
-      "isHome": false,
-      "overUnder": 204.5,
-      "spread": 8.5,
-      "absSpread": 8.5,
-      "paceTier": "low",
-      "blowoutRisk": false
-    },
-    "CHA": {
-      "opponent": "SAS",
-      "isHome": true,
-      "overUnder": 204.5,
-      "spread": 8.5,
-      "absSpread": 8.5,
-      "paceTier": "low",
-      "blowoutRisk": false
-    },
     "MIL": {
       "opponent": "ATL",
       "isHome": false,
@@ -252,18 +228,18 @@
     "ORL": {
       "opponent": "IND",
       "isHome": false,
-      "overUnder": 217.5,
-      "spread": -2.5,
-      "absSpread": 2.5,
+      "overUnder": 216.5,
+      "spread": -1.5,
+      "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "IND": {
       "opponent": "ORL",
       "isHome": true,
-      "overUnder": 217.5,
-      "spread": -2.5,
-      "absSpread": 2.5,
+      "overUnder": 216.5,
+      "spread": -1.5,
+      "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -324,7 +300,7 @@
     "MIA": {
       "opponent": "OKC",
       "isHome": false,
-      "overUnder": 227.5,
+      "overUnder": 226.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -333,7 +309,7 @@
     "OKC": {
       "opponent": "MIA",
       "isHome": true,
-      "overUnder": 227.5,
+      "overUnder": 226.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -1646,11 +1622,11 @@
   "summary": {
     "totalInjuries": 119,
     "playingTodayInjuries": 64,
-    "playingTodayRostered": 20,
+    "playingTodayRostered": 19,
     "hoverIndexedPlayers": 136,
     "lastNightGames": 6,
     "depthChartsCount": 26,
-    "oddsGamesCount": 9
+    "oddsGamesCount": 8
   },
   "injuries": [
     {
@@ -1684,22 +1660,6 @@
       "updatedAt": "12/31 12:02",
       "ts": 1798689720.0,
       "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
-    },
-    {
-      "player": "Keegan Murray",
-      "yahooId": "6694",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 205,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 09:00",
-      "ts": 1798678800.0,
-      "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets."
     },
     {
       "player": "Chet Holmgren",
@@ -1974,6 +1934,70 @@
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
+      "player": "Baba Miller",
+      "yahooId": "10623",
+      "nbaTeam": "LAC",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 295,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 02:36",
+      "ts": 1798742160.0,
+      "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+    },
+    {
+      "player": "Quenton Jackson",
+      "yahooId": "6776",
+      "nbaTeam": "IND",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 150,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 02:35",
+      "ts": 1798742100.0,
+      "comment": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports."
+    },
+    {
+      "player": "Tim Hardaway Jr.",
+      "yahooId": "5194",
+      "nbaTeam": "MIA",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 410,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 02:21",
+      "ts": 1798741260.0,
+      "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
+    },
+    {
+      "player": "De'Andre Hunter",
+      "yahooId": "6166",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "W (Jan 2)",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 201,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 02:19",
+      "ts": 1798741140.0,
+      "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets."
+    },
+    {
       "player": "Chris Mañon",
       "yahooId": "10516",
       "nbaTeam": "LAL",
@@ -2052,22 +2076,6 @@
       "updatedAt": "12/31 09:07",
       "ts": 1798679220.0,
       "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
-    },
-    {
-      "player": "De'Andre Hunter",
-      "yahooId": "6166",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "W (Jan 2)",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 201,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 09:04",
-      "ts": 1798679040.0,
-      "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
     },
     {
       "player": "Gabe Vincent",
@@ -2212,22 +2220,6 @@
       "updatedAt": "12/31 06:19",
       "ts": 1798669140.0,
       "comment": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets."
-    },
-    {
-      "player": "Baba Miller",
-      "yahooId": "10623",
-      "nbaTeam": "LAC",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 295,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 06:10",
-      "ts": 1798668600.0,
-      "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers."
     },
     {
       "player": "Kyle Kuzma",
@@ -2502,22 +2494,6 @@
       "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
     },
     {
-      "player": "Quenton Jackson",
-      "yahooId": "6776",
-      "nbaTeam": "IND",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 150,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/05 02:42",
-      "ts": 1796409720.0,
-      "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
-    },
-    {
       "player": "Nolan Traore",
       "yahooId": "10455",
       "nbaTeam": "BKN",
@@ -2676,6 +2652,38 @@
       "updatedAt": "08/27 04:04",
       "ts": 1787774640.0,
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
+    },
+    {
+      "player": "Kyrie Irving",
+      "yahooId": "4840",
+      "nbaTeam": "DAL",
+      "positions": "PG,SG",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 37,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 02:28",
+      "ts": 1798741680.0,
+      "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports."
+    },
+    {
+      "player": "Immanuel Quickley",
+      "yahooId": "6417",
+      "nbaTeam": "TOR",
+      "positions": "PG,SG",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 52,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 01:52",
+      "ts": 1798739520.0,
+      "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
     },
     {
       "player": "Cooper Flagg",
@@ -2854,22 +2862,6 @@
       "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
     },
     {
-      "player": "Immanuel Quickley",
-      "yahooId": "6417",
-      "nbaTeam": "TOR",
-      "positions": "PG,SG",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 52,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 12:00",
-      "ts": 1798689600.0,
-      "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
-    },
-    {
       "player": "Kyshawn George",
       "yahooId": "10272",
       "nbaTeam": "WAS",
@@ -2916,22 +2908,6 @@
       "updatedAt": "12/30 02:12",
       "ts": 1798567920.0,
       "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports."
-    },
-    {
-      "player": "Kyrie Irving",
-      "yahooId": "4840",
-      "nbaTeam": "DAL",
-      "positions": "PG,SG",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 37,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 06:51",
-      "ts": 1798498260.0,
-      "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat."
     },
     {
       "player": "P.J. Washington",
@@ -3579,16 +3555,6 @@
       },
       "news": []
     },
-    "keegan murray": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 09:00",
-        "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets."
-      },
-      "news": []
-    },
     "chet holmgren": {
       "pregame": {
         "status": "Out",
@@ -3768,6 +3734,46 @@
       },
       "news": []
     },
+    "baba miller": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 02:36",
+        "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+      },
+      "news": []
+    },
+    "quenton jackson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 02:35",
+        "comment": "Jackson, who's been sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports."
+      },
+      "news": []
+    },
+    "tim hardaway jr.": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 02:21",
+        "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
+      },
+      "news": []
+    },
+    "de'andre hunter": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 02:19",
+        "comment": "Hunter (right hip soreness) is out for Thursday's game against the Nets."
+      },
+      "news": []
+    },
     "chris mañon": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3815,16 +3821,6 @@
         "playingToday": true,
         "updatedAt": "12/31 09:07",
         "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
-      },
-      "news": []
-    },
-    "de'andre hunter": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 09:04",
-        "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
       },
       "news": []
     },
@@ -3915,16 +3911,6 @@
         "playingToday": true,
         "updatedAt": "12/31 06:19",
         "comment": "Hyland (ankle) has been ruled out for Thursday's game against the Nuggets."
-      },
-      "news": []
-    },
-    "baba miller": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 06:10",
-        "comment": "Miller (right foot injury management) is questionable for Thursday's game against the Cavaliers."
       },
       "news": []
     },
@@ -4116,16 +4102,6 @@
       },
       "news": []
     },
-    "quenton jackson": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/05 02:42",
-        "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
-      },
-      "news": []
-    },
     "nolan traore": {
       "pregame": {
         "status": "Out",
@@ -4225,6 +4201,44 @@
         "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
       },
       "news": []
+    },
+    "kyrie irving": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 02:28",
+        "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 18:28",
+          "title": "Kyrie Irving: Won't play Friday",
+          "summary": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186"
+        }
+      ]
+    },
+    "immanuel quickley": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 01:52",
+        "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 17:52",
+          "title": "Immanuel Quickley: Iffy for Friday",
+          "summary": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
+        }
+      ]
     },
     "cooper flagg": {
       "pregame": {
@@ -4440,16 +4454,6 @@
       },
       "news": []
     },
-    "immanuel quickley": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 12:00",
-        "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
-      },
-      "news": []
-    },
     "kyshawn george": {
       "pregame": {
         "status": "Out",
@@ -4477,16 +4481,6 @@
         "playingToday": false,
         "updatedAt": "12/30 02:12",
         "comment": "Pistons head coach J.B. Bickerstaff indicated Tuesday that Collins (ankle) will need more time before returning, Hunter Patterson of The Athletic reports."
-      },
-      "news": []
-    },
-    "kyrie irving": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 06:51",
-        "comment": "Irving (left knee injury management) is out for Tuesday's game against the Heat."
       },
       "news": []
     },
@@ -4955,14 +4949,6 @@
           "title": "Jaylen Brown Says He Has To 'Have Teammates Backs Better' After VJ Edgecombe Flagrant Foul",
           "summary": "In the wake of V.J. Edgecombe getting flagrantly fouled by Devin Booker, Philadelphia 76ers wing Jaylen Brown said he needs to stand up for his teammates better in those situations. \"We can't allow teams to just put us on the floor like that, and we don't have",
           "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul"
-        },
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/31 15:48",
-          "title": "Devin Booker: Drops 36 in clutch performance",
-          "summary": "Booker logged 36 points (11-20 FG, 5-9 3Pt, 9-11 FT), one rebound, six assists and one steal across 38 minutes during Wednesday's 123-117 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/devin-booker-3711"
         }
       ]
     },
@@ -5026,42 +5012,16 @@
         }
       ]
     },
-    "tyrese maxey": {
+    "keegan murray": {
       "pregame": null,
       "news": [
         {
-          "category": "news",
+          "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/31 15:45",
-          "title": "Tyrese Maxey: Erupts for 34 points in loss",
-          "summary": "Maxey supplied 34 points (12-23 FG, 1-8 3Pt, 9-11 FT), five rebounds, eight assists, one block and two steals across 38 minutes during Wednesday's 123-117 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158"
-        }
-      ]
-    },
-    "josh giddey": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/31 15:34",
-          "title": "Josh Giddey: Limited to 20 minutes in loss",
-          "summary": "Giddey totaled eight points (2-10 FG, 1-5 3Pt, 3-3 FT), five rebounds, six assists and one block over 20 minutes during Wednesday's 115-100 loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366"
-        }
-      ]
-    },
-    "norman powell": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/31 15:27",
-          "title": "Norman Powell: Scores 17 points in loss",
-          "summary": "Powell chipped in 17 points (5-12 FG, 3-5 3Pt, 4-4 FT) and three steals over 29 minutes during Wednesday's 115-100 loss to Boston. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/norman-powell-3726"
+          "publishedAt": "12/31 18:28",
+          "title": "Keegan Murray: Suiting up Thursday",
+          "summary": "Murray (ankle) is available for Thursday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699"
         }
       ]
     },
@@ -5166,6 +5126,32 @@
           "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
           "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
           "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
+        }
+      ]
+    },
+    "karl-anthony towns": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/28 23:24",
+          "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
+          "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
+          "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
+        }
+      ]
+    },
+    "josh hart": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/28 23:24",
+          "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
+          "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
+          "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
         }
       ]
     }

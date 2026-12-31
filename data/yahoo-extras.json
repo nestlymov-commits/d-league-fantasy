@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 00:04 (TST)",
+  "updatedAt": "2027-01-01 03:06 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -141,13 +141,6 @@
       "teamId": 7,
       "teamName": "一哭二鬧三上優雅",
       "outInStarter": [
-        {
-          "slot": "FC",
-          "player": "Keegan Murray",
-          "yahooId": "6694",
-          "nbaTeam": "SAC",
-          "status": "O"
-        },
         {
           "slot": "UTIL",
           "player": "Rui Hachimura",

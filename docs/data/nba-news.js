@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 02:58 (TST)",
+  "updatedAt": "2027-01-01 03:07 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 31,
+  "rosteredHits": 30,
   "faHits": 5,
   "items": [
     {
@@ -147,6 +147,17 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Michael Porter: Listed as questionable Thursday",
+      "summary": "Porter (illness) is questionable for Thursday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
+      "publishedAt": "12/31 19:04",
+      "ts": 1798715040.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
       "title": "Keegan Murray: Suiting up Thursday",
       "summary": "Murray (ankle) is available for Thursday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699",
@@ -213,24 +224,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Devin Booker: Drops 36 in clutch performance",
-      "summary": "Booker logged 36 points (11-20 FG, 5-9 3Pt, 9-11 FT), one rebound, six assists and one steal across 38 minutes during Wednesday's 123-117 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
-      "publishedAt": "12/31 15:48",
-      "ts": 1798703280.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Devin Booker",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
