@@ -9,6 +9,10 @@ const { getFirestore } = require("firebase-admin/firestore");
 const { LeagueError, fetchPublicYahooLeague, fetchPublicYahooWeekMatchups } = require("./yahooParser");
 const {
   SHORT_WEEK_CACHE_TTL_MS,
+  MIN_REFRESH_INTERVAL_MS,
+  isTaiwanGameHours,
+  getDynamicCacheTtlMs,
+  getRefreshCooldownSec,
   resolveTrustedLeagueMeta,
   shouldPersistWeekMatchups,
 } = require("./weekCachePolicy");
@@ -69,8 +73,6 @@ const dataCache = new Map();
 const dataInFlight = new Map();
 const DB_ID = process.env.FIRESTORE_DATABASE_ID || "dleague-api-db";
 const CACHE_COLLECTION = "league_cache";
-const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
-const MIN_REFRESH_INTERVAL_MS = 60 * 1000; // 60 seconds cooldown on ?refresh=1
 const MAX_PAYLOAD_BYTES = 850 * 1024; // stay safely below Firestore 1 MiB doc limit
 
 const l1Cache = new Map();
@@ -148,14 +150,14 @@ async function readCache(leagueId) {
 async function writeCache(leagueId, data) {
   const isPartial = Boolean(data?.meta?.partialData);
   const fetchedAt = Date.now();
-  const ttlMs = isPartial ? 60 * 1000 : CACHE_TTL_MS; // short 1-min TTL if partial, never poison 15-min cache
+  const ttlMs = isPartial ? 60 * 1000 : getDynamicCacheTtlMs(fetchedAt); // 5m game hours / 15m off-peak / 1m partial
   const expiresAt = fetchedAt + ttlMs;
-  const entry = { leagueId, fetchedAt, expiresAt, data };
+  const entry = { leagueId, fetchedAt, expiresAt, ttlMs, data };
   l1Cache.set(leagueId, entry);
   pruneL1Cache();
 
   if (isPartial) {
-    console.warn(`[WARN] League ${leagueId} marked partialData; skipping Firestore 15m cache write.`);
+    console.warn(`[WARN] League ${leagueId} marked partialData; skipping Firestore cache write.`);
     return entry;
   }
 
@@ -183,6 +185,10 @@ async function writeCache(leagueId, data) {
     toStore = { ...toStore, transactions: [] };
     payloadJson = JSON.stringify(toStore);
   }
+  if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES && toStore.draftResults) {
+    toStore = { ...toStore, draftResults: null };
+    payloadJson = JSON.stringify(toStore);
+  }
   if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES) {
     console.warn(`[WARN] League ${leagueId} payload exceeds ${MAX_PAYLOAD_BYTES} bytes; kept in L1 only.`);
     return entry;
@@ -204,14 +210,43 @@ async function writeCache(leagueId, data) {
   return entry;
 }
 
+const negCache = new Map();
+const NEG_CACHE_TTL_MS = 90 * 1000;
+const MAX_NEG_CACHE_ENTRIES = 500;
+
+function readNegCache(leagueId) {
+  const rec = negCache.get(leagueId);
+  if (!rec) return null;
+  if (rec.expiresAt <= Date.now()) {
+    negCache.delete(leagueId);
+    return null;
+  }
+  return rec.err;
+}
+
+function writeNegCache(leagueId, err) {
+  negCache.set(leagueId, { err, expiresAt: Date.now() + NEG_CACHE_TTL_MS });
+  while (negCache.size > MAX_NEG_CACHE_ENTRIES) {
+    const oldest = negCache.keys().next().value;
+    if (oldest === undefined) break;
+    negCache.delete(oldest);
+  }
+}
+
 async function getLeagueCoalesced(leagueId, forceRefresh) {
+  const negErr = readNegCache(leagueId);
+  if (negErr) throw negErr;
+
   // Check inFlight synchronously BEFORE any await to eliminate cold-start TOCTOU races
   if (inFlight.has(leagueId)) {
     const shared = await inFlight.get(leagueId);
+    const now = Date.now();
     return {
       cached: true,
-      cacheAgeSec: Math.max(0, Math.round((Date.now() - shared.fetchedAt) / 1000)),
-      ttlSec: Math.round(CACHE_TTL_MS / 1000),
+      cacheAgeSec: Math.max(0, Math.round((now - shared.fetchedAt) / 1000)),
+      ttlSec: Math.round((shared.ttlMs || getDynamicCacheTtlMs(now)) / 1000),
+      isGameHours: isTaiwanGameHours(now),
+      refreshCooldownSec: getRefreshCooldownSec(shared.fetchedAt, now),
       data: shared.data,
     };
   }
@@ -220,7 +255,7 @@ async function getLeagueCoalesced(leagueId, forceRefresh) {
     const now = Date.now();
     const existing = await readCache(leagueId);
     if (existing && existing.expiresAt > now) {
-      const canRefresh = forceRefresh && now - existing.fetchedAt > MIN_REFRESH_INTERVAL_MS;
+      const canRefresh = forceRefresh && now - existing.fetchedAt >= MIN_REFRESH_INTERVAL_MS;
       if (!canRefresh) {
         return { entry: existing, cached: true };
       }
@@ -235,10 +270,18 @@ async function getLeagueCoalesced(leagueId, forceRefresh) {
     activeScrapes += 1;
     let data;
     try {
-      data = await fetchPublicYahooLeague(leagueId);
+      data = await fetchPublicYahooLeague(leagueId, {
+        prevDraftResults: existing?.data?.draftResults || null,
+      });
+    } catch (err) {
+      if (err instanceof LeagueError && err.code === "PRIVATE_OR_NOT_FOUND") {
+        writeNegCache(leagueId, err);
+      }
+      throw err;
     } finally {
       activeScrapes = Math.max(0, activeScrapes - 1);
     }
+    negCache.delete(leagueId);
     const entry = await writeCache(leagueId, data);
     return { entry, cached: false };
   })();
@@ -248,10 +291,14 @@ async function getLeagueCoalesced(leagueId, forceRefresh) {
   inFlight.set(leagueId, entryPromise);
   try {
     const res = await job;
+    const now = Date.now();
+    const ttlMs = res.entry.ttlMs || Math.max(0, (res.entry.expiresAt || 0) - (res.entry.fetchedAt || 0)) || getDynamicCacheTtlMs(now);
     return {
       cached: res.cached,
-      cacheAgeSec: res.cached ? Math.max(0, Math.round((Date.now() - res.entry.fetchedAt) / 1000)) : 0,
-      ttlSec: Math.round(CACHE_TTL_MS / 1000),
+      cacheAgeSec: res.cached ? Math.max(0, Math.round((now - res.entry.fetchedAt) / 1000)) : 0,
+      ttlSec: Math.round(ttlMs / 1000),
+      isGameHours: isTaiwanGameHours(now),
+      refreshCooldownSec: getRefreshCooldownSec(res.entry.fetchedAt, now),
       data: res.entry.data,
     };
   } finally {
@@ -591,7 +638,15 @@ async function getStaticDataFile(filename) {
           headers: { "User-Agent": "dleague-api/1.0" },
         });
         if (resp.ok) {
+          const MAX_STATIC_BYTES = 10 * 1024 * 1024;
+          const cl = Number(resp.headers.get("content-length") || 0);
+          if (cl > MAX_STATIC_BYTES) {
+            throw new Error(`Static response exceeds ${MAX_STATIC_BYTES} bytes`);
+          }
           const buf = Buffer.from(await resp.arrayBuffer());
+          if (buf.length > MAX_STATIC_BYTES) {
+            throw new Error(`Static response body exceeded ${MAX_STATIC_BYTES} bytes`);
+          }
           const validNonEmpty = buf.length > 0;
           let validFormat = true;
           if (filename.endsWith(".json")) {

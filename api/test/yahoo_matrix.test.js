@@ -504,4 +504,82 @@ describe("Yahoo Multi-League HTML Contract Matrix (12 Official Scenarios)", () =
     assert.equal(txs.length, 1);
     assert.equal(txs[0].type, "trade");
   });
+
+  it("15. Draft results (Snake+Keeper/Auction), stat corrections, starting rosters, and computeDraftAnalytics", () => {
+    const {
+      parseDraftResultsHtml,
+      parseStatCorrectionsHtml,
+      parseStartingRostersAlertsHtml,
+    } = require("../yahooParser");
+    const { computeDraftAnalytics, renderDraftResultsView } = require("../../docs/js/draft-results");
+
+    const teams = [{ id: 1, name: "Alpha", roster: [{ player: "Tyrese Maxey", yahooId: "6301", rank: 10 }] }, { id: 2, name: "Beta", roster: [{ player: "Bust Guy", yahooId: "6302", rank: 80 }] }];
+    const snakeHtml = `
+      <table>
+        <tr><th colspan="3">Round 2</th></tr>
+        <tr><td>2.</td><td><a href="https://sports.yahoo.com/nba/players/6302">Bust Guy</a> <span>(BKN - SF)</span></td><td><a href="/nba/999999/2">Renamed Beta</a></td></tr>
+      </table>
+      <table>
+        <tr><th colspan="3">Round 1</th></tr>
+        <tr><td>1.</td><td><a href="https://sports.yahoo.com/nba/players/6301">Tyrese Maxey</a> <span title="This player is a keeper.">&#xe03e;</span> <span>(PHI - PG)</span></td><td><a href="/nba/999999/1">Alpha</a></td></tr>
+      </table>`;
+    const dr = parseDraftResultsHtml(snakeHtml, teams, "2026-27");
+    assert.equal(dr.picks.length, 2);
+    assert.equal(dr.picks[0].round, 1);
+    assert.equal(dr.picks[0].overallPick, 1);
+    assert.equal(dr.picks[0].isKeeper, true);
+    assert.equal(dr.picks[0].teamId, 1);
+    assert.equal(dr.picks[1].round, 2);
+    assert.equal(dr.picks[1].overallPick, 2);
+    assert.equal(dr.picks[1].teamId, 2);
+    assert.equal(dr.picks[1].isKeeper, false);
+
+    const auctionHtml = `
+      <table>
+        <tr><th colspan="4">Round 1</th></tr>
+        <tr><td>1.</td><td><a href="https://sports.yahoo.com/nba/players/6301">Tyrese Maxey</a> (PHI - PG)</td><td>$45</td><td>Alpha</td></tr>
+        <tr><td>2.</td><td><a href="https://sports.yahoo.com/nba/players/6302">Bust Guy</a> (BKN - SF)</td><td>$60</td><td>Beta</td></tr>
+      </table>`;
+    const drAuc = parseDraftResultsHtml(auctionHtml, teams, "2026-27");
+    assert.equal(drAuc.draftType, "Auction");
+    assert.equal(drAuc.picks[0].cost, 45);
+    assert.equal(drAuc.picks[1].cost, 60);
+    const daAuc = computeDraftAnalytics(drAuc, teams, { players: [{ player: "Tyrese Maxey", yahooId: "6301", rank: 10 }, { player: "Bust Guy", yahooId: "6302", rank: 80 }] });
+    const maxeyAuc = daAuc.picks.find((p) => p.player === "Tyrese Maxey");
+    const bustAuc = daAuc.picks.find((p) => p.player === "Bust Guy");
+    assert.equal(bustAuc.expectedRank, 1);
+    assert.equal(maxeyAuc.expectedRank, 2);
+    assert.equal(bustAuc.valueDelta, 1 - 80);
+
+    const scHtml = `<table>
+      <tr><th>Date</th><th>Player</th><th>Action</th><th>Roster Status</th><th>Stat</th><th>Change</th></tr>
+      <tr><td>Dec 23</td><td><a href="https://sports.yahoo.com/nba/players/6417">Immanuel Quickley</a> TOR - PG</td><td></td><td></td><td>Alpha</td><td>FGA</td><td>-1</td></tr>
+    </table>`;
+    const sc = parseStatCorrectionsHtml(scHtml);
+    assert.equal(sc.length, 1);
+    assert.equal(sc[0].stat, "FGA");
+    assert.equal(sc[0].change, "-1");
+
+    const srHtml = `<table><tr><th>Ignore</th><th>Other</th></tr><tr><td>1</td><td>2</td></tr><tr><td>3</td><td>4</td></tr></table>
+      <a href="/nba/999999/1">Alpha</a><table>
+      <tr><th>Pos</th><th>Player</th></tr>
+      <tr><td>PG</td><td><a href="https://sports.yahoo.com/nba/players/6301">Tyrese Maxey</a> PHI - PG <span class="F-injury">O</span> @ BOS 7:30 pm</td></tr>
+      <tr><td>SG</td><td><a href="https://sports.yahoo.com/nba/players/6303">Offday Injured</a> HOU - SG <span class="F-injury">O</span></td></tr>
+      <tr><td>BN</td><td><a href="https://sports.yahoo.com/nba/players/6304">Doubtful Guy</a> LAL - PF <span class="F-injury">D</span> @ GSW 10:00 pm</td></tr>
+      <tr><td>BN</td><td><a href="https://sports.yahoo.com/nba/players/6302">Bust Guy</a> BKN - SF @ BOS 7:30 pm</td></tr>
+    </table>`;
+    const sr = parseStartingRostersAlertsHtml(srHtml, teams);
+    assert.equal(sr.length, 1);
+    assert.equal(sr[0].outInStarter.length, 1);
+    assert.equal(sr[0].outInStarter[0].player, "Tyrese Maxey");
+    assert.equal(sr[0].benchedActive.length, 1);
+    assert.equal(sr[0].benchedActive[0].player, "Bust Guy");
+
+    const da = computeDraftAnalytics(dr, teams, { players: [{ player: "Tyrese Maxey", yahooId: "6301", rank: 10 }, { player: "Bust Guy", yahooId: "6302", rank: 80 }] });
+    assert.equal(da.biggestSteal.player, "Tyrese Maxey");
+    assert.equal(da.biggestSteal.valueDelta, 1 - 10);
+    assert.equal(da.teamSummaries[0].retentionPct, 100);
+    const rendered = renderDraftResultsView({ draftResults: dr, teams, allPlayers: { players: [{ player: "Tyrese Maxey", yahooId: "6301", rank: 10 }, { player: "Bust Guy", yahooId: "6302", rank: 80 }] }, rules: { leagueName: "Test" } });
+    assert.ok(!rendered.includes("+-"), "Signed deltas must never render '+-'");
+  });
 });

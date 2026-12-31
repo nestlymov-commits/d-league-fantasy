@@ -117,4 +117,37 @@ describe("weekCachePolicy (fail-closed historical week caching)", () => {
       { settings, currentWeek: null }
     );
   });
+
+  it("8. dynamic TTL switches between 5m (07:00-15:30 TST) and 15m off-peak", () => {
+    const {
+      GAME_HOURS_TTL_MS,
+      OFF_PEAK_TTL_MS,
+      isTaiwanGameHours,
+      getDynamicCacheTtlMs,
+    } = require("../weekCachePolicy");
+    // 2026-12-31 07:00 TST = 2026-12-30T23:00:00Z
+    const t0700 = Date.parse("2026-12-30T23:00:00Z");
+    // 2026-12-31 15:30 TST = 2026-12-31T07:30:00Z
+    const t1530 = Date.parse("2026-12-31T07:30:00Z");
+    // 2026-12-31 15:31 TST = 2026-12-31T07:31:00Z
+    const t1531 = Date.parse("2026-12-31T07:31:00Z");
+    // 2026-12-31 06:59 TST = 2026-12-30T22:59:00Z
+    const t0659 = Date.parse("2026-12-30T22:59:00Z");
+    assert.equal(isTaiwanGameHours(t0700), true);
+    assert.equal(isTaiwanGameHours(t1530), true);
+    assert.equal(isTaiwanGameHours(t1531), false);
+    assert.equal(isTaiwanGameHours(t0659), false);
+    assert.equal(getDynamicCacheTtlMs(t0700), GAME_HOURS_TTL_MS);
+    assert.equal(getDynamicCacheTtlMs(t1531), OFF_PEAK_TTL_MS);
+  });
+
+  it("9. refresh cooldown enforces 3-minute per-league window", () => {
+    const { MIN_REFRESH_INTERVAL_MS, getRefreshCooldownSec } = require("../weekCachePolicy");
+    const base = 1_800_000_000_000;
+    assert.equal(MIN_REFRESH_INTERVAL_MS, 180_000);
+    assert.equal(getRefreshCooldownSec(base, base + 30_000), 150);
+    assert.equal(getRefreshCooldownSec(base, base + 180_000), 0);
+    assert.equal(getRefreshCooldownSec(base, base + 250_000), 0);
+    assert.equal(getRefreshCooldownSec(0, base), 0);
+  });
 });

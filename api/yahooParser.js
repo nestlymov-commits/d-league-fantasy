@@ -246,6 +246,7 @@ function isPrivateOrNotFoundHtml(html, finalUrl = "") {
 }
 
 async function fetchYahooHtml(url, { retries = 2, timeoutMs = 15000 } = {}) {
+  const MAX_HTML_BYTES = 5 * 1024 * 1024;
   let lastErr = null;
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
@@ -272,10 +273,44 @@ async function fetchYahooHtml(url, { retries = 2, timeoutMs = 15000 } = {}) {
           "找不到此 Yahoo 聯盟 ID，請確認數字是否正確且為本季公開聯盟。"
         );
       }
-      if (resp.status === 429 || resp.status >= 500) {
+      if (resp.status === 429) {
+        // Stop blind retries immediately to avoid worsening Yahoo rate-limit / IP block
+        throw new LeagueError(
+          "YAHOO_RATE_LIMITED",
+          503,
+          "Yahoo 暫時限制請求頻率，請稍候 1 分鐘再試。"
+        );
+      }
+      if (resp.status >= 500) {
         throw new Error(`HTTP ${resp.status} from Yahoo`);
       }
-      const html = await resp.text();
+      const cl = Number(resp.headers.get("content-length") || 0);
+      if (cl > MAX_HTML_BYTES) {
+        throw new LeagueError("YAHOO_FETCH_FAILED", 502, "Yahoo 回傳頁面體積異常，已略過解析。");
+      }
+      let html = "";
+      if (resp.body && typeof resp.body.getReader === "function") {
+        const reader = resp.body.getReader();
+        const chunks = [];
+        let total = 0;
+        while (true) {
+          const { done, value } = await reader.read();
+          if (done) break;
+          total += value.byteLength;
+          if (total > MAX_HTML_BYTES) {
+            await reader.cancel().catch(() => {});
+            throw new LeagueError("YAHOO_FETCH_FAILED", 502, "Yahoo 回傳頁面體積異常，已略過解析。");
+          }
+          chunks.push(Buffer.from(value));
+        }
+        html = Buffer.concat(chunks).toString("utf-8");
+      } else {
+        const raw = await resp.text();
+        if (Buffer.byteLength(raw, "utf-8") > MAX_HTML_BYTES) {
+          throw new LeagueError("YAHOO_FETCH_FAILED", 502, "Yahoo 回傳頁面體積異常，已略過解析。");
+        }
+        html = raw;
+      }
       return { html, finalUrl: resp.url || url };
     } catch (err) {
       if (err instanceof LeagueError) throw err;
@@ -680,6 +715,10 @@ function parseSettingsHtml(html, leagueId, seasonLabel) {
     playoffEndDate: playoffEndDate || `${startYear + 1}-04-11`,
     playoffReseeding,
     playoffTiebreaker,
+    draftType: getSetting([/^draft type$/i]) || "",
+    draftTime: getSetting([/^draft time$/i]) || "",
+    lockBenchedPlayers: getSetting([/^lock benched players$/i]) || "",
+    cantCutProvider: getSetting([/^can't cut list provider$/i]) || "",
     numTeams: parseIntVal(getSetting([/^max teams$/i, /teams/i]) || "") || null,
     leagueName: parseLeagueName($, leagueId),
   };
@@ -1458,9 +1497,13 @@ function computeSeasonDerived(teams, categories, settings = {}) {
   }
 }
 
-async function fetchPublicYahooLeague(leagueId) {
+async function fetchPublicYahooLeague(leagueId, opts = {}) {
+  const safeId = String(leagueId || "").trim();
+  if (!/^\d{1,10}$/.test(safeId)) {
+    throw new LeagueError("INVALID_LEAGUE_ID", 400, "請輸入有效的純數字 Yahoo League ID（1～10 碼）。");
+  }
   const { seasonYear, seasonLabel } = getCurrentSeasonInfo();
-  const baseUrl = `${YAHOO_BASE}/${leagueId}`;
+  const baseUrl = `${YAHOO_BASE}/${safeId}`;
   const nowTst = formatTstNow();
 
   // Fetch home + settings in parallel first to validate access & scoring type immediately
@@ -1569,11 +1612,73 @@ async function fetchPublicYahooLeague(leagueId) {
         };
       });
 
-  const txTask = fetchYahooHtml(`${baseUrl}/transactions`)
-    .then((r) => parseTransactionsHtml(r.html, leagueId, teams))
-    .catch(() => []);
+  const prevDr = opts?.prevDraftResults;
+  const canReuseDraft = Boolean(
+    prevDr &&
+    prevDr.season === seasonLabel &&
+    Array.isArray(prevDr.picks) &&
+    prevDr.picks.length >= 50
+  );
 
-  const [, faPages, week9Matchups, transactions] = await Promise.all([rosterTask, faTask, matchupsTask, txTask]);
+  // Wait for primary roster/FA/matchups batch BEFORE running secondary extras to prevent socket burst against Yahoo
+  const [, faPages, week9Matchups] = await Promise.all([rosterTask, faTask, matchupsTask]);
+  const extraJobs = [
+    async () => ({ key: "tx", val: await fetchYahooHtml(`${baseUrl}/transactions`).then((r) => parseTransactionsHtml(r.html, safeId, teams)).catch(() => []) }),
+    async () => ({
+      key: "dr",
+      val: canReuseDraft
+        ? prevDr
+        : await fetchYahooHtml(`${baseUrl}/draftresults`).then((r) => parseDraftResultsHtml(r.html, teams, seasonLabel, settings.draftType || "")).catch(() => null),
+    }),
+    async () => ({ key: "sc", val: await fetchYahooHtml(`${baseUrl}/statcorrections`).then((r) => parseStatCorrectionsHtml(r.html)).catch(() => []) }),
+    async () => ({ key: "sr", val: await fetchYahooHtml(`${baseUrl}/startingrosters`).then((r) => parseStartingRostersAlertsHtml(r.html, teams)).catch(() => []) }),
+  ];
+  const extraResults = await mapWithConcurrency(extraJobs, 2, async (jobFn) => {
+    const out = await jobFn();
+    await sleep(200);
+    return out;
+  });
+  const extrasMap = Object.fromEntries(extraResults.map((x) => [x.key, x.val]));
+  const transactions = extrasMap.tx || [];
+  const draftResults = extrasMap.dr || null;
+  const statCorrections = extrasMap.sc || [];
+  const startingLineupAlerts = extrasMap.sr || [];
+
+  // Backfill official Yahoo Keeper flags from /draftresults onto team rosters & keepers list
+  if (draftResults && Array.isArray(draftResults.picks) && teams.length) {
+    const nTeams = teams.length;
+    const keeperByYid = new Map();
+    const keeperByName = new Map();
+    for (const pk of draftResults.picks) {
+      if (!pk.isKeeper) continue;
+      if (pk.yahooId) keeperByYid.set(String(pk.yahooId), pk);
+      keeperByName.set(String(pk.player || "").toLowerCase(), pk);
+    }
+    if (keeperByYid.size || keeperByName.size) {
+      for (const t of teams) {
+        const kList = [];
+        for (const p of t.roster || []) {
+          const hit = (p.yahooId && keeperByYid.get(String(p.yahooId))) || keeperByName.get(String(p.player || "").toLowerCase());
+          if (hit) {
+            p.isKeeper = true;
+            const actualRd = p.rank ? (1.0 + (p.rank - 1) / nTeams) : null;
+            const draftRd = hit.round + ((hit.pickInRound || 1) - 1) / nTeams;
+            kList.push({
+              player: p.player,
+              yahooId: p.yahooId || hit.yahooId || null,
+              round: hit.round,
+              pick: hit.pickInRound,
+              overallPick: hit.overallPick,
+              currentRank: p.rank ?? null,
+              actualRoundValue: actualRd != null ? Number(actualRd.toFixed(1)) : null,
+              roundSurplus: actualRd != null ? Number((draftRd - actualRd).toFixed(1)) : null,
+            });
+          }
+        }
+        if (kList.length) t.keepers = kList;
+      }
+    }
+  }
 
   const seenFa = new Set();
   const faPlayers = [];
@@ -1658,6 +1763,9 @@ async function fetchPublicYahooLeague(leagueId) {
     leagueLore: null,
     archivedSeasons: [],
     multiYearKeepers: [],
+    draftResults: draftResults || null,
+    statCorrections: statCorrections || [],
+    startingLineupAlerts: startingLineupAlerts || [],
     faPool: {
       updatedAt: nowTst,
       source: "Yahoo Fantasy Public Pages (FA + Waivers)",
@@ -1692,11 +1800,15 @@ function parseScoreboardPairings(html, targetWeek) {
 }
 
 async function fetchPublicYahooWeekMatchups(leagueId, week, opts = {}) {
+  const cleanLeagueId = String(leagueId || "").trim();
+  if (!/^\d{1,10}$/.test(cleanLeagueId)) {
+    throw new LeagueError("INVALID_LEAGUE_ID", 400, "無效的聯盟 ID（需為 1～10 位數字）。");
+  }
   const wk = Number.parseInt(String(week), 10);
   if (!Number.isFinite(wk) || wk < 1 || wk > 30) {
     throw new LeagueError("INVALID_WEEK", 400, "無效的週次參數（需為 1～30 的整數）。");
   }
-  const baseUrl = `${YAHOO_BASE}/${leagueId}`;
+  const baseUrl = `${YAHOO_BASE}/${cleanLeagueId}`;
   let settings = opts.settings || null;
   const scoreboardRes = await fetchYahooHtml(`${baseUrl}/scoreboard?week=${wk}`).catch(() => ({ html: "", finalUrl: "" }));
   if (scoreboardRes.html && isPrivateOrNotFoundHtml(scoreboardRes.html, scoreboardRes.finalUrl)) {
@@ -1766,7 +1878,180 @@ async function fetchPublicYahooWeekMatchups(leagueId, week, opts = {}) {
     };
   });
 
-  return { leagueId: String(leagueId), week: wk, matchups };
+  return { leagueId: cleanLeagueId, week: wk, matchups };
+}
+
+function parseDraftResultsHtml(html, teams = [], seasonLabel = "2026-27", draftType = "") {
+  const $ = loadHtmlSafe(html);
+  const nameToId = new Map((teams || []).map((t) => [String(t.name || "").trim().toLowerCase(), Number(t.id)]));
+  const picks = [];
+
+  $("table").each((_, tblEl) => {
+    const rows = $(tblEl).find("tr");
+    if (rows.length < 2) return;
+    const hdrTxt = cleanText($(rows[0]).text());
+    const rm = /^Round\s+(\d+)$/i.exec(hdrTxt);
+    if (!rm) return;
+    const round = Number.parseInt(rm[1], 10);
+    rows.slice(1).each((__, trEl) => {
+      const cells = $(trEl).find("td, th");
+      if (cells.length < 3) return;
+      const pickTxt = cleanText($(cells[0]).text()).slice(0, 40);
+      const pmPick = /^(\d+)/.exec(pickTxt);
+      if (!pmPick) return;
+      const pickInRound = Number.parseInt(pmPick[1], 10);
+      const pTd = $(cells[1]);
+      const pRawTxt = cleanText(pTd.text()).slice(0, 300);
+      const pm = /^([^()]{1,120}?)\s*\(([A-Z]{2,3})\s*-\s*([A-Z,]{1,20})\)/.exec(pRawTxt);
+      if (!pm) return;
+      const player = cleanText(pm[1].replace(/[\ue000-\uf8ff]/g, " "));
+      const nbaTeam = pm[2];
+      const positions = pm[3];
+      const href = pTd.find('a[href*="/players/"]').first().attr("href") || "";
+      const ym = /\/players\/(\d+)/.exec(href);
+      const yahooId = ym ? ym[1] : null;
+      const hasKeeperTitle = pTd.find("[title]").toArray().some((el) => /keeper/i.test($(el).attr("title") || ""));
+      const isKeeper = hasKeeperTitle || /\ue03e|&#xe03e;/i.test(pTd.text());
+
+      let teamCell = $(cells[cells.length - 1]);
+      let teamName = cleanText(teamCell.text()).slice(0, 120);
+      let cost = null;
+      if (cells.length >= 4) {
+        const cm = /\$(\d+)/.exec(cleanText($(cells[2]).text()).slice(0, 40));
+        if (cm) {
+          cost = Number.parseInt(cm[1], 10);
+          teamCell = $(cells[3]);
+          teamName = cleanText(teamCell.text()).slice(0, 120);
+        }
+      }
+      const teamHref = teamCell.find('a[href*="/nba/"]').first().attr("href") || "";
+      const tmTeam = /\/nba\/\d+\/(\d+)(?:\b|\?|$)/.exec(teamHref);
+      const parsedTeamId = tmTeam ? Number.parseInt(tmTeam[1], 10) : null;
+      const teamId = (parsedTeamId != null && Number.isFinite(parsedTeamId) && parsedTeamId > 0)
+        ? parsedTeamId
+        : (nameToId.get(teamName.toLowerCase()) ?? null);
+      const rec = {
+        round,
+        pickInRound,
+        overallPick: 0,
+        player,
+        yahooId,
+        nbaTeam,
+        positions,
+        teamName,
+        teamId,
+        isKeeper,
+      };
+      if (cost != null) rec.cost = cost;
+      picks.push(rec);
+    });
+  });
+
+  if (!picks.length) return null;
+  picks.sort((a, b) => (a.round - b.round) || (a.pickInRound - b.pickInRound));
+  picks.forEach((p, idx) => {
+    p.overallPick = idx + 1;
+  });
+  const detectedType = draftType || (picks.some((p) => p.cost != null) ? "Auction" : "Snake");
+  return {
+    season: seasonLabel,
+    draftType: detectedType,
+    totalPicks: picks.length,
+    picks,
+  };
+}
+
+function parseStatCorrectionsHtml(html) {
+  const $ = loadHtmlSafe(html);
+  const tables = extractTables($);
+  const out = [];
+  for (const tbl of tables) {
+    if (tbl.length < 2) continue;
+    const hdr = tbl[0].map((c) => normHeader(c.text));
+    if (!hdr.includes("STAT") || !hdr.includes("CHANGE")) continue;
+    for (const row of tbl.slice(1)) {
+      if (row.length < 5) continue;
+      const pInfo = parsePlayerCell(row[1]);
+      const links = row[1].links || [];
+      const ym = links.map((l) => /\/players\/(\d+)/.exec(l)).find(Boolean);
+      out.push({
+        date: cleanText(row[0].text),
+        player: pInfo ? pInfo.player : cleanText(row[1].text),
+        yahooId: (pInfo && pInfo.yahooId) || (ym ? ym[1] : null),
+        nbaTeam: pInfo ? pInfo.nbaTeam : "",
+        owner: cleanText((row.length >= 6 ? row[row.length - 3] : row[2]).text),
+        stat: cleanText(row[row.length - 2].text),
+        change: cleanText(row[row.length - 1].text),
+      });
+    }
+    break;
+  }
+  return out.slice(0, 25);
+}
+
+function parseStartingRostersAlertsHtml(html, teams = []) {
+  const $ = loadHtmlSafe(html);
+  const nameToTeam = new Map((teams || []).map((t) => [String(t.name || "").trim().toLowerCase(), t]));
+  const alerts = [];
+  let matchedIdx = 0;
+  $("table").each((_, tblEl) => {
+    const rows = $(tblEl).find("tr");
+    if (rows.length < 3) return;
+    const hdrCells = $(rows[0]).find("th, td").map((__, el) => normHeader($(el).text())).get();
+    if (!(hdrCells.length >= 2 && hdrCells[0] === "POS" && hdrCells[1].includes("PLAYER"))) return;
+
+    let teamObj = null;
+    const prevBlock = $(tblEl).prevAll().slice(0, 3);
+    prevBlock.each((__, el) => {
+      if (teamObj) return;
+      const lk = $(el).find('a[href*="/nba/"]').addBack('a[href*="/nba/"]').first();
+      const href = lk.attr("href") || "";
+      const tm = /\/nba\/\d+\/(\d+)/.exec(href);
+      if (tm) {
+        const tid = Number.parseInt(tm[1], 10);
+        teamObj = teams.find((t) => Number(t.id) === tid) || null;
+      }
+      if (!teamObj) {
+        const cand = cleanText($(el).text()).toLowerCase();
+        if (nameToTeam.has(cand)) teamObj = nameToTeam.get(cand);
+      }
+    });
+    if (!teamObj && matchedIdx < teams.length) teamObj = teams[matchedIdx];
+    matchedIdx += 1;
+    if (!teamObj) return;
+
+    const benchedActive = [];
+    const outInStarter = [];
+    rows.slice(1).each((__, trEl) => {
+      const tds = $(trEl).find("td, th");
+      if (tds.length < 2) return;
+      const slot = normalizeRosterSlot(cleanText($(tds[0]).text()));
+      const pTd = $(tds[1]);
+      const links = pTd.find("a").map((___, a) => $(a).attr("href") || "").get();
+      const spans = pTd.find("span").map((___, sp) => ({ cls: $(sp).attr("class") || "", text: cleanText($(sp).text()) })).get();
+      const rawTxt = cleanText(pTd.text()).slice(0, 300);
+      const pInfo = parsePlayerCell({ text: rawTxt, links, spans });
+      if (!pInfo) return;
+      const st = String(pInfo.status || "").toUpperCase();
+      const isOut = st === "O" || st === "INJ" || st === "OFS";
+      const isNaOrD = st === "NA" || st === "D";
+      const hasGameToday = /\b(?:W,|L,|Q[1-4]|Final|Halftime|\d+:\d+\s*(?:am|pm)|@\s*[A-Z]{2,3}|vs\s+[A-Z]{2,3})\b/i.test(rawTxt);
+      if (slot === "BN" && hasGameToday && !isOut && !isNaOrD) {
+        benchedActive.push({ player: pInfo.player, yahooId: pInfo.yahooId || null, nbaTeam: pInfo.nbaTeam, status: pInfo.status || null });
+      } else if (!["BN", "IL", "IL+", "NA"].includes(slot) && isOut && hasGameToday) {
+        outInStarter.push({ slot, player: pInfo.player, yahooId: pInfo.yahooId || null, nbaTeam: pInfo.nbaTeam, status: pInfo.status || null });
+      }
+    });
+    if (outInStarter.length || benchedActive.length) {
+      alerts.push({
+        teamId: teamObj.id,
+        teamName: teamObj.name,
+        outInStarter,
+        benchedActive,
+      });
+    }
+  });
+  return alerts;
 }
 
 module.exports = {
@@ -1783,5 +2068,8 @@ module.exports = {
   parseMatchupBoxscoreHtml,
   parseScoreboardPairings,
   parseTransactionsHtml,
+  parseDraftResultsHtml,
+  parseStatCorrectionsHtml,
+  parseStartingRostersAlertsHtml,
   computeSeasonDerived,
 };

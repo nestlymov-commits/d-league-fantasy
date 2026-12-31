@@ -29,6 +29,8 @@ DATA_DIR = ROOT / "data"
 TST = timezone(timedelta(hours=8))
 
 LEAGUE_ID = os.environ.get("YAHOO_LEAGUE_ID", "1116").strip() or "1116"
+if not re.fullmatch(r"\d{1,10}", LEAGUE_ID):
+    raise ValueError(f"Invalid YAHOO_LEAGUE_ID: {LEAGUE_ID!r}")
 BASE_URL = f"https://basketball.fantasysports.yahoo.com/nba/{LEAGUE_ID}"
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -50,6 +52,7 @@ class TableExtractor(HTMLParser):
         self._cur_text: list[str] = []
         self._cur_links: list[str] = []
         self._cur_spans: list[tuple[str, str]] = []
+        self._cur_titles: list[str] = []
         self._in_span_cls: str | None = None
         self._span_buf: list[str] = []
 
@@ -66,13 +69,24 @@ class TableExtractor(HTMLParser):
             self._cur_text = []
             self._cur_links = []
             self._cur_spans = []
+            self._cur_titles = []
         elif self._in_cell and tag == "a":
             href = attr_map.get("href") or ""
             if href:
                 self._cur_links.append(href)
+            title = attr_map.get("title") or ""
+            if title:
+                self._cur_titles.append(title)
             self._cur_text.append(" ")
+        elif self._in_cell and tag in ("i", "img"):
+            title = attr_map.get("title") or ""
+            if title:
+                self._cur_titles.append(title)
         elif self._in_cell and tag == "span":
             cls = attr_map.get("class") or ""
+            title = attr_map.get("title") or ""
+            if title:
+                self._cur_titles.append(title)
             self._in_span_cls = cls
             self._span_buf = []
             self._cur_text.append(" ")
@@ -91,6 +105,7 @@ class TableExtractor(HTMLParser):
                 "text": text,
                 "links": self._cur_links,
                 "spans": self._cur_spans,
+                "titles": self._cur_titles,
             })
             self._in_cell = False
         elif tag == "tr" and self._in_row:
@@ -108,6 +123,9 @@ class TableExtractor(HTMLParser):
                 self._span_buf.append(data)
 
 
+MAX_HTML_BYTES = 5 * 1024 * 1024
+
+
 def fetch_html(url: str, retries: int = 2) -> str:
     last_err: Exception | None = None
     for attempt in range(retries + 1):
@@ -121,7 +139,13 @@ def fetch_html(url: str, retries: int = 2) -> str:
                 },
             )
             with urllib.request.urlopen(req, timeout=25) as resp:
-                return resp.read().decode("utf-8", errors="ignore")
+                cl = resp.headers.get("Content-Length")
+                if cl and cl.isdigit() and int(cl) > MAX_HTML_BYTES:
+                    raise RuntimeError(f"HTML response exceeds {MAX_HTML_BYTES} bytes")
+                raw = resp.read(MAX_HTML_BYTES + 1)
+                if len(raw) > MAX_HTML_BYTES:
+                    raise RuntimeError(f"HTML response exceeded {MAX_HTML_BYTES} bytes cap")
+                return raw.decode("utf-8", errors="ignore")
         except Exception as exc:
             last_err = exc
             if attempt < retries:
@@ -473,7 +497,363 @@ def parse_fa_pool() -> list[dict]:
     return fa_players
 
 
+def parse_draft_meta_from_settings(settings_html: str) -> dict:
+    """Extract Draft Type, Draft Time, and Lock Benched Players from /settings."""
+    out: dict[str, str] = {}
+    for tbl in extract_tables(settings_html):
+        for row in tbl:
+            if len(row) < 2:
+                continue
+            k = row[0]["text"].rstrip(":").strip().lower()
+            v = row[1]["text"].strip()
+            if k == "draft type" and v:
+                out["draftType"] = v
+            elif k == "draft time" and v:
+                out["draftTime"] = v
+            elif k == "lock benched players" and v:
+                out["lockBenchedPlayers"] = v
+    return out
+
+
+class _StartingRostersParser(HTMLParser):
+    """Linear-time O(n) HTML parser pairing each roster table with its preceding team reference."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.blocks: list[dict] = []
+        self._recent_anchors: list[tuple[str, str]] = []
+        self._recent_headings: list[str] = []
+        self._in_a = False
+        self._a_href = ""
+        self._a_buf: list[str] = []
+        self._in_h = False
+        self._h_buf: list[str] = []
+        self._in_table = False
+        self._tbl_depth = 0
+        self._in_row = False
+        self._in_cell = False
+        self._cur_rows: list[list[dict]] = []
+        self._cur_row: list[dict] = []
+        self._cur_text: list[str] = []
+        self._cur_links: list[str] = []
+        self._cur_spans: list[tuple[str, str]] = []
+        self._in_span_cls: str | None = None
+        self._span_buf: list[str] = []
+        self._pending_anchors: list[tuple[str, str]] = []
+        self._pending_headings: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        am = dict(attrs)
+        if tag == "table":
+            if not self._in_table:
+                self._in_table = True
+                self._tbl_depth = 1
+                self._cur_rows = []
+                self._pending_anchors = list(self._recent_anchors[-6:])
+                self._pending_headings = list(self._recent_headings[-6:])
+            else:
+                self._tbl_depth += 1
+            return
+        if self._in_table:
+            if tag == "tr":
+                self._in_row = True
+                self._cur_row = []
+            elif self._in_row and tag in ("td", "th"):
+                self._in_cell = True
+                self._cur_text = []
+                self._cur_links = []
+                self._cur_spans = []
+            elif self._in_cell and tag == "a":
+                href = am.get("href") or ""
+                if href:
+                    self._cur_links.append(href)
+                self._cur_text.append(" ")
+            elif self._in_cell and tag == "span":
+                self._in_span_cls = am.get("class") or ""
+                self._span_buf = []
+                self._cur_text.append(" ")
+        else:
+            if tag == "a":
+                self._in_a = True
+                self._a_href = am.get("href") or ""
+                self._a_buf = []
+            elif tag in ("h1", "h2", "h3", "h4"):
+                self._in_h = True
+                self._h_buf = []
+
+    def handle_endtag(self, tag: str) -> None:
+        if self._in_table:
+            if tag == "span" and self._in_cell and self._in_span_cls is not None:
+                txt = " ".join("".join(self._span_buf).split())
+                if txt:
+                    self._cur_spans.append((self._in_span_cls, txt))
+                self._in_span_cls = None
+                self._span_buf = []
+                self._cur_text.append(" ")
+            elif tag in ("td", "th") and self._in_cell:
+                self._cur_row.append({
+                    "text": " ".join("".join(self._cur_text).split()),
+                    "links": self._cur_links,
+                    "spans": self._cur_spans,
+                })
+                self._in_cell = False
+            elif tag == "tr" and self._in_row:
+                if self._cur_row:
+                    self._cur_rows.append(self._cur_row)
+                self._in_row = False
+            elif tag == "table":
+                self._tbl_depth -= 1
+                if self._tbl_depth <= 0:
+                    self._in_table = False
+                    self.blocks.append({
+                        "rows": self._cur_rows,
+                        "anchors": self._pending_anchors,
+                        "headings": self._pending_headings,
+                    })
+                    self._recent_anchors = []
+                    self._recent_headings = []
+        else:
+            if tag == "a" and self._in_a:
+                txt = " ".join("".join(self._a_buf).split())
+                if self._a_href:
+                    self._recent_anchors.append((self._a_href, txt))
+                    if len(self._recent_anchors) > 12:
+                        self._recent_anchors = self._recent_anchors[-12:]
+                self._in_a = False
+            elif tag in ("h1", "h2", "h3", "h4") and self._in_h:
+                txt = " ".join("".join(self._h_buf).split())
+                if txt:
+                    self._recent_headings.append(txt)
+                    if len(self._recent_headings) > 12:
+                        self._recent_headings = self._recent_headings[-12:]
+                self._in_h = False
+
+    def handle_data(self, data: str) -> None:
+        if self._in_table:
+            if self._in_cell:
+                self._cur_text.append(data)
+                if self._in_span_cls is not None:
+                    self._span_buf.append(data)
+        else:
+            if self._in_a:
+                self._a_buf.append(data)
+            if self._in_h:
+                self._h_buf.append(data)
+
+
+def parse_draft_results(team_name_to_id: dict[str, int], season_label: str, draft_type: str = "") -> dict | None:
+    """Parse /draftresults round tables (Snake or Auction) including official Keeper flags."""
+    dr_html = fetch_html(f"{BASE_URL}/draftresults")
+    tables = extract_tables(dr_html)
+    picks: list[dict] = []
+    for tbl in tables:
+        if len(tbl) < 2:
+            continue
+        hdr_txt = tbl[0][0]["text"].strip()
+        rm = re.match(r"^Round\s+(\d+)$", hdr_txt, re.I)
+        if not rm:
+            continue
+        rnd = int(rm.group(1))
+        for row in tbl[1:]:
+            if len(row) < 3:
+                continue
+            pick_m = re.match(r"^(\d+)", row[0]["text"].strip())
+            if not pick_m:
+                continue
+            pick_in_round = int(pick_m.group(1))
+            pcell = row[1]
+            praw = pcell["text"][:300]
+            yid = extract_yahoo_player_id(pcell.get("links", []))
+            pm = re.match(r"^([^()]{1,120}?)\s*\(([A-Z]{2,3})\s*-\s*([A-Z,]{1,20})\)", praw)
+            if not pm:
+                continue
+            pname = re.sub(r"[\ue000-\uf8ff]", " ", pm.group(1))
+            pname = " ".join(pname.split())
+            nba_team = pm.group(2)
+            positions = pm.group(3)
+            titles_blob = " ".join(pcell.get("titles", [])).lower()
+            is_keeper = ("keeper" in titles_blob) or ("\ue03e" in praw) or ("&#xe03e;" in praw)
+
+            team_cell = row[-1]
+            team_name = team_cell["text"].strip()
+            cost = None
+            if len(row) >= 4:
+                cm = re.search(r"\$(\d+)", row[2]["text"])
+                if cm:
+                    cost = int(cm.group(1))
+                    team_cell = row[3]
+                    team_name = team_cell["text"].strip()
+            tid = extract_team_id(team_cell.get("links", [])) or team_name_to_id.get(team_name.lower())
+            picks.append({
+                "round": rnd,
+                "pickInRound": pick_in_round,
+                "overallPick": 0,
+                "player": pname,
+                "yahooId": yid,
+                "nbaTeam": nba_team,
+                "positions": positions,
+                "teamName": team_name,
+                "teamId": tid,
+                "isKeeper": is_keeper,
+                **({"cost": cost} if cost is not None else {}),
+            })
+    if not picks:
+        return None
+    picks.sort(key=lambda x: (x["round"], x["pickInRound"]))
+    for idx, pk in enumerate(picks, start=1):
+        pk["overallPick"] = idx
+    detected_type = draft_type or ("Auction" if any("cost" in p for p in picks) else "Snake")
+    return {
+        "season": season_label,
+        "draftType": detected_type,
+        "totalPicks": len(picks),
+        "updatedAt": datetime.now(TST).strftime("%Y-%m-%d %H:%M (TST)"),
+        "picks": picks,
+    }
+
+
+def parse_stat_corrections() -> list[dict]:
+    """Parse /statcorrections Table 0 rows."""
+    sc_html = fetch_html(f"{BASE_URL}/statcorrections")
+    out: list[dict] = []
+    for tbl in extract_tables(sc_html):
+        if len(tbl) < 2:
+            continue
+        hdr = [c["text"].strip().lower() for c in tbl[0]]
+        if "stat" not in hdr or "change" not in hdr:
+            continue
+        for row in tbl[1:]:
+            if len(row) < 5:
+                continue
+            p_info = parse_player_cell(row[1])
+            date_txt = row[0]["text"].strip()
+            owner_txt = row[-3]["text"].strip() if len(row) >= 6 else row[2]["text"].strip()
+            stat_txt = row[-2]["text"].strip()
+            change_txt = row[-1]["text"].strip()
+            out.append({
+                "date": date_txt,
+                "player": p_info["player"] if p_info else row[1]["text"].strip(),
+                "yahooId": p_info.get("yahooId") if p_info else extract_yahoo_player_id(row[1].get("links", [])),
+                "nbaTeam": p_info.get("nbaTeam", "") if p_info else "",
+                "owner": owner_txt,
+                "stat": stat_txt,
+                "change": change_txt,
+            })
+        break
+    return out[:25]
+
+
+def parse_cant_cut_list() -> tuple[list[str], list[str]]:
+    """Parse /cantcutlist Table 0 returning (cantCutIds, cantCutNames)."""
+    cc_html = fetch_html(f"{BASE_URL}/cantcutlist")
+    ids: list[str] = []
+    names: list[str] = []
+    seen_ids: set[str] = set()
+    seen_names: set[str] = set()
+    for tbl in extract_tables(cc_html):
+        if len(tbl) < 2:
+            continue
+        hdr_blob = " ".join(c["text"].lower() for c in tbl[0])
+        if "player" not in hdr_blob or "roster" not in hdr_blob:
+            continue
+        for row in tbl[1:]:
+            for cell in row:
+                yid = extract_yahoo_player_id(cell.get("links", []))
+                if yid and yid.isdigit():
+                    if yid not in seen_ids:
+                        seen_ids.add(yid)
+                        ids.append(yid)
+                    p_info = parse_player_cell(cell)
+                    if p_info and p_info["player"] not in seen_names:
+                        seen_names.add(p_info["player"])
+                        names.append(p_info["player"])
+                    break
+        break
+    return sorted(ids), sorted(names)
+
+
+def parse_starting_rosters(teams_list: list[dict], playing_teams: set[str]) -> list[dict]:
+    """Parse /startingrosters tables in O(n) time to detect game-day lineup alerts."""
+    sr_html = fetch_html(f"{BASE_URL}/startingrosters")
+    parser = _StartingRostersParser()
+    parser.feed(sr_html)
+    name_to_team = {str(t["name"]).strip().lower(): t for t in teams_list}
+    alerts: list[dict] = []
+    matched_idx = 0
+    for block in parser.blocks:
+        tbl = block["rows"]
+        if len(tbl) < 3:
+            continue
+        hdr = [c["text"].strip().lower() for c in tbl[0]]
+        if not (len(hdr) >= 2 and hdr[0] == "pos" and "player" in hdr[1]):
+            continue
+
+        team_obj = None
+        for href, _txt in reversed(block["anchors"]):
+            tm = re.search(r"/nba/\d+/(\d+)(?:\b|\?|$)", href)
+            if tm:
+                tid = int(tm.group(1))
+                found = next((t for t in teams_list if int(t["id"]) == tid), None)
+                if found:
+                    team_obj = found
+                    break
+        if not team_obj:
+            for htxt in reversed(block["headings"]):
+                cand = htxt.strip().lower()
+                if cand in name_to_team:
+                    team_obj = name_to_team[cand]
+                    break
+        if not team_obj and matched_idx < len(teams_list):
+            team_obj = teams_list[matched_idx]
+        matched_idx += 1
+        if not team_obj:
+            continue
+
+        benched_active: list[dict] = []
+        out_in_starter: list[dict] = []
+        for row in tbl[1:]:
+            if len(row) < 2:
+                continue
+            slot = row[0]["text"].strip().upper()
+            p_info = parse_player_cell(row[1])
+            if not p_info:
+                continue
+            st = (p_info.get("status") or "").upper()
+            is_out = st in ("O", "INJ", "OFS")
+            is_na_or_d = st in ("NA", "D")
+            raw_txt = row[1]["text"][:300]
+            has_game_today = (
+                p_info["nbaTeam"].upper() in playing_teams
+                if playing_teams
+                else bool(re.search(r"\b(?:W,|L,|Q[1-4]|Final|Halftime|\d+:\d+\s*(?:am|pm)|@\s*[A-Z]{2,3}|vs\s+[A-Z]{2,3})\b", raw_txt, re.I))
+            )
+            if slot == "BN" and has_game_today and not is_out and not is_na_or_d:
+                benched_active.append({
+                    "player": p_info["player"],
+                    "yahooId": p_info.get("yahooId"),
+                    "nbaTeam": p_info["nbaTeam"],
+                    "status": p_info.get("status"),
+                })
+            elif slot not in ("BN", "IL", "IL+", "NA") and is_out and has_game_today:
+                out_in_starter.append({
+                    "slot": slot,
+                    "player": p_info["player"],
+                    "yahooId": p_info.get("yahooId"),
+                    "nbaTeam": p_info["nbaTeam"],
+                    "status": p_info.get("status"),
+                })
+        if out_in_starter or benched_active:
+            alerts.append({
+                "teamId": team_obj["id"],
+                "teamName": team_obj["name"],
+                "outInStarter": out_in_starter,
+                "benchedActive": benched_active,
+            })
+    return alerts
+
+
 def main() -> None:
+    force_draft = "--force-draft" in sys.argv
     now_tst = datetime.now(TST).strftime("%Y-%m-%d %H:%M (TST)")
     print(f"[INFO] Starting public Yahoo D-League sync at {now_tst}...")
 
@@ -543,6 +923,83 @@ def main() -> None:
         print(f"[INFO] FA Pool synced: {len(fa_players)} available players")
     else:
         print(f"[WARN] FA Pool returned only {len(fa_players)} players; preserving previous snapshot.")
+
+    # 4b. Draft Results (cached once >= 100 picks unless --force-draft) & Yahoo Extras
+    team_name_to_id = {str(t["name"]).strip().lower(): int(t["id"]) for t in ld["teams"]}
+    season_label = str(ld["meta"].get("season") or "2026-27")
+    extras_path = DATA_DIR / "yahoo-extras.json"
+    prev_extras = json.loads(extras_path.read_text(encoding="utf-8")) if extras_path.exists() else {}
+    draft_meta = dict(prev_extras.get("draftMeta") or {})
+    try:
+        st_html = fetch_html(f"{BASE_URL}/settings")
+        parsed_dm = parse_draft_meta_from_settings(st_html)
+        if parsed_dm:
+            draft_meta = parsed_dm
+    except Exception as exc:
+        print(f"[WARN] settings draftMeta fetch skipped: {exc}")
+    time.sleep(0.35)
+
+    dr_path = DATA_DIR / "draft-results.json"
+    need_draft = force_draft or (not dr_path.exists())
+    if not need_draft:
+        try:
+            cur_dr = json.loads(dr_path.read_text(encoding="utf-8"))
+            if cur_dr.get("season") != season_label or len(cur_dr.get("picks", [])) < 100:
+                need_draft = True
+        except Exception:
+            need_draft = True
+    if need_draft:
+        try:
+            dr_obj = parse_draft_results(team_name_to_id, season_label, draft_meta.get("draftType", ""))
+            if dr_obj and len(dr_obj["picks"]) >= 50:
+                dr_path.write_text(json.dumps(dr_obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                print(f"[INFO] Draft results synced: {len(dr_obj['picks'])} picks (keepers={sum(1 for p in dr_obj['picks'] if p.get('isKeeper'))})")
+        except Exception as exc:
+            print(f"[WARN] draftresults fetch skipped: {exc}")
+        time.sleep(0.35)
+
+    playing_teams: set[str] = set()
+    pg_path = DATA_DIR / "pregame-status.json"
+    if pg_path.exists():
+        try:
+            pg_obj = json.loads(pg_path.read_text(encoding="utf-8"))
+            playing_teams = {str(x).upper() for x in (pg_obj.get("playingTeams") or [])}
+        except Exception:
+            pass
+
+    stat_corrections = prev_extras.get("statCorrections", [])
+    cant_cut_ids = prev_extras.get("cantCutIds", [])
+    cant_cut_names = prev_extras.get("cantCutNames", [])
+    lineup_alerts = prev_extras.get("startingLineupAlerts", [])
+    try:
+        stat_corrections = parse_stat_corrections()
+        print(f"[INFO] Stat corrections synced: {len(stat_corrections)}")
+    except Exception as exc:
+        print(f"[WARN] statcorrections fetch skipped: {exc}")
+    time.sleep(0.35)
+    try:
+        cc_ids, cc_names = parse_cant_cut_list()
+        if cc_ids:
+            cant_cut_ids, cant_cut_names = cc_ids, cc_names
+            print(f"[INFO] Can't Cut List synced: {len(cant_cut_ids)} players")
+    except Exception as exc:
+        print(f"[WARN] cantcutlist fetch skipped: {exc}")
+    time.sleep(0.35)
+    try:
+        lineup_alerts = parse_starting_rosters(ld["teams"], playing_teams)
+        print(f"[INFO] Starting roster alerts synced: {len(lineup_alerts)} teams with alerts")
+    except Exception as exc:
+        print(f"[WARN] startingrosters fetch skipped: {exc}")
+
+    extras_obj = {
+        "updatedAt": now_tst,
+        "draftMeta": draft_meta,
+        "statCorrections": stat_corrections,
+        "cantCutIds": cant_cut_ids,
+        "cantCutNames": cant_cut_names,
+        "startingLineupAlerts": lineup_alerts,
+    }
+    extras_path.write_text(json.dumps(extras_obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     # 5. Update weekly-history timestamp & rebuild full derived metrics + sync docs/data/
     wh_path = DATA_DIR / "weekly-history.json"

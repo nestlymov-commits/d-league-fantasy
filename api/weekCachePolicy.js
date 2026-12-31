@@ -2,6 +2,25 @@
 
 const LEAGUE_META_TRUST_MS = 24 * 60 * 60 * 1000; // 24 hours; prevents cross-season stale currentWeek
 const SHORT_WEEK_CACHE_TTL_MS = 60 * 1000; // 60s L1-only TTL when week completion cannot be proven
+const GAME_HOURS_TTL_MS = 5 * 60 * 1000; // 5 minutes during Taiwan NBA live window (07:00-15:30 TST)
+const OFF_PEAK_TTL_MS = 15 * 60 * 1000; // 15 minutes outside live games
+const MIN_REFRESH_INTERVAL_MS = 3 * 60 * 1000; // 3 minutes hard per-league manual refresh cooldown
+
+function isTaiwanGameHours(nowMs = Date.now()) {
+  const tst = new Date(Number(nowMs) + 8 * 60 * 60 * 1000);
+  const mins = tst.getUTCHours() * 60 + tst.getUTCMinutes();
+  return mins >= 7 * 60 && mins <= 15 * 60 + 30;
+}
+
+function getDynamicCacheTtlMs(nowMs = Date.now()) {
+  return isTaiwanGameHours(nowMs) ? GAME_HOURS_TTL_MS : OFF_PEAK_TTL_MS;
+}
+
+function getRefreshCooldownSec(fetchedAt, nowMs = Date.now()) {
+  const ts = Number(fetchedAt) || 0;
+  if (ts <= 0) return 0;
+  return Math.max(0, Math.ceil((MIN_REFRESH_INTERVAL_MS - (Number(nowMs) - ts)) / 1000));
+}
 
 function resolveTrustedLeagueMeta(leagueEntry, now = Date.now(), maxAgeMs = LEAGUE_META_TRUST_MS) {
   if (!leagueEntry || typeof leagueEntry !== "object") {
@@ -32,6 +51,12 @@ function shouldPersistWeekMatchups({ week, leagueCurWeek, matchups }) {
 module.exports = {
   LEAGUE_META_TRUST_MS,
   SHORT_WEEK_CACHE_TTL_MS,
+  GAME_HOURS_TTL_MS,
+  OFF_PEAK_TTL_MS,
+  MIN_REFRESH_INTERVAL_MS,
+  isTaiwanGameHours,
+  getDynamicCacheTtlMs,
+  getRefreshCooldownSec,
   resolveTrustedLeagueMeta,
   shouldPersistWeekMatchups,
 };

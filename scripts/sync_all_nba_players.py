@@ -171,12 +171,22 @@ def main() -> None:
     owned_cnt = sum(1 for p in players if not p["isAvailable"])
     avail_cnt = sum(1 for p in players if p["isAvailable"])
 
+    cant_cut_ids: list[str] = []
+    extras_path = DATA_DIR / "yahoo-extras.json"
+    if extras_path.exists():
+        try:
+            ex_obj = json.loads(extras_path.read_text(encoding="utf-8"))
+            cant_cut_ids = [str(x).strip() for x in (ex_obj.get("cantCutIds") or []) if str(x).strip().isdigit()]
+        except Exception:
+            cant_cut_ids = []
+
     payload = {
         "updatedAt": now_tst,
         "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL)",
         "totalCount": len(players),
         "ownedCount": owned_cnt,
         "availableCount": avail_cnt,
+        **({"cantCutIds": cant_cut_ids} if cant_cut_ids else {}),
         "players": players,
     }
 

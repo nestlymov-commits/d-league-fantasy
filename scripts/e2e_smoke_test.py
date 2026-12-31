@@ -532,7 +532,7 @@ def main() -> None:
                                         check_view("analytics:trade:punt_to")
 
                 elif tab_id == "keepers":
-                    for ksub in ("keepers", "hof", "glossary", "rules"):
+                    for ksub in ("draft", "keepers", "hof", "glossary", "rules"):
                         kb = page.locator(f'#keepersSubSwitch button[data-ksub="{ksub}"]')
                         if kb.count() == 0:
                             content_errors.append(f"[keepers:{ksub}] missing subtab button")
@@ -540,6 +540,45 @@ def main() -> None:
                             kb.click()
                             page.wait_for_timeout(160)
                             check_view(f"keepers:{ksub}")
+                            if ksub == "draft":
+                                if "選秀結果與評比" not in page.inner_text("#appRoot"):
+                                    content_errors.append("[keepers:draft] missing 選秀結果與評比 heading")
+                                page.click('#draftViewSwitch button[data-dview="team"]')
+                                page.wait_for_timeout(140)
+                                page.click('#draftViewSwitch button[data-dview="steals"]')
+                                page.wait_for_timeout(140)
+                                page.set_viewport_size({"width": 390, "height": 844})
+                                page.wait_for_timeout(160)
+                                d_sw = page.evaluate("document.documentElement.scrollWidth")
+                                if d_sw > 391:
+                                    content_errors.append(f"[keepers:draft:mobile:390x844] overflow scrollWidth={d_sw}")
+                                page.set_viewport_size({"width": 1440, "height": 900})
+                                print("  [OK] keepers:draft_views_and_mobile")
+
+            # Phase B live D-League data assertions
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(160)
+            if page.locator('#todaySubSwitch button[data-tsub="action"]').count() > 0:
+                page.click('#todaySubSwitch button[data-tsub="action"]')
+                page.wait_for_timeout(180)
+                if page.locator("#todayLineupAlertsSec").count() == 0:
+                    content_errors.append("[phaseB:today] missing #todayLineupAlertsSec")
+                else:
+                    print("  [OK] phaseB:today_lineup_alerts")
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(160)
+            page.click('#marketSubSwitch button[data-msub="tx"]')
+            page.wait_for_timeout(180)
+            if page.locator("#statCorrectionsPanel").count() == 0:
+                content_errors.append("[phaseB:market:tx] missing #statCorrectionsPanel")
+            else:
+                print("  [OK] phaseB:stat_corrections_panel")
+            page.click('#marketSubSwitch button[data-msub="rosters"]')
+            page.wait_for_timeout(180)
+            if "🔒" not in page.inner_text("#appRoot"):
+                content_errors.append("[phaseB:market:rosters] missing 🔒 Can't Cut badge")
+            else:
+                print("  [OK] phaseB:cant_cut_badge")
 
             # D-League Mobile viewport smoke check (390x844 iPhone)
             page.set_viewport_size({"width": 390, "height": 844})
@@ -748,6 +787,21 @@ def main() -> None:
                     ],
                     "trades": [], "tradedPicks": [], "weeklyMatchups": [],
                     "leagueLore": None, "archivedSeasons": [], "multiYearKeepers": [],
+                    "draftResults": {
+                        "season": "2026-27",
+                        "draftType": "Live Standard Draft",
+                        "totalPicks": 2,
+                        "picks": [
+                            {"round": 1, "pickInRound": 1, "overallPick": 1, "player": "Nikola Jokic", "yahooId": "6001", "nbaTeam": "DEN", "positions": "C", "teamName": "Test Squad 1", "teamId": 1, "isKeeper": True},
+                            {"round": 1, "pickInRound": 2, "overallPick": 2, "player": "Stephen Curry", "yahooId": "6002", "nbaTeam": "GSW", "positions": "PG", "teamName": "Test Squad 2", "teamId": 2, "isKeeper": False},
+                        ],
+                    },
+                    "statCorrections": [
+                        {"date": "Dec 23", "player": "Malik Monk", "yahooId": "7001", "nbaTeam": "SAC", "owner": "FA", "stat": "FGA", "change": "-1"},
+                    ],
+                    "startingLineupAlerts": [
+                        {"teamId": 1, "teamName": "Test Squad 1", "outInStarter": [], "benchedActive": [{"player": "Nikola Jokic", "yahooId": "6001", "nbaTeam": "DEN", "status": None}]},
+                    ],
                     "faPool": {
                         "updatedAt": "2026-12-25 22:00 (TST)", "source": "Mock", "count": 1,
                         "players": [{
@@ -763,11 +817,17 @@ def main() -> None:
                     },
                 },
             }
+            mock_payload["ttlSec"] = 300
+            mock_payload["isGameHours"] = True
+            mock_payload["refreshCooldownSec"] = 0
+            refresh_hits = []
 
-            page.route(
-                "**/api/league?id=999999*",
-                lambda route: route.fulfill(status=200, content_type="application/json", body=_json.dumps(mock_payload)),
-            )
+            def handle_mock_999999(route):
+                if "refresh=1" in route.request.url:
+                    refresh_hits.append(route.request.url)
+                route.fulfill(status=200, content_type="application/json", body=_json.dumps(mock_payload))
+
+            page.route("**/api/league?id=999999*", handle_mock_999999)
             page.click("#openLeagueModalBtn")
             page.wait_for_timeout(180)
             lm_txt = page.inner_text("#leagueModal")
@@ -961,8 +1021,21 @@ def main() -> None:
             assert_no_dleague_leak("multiLeague:999999:keepers", kp_txt)
             if "五年歷屆冠軍名人堂" in kp_txt or "Yahoo 系統核心設定速查" not in kp_txt:
                 content_errors.append("[multiLeague:keepers] failed to hide D-League HoF on external league")
-            if page.locator('#keepersSubSwitch button').count() != 2:
-                content_errors.append("[multiLeague:keepers] external league expected 2 subtabs (rules/glossary)")
+            if page.locator('#keepersSubSwitch button').count() != 3:
+                content_errors.append("[multiLeague:keepers] external league with draft data expected 3 subtabs (rules/draft/glossary)")
+            page.click('#keepersSubSwitch button[data-ksub="draft"]')
+            page.wait_for_timeout(160)
+            ext_dr_txt = page.inner_text("#appRoot")
+            if "選秀結果與評比" not in ext_dr_txt or "Nikola Jokic" not in ext_dr_txt:
+                content_errors.append("[multiLeague:keepers:draft] missing draft view or player")
+            page.click("#refreshExternalLeagueBtn")
+            page.wait_for_timeout(280)
+            if not any("refresh=1" in u for u in refresh_hits):
+                content_errors.append("[multiLeague:refresh] clicking #refreshExternalLeagueBtn did not trigger ?refresh=1")
+            else:
+                print("  [OK] multiLeague:refresh_button_and_draft_subtab")
+            page.click('#mainTabs button[data-tab="keepers"]')
+            page.wait_for_timeout(150)
             page.click('#keepersSubSwitch button[data-ksub="glossary"]')
             page.wait_for_timeout(150)
             if "術語辭典" not in page.inner_text("#appRoot"):

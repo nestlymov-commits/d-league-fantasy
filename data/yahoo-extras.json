@@ -1,0 +1,359 @@
+{
+  "updatedAt": "2026-12-31 15:31 (TST)",
+  "draftMeta": {
+    "draftType": "Live Standard Draft",
+    "draftTime": "Sat Oct 17 10:00am EDT",
+    "lockBenchedPlayers": "Yes"
+  },
+  "statCorrections": [
+    {
+      "date": "Dec 23",
+      "player": "Immanuel Quickley",
+      "yahooId": "6417",
+      "nbaTeam": "TOR",
+      "owner": "一哭二鬧三上優雅",
+      "stat": "FGA",
+      "change": "-1"
+    },
+    {
+      "date": "Dec 23",
+      "player": "Jamal Shead",
+      "yahooId": "10333",
+      "nbaTeam": "TOR",
+      "owner": "FA",
+      "stat": "FGA",
+      "change": "1"
+    }
+  ],
+  "cantCutIds": [
+    "10094",
+    "10468",
+    "4244",
+    "4612",
+    "5007",
+    "5185",
+    "5352",
+    "5432",
+    "5638",
+    "5765",
+    "5826",
+    "6014",
+    "6016",
+    "6022",
+    "6044",
+    "6355",
+    "6395",
+    "6404",
+    "6413",
+    "6512",
+    "6515",
+    "6558",
+    "6562",
+    "6606",
+    "6692",
+    "6712"
+  ],
+  "cantCutNames": [
+    "Alperen Şengün",
+    "Anthony Davis",
+    "Anthony Edwards",
+    "Austin Reaves",
+    "Cade Cunningham",
+    "Chet Holmgren",
+    "Cooper Flagg",
+    "Donovan Mitchell",
+    "Giannis Antetokounmpo",
+    "Jalen Brunson",
+    "Jalen Johnson",
+    "Jamal Murray",
+    "Jayson Tatum",
+    "Karl-Anthony Towns",
+    "Kevin Durant",
+    "LaMelo Ball",
+    "Luka Dončić",
+    "Nikola Jokić",
+    "Scottie Barnes",
+    "Shai Gilgeous-Alexander",
+    "Stephen Curry",
+    "Trae Young",
+    "Tyrese Haliburton",
+    "Tyrese Maxey",
+    "Victor Wembanyama",
+    "Walker Kessler"
+  ],
+  "startingLineupAlerts": [
+    {
+      "teamId": 1,
+      "teamName": "會長Jason🔩",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Mikel Brown Jr.",
+          "yahooId": "10588",
+          "nbaTeam": "BKN",
+          "status": null
+        },
+        {
+          "player": "Keaton Wagler",
+          "yahooId": "10585",
+          "nbaTeam": "LAC",
+          "status": "Q"
+        }
+      ]
+    },
+    {
+      "teamId": 2,
+      "teamName": "Ball don’t lie",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Stephon Castle",
+          "yahooId": "10290",
+          "nbaTeam": "SAS",
+          "status": null
+        },
+        {
+          "player": "Jaden McDaniels",
+          "yahooId": "6420",
+          "nbaTeam": "MIN",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 3,
+      "teamName": "Booker能吧",
+      "outInStarter": [
+        {
+          "slot": "G",
+          "player": "Kon Knueppel",
+          "yahooId": "10450",
+          "nbaTeam": "CHA",
+          "status": "O"
+        }
+      ],
+      "benchedActive": [
+        {
+          "player": "Naz Reid",
+          "yahooId": "6253",
+          "nbaTeam": "CHA",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 4,
+      "teamName": "JANE DOE",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Julian Champagnie",
+          "yahooId": "6754",
+          "nbaTeam": "SAS",
+          "status": null
+        },
+        {
+          "player": "Rudy Gobert",
+          "yahooId": "5197",
+          "nbaTeam": "MIN",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 5,
+      "teamName": "Safe Chess",
+      "outInStarter": [
+        {
+          "slot": "G",
+          "player": "De'Aaron Fox",
+          "yahooId": "5767",
+          "nbaTeam": "SAS",
+          "status": "O"
+        }
+      ],
+      "benchedActive": [
+        {
+          "player": "Andrew Wiggins",
+          "yahooId": "5292",
+          "nbaTeam": "MIA",
+          "status": null
+        },
+        {
+          "player": "Precious Achiuwa",
+          "yahooId": "6412",
+          "nbaTeam": "SAC",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 6,
+      "teamName": "MARS",
+      "outInStarter": [
+        {
+          "slot": "SG",
+          "player": "Coby White",
+          "yahooId": "6169",
+          "nbaTeam": "CHA",
+          "status": "O"
+        },
+        {
+          "slot": "UTIL",
+          "player": "Darius Garland",
+          "yahooId": "6167",
+          "nbaTeam": "LAC",
+          "status": "O"
+        }
+      ],
+      "benchedActive": [
+        {
+          "player": "Peyton Watson",
+          "yahooId": "6720",
+          "nbaTeam": "CLE",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 7,
+      "teamName": "一哭二鬧三上優雅",
+      "outInStarter": [
+        {
+          "slot": "FC",
+          "player": "Keegan Murray",
+          "yahooId": "6694",
+          "nbaTeam": "SAC",
+          "status": "O"
+        },
+        {
+          "slot": "UTIL",
+          "player": "Rui Hachimura",
+          "yahooId": "6171",
+          "nbaTeam": "DEN",
+          "status": "O"
+        }
+      ],
+      "benchedActive": [
+        {
+          "player": "Jalen Suggs",
+          "yahooId": "6516",
+          "nbaTeam": "ORL",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 8,
+      "teamName": "我只有七塊錢",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Kelly Oubre Jr.",
+          "yahooId": "5475",
+          "nbaTeam": "IND",
+          "status": null
+        },
+        {
+          "player": "Victor Wembanyama",
+          "yahooId": "10094",
+          "nbaTeam": "SAS",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 9,
+      "teamName": "新波瀬輔",
+      "outInStarter": [
+        {
+          "slot": "SG",
+          "player": "Michael Porter Jr.",
+          "yahooId": "6025",
+          "nbaTeam": "NOP",
+          "status": "O"
+        }
+      ],
+      "benchedActive": [
+        {
+          "player": "Jarrett Allen",
+          "yahooId": "5835",
+          "nbaTeam": "CLE",
+          "status": null
+        },
+        {
+          "player": "CJ McCollum",
+          "yahooId": "5161",
+          "nbaTeam": "ATL",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 10,
+      "teamName": "結束バンド",
+      "outInStarter": [
+        {
+          "slot": "G",
+          "player": "Ryan Rollins",
+          "yahooId": "6734",
+          "nbaTeam": "MIL",
+          "status": "O"
+        },
+        {
+          "slot": "SF",
+          "player": "Dillon Brooks",
+          "yahooId": "5858",
+          "nbaTeam": "PHX",
+          "status": "O"
+        }
+      ],
+      "benchedActive": [
+        {
+          "player": "Trey Murphy III",
+          "yahooId": "6559",
+          "nbaTeam": "BKN",
+          "status": null
+        },
+        {
+          "player": "Kris Dunn",
+          "yahooId": "5636",
+          "nbaTeam": "DEN",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 11,
+      "teamName": "謙卑的鐵匠",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Evan Mobley",
+          "yahooId": "6514",
+          "nbaTeam": "CLE",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 12,
+      "teamName": "鵝城縣長馬邦德",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Jared McCain",
+          "yahooId": "10276",
+          "nbaTeam": "OKC",
+          "status": null
+        },
+        {
+          "player": "Dylan Harper",
+          "yahooId": "10467",
+          "nbaTeam": "SAS",
+          "status": null
+        }
+      ]
+    }
+  ]
+}

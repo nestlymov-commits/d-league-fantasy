@@ -105,7 +105,11 @@
     todaySubTab: "brief", // "brief" | "action" | "recap"
     leagueSubTab: "standings", // "standings" | "trends" | "matchups"
     marketSubTab: "radar", // "radar" | "form" | "trends" | "tx" | "schedule" | "rosters"
-    keepersSubTab: "rules", // "rules" | "keepers" | "hof" | "glossary"
+    keepersSubTab: "rules", // "rules" | "draft" | "keepers" | "hof" | "glossary"
+    draftViewMode: "round",
+    draftRound: 1,
+    draftTeamId: "ALL",
+    draftSearch: "",
     focusTeamId: null, // null = neutral league-wide; saved locally only
     standingsSort: { col: "rank", dir: "asc" },
     trendFilter: "top6", // "top6" | "bubble" | "all"
@@ -492,6 +496,25 @@
     try { localStorage.setItem(RECENT_LEAGUES_KEY, JSON.stringify(list.slice(0, 5))); } catch {}
   }
 
+  function getCantCutSet() {
+    const ids = new Set();
+    for (const id of (state.data?.cantCutIds || [])) if (id) ids.add(String(id));
+    for (const id of (state.allPlayers?.cantCutIds || [])) if (id) ids.add(String(id));
+    return ids;
+  }
+
+  function isCantCutPlayer(p) {
+    if (!p || !p.yahooId) return false;
+    return getCantCutSet().has(String(p.yahooId));
+  }
+
+  function getRemainingRefreshCooldownSec() {
+    const c = state.externalCacheInfo;
+    if (!c || !c.refreshCooldownSec) return 0;
+    const elapsedMs = Date.now() - (c.fetchedAtMs || Date.now());
+    return Math.max(0, Math.ceil((c.refreshCooldownSec * 1000 - elapsedMs) / 1000));
+  }
+
   function buildExternalLeagueBanner() {
     const rules = getLeagueRules();
     if (rules.isDLeague) return "";
@@ -513,9 +536,13 @@
         </div>`;
     }
     const c = state.externalCacheInfo;
+    const remCd = getRemainingRefreshCooldownSec();
+    const ttlMin = c?.ttlSec ? Math.round(c.ttlSec / 60) : (c?.isGameHours ? 5 : 15);
+    const cacheModePill = c ? `<span class="pill ${c.isGameHours ? "pill-green" : "pill-slate"}">${c.isGameHours ? `${ttlMin}m 比賽快取` : `${ttlMin}m 快取`}</span>` : "";
     const cacheTxt = c
       ? (c.cached ? `快取快照（${Math.max(1, Math.round((c.cacheAgeSec || 0) / 60))} 分鐘前更新）` : "剛剛即時抓取")
       : `同步時間：${state.data.meta.lastUpdated || ""}`;
+    const refreshBtnTxt = remCd > 0 ? `⏳ 冷卻 ${remCd}s` : "🔄 立即刷新";
     const extraPills = [
       ...(rules.isWeeklyLock ? [`<span class="pill pill-red">🔒 Weekly 週鎖</span>`] : []),
       ...(rules.isContinuousWaivers ? [`<span class="pill pill-purple">⏳ Continuous Waivers</span>`] : []),
@@ -530,11 +557,12 @@
           <span class="pill pill-amber">${rules.numTeams} 隊 · ${esc(rules.formatLabel)}</span>
           <span class="pill pill-slate">${rules.starterSlots} 先發 / ${rules.benchSlots} BN / ${esc(rules.ilSlotSummary)}</span>
           ${extraPills}
+          ${cacheModePill}
           <span class="muted-xs">${esc(cacheTxt)}</span>
         </div>
         <div class="external-league-banner-actions">
           <button type="button" class="btn btn-xs" id="copyLeagueShareBtn">📋 複製分享連結</button>
-          <button type="button" class="btn btn-xs" id="refreshExternalLeagueBtn">🔄 重新整理</button>
+          <button type="button" class="btn btn-xs" id="refreshExternalLeagueBtn">${refreshBtnTxt}</button>
           <button type="button" class="btn btn-xs" id="bannerSwitchLeagueBtn">🌐 切換聯盟</button>
           <button type="button" class="btn btn-xs" id="returnUniversalBtn">🏀 回到全 NBA 通用模式</button>
         </div>
@@ -1869,9 +1897,33 @@
             </div>
             <div style="display:flex;flex-direction:column;gap:8px;">${streamMini || `<p class="text-muted">目前無推薦 Streaming 名單。</p>`}</div>
           </section>`;
+      const allLineupAlerts = (!rules.isUniversal && !rules.isPreDraft && Array.isArray(state.data?.startingLineupAlerts))
+        ? state.data.startingLineupAlerts
+        : [];
+      const shownLineupAlerts = state.focusTeamId
+        ? allLineupAlerts.filter((a) => Number(a.teamId) === Number(state.focusTeamId))
+        : allLineupAlerts;
+      const lineupAlertsSecHtml = shownLineupAlerts.length
+        ? `<section class="panel" id="todayLineupAlertsSec" style="margin-bottom:16px;border-color:rgba(244,63,94,0.35);">
+            <div class="section-head">
+              <div>
+                <h3 class="section-title">🚨 今日實際先發漏排警示（/startingrosters）</h3>
+                <p class="section-sub">偵測到「有賽健康放板凳（BN）」或「Out 傷兵佔住先發格」；共 ${shownLineupAlerts.length} 隊需留意。</p>
+              </div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${shownLineupAlerts.slice(0, state.focusTeamId ? 4 : 6).map((a) => {
+                const outTags = (a.outInStarter || []).map((x) => `<span class="pill pill-red">⚠️ ${esc(x.slot)}:${esc(x.player)}(${esc(x.status || "O")})</span>`).join(" ");
+                const bnTags = (a.benchedActive || []).map((x) => `<span class="pill pill-amber">🪑 BN:${esc(x.player)}</span>`).join(" ");
+                return `<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:0.82rem;padding:7px 10px;border-radius:10px;background:rgba(15,23,42,0.55);border:1px solid var(--border);"><strong style="min-width:92px;">${esc(a.teamName)}</strong>${outTags}${bnTags}</div>`;
+              }).join("")}
+            </div>
+          </section>`
+        : "";
       return `
         ${preDraftBanner}
         ${hsGlobalBanner}
+        ${lineupAlertsSecHtml}
         ${startSitSecHtml}
         ${todayStreamSecHtml}
 
@@ -4697,16 +4749,19 @@
     const dropCandidates = roster
       .filter((p) => !isIlSlot(p.slot))
       .map((p) => {
+        const isCantCut = isCantCutPlayer(p);
         const isProtectedKeeper = Boolean(p.isKeeper);
         const isTop80 = p.status !== "OFS" && p.rank != null && p.rank <= 80;
         const isHighRos = p.status !== "OFS" && p.pctRos != null && p.pctRos >= 80;
-        const protectedReason = isProtectedKeeper
-          ? "Keeper 保護"
-          : isTop80
-            ? "Top 80 核心"
-            : isHighRos
-              ? "持有率 ≥80%"
-              : "";
+        const protectedReason = isCantCut
+          ? "🔒 Can't Cut 鎖定"
+          : isProtectedKeeper
+            ? "Keeper 保護"
+            : isTop80
+              ? "Top 80 核心"
+              : isHighRos
+                ? "持有率 ≥80%"
+                : "";
         const nba = schedByNba.get(p.nbaTeam);
         const remPlayDays = [];
         if (nba && Array.isArray(nba.days)) {
@@ -4721,7 +4776,7 @@
         const zp = zByName.get(String(p.player || "").toLowerCase());
         const zVal = zp?.zTotal ?? null;
         const rkVal = p.rank ?? 300;
-        const dropScore = (isProtectedKeeper ? 120 : 0) + ((isTop80 || isHighRos) ? 80 : 0)
+        const dropScore = (isCantCut ? 140 : 0) + (isProtectedKeeper ? 120 : 0) + ((isTop80 || isHighRos) ? 80 : 0)
           + remGames * 1.4
           + (zVal != null ? zVal * 1.2 : -0.5)
           + Math.max(0, (240 - rkVal) / 45);
@@ -6401,8 +6456,26 @@
           }).join("")
         : `<p style="color:var(--text-muted);text-align:center;padding:18px 0;">${!rules.isDLeague && !allTxSource.length ? "目前無近期異動紀錄，或此公開聯盟未開放 Transactions 頁面。" : "目前篩選條件下沒有聯盟異動紀錄。"}</p>`;
 
+      const statCorrList = Array.isArray(state.data?.statCorrections) ? state.data.statCorrections : [];
+      const statCorrHtml = statCorrList.length
+        ? `<section class="panel" id="statCorrectionsPanel" style="margin-bottom:14px;border-color:rgba(245,158,11,0.35);">
+            <div class="section-head" style="margin-bottom:8px;">
+              <div>
+                <h3 class="section-title">⚖️ Yahoo 官方數據修正（Stat Corrections · ${statCorrList.length} 筆）</h3>
+                <p class="section-sub">官方賽後補算／更正紀錄；接近的比項（如 FG%、TO、ST、BLK）可能因此翻盤。</p>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th class="align-left">日期</th><th class="align-left">球員</th><th class="align-left">歸屬</th><th>項目</th><th>異動</th></tr></thead>
+                <tbody>${statCorrList.map((sc) => `<tr><td class="align-left">${esc(sc.date)}</td><td class="align-left"><strong>${playerNameLink(sc.player, sc.yahooId)}</strong> <span class="muted-xs">${esc(sc.nbaTeam || "")}</span></td><td class="align-left">${esc(sc.owner || "—")}</td><td class="num">${esc(sc.stat)}</td><td class="num"><strong>${esc(sc.change)}</strong></td></tr>`).join("")}</tbody>
+              </table>
+            </div>
+          </section>`
+        : "";
       return `
         ${topToolbar}
+        ${statCorrHtml}
         <section class="panel">
           <div class="section-head">
             <div>
@@ -6717,7 +6790,7 @@
                   <div style="font-size:0.75rem;color:#fda4af;margin-bottom:4px;font-weight:700;">${rules.isUniversal ? "1." : "2."} 預計丟掉（依隊內末端排序）</div>
                   <select id="waiverDropSelect" class="select-control" style="width:100%;">
                     ${caps.showIlControls ? `<option value="__IL_FREE__" ${isFreeIlAdd ? "selected" : ""}>🆓 免丟人（移傷兵入 IL 空位直撿）</option>` : ""}
-                    ${droppableRoster.map((p) => `<option value="${esc(p.player)}" ${!isFreeIlAdd && p.player === state.waiverDropPlayer ? "selected" : ""}>#${p.rank || "—"} ${esc(p.player)} (${esc(p.slot)}${p.status ? `/${p.status}` : ""})</option>`).join("")}
+                    ${droppableRoster.map((p) => `<option value="${esc(p.player)}" ${!isFreeIlAdd && p.player === state.waiverDropPlayer ? "selected" : ""}>${isCantCutPlayer(p) ? "🔒 " : ""}#${p.rank || "—"} ${esc(p.player)} (${esc(p.slot)}${p.status ? `/${p.status}` : ""})</option>`).join("")}
                   </select>
                 </div>
                 <div>
@@ -7107,6 +7180,7 @@
                           <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
                             ${playerNameLink(p.player, p.yahooId)}
                             ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
+                            ${isCantCutPlayer(p) ? `<span class="pill pill-amber" title="Yahoo 官方 Can't Cut 不可釋放名單">🔒</span>` : ""}
                             ${statusBadge}
                           </div>
                           <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(gpMeta)}${playerExtLinks(p.player, p.yahooId)}</div>
@@ -7348,6 +7422,21 @@
   function renderKeepersAndRules() {
     const { teams, trades, tradedPicks, settings, leagueLore, meta } = state.data;
     const rules = getLeagueRules();
+    if (state.keepersSubTab === "draft" && !rules.isUniversal) {
+      return window.__BASKETHUB__?.renderDraftResultsView?.({
+        draftResults: state.data?.draftResults,
+        teams,
+        allPlayers: state.allPlayers,
+        rules,
+        draftViewMode: state.draftViewMode,
+        draftRound: state.draftRound,
+        draftTeamId: state.draftTeamId,
+        draftSearch: state.draftSearch,
+        esc,
+        playerAvatar,
+        playerNameLink,
+      }) || `<section class="panel"><p class="muted-xs">選秀模組載入中…</p></section>`;
+    }
     if (rules.isUniversal) {
       if (state.keepersSubTab === "glossary") {
         return `
@@ -7427,6 +7516,8 @@
             <div class="rule-box"><div class="rule-key">交易規則</div><div class="rule-val">截止 ${esc(settings.tradeDeadline || "—")} · ${esc(settings.tradeReview || "—")}</div></div>
             <div class="rule-box"><div class="rule-key">${rules.isSeasonLong ? "季賽場次上限" : "季後賽資格"}</div><div class="rule-val">${rules.isSeasonLong ? (rules.maxGamesPlayed ? `每先發格上限 ${rules.maxGamesPlayed} 場` : "無季賽場次上限") : `前 ${rules.playoffTeams} 名（Week ${rules.playoffWeeks.join("–")}｜結束 ${esc(settings.playoffEndDate || "—")}）`}</div></div>
             <div class="rule-box"><div class="rule-key">Keeper / 選秀權交易</div><div class="rule-val">${settings.keeperEnabled ? "啟用 Keeper" : "非 Keeper / 未啟用"} · ${settings.allowDraftPickTrades ? "允許交易選秀權" : "不允許交易選秀權"}</div></div>
+            ${settings.draftType || settings.draftTime ? `<div class="rule-box"><div class="rule-key">選秀資訊</div><div class="rule-val">${esc(settings.draftType || "—")}${settings.draftTime ? ` · ${esc(settings.draftTime)}` : ""}</div></div>` : ""}
+            ${settings.lockBenchedPlayers ? `<div class="rule-box"><div class="rule-key">鎖定板凳球員</div><div class="rule-val">${esc(settings.lockBenchedPlayers)}</div></div>` : ""}
           </div>
           <div style="margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(15,23,42,0.72);border:1px dashed var(--border);font-size:0.8rem;color:var(--text-muted);line-height:1.6;">
             ℹ️ <strong>公開聯盟模式說明</strong>：上方系統參數同步自 Yahoo 公開設定頁；球員進階近況、傷兵速報、盤口與賽程皆疊加全 NBA 共用底庫，並依貴盟真實名單自動標記 FA／已持有狀態。
@@ -7980,13 +8071,17 @@
         </div>`;
       root.innerHTML = extBanner + subBar + renderAnalytics(analytics);
     } else if (state.activeTab === "keepers") {
-      const validKeepSubs = rules.isDLeague ? ["rules", "keepers", "hof", "glossary"] : ["rules", "glossary"];
+      const hasDraft = !rules.isUniversal && !rules.isPreDraft && Boolean(state.data?.draftResults?.picks?.length);
+      const validKeepSubs = rules.isDLeague
+        ? ["rules", ...(hasDraft ? ["draft"] : []), "keepers", "hof", "glossary"]
+        : ["rules", ...(hasDraft ? ["draft"] : []), "glossary"];
       if (!validKeepSubs.includes(state.keepersSubTab)) state.keepersSubTab = "rules";
       const subBar = rules.isDLeague
         ? `
           <div class="subtab-bar">
             <div class="segmented" id="keepersSubSwitch">
               <button class="${state.keepersSubTab === "rules" ? "active" : ""}" data-ksub="rules">📘 規章與 Q&amp;A</button>
+              ${hasDraft ? `<button class="${state.keepersSubTab === "draft" ? "active" : ""}" data-ksub="draft">🎯 選秀結果與評比</button>` : ""}
               <button class="${state.keepersSubTab === "keepers" ? "active" : ""}" data-ksub="keepers">🌟 Keeper 與台帳</button>
               <button class="${state.keepersSubTab === "hof" ? "active" : ""}" data-ksub="hof">🏛️ 歷屆名人堂</button>
               <button class="${state.keepersSubTab === "glossary" ? "active" : ""}" data-ksub="glossary">📖 術語辭典</button>
@@ -7996,6 +8091,7 @@
           <div class="subtab-bar">
             <div class="segmented" id="keepersSubSwitch">
               <button class="${state.keepersSubTab === "rules" ? "active" : ""}" data-ksub="rules">${rules.isUniversal ? "📘 使用指南" : "⚙️ 系統設定"}</button>
+              ${hasDraft ? `<button class="${state.keepersSubTab === "draft" ? "active" : ""}" data-ksub="draft">🎯 選秀結果與評比</button>` : ""}
               <button class="${state.keepersSubTab === "glossary" ? "active" : ""}" data-ksub="glossary">📖 術語辭典</button>
             </div>
           </div>`;
@@ -8107,6 +8203,11 @@
       catch { showToast(`分享連結：${shareUrl}`); }
     });
     document.getElementById("refreshExternalLeagueBtn")?.addEventListener("click", () => {
+      const remCd = getRemainingRefreshCooldownSec();
+      if (remCd > 0) {
+        showToast(`冷卻中，請於 ${remCd} 秒後再手動刷新`);
+        return;
+      }
       switchLeague(state.activeLeagueId, { forceRefresh: true, updateUrl: false });
     });
     document.getElementById("bannerSwitchLeagueBtn")?.addEventListener("click", openLeagueModal);
@@ -8206,6 +8307,43 @@
         switchSubTab(() => { state.keepersSubTab = btn.dataset.ksub || "rules"; }, "#keepersSubSwitch");
       });
     });
+    root.querySelectorAll("#draftViewSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.draftViewMode = btn.dataset.dview || "round";
+        render();
+      });
+    });
+    root.querySelectorAll("#draftRoundChips button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.draftRound = Number(btn.dataset.dround) || 1;
+        render();
+      });
+    });
+    document.getElementById("draftTeamSelect")?.addEventListener("change", (e) => {
+      state.draftTeamId = e.target.value || "ALL";
+      render();
+    });
+    const dInp = document.getElementById("draftSearchInput");
+    if (dInp) {
+      let dComp = false;
+      dInp.addEventListener("compositionstart", () => { dComp = true; });
+      dInp.addEventListener("compositionend", (e) => {
+        dComp = false;
+        state.draftSearch = e.target.value;
+        render();
+      });
+      dInp.addEventListener("input", (e) => {
+        if (dComp || e.isComposing) return;
+        state.draftSearch = e.target.value;
+        const pos = e.target.selectionStart;
+        render();
+        const next = document.getElementById("draftSearchInput");
+        if (next) {
+          next.focus();
+          try { if (pos != null) next.setSelectionRange(pos, pos); } catch {}
+        }
+      });
+    }
     root.querySelectorAll("[data-open-matchups]").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.matchupWeek = state.data?.meta?.currentWeek || 9;
@@ -9932,6 +10070,10 @@
     const caps = getLeagueCapabilities(rules);
     state.todaySubTab = "brief";
     state.keepersSubTab = "rules";
+    state.draftViewMode = "round";
+    state.draftRound = 1;
+    state.draftTeamId = "ALL";
+    state.draftSearch = "";
     if (rules.isSeasonLong) state.leagueSubTab = "standings";
     if (!caps.showLeagueTx && state.marketSubTab === "tx") state.marketSubTab = "radar";
     state.zModel = rules.isRoto ? "standard" : "h2h";
@@ -10050,7 +10192,14 @@
       } else {
         const res = await fetchExternalLeague(lid, forceRefresh);
         data = res.data;
-        cacheInfo = { cached: Boolean(res.cached), cacheAgeSec: res.cacheAgeSec || 0 };
+        cacheInfo = {
+          cached: Boolean(res.cached),
+          cacheAgeSec: res.cacheAgeSec || 0,
+          ttlSec: res.ttlSec || 900,
+          isGameHours: Boolean(res.isGameHours),
+          refreshCooldownSec: res.refreshCooldownSec || 0,
+          fetchedAtMs: Date.now(),
+        };
       }
       applyLoadedLeagueData(lid, data, cacheInfo, updateUrl);
       closeLeagueModal();
@@ -10059,7 +10208,9 @@
       showToast(
         lid === UNIVERSAL_LEAGUE_ID
           ? "已切換至 BasketHub 全 NBA 通用模式"
-          : `已載入「${getLeagueRules().leagueName}」(${getLeagueRules().formatLabel})`
+          : (forceRefresh && cacheInfo?.cached && cacheInfo.refreshCooldownSec > 0)
+            ? `資料剛更新，請於 ${cacheInfo.refreshCooldownSec} 秒後再強制刷新`
+            : `已載入「${getLeagueRules().leagueName}」(${getLeagueRules().formatLabel})`
       );
       return true;
     } catch (err) {

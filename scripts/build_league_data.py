@@ -456,6 +456,35 @@ def main() -> None:
     else:
         base["faPool"] = {"updatedAt": "", "source": "", "count": 0, "players": []}
 
+    # Merge Yahoo public draft results (with official Keeper flags)
+    dr_path = DATA_DIR / "draft-results.json"
+    if dr_path.exists():
+        try:
+            dr_obj = json.loads(dr_path.read_text(encoding="utf-8"))
+            if isinstance(dr_obj, dict) and dr_obj.get("picks"):
+                base["draftResults"] = dr_obj
+        except Exception:
+            pass
+
+    # Merge Yahoo public extras: statCorrections, cantCutIds, startingLineupAlerts
+    extras_path = DATA_DIR / "yahoo-extras.json"
+    cant_cut_ids: list[str] = []
+    if extras_path.exists():
+        try:
+            ex_obj = json.loads(extras_path.read_text(encoding="utf-8"))
+            if isinstance(ex_obj, dict):
+                base["statCorrections"] = ex_obj.get("statCorrections", [])
+                cant_cut_ids = [str(x).strip() for x in (ex_obj.get("cantCutIds") or []) if str(x).strip().isdigit()]
+                base["cantCutIds"] = cant_cut_ids
+                base["startingLineupAlerts"] = ex_obj.get("startingLineupAlerts", [])
+                if ex_obj.get("draftMeta") and isinstance(base.get("settings"), dict):
+                    dm = ex_obj["draftMeta"]
+                    for k in ("draftType", "draftTime", "lockBenchedPlayers"):
+                        if dm.get(k):
+                            base["settings"][k] = dm[k]
+        except Exception:
+            pass
+
     # Save master JSON & sync to docs/data/
     out_text = json.dumps(base, ensure_ascii=False, indent=2)
     (DATA_DIR / "league-data.json").write_text(out_text + "\n", encoding="utf-8")
@@ -467,6 +496,29 @@ def main() -> None:
         f"window.__DLEAGUE_DATA__ = {out_text};\n",
         encoding="utf-8",
     )
+
+    # Propagate Yahoo platform-wide cantCutIds into data/all-nba-players.json & docs/data/all-players.{json,js}
+    ap_path = DOCS_DATA_DIR / "all-players.json"
+    data_ap_path = DATA_DIR / "all-nba-players.json"
+    if cant_cut_ids and ap_path.exists():
+        try:
+            ap_obj = json.loads(ap_path.read_text(encoding="utf-8"))
+            if ap_obj.get("cantCutIds") != cant_cut_ids:
+                ap_obj["cantCutIds"] = cant_cut_ids
+                ap_text = json.dumps(ap_obj, ensure_ascii=False, separators=(",", ":"))
+                ap_path.write_text(ap_text + "\n", encoding="utf-8")
+                (DOCS_DATA_DIR / "all-players.js").write_text(
+                    "// Auto-generated from data/all-nba-players.json for offline/file:// fallback.\n"
+                    f"window.__DLEAGUE_ALL_PLAYERS__ = {ap_text};\n",
+                    encoding="utf-8",
+                )
+            if data_ap_path.exists():
+                d_ap = json.loads(data_ap_path.read_text(encoding="utf-8"))
+                if d_ap.get("cantCutIds") != cant_cut_ids:
+                    d_ap["cantCutIds"] = cant_cut_ids
+                    data_ap_path.write_text(json.dumps(d_ap, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        except Exception:
+            pass
 
     # Print quick summary of Luck & Keeper Surplus for verification
     print(f"BUILD_OK! Built 12 teams x {len(completed_weeks_nums)} completed weeks (through Week {max_wk}).")
