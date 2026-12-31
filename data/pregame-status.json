@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 10:41 (TST)",
+  "updatedAt": "2026-12-31 11:42 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
   "slateProgress": {
     "total": 6,
-    "finished": 1,
-    "live": 4,
-    "upcoming": 1,
-    "label": "12/30 GAMES · 1 完賽 · 4 進行中 / 共 6 場"
+    "finished": 3,
+    "live": 3,
+    "upcoming": 0,
+    "label": "12/30 GAMES · 3 完賽 · 3 進行中 / 共 6 場"
   },
   "playingTeams": [
     "BOS",
@@ -42,10 +42,10 @@
       "away": "WAS",
       "home": "TOR",
       "tipoffTst": "12/31 08:30",
-      "state": "in",
-      "detail": "8:02 - 4th",
-      "awayScore": "85",
-      "homeScore": "97",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "100",
+      "homeScore": "113",
       "ts": 1798677000.0,
       "gameEnv": null
     },
@@ -54,10 +54,10 @@
       "away": "BOS",
       "home": "CHI",
       "tipoffTst": "12/31 09:00",
-      "state": "in",
-      "detail": "3:17 - 3rd",
-      "awayScore": "80",
-      "homeScore": "76",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "115",
+      "homeScore": "100",
       "ts": 1798678800.0,
       "gameEnv": null
     },
@@ -67,9 +67,9 @@
       "home": "PHX",
       "tipoffTst": "12/31 10:00",
       "state": "in",
-      "detail": "11:08 - 2nd",
-      "awayScore": "37",
-      "homeScore": "28",
+      "detail": "4:50 - 3rd",
+      "awayScore": "77",
+      "homeScore": "73",
       "ts": 1798682400.0,
       "gameEnv": null
     },
@@ -79,9 +79,9 @@
       "home": "UTA",
       "tipoffTst": "12/31 10:00",
       "state": "in",
-      "detail": "33.8 - 1st",
-      "awayScore": "44",
-      "homeScore": "29",
+      "detail": "7:09 - 3rd",
+      "awayScore": "72",
+      "homeScore": "71",
       "ts": 1798682400.0,
       "gameEnv": null
     },
@@ -90,40 +90,15 @@
       "away": "HOU",
       "home": "GSW",
       "tipoffTst": "12/31 11:00",
-      "state": "pre",
-      "detail": "12/30 - 10:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "9:50 - 2nd",
+      "awayScore": "35",
+      "homeScore": "32",
       "ts": 1798686000.0,
-      "gameEnv": {
-        "overUnder": 220.5,
-        "spread": 4.5,
-        "absSpread": 4.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     }
   ],
-  "teamGameEnv": {
-    "HOU": {
-      "opponent": "GSW",
-      "isHome": false,
-      "overUnder": 220.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "GSW": {
-      "opponent": "HOU",
-      "isHome": true,
-      "overUnder": 220.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    }
-  },
+  "teamGameEnv": {},
   "depthCharts": {
     "ATL": {
       "PG": [
@@ -1378,10 +1353,10 @@
     "totalInjuries": 112,
     "playingTodayInjuries": 43,
     "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 129,
+    "hoverIndexedPlayers": 131,
     "lastNightGames": 9,
     "depthChartsCount": 25,
-    "oddsGamesCount": 1
+    "oddsGamesCount": 0
   },
   "injuries": [
     {
@@ -3206,12 +3181,12 @@
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/"
         },
         {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 13:26",
-          "title": "Stephen Curry: Could play Saturday",
-          "summary": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014"
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
         }
       ]
     },
@@ -3702,16 +3677,7 @@
         "updatedAt": "12/31 09:04",
         "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 13:05",
-          "title": "De'Andre Hunter: Questionable for Thursday",
-          "summary": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/deandre-hunter-4776"
-        }
-      ]
+      "news": []
     },
     "keegan murray": {
       "pregame": {
@@ -4463,6 +4429,71 @@
         }
       ]
     },
+    "jalen duren": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 14:55",
+          "title": "Jalen Duren: Double-doubles in 16 minutes",
+          "summary": "Duren provided 12 points (3-7 FG, 0-1 3Pt, 6-9 FT), 11 rebounds, one assist, one steal and one block over 16 minutes in Wednesday's 115-97 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703"
+        }
+      ]
+    },
+    "derik queen": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 14:49",
+          "title": "Derik Queen: Double-doubles off bench",
+          "summary": "Queen racked up 15 points (5-7 FG, 5-7 FT), 10 rebounds, six assists and three steals in 21 minutes during Wednesday's 115-97 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/derik-queen-6541"
+        }
+      ]
+    },
+    "malevy leons": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/30 14:40",
+          "title": "Malevy Leons: Starting Wednesday",
+          "summary": "Leons will start Wednesday against the Rockets, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/malevy-leons-6329"
+        }
+      ]
+    },
+    "reed sheppard": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/30 14:38",
+          "title": "Reed Sheppard: Starting Wednesday",
+          "summary": "Sheppard will start Wednesday against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/reed-sheppard-6257"
+        }
+      ]
+    },
+    "alperen şengün": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 14:36",
+          "title": "Alperen Sengun: Available vs. Warriors",
+          "summary": "Sengun (hand) is available for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404"
+        }
+      ]
+    },
     "jaylen brown": {
       "pregame": null,
       "news": [
@@ -4481,45 +4512,6 @@
           "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
           "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
           "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
-        }
-      ]
-    },
-    "steven adams": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 13:47",
-          "title": "Steven Adams: Not expected to play Wednesday",
-          "summary": "Head coach Ime Udoka said that while Adams (back) will be available for Wednesday's game against the Warriors, he will only be deployed in an \"emergency situation,\" Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this up",
-          "url": "https://www.rotowire.com//basketball/player/steven-adams-3445"
-        }
-      ]
-    },
-    "jamal shead": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/30 12:10",
-          "title": "Jamal Shead: Starting Wednesday",
-          "summary": "Shead is in the starting lineup for Wednesday's matchup with the Wizards, Josh Lewenberg of TSN.ca reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jamal-shead-6296"
-        }
-      ]
-    },
-    "bilal coulibaly": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/30 12:06",
-          "title": "Bilal Coulibaly: Starting Wednesday",
-          "summary": "Coulibaly will start Wednesday versus the Raptors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/bilal-coulibaly-5945"
         }
       ]
     },
