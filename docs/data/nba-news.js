@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 23:58 (TST)",
+  "updatedAt": "2027-01-01 00:05 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 31,
+  "totalItems": 38,
+  "rosteredHits": 30,
   "faHits": 5,
   "items": [
     {
@@ -586,9 +586,8 @@ window.__DLEAGUE_NEWS__ = {
         },
         {
           "player": "Coby White",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
+          "status": "fa",
+          "rank": 121
         }
       ],
       "scope": "rostered"
@@ -793,30 +792,6 @@ window.__DLEAGUE_NEWS__ = {
           "player": "DeMar DeRozan",
           "status": "fa",
           "rank": 260
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-      "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
-      "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/",
-      "publishedAt": "12/28 23:24",
-      "ts": 1798471460.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        },
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"

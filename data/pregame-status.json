@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 23:49 (TST)",
+  "updatedAt": "2027-01-01 00:05 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -1646,8 +1646,8 @@
   "summary": {
     "totalInjuries": 116,
     "playingTodayInjuries": 63,
-    "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 132,
+    "playingTodayRostered": 20,
+    "hoverIndexedPlayers": 134,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -1828,22 +1828,6 @@
       "updatedAt": "12/30 03:33",
       "ts": 1798572780.0,
       "comment": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte."
-    },
-    {
-      "player": "Coby White",
-      "yahooId": "6169",
-      "nbaTeam": "CHA",
-      "positions": "PG,SG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 121,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/30 03:29",
-      "ts": 1798572540.0,
-      "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
     },
     {
       "player": "Jalen Johnson",
@@ -2276,6 +2260,22 @@
       "updatedAt": "12/30 23:26",
       "ts": 1798644360.0,
       "comment": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday."
+    },
+    {
+      "player": "Coby White",
+      "yahooId": "6169",
+      "nbaTeam": "CHA",
+      "positions": "PG,SG",
+      "owner": "W (Jan 2)",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 121,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/30 03:29",
+      "ts": 1798572540.0,
+      "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
     },
     {
       "player": "Aaron Wiggins",
@@ -3046,6 +3046,22 @@
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
     },
     {
+      "player": "Dereck Lively II",
+      "yahooId": "10097",
+      "nbaTeam": "DAL",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 726,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 23:43",
+      "ts": 1798731780.0,
+      "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday."
+    },
+    {
       "player": "Gary Payton II",
       "yahooId": "5739",
       "nbaTeam": "GSW",
@@ -3108,22 +3124,6 @@
       "updatedAt": "12/31 03:12",
       "ts": 1798657920.0,
       "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
-    },
-    {
-      "player": "Dereck Lively II",
-      "yahooId": "10097",
-      "nbaTeam": "DAL",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 726,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/31 01:41",
-      "ts": 1798652460.0,
-      "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday."
     },
     {
       "player": "Julian Phillips",
@@ -3630,25 +3630,6 @@
         }
       ]
     },
-    "coby white": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/30 03:29",
-        "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/30 13:44",
-          "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
-          "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
-          "url": "https://basketball.realgm.com/wiretap/289153/Coby-White-Out-At-Least-2-Weeks-With-Groin-Strain;-Kon-Knueppel-Making-Progress-In-Rehab"
-        }
-      ]
-    },
     "jalen johnson": {
       "pregame": {
         "status": "Out",
@@ -3918,6 +3899,25 @@
         "comment": "Orlando recalled Penda (hamstring) from the G League's Osceola Magic on Tuesday."
       },
       "news": []
+    },
+    "coby white": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/30 03:29",
+        "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/30 13:44",
+          "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
+          "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
+          "url": "https://basketball.realgm.com/wiretap/289153/Coby-White-Out-At-Least-2-Weeks-With-Groin-Strain;-Kon-Knueppel-Making-Progress-In-Rehab"
+        }
+      ]
     },
     "aaron wiggins": {
       "pregame": {
@@ -4278,7 +4278,16 @@
         "updatedAt": "12/31 13:41",
         "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/31 22:55",
+          "title": "Brandin Podziemski To Have MRI On Left Hip",
+          "summary": "Golden State Warriors guard Brandin Podziemski is set to undergo an MRI to determine the extent of his left hip injury. Warriors coach Steve Kerr confirmed the MRI plan postgame after his team defeated the Houston Rockets on Wednesday night. Podziemski was inj",
+          "url": "https://basketball.realgm.com/wiretap/289172/Brandin-Podziemski-To-Have-MRI-On-Left-Hip"
+        }
+      ]
     },
     "jaxson hayes": {
       "pregame": {
@@ -4298,7 +4307,16 @@
         "updatedAt": "12/31 12:44",
         "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix."
       },
-      "news": []
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/31 22:38",
+          "title": "Jaylen Brown Says He Has To 'Have Teammates Backs Better' After VJ Edgecombe Flagrant Foul",
+          "summary": "In the wake of V.J. Edgecombe getting flagrantly fouled by Devin Booker, Philadelphia 76ers wing Jaylen Brown said he needs to stand up for his teammates better in those situations. \"We can't allow teams to just put us on the floor like that, and we don't have",
+          "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul"
+        }
+      ]
     },
     "lebron james": {
       "pregame": {
@@ -4366,14 +4384,6 @@
         "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami."
       },
       "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/30 12:25",
-          "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double",
-          "summary": "Cooper Flagg injured his right arm in the fourth quarter of the Dallas Mavericks' 115-99 win over the Miami Heat on Tuesday, but X-rays taken immediately afterward were negative. Flagg was hurt when he dove to the floor and repeatedly grabbed his right elbow o",
-          "url": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double"
-        },
         {
           "category": "news",
           "source": "CBS Sports",
@@ -4494,6 +4504,16 @@
       },
       "news": []
     },
+    "dereck lively ii": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 23:43",
+        "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday."
+      },
+      "news": []
+    },
     "gary payton ii": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4550,16 +4570,6 @@
           "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/"
         }
       ]
-    },
-    "dereck lively ii": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/31 01:41",
-        "comment": "Lively (foot) was assigned to the G League's Texas Legends on Wednesday."
-      },
-      "news": []
     },
     "julian phillips": {
       "pregame": {
@@ -4828,6 +4838,61 @@
       },
       "news": []
     },
+    "jaylen brown": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/31 22:38",
+          "title": "Jaylen Brown Says He Has To 'Have Teammates Backs Better' After VJ Edgecombe Flagrant Foul",
+          "summary": "In the wake of V.J. Edgecombe getting flagrantly fouled by Devin Booker, Philadelphia 76ers wing Jaylen Brown said he needs to stand up for his teammates better in those situations. \"We can't allow teams to just put us on the floor like that, and we don't have",
+          "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/30 13:50",
+          "title": "Jaylen Brown Misses Sixers' Win Over Kings Due To Injury Management",
+          "summary": "Jaylen Brown missed the Philadelphia 76ers' 128-85 win over the Sacramento Kings on Tuesday night due to left hamstring injury management. Brown has now missed 12 games on the year, including eight straight games earlier in the season with a left hamstring inj",
+          "url": "https://basketball.realgm.com/wiretap/289154/Jaylen-Brown-Misses-Sixers-Win-Over-Kings-Due-To-Injury-Management"
+        }
+      ]
+    },
+    "devin booker": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/31 22:38",
+          "title": "Jaylen Brown Says He Has To 'Have Teammates Backs Better' After VJ Edgecombe Flagrant Foul",
+          "summary": "In the wake of V.J. Edgecombe getting flagrantly fouled by Devin Booker, Philadelphia 76ers wing Jaylen Brown said he needs to stand up for his teammates better in those situations. \"We can't allow teams to just put us on the floor like that, and we don't have",
+          "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul"
+        },
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/31 15:48",
+          "title": "Devin Booker: Drops 36 in clutch performance",
+          "summary": "Booker logged 36 points (11-20 FG, 5-9 3Pt, 9-11 FT), one rebound, six assists and one steal across 38 minutes during Wednesday's 123-117 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/devin-booker-3711"
+        }
+      ]
+    },
+    "ömer yurtseven": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/31 22:22",
+          "title": "Omer Yurtseven Signs With PAOK Thessaloniki In Greece",
+          "summary": "Center Omer Yurtseven has left the G League and signed with PAOK Thessaloniki in Greece. Yurtseven's deal with PAOK runs through the 2028-29 season. This season, in 16 G League games for the Rio Grande Valley Vipers, Yurtseven has been one of the G League's be",
+          "url": "https://basketball.realgm.com/wiretap/289170/Omer-Yurtseven-Signs-With-PAOK-Thessaloniki-In-Greece"
+        }
+      ]
+    },
     "cam spencer": {
       "pregame": null,
       "news": [
@@ -4875,50 +4940,55 @@
         }
       ]
     },
-    "collin murray-boyles": {
+    "tyrese maxey": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/31 10:36",
-          "title": "Collin Murray-Boyles: Posts 16/7 line in victory",
-          "summary": "Murray-Boyles racked up 16 points (5-10 FG, 1-1 3Pt, 5-6 FT), seven rebounds, five assists and one block in 31 minutes during Wednesday's 113-100 win over the Wizards. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585"
+          "publishedAt": "12/31 15:45",
+          "title": "Tyrese Maxey: Erupts for 34 points in loss",
+          "summary": "Maxey supplied 34 points (12-23 FG, 1-8 3Pt, 9-11 FT), five rebounds, eight assists, one block and two steals across 38 minutes during Wednesday's 123-117 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158"
         }
       ]
     },
-    "aj dybantsa": {
+    "josh giddey": {
       "pregame": null,
       "news": [
         {
           "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/31 10:26",
-          "title": "AJ Dybantsa: Solid with 19 points",
-          "summary": "Dybantsa contributed 19 points (5-14 FG, 0-2 3Pt, 9-12 FT), seven rebounds and two assists across 32 minutes during Wednesday's 113-100 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 06:32",
-          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+          "publishedAt": "12/31 15:34",
+          "title": "Josh Giddey: Limited to 20 minutes in loss",
+          "summary": "Giddey totaled eight points (2-10 FG, 1-5 3Pt, 3-3 FT), five rebounds, six assists and one block over 20 minutes during Wednesday's 115-100 loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366"
         }
       ]
     },
-    "trae young": {
+    "norman powell": {
       "pregame": null,
       "news": [
         {
-          "category": "lineup",
+          "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/31 10:23",
-          "title": "Trae Young: Flirts with double-double in loss",
-          "summary": "Young accumulated 17 points (4-11 FG, 2-8 3Pt, 7-8 FT), one rebound, nine assists and one steal in 32 minutes during Wednesday's 113-100 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
+          "publishedAt": "12/31 15:27",
+          "title": "Norman Powell: Scores 17 points in loss",
+          "summary": "Powell chipped in 17 points (5-12 FG, 3-5 3Pt, 4-4 FT) and three steals over 29 minutes during Wednesday's 115-100 loss to Boston. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/norman-powell-3726"
+        }
+      ]
+    },
+    "paul george": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/31 15:22",
+          "title": "Paul George: Pours in 25 points in victory",
+          "summary": "George provided 25 points (9-15 FG, 4-7 3Pt, 3-3 FT), five rebounds, three assists and two steals in 33 minutes during Wednesday's 115-100 victory over the Bulls. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/paul-george-3114"
         }
       ]
     },
@@ -4948,54 +5018,20 @@
         }
       ]
     },
-    "ausar thompson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 19:45",
-          "title": "Ausar Thompson: Diverse line in victory",
-          "summary": "Thompson totaled 10 points (4-7 FG, 2-2 FT), six rebounds, five assists, three blocks and one steal over 23 minutes during Wednesday's 115-97 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932"
-        }
-      ]
-    },
-    "zion williamson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 19:37",
-          "title": "Zion Williamson: Posts 17 points in defeat",
-          "summary": "Williamson chipped in 17 points (5-15 FG, 7-13 FT), five rebounds and two steals across 32 minutes during Wednesday's 115-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
-        }
-      ]
-    },
-    "jaylen brown": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/30 13:50",
-          "title": "Jaylen Brown Misses Sixers' Win Over Kings Due To Injury Management",
-          "summary": "Jaylen Brown missed the Philadelphia 76ers' 128-85 win over the Sacramento Kings on Tuesday night due to left hamstring injury management. Brown has now missed 12 games on the year, including eight straight games earlier in the season with a left hamstring inj",
-          "url": "https://basketball.realgm.com/wiretap/289154/Jaylen-Brown-Misses-Sixers-Win-Over-Kings-Due-To-Injury-Management"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 09:33",
-          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
-        }
-      ]
-    },
     "yaxel lendeborg": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        }
+      ]
+    },
+    "aj dybantsa": {
       "pregame": null,
       "news": [
         {

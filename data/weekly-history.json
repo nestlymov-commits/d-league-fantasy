@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31 21:18 (TST)",
+  "capturedAt": "2027-01-01 00:04 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -17,7 +17,7 @@
       "gamesPlayedA": 18,
       "gamesRemA": 26,
       "gamesPlayedB": 16,
-      "gamesRemB": 23,
+      "gamesRemB": 26,
       "statsA": {
         "fgm": 93,
         "fga": 201,
@@ -2339,5 +2339,5 @@
     }
   ],
   "currentWeek": 10,
-  "matchupsUpdatedAt": "2026-12-31 18:06 (TST)"
+  "matchupsUpdatedAt": "2027-01-01 00:03 (TST)"
 }
