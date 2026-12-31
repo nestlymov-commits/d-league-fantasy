@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 07:50 (TST)",
+  "updatedAt": "2026-12-31 08:35 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
   "slateProgress": {
     "total": 6,
     "finished": 0,
-    "live": 0,
-    "upcoming": 6,
-    "label": "12/30 GAMES · 0/6 尚未開打"
+    "live": 1,
+    "upcoming": 5,
+    "label": "12/30 GAMES · 1 進行中 / 共 6 場"
   },
   "playingTeams": [
     "BOS",
@@ -30,18 +30,12 @@
       "away": "NOP",
       "home": "DET",
       "tipoffTst": "12/31 08:00",
-      "state": "pre",
-      "detail": "12/30 - 7:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "2:06 - 1st",
+      "awayScore": "18",
+      "homeScore": "26",
       "ts": 1798675200.0,
-      "gameEnv": {
-        "overUnder": 217.5,
-        "spread": -10.5,
-        "absSpread": 10.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910221",
@@ -91,8 +85,8 @@
       "ts": 1798682400.0,
       "gameEnv": {
         "overUnder": 221.5,
-        "spread": -4.5,
-        "absSpread": 4.5,
+        "spread": -3.5,
+        "absSpread": 3.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -126,7 +120,7 @@
       "homeScore": null,
       "ts": 1798686000.0,
       "gameEnv": {
-        "overUnder": 219.5,
+        "overUnder": 220.5,
         "spread": 4.5,
         "absSpread": 4.5,
         "paceTier": "normal",
@@ -135,24 +129,6 @@
     }
   ],
   "teamGameEnv": {
-    "NOP": {
-      "opponent": "DET",
-      "isHome": false,
-      "overUnder": 217.5,
-      "spread": -10.5,
-      "absSpread": 10.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "DET": {
-      "opponent": "NOP",
-      "isHome": true,
-      "overUnder": 217.5,
-      "spread": -10.5,
-      "absSpread": 10.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "WAS": {
       "opponent": "TOR",
       "isHome": false,
@@ -193,8 +169,8 @@
       "opponent": "PHX",
       "isHome": false,
       "overUnder": 221.5,
-      "spread": -4.5,
-      "absSpread": 4.5,
+      "spread": -3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -202,8 +178,8 @@
       "opponent": "PHI",
       "isHome": true,
       "overUnder": 221.5,
-      "spread": -4.5,
-      "absSpread": 4.5,
+      "spread": -3.5,
+      "absSpread": 3.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -228,7 +204,7 @@
     "HOU": {
       "opponent": "GSW",
       "isHome": false,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -237,7 +213,7 @@
     "GSW": {
       "opponent": "HOU",
       "isHome": true,
-      "overUnder": 219.5,
+      "overUnder": 220.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -1501,7 +1477,7 @@
     "hoverIndexedPlayers": 129,
     "lastNightGames": 9,
     "depthChartsCount": 25,
-    "oddsGamesCount": 6
+    "oddsGamesCount": 5
   },
   "injuries": [
     {
@@ -1857,6 +1833,22 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Gary Payton II",
+      "yahooId": "5739",
+      "nbaTeam": "GSW",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 291,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 07:49",
+      "ts": 1798674540.0,
+      "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
+    },
+    {
       "player": "Koa Peat",
       "yahooId": "10584",
       "nbaTeam": "PHX",
@@ -1887,22 +1879,6 @@
       "updatedAt": "12/31 07:20",
       "ts": 1798672800.0,
       "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz."
-    },
-    {
-      "player": "Gary Payton II",
-      "yahooId": "5739",
-      "nbaTeam": "GSW",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 291,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 04:34",
-      "ts": 1798662840.0,
-      "comment": "Payton (knee) is questionable for Wednesday's game against Houston."
     },
     {
       "player": "Draymond Green",
@@ -3594,6 +3570,16 @@
       },
       "news": []
     },
+    "gary payton ii": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 07:49",
+        "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
+      },
+      "news": []
+    },
     "koa peat": {
       "pregame": {
         "status": "Out",
@@ -3611,16 +3597,6 @@
         "playingToday": true,
         "updatedAt": "12/31 07:20",
         "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz."
-      },
-      "news": []
-    },
-    "gary payton ii": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 04:34",
-        "comment": "Payton (knee) is questionable for Wednesday's game against Houston."
       },
       "news": []
     },
