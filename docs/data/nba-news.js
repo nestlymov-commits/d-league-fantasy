@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 09:00 (TST)",
+  "updatedAt": "2026-12-31 09:14 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,24 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 30,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
+      "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
+      "publishedAt": "12/31 08:58",
+      "ts": 1798678719.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Spurs-Knicks Draws 7M Viewers, Most Ever For Noon NBA Christmas Game",
@@ -78,24 +96,6 @@ window.__DLEAGUE_NEWS__ = {
         },
         {
           "player": "Mikel Brown Jr.",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
-      "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
-      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/",
-      "publishedAt": "12/31 00:30",
-      "ts": 1798648213.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
@@ -287,6 +287,24 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "De'Andre Hunter: Questionable for Thursday",
+      "summary": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/deandre-hunter-4776",
+      "publishedAt": "12/30 13:05",
+      "ts": 1798607100.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "De'Andre Hunter",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double",
       "summary": "Cooper Flagg injured his right arm in the fourth quarter of the Dallas Mavericks' 115-99 win over the Miami Heat on Tuesday, but X-rays taken immediately afterward were negative. Flagg was hurt when he dove to the floor and repeatedly grabbed his right elbow o",
@@ -446,24 +464,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Franz Wagner: Remains sidelined",
-      "summary": "Wagner (ankle) is out for Thursday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/franz-wagner-5370",
-      "publishedAt": "12/30 10:35",
-      "ts": 1798598100.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Franz Wagner",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
