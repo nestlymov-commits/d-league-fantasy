@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 08:35 (TST)",
+  "updatedAt": "2026-12-31 09:00 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
   "slateProgress": {
     "total": 6,
     "finished": 0,
-    "live": 1,
-    "upcoming": 5,
-    "label": "12/30 GAMES · 1 進行中 / 共 6 場"
+    "live": 2,
+    "upcoming": 4,
+    "label": "12/30 GAMES · 2 進行中 / 共 6 場"
   },
   "playingTeams": [
     "BOS",
@@ -31,9 +31,9 @@
       "home": "DET",
       "tipoffTst": "12/31 08:00",
       "state": "in",
-      "detail": "2:06 - 1st",
-      "awayScore": "18",
-      "homeScore": "26",
+      "detail": "6:17 - 2nd",
+      "awayScore": "39",
+      "homeScore": "40",
       "ts": 1798675200.0,
       "gameEnv": null
     },
@@ -42,18 +42,12 @@
       "away": "WAS",
       "home": "TOR",
       "tipoffTst": "12/31 08:30",
-      "state": "pre",
-      "detail": "12/30 - 7:30 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "5:03 - 1st",
+      "awayScore": "22",
+      "homeScore": "20",
       "ts": 1798677000.0,
-      "gameEnv": {
-        "overUnder": 218.5,
-        "spread": -7.5,
-        "absSpread": 7.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910222",
@@ -129,24 +123,6 @@
     }
   ],
   "teamGameEnv": {
-    "WAS": {
-      "opponent": "TOR",
-      "isHome": false,
-      "overUnder": 218.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "TOR": {
-      "opponent": "WAS",
-      "isHome": true,
-      "overUnder": 218.5,
-      "spread": -7.5,
-      "absSpread": 7.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "BOS": {
       "opponent": "CHI",
       "isHome": false,
@@ -1477,7 +1453,7 @@
     "hoverIndexedPlayers": 129,
     "lastNightGames": 9,
     "depthChartsCount": 25,
-    "oddsGamesCount": 5
+    "oddsGamesCount": 4
   },
   "injuries": [
     {
@@ -3881,16 +3857,7 @@
         "updatedAt": "12/31 06:07",
         "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 10:08",
-          "title": "Darius Garland: Questionable for Thursday",
-          "summary": "Garland (ankle) is questionable for Thursday's game in Cleveland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
-        }
-      ]
+      "news": []
     },
     "keaton wagler": {
       "pregame": {
@@ -4075,16 +4042,7 @@
         "updatedAt": "12/19 08:26",
         "comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 21:49",
-          "title": "Heat Have Shown Interest In Aaron Nesmith",
-          "summary": "The Indiana Pacers were hoping to see several weeks with their roster relatively whole before making decisions on trades. Unfortunately, Tyrese Haliburton went down again with another hamstring strain that will stretch into January. Now, Indiana has to sort ou",
-          "url": "https://basketball.realgm.com/wiretap/289141/Heat-Have-Shown-Interest-In-Aaron-Nesmith"
-        }
-      ]
+      "news": []
     },
     "de'aaron fox": {
       "pregame": {
@@ -4642,16 +4600,29 @@
         }
       ]
     },
-    "jalen duren": {
+    "jamal shead": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/30 10:26",
-          "title": "Jalen Duren: Available to play",
-          "summary": "Duren (hamstring) is available for Wednesday's game against the Pelicans, Vincent Goodwill of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703"
+          "publishedAt": "12/30 12:10",
+          "title": "Jamal Shead: Starting Wednesday",
+          "summary": "Shead is in the starting lineup for Wednesday's matchup with the Wizards, Josh Lewenberg of TSN.ca reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jamal-shead-6296"
+        }
+      ]
+    },
+    "bilal coulibaly": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/30 12:06",
+          "title": "Bilal Coulibaly: Starting Wednesday",
+          "summary": "Coulibaly will start Wednesday versus the Raptors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/bilal-coulibaly-5945"
         }
       ]
     },
@@ -4767,19 +4738,6 @@
           "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
           "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
           "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        }
-      ]
-    },
-    "aaron nesmith": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/29 21:49",
-          "title": "Heat Have Shown Interest In Aaron Nesmith",
-          "summary": "The Indiana Pacers were hoping to see several weeks with their roster relatively whole before making decisions on trades. Unfortunately, Tyrese Haliburton went down again with another hamstring strain that will stretch into January. Now, Indiana has to sort ou",
-          "url": "https://basketball.realgm.com/wiretap/289141/Heat-Have-Shown-Interest-In-Aaron-Nesmith"
         }
       ]
     },

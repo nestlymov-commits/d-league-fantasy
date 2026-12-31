@@ -1,14 +1,25 @@
 {
-  "updatedAt": "2026-12-31 07:47 (TST)",
+  "updatedAt": "2026-12-31 09:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 40,
-  "rosteredHits": 33,
-  "faHits": 5,
+  "totalItems": 39,
+  "rosteredHits": 30,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Spurs-Knicks Draws 7M Viewers, Most Ever For Noon NBA Christmas Game",
+      "summary": "The San Antonio Spurs and New York Knicks averaged 7 million viewers on Friday, the largest audience ever for a noon ET NBA game on Christmas Day. The rematch of last season's NBA Finals peaked at 8.5 million. The previous record was 6.4 million, set last year",
+      "url": "https://basketball.realgm.com/wiretap/289162/Spurs-Knicks-Draws-7M-Viewers-Most-Ever-For-Noon-NBA-Christmas-Game",
+      "publishedAt": "12/31 07:50",
+      "ts": 1798674644.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "CBS Sports",
       "title": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
@@ -311,6 +322,40 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Jamal Shead: Starting Wednesday",
+      "summary": "Shead is in the starting lineup for Wednesday's matchup with the Wizards, Josh Lewenberg of TSN.ca reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jamal-shead-6296",
+      "publishedAt": "12/30 12:10",
+      "ts": 1798603800.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Jamal Shead",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Bilal Coulibaly: Starting Wednesday",
+      "summary": "Coulibaly will start Wednesday versus the Raptors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/bilal-coulibaly-5945",
+      "publishedAt": "12/30 12:06",
+      "ts": 1798603560.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Bilal Coulibaly",
+          "status": "fa",
+          "rank": 219
+        }
+      ],
+      "scope": "fa"
+    },
+    {
       "source": "RealGM",
       "title": "Anthony Davis Was Open To Trade To Warriors, Hawks, Suns, 76ers",
       "summary": "Anthony Davis was open to being traded to the Golden State Warriors, Atlanta Hawks, Phoenix Suns or Philadelphia 76ers before the Washington Wizards agreed to a deal on Tuesday, sources told The Stein Line. Golden State was the only team in that group prepared",
@@ -418,42 +463,6 @@
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Duren: Available to play",
-      "summary": "Duren (hamstring) is available for Wednesday's game against the Pelicans, Vincent Goodwill of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
-      "publishedAt": "12/30 10:26",
-      "ts": 1798597560.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Duren",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Darius Garland: Questionable for Thursday",
-      "summary": "Garland (ankle) is questionable for Thursday's game in Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "publishedAt": "12/30 10:08",
-      "ts": 1798596480.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Darius Garland",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -740,30 +749,6 @@
       "scope": "fa"
     },
     {
-      "source": "RealGM",
-      "title": "Heat Have Shown Interest In Aaron Nesmith",
-      "summary": "The Indiana Pacers were hoping to see several weeks with their roster relatively whole before making decisions on trades. Unfortunately, Tyrese Haliburton went down again with another hamstring strain that will stretch into January. Now, Indiana has to sort ou",
-      "url": "https://basketball.realgm.com/wiretap/289141/Heat-Have-Shown-Interest-In-Aaron-Nesmith",
-      "publishedAt": "12/29 21:49",
-      "ts": 1798552173.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Tyrese Haliburton",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        },
-        {
-          "player": "Aaron Nesmith",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
       "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
@@ -827,17 +812,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Ranking NBA's biggest winners and losers of the week: Celtics ebbing and flowing; Heat can't get it right",
-      "summary": "Meanwhile, the Nuggets put up an undefeated week and the Bucks, well, we'll talk about the Bucks",
-      "url": "https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-celtics-nuggets-hornets-bucks-trail-blazers-heat-dec-28/",
-      "publishedAt": "12/28 21:41",
-      "ts": 1798465317.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
     }
   ]
 }
