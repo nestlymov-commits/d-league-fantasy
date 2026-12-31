@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 11:56 (TST)",
+  "updatedAt": "2026-12-31 12:55 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
   "slateProgress": {
     "total": 6,
-    "finished": 3,
-    "live": 3,
+    "finished": 5,
+    "live": 1,
     "upcoming": 0,
-    "label": "12/30 GAMES · 3 完賽 · 3 進行中 / 共 6 場"
+    "label": "12/30 GAMES · 5 完賽 · 1 進行中 / 共 6 場"
   },
   "playingTeams": [
     "BOS",
@@ -66,10 +66,10 @@
       "away": "PHI",
       "home": "PHX",
       "tipoffTst": "12/31 10:00",
-      "state": "in",
-      "detail": "11:41 - 4th",
-      "awayScore": "90",
-      "homeScore": "92",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "117",
+      "homeScore": "123",
       "ts": 1798682400.0,
       "gameEnv": null
     },
@@ -78,10 +78,10 @@
       "away": "NYK",
       "home": "UTA",
       "tipoffTst": "12/31 10:00",
-      "state": "in",
-      "detail": "3:28 - 3rd",
-      "awayScore": "78",
-      "homeScore": "80",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "115",
+      "homeScore": "111",
       "ts": 1798682400.0,
       "gameEnv": null
     },
@@ -91,9 +91,9 @@
       "home": "GSW",
       "tipoffTst": "12/31 11:00",
       "state": "in",
-      "detail": "2:51 - 2nd",
-      "awayScore": "47",
-      "homeScore": "49",
+      "detail": "9:27 - 4th",
+      "awayScore": "90",
+      "homeScore": "87",
       "ts": 1798686000.0,
       "gameEnv": null
     }
@@ -1350,15 +1350,111 @@
     ]
   },
   "summary": {
-    "totalInjuries": 112,
-    "playingTodayInjuries": 43,
-    "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 130,
+    "totalInjuries": 113,
+    "playingTodayInjuries": 44,
+    "playingTodayRostered": 22,
+    "hoverIndexedPlayers": 131,
     "lastNightGames": 9,
     "depthChartsCount": 25,
     "oddsGamesCount": 0
   },
   "injuries": [
+    {
+      "player": "VJ Edgecombe",
+      "yahooId": "10454",
+      "nbaTeam": "PHI",
+      "positions": "PG,SG",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 37,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 12:44",
+      "ts": 1798692240.0,
+      "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix."
+    },
+    {
+      "player": "LeBron James",
+      "yahooId": "3704",
+      "nbaTeam": "PHI",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 27,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 12:41",
+      "ts": 1798692060.0,
+      "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
+    },
+    {
+      "player": "Joel Embiid",
+      "yahooId": "5294",
+      "nbaTeam": "PHI",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 39,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 12:41",
+      "ts": 1798692060.0,
+      "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
+    },
+    {
+      "player": "Michael Porter Jr.",
+      "yahooId": "6025",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 64,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 12:02",
+      "ts": 1798689720.0,
+      "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
+    },
+    {
+      "player": "Saddiq Bey",
+      "yahooId": "6411",
+      "nbaTeam": "NOP",
+      "positions": "SF,PF",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 90,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 12:02",
+      "ts": 1798689720.0,
+      "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+    },
+    {
+      "player": "Immanuel Quickley",
+      "yahooId": "6417",
+      "nbaTeam": "TOR",
+      "positions": "PG,SG",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 53,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 12:00",
+      "ts": 1798689600.0,
+      "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
+    },
     {
       "player": "Tari Eason",
       "yahooId": "6707",
@@ -1424,38 +1520,6 @@
       "comment": "Brooks (knee) is out for Wednesday's game against the 76ers."
     },
     {
-      "player": "Immanuel Quickley",
-      "yahooId": "6417",
-      "nbaTeam": "TOR",
-      "positions": "PG,SG",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 53,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 07:04",
-      "ts": 1798671840.0,
-      "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
-    },
-    {
-      "player": "Michael Porter Jr.",
-      "yahooId": "6025",
-      "nbaTeam": "NOP",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 64,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 06:08",
-      "ts": 1798668480.0,
-      "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
-    },
-    {
       "player": "Fred VanVleet",
       "yahooId": "5727",
       "nbaTeam": "HOU",
@@ -1488,38 +1552,6 @@
       "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
     },
     {
-      "player": "Joel Embiid",
-      "yahooId": "5294",
-      "nbaTeam": "PHI",
-      "positions": "C",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 39,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 04:06",
-      "ts": 1798661160.0,
-      "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
-    },
-    {
-      "player": "LeBron James",
-      "yahooId": "3704",
-      "nbaTeam": "PHI",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 27,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 04:04",
-      "ts": 1798661040.0,
-      "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
-    },
-    {
       "player": "Kyshawn George",
       "yahooId": "10272",
       "nbaTeam": "WAS",
@@ -1534,22 +1566,6 @@
       "updatedAt": "12/31 01:50",
       "ts": 1798653000.0,
       "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
-    },
-    {
-      "player": "Saddiq Bey",
-      "yahooId": "6411",
-      "nbaTeam": "NOP",
-      "positions": "SF,PF",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 90,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 01:12",
-      "ts": 1798650720.0,
-      "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
     },
     {
       "player": "Jusuf Nurkić",
@@ -1696,6 +1712,38 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Will Riley",
+      "yahooId": "10449",
+      "nbaTeam": "WAS",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 333,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 12:01",
+      "ts": 1798689660.0,
+      "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+    },
+    {
+      "player": "Devin Carter",
+      "yahooId": "10293",
+      "nbaTeam": "BOS",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 498,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 11:59",
+      "ts": 1798689540.0,
+      "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
+    },
+    {
       "player": "Miles McBride",
       "yahooId": "6578",
       "nbaTeam": "NYK",
@@ -1774,38 +1822,6 @@
       "updatedAt": "12/31 03:12",
       "ts": 1798657920.0,
       "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
-    },
-    {
-      "player": "Devin Carter",
-      "yahooId": "10293",
-      "nbaTeam": "BOS",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 498,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 02:08",
-      "ts": 1798654080.0,
-      "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
-    },
-    {
-      "player": "Will Riley",
-      "yahooId": "10449",
-      "nbaTeam": "WAS",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 333,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 01:53",
-      "ts": 1798653180.0,
-      "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
     },
     {
       "player": "Julian Phillips",
@@ -3153,6 +3169,83 @@
     }
   ],
   "hoverByPlayer": {
+    "vj edgecombe": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 12:44",
+        "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix."
+      },
+      "news": []
+    },
+    "lebron james": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 12:41",
+        "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
+      },
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 23:34",
+          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
+          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
+        },
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/30 20:45",
+          "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
+          "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
+          "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
+        }
+      ]
+    },
+    "joel embiid": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 12:41",
+        "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
+      },
+      "news": []
+    },
+    "michael porter jr.": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 12:02",
+        "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
+      },
+      "news": []
+    },
+    "saddiq bey": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 12:02",
+        "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+      },
+      "news": []
+    },
+    "immanuel quickley": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 12:00",
+        "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
+      },
+      "news": []
+    },
     "tari eason": {
       "pregame": {
         "status": "Out",
@@ -3210,26 +3303,6 @@
       },
       "news": []
     },
-    "immanuel quickley": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 07:04",
-        "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
-      },
-      "news": []
-    },
-    "michael porter jr.": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 06:08",
-        "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
-      },
-      "news": []
-    },
     "fred vanvleet": {
       "pregame": {
         "status": "Out",
@@ -3250,43 +3323,6 @@
       },
       "news": []
     },
-    "joel embiid": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 04:06",
-        "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
-      },
-      "news": []
-    },
-    "lebron james": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 04:04",
-        "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
-      },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 23:34",
-          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
-          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/30 20:45",
-          "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
-          "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
-          "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
-        }
-      ]
-    },
     "kyshawn george": {
       "pregame": {
         "status": "Out",
@@ -3294,16 +3330,6 @@
         "playingToday": true,
         "updatedAt": "12/31 01:50",
         "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
-      },
-      "news": []
-    },
-    "saddiq bey": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 01:12",
-        "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
       },
       "news": []
     },
@@ -3414,6 +3440,26 @@
       },
       "news": []
     },
+    "will riley": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 12:01",
+        "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+      },
+      "news": []
+    },
+    "devin carter": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 11:59",
+        "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
+      },
+      "news": []
+    },
     "miles mcbride": {
       "pregame": {
         "status": "Out",
@@ -3480,26 +3526,6 @@
           "url": "https://basketball.realgm.com/wiretap/289161/RealGM-Radio-Breaking-Down-The-Anthony-Davis-To-The-Warriors-Trade"
         }
       ]
-    },
-    "devin carter": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 02:08",
-        "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
-      },
-      "news": []
-    },
-    "will riley": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 01:53",
-        "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
-      },
-      "news": []
     },
     "julian phillips": {
       "pregame": {
@@ -4429,6 +4455,19 @@
         }
       ]
     },
+    "matas buzelis": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 15:57",
+          "title": "Matas Buzelis: Scores 16 points in defeat",
+          "summary": "Buzelis recorded 16 points (5-13 FG, 3-9 3Pt, 3-3 FT), seven rebounds and one assist across 29 minutes during Wednesday's 115-100 loss to Boston. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/matas-buzelis-5938"
+        }
+      ]
+    },
     "jayson tatum": {
       "pregame": null,
       "news": [
@@ -4486,19 +4525,6 @@
           "title": "Derik Queen: Double-doubles off bench",
           "summary": "Queen racked up 15 points (5-7 FG, 5-7 FT), 10 rebounds, six assists and three steals in 21 minutes during Wednesday's 115-97 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/derik-queen-6541"
-        }
-      ]
-    },
-    "malevy leons": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "lineup",
-          "source": "Rotowire",
-          "publishedAt": "12/30 14:40",
-          "title": "Malevy Leons: Starting Wednesday",
-          "summary": "Leons will start Wednesday against the Rockets, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/malevy-leons-6329"
         }
       ]
     },
