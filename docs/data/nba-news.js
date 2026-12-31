@@ -1,15 +1,37 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 03:53 (TST)",
+  "updatedAt": "2027-01-01 04:52 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 30,
+  "totalItems": 38,
+  "rosteredHits": 28,
   "faHits": 5,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Lakers' $12.5 billion sale moves closer to completion with signing of definitive purchase agreement",
+      "summary": "An NBA vote on whether to formally approve the sale is slated for early 2027",
+      "url": "https://www.cbssports.com/nba/news/lakers-sale-ownership-josh-kushner-bob-iger-mark-walter-jeanie-buss/",
+      "publishedAt": "01/01 04:11",
+      "ts": 1798747914.0,
+      "category": "transaction",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "RealGM",
+      "title": "Jeanie Buss Litigation Dropped As Kushner, Iger Sign $12.5 Billion Lakers Deal",
+      "summary": "The litigation between Jeanie Buss and her siblings will be dropped when the Los Angeles Lakers' sale to Josh Kushner and Bob Iger is finalized, sources told ESPN. Kushner and Iger signed a definitive $12.5 billion purchase agreement with Mark Walter on Thursd",
+      "url": "https://basketball.realgm.com/wiretap/289173/Jeanie-Buss-Litigation-Dropped-As-Kushner-Iger-Sign-$125-Billion-Lakers-Deal",
+      "publishedAt": "01/01 03:47",
+      "ts": 1798746461.0,
+      "category": "transaction",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "Brandin Podziemski To Have MRI On Left Hip",
@@ -147,6 +169,78 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Naz Reid: Scores 15 points in blowout loss",
+      "summary": "Reid registered 15 points (5-15 FG, 1-5 3Pt, 4-6 FT), eight rebounds, four assists and one block across 40 minutes during Thursday's 115-93 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/naz-reid-4806",
+      "publishedAt": "12/31 20:39",
+      "ts": 1798720740.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Naz Reid",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Victor Wembanyama: Drops 31 points in victory",
+      "summary": "Wembanyama finished Thursday's 115-93 win over the Hornets with 31 points (12-23 FG, 3-7 3Pt, 4-5 FT), 13 rebounds, four blocks, three assists and one steal across 28 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "12/31 20:36",
+      "ts": 1798720560.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "OG Anunoby: Ruled out Thursday",
+      "summary": "Anunoby (left toe sprain) is out for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
+      "publishedAt": "12/31 20:05",
+      "ts": 1798718700.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "OG Anunoby",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Brunson: Questionable Thursday",
+      "summary": "Brunson (neck) is listed as questionable for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/31 20:05",
+      "ts": 1798718700.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Darius Garland: Will start Thursday",
       "summary": "Garland (ankle) is active and will start Thursday against Cleveland, per Danny Cunningham of Sports Radio 92.3 The Fan Cleveland. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
@@ -159,71 +253,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Walker Kessler: Late addition to injury report",
-      "summary": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
-      "publishedAt": "12/31 19:15",
-      "ts": 1798715700.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Walker Kessler",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Zion Williamson: Ruled out Thursday",
-      "summary": "Williamson (lower back pain) is out for Thursday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-      "publishedAt": "12/31 19:09",
-      "ts": 1798715340.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Zion Williamson",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Michael Porter: Listed as questionable Thursday",
-      "summary": "Porter (illness) is questionable for Thursday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
-      "publishedAt": "12/31 19:04",
-      "ts": 1798715040.0,
-      "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Keegan Murray: Suiting up Thursday",
-      "summary": "Murray (ankle) is available for Thursday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699",
-      "publishedAt": "12/31 18:28",
-      "ts": 1798712880.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Keegan Murray",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -563,29 +592,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
-      "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
-      "url": "https://basketball.realgm.com/wiretap/289153/Coby-White-Out-At-Least-2-Weeks-With-Groin-Strain;-Kon-Knueppel-Making-Progress-In-Rehab",
-      "publishedAt": "12/30 13:44",
-      "ts": 1798609492.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kon Knueppel",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        },
-        {
-          "player": "Coby White",
-          "status": "fa",
-          "rank": 121
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
       "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
@@ -765,53 +771,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-      "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-      "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/",
-      "publishedAt": "12/29 04:28",
-      "ts": 1798489729.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        },
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 260
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-      "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
-      "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/",
-      "publishedAt": "12/28 23:24",
-      "ts": 1798471460.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        },
-        {
-          "player": "Josh Hart",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
