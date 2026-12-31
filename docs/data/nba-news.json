@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31 14:03 (TST)",
+  "updatedAt": "2026-12-31 15:13 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 38,
-  "rosteredHits": 32,
+  "rosteredHits": 31,
   "faHits": 4,
   "items": [
     {
@@ -250,6 +250,71 @@
     },
     {
       "source": "Rotowire",
+      "title": "Yaxel Lendeborg: Scores 19 points in win",
+      "summary": "Lendeborg registered 19 points (6-11 FG, 1-5 3Pt, 6-9 FT), seven rebounds, two assists, two steals and two blocks across 36 minutes in Wednesday's 106-105 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
+      "publishedAt": "12/30 18:27",
+      "ts": 1798626420.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Yaxel Lendeborg",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jabari Smith: Pours in 28 points",
+      "summary": "Smith registered 28 points (11-17 FG, 4-6 3Pt, 2-2 FT), three rebounds, three assists and three blocks across 38 minutes in Wednesday's 106-105 loss to Golden State. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jabari-smith-5643",
+      "publishedAt": "12/30 18:17",
+      "ts": 1798625820.0,
+      "category": "news",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Lauri Markkanen: Strong scoring display in loss",
+      "summary": "Markkanen finished with 24 points (7-16 FG, 5-11 3Pt, 5-5 FT), eight rebounds, one assist and two steals across 35 minutes in Wednesday's 115-111 loss to New York. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+      "publishedAt": "12/30 18:09",
+      "ts": 1798625340.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Lauri Markkanen",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Brunson: Struggles with efficiency in win",
+      "summary": "Brunson registered 23 points (8-24 FG, 1-7 3Pt, 6-10 FT), four rebounds and six assists across 39 minutes in Wednesday's 115-111 win over the Jazz. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "12/30 18:06",
+      "ts": 1798625160.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "OG Anunoby: Paces Knicks in scoring",
       "summary": "Anunoby posted 25 points (10-17 FG, 3-8 3Pt, 2-2 FT), eight rebounds, two assists, one steal and two blocks across 40 minutes in Wednesday's 115-111 win over Utah. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
@@ -262,78 +327,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alperen Sengun: Sniffs triple-double Wednesday",
-      "summary": "Sengun collected 17 points (8-20 FG, 0-2 3Pt, 1-2 FT), 10 rebounds and nine assists across 34 minutes during Wednesday's 106-105 loss to Golden State. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
-      "publishedAt": "12/30 17:48",
-      "ts": 1798624080.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Alperen Şengün",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandin Podziemski: Scores team-high 26 points prior to exit",
-      "summary": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
-      "publishedAt": "12/30 17:41",
-      "ts": 1798623660.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandin Podziemski",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Keyonte George: Double-doubles again despite loss",
-      "summary": "George tallied 19 points (3-12 FG, 2-8 3Pt, 11-11 FT), four rebounds, 11 assists and one steal across 37 minutes during Wednesday's 115-111 loss to the Knicks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/keyonte-george-5899",
-      "publishedAt": "12/30 17:33",
-      "ts": 1798623180.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Keyonte George",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Karl-Anthony Towns: Near triple-double in victory",
-      "summary": "Towns produced 20 points (6-8 FG, 1-1 3Pt, 7-7 FT), 13 rebounds, eight assists, one steal and one block across 37 minutes during Wednesday's 115-111 win over the Jazz. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
-      "publishedAt": "12/30 17:26",
-      "ts": 1798622760.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Karl-Anthony Towns",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"

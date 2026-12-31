@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 11:55 (TST)",
+  "updatedAt": "2026-12-31 15:12 (TST)",
   "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
   "count": 75,
   "players": [
@@ -908,7 +908,7 @@
       "status": null,
       "availability": "FA",
       "rank": 206,
-      "pctRos": 8,
+      "pctRos": 7,
       "fgm": 3.3,
       "fga": 7.4,
       "fgPct": 0.451,
