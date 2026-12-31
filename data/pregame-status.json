@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-01 05:56 (TST)",
+  "updatedAt": "2027-01-01 06:38 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
-    "finished": 1,
-    "live": 4,
+    "finished": 4,
+    "live": 1,
     "upcoming": 4,
-    "label": "12/31 GAMES · 1 完賽 · 4 進行中 / 共 9 場"
+    "label": "12/31 GAMES · 4 完賽 · 1 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -48,10 +48,10 @@
       "away": "MIL",
       "home": "ATL",
       "tipoffTst": "01/01 04:00",
-      "state": "in",
-      "detail": "9:27 - 4th",
-      "awayScore": "88",
-      "homeScore": "100",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "111",
+      "homeScore": "128",
       "ts": 1798747200.0,
       "gameEnv": null
     },
@@ -60,10 +60,10 @@
       "away": "LAC",
       "home": "CLE",
       "tipoffTst": "01/01 04:00",
-      "state": "in",
-      "detail": "10:06 - 4th",
-      "awayScore": "89",
-      "homeScore": "105",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "123",
+      "homeScore": "135",
       "ts": 1798747200.0,
       "gameEnv": null
     },
@@ -72,10 +72,10 @@
       "away": "ORL",
       "home": "IND",
       "tipoffTst": "01/01 04:00",
-      "state": "in",
-      "detail": "11:17 - 4th",
-      "awayScore": "98",
-      "homeScore": "76",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "135",
+      "homeScore": "110",
       "ts": 1798747200.0,
       "gameEnv": null
     },
@@ -85,9 +85,9 @@
       "home": "MIN",
       "tipoffTst": "01/01 05:00",
       "state": "in",
-      "detail": "7:08 - 2nd",
-      "awayScore": "39",
-      "homeScore": "33",
+      "detail": "6:47 - 3rd",
+      "awayScore": "68",
+      "homeScore": "67",
       "ts": 1798750800.0,
       "gameEnv": null
     },
@@ -1524,15 +1524,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 123,
+    "totalInjuries": 124,
     "playingTodayInjuries": 67,
     "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 136,
+    "hoverIndexedPlayers": 137,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 4
   },
   "injuries": [
+    {
+      "player": "Ryan Rollins",
+      "yahooId": "6734",
+      "nbaTeam": "MIL",
+      "positions": "PG,SG",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 142,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 06:31",
+      "ts": 1798756260.0,
+      "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+    },
     {
       "player": "OG Anunoby",
       "yahooId": "5836",
@@ -1676,22 +1692,6 @@
       "updatedAt": "12/31 06:34",
       "ts": 1798670040.0,
       "comment": "Wagner (ankle) is out for Thursday's game against the Pacers."
-    },
-    {
-      "player": "Ryan Rollins",
-      "yahooId": "6734",
-      "nbaTeam": "MIL",
-      "positions": "PG,SG",
-      "owner": "結束バンド",
-      "teamId": 10,
-      "isAvailable": false,
-      "rank": 142,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 05:53",
-      "ts": 1798667580.0,
-      "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
     },
     {
       "player": "Rui Hachimura",
@@ -1870,6 +1870,22 @@
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
+      "player": "Grant Williams",
+      "yahooId": "6210",
+      "nbaTeam": "CHA",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 256,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 06:18",
+      "ts": 1798755480.0,
+      "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
+    },
+    {
       "player": "Landry Shamet",
       "yahooId": "6037",
       "nbaTeam": "NYK",
@@ -1996,22 +2012,6 @@
       "updatedAt": "01/01 01:08",
       "ts": 1798736880.0,
       "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento."
-    },
-    {
-      "player": "Grant Williams",
-      "yahooId": "6210",
-      "nbaTeam": "CHA",
-      "positions": "PF,C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 256,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 23:06",
-      "ts": 1798729560.0,
-      "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
     },
     {
       "player": "Miles McBride",
@@ -2606,6 +2606,38 @@
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
     },
     {
+      "player": "Alex Sarr",
+      "yahooId": "10294",
+      "nbaTeam": "WAS",
+      "positions": "C",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 79,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 05:52",
+      "ts": 1798753920.0,
+      "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
+    },
+    {
+      "player": "Kyshawn George",
+      "yahooId": "10272",
+      "nbaTeam": "WAS",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 47,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 05:49",
+      "ts": 1798753740.0,
+      "comment": "George (right groin strain) is out for Friday's game against the Spurs."
+    },
+    {
       "player": "Brandin Podziemski",
       "yahooId": "10115",
       "nbaTeam": "GSW",
@@ -2830,22 +2862,6 @@
       "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
     },
     {
-      "player": "Kyshawn George",
-      "yahooId": "10272",
-      "nbaTeam": "WAS",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 47,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/31 01:50",
-      "ts": 1798653000.0,
-      "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
-    },
-    {
       "player": "Jusuf Nurkić",
       "yahooId": "5327",
       "nbaTeam": "UTA",
@@ -3006,6 +3022,22 @@
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
     },
     {
+      "player": "Will Riley",
+      "yahooId": "10449",
+      "nbaTeam": "WAS",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 331,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 05:55",
+      "ts": 1798754100.0,
+      "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs."
+    },
+    {
       "player": "Chucky Hepburn",
       "yahooId": "10506",
       "nbaTeam": "UTA",
@@ -3084,22 +3116,6 @@
       "updatedAt": "12/31 13:43",
       "ts": 1798695780.0,
       "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
-    },
-    {
-      "player": "Will Riley",
-      "yahooId": "10449",
-      "nbaTeam": "WAS",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 331,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 12:01",
-      "ts": 1798689660.0,
-      "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
     },
     {
       "player": "Devin Carter",
@@ -3503,6 +3519,16 @@
     }
   ],
   "hoverByPlayer": {
+    "ryan rollins": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 06:31",
+        "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
+      },
+      "news": []
+    },
     "og anunoby": {
       "pregame": {
         "status": "Out",
@@ -3599,16 +3625,6 @@
         "playingToday": true,
         "updatedAt": "12/31 06:34",
         "comment": "Wagner (ankle) is out for Thursday's game against the Pacers."
-      },
-      "news": []
-    },
-    "ryan rollins": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 05:53",
-        "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
       },
       "news": []
     },
@@ -3722,6 +3738,16 @@
       },
       "news": []
     },
+    "grant williams": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 06:18",
+        "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
+      },
+      "news": []
+    },
     "landry shamet": {
       "pregame": {
         "status": "Out",
@@ -3799,16 +3825,6 @@
         "playingToday": true,
         "updatedAt": "01/01 01:08",
         "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento."
-      },
-      "news": []
-    },
-    "grant williams": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 23:06",
-        "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
       },
       "news": []
     },
@@ -4191,6 +4207,35 @@
       },
       "news": []
     },
+    "alex sarr": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 05:52",
+        "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
+      },
+      "news": []
+    },
+    "kyshawn george": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 05:49",
+        "comment": "George (right groin strain) is out for Friday's game against the Spurs."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 09:50",
+          "title": "Kyshawn George: Ruled out for Friday",
+          "summary": "George (right groin strain) is out for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
+        }
+      ]
+    },
     "brandin podziemski": {
       "pregame": {
         "status": "Out",
@@ -4435,25 +4480,6 @@
       },
       "news": []
     },
-    "kyshawn george": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/31 01:50",
-        "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 09:50",
-          "title": "Kyshawn George: Ruled out for Friday",
-          "summary": "George (right groin strain) is out for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
-        }
-      ]
-    },
     "jusuf nurkić": {
       "pregame": {
         "status": "Out",
@@ -4554,6 +4580,16 @@
       },
       "news": []
     },
+    "will riley": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 05:55",
+        "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs."
+      },
+      "news": []
+    },
     "chucky hepburn": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4601,16 +4637,6 @@
         "playingToday": false,
         "updatedAt": "12/31 13:43",
         "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
-      },
-      "news": []
-    },
-    "will riley": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 12:01",
-        "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
       },
       "news": []
     },
