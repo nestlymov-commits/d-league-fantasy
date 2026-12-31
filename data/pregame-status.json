@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 00:05 (TST)",
+  "updatedAt": "2027-01-01 01:46 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -42,7 +42,7 @@
       "homeScore": null,
       "ts": 1798740000.0,
       "gameEnv": {
-        "overUnder": 205.5,
+        "overUnder": 204.5,
         "spread": 8.5,
         "absSpread": 8.5,
         "paceTier": "low",
@@ -115,8 +115,8 @@
       "ts": 1798750800.0,
       "gameEnv": {
         "overUnder": 230.5,
-        "spread": 2.5,
-        "absSpread": 2.5,
+        "spread": 1.5,
+        "absSpread": 1.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -198,7 +198,7 @@
     "SAS": {
       "opponent": "CHA",
       "isHome": false,
-      "overUnder": 205.5,
+      "overUnder": 204.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -207,7 +207,7 @@
     "CHA": {
       "opponent": "SAS",
       "isHome": true,
-      "overUnder": 205.5,
+      "overUnder": 204.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -271,8 +271,8 @@
       "opponent": "MIN",
       "isHome": false,
       "overUnder": 230.5,
-      "spread": 2.5,
-      "absSpread": 2.5,
+      "spread": 1.5,
+      "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -280,8 +280,8 @@
       "opponent": "DEN",
       "isHome": true,
       "overUnder": 230.5,
-      "spread": 2.5,
-      "absSpread": 2.5,
+      "spread": 1.5,
+      "absSpread": 1.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -1532,28 +1532,6 @@
         "gameScore": 47.8
       },
       {
-        "player": "Payton Pritchard",
-        "yahooId": "6418",
-        "nbaTeam": "BOS",
-        "positions": "PG",
-        "owner": "謙卑的鐵匠",
-        "teamId": 11,
-        "isAvailable": false,
-        "min": "35",
-        "fgm": 10,
-        "fga": 19,
-        "ftm": 2,
-        "fta": 2,
-        "tpm": 5,
-        "pts": 27,
-        "reb": 5,
-        "ast": 3,
-        "st": 1,
-        "blk": 0,
-        "to": 2,
-        "gameScore": 45.9
-      },
-      {
         "player": "Paul George",
         "yahooId": "4725",
         "nbaTeam": "BOS",
@@ -1596,6 +1574,28 @@
         "blk": 0,
         "to": 0,
         "gameScore": 44.5
+      },
+      {
+        "player": "Payton Pritchard",
+        "yahooId": "6418",
+        "nbaTeam": "BOS",
+        "positions": "PG",
+        "owner": "謙卑的鐵匠",
+        "teamId": 11,
+        "isAvailable": false,
+        "min": "35",
+        "fgm": 10,
+        "fga": 19,
+        "ftm": 2,
+        "fta": 2,
+        "tpm": 5,
+        "pts": 27,
+        "reb": 5,
+        "ast": 2,
+        "st": 1,
+        "blk": 0,
+        "to": 2,
+        "gameScore": 44.4
       },
       {
         "player": "Alex Sarr",
@@ -1644,10 +1644,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 116,
-    "playingTodayInjuries": 63,
+    "totalInjuries": 119,
+    "playingTodayInjuries": 64,
     "playingTodayRostered": 20,
-    "hoverIndexedPlayers": 134,
+    "hoverIndexedPlayers": 136,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -1972,6 +1972,22 @@
       "updatedAt": "11/24 02:43",
       "ts": 1795459380.0,
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+    },
+    {
+      "player": "Chris Mañon",
+      "yahooId": "10516",
+      "nbaTeam": "LAL",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 488,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 01:08",
+      "ts": 1798736880.0,
+      "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento."
     },
     {
       "player": "T.J. McConnell",
@@ -2662,6 +2678,22 @@
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
     },
     {
+      "player": "Cooper Flagg",
+      "yahooId": "10468",
+      "nbaTeam": "DAL",
+      "positions": "SG,SF,PF",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 2,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 00:07",
+      "ts": 1798733220.0,
+      "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
+    },
+    {
       "player": "Stephen Curry",
       "yahooId": "4612",
       "nbaTeam": "GSW",
@@ -2854,22 +2886,6 @@
       "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
     },
     {
-      "player": "Cooper Flagg",
-      "yahooId": "10468",
-      "nbaTeam": "DAL",
-      "positions": "SG,SF,PF",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 2,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/30 23:16",
-      "ts": 1798643760.0,
-      "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami."
-    },
-    {
       "player": "Jusuf Nurkić",
       "yahooId": "5327",
       "nbaTeam": "UTA",
@@ -3046,6 +3062,54 @@
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
     },
     {
+      "player": "Chucky Hepburn",
+      "yahooId": "10506",
+      "nbaTeam": "UTA",
+      "positions": "PG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 566,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 00:39",
+      "ts": 1798735140.0,
+      "comment": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
+    },
+    {
+      "player": "Harrison Ingram",
+      "yahooId": "10336",
+      "nbaTeam": "UTA",
+      "positions": "SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 491,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 00:25",
+      "ts": 1798734300.0,
+      "comment": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
+    },
+    {
+      "player": "Tobe Awaka",
+      "yahooId": "10635",
+      "nbaTeam": "CHI",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 337,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 00:14",
+      "ts": 1798733640.0,
+      "comment": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons."
+    },
+    {
       "player": "Dereck Lively II",
       "yahooId": "10097",
       "nbaTeam": "DAL",
@@ -3156,22 +3220,6 @@
       "updatedAt": "12/31 00:26",
       "ts": 1798647960.0,
       "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz."
-    },
-    {
-      "player": "Felix Okpara",
-      "yahooId": "10608",
-      "nbaTeam": "WAS",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 486,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 00:00",
-      "ts": 1798646400.0,
-      "comment": "Okpara (illness) is available for Friday's game against Toronto."
     },
     {
       "player": "Ugonna Onyenso",
@@ -3720,6 +3768,16 @@
       },
       "news": []
     },
+    "chris mañon": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 01:08",
+        "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento."
+      },
+      "news": []
+    },
     "t.j. mcconnell": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4168,6 +4226,33 @@
       },
       "news": []
     },
+    "cooper flagg": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 00:07",
+        "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 16:07",
+          "title": "Cooper Flagg: Expected to miss time",
+          "summary": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 09:33",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        }
+      ]
+    },
     "stephen curry": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4375,25 +4460,6 @@
       },
       "news": []
     },
-    "cooper flagg": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/30 23:16",
-        "comment": "Flagg racked up 39 points (13-29 FG, 5-8 3Pt, 8-8 FT), 11 rebounds, 10 assists, three steals and three blocks across 37 minutes during Tuesday's 115-99 win over Miami."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 09:33",
-          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
-        }
-      ]
-    },
     "jusuf nurkić": {
       "pregame": {
         "status": "Out",
@@ -4504,6 +4570,36 @@
       },
       "news": []
     },
+    "chucky hepburn": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 00:39",
+        "comment": "The Raptors waived Hepburn (hamstring) on Monday, per Ryan Wolstat of the Toronto Sun."
+      },
+      "news": []
+    },
+    "harrison ingram": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 00:25",
+        "comment": "Ingram was converted to a two-way contract by the Jazz on Saturday, Keith Smith of Spotrac.com reports."
+      },
+      "news": []
+    },
+    "tobe awaka": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 00:14",
+        "comment": "Awaka did not see the floor in Saturday's 115-106 loss to the Pistons."
+      },
+      "news": []
+    },
     "dereck lively ii": {
       "pregame": {
         "status": "Out",
@@ -4588,16 +4684,6 @@
         "playingToday": false,
         "updatedAt": "12/31 00:26",
         "comment": "Youngblood (heel) contributed zero points (0-2 FG, 0-2 3Pt) and two rebounds over eight minutes during Thursday's 118-109 victory over the Jazz."
-      },
-      "news": []
-    },
-    "felix okpara": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 00:00",
-        "comment": "Okpara (illness) is available for Friday's game against Toronto."
       },
       "news": []
     },
@@ -4976,19 +5062,6 @@
           "title": "Norman Powell: Scores 17 points in loss",
           "summary": "Powell chipped in 17 points (5-12 FG, 3-5 3Pt, 4-4 FT) and three steals over 29 minutes during Wednesday's 115-100 loss to Boston. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/norman-powell-3726"
-        }
-      ]
-    },
-    "paul george": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/31 15:22",
-          "title": "Paul George: Pours in 25 points in victory",
-          "summary": "George provided 25 points (9-15 FG, 4-7 3Pt, 3-3 FT), five rebounds, three assists and two steals in 33 minutes during Wednesday's 115-100 victory over the Bulls. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/paul-george-3114"
         }
       ]
     },
