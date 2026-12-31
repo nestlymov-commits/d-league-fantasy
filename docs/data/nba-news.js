@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 05:49 (TST)",
+  "updatedAt": "2027-01-01 05:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -222,24 +222,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Jalen Brunson: Questionable Thursday",
-      "summary": "Brunson (neck) is listed as questionable for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/31 20:05",
-      "ts": 1798718700.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
       "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
@@ -317,6 +299,24 @@ window.__DLEAGUE_NEWS__ = {
           "player": "Draymond Green",
           "status": "fa",
           "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Kyshawn George: Ruled out for Friday",
+      "summary": "George (right groin strain) is out for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
+      "publishedAt": "12/31 09:50",
+      "ts": 1798681800.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Kyshawn George",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"

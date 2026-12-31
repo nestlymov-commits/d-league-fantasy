@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 05:38 (TST)",
+  "updatedAt": "2027-01-01 05:56 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -49,9 +49,9 @@
       "home": "ATL",
       "tipoffTst": "01/01 04:00",
       "state": "in",
-      "detail": "3:46 - 3rd",
-      "awayScore": "70",
-      "homeScore": "82",
+      "detail": "9:27 - 4th",
+      "awayScore": "88",
+      "homeScore": "100",
       "ts": 1798747200.0,
       "gameEnv": null
     },
@@ -61,9 +61,9 @@
       "home": "CLE",
       "tipoffTst": "01/01 04:00",
       "state": "in",
-      "detail": "4:31 - 3rd",
-      "awayScore": "69",
-      "homeScore": "87",
+      "detail": "10:06 - 4th",
+      "awayScore": "89",
+      "homeScore": "105",
       "ts": 1798747200.0,
       "gameEnv": null
     },
@@ -73,9 +73,9 @@
       "home": "IND",
       "tipoffTst": "01/01 04:00",
       "state": "in",
-      "detail": "3:54 - 3rd",
-      "awayScore": "84",
-      "homeScore": "63",
+      "detail": "11:17 - 4th",
+      "awayScore": "98",
+      "homeScore": "76",
       "ts": 1798747200.0,
       "gameEnv": null
     },
@@ -85,9 +85,9 @@
       "home": "MIN",
       "tipoffTst": "01/01 05:00",
       "state": "in",
-      "detail": "End of 1st",
-      "awayScore": "32",
-      "homeScore": "25",
+      "detail": "7:08 - 2nd",
+      "awayScore": "39",
+      "homeScore": "33",
       "ts": 1798750800.0,
       "gameEnv": null
     },
@@ -316,7 +316,7 @@
     "CHA": {
       "PG": [
         "Dennis Schröder",
-        "Christian Anderson Jr.",
+        "Christian Anderson",
         "Kylan Boswell",
         "Coby White"
       ],
@@ -1527,7 +1527,7 @@
     "totalInjuries": 123,
     "playingTodayInjuries": 67,
     "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 137,
+    "hoverIndexedPlayers": 136,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 4
@@ -2606,6 +2606,22 @@
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
     },
     {
+      "player": "Brandin Podziemski",
+      "yahooId": "10115",
+      "nbaTeam": "GSW",
+      "positions": "PG,SG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 59,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 05:39",
+      "ts": 1798753140.0,
+      "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
+    },
+    {
       "player": "Jakob Poeltl",
       "yahooId": "5640",
       "nbaTeam": "TOR",
@@ -2748,22 +2764,6 @@
       "updatedAt": "12/31 13:43",
       "ts": 1798695780.0,
       "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
-    },
-    {
-      "player": "Brandin Podziemski",
-      "yahooId": "10115",
-      "nbaTeam": "GSW",
-      "positions": "PG,SG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 59,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 13:41",
-      "ts": 1798695660.0,
-      "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes."
     },
     {
       "player": "Jaxson Hayes",
@@ -3530,16 +3530,7 @@
         "updatedAt": "01/01 04:04",
         "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 20:05",
-          "title": "Jalen Brunson: Questionable Thursday",
-          "summary": "Brunson (neck) is listed as questionable for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
-        }
-      ]
+      "news": []
     },
     "walker kessler": {
       "pregame": {
@@ -4200,6 +4191,33 @@
       },
       "news": []
     },
+    "brandin podziemski": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 05:39",
+        "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/31 22:55",
+          "title": "Brandin Podziemski To Have MRI On Left Hip",
+          "summary": "Golden State Warriors guard Brandin Podziemski is set to undergo an MRI to determine the extent of his left hip injury. Warriors coach Steve Kerr confirmed the MRI plan postgame after his team defeated the Houston Rockets on Wednesday night. Podziemski was inj",
+          "url": "https://basketball.realgm.com/wiretap/289172/Brandin-Podziemski-To-Have-MRI-On-Left-Hip"
+        },
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 09:40",
+          "title": "Brandin Podziemski: Expected to miss at least two weeks",
+          "summary": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
+        }
+      ]
+    },
     "jakob poeltl": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4351,25 +4369,6 @@
       },
       "news": []
     },
-    "brandin podziemski": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 13:41",
-        "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/31 22:55",
-          "title": "Brandin Podziemski To Have MRI On Left Hip",
-          "summary": "Golden State Warriors guard Brandin Podziemski is set to undergo an MRI to determine the extent of his left hip injury. Warriors coach Steve Kerr confirmed the MRI plan postgame after his team defeated the Houston Rockets on Wednesday night. Podziemski was inj",
-          "url": "https://basketball.realgm.com/wiretap/289172/Brandin-Podziemski-To-Have-MRI-On-Left-Hip"
-        }
-      ]
-    },
     "jaxson hayes": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4444,7 +4443,16 @@
         "updatedAt": "12/31 01:50",
         "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 09:50",
+          "title": "Kyshawn George: Ruled out for Friday",
+          "summary": "George (right groin strain) is out for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
+        }
+      ]
     },
     "jusuf nurkić": {
       "pregame": {
@@ -5025,19 +5033,6 @@
           "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
           "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        }
-      ]
-    },
-    "darius garland": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 19:45",
-          "title": "Darius Garland: Will start Thursday",
-          "summary": "Garland (ankle) is active and will start Thursday against Cleveland, per Danny Cunningham of Sports Radio 92.3 The Fan Cleveland. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
         }
       ]
     },

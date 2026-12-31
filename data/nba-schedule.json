@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 03:07 (TST)",
+  "updatedAt": "2027-01-01 05:56 (TST)",
   "todayEst": "2026-12-31",
   "currentWeek": 10,
   "source": "ESPN Public 2026-27 NBA Official Regular Season Schedule",
@@ -2681,7 +2681,7 @@
       "status": "",
       "availability": "FA",
       "rank": 184,
-      "pctRos": 10,
+      "pctRos": 11,
       "remGames": 2,
       "remLightGames": 1,
       "remB2b": 1,
@@ -2914,7 +2914,7 @@
       "to": 1.5
     },
     {
-      "player": "Christian Anderson Jr.",
+      "player": "Christian Anderson",
       "yahooId": "10575",
       "nbaTeam": "CHA",
       "positions": "PG",

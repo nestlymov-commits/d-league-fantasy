@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 03:06 (TST)",
+  "updatedAt": "2027-01-01 05:55 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -128,10 +128,10 @@
       "teamName": "MARS",
       "outInStarter": [
         {
-          "slot": "UTIL",
-          "player": "Darius Garland",
-          "yahooId": "6167",
-          "nbaTeam": "LAC",
+          "slot": "PF",
+          "player": "OG Anunoby",
+          "yahooId": "5836",
+          "nbaTeam": "NYK",
           "status": "O"
         }
       ],
@@ -169,6 +169,20 @@
           "status": null
         }
       ]
+    },
+    {
+      "teamId": 9,
+      "teamName": "新波瀬輔",
+      "outInStarter": [
+        {
+          "slot": "PF",
+          "player": "Zion Williamson",
+          "yahooId": "6163",
+          "nbaTeam": "NOP",
+          "status": "O"
+        }
+      ],
+      "benchedActive": []
     },
     {
       "teamId": 10,
