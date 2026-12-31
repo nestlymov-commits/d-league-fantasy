@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 03:07 (TST)",
+  "updatedAt": "2027-01-01 03:44 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -37,9 +37,9 @@
       "home": "CHA",
       "tipoffTst": "01/01 02:00",
       "state": "in",
-      "detail": "1:06 - 2nd",
-      "awayScore": "49",
-      "homeScore": "56",
+      "detail": "4:03 - 3rd",
+      "awayScore": "68",
+      "homeScore": "70",
       "ts": 1798740000.0,
       "gameEnv": null
     },
@@ -54,9 +54,9 @@
       "homeScore": null,
       "ts": 1798747200.0,
       "gameEnv": {
-        "overUnder": 229.5,
-        "spread": -10.5,
-        "absSpread": 10.5,
+        "overUnder": 228.5,
+        "spread": -11.5,
+        "absSpread": 11.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -144,7 +144,7 @@
       "homeScore": null,
       "ts": 1798765200.0,
       "gameEnv": {
-        "overUnder": 226.5,
+        "overUnder": 225.5,
         "spread": 10.5,
         "absSpread": 10.5,
         "paceTier": "normal",
@@ -192,18 +192,18 @@
     "MIL": {
       "opponent": "ATL",
       "isHome": false,
-      "overUnder": 229.5,
-      "spread": -10.5,
-      "absSpread": 10.5,
+      "overUnder": 228.5,
+      "spread": -11.5,
+      "absSpread": 11.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "ATL": {
       "opponent": "MIL",
       "isHome": true,
-      "overUnder": 229.5,
-      "spread": -10.5,
-      "absSpread": 10.5,
+      "overUnder": 228.5,
+      "spread": -11.5,
+      "absSpread": 11.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -282,7 +282,7 @@
     "LAL": {
       "opponent": "NOP",
       "isHome": false,
-      "overUnder": 226.5,
+      "overUnder": 225.5,
       "spread": 10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -291,7 +291,7 @@
     "NOP": {
       "opponent": "LAL",
       "isHome": true,
-      "overUnder": 226.5,
+      "overUnder": 225.5,
       "spread": 10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -1620,30 +1620,46 @@
     ]
   },
   "summary": {
-    "totalInjuries": 119,
-    "playingTodayInjuries": 64,
-    "playingTodayRostered": 19,
-    "hoverIndexedPlayers": 136,
+    "totalInjuries": 120,
+    "playingTodayInjuries": 65,
+    "playingTodayRostered": 20,
+    "hoverIndexedPlayers": 137,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 8
   },
   "injuries": [
     {
-      "player": "Michael Porter Jr.",
-      "yahooId": "6025",
-      "nbaTeam": "NOP",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
+      "player": "Walker Kessler",
+      "yahooId": "6712",
+      "nbaTeam": "LAL",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
       "isAvailable": false,
-      "rank": 65,
+      "rank": 26,
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/31 12:02",
-      "ts": 1798689720.0,
-      "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
+      "updatedAt": "01/01 03:14",
+      "ts": 1798744440.0,
+      "comment": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports."
+    },
+    {
+      "player": "Zion Williamson",
+      "yahooId": "6163",
+      "nbaTeam": "NOP",
+      "positions": "PF,C",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 50,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 03:09",
+      "ts": 1798744140.0,
+      "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
     },
     {
       "player": "Saddiq Bey",
@@ -1657,9 +1673,25 @@
       "status": "Day-To-Day",
       "statusAbbr": "DD",
       "playingToday": true,
-      "updatedAt": "12/31 12:02",
-      "ts": 1798689720.0,
-      "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+      "updatedAt": "01/01 03:06",
+      "ts": 1798743960.0,
+      "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
+    },
+    {
+      "player": "Michael Porter Jr.",
+      "yahooId": "6025",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 65,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 03:04",
+      "ts": 1798743840.0,
+      "comment": "Porter (illness) is questionable for Thursday's game against the Lakers."
     },
     {
       "player": "Chet Holmgren",
@@ -1724,22 +1756,6 @@
       "updatedAt": "12/31 06:07",
       "ts": 1798668420.0,
       "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
-    },
-    {
-      "player": "Keaton Wagler",
-      "yahooId": "10585",
-      "nbaTeam": "LAC",
-      "positions": "SG",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 255,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 06:07",
-      "ts": 1798668420.0,
-      "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com."
     },
     {
       "player": "Ryan Rollins",
@@ -1934,6 +1950,38 @@
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
+      "player": "Herbert Jones",
+      "yahooId": "6577",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 306,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 03:18",
+      "ts": 1798744680.0,
+      "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
+    },
+    {
+      "player": "Jock Landale",
+      "yahooId": "6614",
+      "nbaTeam": "ATL",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 248,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 03:14",
+      "ts": 1798744440.0,
+      "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+    },
+    {
       "player": "Baba Miller",
       "yahooId": "10623",
       "nbaTeam": "LAC",
@@ -2012,22 +2060,6 @@
       "updatedAt": "01/01 01:08",
       "ts": 1798736880.0,
       "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento."
-    },
-    {
-      "player": "T.J. McConnell",
-      "yahooId": "5582",
-      "nbaTeam": "IND",
-      "positions": "PG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 211,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 23:09",
-      "ts": 1798729740.0,
-      "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic."
     },
     {
       "player": "Grant Williams",
@@ -2172,22 +2204,6 @@
       "updatedAt": "12/31 07:18",
       "ts": 1798672680.0,
       "comment": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers."
-    },
-    {
-      "player": "Cameron Carr",
-      "yahooId": "10597",
-      "nbaTeam": "LAL",
-      "positions": "SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 456,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 07:03",
-      "ts": 1798671780.0,
-      "comment": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com."
     },
     {
       "player": "Jaylen Clark",
@@ -3535,13 +3551,23 @@
     }
   ],
   "hoverByPlayer": {
-    "michael porter jr.": {
+    "walker kessler": {
       "pregame": {
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/31 12:02",
-        "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
+        "updatedAt": "01/01 03:14",
+        "comment": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports."
+      },
+      "news": []
+    },
+    "zion williamson": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 03:09",
+        "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
       },
       "news": []
     },
@@ -3550,8 +3576,18 @@
         "status": "Day-To-Day",
         "statusAbbr": "DD",
         "playingToday": true,
-        "updatedAt": "12/31 12:02",
-        "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
+        "updatedAt": "01/01 03:06",
+        "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
+      },
+      "news": []
+    },
+    "michael porter jr.": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 03:04",
+        "comment": "Porter (illness) is questionable for Thursday's game against the Lakers."
       },
       "news": []
     },
@@ -3592,16 +3628,6 @@
         "playingToday": true,
         "updatedAt": "12/31 06:07",
         "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
-      },
-      "news": []
-    },
-    "keaton wagler": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 06:07",
-        "comment": "Wagler (left shoulder soreness) is listed as questionable for Thursday's game against Cleveland, per Ohm Youngmisuk of ESPN.com."
       },
       "news": []
     },
@@ -3734,6 +3760,26 @@
       },
       "news": []
     },
+    "herbert jones": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 03:18",
+        "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
+      },
+      "news": []
+    },
+    "jock landale": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 03:14",
+        "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+      },
+      "news": []
+    },
     "baba miller": {
       "pregame": {
         "status": "Out",
@@ -3781,16 +3827,6 @@
         "playingToday": true,
         "updatedAt": "01/01 01:08",
         "comment": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento."
-      },
-      "news": []
-    },
-    "t.j. mcconnell": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 23:09",
-        "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic."
       },
       "news": []
     },
@@ -3881,16 +3917,6 @@
         "playingToday": true,
         "updatedAt": "12/31 07:18",
         "comment": "Tyson (ankle) will remain on the inactive list for Thursday's game against the Clippers."
-      },
-      "news": []
-    },
-    "cameron carr": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 07:03",
-        "comment": "Carr (right hip contusion) is listed as probable for Thursday's game against the Pelicans, per Trevor Lane of LakersNation.com."
       },
       "news": []
     },
