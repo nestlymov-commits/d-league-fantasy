@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31 09:00 (TST)",
+  "updatedAt": "2026-12-31 09:41 (TST)",
   "slateDateEst": "2026-12-30",
   "gamesCount": 6,
   "isLightNight": true,
   "slateProgress": {
     "total": 6,
     "finished": 0,
-    "live": 2,
-    "upcoming": 4,
-    "label": "12/30 GAMES · 2 進行中 / 共 6 場"
+    "live": 3,
+    "upcoming": 3,
+    "label": "12/30 GAMES · 3 進行中 / 共 6 場"
   },
   "playingTeams": [
     "BOS",
@@ -31,9 +31,9 @@
       "home": "DET",
       "tipoffTst": "12/31 08:00",
       "state": "in",
-      "detail": "6:17 - 2nd",
-      "awayScore": "39",
-      "homeScore": "40",
+      "detail": "7:09 - 3rd",
+      "awayScore": "62",
+      "homeScore": "68",
       "ts": 1798675200.0,
       "gameEnv": null
     },
@@ -43,9 +43,9 @@
       "home": "TOR",
       "tipoffTst": "12/31 08:30",
       "state": "in",
-      "detail": "5:03 - 1st",
-      "awayScore": "22",
-      "homeScore": "20",
+      "detail": "2:35 - 2nd",
+      "awayScore": "48",
+      "homeScore": "59",
       "ts": 1798677000.0,
       "gameEnv": null
     },
@@ -54,18 +54,12 @@
       "away": "BOS",
       "home": "CHI",
       "tipoffTst": "12/31 09:00",
-      "state": "pre",
-      "detail": "12/30 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "11:57 - 2nd",
+      "awayScore": "28",
+      "homeScore": "26",
       "ts": 1798678800.0,
-      "gameEnv": {
-        "overUnder": 225.5,
-        "spread": 12.5,
-        "absSpread": 12.5,
-        "paceTier": "normal",
-        "blowoutRisk": true
-      }
+      "gameEnv": null
     },
     {
       "id": "401910223",
@@ -123,24 +117,6 @@
     }
   ],
   "teamGameEnv": {
-    "BOS": {
-      "opponent": "CHI",
-      "isHome": false,
-      "overUnder": 225.5,
-      "spread": 12.5,
-      "absSpread": 12.5,
-      "paceTier": "normal",
-      "blowoutRisk": true
-    },
-    "CHI": {
-      "opponent": "BOS",
-      "isHome": true,
-      "overUnder": 225.5,
-      "spread": 12.5,
-      "absSpread": 12.5,
-      "paceTier": "normal",
-      "blowoutRisk": true
-    },
     "PHI": {
       "opponent": "PHX",
       "isHome": false,
@@ -1448,14 +1424,46 @@
   },
   "summary": {
     "totalInjuries": 113,
-    "playingTodayInjuries": 45,
+    "playingTodayInjuries": 44,
     "playingTodayRostered": 22,
     "hoverIndexedPlayers": 129,
     "lastNightGames": 9,
     "depthChartsCount": 25,
-    "oddsGamesCount": 4
+    "oddsGamesCount": 3
   },
   "injuries": [
+    {
+      "player": "Stephen Curry",
+      "yahooId": "4612",
+      "nbaTeam": "GSW",
+      "positions": "PG",
+      "owner": "JANE DOE",
+      "teamId": 4,
+      "isAvailable": false,
+      "rank": 4,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 09:26",
+      "ts": 1798680360.0,
+      "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports."
+    },
+    {
+      "player": "Jaxson Hayes",
+      "yahooId": "6170",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 130,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 09:09",
+      "ts": 1798679340.0,
+      "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
+    },
     {
       "player": "Dillon Brooks",
       "yahooId": "5858",
@@ -1601,22 +1609,6 @@
       "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
     },
     {
-      "player": "Jaxson Hayes",
-      "yahooId": "6170",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 130,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 02:33",
-      "ts": 1798655580.0,
-      "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks."
-    },
-    {
       "player": "Kyshawn George",
       "yahooId": "10272",
       "nbaTeam": "WAS",
@@ -1647,22 +1639,6 @@
       "updatedAt": "12/31 01:12",
       "ts": 1798650720.0,
       "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
-    },
-    {
-      "player": "Stephen Curry",
-      "yahooId": "4612",
-      "nbaTeam": "GSW",
-      "positions": "PG",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 4,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/30 08:36",
-      "ts": 1798590960.0,
-      "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston."
     },
     {
       "player": "Jusuf Nurkić",
@@ -1809,6 +1785,22 @@
       "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
     },
     {
+      "player": "Miles McBride",
+      "yahooId": "6578",
+      "nbaTeam": "NYK",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 230,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 09:18",
+      "ts": 1798679880.0,
+      "comment": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports."
+    },
+    {
       "player": "Gary Payton II",
       "yahooId": "5739",
       "nbaTeam": "GSW",
@@ -1953,22 +1945,6 @@
       "comment": "Onyenso agreed to a two-way contract with the Pistons on Thursday."
     },
     {
-      "player": "Will Richard",
-      "yahooId": "10485",
-      "nbaTeam": "GSW",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 272,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/30 08:48",
-      "ts": 1798591680.0,
-      "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
-    },
-    {
       "player": "De'Anthony Melton",
       "yahooId": "6057",
       "nbaTeam": "GSW",
@@ -1983,22 +1959,6 @@
       "updatedAt": "12/30 08:37",
       "ts": 1798591020.0,
       "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
-    },
-    {
-      "player": "Miles McBride",
-      "yahooId": "6578",
-      "nbaTeam": "NYK",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 230,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/30 06:34",
-      "ts": 1798583640.0,
-      "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
     },
     {
       "player": "Kristaps Porziņģis",
@@ -2175,6 +2135,38 @@
       "updatedAt": "07/31 04:11",
       "ts": 1785442260.0,
       "comment": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+    },
+    {
+      "player": "De'Andre Hunter",
+      "yahooId": "6166",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 201,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "12/31 09:04",
+      "ts": 1798679040.0,
+      "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
+    },
+    {
+      "player": "Keegan Murray",
+      "yahooId": "6694",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 205,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 09:00",
+      "ts": 1798678800.0,
+      "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets."
     },
     {
       "player": "Chet Holmgren",
@@ -2433,22 +2425,6 @@
       "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
     },
     {
-      "player": "Keegan Murray",
-      "yahooId": "6694",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 205,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/24 09:01",
-      "ts": 1798074060.0,
-      "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
-    },
-    {
       "player": "Tyrese Haliburton",
       "yahooId": "6404",
       "nbaTeam": "IND",
@@ -2527,6 +2503,38 @@
       "updatedAt": "11/24 02:43",
       "ts": 1795459380.0,
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+    },
+    {
+      "player": "Leaky Black",
+      "yahooId": "10152",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 202,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 09:07",
+      "ts": 1798679220.0,
+      "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
+    },
+    {
+      "player": "Gabe Vincent",
+      "yahooId": "6353",
+      "nbaTeam": "SAC",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 429,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "12/31 09:04",
+      "ts": 1798679040.0,
+      "comment": "Vincent (knee) is on the inactive list for Thursday's game against the Nets."
     },
     {
       "player": "Jayden Quaintance",
@@ -2735,38 +2743,6 @@
       "updatedAt": "12/30 23:04",
       "ts": 1798643040.0,
       "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
-    },
-    {
-      "player": "Gabe Vincent",
-      "yahooId": "6353",
-      "nbaTeam": "SAC",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 429,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/30 13:19",
-      "ts": 1798607940.0,
-      "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports."
-    },
-    {
-      "player": "Leaky Black",
-      "yahooId": "10152",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 202,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 08:58",
-      "ts": 1798505880.0,
-      "comment": "Black (ankle) won't play in Tuesday's game against the 76ers."
     },
     {
       "player": "Quinten Post",
@@ -3266,6 +3242,43 @@
     }
   ],
   "hoverByPlayer": {
+    "stephen curry": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 09:26",
+        "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports."
+      },
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 22:30",
+          "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
+          "summary": "In the aftermath of the blockbuster Warriors-Wizards trade, here are four big questions for Golden State",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        }
+      ]
+    },
+    "jaxson hayes": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 09:09",
+        "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
+      },
+      "news": []
+    },
     "dillon brooks": {
       "pregame": {
         "status": "Out",
@@ -3382,16 +3395,6 @@
         }
       ]
     },
-    "jaxson hayes": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 02:33",
-        "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks."
-      },
-      "news": []
-    },
     "kyshawn george": {
       "pregame": {
         "status": "Out",
@@ -3411,33 +3414,6 @@
         "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
       },
       "news": []
-    },
-    "stephen curry": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/30 08:36",
-        "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston."
-      },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 22:30",
-          "title": "Did the Warriors owe Stephen Curry the Anthony Davis trade? Golden State finally makes its big move",
-          "summary": "In the aftermath of the blockbuster Warriors-Wizards trade, here are four big questions for Golden State",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-warriors-stephen-curry/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 06:32",
-          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
-        }
-      ]
     },
     "jusuf nurkić": {
       "pregame": {
@@ -3460,19 +3436,19 @@
       "news": [
         {
           "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/31 08:58",
+          "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
+          "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/"
+        },
+        {
+          "category": "transaction",
           "source": "RealGM",
           "publishedAt": "12/31 02:30",
           "title": "RealGM Radio: Breaking Down The Anthony Davis To The Warriors Trade",
           "summary": "The Golden State Warriors end the Draymond Green era with a stunning Anthony Davis trade. Can Steph Curry and Anthony Davis form a championship-caliber duo, or has the Warriors' window closed for good? Wes Goldberg breaks down the blockbuster deal sending Dray",
           "url": "https://basketball.realgm.com/wiretap/289161/RealGM-Radio-Breaking-Down-The-Anthony-Davis-To-The-Warriors-Trade"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/31 00:30",
-          "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
-          "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/"
         }
       ]
     },
@@ -3543,6 +3519,16 @@
         "playingToday": true,
         "updatedAt": "12/11 09:02",
         "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+      },
+      "news": []
+    },
+    "miles mcbride": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 09:18",
+        "comment": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports."
       },
       "news": []
     },
@@ -3653,16 +3639,6 @@
       },
       "news": []
     },
-    "will richard": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/30 08:48",
-        "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
-      },
-      "news": []
-    },
     "de'anthony melton": {
       "pregame": {
         "status": "Out",
@@ -3670,16 +3646,6 @@
         "playingToday": true,
         "updatedAt": "12/30 08:37",
         "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
-      },
-      "news": []
-    },
-    "miles mcbride": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/30 06:34",
-        "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
       },
       "news": []
     },
@@ -3811,6 +3777,35 @@
       },
       "news": []
     },
+    "de'andre hunter": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "12/31 09:04",
+        "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/30 13:05",
+          "title": "De'Andre Hunter: Questionable for Thursday",
+          "summary": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/deandre-hunter-4776"
+        }
+      ]
+    },
+    "keegan murray": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 09:00",
+        "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets."
+      },
+      "news": []
+    },
     "chet holmgren": {
       "pregame": {
         "status": "Out",
@@ -3838,16 +3833,7 @@
         "updatedAt": "12/31 06:34",
         "comment": "Wagner (ankle) is out for Thursday's game against the Pacers."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/30 10:35",
-          "title": "Franz Wagner: Remains sidelined",
-          "summary": "Wagner (ankle) is out for Thursday's game against the Pacers. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/franz-wagner-5370"
-        }
-      ]
+      "news": []
     },
     "darius garland": {
       "pregame": {
@@ -4024,16 +4010,6 @@
       },
       "news": []
     },
-    "keegan murray": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/24 09:01",
-        "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
-      },
-      "news": []
-    },
     "tyrese haliburton": {
       "pregame": {
         "status": "Out",
@@ -4081,6 +4057,26 @@
         "playingToday": false,
         "updatedAt": "11/24 02:43",
         "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+      },
+      "news": []
+    },
+    "leaky black": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 09:07",
+        "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
+      },
+      "news": []
+    },
+    "gabe vincent": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "12/31 09:04",
+        "comment": "Vincent (knee) is on the inactive list for Thursday's game against the Nets."
       },
       "news": []
     },
@@ -4211,26 +4207,6 @@
         "playingToday": false,
         "updatedAt": "12/30 23:04",
         "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
-      },
-      "news": []
-    },
-    "gabe vincent": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/30 13:19",
-        "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports."
-      },
-      "news": []
-    },
-    "leaky black": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 08:58",
-        "comment": "Black (ankle) won't play in Tuesday's game against the 76ers."
       },
       "news": []
     },
