@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 19:45 (TST)",
+  "updatedAt": "2026-12-31 21:19 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -42,7 +42,7 @@
       "homeScore": null,
       "ts": 1798740000.0,
       "gameEnv": {
-        "overUnder": 205.5,
+        "overUnder": 206.5,
         "spread": 8.5,
         "absSpread": 8.5,
         "paceTier": "low",
@@ -60,7 +60,7 @@
       "homeScore": null,
       "ts": 1798747200.0,
       "gameEnv": {
-        "overUnder": 228.5,
+        "overUnder": 229.5,
         "spread": -10.5,
         "absSpread": 10.5,
         "paceTier": "normal",
@@ -198,7 +198,7 @@
     "SAS": {
       "opponent": "CHA",
       "isHome": false,
-      "overUnder": 205.5,
+      "overUnder": 206.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -207,7 +207,7 @@
     "CHA": {
       "opponent": "SAS",
       "isHome": true,
-      "overUnder": 205.5,
+      "overUnder": 206.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -216,7 +216,7 @@
     "MIL": {
       "opponent": "ATL",
       "isHome": false,
-      "overUnder": 228.5,
+      "overUnder": 229.5,
       "spread": -10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -225,7 +225,7 @@
     "ATL": {
       "opponent": "MIL",
       "isHome": true,
-      "overUnder": 228.5,
+      "overUnder": 229.5,
       "spread": -10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -659,7 +659,8 @@
         "Brandin Podziemski",
         "De'Anthony Melton",
         "Gary Payton II",
-        "Will Richard"
+        "Will Richard",
+        "Gui Santos"
       ],
       "SF": [
         "Gui Santos",
@@ -1276,8 +1277,19 @@
         "Tre Johnson",
         "Tre Mann"
       ],
+      "SG": [
+        "Kyshawn George",
+        "Tre Johnson",
+        "Bilal Coulibaly",
+        "Will Riley",
+        "Bub Carrington"
+      ],
       "SF": [
-        "AJ Dybantsa"
+        "AJ Dybantsa",
+        "Bilal Coulibaly",
+        "Will Riley",
+        "Kyshawn George",
+        "Tre Johnson"
       ],
       "PF": [
         "Draymond Green",
@@ -1634,7 +1646,7 @@
   "summary": {
     "totalInjuries": 114,
     "playingTodayInjuries": 61,
-    "playingTodayRostered": 22,
+    "playingTodayRostered": 21,
     "hoverIndexedPlayers": 131,
     "lastNightGames": 6,
     "depthChartsCount": 26,
@@ -1672,22 +1684,6 @@
       "updatedAt": "12/31 12:02",
       "ts": 1798689720.0,
       "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
-    },
-    {
-      "player": "De'Andre Hunter",
-      "yahooId": "6166",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 201,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "12/31 09:04",
-      "ts": 1798679040.0,
-      "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
     },
     {
       "player": "Keegan Murray",
@@ -2024,6 +2020,22 @@
       "updatedAt": "12/31 09:07",
       "ts": 1798679220.0,
       "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
+    },
+    {
+      "player": "De'Andre Hunter",
+      "yahooId": "6166",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "owner": "W (Jan 2)",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 201,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 09:04",
+      "ts": 1798679040.0,
+      "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
     },
     {
       "player": "Gabe Vincent",
@@ -3487,16 +3499,6 @@
       },
       "news": []
     },
-    "de'andre hunter": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "12/31 09:04",
-        "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
-      },
-      "news": []
-    },
     "keegan murray": {
       "pregame": {
         "status": "Out",
@@ -3722,6 +3724,16 @@
         "playingToday": true,
         "updatedAt": "12/31 09:07",
         "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
+      },
+      "news": []
+    },
+    "de'andre hunter": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 09:04",
+        "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
       },
       "news": []
     },
