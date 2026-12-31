@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31 10:13 (TST)",
+  "updatedAt": "2026-12-31 11:09 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 29,
-  "faHits": 8,
+  "rosteredHits": 30,
+  "faHits": 7,
   "items": [
     {
       "source": "CBS Sports",
@@ -226,6 +226,94 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Jalen Duren: Double-doubles in 16 minutes",
+      "summary": "Duren provided 12 points (3-7 FG, 0-1 3Pt, 6-9 FT), 11 rebounds, one assist, one steal and one block over 16 minutes in Wednesday's 115-97 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
+      "publishedAt": "12/30 14:55",
+      "ts": 1798613700.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Duren",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Derik Queen: Double-doubles off bench",
+      "summary": "Queen racked up 15 points (5-7 FG, 5-7 FT), 10 rebounds, six assists and three steals in 21 minutes during Wednesday's 115-97 loss to Detroit. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/derik-queen-6541",
+      "publishedAt": "12/30 14:49",
+      "ts": 1798613340.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Derik Queen",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Malevy Leons: Starting Wednesday",
+      "summary": "Leons will start Wednesday against the Rockets, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/malevy-leons-6329",
+      "publishedAt": "12/30 14:40",
+      "ts": 1798612800.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Malevy Leons",
+          "status": "fa",
+          "rank": 391
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Reed Sheppard: Starting Wednesday",
+      "summary": "Sheppard will start Wednesday against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/reed-sheppard-6257",
+      "publishedAt": "12/30 14:38",
+      "ts": 1798612680.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Reed Sheppard",
+          "status": "fa",
+          "rank": 159
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Alperen Sengun: Available vs. Warriors",
+      "summary": "Sengun (hand) is available for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+      "publishedAt": "12/30 14:36",
+      "ts": 1798612560.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Alperen Şengün",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
       "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
@@ -262,23 +350,6 @@
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Steven Adams: Not expected to play Wednesday",
-      "summary": "Head coach Ime Udoka said that while Adams (back) will be available for Wednesday's game against the Warriors, he will only be deployed in an \"emergency situation,\" Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this up",
-      "url": "https://www.rotowire.com//basketball/player/steven-adams-3445",
-      "publishedAt": "12/30 13:47",
-      "ts": 1798609620.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Steven Adams",
-          "status": "fa",
-          "rank": 394
-        }
-      ],
-      "scope": "fa"
-    },
-    {
       "source": "RealGM",
       "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
       "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
@@ -298,42 +369,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Stephen Curry: Could play Saturday",
-      "summary": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "publishedAt": "12/30 13:26",
-      "ts": 1798608360.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Stephen Curry",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "De'Andre Hunter: Questionable for Thursday",
-      "summary": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/deandre-hunter-4776",
-      "publishedAt": "12/30 13:05",
-      "ts": 1798607100.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "De'Andre Hunter",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -373,40 +408,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jamal Shead: Starting Wednesday",
-      "summary": "Shead is in the starting lineup for Wednesday's matchup with the Wizards, Josh Lewenberg of TSN.ca reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-shead-6296",
-      "publishedAt": "12/30 12:10",
-      "ts": 1798603800.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Jamal Shead",
-          "status": "fa",
-          "rank": 244
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Bilal Coulibaly: Starting Wednesday",
-      "summary": "Coulibaly will start Wednesday versus the Raptors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/bilal-coulibaly-5945",
-      "publishedAt": "12/30 12:06",
-      "ts": 1798603560.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Bilal Coulibaly",
-          "status": "fa",
-          "rank": 219
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "RealGM",
