@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 15:27 (TST)",
+  "updatedAt": "2026-12-31 16:34 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -309,6 +309,42 @@
     },
     {
       "source": "Rotowire",
+      "title": "Ausar Thompson: Diverse line in victory",
+      "summary": "Thompson totaled 10 points (4-7 FG, 2-2 FT), six rebounds, five assists, three blocks and one steal over 23 minutes during Wednesday's 115-97 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
+      "publishedAt": "12/30 19:45",
+      "ts": 1798631100.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Ausar Thompson",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Zion Williamson: Posts 17 points in defeat",
+      "summary": "Williamson chipped in 17 points (5-15 FG, 7-13 FT), five rebounds and two steals across 32 minutes during Wednesday's 115-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+      "publishedAt": "12/30 19:37",
+      "ts": 1798630620.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Zion Williamson",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Yaxel Lendeborg: Scores 19 points in win",
       "summary": "Lendeborg registered 19 points (6-11 FG, 1-5 3Pt, 6-9 FT), seven rebounds, two assists, two steals and two blocks across 36 minutes in Wednesday's 106-105 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562",
@@ -350,42 +386,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jalen Brunson: Struggles with efficiency in win",
-      "summary": "Brunson registered 23 points (8-24 FG, 1-7 3Pt, 6-10 FT), four rebounds and six assists across 39 minutes in Wednesday's 115-111 win over the Jazz. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "12/30 18:06",
-      "ts": 1798625160.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jalen Brunson",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "OG Anunoby: Paces Knicks in scoring",
-      "summary": "Anunoby posted 25 points (10-17 FG, 3-8 3Pt, 2-2 FT), eight rebounds, two assists, one steal and two blocks across 40 minutes in Wednesday's 115-111 win over Utah. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121",
-      "publishedAt": "12/30 17:55",
-      "ts": 1798624500.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "OG Anunoby",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"

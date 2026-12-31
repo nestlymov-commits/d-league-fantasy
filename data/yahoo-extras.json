@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 15:31 (TST)",
+  "updatedAt": "2026-12-31 16:33 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -83,44 +83,6 @@
   ],
   "startingLineupAlerts": [
     {
-      "teamId": 1,
-      "teamName": "會長Jason🔩",
-      "outInStarter": [],
-      "benchedActive": [
-        {
-          "player": "Mikel Brown Jr.",
-          "yahooId": "10588",
-          "nbaTeam": "BKN",
-          "status": null
-        },
-        {
-          "player": "Keaton Wagler",
-          "yahooId": "10585",
-          "nbaTeam": "LAC",
-          "status": "Q"
-        }
-      ]
-    },
-    {
-      "teamId": 2,
-      "teamName": "Ball don’t lie",
-      "outInStarter": [],
-      "benchedActive": [
-        {
-          "player": "Stephon Castle",
-          "yahooId": "10290",
-          "nbaTeam": "SAS",
-          "status": null
-        },
-        {
-          "player": "Jaden McDaniels",
-          "yahooId": "6420",
-          "nbaTeam": "MIN",
-          "status": null
-        }
-      ]
-    },
-    {
       "teamId": 3,
       "teamName": "Booker能吧",
       "outInStarter": [
@@ -147,15 +109,9 @@
       "outInStarter": [],
       "benchedActive": [
         {
-          "player": "Julian Champagnie",
-          "yahooId": "6754",
-          "nbaTeam": "SAS",
-          "status": null
-        },
-        {
-          "player": "Rudy Gobert",
-          "yahooId": "5197",
-          "nbaTeam": "MIN",
+          "player": "Aaron Nesmith",
+          "yahooId": "6406",
+          "nbaTeam": "IND",
           "status": null
         }
       ]
@@ -165,27 +121,14 @@
       "teamName": "Safe Chess",
       "outInStarter": [
         {
-          "slot": "G",
+          "slot": "PG",
           "player": "De'Aaron Fox",
           "yahooId": "5767",
           "nbaTeam": "SAS",
           "status": "O"
         }
       ],
-      "benchedActive": [
-        {
-          "player": "Andrew Wiggins",
-          "yahooId": "5292",
-          "nbaTeam": "MIA",
-          "status": null
-        },
-        {
-          "player": "Precious Achiuwa",
-          "yahooId": "6412",
-          "nbaTeam": "SAC",
-          "status": null
-        }
-      ]
+      "benchedActive": []
     },
     {
       "teamId": 6,
@@ -206,14 +149,7 @@
           "status": "O"
         }
       ],
-      "benchedActive": [
-        {
-          "player": "Peyton Watson",
-          "yahooId": "6720",
-          "nbaTeam": "CLE",
-          "status": null
-        }
-      ]
+      "benchedActive": []
     },
     {
       "teamId": 7,
@@ -234,14 +170,7 @@
           "status": "O"
         }
       ],
-      "benchedActive": [
-        {
-          "player": "Jalen Suggs",
-          "yahooId": "6516",
-          "nbaTeam": "ORL",
-          "status": null
-        }
-      ]
+      "benchedActive": []
     },
     {
       "teamId": 8,
@@ -267,27 +196,14 @@
       "teamName": "新波瀬輔",
       "outInStarter": [
         {
-          "slot": "SG",
+          "slot": "SF",
           "player": "Michael Porter Jr.",
           "yahooId": "6025",
           "nbaTeam": "NOP",
           "status": "O"
         }
       ],
-      "benchedActive": [
-        {
-          "player": "Jarrett Allen",
-          "yahooId": "5835",
-          "nbaTeam": "CLE",
-          "status": null
-        },
-        {
-          "player": "CJ McCollum",
-          "yahooId": "5161",
-          "nbaTeam": "ATL",
-          "status": null
-        }
-      ]
+      "benchedActive": []
     },
     {
       "teamId": 10,
@@ -301,27 +217,14 @@
           "status": "O"
         },
         {
-          "slot": "SF",
+          "slot": "PF",
           "player": "Dillon Brooks",
           "yahooId": "5858",
           "nbaTeam": "PHX",
           "status": "O"
         }
       ],
-      "benchedActive": [
-        {
-          "player": "Trey Murphy III",
-          "yahooId": "6559",
-          "nbaTeam": "BKN",
-          "status": null
-        },
-        {
-          "player": "Kris Dunn",
-          "yahooId": "5636",
-          "nbaTeam": "DEN",
-          "status": null
-        }
-      ]
+      "benchedActive": []
     },
     {
       "teamId": 11,
@@ -332,25 +235,6 @@
           "player": "Evan Mobley",
           "yahooId": "6514",
           "nbaTeam": "CLE",
-          "status": null
-        }
-      ]
-    },
-    {
-      "teamId": 12,
-      "teamName": "鵝城縣長馬邦德",
-      "outInStarter": [],
-      "benchedActive": [
-        {
-          "player": "Jared McCain",
-          "yahooId": "10276",
-          "nbaTeam": "OKC",
-          "status": null
-        },
-        {
-          "player": "Dylan Harper",
-          "yahooId": "10467",
-          "nbaTeam": "SAS",
           "status": null
         }
       ]

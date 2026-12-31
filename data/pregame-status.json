@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 15:13 (TST)",
+  "updatedAt": "2026-12-31 16:34 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -42,7 +42,7 @@
       "homeScore": null,
       "ts": 1798740000.0,
       "gameEnv": {
-        "overUnder": 205.5,
+        "overUnder": 206.5,
         "spread": 8.5,
         "absSpread": 8.5,
         "paceTier": "low",
@@ -60,7 +60,7 @@
       "homeScore": null,
       "ts": 1798747200.0,
       "gameEnv": {
-        "overUnder": 229.5,
+        "overUnder": 228.5,
         "spread": -10.5,
         "absSpread": 10.5,
         "paceTier": "normal",
@@ -114,7 +114,7 @@
       "homeScore": null,
       "ts": 1798750800.0,
       "gameEnv": {
-        "overUnder": 231.5,
+        "overUnder": 230.5,
         "spread": 2.5,
         "absSpread": 2.5,
         "paceTier": "normal",
@@ -132,7 +132,7 @@
       "homeScore": null,
       "ts": 1798758000.0,
       "gameEnv": {
-        "overUnder": 224.5,
+        "overUnder": 225.5,
         "spread": 4.5,
         "absSpread": 4.5,
         "paceTier": "normal",
@@ -198,7 +198,7 @@
     "SAS": {
       "opponent": "CHA",
       "isHome": false,
-      "overUnder": 205.5,
+      "overUnder": 206.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -207,7 +207,7 @@
     "CHA": {
       "opponent": "SAS",
       "isHome": true,
-      "overUnder": 205.5,
+      "overUnder": 206.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -216,7 +216,7 @@
     "MIL": {
       "opponent": "ATL",
       "isHome": false,
-      "overUnder": 229.5,
+      "overUnder": 228.5,
       "spread": -10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -225,7 +225,7 @@
     "ATL": {
       "opponent": "MIL",
       "isHome": true,
-      "overUnder": 229.5,
+      "overUnder": 228.5,
       "spread": -10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -270,7 +270,7 @@
     "DEN": {
       "opponent": "MIN",
       "isHome": false,
-      "overUnder": 231.5,
+      "overUnder": 230.5,
       "spread": 2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -279,7 +279,7 @@
     "MIN": {
       "opponent": "DEN",
       "isHome": true,
-      "overUnder": 231.5,
+      "overUnder": 230.5,
       "spread": 2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -288,7 +288,7 @@
     "BKN": {
       "opponent": "SAC",
       "isHome": false,
-      "overUnder": 224.5,
+      "overUnder": 225.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -297,7 +297,7 @@
     "SAC": {
       "opponent": "BKN",
       "isHome": true,
-      "overUnder": 224.5,
+      "overUnder": 225.5,
       "spread": 4.5,
       "absSpread": 4.5,
       "paceTier": "normal",
@@ -4144,20 +4144,20 @@
       },
       "news": [
         {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/31 14:26",
+          "title": "Anthony Davis Expected To Make Warriors Debut On Saturday",
+          "summary": "Anthony Davis is aiming to make his debut for the Golden State Warriors on Saturday against the Brooklyn Nets. With the Wizards given a Thursday deadline to expand the original deal , Davis will be able to practice with the Warriors on Friday. Davis has alread",
+          "url": "https://basketball.realgm.com/wiretap/289164/Anthony-Davis-Expected-To-Make-Warriors-Debut-On-Saturday"
+        },
+        {
           "category": "transaction",
           "source": "CBS Sports",
           "publishedAt": "12/31 12:08",
           "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
           "summary": "Whether the Wizards go the buyout or trade route, it sounds like they won't be keeping Green",
           "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/31 08:58",
-          "title": "What's next for Warriors, Wizards after blockbuster Anthony Davis trade?",
-          "summary": "Thanks to an early execution, both teams now have more than a month to keep making moves before the trade deadline",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-whats-next-warriors-wizards/"
         }
       ]
     },
@@ -4169,7 +4169,16 @@
         "updatedAt": "12/31 13:43",
         "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/31 14:45",
+          "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
+          "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
+          "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night"
+        }
+      ]
     },
     "fred vanvleet": {
       "pregame": {
@@ -4179,7 +4188,16 @@
         "updatedAt": "12/31 13:43",
         "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/31 14:45",
+          "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
+          "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
+          "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night"
+        }
+      ]
     },
     "tari eason": {
       "pregame": {
@@ -4456,19 +4474,19 @@
       "news": [
         {
           "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/31 14:32",
+          "title": "Suns Not Interested In Draymond Green If Bought Out By Wizards",
+          "summary": "The Phoenix Suns wouldn't be interested in signing Draymond Green if he were to get bought out by the Washington Wizards, according to Duane Rankin of The Arizona Republic. Green is expected to receive interest from several teams , including the Lakers, Piston",
+          "url": "https://basketball.realgm.com/wiretap/289165/Suns-Not-Interested-In-Draymond-Green-If-Bought-Out-By-Wizards"
+        },
+        {
+          "category": "transaction",
           "source": "CBS Sports",
           "publishedAt": "12/31 12:08",
           "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
           "summary": "Whether the Wizards go the buyout or trade route, it sounds like they won't be keeping Green",
           "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/31 05:31",
-          "title": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
-          "summary": "If the Wizards can't find a team to take Green as a third team, they will reportedly try to convince him to play the year out in Washington",
-          "url": "https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/"
         }
       ]
     },
@@ -4775,6 +4793,32 @@
         }
       ]
     },
+    "ausar thompson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 19:45",
+          "title": "Ausar Thompson: Diverse line in victory",
+          "summary": "Thompson totaled 10 points (4-7 FG, 2-2 FT), six rebounds, five assists, three blocks and one steal over 23 minutes during Wednesday's 115-97 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932"
+        }
+      ]
+    },
+    "zion williamson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/30 19:37",
+          "title": "Zion Williamson: Posts 17 points in defeat",
+          "summary": "Williamson chipped in 17 points (5-15 FG, 7-13 FT), five rebounds and two steals across 32 minutes during Wednesday's 115-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
+        }
+      ]
+    },
     "yaxel lendeborg": {
       "pregame": null,
       "news": [
@@ -4806,32 +4850,6 @@
           "title": "Lauri Markkanen: Strong scoring display in loss",
           "summary": "Markkanen finished with 24 points (7-16 FG, 5-11 3Pt, 5-5 FT), eight rebounds, one assist and two steals across 35 minutes in Wednesday's 115-111 loss to New York. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
-        }
-      ]
-    },
-    "jalen brunson": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 18:06",
-          "title": "Jalen Brunson: Struggles with efficiency in win",
-          "summary": "Brunson registered 23 points (8-24 FG, 1-7 3Pt, 6-10 FT), four rebounds and six assists across 39 minutes in Wednesday's 115-111 win over the Jazz. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
-        }
-      ]
-    },
-    "og anunoby": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 17:55",
-          "title": "OG Anunoby: Paces Knicks in scoring",
-          "summary": "Anunoby posted 25 points (10-17 FG, 3-8 3Pt, 2-2 FT), eight rebounds, two assists, one steal and two blocks across 40 minutes in Wednesday's 115-111 win over Utah. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121"
         }
       ]
     },
