@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 21:59 (TST)",
+  "updatedAt": "2026-12-31 23:49 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -42,7 +42,7 @@
       "homeScore": null,
       "ts": 1798740000.0,
       "gameEnv": {
-        "overUnder": 206.5,
+        "overUnder": 205.5,
         "spread": 8.5,
         "absSpread": 8.5,
         "paceTier": "low",
@@ -151,10 +151,10 @@
       "ts": 1798765200.0,
       "gameEnv": {
         "overUnder": 226.5,
-        "spread": 12.5,
-        "absSpread": 12.5,
+        "spread": 10.5,
+        "absSpread": 10.5,
         "paceTier": "normal",
-        "blowoutRisk": true
+        "blowoutRisk": false
       }
     },
     {
@@ -168,7 +168,7 @@
       "homeScore": null,
       "ts": 1798765200.0,
       "gameEnv": {
-        "overUnder": 228.5,
+        "overUnder": 227.5,
         "spread": -2.5,
         "absSpread": 2.5,
         "paceTier": "normal",
@@ -186,7 +186,7 @@
       "homeScore": null,
       "ts": 1798768800.0,
       "gameEnv": {
-        "overUnder": 214.5,
+        "overUnder": 213.5,
         "spread": 2.5,
         "absSpread": 2.5,
         "paceTier": "low",
@@ -198,7 +198,7 @@
     "SAS": {
       "opponent": "CHA",
       "isHome": false,
-      "overUnder": 206.5,
+      "overUnder": 205.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -207,7 +207,7 @@
     "CHA": {
       "opponent": "SAS",
       "isHome": true,
-      "overUnder": 206.5,
+      "overUnder": 205.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -307,24 +307,24 @@
       "opponent": "NOP",
       "isHome": false,
       "overUnder": 226.5,
-      "spread": 12.5,
-      "absSpread": 12.5,
+      "spread": 10.5,
+      "absSpread": 10.5,
       "paceTier": "normal",
-      "blowoutRisk": true
+      "blowoutRisk": false
     },
     "NOP": {
       "opponent": "LAL",
       "isHome": true,
       "overUnder": 226.5,
-      "spread": 12.5,
-      "absSpread": 12.5,
+      "spread": 10.5,
+      "absSpread": 10.5,
       "paceTier": "normal",
-      "blowoutRisk": true
+      "blowoutRisk": false
     },
     "MIA": {
       "opponent": "OKC",
       "isHome": false,
-      "overUnder": 228.5,
+      "overUnder": 227.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -333,7 +333,7 @@
     "OKC": {
       "opponent": "MIA",
       "isHome": true,
-      "overUnder": 228.5,
+      "overUnder": 227.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -342,7 +342,7 @@
     "NYK": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 214.5,
+      "overUnder": 213.5,
       "spread": 2.5,
       "absSpread": 2.5,
       "paceTier": "low",
@@ -351,7 +351,7 @@
     "PHX": {
       "opponent": "NYK",
       "isHome": true,
-      "overUnder": 214.5,
+      "overUnder": 213.5,
       "spread": 2.5,
       "absSpread": 2.5,
       "paceTier": "low",
@@ -1644,10 +1644,10 @@
     ]
   },
   "summary": {
-    "totalInjuries": 114,
-    "playingTodayInjuries": 61,
+    "totalInjuries": 116,
+    "playingTodayInjuries": 63,
     "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 131,
+    "hoverIndexedPlayers": 132,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -1988,6 +1988,38 @@
       "updatedAt": "11/24 02:43",
       "ts": 1795459380.0,
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+    },
+    {
+      "player": "T.J. McConnell",
+      "yahooId": "5582",
+      "nbaTeam": "IND",
+      "positions": "PG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 211,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "12/31 23:09",
+      "ts": 1798729740.0,
+      "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic."
+    },
+    {
+      "player": "Grant Williams",
+      "yahooId": "6210",
+      "nbaTeam": "CHA",
+      "positions": "PF,C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 256,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "12/31 23:06",
+      "ts": 1798729560.0,
+      "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
     },
     {
       "player": "Miles McBride",
@@ -3707,6 +3739,26 @@
       },
       "news": []
     },
+    "t.j. mcconnell": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "12/31 23:09",
+        "comment": "McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic."
+      },
+      "news": []
+    },
+    "grant williams": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "12/31 23:06",
+        "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
+      },
+      "news": []
+    },
     "miles mcbride": {
       "pregame": {
         "status": "Out",
@@ -3975,7 +4027,16 @@
         "updatedAt": "12/20 03:23",
         "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
       },
-      "news": []
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/31 21:55",
+          "title": "Thunder Apply For Disabled Player Exception For Ajay Mitchell",
+          "summary": "The Oklahoma City Thunder have applied for a Disabled Player Exception for Ajay Mitchell. The Thunder lost Mitchell for the season when he tore his left ACL in a game on December 18. If approved, Oklahoma City will get a DPE worth $1.4 million, which is half o",
+          "url": "https://basketball.realgm.com/wiretap/289168/Thunder-Apply-For-Disabled-Player-Exception-For-Ajay-Mitchell"
+        }
+      ]
     },
     "nae'qwan tomlin": {
       "pregame": {
@@ -4767,6 +4828,53 @@
       },
       "news": []
     },
+    "cam spencer": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "RealGM",
+          "publishedAt": "12/31 21:49",
+          "title": "Cam Spencer Says He's 'Pretty Aware' Of 52 Players Drafted Ahead Of Him",
+          "summary": "Cam Spencer has not forgotten about the 52 players selected before him in the 2024 NBA Draft. The Memphis Grizzlies guard told Sam Yip of HoopsHype that his draft position continues to drive him in his third season. \"Yeah, I'm pretty aware of who was ahead of ",
+          "url": "https://basketball.realgm.com/wiretap/289167/Cam-Spencer-Says-Hes-Pretty-Aware-Of-52-Players-Drafted-Ahead-Of-Him"
+        }
+      ]
+    },
+    "giannis antetokounmpo": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/31 21:46",
+          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        }
+      ]
+    },
+    "jayson tatum": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/31 21:46",
+          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
+        }
+      ]
+    },
     "collin murray-boyles": {
       "pregame": null,
       "news": [
@@ -4887,48 +4995,6 @@
         }
       ]
     },
-    "giannis antetokounmpo": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/30 09:32",
-          "title": "Victor Wembanyama, Giannis Antetokounmpo Lead NBA All-Star Voting",
-          "summary": "Victor Wembanyama and Giannis Antetokounmpo lead their conferences in the first fan returns for the 2027 NBA All-Star Game, the league announced on Tuesday. Wembanyama has the most votes overall with 1,257,681, while Antetokounmpo is second with 1,232,560. Wem",
-          "url": "https://basketball.realgm.com/wiretap/289146/Victor-Wembanyama-Giannis-Antetokounmpo-Lead-NBA-All-Star-Voting"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        }
-      ]
-    },
-    "victor wembanyama": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/30 09:32",
-          "title": "Victor Wembanyama, Giannis Antetokounmpo Lead NBA All-Star Voting",
-          "summary": "Victor Wembanyama and Giannis Antetokounmpo lead their conferences in the first fan returns for the 2027 NBA All-Star Game, the league announced on Tuesday. Wembanyama has the most votes overall with 1,257,681, while Antetokounmpo is second with 1,232,560. Wem",
-          "url": "https://basketball.realgm.com/wiretap/289146/Victor-Wembanyama-Giannis-Antetokounmpo-Lead-NBA-All-Star-Voting"
-        },
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        }
-      ]
-    },
     "yaxel lendeborg": {
       "pregame": null,
       "news": [
@@ -4942,6 +5008,19 @@
         }
       ]
     },
+    "victor wembanyama": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        }
+      ]
+    },
     "damian lillard": {
       "pregame": null,
       "news": [
@@ -4952,19 +5031,6 @@
           "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
           "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
           "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/"
-        }
-      ]
-    },
-    "jayson tatum": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 01:30",
-          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
         }
       ]
     },
@@ -4991,32 +5057,6 @@
           "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
           "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
           "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        }
-      ]
-    },
-    "karl-anthony towns": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/28 23:24",
-          "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-          "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
-          "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
-        }
-      ]
-    },
-    "josh hart": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/28 23:24",
-          "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-          "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
-          "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
         }
       ]
     }
