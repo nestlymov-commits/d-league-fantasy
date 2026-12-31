@@ -1,4 +1,4 @@
-name: Sync Live Matchups (Game Hours 30m)
+name: Sync Live Matchups (Taiwan Game Hours)
 
 on:
   push:
@@ -7,10 +7,12 @@ on:
       - "scripts/sync_yahoo_matchups.py"
   schedule:
     # Taiwan Time (UTC+8):
-    # 08:00 - 14:30 (UTC 00:00 - 06:30): every 30 minutes during NBA live games & post-game settlement
-    - cron: "*/30 0-6 * * *"
-    # 02:00 & 05:00 (UTC 18:00, 21:00): weekend / early tip-off NBA games
-    - cron: "0 18,21 * * *"
+    # 07:07 - 14:52 (UTC 23:07 - 06:52): every 15m (covers EST/EDT early tip-offs & live games, off :00 queue)
+    - cron: "7,22,37,52 23,0,1,2,3,4,5,6 * * *"
+    # 15:07 - 15:37 (UTC 07:07 - 07:37): West Coast OT & Yahoo score settlement tail
+    - cron: "7,22,37 7 * * *"
+    # 01:12 - 06:42 Sat/Sun/Mon (UTC 17:12 - 22:42 Fri/Sat/Sun): weekend early matinee games only
+    - cron: "12,42 17-22 * * 5,6,0"
   workflow_dispatch:
 
 permissions:
@@ -51,8 +53,12 @@ jobs:
           YAHOO_LEAGUE_ID: "1116"
         run: |
           python scripts/sync_yahoo_matchups.py
-          python scripts/build_league_data.py
-          python scripts/audit_data.py --strict
+          if ! git diff --quiet data/weekly-history.json; then
+            python scripts/build_league_data.py
+            python scripts/audit_data.py --strict
+          else
+            echo "No substantive matchup change; skipping rebuild & commit."
+          fi
 
       - name: Commit & push updated live matchups
         run: |

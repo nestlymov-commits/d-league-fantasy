@@ -1072,12 +1072,24 @@ function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false, p
   const tables = extractTables($);
   const activeLabels = new Set((categories || []).map((x) => normHeader(x)));
   const bodyText = cleanText($.root().text());
-  const remMatches = [...bodyText.matchAll(/(\d+)\s*\/\s*(\d+)\s*\((\d+)\s*Rem\)/gi)];
+  let gamesPlayedA = 0;
   let gamesRemA = 0;
+  let gamesPlayedB = 0;
   let gamesRemB = 0;
-  if (remMatches.length >= 2) {
-    gamesRemA = Number.parseInt(remMatches[0][3], 10) || 0;
-    gamesRemB = Number.parseInt(remMatches[1][3], 10) || 0;
+  const asymMatch = bodyText.match(/(\d+)\s+Remaining\s+(\d+)\s*\/\s*(\d+)\s+Games\s+Played\s+(\d+)\s*\/\s*(\d+)\s+Remaining\s+(\d+)/i);
+  if (asymMatch) {
+    gamesRemA = Number.parseInt(asymMatch[1], 10) || 0;
+    gamesPlayedA = Number.parseInt(asymMatch[2], 10) || 0;
+    gamesPlayedB = Number.parseInt(asymMatch[4], 10) || 0;
+    gamesRemB = Number.parseInt(asymMatch[6], 10) || 0;
+  } else {
+    const remMatches = [...bodyText.matchAll(/(\d+)\s*\/\s*(\d+)\s*\((\d+)\s*Rem\)/gi)];
+    if (remMatches.length >= 2) {
+      gamesPlayedA = Number.parseInt(remMatches[0][1], 10) || 0;
+      gamesRemA = Number.parseInt(remMatches[0][3], 10) || 0;
+      gamesPlayedB = Number.parseInt(remMatches[1][1], 10) || 0;
+      gamesRemB = Number.parseInt(remMatches[1][3], 10) || 0;
+    }
   }
 
   if (isPoints) {
@@ -1119,7 +1131,9 @@ function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false, p
           scoreA,
           scoreB,
           ties: 0,
+          gamesPlayedA,
           gamesRemA,
+          gamesPlayedB,
           gamesRemB,
           liveStatsA: null,
           liveStatsB: null,
@@ -1141,7 +1155,9 @@ function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false, p
         scoreA: explicitCandidates[0],
         scoreB: explicitCandidates[1],
         ties: 0,
+        gamesPlayedA,
         gamesRemA,
+        gamesPlayedB,
         gamesRemB,
         liveStatsA: null,
         liveStatsB: null,
@@ -1162,7 +1178,9 @@ function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false, p
         scoreA: fallbackCandidates[0],
         scoreB: fallbackCandidates[1],
         ties: 0,
+        gamesPlayedA,
         gamesRemA,
+        gamesPlayedB,
         gamesRemB,
         liveStatsA: null,
         liveStatsB: null,
@@ -1259,7 +1277,9 @@ function parseMatchupBoxscoreHtml(html, pairing, categories, isPoints = false, p
       scoreA,
       scoreB,
       ties,
+      gamesPlayedA,
       gamesRemA,
+      gamesPlayedB,
       gamesRemB,
       liveStatsA: stA,
       liveStatsB: stB,
@@ -1537,7 +1557,9 @@ async function fetchPublicYahooLeague(leagueId) {
           scoreA: 0,
           scoreB: 0,
           ties: 0,
+          gamesPlayedA: 0,
           gamesRemA: 0,
+          gamesPlayedB: 0,
           gamesRemB: 0,
           liveStatsA: null,
           liveStatsB: null,
@@ -1622,7 +1644,15 @@ async function fetchPublicYahooLeague(leagueId) {
     teams,
     week9Matchups,
     transactions,
-    trades: [],
+    trades: (transactions || [])
+      .filter((tx) => tx.type === "trade")
+      .map((tx, idx) => ({
+        id: `tx-trade-${idx + 1}`,
+        date: tx.timestamp || "",
+        teams: tx.teams || [],
+        moves: tx.moves || [],
+        summary: (tx.moves || []).map((m) => m.player).filter(Boolean).join(" / "),
+      })),
     tradedPicks: [],
     weeklyMatchups: [],
     leagueLore: null,

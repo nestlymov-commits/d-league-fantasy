@@ -112,26 +112,35 @@ EXTRACT_MATCHUP_JS = r"""
   const statsA = extractTeamStats(dataRows[0]);
   const statsB = extractTeamStats(dataRows[1]);
 
-  // Extract Games Played / Remaining markers (e.g. "6/42 (36 Rem)" or "6 / 42" in header)
-  const remMatches = Array.from(bodyText.matchAll(/(\d+)\s*\/\s*(\d+)\s*\((\d+)\s*Rem\)/gi));
+  // Extract Games Played / Remaining markers
+  // Primary Yahoo live format: "24 Remaining 18/42 Games Played 16/39 Remaining 23"
   let gpA = 0, remA = 0, gpB = 0, remB = 0;
-  if (remMatches.length >= 2) {
-    gpA = parseInt(remMatches[0][1], 10);
-    remA = parseInt(remMatches[0][3], 10);
-    gpB = parseInt(remMatches[1][1], 10);
-    remB = parseInt(remMatches[1][3], 10);
+  const asymMatch = bodyText.match(/(\d+)\s+Remaining\s+(\d+)\s*\/\s*(\d+)\s+Games\s+Played\s+(\d+)\s*\/\s*(\d+)\s+Remaining\s+(\d+)/i);
+  if (asymMatch) {
+    remA = parseInt(asymMatch[1], 10);
+    gpA = parseInt(asymMatch[2], 10);
+    gpB = parseInt(asymMatch[4], 10);
+    remB = parseInt(asymMatch[6], 10);
   } else {
-    const simpleMatches = Array.from(bodyText.matchAll(/(\d+)\s*Rem\b/gi));
-    if (simpleMatches.length >= 2) {
-      remA = parseInt(simpleMatches[0][1], 10);
-      remB = parseInt(simpleMatches[1][1], 10);
+    const remMatches = Array.from(bodyText.matchAll(/(\d+)\s*\/\s*(\d+)\s*\((\d+)\s*Rem\)/gi));
+    if (remMatches.length >= 2) {
+      gpA = parseInt(remMatches[0][1], 10);
+      remA = parseInt(remMatches[0][3], 10);
+      gpB = parseInt(remMatches[1][1], 10);
+      remB = parseInt(remMatches[1][3], 10);
     } else {
-      const gpMatches = Array.from(bodyText.matchAll(/Games\s*Played[^0-9]*(\d+)\s*\/\s*(\d+)/gi));
-      if (gpMatches.length >= 2) {
-        gpA = parseInt(gpMatches[0][1], 10);
-        remA = Math.max(0, parseInt(gpMatches[0][2], 10) - gpA);
-        gpB = parseInt(gpMatches[1][1], 10);
-        remB = Math.max(0, parseInt(gpMatches[1][2], 10) - gpB);
+      const simpleMatches = Array.from(bodyText.matchAll(/(\d+)\s*Rem\b/gi));
+      if (simpleMatches.length >= 2) {
+        remA = parseInt(simpleMatches[0][1], 10);
+        remB = parseInt(simpleMatches[1][1], 10);
+      } else {
+        const gpMatches = Array.from(bodyText.matchAll(/Games\s*Played[^0-9]*(\d+)\s*\/\s*(\d+)/gi));
+        if (gpMatches.length >= 2) {
+          gpA = parseInt(gpMatches[0][1], 10);
+          remA = Math.max(0, parseInt(gpMatches[0][2], 10) - gpA);
+          gpB = parseInt(gpMatches[1][1], 10);
+          remB = Math.max(0, parseInt(gpMatches[1][2], 10) - gpB);
+        }
       }
     }
   }
@@ -219,6 +228,10 @@ def main() -> None:
     now_tst = datetime.now(TST).strftime("%Y-%m-%d %H:%M (TST)")
     wh_path = DATA_DIR / "weekly-history.json"
     wh = json.loads(wh_path.read_text(encoding="utf-8"))
+    prev_live = wh.get("week9Live")
+    prev_hist_len = len(wh.get("weeks1to8", []))
+    prev_week = wh.get("currentWeek")
+    changed = False
 
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
@@ -241,23 +254,32 @@ def main() -> None:
                     wk_res = fetch_week_matchups(page, wk, wk_pairs)
                     if len(wk_res) == 6:
                         wh["weeks1to8"].extend(wk_res)
+                        changed = True
                         print(f"[INFO] Archived 6 matchups for Week {wk}.")
 
         # 2. Fetch all 6 current-week live matchups
         if len(live_pairs) == 6:
             live_res = fetch_week_matchups(page, current_week, live_pairs)
             if len(live_res) == 6:
-                wh["week9Live"] = live_res
-                wh["currentWeek"] = current_week
-                wh["matchupsUpdatedAt"] = now_tst
-                wh["capturedAt"] = now_tst
-                print(f"[INFO] Updated all 6 live matchups for Week {current_week} at {now_tst}.")
+                if live_res != prev_live or current_week != prev_week or len(wh.get("weeks1to8", [])) != prev_hist_len:
+                    wh["week9Live"] = live_res
+                    wh["currentWeek"] = current_week
+                    wh["matchupsUpdatedAt"] = now_tst
+                    wh["capturedAt"] = now_tst
+                    changed = True
+                    print(f"[INFO] Updated all 6 live matchups for Week {current_week} at {now_tst}.")
+                else:
+                    print("[INFO] Matchup scores, stats, and games remaining unchanged since last sync.")
             else:
                 print(f"[WARN] Only parsed {len(live_res)}/6 live matchups; preserving previous live snapshot.")
         else:
             print(f"[WARN] Found {len(live_pairs)} pairs on league home; skipping live matchup overwrite.")
 
         browser.close()
+
+    if not changed:
+        print("MATCHUPS_UNCHANGED_SKIP_REBUILD")
+        return
 
     wh_path.write_text(json.dumps(wh, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("MATCHUPS_SYNC_OK")

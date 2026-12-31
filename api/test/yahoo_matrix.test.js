@@ -467,4 +467,41 @@ describe("Yahoo Multi-League HTML Contract Matrix (12 Official Scenarios)", () =
     assert.deepEqual(w7[0], { week: 7, teamAId: 1, teamBId: 4 });
     assert.deepEqual(w7[1], { week: 7, teamAId: 2, teamBId: 3 });
   });
+
+  it("14. Matchup parser: asymmetric Yahoo Games Played / Remaining header & trade tx extraction", () => {
+    const html = `
+      <div>24 Remaining 18/42 Games Played 16/39 Remaining 23</div>
+      <table>
+        <tr><th>Team</th><th>FGM/A*</th><th>FG%</th><th>FTM/A*</th><th>FT%</th><th>3PTM</th><th>PTS</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th></tr>
+        <tr><td>Team 1</td><td>50/100</td><td>.500</td><td>20/25</td><td>.800</td><td>10</td><td>130</td><td>40</td><td>30</td><td>8</td><td>5</td><td>10</td></tr>
+        <tr><td>Team 2</td><td>45/100</td><td>.450</td><td>18/25</td><td>.720</td><td>8</td><td>116</td><td>38</td><td>25</td><td>7</td><td>4</td><td>12</td></tr>
+      </table>
+    `;
+    const m = parseMatchupBoxscoreHtml(html, { week: 10, teamAId: 1, teamBId: 2 }, ["FG%", "FT%", "3PTM", "PTS", "REB", "AST", "ST", "BLK", "TO"], false);
+    assert.ok(m);
+    assert.equal(m.gamesPlayedA, 18);
+    assert.equal(m.gamesRemA, 24);
+    assert.equal(m.gamesPlayedB, 16);
+    assert.equal(m.gamesRemB, 23);
+
+    const legacyHtml = `<div>6/42 (36 Rem) vs 7/40 (33 Rem)</div><table>
+      <tr><th>Team</th><th>FGM/A*</th><th>FG%</th><th>FTM/A*</th><th>FT%</th><th>3PTM</th><th>PTS</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th></tr>
+      <tr><td>Team 1</td><td>50/100</td><td>.500</td><td>20/25</td><td>.800</td><td>10</td><td>130</td><td>40</td><td>30</td><td>8</td><td>5</td><td>10</td></tr>
+      <tr><td>Team 2</td><td>45/100</td><td>.450</td><td>18/25</td><td>.720</td><td>8</td><td>116</td><td>38</td><td>25</td><td>7</td><td>4</td><td>12</td></tr>
+    </table>`;
+    const mLegacy = parseMatchupBoxscoreHtml(legacyHtml, { week: 10, teamAId: 1, teamBId: 2 }, ["FG%", "FT%", "3PTM", "PTS", "REB", "AST", "ST", "BLK", "TO"], false);
+    assert.equal(mLegacy.gamesPlayedA, 6);
+    assert.equal(mLegacy.gamesRemA, 36);
+    assert.equal(mLegacy.gamesPlayedB, 7);
+    assert.equal(mLegacy.gamesRemB, 33);
+
+    const txHtml = `<table><tr>
+      <td>Traded <a href="https://sports.yahoo.com/nba/players/6001">Nikola Jokic</a> DEN - C</td>
+      <td><a href="/nba/999999/1">Squad A</a> / <a href="/nba/999999/2">Squad B</a></td>
+      <td>Dec 29, 10:00 am</td>
+    </tr></table>`;
+    const txs = parseTransactionsHtml(txHtml, "999999", [{ id: 1, name: "Squad A" }, { id: 2, name: "Squad B" }]);
+    assert.equal(txs.length, 1);
+    assert.equal(txs[0].type, "trade");
+  });
 });

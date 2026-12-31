@@ -2,7 +2,8 @@ name: Sync Yahoo Fantasy D-League Data
 
 on:
   schedule:
-    - cron: "10 */3 * * *" # Every 3 hours at :10 UTC (offset from live matchups & hourly news)
+    - cron: "17 */3 * * *" # Every 3 hours at :17 UTC (offset from :00 queue)
+    - cron: "42 7 * * *" # Daily 15:42 TST post-game full settlement sync after West Coast tail
   workflow_dispatch:
 
 permissions:

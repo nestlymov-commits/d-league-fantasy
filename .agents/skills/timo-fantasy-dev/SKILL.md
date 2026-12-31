@@ -34,6 +34,9 @@ description: >-
    - 所有搜尋框必須實作 `compositionstart` / `compositionend` + `e.isComposing` 保護中文注音／倉頡輸入。
 5. **GitHub Actions 防衝突**：
    - 所有寫回 `main` 的排程必須共用 `concurrency: { group: dleague-data-push, cancel-in-progress: false }`，且 `git push` 前必先 `git pull --rebase origin main`。
+6. **Yahoo 公開端點與前端模組化**：
+   - 免登入已驗證端點：`/draftresults`（含官方 `title="This player is a keeper."` 永久 Keeper 標記）、`/statcorrections`、`/cantcutlist`、`/startingrosters`（註：`/viewkeepers` 季中為空，僅作 Pre-Draft fallback）；對戰場次實際格式為 `<remA> Remaining <gpA>/<totA> Games Played <gpB>/<totB> Remaining <remB>`。
+   - `docs/app.js` 已破萬行，新增獨立功能視圖一律優先拆檔至 `docs/js/*.js`（掛載 `window.__BASKETHUB__`），禁止無上限堆肥主檔。
 
 ## 送交 TONY 前強制自檢關卡（Pre-TONY Self-Check Gate）
 送交 **TONY** 覆檢或 **Chris** 資安簽核前，Timo **必須先自行複驗全部項目並附上摘要證據**（嚴禁把未自檢的半成品丟給審核代理浪費額度）：
