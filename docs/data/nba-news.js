@@ -1,14 +1,14 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 09:14 (TST)",
+  "updatedAt": "2026-12-31 10:13 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 30,
-  "faHits": 7,
+  "rosteredHits": 29,
+  "faHits": 8,
   "items": [
     {
       "source": "CBS Sports",
@@ -263,6 +263,23 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Steven Adams: Not expected to play Wednesday",
+      "summary": "Head coach Ime Udoka said that while Adams (back) will be available for Wednesday's game against the Warriors, he will only be deployed in an \"emergency situation,\" Varun Shankar of the Houston Chronicle reports. Visit RotoWire.com for more analysis on this up",
+      "url": "https://www.rotowire.com//basketball/player/steven-adams-3445",
+      "publishedAt": "12/30 13:47",
+      "ts": 1798609620.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Steven Adams",
+          "status": "fa",
+          "rank": 394
+        }
+      ],
+      "scope": "fa"
+    },
+    {
       "source": "RealGM",
       "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
       "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
@@ -282,6 +299,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephen Curry: Could play Saturday",
+      "summary": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "12/30 13:26",
+      "ts": 1798608360.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
@@ -431,42 +466,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Chet Holmgren: Ruled out for Thursday",
-      "summary": "Holmgren (knee) is out for Thursday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/chet-holmgren-5697",
-      "publishedAt": "12/30 11:30",
-      "ts": 1798601400.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Chet Holmgren",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Immanuel Quickley: Won't play Wednesday",
-      "summary": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "12/30 11:04",
-      "ts": 1798599840.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Immanuel Quickley",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
