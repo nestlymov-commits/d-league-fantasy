@@ -1,15 +1,80 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2026-12-31 23:01 (TST)",
+  "updatedAt": "2026-12-31 23:58 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
+  "totalItems": 39,
   "rosteredHits": 31,
-  "faHits": 4,
+  "faHits": 5,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Brandin Podziemski To Have MRI On Left Hip",
+      "summary": "Golden State Warriors guard Brandin Podziemski is set to undergo an MRI to determine the extent of his left hip injury. Warriors coach Steve Kerr confirmed the MRI plan postgame after his team defeated the Houston Rockets on Wednesday night. Podziemski was inj",
+      "url": "https://basketball.realgm.com/wiretap/289172/Brandin-Podziemski-To-Have-MRI-On-Left-Hip",
+      "publishedAt": "12/31 22:55",
+      "ts": 1798728943.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Brandin Podziemski",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Jaylen Brown Says He Has To 'Have Teammates Backs Better' After VJ Edgecombe Flagrant Foul",
+      "summary": "In the wake of V.J. Edgecombe getting flagrantly fouled by Devin Booker, Philadelphia 76ers wing Jaylen Brown said he needs to stand up for his teammates better in those situations. \"We can't allow teams to just put us on the floor like that, and we don't have",
+      "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul",
+      "publishedAt": "12/31 22:38",
+      "ts": 1798727880.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
+          "player": "Devin Booker",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        },
+        {
+          "player": "VJ Edgecombe",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Omer Yurtseven Signs With PAOK Thessaloniki In Greece",
+      "summary": "Center Omer Yurtseven has left the G League and signed with PAOK Thessaloniki in Greece. Yurtseven's deal with PAOK runs through the 2028-29 season. This season, in 16 G League games for the Rio Grande Valley Vipers, Yurtseven has been one of the G League's be",
+      "url": "https://basketball.realgm.com/wiretap/289170/Omer-Yurtseven-Signs-With-PAOK-Thessaloniki-In-Greece",
+      "publishedAt": "12/31 22:22",
+      "ts": 1798726972.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Ömer Yurtseven",
+          "status": "fa",
+          "rank": 601
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Patrick Beverley Released By Boulazac Basket Dordogne In France",
@@ -76,6 +141,96 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Devin Booker: Drops 36 in clutch performance",
+      "summary": "Booker logged 36 points (11-20 FG, 5-9 3Pt, 9-11 FT), one rebound, six assists and one steal across 38 minutes during Wednesday's 123-117 victory over the 76ers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+      "publishedAt": "12/31 15:48",
+      "ts": 1798703280.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Devin Booker",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Tyrese Maxey: Erupts for 34 points in loss",
+      "summary": "Maxey supplied 34 points (12-23 FG, 1-8 3Pt, 9-11 FT), five rebounds, eight assists, one block and two steals across 38 minutes during Wednesday's 123-117 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
+      "publishedAt": "12/31 15:45",
+      "ts": 1798703100.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Tyrese Maxey",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Josh Giddey: Limited to 20 minutes in loss",
+      "summary": "Giddey totaled eight points (2-10 FG, 1-5 3Pt, 3-3 FT), five rebounds, six assists and one block over 20 minutes during Wednesday's 115-100 loss to the Celtics. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
+      "publishedAt": "12/31 15:34",
+      "ts": 1798702440.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Josh Giddey",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Norman Powell: Scores 17 points in loss",
+      "summary": "Powell chipped in 17 points (5-12 FG, 3-5 3Pt, 4-4 FT) and three steals over 29 minutes during Wednesday's 115-100 loss to Boston. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/norman-powell-3726",
+      "publishedAt": "12/31 15:27",
+      "ts": 1798702020.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Norman Powell",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Paul George: Pours in 25 points in victory",
+      "summary": "George provided 25 points (9-15 FG, 4-7 3Pt, 3-3 FT), five rebounds, three assists and two steals in 33 minutes during Wednesday's 115-100 victory over the Bulls. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
+      "publishedAt": "12/31 15:22",
+      "ts": 1798701720.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Paul George",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -158,60 +313,6 @@ window.__DLEAGUE_NEWS__ = {
           "player": "Draymond Green",
           "status": "fa",
           "rank": 244
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Murray-Boyles: Posts 16/7 line in victory",
-      "summary": "Murray-Boyles racked up 16 points (5-10 FG, 1-1 3Pt, 5-6 FT), seven rebounds, five assists and one block in 31 minutes during Wednesday's 113-100 win over the Wizards. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "publishedAt": "12/31 10:36",
-      "ts": 1798684560.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Collin Murray-Boyles",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "AJ Dybantsa: Solid with 19 points",
-      "summary": "Dybantsa contributed 19 points (5-14 FG, 0-2 3Pt, 9-12 FT), seven rebounds and two assists across 32 minutes during Wednesday's 113-100 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
-      "publishedAt": "12/31 10:26",
-      "ts": 1798683960.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "AJ Dybantsa",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Trae Young: Flirts with double-double in loss",
-      "summary": "Young accumulated 17 points (4-11 FG, 2-8 3Pt, 7-8 FT), one rebound, nine assists and one steal in 32 minutes during Wednesday's 113-100 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trae-young-4369",
-      "publishedAt": "12/31 10:23",
-      "ts": 1798683780.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Trae Young",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -433,42 +534,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Ausar Thompson: Diverse line in victory",
-      "summary": "Thompson totaled 10 points (4-7 FG, 2-2 FT), six rebounds, five assists, three blocks and one steal over 23 minutes during Wednesday's 115-97 victory over New Orleans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
-      "publishedAt": "12/30 19:45",
-      "ts": 1798631100.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Ausar Thompson",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Zion Williamson: Posts 17 points in defeat",
-      "summary": "Williamson chipped in 17 points (5-15 FG, 7-13 FT), five rebounds and two steals across 32 minutes during Wednesday's 115-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-      "publishedAt": "12/30 19:37",
-      "ts": 1798630620.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Zion Williamson",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
       "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
@@ -524,60 +589,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Cooper Flagg's X-Rays On Elbow Negative After 39-Point Triple-Double",
-      "summary": "Cooper Flagg injured his right arm in the fourth quarter of the Dallas Mavericks' 115-99 win over the Miami Heat on Tuesday, but X-rays taken immediately afterward were negative. Flagg was hurt when he dove to the floor and repeatedly grabbed his right elbow o",
-      "url": "https://basketball.realgm.com/wiretap/289152/Cooper-Flaggs-X-Rays-On-Elbow-Negative-After-39-Point-Triple-Double",
-      "publishedAt": "12/30 12:25",
-      "ts": 1798604729.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Anthony Davis, Warriors Still Have To Negotiate Extension After Trade",
-      "summary": "Anthony Davis would prefer to decline his $62.8 million player option for 2027-28 following his trade to the Golden State Warriors and sign a multi-year extension. However, the Warriors and Davis did not negotiate an extension before the deal with the Washingt",
-      "url": "https://basketball.realgm.com/wiretap/289150/Anthony-Davis-Warriors-Still-Have-To-Negotiate-Extension-After-Trade",
-      "publishedAt": "12/30 12:13",
-      "ts": 1798603983.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Anthony Davis Was Open To Trade To Warriors, Hawks, Suns, 76ers",
-      "summary": "Anthony Davis was open to being traded to the Golden State Warriors, Atlanta Hawks, Phoenix Suns or Philadelphia 76ers before the Washington Wizards agreed to a deal on Tuesday, sources told The Stein Line. Golden State was the only team in that group prepared",
-      "url": "https://basketball.realgm.com/wiretap/289149/Anthony-Davis-Was-Open-To-Trade-To-Warriors-Hawks-Suns-76ers",
-      "publishedAt": "12/30 11:52",
-      "ts": 1798602771.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -782,6 +793,30 @@ window.__DLEAGUE_NEWS__ = {
           "player": "DeMar DeRozan",
           "status": "fa",
           "rank": 260
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
+      "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
+      "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/",
+      "publishedAt": "12/28 23:24",
+      "ts": 1798471460.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        },
+        {
+          "player": "Josh Hart",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
