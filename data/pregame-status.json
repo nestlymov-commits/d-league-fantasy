@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 18:07 (TST)",
+  "updatedAt": "2026-12-31 19:45 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -42,7 +42,7 @@
       "homeScore": null,
       "ts": 1798740000.0,
       "gameEnv": {
-        "overUnder": 206.5,
+        "overUnder": 205.5,
         "spread": 8.5,
         "absSpread": 8.5,
         "paceTier": "low",
@@ -168,7 +168,7 @@
       "homeScore": null,
       "ts": 1798765200.0,
       "gameEnv": {
-        "overUnder": 229.5,
+        "overUnder": 228.5,
         "spread": -2.5,
         "absSpread": 2.5,
         "paceTier": "normal",
@@ -198,7 +198,7 @@
     "SAS": {
       "opponent": "CHA",
       "isHome": false,
-      "overUnder": 206.5,
+      "overUnder": 205.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -207,7 +207,7 @@
     "CHA": {
       "opponent": "SAS",
       "isHome": true,
-      "overUnder": 206.5,
+      "overUnder": 205.5,
       "spread": 8.5,
       "absSpread": 8.5,
       "paceTier": "low",
@@ -324,7 +324,7 @@
     "MIA": {
       "opponent": "OKC",
       "isHome": false,
-      "overUnder": 229.5,
+      "overUnder": 228.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -333,7 +333,7 @@
     "OKC": {
       "opponent": "MIA",
       "isHome": true,
-      "overUnder": 229.5,
+      "overUnder": 228.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -659,8 +659,7 @@
         "Brandin Podziemski",
         "De'Anthony Melton",
         "Gary Payton II",
-        "Will Richard",
-        "Gui Santos"
+        "Will Richard"
       ],
       "SF": [
         "Gui Santos",
@@ -1277,19 +1276,8 @@
         "Tre Johnson",
         "Tre Mann"
       ],
-      "SG": [
-        "Kyshawn George",
-        "Tre Johnson",
-        "Bilal Coulibaly",
-        "Will Riley",
-        "Bub Carrington"
-      ],
       "SF": [
-        "AJ Dybantsa",
-        "Bilal Coulibaly",
-        "Will Riley",
-        "Kyshawn George",
-        "Tre Johnson"
+        "AJ Dybantsa"
       ],
       "PF": [
         "Draymond Green",
@@ -1647,7 +1635,7 @@
     "totalInjuries": 114,
     "playingTodayInjuries": 61,
     "playingTodayRostered": 22,
-    "hoverIndexedPlayers": 130,
+    "hoverIndexedPlayers": 131,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 9
@@ -4767,6 +4755,53 @@
       },
       "news": []
     },
+    "collin murray-boyles": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/31 10:36",
+          "title": "Collin Murray-Boyles: Posts 16/7 line in victory",
+          "summary": "Murray-Boyles racked up 16 points (5-10 FG, 1-1 3Pt, 5-6 FT), seven rebounds, five assists and one block in 31 minutes during Wednesday's 113-100 win over the Wizards. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585"
+        }
+      ]
+    },
+    "aj dybantsa": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/31 10:26",
+          "title": "AJ Dybantsa: Solid with 19 points",
+          "summary": "Dybantsa contributed 19 points (5-14 FG, 0-2 3Pt, 9-12 FT), seven rebounds and two assists across 32 minutes during Wednesday's 113-100 loss to Toronto. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925"
+        },
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 06:32",
+          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
+          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        }
+      ]
+    },
+    "trae young": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/31 10:23",
+          "title": "Trae Young: Flirts with double-double in loss",
+          "summary": "Young accumulated 17 points (4-11 FG, 2-8 3Pt, 7-8 FT), one rebound, nine assists and one steal in 32 minutes during Wednesday's 113-100 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/trae-young-4369"
+        }
+      ]
+    },
     "darius acuff jr.": {
       "pregame": null,
       "news": [
@@ -4816,40 +4851,6 @@
           "title": "Zion Williamson: Posts 17 points in defeat",
           "summary": "Williamson chipped in 17 points (5-15 FG, 7-13 FT), five rebounds and two steals across 32 minutes during Wednesday's 115-97 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
           "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777"
-        }
-      ]
-    },
-    "yaxel lendeborg": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 18:27",
-          "title": "Yaxel Lendeborg: Scores 19 points in win",
-          "summary": "Lendeborg registered 19 points (6-11 FG, 1-5 3Pt, 6-9 FT), seven rebounds, two assists, two steals and two blocks across 36 minutes in Wednesday's 106-105 win over the Rockets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/yaxel-lendeborg-6562"
-        },
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 06:32",
-          "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
-          "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
-          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
-        }
-      ]
-    },
-    "lauri markkanen": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/30 18:09",
-          "title": "Lauri Markkanen: Strong scoring display in loss",
-          "summary": "Markkanen finished with 24 points (7-16 FG, 5-11 3Pt, 5-5 FT), eight rebounds, one assist and two steals across 35 minutes in Wednesday's 115-111 loss to New York. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119"
         }
       ]
     },
@@ -4916,7 +4917,7 @@
         }
       ]
     },
-    "aj dybantsa": {
+    "yaxel lendeborg": {
       "pregame": null,
       "news": [
         {
