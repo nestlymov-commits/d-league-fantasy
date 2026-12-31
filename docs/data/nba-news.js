@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 04:52 (TST)",
+  "updatedAt": "2027-01-01 05:49 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -240,24 +240,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "Rotowire",
-      "title": "Darius Garland: Will start Thursday",
-      "summary": "Garland (ankle) is active and will start Thursday against Cleveland, per Danny Cunningham of Sports Radio 92.3 The Fan Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "publishedAt": "12/31 19:45",
-      "ts": 1798717500.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Darius Garland",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "RealGM",
       "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
       "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
@@ -335,6 +317,24 @@ window.__DLEAGUE_NEWS__ = {
           "player": "Draymond Green",
           "status": "fa",
           "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandin Podziemski: Expected to miss at least two weeks",
+      "summary": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889",
+      "publishedAt": "12/31 09:40",
+      "ts": 1798681200.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Brandin Podziemski",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
