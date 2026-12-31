@@ -1,14 +1,37 @@
 {
-  "updatedAt": "2027-01-01 06:50 (TST)",
+  "updatedAt": "2027-01-01 07:46 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 38,
+  "totalItems": 39,
   "rosteredHits": 28,
-  "faHits": 5,
+  "faHits": 6,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
+      "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
+      "publishedAt": "01/01 07:28",
+      "ts": 1798759729.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "Lakers' $12.5 billion sale moves closer to completion with signing of definitive purchase agreement",
@@ -226,57 +249,69 @@
       "scope": "rostered"
     },
     {
-      "source": "CBS Sports",
-      "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-      "summary": "Whether the Wizards go the buyout or trade route, it sounds like they won't be keeping Green",
-      "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
-      "publishedAt": "12/31 12:08",
-      "ts": 1798690135.0,
+      "source": "Rotowire",
+      "title": "Draymond Green: Will remain away from team",
+      "summary": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/draymond-green-3299",
+      "publishedAt": "12/31 11:28",
+      "ts": 1798687680.0,
       "category": "transaction",
       "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
         {
           "player": "Draymond Green",
           "status": "fa",
           "rank": 244
         }
       ],
-      "scope": "rostered"
+      "scope": "fa"
     },
     {
       "source": "Rotowire",
-      "title": "Donovan Mitchell: Erupts for season-high 42 points Thursday",
-      "summary": "Mitchell finished Thursday's 135-123 win over the Clippers with 42 points (16-26 FG, 3-9 3Pt, 7-7 FT), three rebounds, nine assists and two steals across 35 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
-      "publishedAt": "12/31 10:43",
-      "ts": 1798684980.0,
-      "category": "lineup",
+      "title": "Joel Embiid: Off injury report for Friday",
+      "summary": "Embiid (ankle) is not listed on the injury report ahead of Friday's game in Milwaukee. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
+      "publishedAt": "12/31 11:15",
+      "ts": 1798686900.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Donovan Mitchell",
+          "player": "Joel Embiid",
           "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Darius Garland: Scores 23 points in return to Cleveland",
-      "summary": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
-      "publishedAt": "12/31 10:34",
-      "ts": 1798684440.0,
-      "category": "news",
+      "title": "Walker Kessler: Won't play Thursday",
+      "summary": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
+      "publishedAt": "12/31 11:10",
+      "ts": 1798686600.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Darius Garland",
+          "player": "Walker Kessler",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "VJ Edgecombe: Iffy for Friday",
+      "summary": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "publishedAt": "12/31 11:09",
+      "ts": 1798686540.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "VJ Edgecombe",
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
@@ -286,54 +321,18 @@
     },
     {
       "source": "Rotowire",
-      "title": "Nickeil Alexander-Walker: Drops 32 points in win",
-      "summary": "Alexander-Walker amassed 32 points (10-18 FG, 6-7 3Pt, 6-6 FT), nine assists, five rebounds and one steal across 35 minutes in Thursday's 128-111 win over the Bucks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
-      "publishedAt": "12/31 10:27",
-      "ts": 1798684020.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Nickeil Alexander-Walker",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kel'el Ware: Logs another double-double in loss",
-      "summary": "Ware finished Thursday's 128-111 loss to the Hawks with 29 points (12-18 FG, 5-6 3Pt), 13 rebounds, four assists, two blocks and one steal across 36 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
-      "publishedAt": "12/31 10:23",
-      "ts": 1798683780.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Kel'el Ware",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alex Sarr: Iffy for Friday",
-      "summary": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
-      "publishedAt": "12/31 09:53",
-      "ts": 1798681980.0,
+      "title": "LeBron James: Available Friday",
+      "summary": "James (back) is not listed on the injury report for Friday's game against Milwaukee, per Adam Aaronson of PhillyVoice.com. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
+      "publishedAt": "12/31 11:07",
+      "ts": 1798686420.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Alex Sarr",
+          "player": "LeBron James",
           "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
@@ -770,6 +769,29 @@
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
+      "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
+      "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/",
+      "publishedAt": "12/29 04:28",
+      "ts": 1798489729.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Aaron Gordon",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        },
+        {
+          "player": "DeMar DeRozan",
+          "status": "fa",
+          "rank": 260
+        }
+      ],
+      "scope": "rostered"
     }
   ]
 }
