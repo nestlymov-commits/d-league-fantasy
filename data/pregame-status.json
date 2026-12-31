@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-01 03:44 (TST)",
+  "updatedAt": "2027-01-01 05:38 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
-    "finished": 0,
-    "live": 1,
-    "upcoming": 8,
-    "label": "12/31 GAMES · 1 進行中 / 共 9 場"
+    "finished": 1,
+    "live": 4,
+    "upcoming": 4,
+    "label": "12/31 GAMES · 1 完賽 · 4 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -36,10 +36,10 @@
       "away": "SAS",
       "home": "CHA",
       "tipoffTst": "01/01 02:00",
-      "state": "in",
-      "detail": "4:03 - 3rd",
-      "awayScore": "68",
-      "homeScore": "70",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "115",
+      "homeScore": "93",
       "ts": 1798740000.0,
       "gameEnv": null
     },
@@ -48,72 +48,48 @@
       "away": "MIL",
       "home": "ATL",
       "tipoffTst": "01/01 04:00",
-      "state": "pre",
-      "detail": "12/31 - 3:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "3:46 - 3rd",
+      "awayScore": "70",
+      "homeScore": "82",
       "ts": 1798747200.0,
-      "gameEnv": {
-        "overUnder": 228.5,
-        "spread": -11.5,
-        "absSpread": 11.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910228",
       "away": "LAC",
       "home": "CLE",
       "tipoffTst": "01/01 04:00",
-      "state": "pre",
-      "detail": "12/31 - 3:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "4:31 - 3rd",
+      "awayScore": "69",
+      "homeScore": "87",
       "ts": 1798747200.0,
-      "gameEnv": {
-        "overUnder": 229.5,
-        "spread": -11.5,
-        "absSpread": 11.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910229",
       "away": "ORL",
       "home": "IND",
       "tipoffTst": "01/01 04:00",
-      "state": "pre",
-      "detail": "12/31 - 3:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "3:54 - 3rd",
+      "awayScore": "84",
+      "homeScore": "63",
       "ts": 1798747200.0,
-      "gameEnv": {
-        "overUnder": 216.5,
-        "spread": -1.5,
-        "absSpread": 1.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910230",
       "away": "DEN",
       "home": "MIN",
       "tipoffTst": "01/01 05:00",
-      "state": "pre",
-      "detail": "12/31 - 4:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "End of 1st",
+      "awayScore": "32",
+      "homeScore": "25",
       "ts": 1798750800.0,
-      "gameEnv": {
-        "overUnder": 230.5,
-        "spread": 1.5,
-        "absSpread": 1.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910231",
@@ -127,8 +103,8 @@
       "ts": 1798758000.0,
       "gameEnv": {
         "overUnder": 224.5,
-        "spread": 4.5,
-        "absSpread": 4.5,
+        "spread": 5.5,
+        "absSpread": 5.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -180,93 +156,21 @@
       "homeScore": null,
       "ts": 1798768800.0,
       "gameEnv": {
-        "overUnder": 213.5,
-        "spread": 2.5,
-        "absSpread": 2.5,
+        "overUnder": 211.5,
+        "spread": -1.5,
+        "absSpread": 1.5,
         "paceTier": "low",
         "blowoutRisk": false
       }
     }
   ],
   "teamGameEnv": {
-    "MIL": {
-      "opponent": "ATL",
-      "isHome": false,
-      "overUnder": 228.5,
-      "spread": -11.5,
-      "absSpread": 11.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "ATL": {
-      "opponent": "MIL",
-      "isHome": true,
-      "overUnder": 228.5,
-      "spread": -11.5,
-      "absSpread": 11.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "LAC": {
-      "opponent": "CLE",
-      "isHome": false,
-      "overUnder": 229.5,
-      "spread": -11.5,
-      "absSpread": 11.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "CLE": {
-      "opponent": "LAC",
-      "isHome": true,
-      "overUnder": 229.5,
-      "spread": -11.5,
-      "absSpread": 11.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "ORL": {
-      "opponent": "IND",
-      "isHome": false,
-      "overUnder": 216.5,
-      "spread": -1.5,
-      "absSpread": 1.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "IND": {
-      "opponent": "ORL",
-      "isHome": true,
-      "overUnder": 216.5,
-      "spread": -1.5,
-      "absSpread": 1.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "DEN": {
-      "opponent": "MIN",
-      "isHome": false,
-      "overUnder": 230.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "MIN": {
-      "opponent": "DEN",
-      "isHome": true,
-      "overUnder": 230.5,
-      "spread": 1.5,
-      "absSpread": 1.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "BKN": {
       "opponent": "SAC",
       "isHome": false,
       "overUnder": 224.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
+      "spread": 5.5,
+      "absSpread": 5.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -274,8 +178,8 @@
       "opponent": "BKN",
       "isHome": true,
       "overUnder": 224.5,
-      "spread": 4.5,
-      "absSpread": 4.5,
+      "spread": 5.5,
+      "absSpread": 5.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -318,18 +222,18 @@
     "NYK": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 213.5,
-      "spread": 2.5,
-      "absSpread": 2.5,
+      "overUnder": 211.5,
+      "spread": -1.5,
+      "absSpread": 1.5,
       "paceTier": "low",
       "blowoutRisk": false
     },
     "PHX": {
       "opponent": "NYK",
       "isHome": true,
-      "overUnder": 213.5,
-      "spread": 2.5,
-      "absSpread": 2.5,
+      "overUnder": 211.5,
+      "spread": -1.5,
+      "absSpread": 1.5,
       "paceTier": "low",
       "blowoutRisk": false
     }
@@ -1620,15 +1524,47 @@
     ]
   },
   "summary": {
-    "totalInjuries": 120,
-    "playingTodayInjuries": 65,
-    "playingTodayRostered": 20,
+    "totalInjuries": 123,
+    "playingTodayInjuries": 67,
+    "playingTodayRostered": 21,
     "hoverIndexedPlayers": 137,
     "lastNightGames": 6,
     "depthChartsCount": 26,
-    "oddsGamesCount": 8
+    "oddsGamesCount": 4
   },
   "injuries": [
+    {
+      "player": "OG Anunoby",
+      "yahooId": "5836",
+      "nbaTeam": "NYK",
+      "positions": "SF,PF",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 68,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 04:04",
+      "ts": 1798747440.0,
+      "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
+    },
+    {
+      "player": "Jalen Brunson",
+      "yahooId": "6044",
+      "nbaTeam": "NYK",
+      "positions": "PG",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 80,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 04:04",
+      "ts": 1798747440.0,
+      "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
+    },
     {
       "player": "Walker Kessler",
       "yahooId": "6712",
@@ -1740,22 +1676,6 @@
       "updatedAt": "12/31 06:34",
       "ts": 1798670040.0,
       "comment": "Wagner (ankle) is out for Thursday's game against the Pacers."
-    },
-    {
-      "player": "Darius Garland",
-      "yahooId": "6167",
-      "nbaTeam": "LAC",
-      "positions": "PG",
-      "owner": "MARS",
-      "teamId": 6,
-      "isAvailable": false,
-      "rank": 140,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "12/31 06:07",
-      "ts": 1798668420.0,
-      "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
     },
     {
       "player": "Ryan Rollins",
@@ -1948,6 +1868,22 @@
       "updatedAt": "11/24 02:43",
       "ts": 1795459380.0,
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+    },
+    {
+      "player": "Landry Shamet",
+      "yahooId": "6037",
+      "nbaTeam": "NYK",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 187,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 04:07",
+      "ts": 1798747620.0,
+      "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
     },
     {
       "player": "Herbert Jones",
@@ -2668,6 +2604,22 @@
       "updatedAt": "08/27 04:04",
       "ts": 1787774640.0,
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
+    },
+    {
+      "player": "Jakob Poeltl",
+      "yahooId": "5640",
+      "nbaTeam": "TOR",
+      "positions": "C",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 118,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 05:19",
+      "ts": 1798751940.0,
+      "comment": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers."
     },
     {
       "player": "Kyrie Irving",
@@ -3551,6 +3503,44 @@
     }
   ],
   "hoverByPlayer": {
+    "og anunoby": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 04:04",
+        "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 20:05",
+          "title": "OG Anunoby: Ruled out Thursday",
+          "summary": "Anunoby (left toe sprain) is out for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121"
+        }
+      ]
+    },
+    "jalen brunson": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 04:04",
+        "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
+      },
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 20:05",
+          "title": "Jalen Brunson: Questionable Thursday",
+          "summary": "Brunson (neck) is listed as questionable for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+        }
+      ]
+    },
     "walker kessler": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3621,16 +3611,6 @@
       },
       "news": []
     },
-    "darius garland": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "12/31 06:07",
-        "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
-      },
-      "news": []
-    },
     "ryan rollins": {
       "pregame": {
         "status": "Out",
@@ -3659,16 +3639,7 @@
         "updatedAt": "12/30 03:33",
         "comment": "Knueppel (hamstring) is now practicing with the Hornets after progressing from individual activities, per Nick Carboni of WCNC Charlotte."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/30 13:44",
-          "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
-          "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
-          "url": "https://basketball.realgm.com/wiretap/289153/Coby-White-Out-At-Least-2-Weeks-With-Groin-Strain;-Kon-Knueppel-Making-Progress-In-Rehab"
-        }
-      ]
+      "news": []
     },
     "jalen johnson": {
       "pregame": {
@@ -3757,6 +3728,16 @@
         "playingToday": true,
         "updatedAt": "11/24 02:43",
         "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+      },
+      "news": []
+    },
+    "landry shamet": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 04:07",
+        "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
       },
       "news": []
     },
@@ -3978,16 +3959,7 @@
         "updatedAt": "12/30 03:29",
         "comment": "White (groin strain) will be re-evaluated in two weeks, per Nick Carboni of WCNC Charlotte."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/30 13:44",
-          "title": "Coby White Out At Least 2 Weeks With Groin Strain; Kon Knueppel Making Progress In Rehab",
-          "summary": "Coby White is set to miss at least two weeks with a left groin strain, the Charlotte Hornets confirmed on Tuesday. White suffered the injury last week against the Magic. The team also announced that Kon Knueppel, who has played one game this season, has increa",
-          "url": "https://basketball.realgm.com/wiretap/289153/Coby-White-Out-At-Least-2-Weeks-With-Groin-Strain;-Kon-Knueppel-Making-Progress-In-Rehab"
-        }
-      ]
+      "news": []
     },
     "aaron wiggins": {
       "pregame": {
@@ -4228,6 +4200,16 @@
       },
       "news": []
     },
+    "jakob poeltl": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 05:19",
+        "comment": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers."
+      },
+      "news": []
+    },
     "kyrie irving": {
       "pregame": {
         "status": "Out",
@@ -4236,16 +4218,7 @@
         "updatedAt": "01/01 02:28",
         "comment": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 18:28",
-          "title": "Kyrie Irving: Won't play Friday",
-          "summary": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186"
-        }
-      ]
+      "news": []
     },
     "immanuel quickley": {
       "pregame": {
@@ -4255,16 +4228,7 @@
         "updatedAt": "01/01 01:52",
         "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 17:52",
-          "title": "Immanuel Quickley: Iffy for Friday",
-          "summary": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201"
-        }
-      ]
+      "news": []
     },
     "cooper flagg": {
       "pregame": {
@@ -4275,14 +4239,6 @@
         "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
       },
       "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 16:07",
-          "title": "Cooper Flagg: Expected to miss time",
-          "summary": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548"
-        },
         {
           "category": "news",
           "source": "CBS Sports",
@@ -5038,16 +4994,50 @@
         }
       ]
     },
-    "keegan murray": {
+    "naz reid": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/31 20:39",
+          "title": "Naz Reid: Scores 15 points in blowout loss",
+          "summary": "Reid registered 15 points (5-15 FG, 1-5 3Pt, 4-6 FT), eight rebounds, four assists and one block across 40 minutes during Thursday's 115-93 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/naz-reid-4806"
+        }
+      ]
+    },
+    "victor wembanyama": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/31 20:36",
+          "title": "Victor Wembanyama: Drops 31 points in victory",
+          "summary": "Wembanyama finished Thursday's 115-93 win over the Hornets with 31 points (12-23 FG, 3-7 3Pt, 4-5 FT), 13 rebounds, four blocks, three assists and one steal across 28 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
+        },
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+        }
+      ]
+    },
+    "darius garland": {
       "pregame": null,
       "news": [
         {
           "category": "injury",
           "source": "Rotowire",
-          "publishedAt": "12/31 18:28",
-          "title": "Keegan Murray: Suiting up Thursday",
-          "summary": "Murray (ankle) is available for Thursday's game against the Nets. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/keegan-murray-5699"
+          "publishedAt": "12/31 19:45",
+          "title": "Darius Garland: Will start Thursday",
+          "summary": "Garland (ankle) is active and will start Thursday against Cleveland, per Danny Cunningham of Sports Radio 92.3 The Fan Cleveland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
         }
       ]
     },
@@ -5103,19 +5093,6 @@
         }
       ]
     },
-    "victor wembanyama": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        }
-      ]
-    },
     "damian lillard": {
       "pregame": null,
       "news": [
@@ -5126,58 +5103,6 @@
           "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
           "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
           "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/"
-        }
-      ]
-    },
-    "aaron gordon": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 04:28",
-          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        }
-      ]
-    },
-    "demar derozan": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 04:28",
-          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        }
-      ]
-    },
-    "karl-anthony towns": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/28 23:24",
-          "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-          "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
-          "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
-        }
-      ]
-    },
-    "josh hart": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/28 23:24",
-          "title": "Josh Hart still hoping for Knicks extension, jokes he might 'play for free' after Towns, Brunson discounts",
-          "summary": "After Karl-Anthony Towns' $220 million deal, the Knicks may be willing to go back to the table for Hart after shutting down negotiations during training camp",
-          "url": "https://www.cbssports.com/nba/news/josh-hart-knicks-extension-play-for-free/"
         }
       ]
     }
