@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 21:19 (TST)",
+  "updatedAt": "2026-12-31 21:59 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -186,7 +186,7 @@
       "homeScore": null,
       "ts": 1798768800.0,
       "gameEnv": {
-        "overUnder": 213.5,
+        "overUnder": 214.5,
         "spread": 2.5,
         "absSpread": 2.5,
         "paceTier": "low",
@@ -342,7 +342,7 @@
     "NYK": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 213.5,
+      "overUnder": 214.5,
       "spread": 2.5,
       "absSpread": 2.5,
       "paceTier": "low",
@@ -351,7 +351,7 @@
     "PHX": {
       "opponent": "NYK",
       "isHome": true,
-      "overUnder": 213.5,
+      "overUnder": 214.5,
       "spread": 2.5,
       "absSpread": 2.5,
       "paceTier": "low",
