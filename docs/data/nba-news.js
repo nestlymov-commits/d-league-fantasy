@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 03:07 (TST)",
+  "updatedAt": "2027-01-01 03:53 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -147,6 +147,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Darius Garland: Will start Thursday",
+      "summary": "Garland (ankle) is active and will start Thursday against Cleveland, per Danny Cunningham of Sports Radio 92.3 The Fan Cleveland. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
+      "publishedAt": "12/31 19:45",
+      "ts": 1798717500.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Darius Garland",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Walker Kessler: Late addition to injury report",
+      "summary": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
+      "publishedAt": "12/31 19:15",
+      "ts": 1798715700.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Walker Kessler",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Zion Williamson: Ruled out Thursday",
+      "summary": "Williamson (lower back pain) is out for Thursday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+      "publishedAt": "12/31 19:09",
+      "ts": 1798715340.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Zion Williamson",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Michael Porter: Listed as questionable Thursday",
       "summary": "Porter (illness) is questionable for Thursday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
@@ -170,60 +224,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Kyrie Irving: Won't play Friday",
-      "summary": "Irving (knee) has been ruled out for Friday's game at Houston, Mike Curtis of The Dallas Morning News reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/kyrie-irving-3186",
-      "publishedAt": "12/31 18:28",
-      "ts": 1798712880.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Kyrie Irving",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Immanuel Quickley: Iffy for Friday",
-      "summary": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "12/31 17:52",
-      "ts": 1798710720.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Immanuel Quickley",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cooper Flagg: Expected to miss time",
-      "summary": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "publishedAt": "12/31 16:07",
-      "ts": 1798704420.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
