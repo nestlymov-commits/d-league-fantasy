@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-01 06:38 (TST)",
+  "updatedAt": "2027-01-01 07:15 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
     "finished": 4,
-    "live": 1,
-    "upcoming": 4,
-    "label": "12/31 GAMES · 4 完賽 · 1 進行中 / 共 9 場"
+    "live": 2,
+    "upcoming": 3,
+    "label": "12/31 GAMES · 4 完賽 · 2 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -85,9 +85,9 @@
       "home": "MIN",
       "tipoffTst": "01/01 05:00",
       "state": "in",
-      "detail": "6:47 - 3rd",
-      "awayScore": "68",
-      "homeScore": "67",
+      "detail": "5:51 - 4th",
+      "awayScore": "108",
+      "homeScore": "98",
       "ts": 1798750800.0,
       "gameEnv": null
     },
@@ -96,18 +96,12 @@
       "away": "BKN",
       "home": "SAC",
       "tipoffTst": "01/01 07:00",
-      "state": "pre",
-      "detail": "12/31 - 6:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "8:45 - 1st",
+      "awayScore": "2",
+      "homeScore": "9",
       "ts": 1798758000.0,
-      "gameEnv": {
-        "overUnder": 224.5,
-        "spread": 5.5,
-        "absSpread": 5.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910232",
@@ -120,7 +114,7 @@
       "homeScore": null,
       "ts": 1798765200.0,
       "gameEnv": {
-        "overUnder": 225.5,
+        "overUnder": 226.5,
         "spread": 10.5,
         "absSpread": 10.5,
         "paceTier": "normal",
@@ -165,28 +159,10 @@
     }
   ],
   "teamGameEnv": {
-    "BKN": {
-      "opponent": "SAC",
-      "isHome": false,
-      "overUnder": 224.5,
-      "spread": 5.5,
-      "absSpread": 5.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "SAC": {
-      "opponent": "BKN",
-      "isHome": true,
-      "overUnder": 224.5,
-      "spread": 5.5,
-      "absSpread": 5.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "LAL": {
       "opponent": "NOP",
       "isHome": false,
-      "overUnder": 225.5,
+      "overUnder": 226.5,
       "spread": 10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -195,7 +171,7 @@
     "NOP": {
       "opponent": "LAL",
       "isHome": true,
-      "overUnder": 225.5,
+      "overUnder": 226.5,
       "spread": 10.5,
       "absSpread": 10.5,
       "paceTier": "normal",
@@ -1524,15 +1500,31 @@
     ]
   },
   "summary": {
-    "totalInjuries": 124,
+    "totalInjuries": 123,
     "playingTodayInjuries": 67,
     "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 137,
+    "hoverIndexedPlayers": 142,
     "lastNightGames": 6,
     "depthChartsCount": 26,
-    "oddsGamesCount": 4
+    "oddsGamesCount": 3
   },
   "injuries": [
+    {
+      "player": "Walker Kessler",
+      "yahooId": "6712",
+      "nbaTeam": "LAL",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 26,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 07:10",
+      "ts": 1798758600.0,
+      "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
+    },
     {
       "player": "Ryan Rollins",
       "yahooId": "6734",
@@ -1580,22 +1572,6 @@
       "updatedAt": "01/01 04:04",
       "ts": 1798747440.0,
       "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
-    },
-    {
-      "player": "Walker Kessler",
-      "yahooId": "6712",
-      "nbaTeam": "LAL",
-      "positions": "C",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 26,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "01/01 03:14",
-      "ts": 1798744440.0,
-      "comment": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports."
     },
     {
       "player": "Zion Williamson",
@@ -1870,6 +1846,38 @@
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
+      "player": "Baba Miller",
+      "yahooId": "10623",
+      "nbaTeam": "LAC",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 295,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 06:32",
+      "ts": 1798756320.0,
+      "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+    },
+    {
+      "player": "Jock Landale",
+      "yahooId": "6614",
+      "nbaTeam": "ATL",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 248,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 06:31",
+      "ts": 1798756260.0,
+      "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+    },
+    {
       "player": "Grant Williams",
       "yahooId": "6210",
       "nbaTeam": "CHA",
@@ -1916,38 +1924,6 @@
       "updatedAt": "01/01 03:18",
       "ts": 1798744680.0,
       "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
-    },
-    {
-      "player": "Jock Landale",
-      "yahooId": "6614",
-      "nbaTeam": "ATL",
-      "positions": "C",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 248,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "01/01 03:14",
-      "ts": 1798744440.0,
-      "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
-    },
-    {
-      "player": "Baba Miller",
-      "yahooId": "10623",
-      "nbaTeam": "LAC",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 295,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": true,
-      "updatedAt": "01/01 02:36",
-      "ts": 1798742160.0,
-      "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
     },
     {
       "player": "Quenton Jackson",
@@ -2606,6 +2582,70 @@
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
     },
     {
+      "player": "Tari Eason",
+      "yahooId": "6707",
+      "nbaTeam": "HOU",
+      "positions": "SG,SF,PF",
+      "owner": "鵝城縣長馬邦德",
+      "teamId": 12,
+      "isAvailable": false,
+      "rank": 81,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 06:58",
+      "ts": 1798757880.0,
+      "comment": "Eason (thigh) is listed as questionable for Friday's game against the Rockets."
+    },
+    {
+      "player": "Cooper Flagg",
+      "yahooId": "10468",
+      "nbaTeam": "DAL",
+      "positions": "SG,SF,PF",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 2,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 06:54",
+      "ts": 1798757640.0,
+      "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
+    },
+    {
+      "player": "Caleb Martin",
+      "yahooId": "6275",
+      "nbaTeam": "DAL",
+      "positions": "SF,PF",
+      "owner": "結束バンド",
+      "teamId": 10,
+      "isAvailable": false,
+      "rank": 132,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 06:50",
+      "ts": 1798757400.0,
+      "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
+    },
+    {
+      "player": "Daniel Gafford",
+      "yahooId": "6226",
+      "nbaTeam": "DAL",
+      "positions": "C",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 83,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 06:48",
+      "ts": 1798757280.0,
+      "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets."
+    },
+    {
       "player": "Alex Sarr",
       "yahooId": "10294",
       "nbaTeam": "WAS",
@@ -2702,22 +2742,6 @@
       "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
     },
     {
-      "player": "Cooper Flagg",
-      "yahooId": "10468",
-      "nbaTeam": "DAL",
-      "positions": "SG,SF,PF",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 2,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "01/01 00:07",
-      "ts": 1798733220.0,
-      "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
-    },
-    {
       "player": "Stephen Curry",
       "yahooId": "4612",
       "nbaTeam": "GSW",
@@ -2750,54 +2774,6 @@
       "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
     },
     {
-      "player": "Kevin Durant",
-      "yahooId": "4244",
-      "nbaTeam": "HOU",
-      "positions": "SG,SF,PF",
-      "owner": "會長Jason🔩",
-      "teamId": 1,
-      "isAvailable": false,
-      "rank": 44,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 13:43",
-      "ts": 1798695780.0,
-      "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
-    },
-    {
-      "player": "Fred VanVleet",
-      "yahooId": "5727",
-      "nbaTeam": "HOU",
-      "positions": "PG",
-      "owner": "我只有七塊錢",
-      "teamId": 8,
-      "isAvailable": false,
-      "rank": 57,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 13:43",
-      "ts": 1798695780.0,
-      "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
-    },
-    {
-      "player": "Tari Eason",
-      "yahooId": "6707",
-      "nbaTeam": "HOU",
-      "positions": "SG,SF,PF",
-      "owner": "鵝城縣長馬邦德",
-      "teamId": 12,
-      "isAvailable": false,
-      "rank": 81,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 13:43",
-      "ts": 1798695780.0,
-      "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
-    },
-    {
       "player": "Jaxson Hayes",
       "yahooId": "6170",
       "nbaTeam": "UTA",
@@ -2828,22 +2804,6 @@
       "updatedAt": "12/31 12:44",
       "ts": 1798692240.0,
       "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix."
-    },
-    {
-      "player": "LeBron James",
-      "yahooId": "3704",
-      "nbaTeam": "PHI",
-      "positions": "SF,PF",
-      "owner": "一哭二鬧三上優雅",
-      "teamId": 7,
-      "isAvailable": false,
-      "rank": 27,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 12:41",
-      "ts": 1798692060.0,
-      "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
     },
     {
       "player": "Joel Embiid",
@@ -3020,6 +2980,22 @@
       "updatedAt": "12/11 03:22",
       "ts": 1796930520.0,
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+    },
+    {
+      "player": "Tobi Lawal",
+      "yahooId": "10601",
+      "nbaTeam": "DAL",
+      "positions": "PF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 460,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 06:56",
+      "ts": 1798757760.0,
+      "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets."
     },
     {
       "player": "Will Riley",
@@ -3278,22 +3254,6 @@
       "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
     },
     {
-      "player": "Tobi Lawal",
-      "yahooId": "10601",
-      "nbaTeam": "DAL",
-      "positions": "PF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 460,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/29 06:58",
-      "ts": 1798498680.0,
-      "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
-    },
-    {
       "player": "Trayce Jackson-Davis",
       "yahooId": "10080",
       "nbaTeam": "TOR",
@@ -3519,6 +3479,16 @@
     }
   ],
   "hoverByPlayer": {
+    "walker kessler": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 07:10",
+        "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
+      },
+      "news": []
+    },
     "ryan rollins": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3537,16 +3507,7 @@
         "updatedAt": "01/01 04:04",
         "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 20:05",
-          "title": "OG Anunoby: Ruled out Thursday",
-          "summary": "Anunoby (left toe sprain) is out for Thursday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/og-anunoby-4121"
-        }
-      ]
+      "news": []
     },
     "jalen brunson": {
       "pregame": {
@@ -3555,16 +3516,6 @@
         "playingToday": true,
         "updatedAt": "01/01 04:04",
         "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
-      },
-      "news": []
-    },
-    "walker kessler": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "01/01 03:14",
-        "comment": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports."
       },
       "news": []
     },
@@ -3738,6 +3689,26 @@
       },
       "news": []
     },
+    "baba miller": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 06:32",
+        "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
+      },
+      "news": []
+    },
+    "jock landale": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 06:31",
+        "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
+      },
+      "news": []
+    },
     "grant williams": {
       "pregame": {
         "status": "Day-To-Day",
@@ -3765,26 +3736,6 @@
         "playingToday": true,
         "updatedAt": "01/01 03:18",
         "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
-      },
-      "news": []
-    },
-    "jock landale": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "01/01 03:14",
-        "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
-      },
-      "news": []
-    },
-    "baba miller": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": true,
-        "updatedAt": "01/01 02:36",
-        "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
       },
       "news": []
     },
@@ -4207,6 +4158,55 @@
       },
       "news": []
     },
+    "tari eason": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 06:58",
+        "comment": "Eason (thigh) is listed as questionable for Friday's game against the Rockets."
+      },
+      "news": []
+    },
+    "cooper flagg": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 06:54",
+        "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 09:33",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
+        }
+      ]
+    },
+    "caleb martin": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 06:50",
+        "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
+      },
+      "news": []
+    },
+    "daniel gafford": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 06:48",
+        "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets."
+      },
+      "news": []
+    },
     "alex sarr": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4215,7 +4215,16 @@
         "updatedAt": "01/01 05:52",
         "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 09:53",
+          "title": "Alex Sarr: Iffy for Friday",
+          "summary": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240"
+        }
+      ]
     },
     "kyshawn george": {
       "pregame": {
@@ -4225,16 +4234,7 @@
         "updatedAt": "01/01 05:49",
         "comment": "George (right groin strain) is out for Friday's game against the Spurs."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 09:50",
-          "title": "Kyshawn George: Ruled out for Friday",
-          "summary": "George (right groin strain) is out for Friday's game against the Spurs. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269"
-        }
-      ]
+      "news": []
     },
     "brandin podziemski": {
       "pregame": {
@@ -4252,14 +4252,6 @@
           "title": "Brandin Podziemski To Have MRI On Left Hip",
           "summary": "Golden State Warriors guard Brandin Podziemski is set to undergo an MRI to determine the extent of his left hip injury. Warriors coach Steve Kerr confirmed the MRI plan postgame after his team defeated the Houston Rockets on Wednesday night. Podziemski was inj",
           "url": "https://basketball.realgm.com/wiretap/289172/Brandin-Podziemski-To-Have-MRI-On-Left-Hip"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 09:40",
-          "title": "Brandin Podziemski: Expected to miss at least two weeks",
-          "summary": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/brandin-podziemski-5889"
         }
       ]
     },
@@ -4292,25 +4284,6 @@
         "comment": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports."
       },
       "news": []
-    },
-    "cooper flagg": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "01/01 00:07",
-        "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
-      },
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 09:33",
-          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
-          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
-          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
-        }
-      ]
     },
     "stephen curry": {
       "pregame": {
@@ -4366,54 +4339,6 @@
         }
       ]
     },
-    "kevin durant": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 13:43",
-        "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/31 14:45",
-          "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
-          "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
-          "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night"
-        }
-      ]
-    },
-    "fred vanvleet": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 13:43",
-        "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
-      },
-      "news": [
-        {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/31 14:45",
-          "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
-          "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
-          "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night"
-        }
-      ]
-    },
-    "tari eason": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 13:43",
-        "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
-      },
-      "news": []
-    },
     "jaxson hayes": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4440,33 +4365,6 @@
           "title": "Jaylen Brown Says He Has To 'Have Teammates Backs Better' After VJ Edgecombe Flagrant Foul",
           "summary": "In the wake of V.J. Edgecombe getting flagrantly fouled by Devin Booker, Philadelphia 76ers wing Jaylen Brown said he needs to stand up for his teammates better in those situations. \"We can't allow teams to just put us on the floor like that, and we don't have",
           "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul"
-        }
-      ]
-    },
-    "lebron james": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 12:41",
-        "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
-      },
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 23:34",
-          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
-          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
-        },
-        {
-          "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/30 20:45",
-          "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
-          "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
-          "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
         }
       ]
     },
@@ -4577,6 +4475,16 @@
         "playingToday": false,
         "updatedAt": "12/11 03:22",
         "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+      },
+      "news": []
+    },
+    "tobi lawal": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 06:56",
+        "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets."
       },
       "news": []
     },
@@ -4772,16 +4680,6 @@
         "playingToday": false,
         "updatedAt": "12/29 07:28",
         "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
-      },
-      "news": []
-    },
-    "tobi lawal": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/29 06:58",
-        "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
       },
       "news": []
     },
@@ -5028,37 +4926,81 @@
         }
       ]
     },
-    "naz reid": {
+    "fred vanvleet": {
       "pregame": null,
       "news": [
         {
-          "category": "news",
-          "source": "Rotowire",
-          "publishedAt": "12/31 20:39",
-          "title": "Naz Reid: Scores 15 points in blowout loss",
-          "summary": "Reid registered 15 points (5-15 FG, 1-5 3Pt, 4-6 FT), eight rebounds, four assists and one block across 40 minutes during Thursday's 115-93 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/naz-reid-4806"
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/31 14:45",
+          "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
+          "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
+          "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night"
         }
       ]
     },
-    "victor wembanyama": {
+    "kevin durant": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "12/31 14:45",
+          "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
+          "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
+          "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night"
+        }
+      ]
+    },
+    "donovan mitchell": {
       "pregame": null,
       "news": [
         {
           "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/31 20:36",
-          "title": "Victor Wembanyama: Drops 31 points in victory",
-          "summary": "Wembanyama finished Thursday's 115-93 win over the Hornets with 31 points (12-23 FG, 3-7 3Pt, 4-5 FT), 13 rebounds, four blocks, three assists and one steal across 28 minutes. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809"
-        },
+          "publishedAt": "12/31 10:43",
+          "title": "Donovan Mitchell: Erupts for season-high 42 points Thursday",
+          "summary": "Mitchell finished Thursday's 135-123 win over the Clippers with 42 points (16-26 FG, 3-9 3Pt, 7-7 FT), three rebounds, nine assists and two steals across 35 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166"
+        }
+      ]
+    },
+    "darius garland": {
+      "pregame": null,
+      "news": [
         {
           "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 03:06",
-          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
-          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
+          "source": "Rotowire",
+          "publishedAt": "12/31 10:34",
+          "title": "Darius Garland: Scores 23 points in return to Cleveland",
+          "summary": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/darius-garland-4749"
+        }
+      ]
+    },
+    "nickeil alexander-walker": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/31 10:27",
+          "title": "Nickeil Alexander-Walker: Drops 32 points in win",
+          "summary": "Alexander-Walker amassed 32 points (10-18 FG, 6-7 3Pt, 6-6 FT), nine assists, five rebounds and one steal across 35 minutes in Thursday's 128-111 win over the Bucks. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765"
+        }
+      ]
+    },
+    "kel'el ware": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/31 10:23",
+          "title": "Kel'el Ware: Logs another double-double in loss",
+          "summary": "Ware finished Thursday's 128-111 loss to the Hawks with 29 points (12-18 FG, 5-6 3Pt), 13 rebounds, four assists, two blocks and one steal across 36 minutes. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275"
         }
       ]
     },
@@ -5088,6 +5030,27 @@
         }
       ]
     },
+    "lebron james": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 23:34",
+          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
+          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
+        },
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/30 20:45",
+          "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
+          "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
+          "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
+        }
+      ]
+    },
     "yaxel lendeborg": {
       "pregame": null,
       "news": [
@@ -5111,6 +5074,19 @@
           "title": "Winners and losers of the Anthony Davis trade: Stephen Curry, the Mavericks and why Warriors are a bit of both",
           "summary": "Meanwhile, the Western Conference just got a whole lot tougher, while AJ Dybantsa and Yaxel Lendeborg get some room to soar",
           "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-winners-losers/"
+        }
+      ]
+    },
+    "victor wembanyama": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 03:06",
+          "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
+          "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
         }
       ]
     },
