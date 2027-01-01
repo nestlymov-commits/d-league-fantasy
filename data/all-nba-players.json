@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02 00:03 (TST)",
-  "rosUpdatedAt": "2027-01-02 00:03 (TST)",
+  "updatedAt": "2027-01-02 03:10 (TST)",
+  "rosUpdatedAt": "2027-01-02 03:10 (TST)",
   "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL + S_PSR ROS)",
   "totalCount": 744,
   "ownedCount": 179,
@@ -238,7 +238,7 @@
       "yahooId": "5007",
       "nbaTeam": "GSW",
       "positions": "PF,C",
-      "status": "Q",
+      "status": null,
       "owner": "會長Jason🔩",
       "teamId": 1,
       "slot": "C",
@@ -791,7 +791,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 3.4,
-      "rosRank": 29,
+      "rosRank": 28,
       "rosGp": 47.5
     },
     {
@@ -1022,7 +1022,7 @@
       "st": 1.3,
       "blk": 0.8,
       "to": 2.3,
-      "rosRank": 34,
+      "rosRank": 35,
       "rosGp": 46.5
     },
     {
@@ -1550,7 +1550,7 @@
       "st": 1.1,
       "blk": 0.2,
       "to": 2.5,
-      "rosRank": 35,
+      "rosRank": 34,
       "rosGp": 45.5
     },
     {
@@ -1624,7 +1624,7 @@
       "yahooId": "10290",
       "nbaTeam": "SAS",
       "positions": "PG,SG,SF",
-      "status": null,
+      "status": "O",
       "owner": "Ball don’t lie",
       "teamId": 2,
       "slot": "SG",
@@ -1649,8 +1649,8 @@
       "st": 1.3,
       "blk": 0.4,
       "to": 2.6,
-      "rosRank": 73,
-      "rosGp": 45.5
+      "rosRank": 79,
+      "rosGp": 44.5
     },
     {
       "player": "Day'Ron Sharpe",
@@ -1798,7 +1798,7 @@
       "availability": "新波瀬輔",
       "rank": 54,
       "preRank": 260,
-      "pctRos": 43,
+      "pctRos": 44,
       "gp": 22,
       "mpg": "27:03",
       "fgm": 4.7,
@@ -1831,7 +1831,7 @@
       "availability": "會長Jason🔩",
       "rank": 55,
       "preRank": 91,
-      "pctRos": 63,
+      "pctRos": 64,
       "gp": 33,
       "mpg": "31:21",
       "fgm": 4.3,
@@ -1847,7 +1847,7 @@
       "st": 1.6,
       "blk": 0.5,
       "to": 0.8,
-      "rosRank": 105,
+      "rosRank": 101,
       "rosGp": 45.5
     },
     {
@@ -1930,7 +1930,7 @@
       "availability": "結束バンド",
       "rank": 58,
       "preRank": 81,
-      "pctRos": 58,
+      "pctRos": 57,
       "gp": 24,
       "mpg": "25:32",
       "fgm": 4.8,
@@ -2342,7 +2342,7 @@
       "st": 1.0,
       "blk": 1.0,
       "to": 1.7,
-      "rosRank": 75,
+      "rosRank": 74,
       "rosGp": 48.5
     },
     {
@@ -2375,7 +2375,7 @@
       "st": 1.0,
       "blk": 0.6,
       "to": 1.8,
-      "rosRank": 86,
+      "rosRank": 85,
       "rosGp": 47.5
     },
     {
@@ -2474,7 +2474,7 @@
       "st": 1.4,
       "blk": 1.0,
       "to": 1.3,
-      "rosRank": 104,
+      "rosRank": 105,
       "rosGp": 48.5
     },
     {
@@ -2540,7 +2540,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 1.8,
-      "rosRank": 77,
+      "rosRank": 78,
       "rosGp": 45.5
     },
     {
@@ -2870,7 +2870,7 @@
       "st": 0.5,
       "blk": 1.0,
       "to": 2.2,
-      "rosRank": 76,
+      "rosRank": 75,
       "rosGp": 48.5
     },
     {
@@ -3002,7 +3002,7 @@
       "st": 0.8,
       "blk": 0.3,
       "to": 2.3,
-      "rosRank": 78,
+      "rosRank": 76,
       "rosGp": 47.5
     },
     {
@@ -3200,7 +3200,7 @@
       "st": 0.5,
       "blk": 2.3,
       "to": 2.1,
-      "rosRank": 152,
+      "rosRank": 153,
       "rosGp": 41.6
     },
     {
@@ -3233,7 +3233,7 @@
       "st": 1.0,
       "blk": 0.8,
       "to": 3.0,
-      "rosRank": 117,
+      "rosRank": 118,
       "rosGp": 47.5
     },
     {
@@ -3365,7 +3365,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 3.8,
-      "rosRank": 79,
+      "rosRank": 77,
       "rosGp": 47.5
     },
     {
@@ -3415,7 +3415,7 @@
       "availability": "Booker能吧",
       "rank": 103,
       "preRank": 109,
-      "pctRos": 77,
+      "pctRos": 78,
       "gp": 29,
       "mpg": "31:14",
       "fgm": 4.5,
@@ -3431,7 +3431,7 @@
       "st": 1.6,
       "blk": 0.8,
       "to": 2.6,
-      "rosRank": 136,
+      "rosRank": 137,
       "rosGp": 48.5
     },
     {
@@ -3464,7 +3464,7 @@
       "st": 0.6,
       "blk": 0.6,
       "to": 2.9,
-      "rosRank": 103,
+      "rosRank": 104,
       "rosGp": 46.5
     },
     {
@@ -3497,7 +3497,7 @@
       "st": 1.0,
       "blk": 0.4,
       "to": 1.1,
-      "rosRank": 137,
+      "rosRank": 136,
       "rosGp": 45.5
     },
     {
@@ -3563,7 +3563,7 @@
       "st": 1.2,
       "blk": 0.9,
       "to": 2.0,
-      "rosRank": 97,
+      "rosRank": 98,
       "rosGp": 45.5
     },
     {
@@ -3613,7 +3613,7 @@
       "availability": "Ball don’t lie",
       "rank": 109,
       "preRank": 133,
-      "pctRos": 53,
+      "pctRos": 54,
       "gp": 33,
       "mpg": "24:01",
       "fgm": 4.6,
@@ -3778,7 +3778,7 @@
       "availability": "一哭二鬧三上優雅",
       "rank": 114,
       "preRank": 98,
-      "pctRos": 58,
+      "pctRos": 57,
       "gp": 28,
       "mpg": "26:08",
       "fgm": 4.8,
@@ -3811,7 +3811,7 @@
       "availability": "我只有七塊錢",
       "rank": 115,
       "preRank": 134,
-      "pctRos": 43,
+      "pctRos": 42,
       "gp": 32,
       "mpg": "26:37",
       "fgm": 4.6,
@@ -3860,7 +3860,7 @@
       "st": 0.9,
       "blk": 1.1,
       "to": 0.8,
-      "rosRank": 203,
+      "rosRank": 202,
       "rosGp": 47.5
     },
     {
@@ -4058,7 +4058,7 @@
       "st": 0.8,
       "blk": 0.8,
       "to": 1.3,
-      "rosRank": 28,
+      "rosRank": 29,
       "rosGp": 48.5
     },
     {
@@ -4157,7 +4157,7 @@
       "st": 0.4,
       "blk": 1.7,
       "to": 1.7,
-      "rosRank": 186,
+      "rosRank": 187,
       "rosGp": 47.5
     },
     {
@@ -4198,7 +4198,7 @@
       "yahooId": "6754",
       "nbaTeam": "SAS",
       "positions": "SF,PF",
-      "status": null,
+      "status": "O",
       "owner": "JANE DOE",
       "teamId": 4,
       "slot": "SF",
@@ -4207,7 +4207,7 @@
       "availability": "JANE DOE",
       "rank": 127,
       "preRank": 153,
-      "pctRos": 33,
+      "pctRos": 32,
       "gp": 36,
       "mpg": "28:53",
       "fgm": 3.5,
@@ -4223,8 +4223,8 @@
       "st": 0.8,
       "blk": 0.5,
       "to": 0.8,
-      "rosRank": 200,
-      "rosGp": 45.5
+      "rosRank": 203,
+      "rosGp": 44.5
     },
     {
       "player": "Jalen Williams",
@@ -4273,7 +4273,7 @@
       "availability": "Safe Chess",
       "rank": 129,
       "preRank": 190,
-      "pctRos": 18,
+      "pctRos": 17,
       "gp": 29,
       "mpg": "23:22",
       "fgm": 3.8,
@@ -4495,7 +4495,7 @@
       "yahooId": "6167",
       "nbaTeam": "LAC",
       "positions": "PG",
-      "status": null,
+      "status": "O",
       "owner": "MARS",
       "teamId": 6,
       "slot": "Util",
@@ -4520,7 +4520,7 @@
       "st": 0.7,
       "blk": 0.2,
       "to": 3.6,
-      "rosRank": 74,
+      "rosRank": 73,
       "rosGp": 48.5
     },
     {
@@ -4553,7 +4553,7 @@
       "st": 1.4,
       "blk": 0.3,
       "to": 0.9,
-      "rosRank": 118,
+      "rosRank": 116,
       "rosGp": 48.5
     },
     {
@@ -4652,7 +4652,7 @@
       "st": 1.1,
       "blk": 0.5,
       "to": 1.9,
-      "rosRank": 153,
+      "rosRank": 152,
       "rosGp": 48.5
     },
     {
@@ -4933,7 +4933,7 @@
       "availability": "FA",
       "rank": 149,
       "preRank": 268,
-      "pctRos": 12,
+      "pctRos": 11,
       "gp": 31,
       "mpg": "19:21",
       "fgm": 3.7,
@@ -5081,7 +5081,7 @@
       "st": 1.2,
       "blk": 0.3,
       "to": 3.0,
-      "rosRank": 98,
+      "rosRank": 97,
       "rosGp": 46.5
     },
     {
@@ -5164,7 +5164,7 @@
       "availability": "FA",
       "rank": 156,
       "preRank": 210,
-      "pctRos": 21,
+      "pctRos": 20,
       "gp": 26,
       "mpg": "25:39",
       "fgm": 5.2,
@@ -5197,7 +5197,7 @@
       "availability": "FA",
       "rank": 157,
       "preRank": 212,
-      "pctRos": 19,
+      "pctRos": 20,
       "gp": 31,
       "mpg": "24:39",
       "fgm": 3.9,
@@ -5213,7 +5213,7 @@
       "st": 1.0,
       "blk": 0.8,
       "to": 0.9,
-      "rosRank": 190,
+      "rosRank": 189,
       "rosGp": 50.5
     },
     {
@@ -5593,7 +5593,7 @@
       "availability": "FA",
       "rank": 169,
       "preRank": 200,
-      "pctRos": 10,
+      "pctRos": 9,
       "gp": 33,
       "mpg": "26:10",
       "fgm": 2.8,
@@ -5659,7 +5659,7 @@
       "availability": "Ball don’t lie",
       "rank": 171,
       "preRank": 300,
-      "pctRos": 20,
+      "pctRos": 19,
       "gp": 32,
       "mpg": "18:24",
       "fgm": 3.9,
@@ -5708,7 +5708,7 @@
       "st": 1.5,
       "blk": 0.9,
       "to": 2.4,
-      "rosRank": 102,
+      "rosRank": 103,
       "rosGp": 48.5
     },
     {
@@ -5774,7 +5774,7 @@
       "st": 1.1,
       "blk": 0.8,
       "to": 1.0,
-      "rosRank": 189,
+      "rosRank": 190,
       "rosGp": 48.5
     },
     {
@@ -5824,7 +5824,7 @@
       "availability": "FA",
       "rank": 176,
       "preRank": 169,
-      "pctRos": 18,
+      "pctRos": 17,
       "gp": 30,
       "mpg": "27:06",
       "fgm": 3.6,
@@ -6022,7 +6022,7 @@
       "availability": "FA",
       "rank": 182,
       "preRank": 186,
-      "pctRos": 14,
+      "pctRos": 16,
       "gp": 27,
       "mpg": "22:22",
       "fgm": 3.8,
@@ -6121,7 +6121,7 @@
       "availability": "FA",
       "rank": 185,
       "preRank": 353,
-      "pctRos": 4,
+      "pctRos": 5,
       "gp": 21,
       "mpg": "17:25",
       "fgm": 2.8,
@@ -6154,7 +6154,7 @@
       "availability": "FA",
       "rank": 186,
       "preRank": 240,
-      "pctRos": 4,
+      "pctRos": 3,
       "gp": 31,
       "mpg": "21:19",
       "fgm": 2.9,
@@ -6170,7 +6170,7 @@
       "st": 0.9,
       "blk": 0.2,
       "to": 0.6,
-      "rosRank": 202,
+      "rosRank": 201,
       "rosGp": 47.5
     },
     {
@@ -6236,7 +6236,7 @@
       "st": 0.4,
       "blk": 1.0,
       "to": 1.2,
-      "rosRank": 201,
+      "rosRank": 200,
       "rosGp": 47.5
     },
     {
@@ -6401,7 +6401,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 1.3,
-      "rosRank": 227,
+      "rosRank": 226,
       "rosGp": 49.5
     },
     {
@@ -6764,7 +6764,7 @@
       "st": 0.5,
       "blk": 0.4,
       "to": 1.4,
-      "rosRank": 187,
+      "rosRank": 186,
       "rosGp": 47.5
     },
     {
@@ -6946,7 +6946,7 @@
       "availability": "Safe Chess",
       "rank": 210,
       "preRank": 215,
-      "pctRos": 23,
+      "pctRos": 22,
       "gp": 29,
       "mpg": "24:31",
       "fgm": 3.8,
@@ -7045,7 +7045,7 @@
       "availability": "FA",
       "rank": 213,
       "preRank": 182,
-      "pctRos": 29,
+      "pctRos": 30,
       "gp": 14,
       "mpg": "18:25",
       "fgm": 4.0,
@@ -7193,7 +7193,7 @@
       "st": 0.8,
       "blk": 0.7,
       "to": 1.2,
-      "rosRank": 101,
+      "rosRank": 102,
       "rosGp": 49.5
     },
     {
@@ -7358,7 +7358,7 @@
       "st": 0.8,
       "blk": 0.8,
       "to": 1.8,
-      "rosRank": 85,
+      "rosRank": 86,
       "rosGp": 47.5
     },
     {
@@ -7738,7 +7738,7 @@
       "availability": "會長Jason🔩",
       "rank": 234,
       "preRank": 196,
-      "pctRos": 24,
+      "pctRos": 25,
       "gp": 32,
       "mpg": "21:46",
       "fgm": 3.1,
@@ -7787,7 +7787,7 @@
       "st": 0.4,
       "blk": 0.6,
       "to": 0.7,
-      "rosRank": 246,
+      "rosRank": 247,
       "rosGp": 47.5
     },
     {
@@ -8035,7 +8035,7 @@
       "availability": "FA",
       "rank": 243,
       "preRank": 277,
-      "pctRos": 5,
+      "pctRos": 4,
       "gp": 33,
       "mpg": "24:56",
       "fgm": 2.6,
@@ -8101,7 +8101,7 @@
       "availability": "Booker能吧",
       "rank": 245,
       "preRank": 282,
-      "pctRos": 12,
+      "pctRos": 11,
       "gp": 27,
       "mpg": "16:28",
       "fgm": 3.7,
@@ -8299,7 +8299,7 @@
       "availability": "FA",
       "rank": 251,
       "preRank": 272,
-      "pctRos": 3,
+      "pctRos": 4,
       "gp": 30,
       "mpg": "16:54",
       "fgm": 2.6,
@@ -8332,7 +8332,7 @@
       "availability": "FA",
       "rank": 252,
       "preRank": 286,
-      "pctRos": 14,
+      "pctRos": 16,
       "gp": 22,
       "mpg": "18:05",
       "fgm": 3.1,
@@ -8728,7 +8728,7 @@
       "availability": "FA",
       "rank": 264,
       "preRank": 296,
-      "pctRos": 2,
+      "pctRos": 3,
       "gp": 29,
       "mpg": "20:47",
       "fgm": 2.5,
@@ -8810,7 +8810,7 @@
       "st": 0.4,
       "blk": 0.9,
       "to": 0.6,
-      "rosRank": 226,
+      "rosRank": 227,
       "rosGp": 47.5
     },
     {
@@ -9058,7 +9058,7 @@
       "availability": "FA",
       "rank": 274,
       "preRank": 308,
-      "pctRos": 7,
+      "pctRos": 8,
       "gp": 35,
       "mpg": "16:49",
       "fgm": 1.9,
@@ -9148,7 +9148,7 @@
       "yahooId": "5317",
       "nbaTeam": "HOU",
       "positions": "PG,SG",
-      "status": null,
+      "status": "Q",
       "owner": "FA",
       "teamId": null,
       "slot": "FA",
@@ -9173,7 +9173,7 @@
       "st": 0.9,
       "blk": 0.4,
       "to": 1.8,
-      "rosRank": 209,
+      "rosRank": 208,
       "rosGp": 48.5
     },
     {
@@ -9355,7 +9355,7 @@
       "availability": "FA",
       "rank": 283,
       "preRank": 389,
-      "pctRos": 5,
+      "pctRos": 6,
       "gp": 12,
       "mpg": "15:04",
       "fgm": 2.8,
@@ -9470,7 +9470,7 @@
       "st": 0.2,
       "blk": 0.5,
       "to": 0.3,
-      "rosRank": 247,
+      "rosRank": 246,
       "rosGp": 45.5
     },
     {
@@ -9544,7 +9544,7 @@
       "yahooId": "10623",
       "nbaTeam": "LAC",
       "positions": "PF",
-      "status": "Q",
+      "status": "O",
       "owner": "FA",
       "teamId": null,
       "slot": "FA",
@@ -10510,7 +10510,7 @@
       "availability": "FA",
       "rank": 318,
       "preRank": 275,
-      "pctRos": 22,
+      "pctRos": 21,
       "gp": 3,
       "mpg": "23:00",
       "fgm": 2.7,
@@ -10906,7 +10906,7 @@
       "availability": "FA",
       "rank": 330,
       "preRank": 246,
-      "pctRos": 2,
+      "pctRos": 3,
       "gp": 31,
       "mpg": "19:11",
       "fgm": 3.1,
@@ -23627,7 +23627,7 @@
       "st": null,
       "blk": null,
       "to": null,
-      "rosRank": 116,
+      "rosRank": 117,
       "rosGp": 41.6
     },
     {
@@ -23990,7 +23990,7 @@
       "st": null,
       "blk": null,
       "to": null,
-      "rosRank": 208,
+      "rosRank": 209,
       "rosGp": 48.5
     },
     {

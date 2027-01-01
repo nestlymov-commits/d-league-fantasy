@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 00:03 (TST)",
+  "updatedAt": "2027-01-02 03:10 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -100,6 +100,13 @@
       "teamName": "Ball don’t lie",
       "outInStarter": [
         {
+          "slot": "SG",
+          "player": "Stephon Castle",
+          "yahooId": "10290",
+          "nbaTeam": "SAS",
+          "status": "O"
+        },
+        {
           "slot": "UTIL",
           "player": "Walker Kessler",
           "yahooId": "6712",
@@ -140,7 +147,15 @@
     {
       "teamId": 4,
       "teamName": "JANE DOE",
-      "outInStarter": [],
+      "outInStarter": [
+        {
+          "slot": "SF",
+          "player": "Julian Champagnie",
+          "yahooId": "6754",
+          "nbaTeam": "SAS",
+          "status": "O"
+        }
+      ],
       "benchedActive": [
         {
           "player": "Luka Dončić",
@@ -186,7 +201,15 @@
     {
       "teamId": 6,
       "teamName": "MARS",
-      "outInStarter": [],
+      "outInStarter": [
+        {
+          "slot": "UTIL",
+          "player": "Darius Garland",
+          "yahooId": "6167",
+          "nbaTeam": "LAC",
+          "status": "O"
+        }
+      ],
       "benchedActive": [
         {
           "player": "Peyton Watson",

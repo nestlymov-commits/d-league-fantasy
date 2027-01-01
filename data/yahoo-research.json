@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 00:03 (TST)",
+  "updatedAt": "2027-01-02 03:10 (TST)",
   "source": "Yahoo Fantasy Public /research (Platform-Wide)",
   "hotAdds": [
     {
@@ -8,10 +8,10 @@
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": null,
-      "pctRos": 14,
-      "pctStart": 13,
-      "adds": 6190,
-      "total": 6222
+      "pctRos": 16,
+      "pctStart": 16,
+      "adds": 9215,
+      "total": 9258
     },
     {
       "player": "Naji Marshall",
@@ -19,10 +19,10 @@
       "nbaTeam": "DAL",
       "positions": "SG,SF,PF",
       "status": null,
-      "pctRos": 14,
-      "pctStart": 13,
-      "adds": 3685,
-      "total": 3721
+      "pctRos": 16,
+      "pctStart": 14,
+      "adds": 5256,
+      "total": 5311
     },
     {
       "player": "Zaccharie Risacher",
@@ -30,10 +30,10 @@
       "nbaTeam": "DAL",
       "positions": "SF,PF",
       "status": null,
-      "pctRos": 19,
-      "pctStart": 17,
-      "adds": 2039,
-      "total": 2070
+      "pctRos": 20,
+      "pctStart": 18,
+      "adds": 2922,
+      "total": 2972
     },
     {
       "player": "Y. Konan Niederhäuser",
@@ -41,10 +41,10 @@
       "nbaTeam": "LAC",
       "positions": "C",
       "status": null,
-      "pctRos": 5,
-      "pctStart": 4,
-      "adds": 1860,
-      "total": 1875
+      "pctRos": 6,
+      "pctStart": 5,
+      "adds": 2775,
+      "total": 2793
     },
     {
       "player": "Kevin Porter Jr.",
@@ -52,56 +52,56 @@
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
-      "pctRos": 29,
-      "pctStart": 25,
-      "adds": 1570,
-      "total": 1632
+      "pctRos": 30,
+      "pctStart": 26,
+      "adds": 2625,
+      "total": 2706
     }
   ],
   "tradeMarket": [
     {
-      "sideA": "Dejounte Murray PHX - PG,SG",
-      "sideB": "Mikal Bridges NYK - SF,PF",
+      "sideA": "Donovan Clingan POR - C",
+      "sideB": "Stephon Castle SAS - PG,SG,SF",
       "date": "Jan 1",
       "playerIds": [
-        "5660",
-        "6021"
+        "10285",
+        "10290"
+      ]
+    },
+    {
+      "sideA": "Brook Lopez LAC - C",
+      "sideB": "Tre Jones CHI - PG,SG",
+      "date": "Jan 1",
+      "playerIds": [
+        "4472",
+        "6433"
       ]
     },
     {
       "sideA": "Isaiah Hartenstein OKC - PF,C",
-      "sideB": "Rudy Gobert MIN - C",
+      "sideB": "Matas Buzelis CHI - SF,PF",
       "date": "Jan 1",
       "playerIds": [
         "5856",
-        "5197"
+        "10265"
       ]
     },
     {
-      "sideA": "Matisse Thybulle LAL - SG,SF",
-      "sideB": "Julian Champagnie SAS - SF,PF",
+      "sideA": "Duncan Robinson DET - SG,SF",
+      "sideB": "Morez Johnson Jr. DAL - PF,C",
       "date": "Jan 1",
       "playerIds": [
-        "6208",
-        "6754"
+        "6073",
+        "10572"
       ]
     },
     {
-      "sideA": "Kevin Porter Jr. ORL - PG,SG",
-      "sideB": "Caleb Wilson CHI - PF",
+      "sideA": "Aaron Gordon LAC - PF,C",
+      "sideB": "Collin Murray-Boyles TOR - PF,C",
       "date": "Jan 1",
       "playerIds": [
-        "6218",
-        "10595"
-      ]
-    },
-    {
-      "sideA": "Jalen Smith CHI - PF,C",
-      "sideB": "Aaron Wiggins ATL - SG,SF",
-      "date": "Jan 1",
-      "playerIds": [
-        "6402",
-        "6597"
+        "5295",
+        "10443"
       ]
     }
   ],
@@ -127,7 +127,7 @@
       "yahooId": "5007",
       "nbaTeam": "GSW",
       "positions": "PF,C",
-      "status": "Q",
+      "status": null,
       "pct": 16.4
     },
     {

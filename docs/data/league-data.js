@@ -9,7 +9,7 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-02 02:16 (TST)",
+    "lastUpdated": "2027-01-02 03:10 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
     "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-02 02:16 (TST)",
     "matchupsUpdatedAt": "2027-01-02 02:16 (TST)"
@@ -198,7 +198,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6754",
           "nbaTeam": "SAS",
           "positions": "SF,PF",
-          "status": null,
+          "status": "O",
           "isKeeper": false,
           "rank": 127,
           "preRank": 153,
@@ -2007,7 +2007,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "10290",
           "nbaTeam": "SAS",
           "positions": "PG,SG,SF",
-          "status": null,
+          "status": "O",
           "isKeeper": false,
           "rank": 49,
           "preRank": 63,
@@ -2799,7 +2799,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "5007",
           "nbaTeam": "GSW",
           "positions": "PF,C",
-          "status": "Q",
+          "status": null,
           "isKeeper": false,
           "rank": 7,
           "preRank": 9,
@@ -5990,7 +5990,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6167",
           "nbaTeam": "LAC",
           "positions": "PG",
-          "status": null,
+          "status": "O",
           "isKeeper": false,
           "rank": 136,
           "preRank": 113,
@@ -10646,7 +10646,7 @@ window.__DLEAGUE_DATA__ = {
     }
   ],
   "faPool": {
-    "updatedAt": "2027-01-02 00:03 (TST)",
+    "updatedAt": "2027-01-02 03:10 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -10865,7 +10865,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 149,
-        "pctRos": 12,
+        "pctRos": 11,
         "fgm": 3.7,
         "fga": 7.8,
         "fgPct": 0.479,
@@ -10888,7 +10888,7 @@ window.__DLEAGUE_DATA__ = {
         "status": "O",
         "availability": "FA",
         "rank": 156,
-        "pctRos": 21,
+        "pctRos": 20,
         "fgm": 5.2,
         "fga": 11.8,
         "fgPct": 0.438,
@@ -10911,7 +10911,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 157,
-        "pctRos": 19,
+        "pctRos": 20,
         "fgm": 3.9,
         "fga": 8.1,
         "fgPct": 0.484,
@@ -11049,7 +11049,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 169,
-        "pctRos": 10,
+        "pctRos": 9,
         "fgm": 2.8,
         "fga": 5.9,
         "fgPct": 0.469,
@@ -11118,7 +11118,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 176,
-        "pctRos": 18,
+        "pctRos": 17,
         "fgm": 3.6,
         "fga": 7.2,
         "fgPct": 0.505,
@@ -11210,7 +11210,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 182,
-        "pctRos": 14,
+        "pctRos": 16,
         "fgm": 3.8,
         "fga": 8.2,
         "fgPct": 0.459,
@@ -11279,7 +11279,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 185,
-        "pctRos": 4,
+        "pctRos": 5,
         "fgm": 2.8,
         "fga": 4.1,
         "fgPct": 0.678,
@@ -11302,7 +11302,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 186,
-        "pctRos": 4,
+        "pctRos": 3,
         "fgm": 2.9,
         "fga": 5.8,
         "fgPct": 0.497,
@@ -11716,7 +11716,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 213,
-        "pctRos": 29,
+        "pctRos": 30,
         "fgm": 4.0,
         "fga": 8.4,
         "fgPct": 0.479,
@@ -12268,7 +12268,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 243,
-        "pctRos": 5,
+        "pctRos": 4,
         "fgm": 2.6,
         "fga": 5.8,
         "fgPct": 0.458,
@@ -14324,6 +14324,13 @@ window.__DLEAGUE_DATA__ = {
       "teamName": "Ball don’t lie",
       "outInStarter": [
         {
+          "slot": "SG",
+          "player": "Stephon Castle",
+          "yahooId": "10290",
+          "nbaTeam": "SAS",
+          "status": "O"
+        },
+        {
           "slot": "UTIL",
           "player": "Walker Kessler",
           "yahooId": "6712",
@@ -14364,7 +14371,15 @@ window.__DLEAGUE_DATA__ = {
     {
       "teamId": 4,
       "teamName": "JANE DOE",
-      "outInStarter": [],
+      "outInStarter": [
+        {
+          "slot": "SF",
+          "player": "Julian Champagnie",
+          "yahooId": "6754",
+          "nbaTeam": "SAS",
+          "status": "O"
+        }
+      ],
       "benchedActive": [
         {
           "player": "Luka Dončić",
@@ -14410,7 +14425,15 @@ window.__DLEAGUE_DATA__ = {
     {
       "teamId": 6,
       "teamName": "MARS",
-      "outInStarter": [],
+      "outInStarter": [
+        {
+          "slot": "UTIL",
+          "player": "Darius Garland",
+          "yahooId": "6167",
+          "nbaTeam": "LAC",
+          "status": "O"
+        }
+      ],
       "benchedActive": [
         {
           "player": "Peyton Watson",
