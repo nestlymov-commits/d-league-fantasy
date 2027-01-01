@@ -1,15 +1,82 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 14:10 (TST)",
+  "updatedAt": "2027-01-01 15:28 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 27,
-  "faHits": 6,
+  "rosteredHits": 26,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Wizards Waive Anthony Gill, Tristan Vukcevic To Complete Anthony Davis Trade",
+      "summary": "The Washington Wizards waived Anthony Gill and Tristan Vukcevic on Thursday to officially complete the deal involving Draymond Green and Anthony Davis . The Wizards were given a Thursday deadline to try to reroute Green, but were unsuccessful. The Wizards are ",
+      "url": "https://basketball.realgm.com/wiretap/289178/Wizards-Waive-Anthony-Gill-Tristan-Vukcevic-To-Complete-Anthony-Davis-Trade",
+      "publishedAt": "01/01 14:24",
+      "ts": 1798784672.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Tristan Vukcevic",
+          "status": "fa",
+          "rank": 720
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        },
+        {
+          "player": "Anthony Gill",
+          "status": "fa",
+          "rank": 489
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Wizards Not Expected To Buy Out Draymond Green",
+      "summary": "The Washington Wizards are not expected to buy out Draymond Green, according to The Athletic. The Wizards still can attempt to trade Green before the deadline, although he cannot be aggregated with other players in a deal. The Wizards have given Green permissi",
+      "url": "https://basketball.realgm.com/wiretap/289177/Wizards-Not-Expected-To-Buy-Out-Draymond-Green",
+      "publishedAt": "01/01 14:19",
+      "ts": 1798784342.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Warriors To Retire Draymond Green's No. 23 Jersey",
+      "summary": "The Golden State Warriors will retire Draymond Green's No. 23 jersey, majority owner Joe Lacob said on Thursday. \"I'll be forever grateful for his contributions,\" Lacob said. \"We look forward to the day his No. 23 is raised to the rafters at Chase Center and, ",
+      "url": "https://basketball.realgm.com/wiretap/289176/Warriors-To-Retire-Draymond-Greens-No-23-Jersey",
+      "publishedAt": "01/01 13:49",
+      "ts": 1798782555.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "CBS Sports",
       "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
@@ -550,64 +617,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Karim Lopez To Undergo Hamstring Surgery",
-      "summary": "Memphis Grizzlies rookie forward Karim Lopez is set to undergo hamstring surgery. A timeline for Lopez to return will be determined after the surgery. Lopez was injured in a G League game on December 9. He's attempted to rehab the injury since, but surgery was",
-      "url": "https://basketball.realgm.com/wiretap/289158/Karim-Lopez-To-Undergo-Hamstring-Surgery",
-      "publishedAt": "12/30 21:42",
-      "ts": 1798638171.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Karim Lopez",
-          "status": "fa",
-          "rank": 441
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Warriors Felt Anthony Davis' Price Had Dropped Enough To Make Trade Now",
-      "summary": "Mike Dunleavy Jr. and the Golden State Warriors traded for Anthony Davis now because they believed the Washington Wizards' asking price had fallen far enough and their own struggles called for a move, team sources told ESPN's Anthony Slater. The Warriors have ",
-      "url": "https://basketball.realgm.com/wiretap/289157/Warriors-Felt-Anthony-Davis-Price-Had-Dropped-Enough-To-Make-Trade-Now",
-      "publishedAt": "12/30 21:11",
-      "ts": 1798636264.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
-      "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
-      "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team",
-      "publishedAt": "12/30 20:45",
-      "ts": 1798634729.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        },
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
         }
       ],
       "scope": "rostered"
