@@ -26,13 +26,14 @@
     const rawPicks = (draftResults && Array.isArray(draftResults.picks)) ? draftResults.picks : [];
     const safeTeams = Array.isArray(teams) ? teams : [];
     const numTeams = safeTeams.length || 12;
-    const isAuction = rawPicks.some((p) => p && p.cost != null && Number.isFinite(Number(p.cost)));
+    const hasValidCost = (v) => v != null && String(v).trim() !== "" && Number.isFinite(Number(v));
+    const isAuction = rawPicks.some((p) => p && hasValidCost(p.cost));
 
     // Build Auction cost-based expected rank (highest price -> expected rank 1)
     const costRankByIdx = new Map();
     if (isAuction) {
       rawPicks
-        .map((pk, idx) => ({ idx, cost: Number(pk?.cost) }))
+        .map((pk, idx) => ({ idx, cost: hasValidCost(pk?.cost) ? Number(pk.cost) : NaN }))
         .filter((x) => Number.isFinite(x.cost))
         .sort((a, b) => b.cost - a.cost)
         .forEach((x, rankIdx) => {
@@ -40,30 +41,31 @@
         });
     }
 
-    // Build current owner lookup & rank lookup from teams + allPlayers
+    // Build current owner lookup & rank lookup (prefer league roster ranks, fallback to allPlayers)
     const ownerByYid = new Map();
     const ownerByName = new Map();
     const rankByYid = new Map();
     const rankByName = new Map();
 
-    for (const p of ((allPlayers && Array.isArray(allPlayers.players)) ? allPlayers.players : [])) {
-      const r = Number(p.rank);
-      if (Number.isFinite(r) && r > 0) {
-        if (p.yahooId) rankByYid.set(String(p.yahooId), r);
-        rankByName.set(String(p.player || "").toLowerCase(), r);
-      }
-    }
-
     for (const t of safeTeams) {
       for (const p of (t.roster || [])) {
         const key = String(p.player || "").toLowerCase();
         if (p.yahooId) ownerByYid.set(String(p.yahooId), { teamId: t.id, teamName: t.name });
-        ownerByName.set(key, { teamId: t.id, teamName: t.name });
+        if (key) ownerByName.set(key, { teamId: t.id, teamName: t.name });
         const r = Number(p.rank);
         if (Number.isFinite(r) && r > 0) {
-          if (p.yahooId && !rankByYid.has(String(p.yahooId))) rankByYid.set(String(p.yahooId), r);
-          if (!rankByName.has(key)) rankByName.set(key, r);
+          if (p.yahooId) rankByYid.set(String(p.yahooId), r);
+          if (key) rankByName.set(key, r);
         }
+      }
+    }
+
+    for (const p of ((allPlayers && Array.isArray(allPlayers.players)) ? allPlayers.players : [])) {
+      const key = String(p.player || "").toLowerCase();
+      const r = Number(p.rank);
+      if (Number.isFinite(r) && r > 0) {
+        if (p.yahooId && !rankByYid.has(String(p.yahooId))) rankByYid.set(String(p.yahooId), r);
+        if (key && !rankByName.has(key)) rankByName.set(key, r);
       }
     }
 
@@ -86,7 +88,7 @@
         }
       }
 
-      const costNum = (pk?.cost != null && Number.isFinite(Number(pk.cost))) ? Number(pk.cost) : null;
+      const costNum = hasValidCost(pk?.cost) ? Number(pk.cost) : null;
       return {
         ...pk,
         player: nameStr,
