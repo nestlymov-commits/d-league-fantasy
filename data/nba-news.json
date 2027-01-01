@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 05:54 (TST)",
+  "updatedAt": "2027-01-02 06:48 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -131,6 +131,42 @@
       "scope": "fa"
     },
     {
+      "source": "Rotowire",
+      "title": "Karl-Anthony Towns: Dominates with 24 points, 20 boards",
+      "summary": "Towns totaled 24 points (6-13 FG, 1-2 3Pt, 11-11 FT), 20 rebounds, three assists, two blocks and two steals across 32 minutes during Thursday's 121-102 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+      "publishedAt": "01/01 10:31",
+      "ts": 1798770660.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Karl-Anthony Towns",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Brunson: Scores 24 despite shooting struggles",
+      "summary": "Brunson finished Thursday's 121-102 loss to the Suns with 24 points (8-23 FG, 1-5 3Pt, 7-9 FT), two rebounds, six assists and one block across 37 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
+      "publishedAt": "01/01 10:28",
+      "ts": 1798770480.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Brunson",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "CBS Sports",
       "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
       "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
@@ -149,6 +185,24 @@
           "player": "Draymond Green",
           "status": "fa",
           "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Devin Booker: Torches Knicks for 37 points",
+      "summary": "Booker supplied 37 points (12-24 FG, 2-7 3Pt, 11-12 FT), six rebounds and nine assists over 37 minutes during Thursday's 121-102 win over the Knicks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
+      "publishedAt": "01/01 09:57",
+      "ts": 1798768620.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Devin Booker",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -185,60 +239,6 @@
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Shai Gilgeous-Alexander: Erupts for second straight 40-point game",
-      "summary": "Gilgeous-Alexander recorded 40 points (12-30 FG, 2-7 3Pt, 14-16 FT), two rebounds, seven assists and one steal over 37 minutes during Thursday's 114-109 win over Miami. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
-      "publishedAt": "01/01 09:35",
-      "ts": 1798767300.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Shai Gilgeous-Alexander",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Bam Adebayo: Registers 18 points in narrow loss",
-      "summary": "Adebayo finished Thursday's 114-109 loss to Oklahoma City with 18 points (7-17 FG, 2-5 3Pt, 2-2 FT), six rebounds and three assists over 37 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/bam-adebayo-4153",
-      "publishedAt": "01/01 09:32",
-      "ts": 1798767120.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Bam Adebayo",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Giannis Antetokounmpo: Flirts with triple-double in loss",
-      "summary": "Antetokounmpo accumulated 27 points (8-18 FG, 1-2 3Pt, 10-16 FT), 13 rebounds, eight assists and one block across 33 minutes during Thursday's 114-109 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
-      "publishedAt": "01/01 09:30",
-      "ts": 1798767000.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Giannis Antetokounmpo",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
