@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 05:55 (TST)",
+  "updatedAt": "2027-01-01 09:30 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -83,6 +83,20 @@
   ],
   "startingLineupAlerts": [
     {
+      "teamId": 2,
+      "teamName": "Ball don’t lie",
+      "outInStarter": [
+        {
+          "slot": "UTIL",
+          "player": "Walker Kessler",
+          "yahooId": "6712",
+          "nbaTeam": "LAL",
+          "status": "O"
+        }
+      ],
+      "benchedActive": []
+    },
+    {
       "teamId": 3,
       "teamName": "Booker能吧",
       "outInStarter": [
@@ -143,6 +157,13 @@
       "outInStarter": [
         {
           "slot": "UTIL",
+          "player": "Dejounte Murray",
+          "yahooId": "5660",
+          "nbaTeam": "PHX",
+          "status": "O"
+        },
+        {
+          "slot": "UTIL",
           "player": "Rui Hachimura",
           "yahooId": "6171",
           "nbaTeam": "DEN",
@@ -174,6 +195,13 @@
       "teamId": 9,
       "teamName": "新波瀬輔",
       "outInStarter": [
+        {
+          "slot": "SF",
+          "player": "Michael Porter Jr.",
+          "yahooId": "6025",
+          "nbaTeam": "NOP",
+          "status": "O"
+        },
         {
           "slot": "PF",
           "player": "Zion Williamson",

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-01 08:58 (TST)",
+  "updatedAt": "2027-01-01 09:32 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
   "slateProgress": {
     "total": 9,
-    "finished": 5,
-    "live": 1,
-    "upcoming": 3,
-    "label": "12/31 GAMES · 5 完賽 · 1 進行中 / 共 9 場"
+    "finished": 6,
+    "live": 2,
+    "upcoming": 1,
+    "label": "12/31 GAMES · 6 完賽 · 2 進行中 / 共 9 場"
   },
   "playingTeams": [
     "ATL",
@@ -96,10 +96,10 @@
       "away": "BKN",
       "home": "SAC",
       "tipoffTst": "01/01 07:00",
-      "state": "in",
-      "detail": "10:11 - 4th",
-      "awayScore": "101",
-      "homeScore": "81",
+      "state": "post",
+      "detail": "Final",
+      "awayScore": "129",
+      "homeScore": "105",
       "ts": 1798758000.0,
       "gameEnv": null
     },
@@ -108,36 +108,24 @@
       "away": "LAL",
       "home": "NOP",
       "tipoffTst": "01/01 09:00",
-      "state": "pre",
-      "detail": "12/31 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "2:15 - 1st",
+      "awayScore": "30",
+      "homeScore": "26",
       "ts": 1798765200.0,
-      "gameEnv": {
-        "overUnder": 226.5,
-        "spread": 11.5,
-        "absSpread": 11.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910233",
       "away": "MIA",
       "home": "OKC",
       "tipoffTst": "01/01 09:00",
-      "state": "pre",
-      "detail": "12/31 - 8:00 PM EST",
-      "awayScore": null,
-      "homeScore": null,
+      "state": "in",
+      "detail": "2:56 - 1st",
+      "awayScore": "15",
+      "homeScore": "21",
       "ts": 1798765200.0,
-      "gameEnv": {
-        "overUnder": 224.5,
-        "spread": -2.5,
-        "absSpread": 2.5,
-        "paceTier": "normal",
-        "blowoutRisk": false
-      }
+      "gameEnv": null
     },
     {
       "id": "401910234",
@@ -150,7 +138,7 @@
       "homeScore": null,
       "ts": 1798768800.0,
       "gameEnv": {
-        "overUnder": 214.5,
+        "overUnder": 215.5,
         "spread": 1.5,
         "absSpread": 1.5,
         "paceTier": "low",
@@ -159,46 +147,10 @@
     }
   ],
   "teamGameEnv": {
-    "LAL": {
-      "opponent": "NOP",
-      "isHome": false,
-      "overUnder": 226.5,
-      "spread": 11.5,
-      "absSpread": 11.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "NOP": {
-      "opponent": "LAL",
-      "isHome": true,
-      "overUnder": 226.5,
-      "spread": 11.5,
-      "absSpread": 11.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "MIA": {
-      "opponent": "OKC",
-      "isHome": false,
-      "overUnder": 224.5,
-      "spread": -2.5,
-      "absSpread": 2.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
-    "OKC": {
-      "opponent": "MIA",
-      "isHome": true,
-      "overUnder": 224.5,
-      "spread": -2.5,
-      "absSpread": 2.5,
-      "paceTier": "normal",
-      "blowoutRisk": false
-    },
     "NYK": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 214.5,
+      "overUnder": 215.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "low",
@@ -207,7 +159,7 @@
     "PHX": {
       "opponent": "NYK",
       "isHome": true,
-      "overUnder": 214.5,
+      "overUnder": 215.5,
       "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "low",
@@ -710,13 +662,13 @@
       "PF": [
         "Giannis Antetokounmpo",
         "Nikola Jović",
-        "Bobby Portis",
+        "Bobby Portis Jr.",
         "Andrew Wiggins",
         "Simone Fontecchio"
       ],
       "C": [
         "Bam Adebayo",
-        "Bobby Portis",
+        "Bobby Portis Jr.",
         "Nikola Jović",
         "Nick Richards",
         "Vladislav Goldin"
@@ -1500,31 +1452,15 @@
     ]
   },
   "summary": {
-    "totalInjuries": 127,
-    "playingTodayInjuries": 68,
-    "playingTodayRostered": 22,
-    "hoverIndexedPlayers": 144,
+    "totalInjuries": 125,
+    "playingTodayInjuries": 66,
+    "playingTodayRostered": 20,
+    "hoverIndexedPlayers": 143,
     "lastNightGames": 6,
     "depthChartsCount": 26,
-    "oddsGamesCount": 3
+    "oddsGamesCount": 1
   },
   "injuries": [
-    {
-      "player": "Domantas Sabonis",
-      "yahooId": "5642",
-      "nbaTeam": "SAC",
-      "positions": "PF,C",
-      "owner": "謙卑的鐵匠",
-      "teamId": 11,
-      "isAvailable": false,
-      "rank": 89,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "01/01 08:53",
-      "ts": 1798764780.0,
-      "comment": "Sabonis racked up five points (2-10 FG, 1-2 FT), 11 rebounds and two assists over 20 minutes during Tuesday's 128-85 loss to the 76ers."
-    },
     {
       "player": "Dejounte Murray",
       "yahooId": "5660",
@@ -1534,12 +1470,12 @@
       "teamId": 7,
       "isAvailable": false,
       "rank": 181,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
+      "status": "Out",
+      "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "01/01 08:26",
-      "ts": 1798763160.0,
-      "comment": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks."
+      "updatedAt": "01/01 09:13",
+      "ts": 1798765980.0,
+      "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
     },
     {
       "player": "Michael Porter Jr.",
@@ -1620,22 +1556,6 @@
       "updatedAt": "01/01 03:09",
       "ts": 1798744140.0,
       "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
-    },
-    {
-      "player": "Saddiq Bey",
-      "yahooId": "6411",
-      "nbaTeam": "NOP",
-      "positions": "SF,PF",
-      "owner": "JANE DOE",
-      "teamId": 4,
-      "isAvailable": false,
-      "rank": 91,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "01/01 03:06",
-      "ts": 1798743960.0,
-      "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
     },
     {
       "player": "Chet Holmgren",
@@ -3543,25 +3463,24 @@
     }
   ],
   "hoverByPlayer": {
-    "domantas sabonis": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "01/01 08:53",
-        "comment": "Sabonis racked up five points (2-10 FG, 1-2 FT), 11 rebounds and two assists over 20 minutes during Tuesday's 128-85 loss to the 76ers."
-      },
-      "news": []
-    },
     "dejounte murray": {
       "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
+        "status": "Out",
+        "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "01/01 08:26",
-        "comment": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks."
+        "updatedAt": "01/01 09:13",
+        "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
       },
-      "news": []
+      "news": [
+        {
+          "category": "injury",
+          "source": "Rotowire",
+          "publishedAt": "12/31 13:14",
+          "title": "Dejounte Murray: Ruled out versus Knicks",
+          "summary": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856"
+        }
+      ]
     },
     "michael porter jr.": {
       "pregame": {
@@ -3581,16 +3500,7 @@
         "updatedAt": "01/01 07:10",
         "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
       },
-      "news": [
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 11:10",
-          "title": "Walker Kessler: Won't play Thursday",
-          "summary": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644"
-        }
-      ]
+      "news": []
     },
     "ryan rollins": {
       "pregame": {
@@ -3619,16 +3529,6 @@
         "playingToday": true,
         "updatedAt": "01/01 03:09",
         "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
-      },
-      "news": []
-    },
-    "saddiq bey": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "01/01 03:06",
-        "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
       },
       "news": []
     },
@@ -4306,14 +4206,6 @@
           "title": "Jaylen Brown Says He Has To 'Have Teammates Backs Better' After VJ Edgecombe Flagrant Foul",
           "summary": "In the wake of V.J. Edgecombe getting flagrantly fouled by Devin Booker, Philadelphia 76ers wing Jaylen Brown said he needs to stand up for his teammates better in those situations. \"We can't allow teams to just put us on the floor like that, and we don't have",
           "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul"
-        },
-        {
-          "category": "injury",
-          "source": "Rotowire",
-          "publishedAt": "12/31 11:09",
-          "title": "VJ Edgecombe: Iffy for Friday",
-          "summary": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550"
         }
       ]
     },
@@ -4398,6 +4290,14 @@
         {
           "category": "injury",
           "source": "RealGM",
+          "publishedAt": "01/01 07:34",
+          "title": "Brandin Podziemski Out At Least Two Weeks With Oblique Strain",
+          "summary": "Brandin Podziemski will miss at least two weeks with an oblique strain. The Golden State Warriors guard was injured in the fourth quarter of Wednesday's 106-105 win over the Houston Rockets. Podziemski was hurt when he collided with Amen Thompson while trying ",
+          "url": "https://basketball.realgm.com/wiretap/289175/Brandin-Podziemski-Out-At-Least-Two-Weeks-With-Oblique-Strain"
+        },
+        {
+          "category": "injury",
+          "source": "RealGM",
           "publishedAt": "12/31 22:55",
           "title": "Brandin Podziemski To Have MRI On Left Hip",
           "summary": "Golden State Warriors guard Brandin Podziemski is set to undergo an MRI to determine the extent of his left hip injury. Warriors coach Steve Kerr confirmed the MRI plan postgame after his team defeated the Houston Rockets on Wednesday night. Podziemski was inj",
@@ -4474,18 +4374,18 @@
         {
           "category": "transaction",
           "source": "CBS Sports",
-          "publishedAt": "01/01 07:28",
+          "publishedAt": "01/01 08:54",
           "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
           "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
           "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/"
         },
         {
-          "category": "news",
-          "source": "RealGM",
-          "publishedAt": "12/31 14:26",
-          "title": "Anthony Davis Expected To Make Warriors Debut On Saturday",
-          "summary": "Anthony Davis is aiming to make his debut for the Golden State Warriors on Saturday against the Brooklyn Nets. With the Wizards given a Thursday deadline to expand the original deal , Davis will be able to practice with the Warriors on Friday. Davis has alread",
-          "url": "https://basketball.realgm.com/wiretap/289164/Anthony-Davis-Expected-To-Make-Warriors-Debut-On-Saturday"
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "01/01 08:51",
+          "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+          "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/"
         }
       ]
     },
@@ -4621,18 +4521,18 @@
         {
           "category": "transaction",
           "source": "CBS Sports",
-          "publishedAt": "01/01 07:28",
+          "publishedAt": "01/01 08:54",
           "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
           "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
           "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/"
         },
         {
           "category": "transaction",
-          "source": "RealGM",
-          "publishedAt": "12/31 14:32",
-          "title": "Suns Not Interested In Draymond Green If Bought Out By Wizards",
-          "summary": "The Phoenix Suns wouldn't be interested in signing Draymond Green if he were to get bought out by the Washington Wizards, according to Duane Rankin of The Arizona Republic. Green is expected to receive interest from several teams , including the Lakers, Piston",
-          "url": "https://basketball.realgm.com/wiretap/289165/Suns-Not-Interested-In-Draymond-Green-If-Bought-Out-By-Wizards"
+          "source": "CBS Sports",
+          "publishedAt": "01/01 08:51",
+          "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+          "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
+          "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/"
         }
       ]
     },
@@ -4665,6 +4565,14 @@
         "comment": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN."
       },
       "news": [
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "01/01 07:30",
+          "title": "Kristaps Porzingis, Wizards Nearing Buyout Of $20M Contract",
+          "summary": "Kristaps Porzingis and the Washington Wizards are expected to finalize a contract buyout in the coming days, sources told ESPN. Porzingis will give back almost all of his $20 million salary for this season. Porzingis has stepped away from basketball after 10 N",
+          "url": "https://basketball.realgm.com/wiretap/289174/Kristaps-Porzingis-Wizards-Nearing-Buyout-Of-$20M-Contract"
+        },
         {
           "category": "transaction",
           "source": "CBS Sports",
@@ -4953,6 +4861,19 @@
       },
       "news": []
     },
+    "amen thompson": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "injury",
+          "source": "RealGM",
+          "publishedAt": "01/01 07:34",
+          "title": "Brandin Podziemski Out At Least Two Weeks With Oblique Strain",
+          "summary": "Brandin Podziemski will miss at least two weeks with an oblique strain. The Golden State Warriors guard was injured in the fourth quarter of Wednesday's 106-105 win over the Houston Rockets. Podziemski was hurt when he collided with Amen Thompson while trying ",
+          "url": "https://basketball.realgm.com/wiretap/289175/Brandin-Podziemski-Out-At-Least-Two-Weeks-With-Oblique-Strain"
+        }
+      ]
+    },
     "jaylen brown": {
       "pregame": null,
       "news": [
@@ -4965,12 +4886,12 @@
           "url": "https://basketball.realgm.com/wiretap/289171/Jaylen-Brown-Says-He-Has-To-Have-Teammates-Backs-Better-After-VJ-Edgecombe-Flagrant-Foul"
         },
         {
-          "category": "injury",
-          "source": "RealGM",
-          "publishedAt": "12/30 13:50",
-          "title": "Jaylen Brown Misses Sixers' Win Over Kings Due To Injury Management",
-          "summary": "Jaylen Brown missed the Philadelphia 76ers' 128-85 win over the Sacramento Kings on Tuesday night due to left hamstring injury management. Brown has now missed 12 games on the year, including eight straight games earlier in the season with a left hamstring inj",
-          "url": "https://basketball.realgm.com/wiretap/289154/Jaylen-Brown-Misses-Sixers-Win-Over-Kings-Due-To-Injury-Management"
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 09:33",
+          "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
+          "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
+          "url": "https://www.cbssports.com/nba/news/nba-power-rankings-celtics-jaylen-brown-paul-george/"
         }
       ]
     },
@@ -5060,37 +4981,50 @@
         }
       ]
     },
-    "joel embiid": {
+    "domantas sabonis": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "news",
           "source": "Rotowire",
-          "publishedAt": "12/31 11:15",
-          "title": "Joel Embiid: Off injury report for Friday",
-          "summary": "Embiid (ankle) is not listed on the injury report ahead of Friday's game in Milwaukee. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572"
+          "publishedAt": "12/31 13:13",
+          "title": "Domantas Sabonis: Returns to Thursday's contest",
+          "summary": "Sabonis (face) returned to Thursday's game against the Nets, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
+        },
+        {
+          "category": "news",
+          "source": "Rotowire",
+          "publishedAt": "12/31 12:56",
+          "title": "Domantas Sabonis: Heads to locker room Thursday",
+          "summary": "Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Joshua of KCRA News in Sacramento. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865"
         }
       ]
     },
-    "lebron james": {
+    "derik queen": {
       "pregame": null,
       "news": [
         {
-          "category": "injury",
+          "category": "lineup",
           "source": "Rotowire",
-          "publishedAt": "12/31 11:07",
-          "title": "LeBron James: Available Friday",
-          "summary": "James (back) is not listed on the injury report for Friday's game against Milwaukee, per Adam Aaronson of PhillyVoice.com. Visit RotoWire.com for more analysis on this update.",
-          "url": "https://www.rotowire.com//basketball/player/lebron-james-2344"
-        },
+          "publishedAt": "12/31 12:50",
+          "title": "Derik Queen: Starting against Lakers",
+          "summary": "Queen will start Thursday's game versus the Lakers, Thuc Nhi Nguyen of the Los Angeles Times reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/derik-queen-6541"
+        }
+      ]
+    },
+    "aday mara": {
+      "pregame": null,
+      "news": [
         {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/30 23:34",
-          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
-          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
-          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
+          "category": "lineup",
+          "source": "Rotowire",
+          "publishedAt": "12/31 12:45",
+          "title": "Aday Mara: Starting versus Heat",
+          "summary": "Mara will start Thursday's game against Miami, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+          "url": "https://www.rotowire.com//basketball/player/aday-mara-6932"
         }
       ]
     },
@@ -5117,6 +5051,27 @@
           "title": "NBA Rookie Rankings: Darius Acuff Jr. remains No. 1, Mikel Brown Jr. enters list for the first time",
           "summary": "Brown Jr. entered Brooklyn's starting lineup five weeks ago and has used the promotion to crack our list",
           "url": "https://www.cbssports.com/nba/news/nba-rookie-rankings-darius-acuff-jr-mikel-brown-jr/"
+        }
+      ]
+    },
+    "lebron james": {
+      "pregame": null,
+      "news": [
+        {
+          "category": "transaction",
+          "source": "CBS Sports",
+          "publishedAt": "12/30 23:34",
+          "title": "LeBron James vouches for Draymond Green after blockbuster trade, but will leave it up to 76ers' front office",
+          "summary": "Green appears unlikely to stick with the Wizards, which meant Sixers rumors surfaced immediately",
+          "url": "https://www.cbssports.com/nba/news/lebron-james-draymond-green-76ers/"
+        },
+        {
+          "category": "transaction",
+          "source": "RealGM",
+          "publishedAt": "12/30 20:45",
+          "title": "LeBron James Defers To 76ers' Front Office On Draymond Green, Says He'd Help Any Team",
+          "summary": "LeBron James believes Draymond Green would help any team competing for a championship but left the decision on pursuing him to the Philadelphia 76ers' front office. Green is a potential buyout candidate after the Golden State Warriors agreed to trade him to th",
+          "url": "https://basketball.realgm.com/wiretap/289156/LeBron-James-Defers-To-76ers-Front-Office-On-Draymond-Green-Says-Hed-Help-Any-Team"
         }
       ]
     },
@@ -5169,32 +5124,6 @@
           "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
           "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
           "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/"
-        }
-      ]
-    },
-    "aaron gordon": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 04:28",
-          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
-        }
-      ]
-    },
-    "demar derozan": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "transaction",
-          "source": "CBS Sports",
-          "publishedAt": "12/29 04:28",
-          "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-          "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-          "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/"
         }
       ]
     }

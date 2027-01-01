@@ -9,7 +9,7 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-01 08:52 (TST)",
+    "lastUpdated": "2027-01-01 09:30 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
     "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-01 08:52 (TST)",
     "matchupsUpdatedAt": "2027-01-01 08:52 (TST)"
@@ -252,7 +252,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "10294",
           "nbaTeam": "WAS",
           "positions": "C",
-          "status": null,
+          "status": "Q",
           "isKeeper": false,
           "rank": 79,
           "preRank": 103,
@@ -495,7 +495,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6411",
           "nbaTeam": "NOP",
           "positions": "SF,PF",
-          "status": "Q",
+          "status": null,
           "isKeeper": false,
           "rank": 91,
           "preRank": 124,
@@ -801,7 +801,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6025",
           "nbaTeam": "NOP",
           "positions": "SG,SF,PF",
-          "status": "Q",
+          "status": "O",
           "isKeeper": false,
           "rank": 65,
           "preRank": 42,
@@ -1980,7 +1980,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6044",
           "nbaTeam": "NYK",
           "positions": "PG",
-          "status": "Q",
+          "status": null,
           "isKeeper": false,
           "rank": 80,
           "preRank": 22,
@@ -2250,7 +2250,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6712",
           "nbaTeam": "LAL",
           "positions": "C",
-          "status": "Q",
+          "status": "O",
           "isKeeper": false,
           "rank": 26,
           "preRank": 19,
@@ -2718,7 +2718,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "4244",
           "nbaTeam": "HOU",
           "positions": "SG,SF,PF",
-          "status": "P",
+          "status": null,
           "isKeeper": false,
           "rank": 44,
           "preRank": 30,
@@ -2791,6 +2791,33 @@ window.__DLEAGUE_DATA__ = {
             "st": 0.2,
             "blk": 0.4,
             "to": 1.7
+          }
+        },
+        {
+          "slot": "C",
+          "player": "Anthony Davis",
+          "yahooId": "5007",
+          "nbaTeam": "GSW",
+          "positions": "PF,C",
+          "status": "Q",
+          "isKeeper": false,
+          "rank": 8,
+          "preRank": 9,
+          "pctRos": 100,
+          "avg": {
+            "fgm": 9.3,
+            "fga": 17.6,
+            "fgPct": 0.527,
+            "ftm": 5.0,
+            "fta": 6.1,
+            "ftPct": 0.829,
+            "tpm": 0.7,
+            "pts": 24.2,
+            "reb": 11.3,
+            "ast": 2.4,
+            "st": 1.1,
+            "blk": 1.6,
+            "to": 1.9
           }
         },
         {
@@ -2872,33 +2899,6 @@ window.__DLEAGUE_DATA__ = {
             "st": 1.0,
             "blk": 0.5,
             "to": 1.1
-          }
-        },
-        {
-          "slot": "BN",
-          "player": "Anthony Davis",
-          "yahooId": "5007",
-          "nbaTeam": "GSW",
-          "positions": "PF,C",
-          "status": "Q",
-          "isKeeper": false,
-          "rank": 8,
-          "preRank": 9,
-          "pctRos": 100,
-          "avg": {
-            "fgm": 9.3,
-            "fga": 17.6,
-            "fgPct": 0.527,
-            "ftm": 5.0,
-            "fta": 6.1,
-            "ftPct": 0.829,
-            "tpm": 0.7,
-            "pts": 24.2,
-            "reb": 11.3,
-            "ast": 2.4,
-            "st": 1.1,
-            "blk": 1.6,
-            "to": 1.9
           }
         },
         {
@@ -3483,7 +3483,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "5727",
           "nbaTeam": "HOU",
           "positions": "PG",
-          "status": "P",
+          "status": null,
           "isKeeper": false,
           "rank": 57,
           "preRank": 100,
@@ -4140,7 +4140,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6275",
           "nbaTeam": "DAL",
           "positions": "SF,PF",
-          "status": null,
+          "status": "D",
           "isKeeper": false,
           "rank": 132,
           "preRank": 289,
@@ -5414,7 +5414,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6170",
           "nbaTeam": "UTA",
           "positions": "C",
-          "status": "Q",
+          "status": "O",
           "isKeeper": false,
           "rank": 130,
           "preRank": 190,
@@ -6017,7 +6017,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "5765",
           "nbaTeam": "BOS",
           "positions": "SF,PF",
-          "status": null,
+          "status": "Q",
           "isKeeper": true,
           "rank": 19,
           "preRank": 7,
@@ -6044,7 +6044,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "6226",
           "nbaTeam": "DAL",
           "positions": "C",
-          "status": null,
+          "status": "D",
           "isKeeper": false,
           "rank": 83,
           "preRank": 125,
@@ -6458,7 +6458,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "10462",
           "nbaTeam": "UTA",
           "positions": "SF,PF",
-          "status": null,
+          "status": "O",
           "isKeeper": false,
           "rank": 77,
           "preRank": 89,
@@ -7061,7 +7061,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "3704",
           "nbaTeam": "PHI",
           "positions": "SF,PF",
-          "status": "P",
+          "status": null,
           "isKeeper": false,
           "rank": 27,
           "preRank": 35,
@@ -7115,7 +7115,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "5294",
           "nbaTeam": "PHI",
           "positions": "C",
-          "status": "P",
+          "status": null,
           "isKeeper": false,
           "rank": 39,
           "preRank": 61,
@@ -7196,7 +7196,7 @@ window.__DLEAGUE_DATA__ = {
           "yahooId": "5660",
           "nbaTeam": "PHX",
           "positions": "PG,SG",
-          "status": null,
+          "status": "O",
           "isKeeper": false,
           "rank": 181,
           "preRank": 104,
@@ -10646,7 +10646,7 @@ window.__DLEAGUE_DATA__ = {
     }
   ],
   "faPool": {
-    "updatedAt": "2027-01-01 05:55 (TST)",
+    "updatedAt": "2027-01-01 09:30 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -10750,7 +10750,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 120,
-        "pctRos": 8,
+        "pctRos": 7,
         "fgm": 4.1,
         "fga": 6.3,
         "fgPct": 0.65,
@@ -11049,7 +11049,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 168,
-        "pctRos": 9,
+        "pctRos": 10,
         "fgm": 2.7,
         "fga": 5.7,
         "fgPct": 0.464,
@@ -11532,7 +11532,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 204,
-        "pctRos": 10,
+        "pctRos": 11,
         "fgm": 3.2,
         "fga": 7.1,
         "fgPct": 0.459,
@@ -11782,7 +11782,7 @@ window.__DLEAGUE_DATA__ = {
         "yahooId": "5159",
         "nbaTeam": "PHI",
         "positions": "SG,SF",
-        "status": null,
+        "status": "Q",
         "availability": "FA",
         "rank": 217,
         "pctRos": 2,
@@ -11831,7 +11831,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 219,
-        "pctRos": 19,
+        "pctRos": 20,
         "fgm": 2.9,
         "fga": 6.7,
         "fgPct": 0.437,
@@ -12100,7 +12100,7 @@ window.__DLEAGUE_DATA__ = {
         "to": 0.5
       },
       {
-        "player": "Bobby Portis",
+        "player": "Bobby Portis Jr.",
         "yahooId": "5482",
         "nbaTeam": "MIA",
         "positions": "PF,C",
@@ -14307,6 +14307,20 @@ window.__DLEAGUE_DATA__ = {
   ],
   "startingLineupAlerts": [
     {
+      "teamId": 2,
+      "teamName": "Ball don’t lie",
+      "outInStarter": [
+        {
+          "slot": "UTIL",
+          "player": "Walker Kessler",
+          "yahooId": "6712",
+          "nbaTeam": "LAL",
+          "status": "O"
+        }
+      ],
+      "benchedActive": []
+    },
+    {
       "teamId": 3,
       "teamName": "Booker能吧",
       "outInStarter": [
@@ -14367,6 +14381,13 @@ window.__DLEAGUE_DATA__ = {
       "outInStarter": [
         {
           "slot": "UTIL",
+          "player": "Dejounte Murray",
+          "yahooId": "5660",
+          "nbaTeam": "PHX",
+          "status": "O"
+        },
+        {
+          "slot": "UTIL",
           "player": "Rui Hachimura",
           "yahooId": "6171",
           "nbaTeam": "DEN",
@@ -14398,6 +14419,13 @@ window.__DLEAGUE_DATA__ = {
       "teamId": 9,
       "teamName": "新波瀬輔",
       "outInStarter": [
+        {
+          "slot": "SF",
+          "player": "Michael Porter Jr.",
+          "yahooId": "6025",
+          "nbaTeam": "NOP",
+          "status": "O"
+        },
         {
           "slot": "PF",
           "player": "Zion Williamson",
