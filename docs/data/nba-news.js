@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 15:38 (TST)",
+  "updatedAt": "2027-01-01 16:34 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -631,13 +631,13 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Jaylen Brown",
+          "player": "Cooper Flagg",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
         },
         {
-          "player": "Cooper Flagg",
+          "player": "Jaylen Brown",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"

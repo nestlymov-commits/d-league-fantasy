@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 15:37 (TST)",
+  "updatedAt": "2027-01-01 16:33 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -83,6 +83,19 @@
   ],
   "startingLineupAlerts": [
     {
+      "teamId": 1,
+      "teamName": "會長Jason🔩",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Mikel Brown Jr.",
+          "yahooId": "10588",
+          "nbaTeam": "BKN",
+          "status": null
+        }
+      ]
+    },
+    {
       "teamId": 2,
       "teamName": "Ball don’t lie",
       "outInStarter": [
@@ -94,7 +107,14 @@
           "status": "O"
         }
       ],
-      "benchedActive": []
+      "benchedActive": [
+        {
+          "player": "Alex Caruso",
+          "yahooId": "5754",
+          "nbaTeam": "OKC",
+          "status": null
+        }
+      ]
     },
     {
       "teamId": 3,
@@ -116,6 +136,12 @@
       "outInStarter": [],
       "benchedActive": [
         {
+          "player": "Luka Dončić",
+          "yahooId": "6014",
+          "nbaTeam": "LAL",
+          "status": null
+        },
+        {
           "player": "Aaron Nesmith",
           "yahooId": "6406",
           "nbaTeam": "IND",
@@ -128,14 +154,27 @@
       "teamName": "Safe Chess",
       "outInStarter": [
         {
-          "slot": "PG",
+          "slot": "G",
           "player": "De'Aaron Fox",
           "yahooId": "5767",
           "nbaTeam": "SAS",
           "status": "O"
         }
       ],
-      "benchedActive": []
+      "benchedActive": [
+        {
+          "player": "Andrew Wiggins",
+          "yahooId": "5292",
+          "nbaTeam": "MIA",
+          "status": null
+        },
+        {
+          "player": "Precious Achiuwa",
+          "yahooId": "6412",
+          "nbaTeam": "SAC",
+          "status": null
+        }
+      ]
     },
     {
       "teamId": 6,
@@ -149,7 +188,14 @@
           "status": "O"
         }
       ],
-      "benchedActive": []
+      "benchedActive": [
+        {
+          "player": "Peyton Watson",
+          "yahooId": "6720",
+          "nbaTeam": "CLE",
+          "status": null
+        }
+      ]
     },
     {
       "teamId": 7,
@@ -170,7 +216,14 @@
           "status": "O"
         }
       ],
-      "benchedActive": []
+      "benchedActive": [
+        {
+          "player": "Keegan Murray",
+          "yahooId": "6694",
+          "nbaTeam": "SAC",
+          "status": null
+        }
+      ]
     },
     {
       "teamId": 8,
@@ -196,13 +249,6 @@
       "teamName": "新波瀬輔",
       "outInStarter": [
         {
-          "slot": "SF",
-          "player": "Michael Porter Jr.",
-          "yahooId": "6025",
-          "nbaTeam": "NOP",
-          "status": "O"
-        },
-        {
           "slot": "PF",
           "player": "Zion Williamson",
           "yahooId": "6163",
@@ -210,7 +256,14 @@
           "status": "O"
         }
       ],
-      "benchedActive": []
+      "benchedActive": [
+        {
+          "player": "CJ McCollum",
+          "yahooId": "5161",
+          "nbaTeam": "ATL",
+          "status": null
+        }
+      ]
     },
     {
       "teamId": 10,
@@ -231,7 +284,14 @@
           "status": "O"
         }
       ],
-      "benchedActive": []
+      "benchedActive": [
+        {
+          "player": "Trey Murphy III",
+          "yahooId": "6559",
+          "nbaTeam": "BKN",
+          "status": null
+        }
+      ]
     },
     {
       "teamId": 11,
@@ -242,6 +302,19 @@
           "player": "Evan Mobley",
           "yahooId": "6514",
           "nbaTeam": "CLE",
+          "status": null
+        }
+      ]
+    },
+    {
+      "teamId": 12,
+      "teamName": "鵝城縣長馬邦德",
+      "outInStarter": [],
+      "benchedActive": [
+        {
+          "player": "Jared McCain",
+          "yahooId": "10276",
+          "nbaTeam": "OKC",
           "status": null
         }
       ]
@@ -257,7 +330,7 @@
       "clearDate": "W (Jan 2)",
       "rank": 121,
       "preRank": 80,
-      "pctRos": 82,
+      "pctRos": 81,
       "pts": 18.1,
       "reb": 2.5,
       "ast": 4.2
