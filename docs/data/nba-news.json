@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 00:04 (TST)",
+  "updatedAt": "2027-01-02 00:56 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -59,6 +59,24 @@
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Anthony Davis: Expected to make Warriors debut Saturday",
+      "summary": "Davis is with the Warriors and will practice Friday, with the expectation that he'll make his team debut Saturday against Brooklyn, Brett Siegel of ClutchPoints.com Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "01/01 16:51",
+      "ts": 1798793460.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
@@ -442,24 +460,6 @@
           "status": "rostered",
           "teamId": 12,
           "teamName": "鵝城縣長馬邦德"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Luka Doncic: Leads Lakers to another win",
-      "summary": "Doncic ended with 36 points (13-27 FG, 5-13 3Pt, 5-9 FT), eight rebounds, 11 assists and one steal across 37 minutes in Thursday's 116-111 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "publishedAt": "12/31 17:01",
-      "ts": 1798707660.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Luka Dončić",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
