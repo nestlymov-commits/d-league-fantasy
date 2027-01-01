@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 22:06 (TST)",
+  "updatedAt": "2027-01-01 22:59 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -10,6 +10,24 @@ window.__DLEAGUE_NEWS__ = {
   "rosteredHits": 26,
   "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Knicks Have Shown Interest In Dillon Brooks",
+      "summary": "The New York Knicks have reportedly shown interest in trading for Phoenix Suns wing Dillon Brooks. There's no indication the teams have discussed a Brooks trade, but the Knicks are interested as they sort out where to go with their roster. Brooks has been side",
+      "url": "https://basketball.realgm.com/wiretap/289179/Knicks-Have-Shown-Interest-In-Dillon-Brooks",
+      "publishedAt": "01/01 21:51",
+      "ts": 1798811498.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Dillon Brooks",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Wizards Waive Anthony Gill, Tristan Vukcevic To Complete Anthony Davis Trade",
@@ -594,24 +612,6 @@ window.__DLEAGUE_NEWS__ = {
           "teamId": 4,
           "teamName": "JANE DOE"
         },
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "NBA Execs Praise Wizards' Return For Anthony Davis",
-      "summary": "The Washington Wizards are receiving positive reviews from rival scouts and executives for the timing and value of their Anthony Davis trade with the Golden State Warriors. Washington had concluded that Davis did not fit its timeline and was concerned that his",
-      "url": "https://basketball.realgm.com/wiretap/289159/NBA-Execs-Praise-Wizards-Return-For-Anthony-Davis",
-      "publishedAt": "12/30 22:27",
-      "ts": 1798640842.0,
-      "category": "transaction",
-      "matchedPlayers": [
         {
           "player": "Anthony Davis",
           "status": "rostered",
