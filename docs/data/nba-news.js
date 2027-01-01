@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 12:06 (TST)",
+  "updatedAt": "2027-01-01 12:18 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -255,6 +255,24 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Jamal Murray: Drops 32 points in win",
+      "summary": "Murray finished with 32 points (11-24 FG, 3-8 3Pt, 7-8 FT), four rebounds, eight assists and one steal across 37 minutes in Thursday's 123-114 win over Minnesota. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
+      "publishedAt": "12/31 16:17",
+      "ts": 1798705020.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Jamal Murray",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
       "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
@@ -381,24 +399,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 11,
           "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Derik Queen: Starting against Lakers",
-      "summary": "Queen will start Thursday's game versus the Lakers, Thuc Nhi Nguyen of the Los Angeles Times reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/derik-queen-6541",
-      "publishedAt": "12/31 12:50",
-      "ts": 1798692600.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Derik Queen",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"

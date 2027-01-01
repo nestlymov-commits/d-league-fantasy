@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 09:32 (TST)",
+  "updatedAt": "2027-01-01 12:18 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -22389,7 +22389,7 @@
       "yahooId": "5357",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
-      "status": "",
+      "status": "O",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,

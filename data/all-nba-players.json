@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 09:37 (TST)",
-  "rosUpdatedAt": "2027-01-01 09:37 (TST)",
+  "updatedAt": "2027-01-01 12:16 (TST)",
+  "rosUpdatedAt": "2027-01-01 12:16 (TST)",
   "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL + S_PSR ROS)",
   "totalCount": 744,
   "ownedCount": 179,
@@ -923,7 +923,7 @@
       "st": 1.1,
       "blk": 0.5,
       "to": 2.4,
-      "rosRank": 38,
+      "rosRank": 37,
       "rosGp": 47.5
     },
     {
@@ -1187,7 +1187,7 @@
       "st": 1.7,
       "blk": 0.5,
       "to": 1.5,
-      "rosRank": 48,
+      "rosRank": 47,
       "rosGp": 47.5
     },
     {
@@ -1385,7 +1385,7 @@
       "st": 1.1,
       "blk": 0.2,
       "to": 1.9,
-      "rosRank": 141,
+      "rosRank": 142,
       "rosGp": 46.5
     },
     {
@@ -1616,7 +1616,7 @@
       "st": 1.0,
       "blk": 0.0,
       "to": 4.0,
-      "rosRank": 135,
+      "rosRank": 134,
       "rosGp": 46.5
     },
     {
@@ -1682,7 +1682,7 @@
       "st": 1.5,
       "blk": 0.8,
       "to": 2.4,
-      "rosRank": 95,
+      "rosRank": 94,
       "rosGp": 39.1
     },
     {
@@ -1847,7 +1847,7 @@
       "st": 1.1,
       "blk": 1.2,
       "to": 1.5,
-      "rosRank": 47,
+      "rosRank": 48,
       "rosGp": 48.5
     },
     {
@@ -1880,7 +1880,7 @@
       "st": 1.1,
       "blk": 0.6,
       "to": 1.8,
-      "rosRank": 37,
+      "rosRank": 38,
       "rosGp": 49.5
     },
     {
@@ -2177,7 +2177,7 @@
       "st": 1.0,
       "blk": 0.3,
       "to": 1.9,
-      "rosRank": 50,
+      "rosRank": 49,
       "rosGp": 45.5
     },
     {
@@ -2540,7 +2540,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 1.8,
-      "rosRank": 73,
+      "rosRank": 74,
       "rosGp": 46.5
     },
     {
@@ -2705,7 +2705,7 @@
       "st": 1.1,
       "blk": 1.0,
       "to": 1.5,
-      "rosRank": 128,
+      "rosRank": 127,
       "rosGp": 48.5
     },
     {
@@ -2738,7 +2738,7 @@
       "st": 0.8,
       "blk": 0.2,
       "to": 2.8,
-      "rosRank": 94,
+      "rosRank": 95,
       "rosGp": 47.5
     },
     {
@@ -2870,7 +2870,7 @@
       "st": 0.8,
       "blk": 1.1,
       "to": 1.3,
-      "rosRank": 49,
+      "rosRank": 50,
       "rosGp": 47.5
     },
     {
@@ -2903,7 +2903,7 @@
       "st": 0.6,
       "blk": 1.0,
       "to": 1.1,
-      "rosRank": 74,
+      "rosRank": 73,
       "rosGp": 49.5
     },
     {
@@ -3530,7 +3530,7 @@
       "st": 0.6,
       "blk": 0.6,
       "to": 2.9,
-      "rosRank": 107,
+      "rosRank": 106,
       "rosGp": 46.5
     },
     {
@@ -4058,7 +4058,7 @@
       "st": 1.4,
       "blk": 0.1,
       "to": 1.6,
-      "rosRank": 134,
+      "rosRank": 135,
       "rosGp": 48.5
     },
     {
@@ -4306,7 +4306,7 @@
       "availability": "Safe Chess",
       "rank": 130,
       "preRank": 190,
-      "pctRos": 19,
+      "pctRos": 18,
       "gp": 29,
       "mpg": "23:22",
       "fgm": 3.8,
@@ -4784,7 +4784,7 @@
       "st": 1.2,
       "blk": 0.2,
       "to": 1.5,
-      "rosRank": 106,
+      "rosRank": 107,
       "rosGp": 47.5
     },
     {
@@ -5378,7 +5378,7 @@
       "st": 0.9,
       "blk": 0.7,
       "to": 1.6,
-      "rosRank": 239,
+      "rosRank": 240,
       "rosGp": 48.5
     },
     {
@@ -5774,7 +5774,7 @@
       "st": 0.4,
       "blk": 0.8,
       "to": 1.2,
-      "rosRank": 171,
+      "rosRank": 172,
       "rosGp": 47.5
     },
     {
@@ -5873,7 +5873,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 1.1,
-      "rosRank": 215,
+      "rosRank": 216,
       "rosGp": 48.5
     },
     {
@@ -6104,7 +6104,7 @@
       "st": 1.6,
       "blk": 0.1,
       "to": 1.5,
-      "rosRank": 184,
+      "rosRank": 183,
       "rosGp": 50.5
     },
     {
@@ -6187,7 +6187,7 @@
       "availability": "FA",
       "rank": 187,
       "preRank": 279,
-      "pctRos": 11,
+      "pctRos": 10,
       "gp": 29,
       "mpg": "28:04",
       "fgm": 3.7,
@@ -6649,7 +6649,7 @@
       "availability": "W (Jan 2)",
       "rank": 201,
       "preRank": 216,
-      "pctRos": 38,
+      "pctRos": 37,
       "gp": 29,
       "mpg": "33:47",
       "fgm": 4.8,
@@ -6665,7 +6665,7 @@
       "st": 0.6,
       "blk": 0.2,
       "to": 1.6,
-      "rosRank": 142,
+      "rosRank": 141,
       "rosGp": 49.5
     },
     {
@@ -6731,7 +6731,7 @@
       "st": 0.5,
       "blk": 0.4,
       "to": 1.4,
-      "rosRank": 185,
+      "rosRank": 184,
       "rosGp": 48.5
     },
     {
@@ -6863,7 +6863,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 2.1,
-      "rosRank": 172,
+      "rosRank": 173,
       "rosGp": 49.5
     },
     {
@@ -7028,7 +7028,7 @@
       "st": 0.8,
       "blk": 0.0,
       "to": 1.0,
-      "rosRank": 217,
+      "rosRank": 215,
       "rosGp": 48.5
     },
     {
@@ -7061,7 +7061,7 @@
       "st": 0.8,
       "blk": 0.0,
       "to": 1.2,
-      "rosRank": 127,
+      "rosRank": 128,
       "rosGp": 49.5
     },
     {
@@ -7160,7 +7160,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 1.8,
-      "rosRank": 183,
+      "rosRank": 182,
       "rosGp": 49.5
     },
     {
@@ -7589,7 +7589,7 @@
       "st": 0.5,
       "blk": 0.1,
       "to": 0.5,
-      "rosRank": 224,
+      "rosRank": 225,
       "rosGp": 47.5
     },
     {
@@ -7787,7 +7787,7 @@
       "st": 0.6,
       "blk": 0.4,
       "to": 0.7,
-      "rosRank": 206,
+      "rosRank": 205,
       "rosGp": 48.5
     },
     {
@@ -7853,7 +7853,7 @@
       "st": 0.9,
       "blk": 0.2,
       "to": 1.8,
-      "rosRank": 205,
+      "rosRank": 206,
       "rosGp": 48.5
     },
     {
@@ -7952,7 +7952,7 @@
       "st": 0.4,
       "blk": 0.6,
       "to": 0.7,
-      "rosRank": 246,
+      "rosRank": 245,
       "rosGp": 48.5
     },
     {
@@ -8084,7 +8084,7 @@
       "st": 0.9,
       "blk": 0.7,
       "to": 2.6,
-      "rosRank": 240,
+      "rosRank": 239,
       "rosGp": 45.5
     },
     {
@@ -8282,7 +8282,7 @@
       "st": 0.7,
       "blk": 0.4,
       "to": 1.6,
-      "rosRank": 216,
+      "rosRank": 217,
       "rosGp": 46.5
     },
     {
@@ -8332,7 +8332,7 @@
       "availability": "FA",
       "rank": 252,
       "preRank": 224,
-      "pctRos": 16,
+      "pctRos": 15,
       "gp": 26,
       "mpg": "19:02",
       "fgm": 2.0,
@@ -8447,7 +8447,7 @@
       "st": 0.6,
       "blk": 0.1,
       "to": 1.5,
-      "rosRank": 173,
+      "rosRank": 171,
       "rosGp": 49.5
     },
     {
@@ -8513,7 +8513,7 @@
       "st": 0.4,
       "blk": 1.1,
       "to": 0.7,
-      "rosRank": 225,
+      "rosRank": 224,
       "rosGp": 46.5
     },
     {
@@ -8728,7 +8728,7 @@
       "availability": "FA",
       "rank": 264,
       "preRank": 295,
-      "pctRos": 1,
+      "pctRos": 2,
       "gp": 29,
       "mpg": "20:47",
       "fgm": 2.5,
@@ -9074,7 +9074,7 @@
       "st": 0.3,
       "blk": 0.4,
       "to": 0.5,
-      "rosRank": 182,
+      "rosRank": 185,
       "rosGp": 49.5
     },
     {
@@ -10493,7 +10493,7 @@
       "st": 0.5,
       "blk": 0.1,
       "to": 1.4,
-      "rosRank": 245,
+      "rosRank": 246,
       "rosGp": 50.5
     },
     {
@@ -12151,7 +12151,7 @@
       "yahooId": "5357",
       "nbaTeam": "NYK",
       "positions": "SG,SF",
-      "status": null,
+      "status": "O",
       "owner": "FA",
       "teamId": null,
       "slot": "FA",
