@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 18:08 (TST)",
+  "updatedAt": "2027-01-01 21:19 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -46,12 +46,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.1,
-        "mpgAccel": -1.7,
+        "mpgSlope7": -1.3,
+        "mpgAccel": -2.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.687,
         "usgProxy": 0.884,
-        "usgDelta7": 0.087
+        "usgDelta7": 0.101
       },
       "fgm": 11.3,
       "fga": 21.7,
@@ -107,7 +107,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 3.1,
-        "mpgAccel": 1.2,
+        "mpgAccel": 1.5,
         "roleTrend": "surge",
         "fgaPerMin": 0.531,
         "usgProxy": 0.742,
@@ -226,12 +226,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.9,
-        "mpgAccel": 2.0,
+        "mpgSlope7": 0.1,
+        "mpgAccel": 2.2,
         "roleTrend": "steady",
         "fgaPerMin": 0.707,
         "usgProxy": 0.954,
-        "usgDelta7": -0.057
+        "usgDelta7": -0.032
       },
       "fgm": 11.7,
       "fga": 25.4,
@@ -287,11 +287,11 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 1.1,
-        "mpgAccel": 2.0,
+        "mpgAccel": 2.3,
         "roleTrend": "surge",
         "fgaPerMin": 0.504,
         "usgProxy": 0.647,
-        "usgDelta7": 0.081
+        "usgDelta7": 0.127
       },
       "fgm": 8.9,
       "fga": 18.1,
@@ -346,12 +346,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": -1.5,
-        "mpgAccel": 0.1,
-        "roleTrend": "surge",
+        "mpgSlope7": -2.5,
+        "mpgAccel": 0.4,
+        "roleTrend": "rising",
         "fgaPerMin": 0.475,
         "usgProxy": 0.64,
-        "usgDelta7": 0.094
+        "usgDelta7": 0.068
       },
       "fgm": 8.9,
       "fga": 16.9,
@@ -526,12 +526,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.4,
-        "mpgAccel": 0.0,
+        "mpgSlope7": 1.5,
+        "mpgAccel": -0.3,
         "roleTrend": "rising",
         "fgaPerMin": 0.403,
         "usgProxy": 0.564,
-        "usgDelta7": -0.158
+        "usgDelta7": -0.077
       },
       "fgm": 7.5,
       "fga": 13.4,
@@ -646,12 +646,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 1.9,
-        "mpgAccel": 0.3,
+        "mpgSlope7": 2.1,
+        "mpgAccel": 0.4,
         "roleTrend": "rising",
         "fgaPerMin": 0.685,
         "usgProxy": 0.851,
-        "usgDelta7": -0.051
+        "usgDelta7": 0.043
       },
       "fgm": 11.1,
       "fga": 23.7,
@@ -826,12 +826,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.2,
-        "mpgAccel": -0.6,
+        "mpgSlope7": 0.7,
+        "mpgAccel": 0.2,
         "roleTrend": "surge",
         "fgaPerMin": 0.271,
         "usgProxy": 0.333,
-        "usgDelta7": 0.153
+        "usgDelta7": 0.128
       },
       "fgm": 4.4,
       "fga": 8.8,
@@ -887,7 +887,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": -0.7,
-        "mpgAccel": 0.3,
+        "mpgAccel": 0.2,
         "roleTrend": "rising",
         "fgaPerMin": 0.499,
         "usgProxy": 0.64,
@@ -1066,12 +1066,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.3,
-        "mpgAccel": 0.8,
+        "mpgSlope7": 1.8,
+        "mpgAccel": 0.4,
         "roleTrend": "rising",
         "fgaPerMin": 0.552,
         "usgProxy": 0.703,
-        "usgDelta7": -0.013
+        "usgDelta7": 0.061
       },
       "fgm": 9.3,
       "fga": 18.9,
@@ -1307,7 +1307,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": -3.5,
-        "mpgAccel": -2.6,
+        "mpgAccel": -2.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.302,
         "usgProxy": 0.382,
@@ -1366,12 +1366,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.9,
-        "mpgAccel": 0.3,
+        "mpgSlope7": -0.4,
+        "mpgAccel": 0.5,
         "roleTrend": "rising",
         "fgaPerMin": 0.488,
         "usgProxy": 0.671,
-        "usgDelta7": 0.07
+        "usgDelta7": 0.061
       },
       "fgm": 8.4,
       "fga": 17.5,
@@ -1426,12 +1426,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -1.9,
-        "mpgAccel": -1.3,
+        "mpgSlope7": -0.5,
+        "mpgAccel": -0.3,
         "roleTrend": "steady",
         "fgaPerMin": 0.388,
         "usgProxy": 0.527,
-        "usgDelta7": 0.037
+        "usgDelta7": 0.022
       },
       "fgm": 6.6,
       "fga": 12.9,
@@ -1486,12 +1486,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.9,
-        "mpgAccel": 1.9,
+        "mpgSlope7": 2.6,
+        "mpgAccel": 1.5,
         "roleTrend": "rising",
         "fgaPerMin": 0.549,
         "usgProxy": 0.723,
-        "usgDelta7": -0.044
+        "usgDelta7": -0.003
       },
       "fgm": 9.0,
       "fga": 19.4,
@@ -1606,12 +1606,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.1,
-        "mpgAccel": -0.7,
+        "mpgSlope7": 0.6,
+        "mpgAccel": -0.3,
         "roleTrend": "surge",
         "fgaPerMin": 0.402,
         "usgProxy": 0.494,
-        "usgDelta7": 0.136
+        "usgDelta7": 0.097
       },
       "fgm": 7.2,
       "fga": 13.8,
@@ -1786,12 +1786,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
+        "mpgSlope7": 0.5,
+        "mpgAccel": 1.4,
         "roleTrend": "steady",
         "fgaPerMin": 0.546,
         "usgProxy": 0.77,
-        "usgDelta7": null
+        "usgDelta7": -0.025
       },
       "fgm": 10.2,
       "fga": 17.5,
@@ -1847,7 +1847,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": -5.0,
-        "mpgAccel": -4.3,
+        "mpgAccel": -2.2,
         "roleTrend": "surge",
         "fgaPerMin": 0.403,
         "usgProxy": 0.526,
@@ -1907,11 +1907,11 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 1.9,
-        "mpgAccel": 0.5,
+        "mpgAccel": 0.4,
         "roleTrend": "rising",
         "fgaPerMin": 0.384,
         "usgProxy": 0.556,
-        "usgDelta7": 0.074
+        "usgDelta7": 0.026
       },
       "fgm": 5.6,
       "fga": 13.1,
@@ -1967,7 +1967,7 @@
       "signal": "buy_low",
       "momentum": {
         "mpgSlope7": -2.1,
-        "mpgAccel": -0.5,
+        "mpgAccel": 0.0,
         "roleTrend": "steady",
         "fgaPerMin": 0.471,
         "usgProxy": 0.669,
@@ -2086,12 +2086,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -3.0,
-        "mpgAccel": -2.3,
-        "roleTrend": "dropping",
+        "mpgSlope7": -2.9,
+        "mpgAccel": -1.9,
+        "roleTrend": "steady",
         "fgaPerMin": 0.367,
         "usgProxy": 0.465,
-        "usgDelta7": 0.028
+        "usgDelta7": 0.039
       },
       "fgm": 5.5,
       "fga": 12.0,
@@ -2267,7 +2267,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": -2.4,
-        "mpgAccel": -1.6,
+        "mpgAccel": -0.5,
         "roleTrend": "steady",
         "fgaPerMin": 0.336,
         "usgProxy": 0.404,
@@ -2446,12 +2446,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": -2.3,
-        "mpgAccel": -1.8,
-        "roleTrend": "steady",
+        "mpgSlope7": -3.8,
+        "mpgAccel": -2.3,
+        "roleTrend": "rising",
         "fgaPerMin": 0.42,
         "usgProxy": 0.516,
-        "usgDelta7": 0.001
+        "usgDelta7": 0.042
       },
       "fgm": 6.3,
       "fga": 14.1,
@@ -2506,12 +2506,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": -1.5,
-        "mpgAccel": -0.1,
-        "roleTrend": "surge",
+        "mpgSlope7": -0.7,
+        "mpgAccel": 0.2,
+        "roleTrend": "rising",
         "fgaPerMin": 0.381,
         "usgProxy": 0.462,
-        "usgDelta7": 0.107
+        "usgDelta7": 0.047
       },
       "fgm": 5.8,
       "fga": 11.6,
@@ -2626,12 +2626,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 7.2,
-        "mpgAccel": 2.0,
+        "mpgSlope7": 6.5,
+        "mpgAccel": 1.4,
         "roleTrend": "surge",
         "fgaPerMin": 0.387,
         "usgProxy": 0.463,
-        "usgDelta7": 0.009
+        "usgDelta7": 0.013
       },
       "fgm": 5.8,
       "fga": 11.8,
@@ -2806,12 +2806,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 0.9,
-        "mpgAccel": 0.5,
+        "mpgSlope7": 0.1,
+        "mpgAccel": 0.1,
         "roleTrend": "steady",
         "fgaPerMin": 0.423,
         "usgProxy": 0.517,
-        "usgDelta7": 0.009
+        "usgDelta7": 0.037
       },
       "fgm": 6.9,
       "fga": 14.0,
@@ -2866,12 +2866,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -3.7,
-        "mpgAccel": 0.0,
-        "roleTrend": "dropping",
+        "mpgSlope7": -1.0,
+        "mpgAccel": 1.6,
+        "roleTrend": "steady",
         "fgaPerMin": 0.426,
         "usgProxy": 0.549,
-        "usgDelta7": -0.018
+        "usgDelta7": -0.011
       },
       "fgm": 6.6,
       "fga": 13.5,
@@ -3046,12 +3046,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.7,
-        "mpgAccel": 1.4,
+        "mpgSlope7": 2.0,
+        "mpgAccel": 0.9,
         "roleTrend": "rising",
         "fgaPerMin": 0.242,
         "usgProxy": 0.337,
-        "usgDelta7": -0.061
+        "usgDelta7": -0.053
       },
       "fgm": 3.4,
       "fga": 6.3,
@@ -3166,12 +3166,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": -2.1,
-        "mpgAccel": -2.0,
+        "mpgSlope7": -0.8,
+        "mpgAccel": -1.0,
         "roleTrend": "steady",
         "fgaPerMin": 0.531,
         "usgProxy": 0.656,
-        "usgDelta7": 0.033
+        "usgDelta7": 0.024
       },
       "fgm": 6.6,
       "fga": 16.9,
@@ -3226,12 +3226,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.8,
-        "mpgAccel": -1.3,
-        "roleTrend": "dropping",
+        "mpgSlope7": -0.0,
+        "mpgAccel": -0.7,
+        "roleTrend": "steady",
         "fgaPerMin": 0.447,
         "usgProxy": 0.59,
-        "usgDelta7": -0.08
+        "usgDelta7": -0.04
       },
       "fgm": 6.1,
       "fga": 14.1,
@@ -3286,12 +3286,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.4,
-        "mpgAccel": -0.8,
+        "mpgSlope7": -0.2,
+        "mpgAccel": -0.7,
         "roleTrend": "rising",
         "fgaPerMin": 0.325,
         "usgProxy": 0.379,
-        "usgDelta7": 0.045
+        "usgDelta7": 0.043
       },
       "fgm": 4.3,
       "fga": 10.2,
@@ -3406,12 +3406,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -3.5,
-        "mpgAccel": 1.4,
-        "roleTrend": "dropping",
+        "mpgSlope7": -1.3,
+        "mpgAccel": 3.1,
+        "roleTrend": "steady",
         "fgaPerMin": 0.296,
         "usgProxy": 0.358,
-        "usgDelta7": 0.017
+        "usgDelta7": 0.0
       },
       "fgm": 4.8,
       "fga": 9.4,
@@ -3586,12 +3586,12 @@
       },
       "signal": "sell_high",
       "momentum": {
-        "mpgSlope7": 1.6,
-        "mpgAccel": 5.0,
-        "roleTrend": "rising",
+        "mpgSlope7": -2.4,
+        "mpgAccel": 1.6,
+        "roleTrend": "steady",
         "fgaPerMin": 0.214,
         "usgProxy": 0.312,
-        "usgDelta7": 0.039
+        "usgDelta7": 0.035
       },
       "fgm": 3.9,
       "fga": 6.3,
@@ -3826,12 +3826,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 0.8,
-        "mpgAccel": 0.5,
+        "mpgSlope7": 1.1,
+        "mpgAccel": 0.6,
         "roleTrend": "steady",
         "fgaPerMin": 0.276,
         "usgProxy": 0.383,
-        "usgDelta7": 0.003
+        "usgDelta7": 0.039
       },
       "fgm": 5.0,
       "fga": 7.8,
@@ -3886,12 +3886,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -3.4,
-        "mpgAccel": -0.5,
+        "mpgSlope7": -2.9,
+        "mpgAccel": -0.2,
         "roleTrend": "dropping",
         "fgaPerMin": 0.317,
         "usgProxy": 0.421,
-        "usgDelta7": -0.132
+        "usgDelta7": -0.145
       },
       "fgm": 5.5,
       "fga": 11.0,
@@ -4246,12 +4246,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.2,
-        "mpgAccel": 0.2,
-        "roleTrend": "rising",
+        "mpgSlope7": -0.6,
+        "mpgAccel": -0.8,
+        "roleTrend": "steady",
         "fgaPerMin": 0.517,
         "usgProxy": 0.639,
-        "usgDelta7": -0.049
+        "usgDelta7": -0.05
       },
       "fgm": 8.0,
       "fga": 16.2,
@@ -4366,12 +4366,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 9.2,
-        "mpgAccel": 1.3,
+        "mpgSlope7": 10.0,
+        "mpgAccel": 1.6,
         "roleTrend": "surge",
         "fgaPerMin": 0.416,
         "usgProxy": 0.508,
-        "usgDelta7": 0.102
+        "usgDelta7": 0.093
       },
       "fgm": 4.9,
       "fga": 10.1,
@@ -4426,12 +4426,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 4.5,
-        "mpgAccel": 0.3,
-        "roleTrend": "surge",
+        "mpgSlope7": 2.5,
+        "mpgAccel": -0.9,
+        "roleTrend": "rising",
         "fgaPerMin": 0.24,
         "usgProxy": 0.323,
-        "usgDelta7": -0.042
+        "usgDelta7": -0.1
       },
       "fgm": 3.7,
       "fga": 6.6,
@@ -4486,12 +4486,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.7,
-        "mpgAccel": 0.0,
+        "mpgSlope7": 1.9,
+        "mpgAccel": 0.1,
         "roleTrend": "rising",
         "fgaPerMin": 0.567,
         "usgProxy": 0.709,
-        "usgDelta7": -0.047
+        "usgDelta7": 0.008
       },
       "fgm": 6.9,
       "fga": 16.8,
@@ -4726,12 +4726,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.1,
-        "mpgAccel": 5.9,
+        "mpgSlope7": 1.9,
+        "mpgAccel": 4.5,
         "roleTrend": "rising",
         "fgaPerMin": 0.221,
         "usgProxy": 0.268,
-        "usgDelta7": -0.038
+        "usgDelta7": -0.047
       },
       "fgm": 2.2,
       "fga": 5.2,
@@ -4846,12 +4846,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.2,
+        "mpgSlope7": 1.1,
         "mpgAccel": -0.7,
         "roleTrend": "steady",
         "fgaPerMin": 0.481,
         "usgProxy": 0.586,
-        "usgDelta7": 0.0
+        "usgDelta7": -0.04
       },
       "fgm": 7.4,
       "fga": 14.8,
@@ -4906,12 +4906,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -5.9,
-        "mpgAccel": -5.5,
+        "mpgSlope7": -9.1,
+        "mpgAccel": -6.6,
         "roleTrend": "surge",
         "fgaPerMin": 0.302,
         "usgProxy": 0.45,
-        "usgDelta7": 0.114
+        "usgDelta7": 0.108
       },
       "fgm": 5.5,
       "fga": 9.2,
@@ -4966,12 +4966,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 1.0,
-        "mpgAccel": 0.0,
+        "mpgSlope7": 0.5,
+        "mpgAccel": -0.3,
         "roleTrend": "steady",
         "fgaPerMin": 0.357,
         "usgProxy": 0.461,
-        "usgDelta7": 0.032
+        "usgDelta7": 0.017
       },
       "fgm": 6.3,
       "fga": 11.6,
@@ -5206,12 +5206,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 1.2,
+        "mpgSlope7": 1.5,
         "mpgAccel": 0.0,
-        "roleTrend": "dropping",
+        "roleTrend": "rising",
         "fgaPerMin": 0.51,
         "usgProxy": 0.649,
-        "usgDelta7": -0.088
+        "usgDelta7": -0.077
       },
       "fgm": 7.1,
       "fga": 16.2,
@@ -5386,12 +5386,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -4.4,
-        "mpgAccel": 0.0,
-        "roleTrend": "rising",
+        "mpgSlope7": -2.1,
+        "mpgAccel": 1.3,
+        "roleTrend": "steady",
         "fgaPerMin": 0.408,
         "usgProxy": 0.477,
-        "usgDelta7": 0.045
+        "usgDelta7": -0.004
       },
       "fgm": 4.9,
       "fga": 11.6,
@@ -5506,12 +5506,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.1,
-        "mpgAccel": 2.3,
-        "roleTrend": "surge",
+        "mpgSlope7": 1.0,
+        "mpgAccel": 1.0,
+        "roleTrend": "rising",
         "fgaPerMin": 0.343,
         "usgProxy": 0.482,
-        "usgDelta7": 0.082
+        "usgDelta7": 0.075
       },
       "fgm": 4.5,
       "fga": 10.7,
@@ -5686,12 +5686,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.7,
-        "mpgAccel": 2.7,
-        "roleTrend": "rising",
+        "mpgSlope7": 0.5,
+        "mpgAccel": 1.3,
+        "roleTrend": "steady",
         "fgaPerMin": 0.387,
         "usgProxy": 0.483,
-        "usgDelta7": -0.023
+        "usgDelta7": -0.008
       },
       "fgm": 4.6,
       "fga": 9.3,
@@ -5807,7 +5807,7 @@
       "signal": "buy_low",
       "momentum": {
         "mpgSlope7": -1.2,
-        "mpgAccel": 1.0,
+        "mpgAccel": -0.1,
         "roleTrend": "steady",
         "fgaPerMin": 0.493,
         "usgProxy": 0.635,
@@ -5926,12 +5926,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.8,
-        "mpgAccel": 0.2,
+        "mpgSlope7": 1.4,
+        "mpgAccel": 0.0,
         "roleTrend": "rising",
         "fgaPerMin": 0.35,
         "usgProxy": 0.461,
-        "usgDelta7": 0.048
+        "usgDelta7": 0.045
       },
       "fgm": 4.5,
       "fga": 9.9,
@@ -5986,12 +5986,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.6,
-        "mpgAccel": -0.5,
+        "mpgSlope7": -2.1,
+        "mpgAccel": -1.1,
         "roleTrend": "steady",
         "fgaPerMin": 0.253,
         "usgProxy": 0.338,
-        "usgDelta7": -0.04
+        "usgDelta7": -0.036
       },
       "fgm": 4.3,
       "fga": 7.9,
@@ -6046,8 +6046,8 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 2.1,
-        "mpgAccel": 0.1,
+        "mpgSlope7": 1.9,
+        "mpgAccel": 0.0,
         "roleTrend": "rising",
         "fgaPerMin": 0.596,
         "usgProxy": 0.745,
@@ -6226,12 +6226,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.4,
-        "mpgAccel": 4.3,
-        "roleTrend": "rising",
+        "mpgSlope7": 5.3,
+        "mpgAccel": 4.5,
+        "roleTrend": "surge",
         "fgaPerMin": 0.218,
         "usgProxy": 0.287,
-        "usgDelta7": -0.067
+        "usgDelta7": -0.105
       },
       "fgm": 2.3,
       "fga": 5.2,
@@ -6286,12 +6286,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 0.9,
-        "mpgAccel": 0.4,
-        "roleTrend": "surge",
+        "mpgSlope7": -0.9,
+        "mpgAccel": -0.5,
+        "roleTrend": "rising",
         "fgaPerMin": 0.476,
         "usgProxy": 0.661,
-        "usgDelta7": 0.109
+        "usgDelta7": 0.071
       },
       "fgm": 7.8,
       "fga": 16.1,
@@ -6406,12 +6406,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.1,
-        "mpgAccel": 0.5,
-        "roleTrend": "rising",
+        "mpgSlope7": 1.1,
+        "mpgAccel": 0.0,
+        "roleTrend": "steady",
         "fgaPerMin": 0.345,
         "usgProxy": 0.42,
-        "usgDelta7": -0.044
+        "usgDelta7": -0.062
       },
       "fgm": 3.9,
       "fga": 7.9,
@@ -6526,12 +6526,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.7,
-        "mpgAccel": 2.3,
-        "roleTrend": "surge",
+        "mpgSlope7": 2.6,
+        "mpgAccel": 0.9,
+        "roleTrend": "rising",
         "fgaPerMin": 0.364,
         "usgProxy": 0.447,
-        "usgDelta7": 0.002
+        "usgDelta7": -0.003
       },
       "fgm": 4.6,
       "fga": 9.7,
@@ -6647,7 +6647,7 @@
       "signal": "sell_high",
       "momentum": {
         "mpgSlope7": 4.5,
-        "mpgAccel": 2.3,
+        "mpgAccel": 2.9,
         "roleTrend": "surge",
         "fgaPerMin": 0.477,
         "usgProxy": 0.616,
@@ -6706,12 +6706,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 7.0,
+        "mpgSlope7": 6.5,
         "mpgAccel": 0.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.28,
         "usgProxy": 0.379,
-        "usgDelta7": -0.005
+        "usgDelta7": -0.013
       },
       "fgm": 2.8,
       "fga": 6.3,
@@ -6766,12 +6766,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -2.3,
-        "mpgAccel": -2.4,
+        "mpgSlope7": -1.4,
+        "mpgAccel": -1.7,
         "roleTrend": "steady",
         "fgaPerMin": 0.447,
         "usgProxy": 0.503,
-        "usgDelta7": -0.015
+        "usgDelta7": -0.065
       },
       "fgm": 4.6,
       "fga": 11.0,
@@ -6827,7 +6827,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 6.9,
-        "mpgAccel": 5.1,
+        "mpgAccel": 4.5,
         "roleTrend": "surge",
         "fgaPerMin": 0.317,
         "usgProxy": 0.371,
@@ -7006,12 +7006,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 0.8,
-        "mpgAccel": 0.8,
-        "roleTrend": "steady",
+        "mpgSlope7": 1.9,
+        "mpgAccel": 1.3,
+        "roleTrend": "rising",
         "fgaPerMin": 0.561,
         "usgProxy": 0.685,
-        "usgDelta7": -0.063
+        "usgDelta7": -0.089
       },
       "fgm": 6.9,
       "fga": 17.9,
@@ -7066,12 +7066,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
-        "roleTrend": "steady",
+        "mpgSlope7": 2.2,
+        "mpgAccel": 3.0,
+        "roleTrend": "rising",
         "fgaPerMin": 0.349,
         "usgProxy": 0.418,
-        "usgDelta7": null
+        "usgDelta7": 0.0
       },
       "fgm": 4.3,
       "fga": 9.7,
@@ -7126,12 +7126,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 2.1,
-        "mpgAccel": -0.9,
+        "mpgSlope7": 2.0,
+        "mpgAccel": -0.8,
         "roleTrend": "rising",
         "fgaPerMin": 0.242,
         "usgProxy": 0.304,
-        "usgDelta7": -0.016
+        "usgDelta7": -0.027
       },
       "fgm": 3.1,
       "fga": 7.8,
@@ -7186,12 +7186,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -3.4,
-        "mpgAccel": -1.5,
+        "mpgSlope7": -3.1,
+        "mpgAccel": -1.1,
         "roleTrend": "rising",
         "fgaPerMin": 0.619,
         "usgProxy": 0.764,
-        "usgDelta7": 0.041
+        "usgDelta7": 0.066
       },
       "fgm": 9.1,
       "fga": 22.5,
@@ -7246,12 +7246,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.3,
-        "mpgAccel": 0.0,
+        "mpgSlope7": 2.8,
+        "mpgAccel": -0.3,
         "roleTrend": "rising",
         "fgaPerMin": 0.328,
         "usgProxy": 0.447,
-        "usgDelta7": -0.012
+        "usgDelta7": -0.04
       },
       "fgm": 5.0,
       "fga": 8.1,
@@ -7306,12 +7306,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 4.9,
-        "mpgAccel": -0.6,
+        "mpgSlope7": 5.1,
+        "mpgAccel": -0.4,
         "roleTrend": "surge",
         "fgaPerMin": 0.353,
         "usgProxy": 0.404,
-        "usgDelta7": 0.074
+        "usgDelta7": 0.023
       },
       "fgm": 4.9,
       "fga": 10.9,
@@ -7366,12 +7366,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.2,
-        "mpgAccel": -2.3,
-        "roleTrend": "steady",
+        "mpgSlope7": 1.6,
+        "mpgAccel": -1.1,
+        "roleTrend": "rising",
         "fgaPerMin": 0.291,
         "usgProxy": 0.337,
-        "usgDelta7": -0.053
+        "usgDelta7": -0.06
       },
       "fgm": 3.5,
       "fga": 8.4,
@@ -7427,7 +7427,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": -2.0,
-        "mpgAccel": null,
+        "mpgAccel": 0.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.444,
         "usgProxy": 0.639,
@@ -7666,12 +7666,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -1.9,
+        "mpgSlope7": -0.6,
         "mpgAccel": 0.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.352,
         "usgProxy": 0.438,
-        "usgDelta7": 0.142
+        "usgDelta7": 0.114
       },
       "fgm": 3.8,
       "fga": 9.0,
@@ -7726,12 +7726,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.3,
-        "mpgAccel": 0.3,
+        "mpgSlope7": 4.6,
+        "mpgAccel": 0.4,
         "roleTrend": "surge",
         "fgaPerMin": 0.273,
         "usgProxy": 0.312,
-        "usgDelta7": 0.055
+        "usgDelta7": 0.028
       },
       "fgm": 3.1,
       "fga": 7.0,
@@ -8026,12 +8026,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.0,
-        "mpgAccel": 0.4,
+        "mpgSlope7": 3.7,
+        "mpgAccel": 0.8,
         "roleTrend": "surge",
         "fgaPerMin": 0.443,
         "usgProxy": 0.525,
-        "usgDelta7": 0.096
+        "usgDelta7": 0.062
       },
       "fgm": 5.9,
       "fga": 13.0,
@@ -8087,7 +8087,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 4.2,
-        "mpgAccel": 1.0,
+        "mpgAccel": 0.4,
         "roleTrend": "surge",
         "fgaPerMin": 0.261,
         "usgProxy": 0.31,
@@ -8146,12 +8146,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.8,
-        "mpgAccel": -3.0,
+        "mpgSlope7": 7.0,
+        "mpgAccel": -1.3,
         "roleTrend": "surge",
         "fgaPerMin": 0.401,
         "usgProxy": 0.517,
-        "usgDelta7": 0.019
+        "usgDelta7": 0.018
       },
       "fgm": 4.6,
       "fga": 10.3,
@@ -8266,12 +8266,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
+        "mpgSlope7": 1.2,
+        "mpgAccel": -2.0,
         "roleTrend": "steady",
         "fgaPerMin": 0.437,
         "usgProxy": 0.572,
-        "usgDelta7": null
+        "usgDelta7": -0.005
       },
       "fgm": 5.7,
       "fga": 13.7,
@@ -8326,12 +8326,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
-        "roleTrend": "steady",
+        "mpgSlope7": -3.2,
+        "mpgAccel": 3.0,
+        "roleTrend": "dropping",
         "fgaPerMin": 0.471,
         "usgProxy": 0.635,
-        "usgDelta7": null
+        "usgDelta7": -0.036
       },
       "fgm": 6.9,
       "fga": 14.7,
@@ -8386,12 +8386,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": -0.9,
-        "mpgAccel": -3.7,
-        "roleTrend": "steady",
+        "mpgSlope7": 1.6,
+        "mpgAccel": -1.7,
+        "roleTrend": "rising",
         "fgaPerMin": 0.476,
         "usgProxy": 0.609,
-        "usgDelta7": 0.008
+        "usgDelta7": -0.029
       },
       "fgm": 6.4,
       "fga": 15.9,
@@ -8446,12 +8446,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.4,
-        "mpgAccel": 1.3,
+        "mpgSlope7": 3.3,
+        "mpgAccel": 1.1,
         "roleTrend": "rising",
         "fgaPerMin": 0.32,
         "usgProxy": 0.362,
-        "usgDelta7": -0.051
+        "usgDelta7": -0.015
       },
       "fgm": 2.8,
       "fga": 7.0,
@@ -9106,12 +9106,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 2.9,
-        "mpgAccel": 0.0,
-        "roleTrend": "rising",
+        "mpgSlope7": 1.4,
+        "mpgAccel": -0.7,
+        "roleTrend": "steady",
         "fgaPerMin": 0.382,
         "usgProxy": 0.534,
-        "usgDelta7": -0.034
+        "usgDelta7": -0.035
       },
       "fgm": 4.4,
       "fga": 11.1,
@@ -9166,12 +9166,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 5.4,
-        "mpgAccel": 2.5,
-        "roleTrend": "surge",
+        "mpgSlope7": 2.2,
+        "mpgAccel": 0.6,
+        "roleTrend": "rising",
         "fgaPerMin": 0.351,
         "usgProxy": 0.452,
-        "usgDelta7": -0.06
+        "usgDelta7": -0.017
       },
       "fgm": 4.5,
       "fga": 10.2,
@@ -9286,12 +9286,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -3.1,
-        "mpgAccel": -0.9,
-        "roleTrend": "rising",
+        "mpgSlope7": 0.7,
+        "mpgAccel": 1.1,
+        "roleTrend": "steady",
         "fgaPerMin": 0.376,
         "usgProxy": 0.556,
-        "usgDelta7": 0.043
+        "usgDelta7": 0.031
       },
       "fgm": 4.1,
       "fga": 8.2,
@@ -9347,7 +9347,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": -1.1,
-        "mpgAccel": -4.2,
+        "mpgAccel": -5.3,
         "roleTrend": "steady",
         "fgaPerMin": 0.329,
         "usgProxy": 0.387,
@@ -9466,12 +9466,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.2,
-        "mpgAccel": -1.2,
-        "roleTrend": "surge",
+        "mpgSlope7": 0.7,
+        "mpgAccel": -1.8,
+        "roleTrend": "rising",
         "fgaPerMin": 0.364,
         "usgProxy": 0.418,
-        "usgDelta7": 0.099
+        "usgDelta7": 0.073
       },
       "fgm": 5.0,
       "fga": 11.1,
@@ -9646,12 +9646,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": -0.6,
-        "mpgAccel": -0.3,
+        "mpgSlope7": -0.1,
+        "mpgAccel": 0.0,
         "roleTrend": "dropping",
         "fgaPerMin": 0.354,
         "usgProxy": 0.442,
-        "usgDelta7": -0.178
+        "usgDelta7": -0.183
       },
       "fgm": 4.2,
       "fga": 9.6,
@@ -9767,7 +9767,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 0.5,
-        "mpgAccel": 0.7,
+        "mpgAccel": 0.4,
         "roleTrend": "steady",
         "fgaPerMin": 0.236,
         "usgProxy": 0.312,
@@ -9826,12 +9826,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -2.9,
-        "mpgAccel": -4.1,
+        "mpgSlope7": -1.7,
+        "mpgAccel": -3.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.225,
         "usgProxy": 0.286,
-        "usgDelta7": 0.132
+        "usgDelta7": 0.146
       },
       "fgm": 2.8,
       "fga": 5.9,
@@ -10006,12 +10006,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 1.8,
+        "mpgSlope7": 1.6,
         "mpgAccel": 0.4,
         "roleTrend": "rising",
         "fgaPerMin": 0.332,
         "usgProxy": 0.441,
-        "usgDelta7": 0.031
+        "usgDelta7": 0.036
       },
       "fgm": 5.0,
       "fga": 8.7,
@@ -10126,12 +10126,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 0.1,
-        "mpgAccel": 0.0,
+        "mpgSlope7": -0.4,
+        "mpgAccel": -0.1,
         "roleTrend": "dropping",
         "fgaPerMin": 0.406,
         "usgProxy": 0.483,
-        "usgDelta7": -0.08
+        "usgDelta7": -0.12
       },
       "fgm": 4.3,
       "fga": 8.2,
@@ -10246,12 +10246,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
+        "mpgSlope7": -5.8,
         "mpgAccel": null,
-        "roleTrend": "steady",
+        "roleTrend": "dropping",
         "fgaPerMin": 0.315,
         "usgProxy": 0.415,
-        "usgDelta7": null
+        "usgDelta7": -0.015
       },
       "fgm": 3.0,
       "fga": 5.0,
@@ -10367,7 +10367,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": -4.1,
-        "mpgAccel": -0.6,
+        "mpgAccel": -0.3,
         "roleTrend": "dropping",
         "fgaPerMin": 0.144,
         "usgProxy": 0.168,
@@ -10486,12 +10486,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -6.8,
-        "mpgAccel": -4.6,
+        "mpgSlope7": -5.3,
+        "mpgAccel": -3.2,
         "roleTrend": "rising",
         "fgaPerMin": 0.266,
         "usgProxy": 0.379,
-        "usgDelta7": 0.067
+        "usgDelta7": 0.057
       },
       "fgm": 3.6,
       "fga": 7.2,
@@ -10726,12 +10726,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.3,
-        "mpgAccel": -1.7,
+        "mpgSlope7": 2.5,
+        "mpgAccel": -0.9,
         "roleTrend": "rising",
         "fgaPerMin": 0.335,
         "usgProxy": 0.41,
-        "usgDelta7": -0.021
+        "usgDelta7": -0.013
       },
       "fgm": 3.4,
       "fga": 8.7,
@@ -10787,7 +10787,7 @@
       "signal": "buy_low",
       "momentum": {
         "mpgSlope7": -2.9,
-        "mpgAccel": -0.3,
+        "mpgAccel": 1.0,
         "roleTrend": "steady",
         "fgaPerMin": 0.367,
         "usgProxy": 0.481,
@@ -10906,12 +10906,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
+        "mpgSlope7": -7.2,
         "mpgAccel": null,
-        "roleTrend": "steady",
+        "roleTrend": "rising",
         "fgaPerMin": 0.435,
         "usgProxy": 0.501,
-        "usgDelta7": null
+        "usgDelta7": 0.061
       },
       "fgm": 4.2,
       "fga": 9.2,
@@ -10966,12 +10966,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.3,
-        "mpgAccel": 3.0,
+        "mpgSlope7": 2.8,
+        "mpgAccel": 2.3,
         "roleTrend": "surge",
         "fgaPerMin": 0.299,
         "usgProxy": 0.417,
-        "usgDelta7": 0.136
+        "usgDelta7": 0.092
       },
       "fgm": 4.1,
       "fga": 8.8,
@@ -11086,12 +11086,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.9,
-        "mpgAccel": -0.7,
-        "roleTrend": "rising",
+        "mpgSlope7": -0.1,
+        "mpgAccel": -1.6,
+        "roleTrend": "dropping",
         "fgaPerMin": 0.229,
         "usgProxy": 0.33,
-        "usgDelta7": -0.09
+        "usgDelta7": -0.103
       },
       "fgm": 2.8,
       "fga": 4.6,
@@ -11266,12 +11266,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.5,
-        "mpgAccel": -2.3,
+        "mpgSlope7": 2.0,
+        "mpgAccel": -1.7,
         "roleTrend": "rising",
         "fgaPerMin": 0.298,
         "usgProxy": 0.333,
-        "usgDelta7": -0.06
+        "usgDelta7": -0.064
       },
       "fgm": 3.3,
       "fga": 7.0,
@@ -11446,12 +11446,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 5.3,
-        "mpgAccel": 4.3,
+        "mpgSlope7": 4.6,
+        "mpgAccel": 3.6,
         "roleTrend": "surge",
         "fgaPerMin": 0.458,
         "usgProxy": 0.575,
-        "usgDelta7": 0.0
+        "usgDelta7": 0.029
       },
       "fgm": 4.1,
       "fga": 8.9,
@@ -11626,12 +11626,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": -0.8,
-        "mpgAccel": -0.2,
+        "mpgSlope7": -2.3,
+        "mpgAccel": -0.7,
         "roleTrend": "surge",
         "fgaPerMin": 0.324,
         "usgProxy": 0.416,
-        "usgDelta7": 0.23
+        "usgDelta7": 0.177
       },
       "fgm": 3.7,
       "fga": 9.0,
@@ -11746,12 +11746,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.4,
-        "mpgAccel": -1.7,
-        "roleTrend": "rising",
+        "mpgSlope7": 0.9,
+        "mpgAccel": -2.7,
+        "roleTrend": "steady",
         "fgaPerMin": 0.156,
         "usgProxy": 0.231,
-        "usgDelta7": -0.049
+        "usgDelta7": -0.066
       },
       "fgm": 1.9,
       "fga": 2.9,
@@ -11806,12 +11806,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.8,
-        "mpgAccel": 0.0,
+        "mpgSlope7": 4.6,
+        "mpgAccel": -0.1,
         "roleTrend": "surge",
         "fgaPerMin": 0.33,
         "usgProxy": 0.372,
-        "usgDelta7": 0.096
+        "usgDelta7": 0.072
       },
       "fgm": 3.1,
       "fga": 7.0,
@@ -11927,11 +11927,11 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 1.9,
-        "mpgAccel": -2.2,
+        "mpgAccel": -1.9,
         "roleTrend": "rising",
         "fgaPerMin": 0.462,
         "usgProxy": 0.591,
-        "usgDelta7": 0.038
+        "usgDelta7": 0.014
       },
       "fgm": 5.1,
       "fga": 12.5,
@@ -11986,12 +11986,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.4,
-        "mpgAccel": 2.7,
+        "mpgSlope7": 2.2,
+        "mpgAccel": 2.3,
         "roleTrend": "rising",
         "fgaPerMin": 0.297,
         "usgProxy": 0.378,
-        "usgDelta7": -0.104
+        "usgDelta7": -0.041
       },
       "fgm": 3.0,
       "fga": 7.2,
@@ -12106,12 +12106,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.5,
-        "mpgAccel": -4.8,
-        "roleTrend": "rising",
+        "mpgSlope7": null,
+        "mpgAccel": null,
+        "roleTrend": "steady",
         "fgaPerMin": 0.318,
         "usgProxy": 0.414,
-        "usgDelta7": -0.124
+        "usgDelta7": null
       },
       "fgm": 3.8,
       "fga": 7.8,
@@ -12166,12 +12166,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.7,
-        "mpgAccel": -0.6,
-        "roleTrend": "surge",
+        "mpgSlope7": 0.6,
+        "mpgAccel": 0.1,
+        "roleTrend": "rising",
         "fgaPerMin": 0.456,
         "usgProxy": 0.65,
-        "usgDelta7": 0.086
+        "usgDelta7": 0.043
       },
       "fgm": 4.0,
       "fga": 8.4,
@@ -12226,12 +12226,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -1.3,
-        "mpgAccel": -1.8,
-        "roleTrend": "dropping",
+        "mpgSlope7": -0.5,
+        "mpgAccel": -1.2,
+        "roleTrend": "steady",
         "fgaPerMin": 0.471,
         "usgProxy": 0.57,
-        "usgDelta7": -0.07
+        "usgDelta7": -0.043
       },
       "fgm": 3.5,
       "fga": 7.2,
@@ -12286,12 +12286,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 2.4,
-        "mpgAccel": 4.8,
-        "roleTrend": "rising",
+        "mpgSlope7": null,
+        "mpgAccel": null,
+        "roleTrend": "steady",
         "fgaPerMin": 0.463,
         "usgProxy": 0.624,
-        "usgDelta7": -0.01
+        "usgDelta7": null
       },
       "fgm": 5.4,
       "fga": 13.7,
@@ -12406,12 +12406,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": 2.7,
-        "mpgAccel": -1.0,
+        "mpgSlope7": 1.5,
+        "mpgAccel": -1.4,
         "roleTrend": "rising",
         "fgaPerMin": 0.308,
         "usgProxy": 0.373,
-        "usgDelta7": 0.02
+        "usgDelta7": 0.023
       },
       "fgm": 2.9,
       "fga": 7.8,
@@ -12466,12 +12466,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 5.1,
-        "mpgAccel": -0.3,
+        "mpgSlope7": 4.9,
+        "mpgAccel": -0.1,
         "roleTrend": "surge",
         "fgaPerMin": 0.305,
         "usgProxy": 0.406,
-        "usgDelta7": 0.044
+        "usgDelta7": 0.041
       },
       "fgm": 3.9,
       "fga": 8.1,
@@ -12706,12 +12706,12 @@
       },
       "signal": "buy_low",
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
-        "roleTrend": "steady",
+        "mpgSlope7": -0.7,
+        "mpgAccel": 0.0,
+        "roleTrend": "dropping",
         "fgaPerMin": 0.339,
         "usgProxy": 0.397,
-        "usgDelta7": null
+        "usgDelta7": -0.097
       },
       "fgm": 4.2,
       "fga": 10.4,
@@ -13006,12 +13006,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -5.2,
-        "mpgAccel": -0.6,
-        "roleTrend": "rising",
+        "mpgSlope7": null,
+        "mpgAccel": null,
+        "roleTrend": "steady",
         "fgaPerMin": 0.208,
         "usgProxy": 0.239,
-        "usgDelta7": 0.066
+        "usgDelta7": null
       },
       "fgm": 2.1,
       "fga": 4.8,
@@ -13246,12 +13246,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -3.8,
-        "mpgAccel": -5.2,
-        "roleTrend": "dropping",
+        "mpgSlope7": -0.2,
+        "mpgAccel": -2.8,
+        "roleTrend": "steady",
         "fgaPerMin": 0.436,
         "usgProxy": 0.561,
-        "usgDelta7": -0.032
+        "usgDelta7": -0.019
       },
       "fgm": 5.2,
       "fga": 12.4,
@@ -13426,12 +13426,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.9,
-        "mpgAccel": -1.5,
-        "roleTrend": "steady",
+        "mpgSlope7": -1.4,
+        "mpgAccel": null,
+        "roleTrend": "surge",
         "fgaPerMin": 0.204,
         "usgProxy": 0.3,
-        "usgDelta7": 0.037
+        "usgDelta7": 0.081
       },
       "fgm": 1.6,
       "fga": 2.9,
@@ -13606,12 +13606,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.8,
-        "mpgAccel": 2.5,
-        "roleTrend": "surge",
+        "mpgSlope7": 1.3,
+        "mpgAccel": 1.1,
+        "roleTrend": "steady",
         "fgaPerMin": 0.263,
         "usgProxy": 0.329,
-        "usgDelta7": -0.033
+        "usgDelta7": -0.035
       },
       "fgm": 2.6,
       "fga": 5.5,
@@ -13726,12 +13726,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -5.6,
-        "mpgAccel": -4.5,
+        "mpgSlope7": -4.9,
+        "mpgAccel": -3.6,
         "roleTrend": "dropping",
         "fgaPerMin": 0.43,
         "usgProxy": 0.579,
-        "usgDelta7": -0.034
+        "usgDelta7": -0.052
       },
       "fgm": 3.4,
       "fga": 9.4,
@@ -13846,12 +13846,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
+        "mpgSlope7": -5.8,
         "mpgAccel": null,
-        "roleTrend": "steady",
+        "roleTrend": "rising",
         "fgaPerMin": 0.394,
         "usgProxy": 0.45,
-        "usgDelta7": null
+        "usgDelta7": 0.042
       },
       "fgm": 2.6,
       "fga": 7.0,
@@ -14146,12 +14146,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.5,
-        "mpgAccel": -2.2,
-        "roleTrend": "rising",
+        "mpgSlope7": 1.0,
+        "mpgAccel": -2.1,
+        "roleTrend": "steady",
         "fgaPerMin": 0.413,
         "usgProxy": 0.579,
-        "usgDelta7": 0.0
+        "usgDelta7": 0.026
       },
       "fgm": 3.1,
       "fga": 9.0,
@@ -14207,7 +14207,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 0.3,
-        "mpgAccel": 2.0,
+        "mpgAccel": 0.7,
         "roleTrend": "steady",
         "fgaPerMin": 0.377,
         "usgProxy": 0.417,
@@ -14506,12 +14506,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -2.9,
+        "mpgSlope7": null,
         "mpgAccel": null,
         "roleTrend": "steady",
         "fgaPerMin": 0.233,
         "usgProxy": 0.302,
-        "usgDelta7": -0.043
+        "usgDelta7": null
       },
       "fgm": 2.6,
       "fga": 5.8,
@@ -14627,7 +14627,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 1.4,
-        "mpgAccel": -0.7,
+        "mpgAccel": -0.5,
         "roleTrend": "dropping",
         "fgaPerMin": 0.313,
         "usgProxy": 0.411,
@@ -14687,7 +14687,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 10.9,
-        "mpgAccel": 1.5,
+        "mpgAccel": 3.8,
         "roleTrend": "surge",
         "fgaPerMin": 0.332,
         "usgProxy": 0.427,
@@ -14867,7 +14867,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 8.3,
-        "mpgAccel": 1.2,
+        "mpgAccel": -2.7,
         "roleTrend": "surge",
         "fgaPerMin": 0.312,
         "usgProxy": 0.41,
@@ -14986,12 +14986,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.2,
-        "mpgAccel": 2.5,
+        "mpgSlope7": 3.7,
+        "mpgAccel": 1.8,
         "roleTrend": "surge",
         "fgaPerMin": 0.358,
         "usgProxy": 0.508,
-        "usgDelta7": 0.019
+        "usgDelta7": 0.025
       },
       "fgm": 2.7,
       "fga": 6.2,
@@ -15166,12 +15166,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 9.8,
-        "mpgAccel": -1.4,
+        "mpgSlope7": 10.3,
+        "mpgAccel": -1.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.309,
         "usgProxy": 0.36,
-        "usgDelta7": -0.033
+        "usgDelta7": -0.061
       },
       "fgm": 2.1,
       "fga": 5.1,
@@ -15286,12 +15286,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.2,
+        "mpgSlope7": 3.9,
         "mpgAccel": null,
-        "roleTrend": "rising",
+        "roleTrend": "surge",
         "fgaPerMin": 0.327,
         "usgProxy": 0.436,
-        "usgDelta7": 0.064
+        "usgDelta7": -0.007
       },
       "fgm": 3.5,
       "fga": 5.8,
@@ -15587,7 +15587,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 2.1,
-        "mpgAccel": 0.4,
+        "mpgAccel": -1.7,
         "roleTrend": "rising",
         "fgaPerMin": 0.187,
         "usgProxy": 0.238,
@@ -15646,12 +15646,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -1.3,
-        "mpgAccel": -1.7,
+        "mpgSlope7": -0.1,
+        "mpgAccel": -0.9,
         "roleTrend": "steady",
         "fgaPerMin": 0.271,
         "usgProxy": 0.327,
-        "usgDelta7": -0.004
+        "usgDelta7": -0.006
       },
       "fgm": 1.8,
       "fga": 3.6,
@@ -15886,12 +15886,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 6.9,
-        "mpgAccel": 1.9,
+        "mpgSlope7": 5.1,
+        "mpgAccel": 0.7,
         "roleTrend": "surge",
         "fgaPerMin": 0.211,
         "usgProxy": 0.252,
-        "usgDelta7": 0.069
+        "usgDelta7": 0.079
       },
       "fgm": 1.8,
       "fga": 3.6,
@@ -15946,12 +15946,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.9,
-        "mpgAccel": -1.6,
+        "mpgSlope7": 5.4,
+        "mpgAccel": -0.7,
         "roleTrend": "surge",
         "fgaPerMin": 0.274,
         "usgProxy": 0.319,
-        "usgDelta7": 0.22
+        "usgDelta7": 0.081
       },
       "fgm": 1.9,
       "fga": 4.6,
@@ -16006,12 +16006,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
-        "roleTrend": "steady",
+        "mpgSlope7": 6.7,
+        "mpgAccel": 2.1,
+        "roleTrend": "surge",
         "fgaPerMin": 0.349,
         "usgProxy": 0.444,
-        "usgDelta7": null
+        "usgDelta7": 0.003
       },
       "fgm": 2.7,
       "fga": 6.1,
@@ -16066,12 +16066,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
+        "mpgSlope7": -1.2,
+        "mpgAccel": -0.6,
         "roleTrend": "steady",
         "fgaPerMin": 0.189,
         "usgProxy": 0.277,
-        "usgDelta7": null
+        "usgDelta7": 0.027
       },
       "fgm": 2.5,
       "fga": 4.3,
@@ -16186,12 +16186,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -8.7,
+        "mpgSlope7": null,
         "mpgAccel": null,
-        "roleTrend": "dropping",
+        "roleTrend": "steady",
         "fgaPerMin": 0.251,
         "usgProxy": 0.329,
-        "usgDelta7": 0.031
+        "usgDelta7": null
       },
       "fgm": 2.1,
       "fga": 4.7,
@@ -16306,12 +16306,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 6.3,
-        "mpgAccel": 6.3,
+        "mpgSlope7": 5.1,
+        "mpgAccel": 4.9,
         "roleTrend": "surge",
         "fgaPerMin": 0.316,
         "usgProxy": 0.43,
-        "usgDelta7": -0.02
+        "usgDelta7": -0.043
       },
       "fgm": 3.3,
       "fga": 8.0,
@@ -16367,7 +16367,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 3.4,
-        "mpgAccel": 0.8,
+        "mpgAccel": -0.7,
         "roleTrend": "rising",
         "fgaPerMin": 0.311,
         "usgProxy": 0.37,
@@ -16426,12 +16426,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.7,
-        "mpgAccel": -0.6,
+        "mpgSlope7": 2.7,
+        "mpgAccel": 0.6,
         "roleTrend": "rising",
         "fgaPerMin": 0.353,
         "usgProxy": 0.419,
-        "usgDelta7": 0.002
+        "usgDelta7": -0.01
       },
       "fgm": 2.5,
       "fga": 4.7,
@@ -16486,12 +16486,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.5,
+        "mpgSlope7": 5.3,
         "mpgAccel": null,
         "roleTrend": "surge",
         "fgaPerMin": 0.292,
         "usgProxy": 0.357,
-        "usgDelta7": -0.061
+        "usgDelta7": -0.082
       },
       "fgm": 2.3,
       "fga": 5.9,
@@ -16721,12 +16721,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.4,
-        "mpgAccel": null,
-        "roleTrend": "steady",
+        "mpgSlope7": 0.9,
+        "mpgAccel": -1.0,
+        "roleTrend": "rising",
         "fgaPerMin": 0.319,
         "usgProxy": 0.469,
-        "usgDelta7": -0.05
+        "usgDelta7": 0.047
       },
       "fgm": 2.8,
       "fga": 4.8,
@@ -16781,12 +16781,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.6,
-        "mpgAccel": -1.8,
+        "mpgSlope7": 4.8,
+        "mpgAccel": -1.1,
         "roleTrend": "surge",
         "fgaPerMin": 0.217,
         "usgProxy": 0.339,
-        "usgDelta7": 0.065
+        "usgDelta7": 0.07
       },
       "fgm": 3.8,
       "fga": 6.8,
@@ -16841,12 +16841,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 8.3,
-        "mpgAccel": 3.3,
+        "mpgSlope7": 7.5,
+        "mpgAccel": 2.2,
         "roleTrend": "surge",
         "fgaPerMin": 0.293,
         "usgProxy": 0.371,
-        "usgDelta7": 0.024
+        "usgDelta7": 0.008
       },
       "fgm": 2.4,
       "fga": 4.9,
@@ -17081,12 +17081,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.4,
-        "mpgAccel": 3.2,
+        "mpgSlope7": 2.6,
+        "mpgAccel": 2.4,
         "roleTrend": "rising",
         "fgaPerMin": 0.154,
         "usgProxy": 0.212,
-        "usgDelta7": -0.055
+        "usgDelta7": -0.019
       },
       "fgm": 1.3,
       "fga": 2.3,
@@ -17321,12 +17321,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 5.2,
-        "mpgAccel": -2.2,
+        "mpgSlope7": 6.2,
+        "mpgAccel": -1.3,
         "roleTrend": "surge",
         "fgaPerMin": 0.145,
         "usgProxy": 0.234,
-        "usgDelta7": -0.023
+        "usgDelta7": -0.054
       },
       "fgm": 1.0,
       "fga": 2.0,
@@ -17501,12 +17501,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.6,
-        "mpgAccel": 0.0,
+        "mpgSlope7": 5.1,
+        "mpgAccel": null,
         "roleTrend": "surge",
         "fgaPerMin": 0.282,
         "usgProxy": 0.366,
-        "usgDelta7": 0.112
+        "usgDelta7": 0.038
       },
       "fgm": 2.2,
       "fga": 5.2,
@@ -17741,12 +17741,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 0.5,
-        "mpgAccel": -2.5,
+        "mpgSlope7": 1.3,
+        "mpgAccel": -1.8,
         "roleTrend": "steady",
         "fgaPerMin": 0.256,
         "usgProxy": 0.317,
-        "usgDelta7": 0.038
+        "usgDelta7": 0.039
       },
       "fgm": 1.7,
       "fga": 3.9,
@@ -17801,12 +17801,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.1,
+        "mpgSlope7": -1.1,
         "mpgAccel": null,
-        "roleTrend": "surge",
+        "roleTrend": "rising",
         "fgaPerMin": 0.344,
         "usgProxy": 0.416,
-        "usgDelta7": 0.122
+        "usgDelta7": 0.059
       },
       "fgm": 2.4,
       "fga": 4.5,
@@ -17861,12 +17861,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 12.9,
-        "mpgAccel": 3.5,
+        "mpgSlope7": 12.2,
+        "mpgAccel": 2.6,
         "roleTrend": "surge",
         "fgaPerMin": 0.299,
         "usgProxy": 0.342,
-        "usgDelta7": -0.116
+        "usgDelta7": -0.078
       },
       "fgm": 2.2,
       "fga": 5.4,
@@ -18041,12 +18041,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 15.4,
-        "mpgAccel": null,
+        "mpgSlope7": 9.9,
+        "mpgAccel": 7.7,
         "roleTrend": "surge",
         "fgaPerMin": 0.302,
         "usgProxy": 0.423,
-        "usgDelta7": 0.092
+        "usgDelta7": 0.026
       },
       "fgm": 1.4,
       "fga": 3.2,
@@ -18102,7 +18102,7 @@
       "signal": null,
       "momentum": {
         "mpgSlope7": 9.1,
-        "mpgAccel": 9.5,
+        "mpgAccel": null,
         "roleTrend": "surge",
         "fgaPerMin": 0.236,
         "usgProxy": 0.29,
@@ -18401,12 +18401,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
+        "mpgSlope7": 4.3,
         "mpgAccel": null,
-        "roleTrend": "steady",
+        "roleTrend": "surge",
         "fgaPerMin": 0.331,
         "usgProxy": 0.415,
-        "usgDelta7": null
+        "usgDelta7": -0.007
       },
       "fgm": 2.4,
       "fga": 5.2,
@@ -18461,12 +18461,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.3,
+        "mpgSlope7": 2.5,
         "mpgAccel": null,
         "roleTrend": "surge",
         "fgaPerMin": 0.421,
         "usgProxy": 0.569,
-        "usgDelta7": 0.135
+        "usgDelta7": 0.082
       },
       "fgm": 2.7,
       "fga": 6.8,
@@ -18581,12 +18581,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
+        "mpgSlope7": 2.6,
         "mpgAccel": null,
-        "roleTrend": "steady",
+        "roleTrend": "rising",
         "fgaPerMin": 0.25,
         "usgProxy": 0.347,
-        "usgDelta7": null
+        "usgDelta7": -0.095
       },
       "fgm": 1.7,
       "fga": 3.9,
@@ -18701,12 +18701,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.9,
-        "mpgAccel": -0.1,
+        "mpgSlope7": -2.7,
+        "mpgAccel": -1.0,
         "roleTrend": "rising",
         "fgaPerMin": 0.474,
         "usgProxy": 0.621,
-        "usgDelta7": 0.075
+        "usgDelta7": 0.073
       },
       "fgm": 3.7,
       "fga": 8.0,
@@ -18816,12 +18816,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.5,
-        "mpgAccel": 0.0,
-        "roleTrend": "rising",
+        "mpgSlope7": null,
+        "mpgAccel": null,
+        "roleTrend": "steady",
         "fgaPerMin": 0.361,
         "usgProxy": 0.486,
-        "usgDelta7": 0.067
+        "usgDelta7": null
       },
       "fgm": 2.7,
       "fga": 8.3,
@@ -19176,12 +19176,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
-        "roleTrend": "steady",
+        "mpgSlope7": 1.3,
+        "mpgAccel": -6.5,
+        "roleTrend": "dropping",
         "fgaPerMin": 0.288,
         "usgProxy": 0.356,
-        "usgDelta7": null
+        "usgDelta7": -0.083
       },
       "fgm": 1.6,
       "fga": 2.8,
@@ -19236,12 +19236,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.6,
-        "mpgAccel": -1.5,
+        "mpgSlope7": 4.4,
+        "mpgAccel": -1.4,
         "roleTrend": "surge",
         "fgaPerMin": 0.297,
         "usgProxy": 0.368,
-        "usgDelta7": -0.012
+        "usgDelta7": -0.024
       },
       "fgm": 1.8,
       "fga": 3.9,
@@ -19416,12 +19416,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 5.1,
+        "mpgSlope7": 4.4,
         "mpgAccel": null,
         "roleTrend": "surge",
         "fgaPerMin": 0.246,
         "usgProxy": 0.278,
-        "usgDelta7": -0.004
+        "usgDelta7": -0.01
       },
       "fgm": 1.1,
       "fga": 2.6,
@@ -19536,12 +19536,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.0,
-        "mpgAccel": null,
-        "roleTrend": "rising",
+        "mpgSlope7": 4.2,
+        "mpgAccel": 1.2,
+        "roleTrend": "surge",
         "fgaPerMin": 0.297,
         "usgProxy": 0.393,
-        "usgDelta7": 0.019
+        "usgDelta7": 0.031
       },
       "fgm": 2.4,
       "fga": 5.8,
@@ -19596,12 +19596,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
-        "mpgAccel": null,
-        "roleTrend": "steady",
+        "mpgSlope7": -7.8,
+        "mpgAccel": -2.0,
+        "roleTrend": "surge",
         "fgaPerMin": 0.341,
         "usgProxy": 0.4,
-        "usgDelta7": null
+        "usgDelta7": 0.257
       },
       "fgm": 1.8,
       "fga": 4.7,
@@ -20076,12 +20076,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 8.5,
+        "mpgSlope7": 6.4,
         "mpgAccel": null,
         "roleTrend": "surge",
         "fgaPerMin": 0.34,
         "usgProxy": 0.401,
-        "usgDelta7": -0.061
+        "usgDelta7": -0.069
       },
       "fgm": 1.6,
       "fga": 4.0,
@@ -20316,12 +20316,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.5,
-        "mpgAccel": 2.2,
-        "roleTrend": "surge",
+        "mpgSlope7": null,
+        "mpgAccel": null,
+        "roleTrend": "steady",
         "fgaPerMin": 0.095,
         "usgProxy": 0.15,
-        "usgDelta7": 0.064
+        "usgDelta7": null
       },
       "fgm": 0.7,
       "fga": 1.0,
@@ -20436,12 +20436,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.9,
-        "mpgAccel": 6.0,
+        "mpgSlope7": -1.1,
+        "mpgAccel": null,
         "roleTrend": "rising",
         "fgaPerMin": 0.228,
         "usgProxy": 0.289,
-        "usgDelta7": 0.058
+        "usgDelta7": 0.053
       },
       "fgm": 1.8,
       "fga": 4.7,
@@ -20616,12 +20616,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 4.8,
-        "mpgAccel": 3.4,
+        "mpgSlope7": 7.8,
+        "mpgAccel": 4.3,
         "roleTrend": "surge",
         "fgaPerMin": 0.247,
         "usgProxy": 0.339,
-        "usgDelta7": 0.157
+        "usgDelta7": 0.126
       },
       "fgm": 1.5,
       "fga": 3.0,
@@ -21036,12 +21036,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.7,
+        "mpgSlope7": null,
         "mpgAccel": null,
-        "roleTrend": "rising",
+        "roleTrend": "steady",
         "fgaPerMin": 0.248,
         "usgProxy": 0.322,
-        "usgDelta7": -0.047
+        "usgDelta7": null
       },
       "fgm": 1.5,
       "fga": 2.8,
@@ -21276,12 +21276,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.8,
+        "mpgSlope7": 5.0,
         "mpgAccel": 0.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.37,
         "usgProxy": 0.485,
-        "usgDelta7": 0.104
+        "usgDelta7": 0.132
       },
       "fgm": 2.2,
       "fga": 5.8,
@@ -21396,12 +21396,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 7.7,
-        "mpgAccel": null,
-        "roleTrend": "surge",
+        "mpgSlope7": -1.3,
+        "mpgAccel": 3.3,
+        "roleTrend": "rising",
         "fgaPerMin": 0.32,
         "usgProxy": 0.425,
-        "usgDelta7": 0.029
+        "usgDelta7": 0.055
       },
       "fgm": 1.8,
       "fga": 4.9,
@@ -21756,12 +21756,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.6,
+        "mpgSlope7": 3.9,
         "mpgAccel": null,
-        "roleTrend": "dropping",
+        "roleTrend": "surge",
         "fgaPerMin": 0.221,
         "usgProxy": 0.348,
-        "usgDelta7": -0.125
+        "usgDelta7": -0.095
       },
       "fgm": 1.6,
       "fga": 2.4,
@@ -21936,12 +21936,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 7.3,
+        "mpgSlope7": null,
         "mpgAccel": null,
-        "roleTrend": "surge",
+        "roleTrend": "steady",
         "fgaPerMin": 0.222,
         "usgProxy": 0.254,
-        "usgDelta7": 0.041
+        "usgDelta7": null
       },
       "fgm": 1.2,
       "fga": 3.6,
@@ -22716,12 +22716,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 8.5,
-        "mpgAccel": 6.8,
-        "roleTrend": "surge",
+        "mpgSlope7": 1.0,
+        "mpgAccel": null,
+        "roleTrend": "steady",
         "fgaPerMin": 0.223,
         "usgProxy": 0.341,
-        "usgDelta7": -0.021
+        "usgDelta7": -0.055
       },
       "fgm": 1.0,
       "fga": 1.9,
@@ -22776,12 +22776,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 3.7,
+        "mpgSlope7": 2.9,
         "mpgAccel": null,
-        "roleTrend": "surge",
+        "roleTrend": "rising",
         "fgaPerMin": 0.288,
         "usgProxy": 0.378,
-        "usgDelta7": -0.024
+        "usgDelta7": 0.06
       },
       "fgm": 1.4,
       "fga": 2.2,
@@ -23424,12 +23424,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 2.7,
+        "mpgSlope7": null,
         "mpgAccel": null,
-        "roleTrend": "surge",
+        "roleTrend": "steady",
         "fgaPerMin": 0.206,
         "usgProxy": 0.206,
-        "usgDelta7": 0.127
+        "usgDelta7": null
       },
       "fgm": 0.7,
       "fga": 1.3,
@@ -23544,12 +23544,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 1.1,
+        "mpgSlope7": null,
         "mpgAccel": null,
-        "roleTrend": "dropping",
+        "roleTrend": "steady",
         "fgaPerMin": 0.292,
         "usgProxy": 0.383,
-        "usgDelta7": -0.083
+        "usgDelta7": null
       },
       "fgm": 1.0,
       "fga": 2.6,
@@ -23664,12 +23664,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": -0.7,
+        "mpgSlope7": null,
         "mpgAccel": null,
         "roleTrend": "steady",
         "fgaPerMin": 0.224,
         "usgProxy": 0.316,
-        "usgDelta7": -0.056
+        "usgDelta7": null
       },
       "fgm": 1.5,
       "fga": 3.0,
@@ -24204,12 +24204,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": null,
+        "mpgSlope7": 6.2,
         "mpgAccel": null,
-        "roleTrend": "steady",
+        "roleTrend": "surge",
         "fgaPerMin": 0.28,
         "usgProxy": 0.369,
-        "usgDelta7": null
+        "usgDelta7": 0.042
       },
       "fgm": 1.6,
       "fga": 3.6,
@@ -25037,12 +25037,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 5.7,
+        "mpgSlope7": 7.7,
         "mpgAccel": 0.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.184,
         "usgProxy": 0.255,
-        "usgDelta7": 0.12
+        "usgDelta7": 0.131
       },
       "fgm": 0.7,
       "fga": 1.9,
@@ -25337,12 +25337,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 0.8,
+        "mpgSlope7": 2.1,
         "mpgAccel": null,
         "roleTrend": "surge",
         "fgaPerMin": 0.274,
         "usgProxy": 0.338,
-        "usgDelta7": 0.091
+        "usgDelta7": 0.104
       },
       "fgm": 1.0,
       "fga": 2.8,
@@ -26910,12 +26910,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 11.7,
+        "mpgSlope7": 15.0,
         "mpgAccel": 0.0,
         "roleTrend": "surge",
         "fgaPerMin": 0.24,
         "usgProxy": 0.327,
-        "usgDelta7": 0.056
+        "usgDelta7": 0.121
       },
       "fgm": 0.9,
       "fga": 2.0,
@@ -28554,12 +28554,12 @@
       },
       "signal": null,
       "momentum": {
-        "mpgSlope7": 10.0,
-        "mpgAccel": 0.0,
-        "roleTrend": "surge",
+        "mpgSlope7": null,
+        "mpgAccel": null,
+        "roleTrend": "steady",
         "fgaPerMin": 0.32,
         "usgProxy": 0.398,
-        "usgDelta7": -0.102
+        "usgDelta7": null
       },
       "fgm": 0.4,
       "fga": 1.6,

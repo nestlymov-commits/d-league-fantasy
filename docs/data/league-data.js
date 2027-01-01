@@ -9,7 +9,7 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-01 18:06 (TST)",
+    "lastUpdated": "2027-01-01 21:17 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
     "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-01 18:06 (TST)",
     "matchupsUpdatedAt": "2027-01-01 18:06 (TST)"
@@ -10646,7 +10646,7 @@ window.__DLEAGUE_DATA__ = {
     }
   ],
   "faPool": {
-    "updatedAt": "2027-01-01 18:06 (TST)",
+    "updatedAt": "2027-01-01 21:17 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -10796,7 +10796,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 137,
-        "pctRos": 24,
+        "pctRos": 25,
         "fgm": 3.3,
         "fga": 8.0,
         "fgPct": 0.407,
@@ -11923,7 +11923,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 226,
-        "pctRos": 4,
+        "pctRos": 3,
         "fgm": 2.6,
         "fga": 5.5,
         "fgPct": 0.464,
@@ -12107,7 +12107,7 @@ window.__DLEAGUE_DATA__ = {
         "status": "O",
         "availability": "FA",
         "rank": 236,
-        "pctRos": 10,
+        "pctRos": 9,
         "fgm": 4.4,
         "fga": 9.2,
         "fgPct": 0.481,
