@@ -378,6 +378,7 @@
       leagueName: meta.leagueName || (isDLeague ? "D-League" : (isUniversal ? "BasketHub 全 NBA 戰情室" : `Yahoo League ${leagueId}`)),
       isDLeague,
       isUniversal,
+      isPreDraft: Boolean(meta.isPreDraft),
       isOneWin,
       isPoints,
       isPointsOnly,
