@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 07:46 (TST)",
+  "updatedAt": "2027-01-01 09:22 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -15,8 +15,8 @@ window.__DLEAGUE_NEWS__ = {
       "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
       "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
       "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
-      "publishedAt": "01/01 07:28",
-      "ts": 1798759729.0,
+      "publishedAt": "01/01 08:54",
+      "ts": 1798764896.0,
       "category": "transaction",
       "matchedPlayers": [
         {
@@ -32,6 +32,70 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+      "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
+      "publishedAt": "01/01 08:51",
+      "ts": 1798764704.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Brandin Podziemski Out At Least Two Weeks With Oblique Strain",
+      "summary": "Brandin Podziemski will miss at least two weeks with an oblique strain. The Golden State Warriors guard was injured in the fourth quarter of Wednesday's 106-105 win over the Houston Rockets. Podziemski was hurt when he collided with Amen Thompson while trying ",
+      "url": "https://basketball.realgm.com/wiretap/289175/Brandin-Podziemski-Out-At-Least-Two-Weeks-With-Oblique-Strain",
+      "publishedAt": "01/01 07:34",
+      "ts": 1798760071.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Brandin Podziemski",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        },
+        {
+          "player": "Amen Thompson",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Kristaps Porzingis, Wizards Nearing Buyout Of $20M Contract",
+      "summary": "Kristaps Porzingis and the Washington Wizards are expected to finalize a contract buyout in the coming days, sources told ESPN. Porzingis will give back almost all of his $20 million salary for this season. Porzingis has stepped away from basketball after 10 N",
+      "url": "https://basketball.realgm.com/wiretap/289174/Kristaps-Porzingis-Wizards-Nearing-Buyout-Of-$20M-Contract",
+      "publishedAt": "01/01 07:30",
+      "ts": 1798759823.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Kristaps Porziņģis",
+          "status": "fa",
+          "rank": 597
+        }
+      ],
+      "scope": "fa"
     },
     {
       "source": "CBS Sports",
@@ -251,32 +315,15 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Draymond Green: Will remain away from team",
-      "summary": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/draymond-green-3299",
-      "publishedAt": "12/31 11:28",
-      "ts": 1798687680.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Joel Embiid: Off injury report for Friday",
-      "summary": "Embiid (ankle) is not listed on the injury report ahead of Friday's game in Milwaukee. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "publishedAt": "12/31 11:15",
-      "ts": 1798686900.0,
+      "title": "Dejounte Murray: Ruled out versus Knicks",
+      "summary": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
+      "publishedAt": "12/31 13:14",
+      "ts": 1798694040.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Joel Embiid",
+          "player": "Dejounte Murray",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
@@ -286,15 +333,51 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Walker Kessler: Won't play Thursday",
-      "summary": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
-      "publishedAt": "12/31 11:10",
-      "ts": 1798686600.0,
-      "category": "injury",
+      "title": "Domantas Sabonis: Returns to Thursday's contest",
+      "summary": "Sabonis (face) returned to Thursday's game against the Nets, per the broadcast. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+      "publishedAt": "12/31 13:13",
+      "ts": 1798693980.0,
+      "category": "news",
       "matchedPlayers": [
         {
-          "player": "Walker Kessler",
+          "player": "Domantas Sabonis",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Domantas Sabonis: Heads to locker room Thursday",
+      "summary": "Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Joshua of KCRA News in Sacramento. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+      "publishedAt": "12/31 12:56",
+      "ts": 1798692960.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Domantas Sabonis",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Derik Queen: Starting against Lakers",
+      "summary": "Queen will start Thursday's game versus the Lakers, Thuc Nhi Nguyen of the Los Angeles Times reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/derik-queen-6541",
+      "publishedAt": "12/31 12:50",
+      "ts": 1798692600.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Derik Queen",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
@@ -304,36 +387,18 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "VJ Edgecombe: Iffy for Friday",
-      "summary": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "publishedAt": "12/31 11:09",
-      "ts": 1798686540.0,
-      "category": "injury",
+      "title": "Aday Mara: Starting versus Heat",
+      "summary": "Mara will start Thursday's game against Miami, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/aday-mara-6932",
+      "publishedAt": "12/31 12:45",
+      "ts": 1798692300.0,
+      "category": "lineup",
       "matchedPlayers": [
         {
-          "player": "VJ Edgecombe",
+          "player": "Aday Mara",
           "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Available Friday",
-      "summary": "James (back) is not listed on the injury report for Friday's game against Milwaukee, per Adam Aaronson of PhillyVoice.com. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "12/31 11:07",
-      "ts": 1798686420.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
+          "teamId": 5,
+          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
@@ -555,42 +620,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Warriors Give Wizards Time To Find Third Team In Anthony Davis Trade",
-      "summary": "The Golden State Warriors are giving the Washington Wizards a couple days to try to find a third team in the trade involving Anthony Davis , sources told Jake Fischer of The People's Insider. The Wizards, who currently need to waive two players to complete the",
-      "url": "https://basketball.realgm.com/wiretap/289155/Warriors-Give-Wizards-Time-To-Find-Third-Team-In-Anthony-Davis-Trade",
-      "publishedAt": "12/30 14:00",
-      "ts": 1798610422.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Jaylen Brown Misses Sixers' Win Over Kings Due To Injury Management",
-      "summary": "Jaylen Brown missed the Philadelphia 76ers' 128-85 win over the Sacramento Kings on Tuesday night due to left hamstring injury management. Brown has now missed 12 games on the year, including eight straight games earlier in the season with a left hamstring inj",
-      "url": "https://basketball.realgm.com/wiretap/289154/Jaylen-Brown-Misses-Sixers-Win-Over-Kings-Due-To-Injury-Management",
-      "publishedAt": "12/30 13:50",
-      "ts": 1798609822.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jaylen Brown",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
       "source": "CBS Sports",
       "title": "NBA Power Rankings: Celtics continue to look like geniuses for trading Jaylen Brown",
       "summary": "Meanwhile, Cooper Flagg has the Mavericks roaring into the top five and the Heat are cooling off",
@@ -770,29 +799,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "transaction",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Nuggets to release DeMar DeRozan: Potential landing spots for veteran forward after short stint in Denver",
-      "summary": "DeRozan found himself outside Denver's rotation after the Aaron Gordon trade and he will now seek out a new team",
-      "url": "https://www.cbssports.com/nba/news/demar-derozan-landing-spots-nuggets-release/",
-      "publishedAt": "12/29 04:28",
-      "ts": 1798489729.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Aaron Gordon",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        },
-        {
-          "player": "DeMar DeRozan",
-          "status": "fa",
-          "rank": 260
-        }
-      ],
-      "scope": "rostered"
     }
   ]
 };
