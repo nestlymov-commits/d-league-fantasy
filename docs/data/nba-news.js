@@ -1,15 +1,60 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 06:48 (TST)",
+  "updatedAt": "2027-01-02 07:45 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 29,
-  "faHits": 7,
+  "rosteredHits": 28,
+  "faHits": 8,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Wizards' Adam Caporn Has Not Spoken With Draymond Green Since Trade",
+      "summary": "Adam Caporn has not spoken with Draymond Green since the Washington Wizards acquired him from the Golden State Warriors. The interim head coach confirmed on Friday that Green is not with the team. \"He's been given permission to be away from the team at this po",
+      "url": "https://basketball.realgm.com/wiretap/289182/Wizards-Adam-Caporn-Has-Not-Spoken-With-Draymond-Green-Since-Trade",
+      "publishedAt": "01/02 07:01",
+      "ts": 1798844512.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "fa"
+    },
+    {
+      "source": "RealGM",
+      "title": "Mike Dunleavy Criticizes Kristaps Porzingis For Not Honoring $20M Contract",
+      "summary": "Mike Dunleavy criticized Kristaps Porzingis on Friday for stepping away from the Golden State Warriors before the season. The general manager said Porzingis' absence contributed to the team's decision to trade Draymond Green for Anthony Davis. Dunleavy was ask",
+      "url": "https://basketball.realgm.com/wiretap/289181/Mike-Dunleavy-Criticizes-Kristaps-Porzingis-For-Not-Honoring-$20M-Contract",
+      "publishedAt": "01/02 06:25",
+      "ts": 1798842321.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Anthony Davis",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        },
+        {
+          "player": "Kristaps Porziņģis",
+          "status": "fa",
+          "rank": 597
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "CBS Sports",
       "title": "NBA bold predictions for 2027: A busy trade deadline, Cooper Flagg's liftoff, a surprising champ and more",
@@ -133,39 +178,86 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Karl-Anthony Towns: Dominates with 24 points, 20 boards",
-      "summary": "Towns totaled 24 points (6-13 FG, 1-2 3Pt, 11-11 FT), 20 rebounds, three assists, two blocks and two steals across 32 minutes during Thursday's 121-102 loss to the Suns. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
-      "publishedAt": "01/01 10:31",
-      "ts": 1798770660.0,
-      "category": "news",
+      "title": "VJ Edgecombe: Ruled out Friday",
+      "summary": "Edgecombe (back) is listed as out for Friday's game in Milwaukee. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
+      "publishedAt": "01/01 11:37",
+      "ts": 1798774620.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Karl-Anthony Towns",
+          "player": "VJ Edgecombe",
           "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
+          "teamId": 6,
+          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Jalen Brunson: Scores 24 despite shooting struggles",
-      "summary": "Brunson finished Thursday's 121-102 loss to the Suns with 24 points (8-23 FG, 1-5 3Pt, 7-9 FT), two rebounds, six assists and one block across 37 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405",
-      "publishedAt": "01/01 10:28",
-      "ts": 1798770480.0,
-      "category": "news",
+      "title": "Walker Kessler: Questionable for Saturday",
+      "summary": "Kessler (illness) is listed as questionable for Saturday's game in Chicago. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
+      "publishedAt": "01/01 11:05",
+      "ts": 1798772700.0,
+      "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Jalen Brunson",
+          "player": "Walker Kessler",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Zion Williamson: Upgraded to probable for Saturday",
+      "summary": "Williamson (back) is listed as probable for Saturday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
+      "publishedAt": "01/01 10:56",
+      "ts": 1798772160.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Zion Williamson",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Will play Friday",
+      "summary": "Quickley (finger) is available for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "01/01 10:52",
+      "ts": 1798771920.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Immanuel Quickley",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Michael Porter: Questionable for Saturday",
+      "summary": "Porter (illness) is listed as questionable for Saturday's game against Miami. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
+      "publishedAt": "01/01 10:50",
+      "ts": 1798771800.0,
+      "category": "injury",
+      "matchedPlayers": [],
+      "scope": "nba"
     },
     {
       "source": "CBS Sports",
@@ -186,60 +278,6 @@ window.__DLEAGUE_NEWS__ = {
           "player": "Draymond Green",
           "status": "fa",
           "rank": 244
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Devin Booker: Torches Knicks for 37 points",
-      "summary": "Booker supplied 37 points (12-24 FG, 2-7 3Pt, 11-12 FT), six rebounds and nine assists over 37 minutes during Thursday's 121-102 win over the Knicks. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/devin-booker-3711",
-      "publishedAt": "01/01 09:57",
-      "ts": 1798768620.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Devin Booker",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jarrett Allen: Listed as questionable for Saturday",
-      "summary": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jarrett-allen-4122",
-      "publishedAt": "01/01 09:50",
-      "ts": 1798768200.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Jarrett Allen",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jared McCain: Sinks six triples in victory",
-      "summary": "McCain racked up 24 points (8-16 FG, 6-11 3Pt, 2-2 FT), six rebounds and three assists in 35 minutes during Thursday's 114-109 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
-      "publishedAt": "01/01 09:41",
-      "ts": 1798767660.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jared McCain",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -543,17 +581,6 @@ window.__DLEAGUE_NEWS__ = {
       "scope": "rostered"
     },
     {
-      "source": "RealGM",
-      "title": "Spurs-Knicks Draws 7M Viewers, Most Ever For Noon NBA Christmas Game",
-      "summary": "The San Antonio Spurs and New York Knicks averaged 7 million viewers on Friday, the largest audience ever for a noon ET NBA game on Christmas Day. The rematch of last season's NBA Finals peaked at 8.5 million. The previous record was 6.4 million, set last year",
-      "url": "https://basketball.realgm.com/wiretap/289162/Spurs-Knicks-Draws-7M-Viewers-Most-Ever-For-Noon-NBA-Christmas-Game",
-      "publishedAt": "12/31 07:50",
-      "ts": 1798674644.0,
-      "category": "news",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
       "source": "CBS Sports",
       "title": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
       "summary": "If the Wizards can't find a team to take Green as a third team, they will reportedly try to convince him to play the year out in Washington",
@@ -569,29 +596,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "RealGM Radio: Breaking Down The Anthony Davis To The Warriors Trade",
-      "summary": "The Golden State Warriors end the Draymond Green era with a stunning Anthony Davis trade. Can Steph Curry and Anthony Davis form a championship-caliber duo, or has the Warriors' window closed for good? Wes Goldberg breaks down the blockbuster deal sending Dray",
-      "url": "https://basketball.realgm.com/wiretap/289161/RealGM-Radio-Breaking-Down-The-Anthony-Davis-To-The-Warriors-Trade",
-      "publishedAt": "12/31 02:30",
-      "ts": 1798655414.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        },
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
