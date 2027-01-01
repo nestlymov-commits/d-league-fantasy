@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 00:56 (TST)",
+  "updatedAt": "2027-01-02 01:45 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -66,33 +66,15 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Anthony Davis: Expected to make Warriors debut Saturday",
-      "summary": "Davis is with the Warriors and will practice Friday, with the expectation that he'll make his team debut Saturday against Brooklyn, Brett Siegel of ClutchPoints.com Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
-      "publishedAt": "01/01 16:51",
-      "ts": 1798793460.0,
-      "category": "news",
+      "title": "Evan Mobley: Delivers impressive two-way performance",
+      "summary": "Mobley logged 21 points (10-13 FG, 0-1 3Pt, 1-3 FT), 10 rebounds, four assists, three blocks and two steals across 32 minutes during Thursday's 135-123 victory over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/evan-mobley-5355",
+      "publishedAt": "01/01 17:41",
+      "ts": 1798796460.0,
+      "category": "transaction",
       "matchedPlayers": [
         {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Desmond Bane: Rebounds with 22-point performance",
-      "summary": "Bane registered 22 points (9-16 FG, 3-9 3Pt, 1-1 FT), two rebounds and three assists over 25 minutes during Thursday's 135-110 win over Indiana. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-      "publishedAt": "01/01 15:31",
-      "ts": 1798788660.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Desmond Bane",
+          "player": "Evan Mobley",
           "status": "rostered",
           "teamId": 11,
           "teamName": "謙卑的鐵匠"
@@ -102,36 +84,72 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
-      "title": "Brandon Miller: Struggles with shooting efficiency",
-      "summary": "Miller recorded 14 points (4-15 FG, 1-7 3Pt, 5-5 FT), seven rebounds and two assists across 37 minutes during Thursday's 115-93 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
-      "publishedAt": "01/01 15:24",
-      "ts": 1798788240.0,
+      "title": "James Harden: Scores 19 points against former team",
+      "summary": "Harden ended Thursday's 135-123 win over the Clippers with 19 points (5-11 FG, 3-6 3Pt, 6-6 FT), three rebounds, six assists and one steal over 36 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/james-harden-3018",
+      "publishedAt": "01/01 17:37",
+      "ts": 1798796220.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Brandon Miller",
+          "player": "James Harden",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 10,
+          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Stephon Castle: Explodes for 28 points, 14 assists",
-      "summary": "Castle racked up 28 points (7-16 FG, 4-10 3Pt, 10-12 FT), two rebounds, 14 assists and three steals over 34 minutes during Thursday's 115-93 victory over the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "title": "Julian Champagnie: Ruled out Friday",
+      "summary": "Champagnie is out for Friday's game against the Wizards due to rest. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/julian-champagnie-5728",
+      "publishedAt": "01/01 17:33",
+      "ts": 1798795980.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Julian Champagnie",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephon Castle: Not playing due to rest",
+      "summary": "Castle is out for Friday's game against the Wizards due to rest. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
-      "publishedAt": "01/01 15:17",
-      "ts": 1798787820.0,
-      "category": "news",
+      "publishedAt": "01/01 17:23",
+      "ts": 1798795380.0,
+      "category": "injury",
       "matchedPlayers": [
         {
           "player": "Stephon Castle",
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Onyeka Okongwu: Falls one rebound shy of double-double",
+      "summary": "Okongwu totaled 13 points (6-9 FG, 1-2 3Pt), nine rebounds, three assists and one block across 32 minutes during Thursday's 128-111 win over the Bucks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/onyeka-okongwu-5118",
+      "publishedAt": "01/01 17:11",
+      "ts": 1798794660.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Onyeka Okongwu",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
         }
       ],
       "scope": "rostered"
@@ -443,24 +461,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jeremiah Fears: Records five steals in loss",
-      "summary": "Fears finished with 27 points (12-22 FG, 0-4 3Pt, 3-5 FT), six rebounds, four assists and five steals over 39 minutes in Thursday's 116-111 loss to the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jeremiah-fears-6546",
-      "publishedAt": "12/31 17:15",
-      "ts": 1798708500.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jeremiah Fears",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
