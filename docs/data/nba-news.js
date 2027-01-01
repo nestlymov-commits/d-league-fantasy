@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 04:51 (TST)",
+  "updatedAt": "2027-01-02 05:46 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 28,
+  "rosteredHits": 29,
   "faHits": 7,
   "items": [
     {
@@ -60,89 +60,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Austin Reaves: Pours in 33 points against Pelicans",
-      "summary": "Reaves chipped in 33 points (8-15 FG, 4-8 3Pt, 13-13 FT), three rebounds, seven assists and two steals over 37 minutes during Thursday's 116-111 victory over the Pelicans. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/austin-reaves-5334",
-      "publishedAt": "01/01 20:46",
-      "ts": 1798807560.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Austin Reaves",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Darius Acuff: Drops 25 points in blowout loss",
-      "summary": "Acuff closed Thursday's 129-105 loss to the Nets with 25 points (10-23 FG, 1-7 3Pt, 4-6 FT), two rebounds and five assists across 34 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/darius-acuff-6931",
-      "publishedAt": "01/01 20:43",
-      "ts": 1798807380.0,
-      "category": "lineup",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Julius Randle: Posts balanced line in blowout victory",
-      "summary": "Randle recorded 19 points (6-13 FG, 1-6 3Pt, 6-8 FT), five rebounds, five assists and one block in 28 minutes during Thursday's 129-105 victory over the Kings. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/julius-randle-3574",
-      "publishedAt": "01/01 20:27",
-      "ts": 1798806420.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Julius Randle",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jaden McDaniels: Continues productive offensive stretch",
-      "summary": "McDaniels supplied 16 points (5-12 FG, 1-3 3Pt, 5-8 FT), four rebounds, five assists and two steals over 37 minutes during Thursday's 123-114 loss to Denver. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jaden-mcdaniels-5221",
-      "publishedAt": "01/01 20:20",
-      "ts": 1798806000.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Jaden McDaniels",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Ayo Dosunmu: Productive two-way effort in loss",
-      "summary": "Dosunmu notched 17 points (8-17 FG, 1-4 3Pt, 0-2 FT), seven rebounds, three assists and three steals in 31 minutes during Thursday's 123-114 loss to the Nuggets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/ayo-dosunmu-5337",
-      "publishedAt": "01/01 20:16",
-      "ts": 1798805760.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Ayo Dosunmu",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
@@ -233,6 +150,96 @@ window.__DLEAGUE_NEWS__ = {
           "player": "Draymond Green",
           "status": "fa",
           "rank": 244
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jared McCain: Sinks six triples in victory",
+      "summary": "McCain racked up 24 points (8-16 FG, 6-11 3Pt, 2-2 FT), six rebounds and three assists in 35 minutes during Thursday's 114-109 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
+      "publishedAt": "01/01 09:41",
+      "ts": 1798767660.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jared McCain",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Shai Gilgeous-Alexander: Erupts for second straight 40-point game",
+      "summary": "Gilgeous-Alexander recorded 40 points (12-30 FG, 2-7 3Pt, 14-16 FT), two rebounds, seven assists and one steal over 37 minutes during Thursday's 114-109 win over Miami. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/shai-gilgeous-alexander-4387",
+      "publishedAt": "01/01 09:35",
+      "ts": 1798767300.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Shai Gilgeous-Alexander",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Bam Adebayo: Registers 18 points in narrow loss",
+      "summary": "Adebayo finished Thursday's 114-109 loss to Oklahoma City with 18 points (7-17 FG, 2-5 3Pt, 2-2 FT), six rebounds and three assists over 37 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/bam-adebayo-4153",
+      "publishedAt": "01/01 09:32",
+      "ts": 1798767120.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Bam Adebayo",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Giannis Antetokounmpo: Flirts with triple-double in loss",
+      "summary": "Antetokounmpo accumulated 27 points (8-18 FG, 1-2 3Pt, 10-16 FT), 13 rebounds, eight assists and one block across 33 minutes during Thursday's 114-109 loss to the Thunder. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/giannis-antetokounmpo-3456",
+      "publishedAt": "01/01 09:30",
+      "ts": 1798767000.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Josh Giddey: Listed as questionable for Saturday",
+      "summary": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
+      "publishedAt": "01/01 09:22",
+      "ts": 1798766520.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Josh Giddey",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
