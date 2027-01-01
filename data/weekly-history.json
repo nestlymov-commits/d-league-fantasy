@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2027-01-01 07:30 (TST)",
+  "capturedAt": "2027-01-01 08:01 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -21,14 +21,14 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.468,
+        "fgPct": 0.472,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.802,
-        "tpm": 38,
-        "pts": 373,
-        "reb": 122,
-        "ast": 88,
+        "ftPct": 0.811,
+        "tpm": 41,
+        "pts": 386,
+        "reb": 123,
+        "ast": 91,
         "st": 34,
         "blk": 12,
         "to": 29
@@ -83,7 +83,7 @@
         "fta": 0,
         "ftPct": 0.696,
         "tpm": 42,
-        "pts": 354,
+        "pts": 356,
         "reb": 107,
         "ast": 66,
         "st": 18,
@@ -125,12 +125,12 @@
         "fta": 0,
         "ftPct": 0.882,
         "tpm": 30,
-        "pts": 265,
-        "reb": 81,
-        "ast": 70,
+        "pts": 269,
+        "reb": 82,
+        "ast": 72,
         "st": 7,
         "blk": 14,
-        "to": 37
+        "to": 38
       }
     },
     {
@@ -147,13 +147,13 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.481,
+        "fgPct": 0.479,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.787,
         "tpm": 20,
-        "pts": 213,
-        "reb": 85,
+        "pts": 215,
+        "reb": 86,
         "ast": 59,
         "st": 12,
         "blk": 9,
@@ -165,23 +165,23 @@
         "fgPct": 0.427,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.795,
-        "tpm": 36,
-        "pts": 247,
-        "reb": 101,
-        "ast": 75,
-        "st": 17,
+        "ftPct": 0.804,
+        "tpm": 38,
+        "pts": 255,
+        "reb": 105,
+        "ast": 76,
+        "st": 18,
         "blk": 9,
-        "to": 34
+        "to": 35
       }
     },
     {
       "week": 10,
       "teamAId": 7,
       "teamBId": 9,
-      "scoreA": 4,
+      "scoreA": 3,
       "scoreB": 4,
-      "ties": 1,
+      "ties": 2,
       "gamesPlayedA": 0,
       "gamesRemA": 0,
       "gamesPlayedB": 0,
@@ -189,17 +189,17 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.486,
+        "fgPct": 0.48,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.72,
         "tpm": 23,
         "pts": 227,
-        "reb": 90,
+        "reb": 92,
         "ast": 79,
         "st": 20,
         "blk": 7,
-        "to": 34
+        "to": 35
       },
       "statsB": {
         "fgm": 0,
@@ -231,13 +231,13 @@
       "statsA": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.456,
+        "fgPct": 0.458,
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.806,
-        "tpm": 51,
-        "pts": 359,
-        "reb": 81,
+        "tpm": 52,
+        "pts": 364,
+        "reb": 82,
         "ast": 67,
         "st": 27,
         "blk": 12,
@@ -246,16 +246,16 @@
       "statsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.47,
+        "fgPct": 0.471,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.717,
+        "ftPct": 0.729,
         "tpm": 31,
-        "pts": 270,
-        "reb": 91,
+        "pts": 274,
+        "reb": 92,
         "ast": 64,
-        "st": 23,
-        "blk": 9,
+        "st": 22,
+        "blk": 10,
         "to": 25
       }
     }
@@ -2339,5 +2339,5 @@
     }
   ],
   "currentWeek": 10,
-  "matchupsUpdatedAt": "2027-01-01 07:30 (TST)"
+  "matchupsUpdatedAt": "2027-01-01 08:01 (TST)"
 }
