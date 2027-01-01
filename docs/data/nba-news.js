@@ -1,15 +1,51 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 22:59 (TST)",
+  "updatedAt": "2027-01-01 23:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 39,
-  "rosteredHits": 26,
+  "totalItems": 41,
+  "rosteredHits": 29,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "NBA bold predictions for 2027: A busy trade deadline, Cooper Flagg's liftoff, a surprising champ and more",
+      "summary": "2027 is officially here, which means everyone gets a fresh start (kind of)",
+      "url": "https://www.cbssports.com/nba/news/nba-bold-predictions-2027/",
+      "publishedAt": "01/01 23:12",
+      "ts": 1798816353.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Keegan Murray Unsure If Ankle Will Need Managed All Season",
+      "summary": "Keegan Murray made his return to the Sacramento Kings lineup in Thursday's home loss to the Brooklyn Nets. Murray hopes he's back to stay, but admitted he's unsure where things stand with his surgically repaired left ankle. \"It's happened what, twice, three ti",
+      "url": "https://basketball.realgm.com/wiretap/289180/Keegan-Murray-Unsure-If-Ankle-Will-Need-Managed-All-Season",
+      "publishedAt": "01/01 23:02",
+      "ts": 1798815757.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Keegan Murray",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Knicks Have Shown Interest In Dillon Brooks",
@@ -24,6 +60,60 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Desmond Bane: Rebounds with 22-point performance",
+      "summary": "Bane registered 22 points (9-16 FG, 3-9 3Pt, 1-1 FT), two rebounds and three assists over 25 minutes during Thursday's 135-110 win over Indiana. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
+      "publishedAt": "01/01 15:31",
+      "ts": 1798788660.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Desmond Bane",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Brandon Miller: Struggles with shooting efficiency",
+      "summary": "Miller recorded 14 points (4-15 FG, 1-7 3Pt, 5-5 FT), seven rebounds and two assists across 37 minutes during Thursday's 115-93 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "publishedAt": "01/01 15:24",
+      "ts": 1798788240.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Brandon Miller",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Stephon Castle: Explodes for 28 points, 14 assists",
+      "summary": "Castle racked up 28 points (7-16 FG, 4-10 3Pt, 10-12 FT), two rebounds, 14 assists and three steals over 34 minutes during Thursday's 115-93 victory over the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
+      "publishedAt": "01/01 15:17",
+      "ts": 1798787820.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Stephon Castle",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
@@ -317,24 +407,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "CBS Sports",
-      "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-      "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/",
-      "publishedAt": "12/31 21:46",
-      "ts": 1798724809.0,
+      "title": "2027 NBA All-Star Game: Picking the full roster for the Western Conference",
+      "summary": "Victor Wembanyama and Luka Dončić are easy; what should the rest of the field look like?",
+      "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-western-conference-picks/",
+      "publishedAt": "12/31 21:45",
+      "ts": 1798724720.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Giannis Antetokounmpo",
+          "player": "Victor Wembanyama",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         },
         {
-          "player": "Jayson Tatum",
+          "player": "Luka Dončić",
           "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
+          "teamId": 4,
+          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
@@ -371,35 +461,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Trey Murphy: Drains season-high seven triples",
-      "summary": "Murphy ended with 23 points (8-15 FG, 7-12 3Pt), four rebounds and one assist across 31 minutes in Thursday's 129-105 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-      "publishedAt": "12/31 16:34",
-      "ts": 1798706040.0,
-      "category": "lineup",
-      "matchedPlayers": [],
-      "scope": "nba"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Jamal Murray: Drops 32 points in win",
-      "summary": "Murray finished with 32 points (11-24 FG, 3-8 3Pt, 7-8 FT), four rebounds, eight assists and one steal across 37 minutes in Thursday's 123-114 win over Minnesota. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-      "publishedAt": "12/31 16:17",
-      "ts": 1798705020.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Jamal Murray",
-          "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
         }
       ],
       "scope": "rostered"
@@ -459,24 +520,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 1,
           "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Zach LaVine: Pours in game-high 29 points Thursday",
-      "summary": "LaVine posted 29 points (11-16 FG, 3-7 3Pt, 4-4 FT), six rebounds, one assist and one steal across 36 minutes during Thursday's 129-105 loss to the Nets. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
-      "publishedAt": "12/31 13:57",
-      "ts": 1798696620.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Zach LaVine",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
