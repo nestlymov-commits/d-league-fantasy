@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 16:33 (TST)",
+  "updatedAt": "2027-01-01 18:06 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -179,15 +179,7 @@
     {
       "teamId": 6,
       "teamName": "MARS",
-      "outInStarter": [
-        {
-          "slot": "PF",
-          "player": "OG Anunoby",
-          "yahooId": "5836",
-          "nbaTeam": "NYK",
-          "status": "O"
-        }
-      ],
+      "outInStarter": [],
       "benchedActive": [
         {
           "player": "Peyton Watson",
@@ -201,13 +193,6 @@
       "teamId": 7,
       "teamName": "一哭二鬧三上優雅",
       "outInStarter": [
-        {
-          "slot": "UTIL",
-          "player": "Dejounte Murray",
-          "yahooId": "5660",
-          "nbaTeam": "PHX",
-          "status": "O"
-        },
         {
           "slot": "UTIL",
           "player": "Rui Hachimura",
@@ -247,16 +232,14 @@
     {
       "teamId": 9,
       "teamName": "新波瀬輔",
-      "outInStarter": [
-        {
-          "slot": "PF",
-          "player": "Zion Williamson",
-          "yahooId": "6163",
-          "nbaTeam": "NOP",
-          "status": "O"
-        }
-      ],
+      "outInStarter": [],
       "benchedActive": [
+        {
+          "player": "Michael Porter Jr.",
+          "yahooId": "6025",
+          "nbaTeam": "NOP",
+          "status": "Q"
+        },
         {
           "player": "CJ McCollum",
           "yahooId": "5161",
@@ -269,13 +252,6 @@
       "teamId": 10,
       "teamName": "結束バンド",
       "outInStarter": [
-        {
-          "slot": "G",
-          "player": "Ryan Rollins",
-          "yahooId": "6734",
-          "nbaTeam": "MIL",
-          "status": "O"
-        },
         {
           "slot": "PF",
           "player": "Dillon Brooks",
@@ -328,7 +304,7 @@
       "positions": "PG,SG",
       "status": "O",
       "clearDate": "W (Jan 2)",
-      "rank": 121,
+      "rank": 120,
       "preRank": 80,
       "pctRos": 81,
       "pts": 18.1,
@@ -340,27 +316,13 @@
       "yahooId": "6166",
       "nbaTeam": "SAC",
       "positions": "SF,PF",
-      "status": "O",
+      "status": "Q",
       "clearDate": "W (Jan 2)",
-      "rank": 201,
+      "rank": 199,
       "preRank": 216,
       "pctRos": 37,
       "pts": 14.1,
       "reb": 4.6,
-      "ast": 2.0
-    },
-    {
-      "player": "Scoot Henderson",
-      "yahooId": "10048",
-      "nbaTeam": "POR",
-      "positions": "PG",
-      "status": null,
-      "clearDate": "W (Jan 1)",
-      "rank": 313,
-      "preRank": 165,
-      "pctRos": 12,
-      "pts": 11.3,
-      "reb": 2.6,
       "ast": 2.0
     }
   ],

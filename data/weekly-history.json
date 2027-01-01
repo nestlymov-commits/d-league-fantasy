@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2027-01-01 16:33 (TST)",
+  "capturedAt": "2027-01-01 18:06 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -17,7 +17,7 @@
       "gamesPlayedA": 27,
       "gamesRemA": 18,
       "gamesPlayedB": 22,
-      "gamesRemB": 20,
+      "gamesRemB": 21,
       "statsA": {
         "fgm": 148,
         "fga": 316,
@@ -143,7 +143,7 @@
       "gamesPlayedA": 24,
       "gamesRemA": 17,
       "gamesPlayedB": 25,
-      "gamesRemB": 16,
+      "gamesRemB": 18,
       "statsA": {
         "fgm": 96,
         "fga": 202,
@@ -183,9 +183,9 @@
       "scoreB": 6,
       "ties": 0,
       "gamesPlayedA": 24,
-      "gamesRemA": 17,
+      "gamesRemA": 18,
       "gamesPlayedB": 25,
-      "gamesRemB": 18,
+      "gamesRemB": 20,
       "statsA": {
         "fgm": 84,
         "fga": 177,
@@ -2339,5 +2339,5 @@
     }
   ],
   "currentWeek": 10,
-  "matchupsUpdatedAt": "2027-01-01 13:41 (TST)"
+  "matchupsUpdatedAt": "2027-01-01 18:06 (TST)"
 }

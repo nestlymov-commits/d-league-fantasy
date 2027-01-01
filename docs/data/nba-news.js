@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 17:58 (TST)",
+  "updatedAt": "2027-01-01 18:08 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -274,7 +274,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Ajay Mitchell",
           "status": "fa",
-          "rank": 111
+          "rank": 106
         }
       ],
       "scope": "fa"
