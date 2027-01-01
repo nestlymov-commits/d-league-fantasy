@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-01 12:42 (TST)",
+    "lastUpdated": "2027-01-01 13:41 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-01 12:42 (TST)",
-    "matchupsUpdatedAt": "2027-01-01 12:42 (TST)"
+    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-01 13:41 (TST)",
+    "matchupsUpdatedAt": "2027-01-01 13:41 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -7540,10 +7540,10 @@ window.__DLEAGUE_DATA__ = {
       "gamesPlayedA": 25,
       "gamesRemA": 15,
       "gamesPlayedB": 22,
-      "gamesRemB": 18,
+      "gamesRemB": 19,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=10&mid1=2&mid2=4",
       "tag": "Week 10",
-      "headline": "#4 Ball don’t lie 對決 #1 JANE DOE｜目前比數 5-4（得分 377 vs 424，剩餘出賽場次 15 vs 18）。",
+      "headline": "#4 Ball don’t lie 對決 #1 JANE DOE｜目前比數 5-4（得分 377 vs 424，剩餘出賽場次 15 vs 19）。",
       "liveStatsA": {
         "fgm": 137,
         "fga": 290,
