@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 03:11 (TST)",
+  "updatedAt": "2027-01-02 03:53 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -60,6 +60,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jayson Tatum: Ruled out Friday",
+      "summary": "Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+      "publishedAt": "01/01 19:11",
+      "ts": 1798801860.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jayson Tatum",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
         }
       ],
       "scope": "rostered"
@@ -132,24 +150,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Julian Champagnie: Ruled out Friday",
-      "summary": "Champagnie is out for Friday's game against the Wizards due to rest. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/julian-champagnie-5728",
-      "publishedAt": "01/01 17:33",
-      "ts": 1798795980.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Julian Champagnie",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
         }
       ],
       "scope": "rostered"
