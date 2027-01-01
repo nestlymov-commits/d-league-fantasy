@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 21:17 (TST)",
+  "updatedAt": "2027-01-02 00:03 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -128,7 +128,14 @@
           "status": "O"
         }
       ],
-      "benchedActive": []
+      "benchedActive": [
+        {
+          "player": "Jalen Green",
+          "yahooId": "6513",
+          "nbaTeam": "NOP",
+          "status": null
+        }
+      ]
     },
     {
       "teamId": 4,
@@ -320,7 +327,7 @@
       "clearDate": "W (Jan 2)",
       "rank": 199,
       "preRank": 216,
-      "pctRos": 37,
+      "pctRos": 36,
       "pts": 14.1,
       "reb": 4.6,
       "ast": 2.0

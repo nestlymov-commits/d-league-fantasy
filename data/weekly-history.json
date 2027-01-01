@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2027-01-01 21:17 (TST)",
+  "capturedAt": "2027-01-02 00:03 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -99,7 +99,7 @@
       "scoreB": 6,
       "ties": 0,
       "gamesPlayedA": 24,
-      "gamesRemA": 16,
+      "gamesRemA": 17,
       "gamesPlayedB": 25,
       "gamesRemB": 20,
       "statsA": {
@@ -2339,5 +2339,5 @@
     }
   ],
   "currentWeek": 10,
-  "matchupsUpdatedAt": "2027-01-01 18:06 (TST)"
+  "matchupsUpdatedAt": "2027-01-02 00:03 (TST)"
 }

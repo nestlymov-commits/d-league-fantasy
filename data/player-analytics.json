@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 21:19 (TST)",
+  "updatedAt": "2027-01-02 00:04 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -25370,7 +25370,7 @@
       "yahooId": "10639",
       "nbaTeam": "CLE",
       "positions": "C",
-      "status": "",
+      "status": "Q",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,

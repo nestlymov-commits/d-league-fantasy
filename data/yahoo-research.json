@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 21:17 (TST)",
+  "updatedAt": "2027-01-02 00:03 (TST)",
   "source": "Yahoo Fantasy Public /research (Platform-Wide)",
   "hotAdds": [
     {
@@ -8,10 +8,10 @@
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": null,
-      "pctRos": 12,
-      "pctStart": 11,
-      "adds": 4318,
-      "total": 4336
+      "pctRos": 14,
+      "pctStart": 13,
+      "adds": 6190,
+      "total": 6222
     },
     {
       "player": "Naji Marshall",
@@ -19,10 +19,10 @@
       "nbaTeam": "DAL",
       "positions": "SG,SF,PF",
       "status": null,
-      "pctRos": 13,
-      "pctStart": 11,
-      "adds": 2771,
-      "total": 2793
+      "pctRos": 14,
+      "pctStart": 13,
+      "adds": 3685,
+      "total": 3721
     },
     {
       "player": "Zaccharie Risacher",
@@ -30,10 +30,10 @@
       "nbaTeam": "DAL",
       "positions": "SF,PF",
       "status": null,
-      "pctRos": 18,
-      "pctStart": 16,
-      "adds": 1528,
-      "total": 1552
+      "pctRos": 19,
+      "pctStart": 17,
+      "adds": 2039,
+      "total": 2070
     },
     {
       "player": "Y. Konan Niederhäuser",
@@ -41,67 +41,67 @@
       "nbaTeam": "LAC",
       "positions": "C",
       "status": null,
-      "pctRos": 4,
+      "pctRos": 5,
       "pctStart": 4,
-      "adds": 1292,
-      "total": 1301
+      "adds": 1860,
+      "total": 1875
     },
     {
-      "player": "Reed Sheppard",
-      "yahooId": "10288",
-      "nbaTeam": "HOU",
+      "player": "Kevin Porter Jr.",
+      "yahooId": "6218",
+      "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
-      "pctRos": 25,
-      "pctStart": 20,
-      "adds": 1222,
-      "total": 1324
+      "pctRos": 29,
+      "pctStart": 25,
+      "adds": 1570,
+      "total": 1632
     }
   ],
   "tradeMarket": [
     {
-      "sideA": "Austin Reaves LAL - PG,SG,SF 15th Round Pick",
-      "sideB": "Jalen Suggs ORL - PG,SG 1st Round Pick",
+      "sideA": "Dejounte Murray PHX - PG,SG",
+      "sideB": "Mikal Bridges NYK - SF,PF",
       "date": "Jan 1",
       "playerIds": [
-        "6606",
-        "6516"
+        "5660",
+        "6021"
       ]
     },
     {
-      "sideA": "Dillon Brooks PHX - SF,PF",
+      "sideA": "Isaiah Hartenstein OKC - PF,C",
+      "sideB": "Rudy Gobert MIN - C",
+      "date": "Jan 1",
+      "playerIds": [
+        "5856",
+        "5197"
+      ]
+    },
+    {
+      "sideA": "Matisse Thybulle LAL - SG,SF",
+      "sideB": "Julian Champagnie SAS - SF,PF",
+      "date": "Jan 1",
+      "playerIds": [
+        "6208",
+        "6754"
+      ]
+    },
+    {
+      "sideA": "Kevin Porter Jr. ORL - PG,SG",
       "sideB": "Caleb Wilson CHI - PF",
       "date": "Jan 1",
       "playerIds": [
-        "5858",
+        "6218",
         "10595"
       ]
     },
     {
-      "sideA": "Rudy Gobert MIN - C",
-      "sideB": "Toumani Camara POR - SF,PF",
+      "sideA": "Jalen Smith CHI - PF,C",
+      "sideB": "Aaron Wiggins ATL - SG,SF",
       "date": "Jan 1",
       "playerIds": [
-        "5197",
-        "10065"
-      ]
-    },
-    {
-      "sideA": "Julian Strawther DEN - SG,SF",
-      "sideB": "Day'Ron Sharpe BKN - C",
-      "date": "Jan 1",
-      "playerIds": [
-        "10112",
-        "6571"
-      ]
-    },
-    {
-      "sideA": "Ryan Rollins MIL - PG,SG",
-      "sideB": "Brandon Ingram LAC - SG,SF,PF",
-      "date": "Jan 1",
-      "playerIds": [
-        "6734",
-        "5601"
+        "6402",
+        "6597"
       ]
     }
   ],
