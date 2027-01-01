@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 07:54 (TST)",
+  "updatedAt": "2027-01-01 08:58 (TST)",
   "slateDateEst": "2026-12-31",
   "gamesCount": 9,
   "isLightNight": false,
@@ -97,9 +97,9 @@
       "home": "SAC",
       "tipoffTst": "01/01 07:00",
       "state": "in",
-      "detail": "5:56 - 2nd",
-      "awayScore": "43",
-      "homeScore": "45",
+      "detail": "10:11 - 4th",
+      "awayScore": "101",
+      "homeScore": "81",
       "ts": 1798758000.0,
       "gameEnv": null
     },
@@ -115,8 +115,8 @@
       "ts": 1798765200.0,
       "gameEnv": {
         "overUnder": 226.5,
-        "spread": 10.5,
-        "absSpread": 10.5,
+        "spread": 11.5,
+        "absSpread": 11.5,
         "paceTier": "normal",
         "blowoutRisk": false
       }
@@ -132,7 +132,7 @@
       "homeScore": null,
       "ts": 1798765200.0,
       "gameEnv": {
-        "overUnder": 226.5,
+        "overUnder": 224.5,
         "spread": -2.5,
         "absSpread": 2.5,
         "paceTier": "normal",
@@ -150,8 +150,8 @@
       "homeScore": null,
       "ts": 1798768800.0,
       "gameEnv": {
-        "overUnder": 212.5,
-        "spread": -1.5,
+        "overUnder": 214.5,
+        "spread": 1.5,
         "absSpread": 1.5,
         "paceTier": "low",
         "blowoutRisk": false
@@ -163,8 +163,8 @@
       "opponent": "NOP",
       "isHome": false,
       "overUnder": 226.5,
-      "spread": 10.5,
-      "absSpread": 10.5,
+      "spread": 11.5,
+      "absSpread": 11.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
@@ -172,15 +172,15 @@
       "opponent": "LAL",
       "isHome": true,
       "overUnder": 226.5,
-      "spread": 10.5,
-      "absSpread": 10.5,
+      "spread": 11.5,
+      "absSpread": 11.5,
       "paceTier": "normal",
       "blowoutRisk": false
     },
     "MIA": {
       "opponent": "OKC",
       "isHome": false,
-      "overUnder": 226.5,
+      "overUnder": 224.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -189,7 +189,7 @@
     "OKC": {
       "opponent": "MIA",
       "isHome": true,
-      "overUnder": 226.5,
+      "overUnder": 224.5,
       "spread": -2.5,
       "absSpread": 2.5,
       "paceTier": "normal",
@@ -198,8 +198,8 @@
     "NYK": {
       "opponent": "PHX",
       "isHome": false,
-      "overUnder": 212.5,
-      "spread": -1.5,
+      "overUnder": 214.5,
+      "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "low",
       "blowoutRisk": false
@@ -207,8 +207,8 @@
     "PHX": {
       "opponent": "NYK",
       "isHome": true,
-      "overUnder": 212.5,
-      "spread": -1.5,
+      "overUnder": 214.5,
+      "spread": 1.5,
       "absSpread": 1.5,
       "paceTier": "low",
       "blowoutRisk": false
@@ -1500,15 +1500,63 @@
     ]
   },
   "summary": {
-    "totalInjuries": 123,
-    "playingTodayInjuries": 67,
-    "playingTodayRostered": 21,
-    "hoverIndexedPlayers": 141,
+    "totalInjuries": 127,
+    "playingTodayInjuries": 68,
+    "playingTodayRostered": 22,
+    "hoverIndexedPlayers": 144,
     "lastNightGames": 6,
     "depthChartsCount": 26,
     "oddsGamesCount": 3
   },
   "injuries": [
+    {
+      "player": "Domantas Sabonis",
+      "yahooId": "5642",
+      "nbaTeam": "SAC",
+      "positions": "PF,C",
+      "owner": "謙卑的鐵匠",
+      "teamId": 11,
+      "isAvailable": false,
+      "rank": 89,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 08:53",
+      "ts": 1798764780.0,
+      "comment": "Sabonis racked up five points (2-10 FG, 1-2 FT), 11 rebounds and two assists over 20 minutes during Tuesday's 128-85 loss to the 76ers."
+    },
+    {
+      "player": "Dejounte Murray",
+      "yahooId": "5660",
+      "nbaTeam": "PHX",
+      "positions": "PG,SG",
+      "owner": "一哭二鬧三上優雅",
+      "teamId": 7,
+      "isAvailable": false,
+      "rank": 181,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": true,
+      "updatedAt": "01/01 08:26",
+      "ts": 1798763160.0,
+      "comment": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks."
+    },
+    {
+      "player": "Michael Porter Jr.",
+      "yahooId": "6025",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF,PF",
+      "owner": "新波瀬輔",
+      "teamId": 9,
+      "isAvailable": false,
+      "rank": 65,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 08:19",
+      "ts": 1798762740.0,
+      "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
+    },
     {
       "player": "Walker Kessler",
       "yahooId": "6712",
@@ -1558,22 +1606,6 @@
       "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
     },
     {
-      "player": "Jalen Brunson",
-      "yahooId": "6044",
-      "nbaTeam": "NYK",
-      "positions": "PG",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 80,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "01/01 04:04",
-      "ts": 1798747440.0,
-      "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
-    },
-    {
       "player": "Zion Williamson",
       "yahooId": "6163",
       "nbaTeam": "NOP",
@@ -1604,22 +1636,6 @@
       "updatedAt": "01/01 03:06",
       "ts": 1798743960.0,
       "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
-    },
-    {
-      "player": "Michael Porter Jr.",
-      "yahooId": "6025",
-      "nbaTeam": "NOP",
-      "positions": "SG,SF,PF",
-      "owner": "新波瀬輔",
-      "teamId": 9,
-      "isAvailable": false,
-      "rank": 65,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "01/01 03:04",
-      "ts": 1798743840.0,
-      "comment": "Porter (illness) is questionable for Thursday's game against the Lakers."
     },
     {
       "player": "Chet Holmgren",
@@ -1846,6 +1862,22 @@
       "comment": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
+      "player": "Herbert Jones",
+      "yahooId": "6577",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 306,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": true,
+      "updatedAt": "01/01 08:23",
+      "ts": 1798762980.0,
+      "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
+    },
+    {
       "player": "Tim Hardaway Jr.",
       "yahooId": "5194",
       "nbaTeam": "MIA",
@@ -1857,9 +1889,9 @@
       "status": "Out",
       "statusAbbr": "O",
       "playingToday": true,
-      "updatedAt": "01/01 07:36",
-      "ts": 1798760160.0,
-      "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
+      "updatedAt": "01/01 07:37",
+      "ts": 1798760220.0,
+      "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder."
     },
     {
       "player": "Baba Miller",
@@ -1924,22 +1956,6 @@
       "updatedAt": "01/01 04:07",
       "ts": 1798747620.0,
       "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
-    },
-    {
-      "player": "Herbert Jones",
-      "yahooId": "6577",
-      "nbaTeam": "NOP",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 306,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": true,
-      "updatedAt": "01/01 03:18",
-      "ts": 1798744680.0,
-      "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
     },
     {
       "player": "Quenton Jackson",
@@ -2582,6 +2598,70 @@
       "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
     },
     {
+      "player": "Jayson Tatum",
+      "yahooId": "5765",
+      "nbaTeam": "BOS",
+      "positions": "SF,PF",
+      "owner": "MARS",
+      "teamId": 6,
+      "isAvailable": false,
+      "rank": 19,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 08:13",
+      "ts": 1798762380.0,
+      "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
+    },
+    {
+      "player": "Ace Bailey",
+      "yahooId": "10462",
+      "nbaTeam": "UTA",
+      "positions": "SF,PF",
+      "owner": "Booker能吧",
+      "teamId": 3,
+      "isAvailable": false,
+      "rank": 77,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 08:09",
+      "ts": 1798762140.0,
+      "comment": "Bailey (hip) won't play in Friday's game against the Celtics."
+    },
+    {
+      "player": "Jaxson Hayes",
+      "yahooId": "6170",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Safe Chess",
+      "teamId": 5,
+      "isAvailable": false,
+      "rank": 130,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 08:06",
+      "ts": 1798761960.0,
+      "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+    },
+    {
+      "player": "Jusuf Nurkić",
+      "yahooId": "5327",
+      "nbaTeam": "UTA",
+      "positions": "C",
+      "owner": "Ball don’t lie",
+      "teamId": 2,
+      "isAvailable": false,
+      "rank": 155,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 08:02",
+      "ts": 1798761720.0,
+      "comment": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
+    },
+    {
       "player": "VJ Edgecombe",
       "yahooId": "10454",
       "nbaTeam": "PHI",
@@ -2790,38 +2870,6 @@
       "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
     },
     {
-      "player": "Jaxson Hayes",
-      "yahooId": "6170",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "owner": "Safe Chess",
-      "teamId": 5,
-      "isAvailable": false,
-      "rank": 130,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 13:37",
-      "ts": 1798695420.0,
-      "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
-    },
-    {
-      "player": "Jusuf Nurkić",
-      "yahooId": "5327",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "owner": "Ball don’t lie",
-      "teamId": 2,
-      "isAvailable": false,
-      "rank": 155,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/30 08:05",
-      "ts": 1798589100.0,
-      "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
-    },
-    {
       "player": "John Collins",
       "yahooId": "5832",
       "nbaTeam": "DET",
@@ -2964,6 +3012,54 @@
       "updatedAt": "12/11 03:22",
       "ts": 1796930520.0,
       "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+    },
+    {
+      "player": "Mitchell Robinson",
+      "yahooId": "6047",
+      "nbaTeam": "BOS",
+      "positions": "C",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 252,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 08:18",
+      "ts": 1798762680.0,
+      "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+    },
+    {
+      "player": "Devin Carter",
+      "yahooId": "10293",
+      "nbaTeam": "BOS",
+      "positions": "PG,SG",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 498,
+      "status": "Day-To-Day",
+      "statusAbbr": "DD",
+      "playingToday": false,
+      "updatedAt": "01/01 08:16",
+      "ts": 1798762560.0,
+      "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+    },
+    {
+      "player": "Josh Green",
+      "yahooId": "6410",
+      "nbaTeam": "UTA",
+      "positions": "SG,SF",
+      "owner": "FA",
+      "teamId": null,
+      "isAvailable": true,
+      "rank": 344,
+      "status": "Out",
+      "statusAbbr": "O",
+      "playingToday": false,
+      "updatedAt": "01/01 08:13",
+      "ts": 1798762380.0,
+      "comment": "Green (ankle) has been ruled out for Friday's game against the Celtics."
     },
     {
       "player": "Draymond Green",
@@ -3142,22 +3238,6 @@
       "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
     },
     {
-      "player": "Devin Carter",
-      "yahooId": "10293",
-      "nbaTeam": "BOS",
-      "positions": "PG,SG",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 498,
-      "status": "Day-To-Day",
-      "statusAbbr": "DD",
-      "playingToday": false,
-      "updatedAt": "12/31 11:59",
-      "ts": 1798689540.0,
-      "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
-    },
-    {
       "player": "Julian Phillips",
       "yahooId": "10083",
       "nbaTeam": "HOU",
@@ -3300,22 +3380,6 @@
       "updatedAt": "12/28 02:43",
       "ts": 1798396980.0,
       "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
-    },
-    {
-      "player": "Josh Green",
-      "yahooId": "6410",
-      "nbaTeam": "UTA",
-      "positions": "SG,SF",
-      "owner": "FA",
-      "teamId": null,
-      "isAvailable": true,
-      "rank": 344,
-      "status": "Out",
-      "statusAbbr": "O",
-      "playingToday": false,
-      "updatedAt": "12/27 04:08",
-      "ts": 1798315680.0,
-      "comment": "Green (ankle) was cleared to return to practice Saturday."
     },
     {
       "player": "Jett Howard",
@@ -3479,6 +3543,36 @@
     }
   ],
   "hoverByPlayer": {
+    "domantas sabonis": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 08:53",
+        "comment": "Sabonis racked up five points (2-10 FG, 1-2 FT), 11 rebounds and two assists over 20 minutes during Tuesday's 128-85 loss to the 76ers."
+      },
+      "news": []
+    },
+    "dejounte murray": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": true,
+        "updatedAt": "01/01 08:26",
+        "comment": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks."
+      },
+      "news": []
+    },
+    "michael porter jr.": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 08:19",
+        "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
+      },
+      "news": []
+    },
     "walker kessler": {
       "pregame": {
         "status": "Out",
@@ -3518,16 +3612,6 @@
       },
       "news": []
     },
-    "jalen brunson": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "01/01 04:04",
-        "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
-      },
-      "news": []
-    },
     "zion williamson": {
       "pregame": {
         "status": "Out",
@@ -3545,16 +3629,6 @@
         "playingToday": true,
         "updatedAt": "01/01 03:06",
         "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
-      },
-      "news": []
-    },
-    "michael porter jr.": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "01/01 03:04",
-        "comment": "Porter (illness) is questionable for Thursday's game against the Lakers."
       },
       "news": []
     },
@@ -3698,13 +3772,23 @@
       },
       "news": []
     },
+    "herbert jones": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": true,
+        "updatedAt": "01/01 08:23",
+        "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
+      },
+      "news": []
+    },
     "tim hardaway jr.": {
       "pregame": {
         "status": "Out",
         "statusAbbr": "O",
         "playingToday": true,
-        "updatedAt": "01/01 07:36",
-        "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
+        "updatedAt": "01/01 07:37",
+        "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder."
       },
       "news": []
     },
@@ -3745,16 +3829,6 @@
         "playingToday": true,
         "updatedAt": "01/01 04:07",
         "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
-      },
-      "news": []
-    },
-    "herbert jones": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": true,
-        "updatedAt": "01/01 03:18",
-        "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
       },
       "news": []
     },
@@ -4167,6 +4241,55 @@
       },
       "news": []
     },
+    "jayson tatum": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 08:13",
+        "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
+      },
+      "news": [
+        {
+          "category": "news",
+          "source": "CBS Sports",
+          "publishedAt": "12/31 21:46",
+          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
+          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
+          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
+        }
+      ]
+    },
+    "ace bailey": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 08:09",
+        "comment": "Bailey (hip) won't play in Friday's game against the Celtics."
+      },
+      "news": []
+    },
+    "jaxson hayes": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 08:06",
+        "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+      },
+      "news": []
+    },
+    "jusuf nurkić": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 08:02",
+        "comment": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
+      },
+      "news": []
+    },
     "vj edgecombe": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4366,26 +4489,6 @@
         }
       ]
     },
-    "jaxson hayes": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 13:37",
-        "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
-      },
-      "news": []
-    },
-    "jusuf nurkić": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/30 08:05",
-        "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
-      },
-      "news": []
-    },
     "john collins": {
       "pregame": {
         "status": "Out",
@@ -4473,6 +4576,36 @@
         "playingToday": false,
         "updatedAt": "12/11 03:22",
         "comment": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+      },
+      "news": []
+    },
+    "mitchell robinson": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 08:18",
+        "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+      },
+      "news": []
+    },
+    "devin carter": {
+      "pregame": {
+        "status": "Day-To-Day",
+        "statusAbbr": "DD",
+        "playingToday": false,
+        "updatedAt": "01/01 08:16",
+        "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+      },
+      "news": []
+    },
+    "josh green": {
+      "pregame": {
+        "status": "Out",
+        "statusAbbr": "O",
+        "playingToday": false,
+        "updatedAt": "01/01 08:13",
+        "comment": "Green (ankle) has been ruled out for Friday's game against the Celtics."
       },
       "news": []
     },
@@ -4612,16 +4745,6 @@
       },
       "news": []
     },
-    "devin carter": {
-      "pregame": {
-        "status": "Day-To-Day",
-        "statusAbbr": "DD",
-        "playingToday": false,
-        "updatedAt": "12/31 11:59",
-        "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
-      },
-      "news": []
-    },
     "julian phillips": {
       "pregame": {
         "status": "Day-To-Day",
@@ -4718,16 +4841,6 @@
         "playingToday": false,
         "updatedAt": "12/28 02:43",
         "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
-      },
-      "news": []
-    },
-    "josh green": {
-      "pregame": {
-        "status": "Out",
-        "statusAbbr": "O",
-        "playingToday": false,
-        "updatedAt": "12/27 04:08",
-        "comment": "Green (ankle) was cleared to return to practice Saturday."
       },
       "news": []
     },
@@ -4918,19 +5031,6 @@
           "title": "2027 NBA All-Star Game voting: Victor Wembanyama, Giannis Antetokounmpo lead first round of fan vote",
           "summary": "Wembanyama is the leading vote-getter while LeBron James is in a battle to start for a 22nd time",
           "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-voting-first-round/"
-        }
-      ]
-    },
-    "jayson tatum": {
-      "pregame": null,
-      "news": [
-        {
-          "category": "news",
-          "source": "CBS Sports",
-          "publishedAt": "12/31 21:46",
-          "title": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
-          "summary": "We have easy locks like Giannis Antetokounmpo and Jayson Tatum, but who else rounds out the field?",
-          "url": "https://www.cbssports.com/nba/news/2027-nba-all-star-game-eastern-conference-picks/"
         }
       ]
     },
