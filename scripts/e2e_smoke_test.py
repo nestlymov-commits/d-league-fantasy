@@ -580,6 +580,92 @@ def main() -> None:
             else:
                 print("  [OK] phaseB:cant_cut_badge")
 
+            # Phase 1 Live/Projected/Official Standings & Phase 2 Yahoo hidden endpoints
+            page.click('#mainTabs button[data-tab="league"]')
+            page.wait_for_timeout(200)
+            if page.locator('#standingsModeSwitch button[data-stmode="live"].active').count() == 0:
+                content_errors.append("[liveStandings] default mode is not live")
+            else:
+                st_live_txt = page.inner_text("#appRoot")
+                if "即時動態戰績榜" not in st_live_txt or "+-" in st_live_txt or "NaN" in st_live_txt:
+                    content_errors.append("[liveStandings] live heading or formatting error")
+                page.set_viewport_size({"width": 390, "height": 844})
+                page.wait_for_timeout(120)
+                sw_st = page.evaluate("document.documentElement.scrollWidth")
+                if sw_st > 391:
+                    content_errors.append(f"[mobile:league:live:390x844] overflow scrollWidth={sw_st}")
+                page.set_viewport_size({"width": 1440, "height": 900})
+                page.click('#standingsModeSwitch button[data-stmode="projected"]')
+                page.wait_for_timeout(180)
+                if "週日預估戰績榜" not in page.inner_text("#appRoot"):
+                    content_errors.append("[liveStandings] projected switch failed")
+                page.click('#standingsModeSwitch button[data-stmode="official"]')
+                page.wait_for_timeout(160)
+                if "官方戰績龍頭" not in page.inner_text("#appRoot"):
+                    content_errors.append("[liveStandings] official switch failed")
+                page.click('#standingsModeSwitch button[data-stmode="live"]')
+                page.wait_for_timeout(120)
+                print("  [OK] liveStandings:default_live_and_switches")
+
+            page.click('#mainTabs button[data-tab="today"]')
+            page.wait_for_timeout(160)
+            page.click('#todaySubSwitch button[data-tsub="brief"]')
+            page.wait_for_timeout(160)
+            if page.locator("[data-focus-pick]").count() > 0:
+                page.locator("[data-focus-pick]").first.click()
+                page.wait_for_timeout(180)
+            if page.locator("#heroLiveRankPill").count() == 0:
+                content_errors.append("[liveStandings:hero_pill] missing #heroLiveRankPill")
+            else:
+                pill_txt = page.inner_text("#heroLiveRankPill")
+                if "即時 #" not in pill_txt or "+-" in pill_txt:
+                    content_errors.append(f"[liveStandings:hero_pill] bad text: {pill_txt}")
+                else:
+                    print("  [OK] liveStandings:hero_pill")
+            if page.locator('#todayHeroSec button[data-focus-pick="ALL"]').count() > 0:
+                page.click('#todayHeroSec button[data-focus-pick="ALL"]')
+                page.wait_for_timeout(120)
+
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(180)
+            page.click('#marketSubSwitch button[data-msub="radar"]')
+            page.wait_for_timeout(180)
+            if page.locator("#waiverWireBanner").count() == 0:
+                content_errors.append("[phase2:radar] missing #waiverWireBanner")
+            page.click('#marketSubSwitch button[data-msub="trends"]')
+            page.wait_for_timeout(180)
+            if page.locator("#yahooResearchTrendsSec").count() == 0:
+                content_errors.append("[phase2:trends] missing #yahooResearchTrendsSec")
+            else:
+                print("  [OK] phase2:waiver_wire_and_research")
+
+            page.click('#mainTabs button[data-tab="analytics"]')
+            page.wait_for_timeout(180)
+            page.click('#analyticsModeSwitch button[data-amode="trade"]')
+            page.wait_for_timeout(200)
+            if page.locator("#tradingBlockBanner").count() == 0 or page.locator("#tradeMarketCompsPanel").count() == 0:
+                content_errors.append("[phase2:trade] missing #tradingBlockBanner or #tradeMarketCompsPanel")
+            else:
+                print("  [OK] phase2:trade_block_and_market_comps")
+
+            page.click('#mainTabs button[data-tab="market"]')
+            page.wait_for_timeout(160)
+            page.click('#marketSubSwitch button[data-msub="rosters"]')
+            page.wait_for_timeout(200)
+            if "ROS #" not in page.inner_text("#appRoot"):
+                content_errors.append("[phase2:rosters] missing ROS # badge")
+            else:
+                print("  [OK] phase2:ros_badge")
+            page.click('#teamLogViewSwitch button[data-tpanel="teamlog"]')
+            page.wait_for_timeout(450)
+            tl_rows = page.locator("#teamLogPanel tbody tr").count()
+            if tl_rows < 10:
+                content_errors.append(f"[phase2:teamlog] expected >=10 rows, got {tl_rows}")
+            else:
+                print(f"  [OK] phase2:teamlog_lazy_load (rows={tl_rows})")
+            page.click('#teamLogViewSwitch button[data-tpanel="current"]')
+            page.wait_for_timeout(120)
+
             # D-League Mobile viewport smoke check (390x844 iPhone)
             page.set_viewport_size({"width": 390, "height": 844})
             for mtab in ("today", "market", "keepers"):
@@ -1498,6 +1584,8 @@ def main() -> None:
                 content_errors.append("[multiLeague:roto:standings] missing Roto matrix or climb radar")
             if page.locator("#leagueSubSwitch").count() != 0:
                 content_errors.append("[multiLeague:roto] matchup sub-switch should be hidden in Roto")
+            if page.locator("#standingsModeSwitch").count() != 0:
+                content_errors.append("[multiLeague:roto] live standings mode switch should be hidden in Roto")
             check_view("multiLeague:roto:standings")
             page.click('#mainTabs button[data-tab="analytics"]')
             page.wait_for_timeout(180)

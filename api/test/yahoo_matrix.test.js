@@ -582,4 +582,85 @@ describe("Yahoo Multi-League HTML Contract Matrix (12 Official Scenarios)", () =
     const rendered = renderDraftResultsView({ draftResults: dr, teams, allPlayers: { players: [{ player: "Tyrese Maxey", yahooId: "6301", rank: 10 }, { player: "Bust Guy", yahooId: "6302", rank: 80 }] }, rules: { leagueName: "Test" } });
     assert.ok(!rendered.includes("+-"), "Signed deltas must never render '+-'");
   });
+
+  it("16. Phase 2 public endpoints: waiverWire, tradingBlock, teamLog, validation & whitelist", async () => {
+    const fs = require("node:fs");
+    const path = require("node:path");
+    const {
+      parseWaiverWireHtml,
+      parseTradingBlockHtml,
+      parseTeamLogHtml,
+      fetchPublicYahooTeamLog,
+    } = require("../yahooParser");
+
+    const wwHtml = `<table>
+      <tr><th></th><th></th><th>Players</th><th>Opp</th><th>Roster Status</th><th>GP*</th><th>Pre-Season</th><th>Current</th><th>% Ros</th><th>Pos Rank</th><th>MPG</th><th>FGM/A*</th><th>FG%</th><th>FTM/A*</th><th>FT%</th><th>3PTM</th><th>PTS</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th><th></th></tr>
+      <tr><td></td><td></td><td><a href="https://sports.yahoo.com/nba/players/6169">Coby White</a> <span class="F-injury">O</span> CHA - PG,SG</td><td>SAS</td><td>W (Jan 2)</td><td>21</td><td>80</td><td>121</td><td>82%</td><td>42</td><td>25:31</td><td>5.9/14.3</td><td>.413</td><td>3.9/4.1</td><td>.942</td><td>2.4</td><td>18.1</td><td>2.5</td><td>4.2</td><td>0.8</td><td>0.3</td><td>2.6</td><td></td></tr>
+    </table>`;
+    const ww = parseWaiverWireHtml(wwHtml);
+    assert.equal(ww.length, 1);
+    assert.equal(ww[0].player, "Coby White");
+    assert.equal(ww[0].clearDate, "W (Jan 2)");
+    assert.equal(ww[0].pctRos, 82);
+
+    const tbHtml = `<table>
+      <tr><th>Team Name</th><th>Players Available</th><th>Positions Available</th><th>Stats Available</th><th>Positions Wanted</th><th>Stats Wanted</th><th>Note</th><th>Last Updated</th><th>Action</th></tr>
+      <tr><td>Empty Team</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>Trade</td></tr>
+      <tr><td>ActiveGM</td><td>Player X</td><td>SG</td><td>3PTM</td><td>C</td><td>BLK</td><td>Need bigs</td><td>Dec 31</td><td>Trade</td></tr>
+    </table>`;
+    const tb = parseTradingBlockHtml(tbHtml);
+    assert.equal(tb.length, 1);
+    assert.equal(tb[0].teamName, "ActiveGM");
+    assert.equal(tb[0].statsWanted, "BLK");
+
+    const tlHtml = `<table>
+      <tr><th></th><th>Name</th><th></th><th>GP*</th><th>MIN*</th><th>FGM/A*</th><th>FG%</th><th>FTM/A*</th><th>FT%</th><th>3PTM</th><th>PTS</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th><th></th></tr>
+      <tr><td></td><td><a href="https://sports.yahoo.com/nba/players/6403">Devin Vassell</a> SAS - SG,SF</td><td></td><td>32</td><td>-</td><td>135/327</td><td>.413</td><td>55/63</td><td>.873</td><td>57</td><td>382</td><td>124</td><td>99</td><td>49</td><td>18</td><td>24</td><td></td></tr>
+    </table>`;
+    const tl = parseTeamLogHtml(tlHtml);
+    assert.equal(tl.length, 1);
+    assert.equal(tl[0].player, "Devin Vassell");
+    assert.equal(tl[0].gp, 32);
+    assert.equal(tl[0].pts, 382);
+    assert.equal(tl[0].fgm, 135);
+    assert.equal(tl[0].fga, 327);
+
+    // Non-9-Cat: 11-Cat with extra OREB & DD columns (must NOT shift PTS/REB/AST/TO!)
+    const tl11Html = `<table>
+      <tr><th colspan="2">Name</th><th>GP</th><th>FG%</th><th>FT%</th><th>3PTM</th><th>PTS</th><th>OREB</th><th>REB</th><th>AST</th><th>ST</th><th>BLK</th><th>TO</th><th>DD</th></tr>
+      <tr><td></td><td><a href="https://sports.yahoo.com/nba/players/6403">Devin Vassell</a> SAS - SG,SF</td><td>10</td><td>.500</td><td>.800</td><td>20</td><td>200</td><td>15</td><td>60</td><td>40</td><td>12</td><td>5</td><td>14</td><td>2</td></tr>
+    </table>`;
+    const tl11 = parseTeamLogHtml(tl11Html);
+    assert.equal(tl11.length, 1);
+    assert.equal(tl11[0].gp, 10);
+    assert.equal(tl11[0].pts, 200);
+    assert.equal(tl11[0].reb, 60);
+    assert.equal(tl11[0].to, 14);
+
+    // Points Team Log with FAN PTS header
+    const tlPtsHtml = `<table>
+      <tr><th>Name</th><th>GP</th><th>FAN PTS</th><th>PTS</th></tr>
+      <tr><td><a href="https://sports.yahoo.com/nba/players/6403">Devin Vassell</a> SAS - SG,SF</td><td>10</td><td>412.5</td><td>200</td></tr>
+    </table>`;
+    const tlPts = parseTeamLogHtml(tlPtsHtml);
+    assert.equal(tlPts.length, 1);
+    assert.equal(tlPts[0].fpts, 412.5);
+    assert.equal(tlPts[0].reb, null);
+
+    await assert.rejects(
+      () => fetchPublicYahooTeamLog("bad-id", "1"),
+      (err) => err instanceof LeagueError && err.status === 400
+    );
+    await assert.rejects(
+      () => fetchPublicYahooTeamLog("1116", "99"),
+      (err) => err instanceof LeagueError && err.status === 400
+    );
+
+    const srvSrc = fs.readFileSync(path.join(__dirname, "..", "server.js"), "utf8");
+    for (const f of ["yahoo-research.json", "yahoo-research.js", "team-logs.json", "team-logs.js"]) {
+      assert.ok(srvSrc.includes(`"${f}"`), `server.js ALLOWED_DATA_FILES must include ${f}`);
+    }
+    assert.ok(srvSrc.includes("teamlog:${leagueId}:${teamId}"), "server.js must isolate teamlog negCache key");
+    assert.ok(srvSrc.includes("activeTeamLogScrapes"), "server.js must guard teamlog concurrency");
+  });
 });

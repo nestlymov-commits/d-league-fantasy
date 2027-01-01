@@ -34,8 +34,9 @@ description: >-
    - 所有搜尋框必須實作 `compositionstart` / `compositionend` + `e.isComposing` 保護中文注音／倉頡輸入。
 5. **GitHub Actions 防衝突**：
    - 所有寫回 `main` 的排程必須共用 `concurrency: { group: dleague-data-push, cancel-in-progress: false }`，且 `git push` 前必先 `git pull --rebase origin main`。
-6. **Yahoo 公開端點與前端模組化**：
-   - 免登入已驗證端點：`/draftresults`（含官方 `title="This player is a keeper."` 永久 Keeper 標記）、`/statcorrections`、`/cantcutlist`、`/startingrosters`（註：`/viewkeepers` 季中為空，僅作 Pre-Draft fallback）；對戰場次實際格式為 `<remA> Remaining <gpA>/<totA> Games Played <gpB>/<totB> Remaining <remB>`。
+6. **Yahoo 資料源選型、端點分層與前端模組化**：
+   - **公開優先 vs 官方 API（2026 實況）**：Yahoo 官方 OAuth API 已取消自助開通（須人工審核數週、僅核發唯讀 `fspt-r`、無球員預測），僅保留供未來私人聯盟讀取；公開聯盟一律優先使用免登入已驗證端點：`/draftresults`（官方 `title="This player is a keeper."` 永久 Keeper 標記）、`/statcorrections`、`/cantcutlist`、`/startingrosters`、`/players?status=W`（Waiver 讓渡與解鎖日）、`/players?stat1=S_PSR`（官方 ROS 剩餘賽季預測）、`/research`（全站熱撿與真實交易市價）、`/tradingblock`、`/{tid}/teamlog`（註：`/viewkeepers` 季中為空，僅作 Pre-Draft fallback；對戰場次格式為 `<remA> Remaining <gpA>/<totA> Games Played <gpB>/<totB> Remaining <remB>`）。
+   - **爬蟲零放大分層鐵則**：NBA 全域共享資料（`S_PSR` ROS、`/research` 全站榜與成交市價）一律由 GitHub Actions 同步至共用靜態檔（Cloud Run 零額外請求）；重度單隊頁（`/{tid}/teamlog`）在外部聯盟僅按需單隊抓取＋長效快取，嚴禁併入初始載入批次；所有單盟副頁維持低併發節流與 `MAX_PAYLOAD_BYTES` 裁切。
    - `docs/app.js` 已破萬行，新增獨立功能視圖一律優先拆檔至 `docs/js/*.js`（掛載 `window.__BASKETHUB__`），禁止無上限堆肥主檔。
 
 ## 送交 TONY 前強制自檢關卡（Pre-TONY Self-Check Gate）

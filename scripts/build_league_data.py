@@ -477,6 +477,8 @@ def main() -> None:
                 cant_cut_ids = [str(x).strip() for x in (ex_obj.get("cantCutIds") or []) if str(x).strip().isdigit()]
                 base["cantCutIds"] = cant_cut_ids
                 base["startingLineupAlerts"] = ex_obj.get("startingLineupAlerts", [])
+                base["waiverWire"] = ex_obj.get("waiverWire", [])
+                base["tradingBlock"] = ex_obj.get("tradingBlock", [])
                 if ex_obj.get("draftMeta") and isinstance(base.get("settings"), dict):
                     dm = ex_obj["draftMeta"]
                     for k in ("draftType", "draftTime", "lockBenchedPlayers"):

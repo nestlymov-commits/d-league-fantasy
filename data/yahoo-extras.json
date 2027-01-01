@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 09:30 (TST)",
+  "updatedAt": "2027-01-01 09:37 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -246,5 +246,50 @@
         }
       ]
     }
-  ]
+  ],
+  "waiverWire": [
+    {
+      "player": "Coby White",
+      "yahooId": "6169",
+      "nbaTeam": "CHA",
+      "positions": "PG,SG",
+      "status": "O",
+      "clearDate": "W (Jan 2)",
+      "rank": 121,
+      "preRank": 80,
+      "pctRos": 82,
+      "pts": 18.1,
+      "reb": 2.5,
+      "ast": 4.2
+    },
+    {
+      "player": "De'Andre Hunter",
+      "yahooId": "6166",
+      "nbaTeam": "SAC",
+      "positions": "SF,PF",
+      "status": "O",
+      "clearDate": "W (Jan 2)",
+      "rank": 201,
+      "preRank": 216,
+      "pctRos": 38,
+      "pts": 14.1,
+      "reb": 4.6,
+      "ast": 2.0
+    },
+    {
+      "player": "Scoot Henderson",
+      "yahooId": "10048",
+      "nbaTeam": "POR",
+      "positions": "PG",
+      "status": null,
+      "clearDate": "W (Jan 1)",
+      "rank": 313,
+      "preRank": 165,
+      "pctRos": 12,
+      "pts": 11.3,
+      "reb": 2.6,
+      "ast": 2.0
+    }
+  ],
+  "tradingBlock": []
 }

@@ -6,7 +6,7 @@ const zlib = require("zlib");
 const express = require("express");
 const { initializeApp, getApps } = require("firebase-admin/app");
 const { getFirestore } = require("firebase-admin/firestore");
-const { LeagueError, fetchPublicYahooLeague, fetchPublicYahooWeekMatchups } = require("./yahooParser");
+const { LeagueError, fetchPublicYahooLeague, fetchPublicYahooWeekMatchups, fetchPublicYahooTeamLog } = require("./yahooParser");
 const {
   SHORT_WEEK_CACHE_TTL_MS,
   MIN_REFRESH_INTERVAL_MS,
@@ -66,8 +66,12 @@ const ALLOWED_DATA_FILES = new Set([
   "pregame-status.json",
   "recent-form.js",
   "recent-form.json",
+  "team-logs.js",
+  "team-logs.json",
   "trends.js",
   "trends.json",
+  "yahoo-research.js",
+  "yahoo-research.json",
 ]);
 const dataCache = new Map();
 const dataInFlight = new Map();
@@ -166,6 +170,14 @@ async function writeCache(leagueId, data) {
 
   let toStore = data;
   let payloadJson = JSON.stringify(toStore);
+  if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES && Array.isArray(toStore.tradingBlock) && toStore.tradingBlock.length) {
+    toStore = { ...toStore, tradingBlock: [] };
+    payloadJson = JSON.stringify(toStore);
+  }
+  if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES && Array.isArray(toStore.waiverWire) && toStore.waiverWire.length) {
+    toStore = { ...toStore, waiverWire: [] };
+    payloadJson = JSON.stringify(toStore);
+  }
   if (Buffer.byteLength(payloadJson, "utf8") > MAX_PAYLOAD_BYTES && Array.isArray(toStore.transactions) && toStore.transactions.length) {
     toStore = { ...toStore, transactions: toStore.transactions.slice(0, 10) };
     payloadJson = JSON.stringify(toStore);
@@ -356,7 +368,7 @@ app.use((req, res, next) => {
 
   const origin = String(req.headers.origin || "").trim();
   if (origin) {
-    const isAllowedOrigin = ALLOWED_CORS_ORIGINS.has(origin) || LOCAL_ORIGIN_RE.test(origin);
+    const isAllowedOrigin = ALLOWED_CORS_ORIGINS.has(origin) || (!process.env.K_SERVICE && LOCAL_ORIGIN_RE.test(origin));
     if (!isAllowedOrigin) {
       if (req.method === "OPTIONS") {
         return res.status(403).end();
@@ -451,7 +463,7 @@ app.get("/api/league", async (req, res) => {
         message: err.message,
       });
     }
-    console.error(`[ERROR] /api/league?id=${leagueId}:`, err);
+    console.error(`[ERROR] /api/league?id=${leagueId}: ${err.message}`);
     return res.status(502).json({
       error: "YAHOO_FETCH_FAILED",
       message: "目前無法連線 Yahoo Fantasy 讀取該聯盟資料，請稍後再試。",
@@ -595,10 +607,128 @@ app.get("/api/matchups", async (req, res) => {
         message: err.message,
       });
     }
-    console.error(`[ERROR] /api/matchups?id=${leagueId}&week=${week}:`, err);
+    console.error(`[ERROR] /api/matchups?id=${leagueId}&week=${week}: ${err.message}`);
     return res.status(502).json({
       error: "YAHOO_FETCH_FAILED",
       message: "目前無法讀取該歷史週次對戰資料，請稍後再試。",
+    });
+  }
+});
+
+const TEAM_LOG_CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 hours
+const TEAM_LOG_EMPTY_TTL_MS = 10 * 60 * 1000; // 10 min for empty snapshot
+const MAX_TEAM_LOG_L1_ENTRIES = 40;
+const TEAM_LOG_MAX_PER_WINDOW = 10;
+const TEAM_LOG_WINDOW_MS = 60 * 1000;
+const teamLogHits = new Map();
+const teamLogL1Cache = new Map();
+const teamLogInFlight = new Map();
+let activeTeamLogScrapes = 0;
+
+function pruneTeamLogL1Cache() {
+  while (teamLogL1Cache.size > MAX_TEAM_LOG_L1_ENTRIES) {
+    const oldest = teamLogL1Cache.keys().next().value;
+    if (oldest === undefined) break;
+    teamLogL1Cache.delete(oldest);
+  }
+}
+
+app.get("/api/teamlog", async (req, res) => {
+  const clientIp = req.ip || req.socket?.remoteAddress || "unknown";
+  if (!consumeRateSlot(teamLogHits, clientIp, TEAM_LOG_MAX_PER_WINDOW, TEAM_LOG_WINDOW_MS)) {
+    res.setHeader("Retry-After", "60");
+    return res.status(429).json({
+      error: "RATE_LIMITED",
+      message: "查詢過於頻繁，請稍候 1 分鐘再試。",
+    });
+  }
+  const leagueId = String(req.query.id || "").trim();
+  if (!/^\d{1,10}$/.test(leagueId)) {
+    return res.status(400).json({
+      error: "INVALID_LEAGUE_ID",
+      message: "請輸入有效的純數字 Yahoo League ID（1～10 碼）。",
+    });
+  }
+  const rawTid = String(req.query.teamId || "").trim();
+  const teamId = /^\d{1,2}$/.test(rawTid) ? Number.parseInt(rawTid, 10) : NaN;
+  if (!Number.isFinite(teamId) || teamId < 1 || teamId > 30) {
+    return res.status(400).json({
+      error: "INVALID_TEAM_ID",
+      message: "請輸入有效的球隊編號（1～30）。",
+    });
+  }
+  const leagueNegErr = readNegCache(leagueId);
+  if (leagueNegErr) {
+    return res.status(leagueNegErr.status).json({ error: leagueNegErr.code, message: leagueNegErr.message });
+  }
+  const teamNegKey = `teamlog:${leagueId}:${teamId}`;
+  const teamNegErr = readNegCache(teamNegKey);
+  if (teamNegErr) {
+    return res.status(teamNegErr.status).json({ error: teamNegErr.code, message: teamNegErr.message });
+  }
+  const key = `${leagueId}:${teamId}`;
+  const now = Date.now();
+  const cached = teamLogL1Cache.get(key);
+  if (cached && cached.expiresAt > now) {
+    res.setHeader("Cache-Control", "public, max-age=600");
+    return sendJsonMaybeGzip(req, res, { cached: true, ...cached.payload });
+  }
+  // Reject out-of-range teamId immediately when league size is already cached
+  const cachedLeague = await readCache(leagueId);
+  const knownNumTeams = Number(cachedLeague?.data?.settings?.numTeams || cachedLeague?.data?.teams?.length || 0);
+  if (knownNumTeams > 0 && teamId > knownNumTeams) {
+    return res.status(404).json({
+      error: "TEAM_LOG_NOT_FOUND",
+      message: "找不到該隊 Team Log（超出此聯盟球隊數）。",
+    });
+  }
+  try {
+    let promise = teamLogInFlight.get(key);
+    if (!promise) {
+      promise = (async () => {
+        try {
+          if (activeTeamLogScrapes >= 1 || activeScrapes >= MAX_CONCURRENT_SCRAPES - 1) {
+            throw new LeagueError("SERVER_BUSY", 503, "目前同時查詢的公開聯盟較多，請稍候 10 秒再試。");
+          }
+          activeTeamLogScrapes += 1;
+          activeScrapes += 1;
+          let payload;
+          try {
+            payload = await fetchPublicYahooTeamLog(leagueId, teamId);
+          } catch (err) {
+            if (err instanceof LeagueError && err.code === "PRIVATE_OR_NOT_FOUND") {
+              writeNegCache(leagueId, err);
+            } else if (err instanceof LeagueError && err.code === "TEAM_LOG_NOT_FOUND") {
+              writeNegCache(teamNegKey, err);
+            }
+            throw err;
+          } finally {
+            activeTeamLogScrapes = Math.max(0, activeTeamLogScrapes - 1);
+            activeScrapes = Math.max(0, activeScrapes - 1);
+          }
+          const ttlMs = Array.isArray(payload.players) && payload.players.length > 0 ? TEAM_LOG_CACHE_TTL_MS : TEAM_LOG_EMPTY_TTL_MS;
+          teamLogL1Cache.set(key, { payload, expiresAt: Date.now() + ttlMs });
+          pruneTeamLogL1Cache();
+          return { cached: false, payload };
+        } finally {
+          teamLogInFlight.delete(key);
+        }
+      })();
+      promise.catch(() => {});
+      teamLogInFlight.set(key, promise);
+    }
+    const result = await promise;
+    res.setHeader("Cache-Control", "public, max-age=600");
+    return sendJsonMaybeGzip(req, res, { cached: result.cached, ...result.payload });
+  } catch (err) {
+    if (err instanceof LeagueError) {
+      if (err.status === 503) res.setHeader("Retry-After", "10");
+      return res.status(err.status).json({ error: err.code, message: err.message });
+    }
+    console.error(`[ERROR] /api/teamlog?id=${leagueId}&teamId=${teamId}: ${err.message}`);
+    return res.status(502).json({
+      error: "YAHOO_FETCH_FAILED",
+      message: "目前無法讀取該隊賽季貢獻履歷，請稍後再試。",
     });
   }
 });

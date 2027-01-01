@@ -127,6 +127,8 @@ MAX_HTML_BYTES = 5 * 1024 * 1024
 
 
 def fetch_html(url: str, retries: int = 2) -> str:
+    import urllib.error
+    import urllib.parse
     last_err: Exception | None = None
     for attempt in range(retries + 1):
         try:
@@ -139,6 +141,9 @@ def fetch_html(url: str, retries: int = 2) -> str:
                 },
             )
             with urllib.request.urlopen(req, timeout=25) as resp:
+                final_host = (urllib.parse.urlparse(resp.geturl() or url).hostname or "").lower()
+                if not (final_host == "yahoo.com" or final_host.endswith(".yahoo.com")):
+                    raise urllib.error.HTTPError(url, 403, f"Unexpected redirect host: {final_host}", resp.headers, None)
                 cl = resp.headers.get("Content-Length")
                 if cl and cl.isdigit() and int(cl) > MAX_HTML_BYTES:
                     raise RuntimeError(f"HTML response exceeds {MAX_HTML_BYTES} bytes")
@@ -146,6 +151,12 @@ def fetch_html(url: str, retries: int = 2) -> str:
                 if len(raw) > MAX_HTML_BYTES:
                     raise RuntimeError(f"HTML response exceeded {MAX_HTML_BYTES} bytes cap")
                 return raw.decode("utf-8", errors="ignore")
+        except urllib.error.HTTPError as exc:
+            last_err = exc
+            if exc.code in (401, 403, 404, 429):
+                raise RuntimeError(f"HTTP {exc.code} (no retry) for {url}") from exc
+            if attempt < retries:
+                time.sleep(1.5)
         except Exception as exc:
             last_err = exc
             if attempt < retries:
@@ -852,8 +863,306 @@ def parse_starting_rosters(teams_list: list[dict], playing_teams: set[str]) -> l
     return alerts
 
 
+DOCS_DATA_DIR = ROOT / "docs" / "data"
+
+
+def _trim_cell(s: object, limit: int = 200) -> str:
+    return re.sub(r"\s+", " ", str(s or "")).strip()[:limit]
+
+
+def parse_waiver_wire() -> list[dict]:
+    """Parse /players?status=W&pos=P for locked waiver players and clear dates."""
+    html_text = fetch_html(f"{BASE_URL}/players?status=W&pos=P")
+    tables = extract_tables(html_text)
+    out: list[dict] = []
+    seen: set[str] = set()
+    for tbl in tables:
+        if len(tbl) < 2:
+            continue
+        hdr_idx = None
+        col_map: dict[str, int] = {}
+        for i in range(min(3, len(tbl))):
+            cm = find_stat_col_indices(tbl[i])
+            if "player" in cm and "pts" in cm:
+                hdr_idx = i
+                col_map = cm
+                break
+        if hdr_idx is None:
+            continue
+        for raw_row in tbl[hdr_idx + 1:]:
+            row = list(raw_row)
+            while row and not row[-1]["text"]:
+                row.pop()
+            if len(row) < 12:
+                continue
+            pinfo = parse_player_cell(row[col_map["player"]])
+            if not pinfo:
+                continue
+            key = str(pinfo.get("yahooId") or pinfo["player"]).lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            tail = row[-11:]
+            avail = _trim_cell(row[col_map["avail"]]["text"], 40) if "avail" in col_map and col_map["avail"] < len(row) else "W"
+            pre_rank = parse_int(row[col_map["preRank"]]["text"]) if "preRank" in col_map and col_map["preRank"] < len(row) else None
+            cur_rank = parse_int(row[col_map["rank"]]["text"]) if "rank" in col_map and col_map["rank"] < len(row) else None
+            pct_ros = parse_int(row[col_map["pctRos"]]["text"]) if "pctRos" in col_map and col_map["pctRos"] < len(row) else None
+            out.append({
+                "player": _trim_cell(pinfo["player"], 80),
+                "yahooId": pinfo.get("yahooId"),
+                "nbaTeam": pinfo.get("nbaTeam", ""),
+                "positions": pinfo.get("positions", ""),
+                "status": pinfo.get("status"),
+                "clearDate": avail or "W",
+                "rank": cur_rank,
+                "preRank": pre_rank,
+                "pctRos": pct_ros,
+                "pts": parse_float(tail[5]["text"]),
+                "reb": parse_float(tail[6]["text"]),
+                "ast": parse_float(tail[7]["text"]),
+            })
+            if len(out) >= 50:
+                break
+        if out:
+            break
+    return out
+
+
+def parse_trading_block() -> list[dict]:
+    """Parse /tradingblock and keep only teams with active trade block entries."""
+    html_text = fetch_html(f"{BASE_URL}/tradingblock")
+    tables = extract_tables(html_text)
+    out: list[dict] = []
+    for tbl in tables:
+        if len(tbl) < 2:
+            continue
+        hdr = [re.sub(r"\s+", " ", c["text"]).strip().lower() for c in tbl[0]]
+        if not any("team name" in h for h in hdr) or not any("available" in h for h in hdr):
+            continue
+        for row in tbl[1:]:
+            if len(row) < 7:
+                continue
+            team_name = _trim_cell(row[0]["text"], 80)
+            players_avail = _trim_cell(row[1]["text"], 200)
+            pos_avail = _trim_cell(row[2]["text"], 80)
+            stats_avail = _trim_cell(row[3]["text"], 120)
+            pos_wanted = _trim_cell(row[4]["text"], 80)
+            stats_wanted = _trim_cell(row[5]["text"], 120)
+            note = _trim_cell(row[6]["text"], 200)
+            updated_at = _trim_cell(row[7]["text"], 60) if len(row) > 7 else ""
+            if any((players_avail, pos_avail, stats_avail, pos_wanted, stats_wanted, note)):
+                out.append({
+                    "teamName": team_name,
+                    "playersAvail": players_avail,
+                    "posAvail": pos_avail,
+                    "statsAvail": stats_avail,
+                    "posWanted": pos_wanted,
+                    "statsWanted": stats_wanted,
+                    "note": note,
+                    "updatedAt": updated_at,
+                })
+        break
+    return out
+
+
+def _extract_player_ids(links: list[str]) -> list[str]:
+    ids: list[str] = []
+    for lk in links or []:
+        m = re.search(r"/players/(\d+)(?:\b|/|\?|$)", lk)
+        if m and m.group(1) not in ids:
+            ids.append(m.group(1))
+    return ids
+
+
+def parse_research_overview(now_tst: str) -> dict:
+    """Parse Yahoo platform-wide /research (hot adds, market trades, champion % owned)."""
+    html_text = fetch_html(f"{BASE_URL}/research")
+    tables = extract_tables(html_text)
+    hot_adds: list[dict] = []
+    trade_market: list[dict] = []
+    champ_owned: list[dict] = []
+
+    for tbl in tables:
+        if len(tbl) < 2:
+            continue
+        hdr = [re.sub(r"\s+", " ", c["text"]).strip().lower() for c in tbl[0]]
+        if any("adds drops" in h for h in hdr) or ("% ros" in hdr and "% start" in hdr):
+            for row in tbl[1:]:
+                if len(row) < 7:
+                    continue
+                p_cell = next((c for c in row[:3] if any("/players/" in lk for lk in c.get("links", []))), row[1])
+                pinfo = parse_player_cell(p_cell)
+                if not pinfo:
+                    continue
+                hot_adds.append({
+                    "player": _trim_cell(pinfo["player"], 80),
+                    "yahooId": pinfo.get("yahooId"),
+                    "nbaTeam": pinfo.get("nbaTeam", ""),
+                    "positions": pinfo.get("positions", ""),
+                    "status": pinfo.get("status"),
+                    "pctRos": parse_int(row[4]["text"].replace("%", "")) if len(row) > 4 else None,
+                    "pctStart": parse_int(row[5]["text"].replace("%", "")) if len(row) > 5 else None,
+                    "adds": parse_int(row[6]["text"].replace(",", "")) if len(row) > 6 else None,
+                    "total": parse_int(row[7]["text"].replace(",", "")) if len(row) > 7 else None,
+                })
+                if len(hot_adds) >= 10:
+                    break
+        elif "traded for" in hdr:
+            for row in tbl[1:]:
+                if len(row) < 5:
+                    continue
+                side_a = _trim_cell(re.sub(r"\bView More\b", "", row[0]["text"]), 160)
+                side_b = _trim_cell(re.sub(r"\bView More\b", "", row[2]["text"]), 160)
+                date_str = _trim_cell(row[4]["text"], 40)
+                pids = _extract_player_ids(row[0].get("links", []) + row[2].get("links", []))
+                if side_a and side_b:
+                    trade_market.append({
+                        "sideA": side_a,
+                        "sideB": side_b,
+                        "date": date_str,
+                        "playerIds": pids,
+                    })
+                if len(trade_market) >= 15:
+                    break
+        elif "percent" in hdr and any("roster status" in h for h in hdr):
+            for row in tbl[1:]:
+                if len(row) < 5:
+                    continue
+                p_cell = next((c for c in row[:3] if any("/players/" in lk for lk in c.get("links", []))), row[1])
+                pinfo = parse_player_cell(p_cell)
+                if not pinfo:
+                    continue
+                champ_owned.append({
+                    "player": _trim_cell(pinfo["player"], 80),
+                    "yahooId": pinfo.get("yahooId"),
+                    "nbaTeam": pinfo.get("nbaTeam", ""),
+                    "positions": pinfo.get("positions", ""),
+                    "status": pinfo.get("status"),
+                    "pct": parse_float(row[4]["text"].replace("%", "")),
+                })
+                if len(champ_owned) >= 10:
+                    break
+
+    return {
+        "updatedAt": now_tst,
+        "source": "Yahoo Fantasy Public /research (Platform-Wide)",
+        "hotAdds": hot_adds,
+        "tradeMarket": trade_market,
+        "champOwned": champ_owned,
+    }
+
+
+def parse_team_log_table(html_text: str) -> list[dict]:
+    """Parse /{tid}/teamlog season cumulative player contributions table using header names."""
+    tables = extract_tables(html_text)
+    for tbl in tables:
+        if len(tbl) < 2:
+            continue
+        hdr_idx = None
+        col_map: dict[str, int] = {}
+        for i in range(min(3, len(tbl))):
+            row_norm = [re.sub(r"[\ue000-\uf8ff*\s]", "", c["text"]).strip().upper() for c in tbl[i]]
+            has_player = any(t in ("NAME", "PLAYERS", "PLAYER") for t in row_norm)
+            has_score = any(t in ("PTS", "FANPTS", "FPTS") for t in row_norm)
+            if has_player and "GP" in row_norm and has_score:
+                hdr_idx = i
+                for idx, txt in enumerate(row_norm):
+                    if txt in ("NAME", "PLAYERS", "PLAYER"):
+                        col_map["player"] = idx
+                    elif txt == "GP":
+                        col_map["gp"] = idx
+                    elif txt == "FGM/A":
+                        col_map["fgma"] = idx
+                    elif txt == "FG%":
+                        col_map["fgPct"] = idx
+                    elif txt == "FTM/A":
+                        col_map["ftma"] = idx
+                    elif txt == "FT%":
+                        col_map["ftPct"] = idx
+                    elif txt in ("3PTM", "3PM"):
+                        col_map["tpm"] = idx
+                    elif txt == "PTS":
+                        col_map["pts"] = idx
+                    elif txt == "REB":
+                        col_map["reb"] = idx
+                    elif txt == "AST":
+                        col_map["ast"] = idx
+                    elif txt in ("ST", "STL"):
+                        col_map["st"] = idx
+                    elif txt == "BLK":
+                        col_map["blk"] = idx
+                    elif txt in ("TO", "TOV"):
+                        col_map["to"] = idx
+                    elif txt in ("FANPTS", "FPTS"):
+                        col_map["fpts"] = idx
+                break
+        if hdr_idx is None or "player" not in col_map:
+            continue
+        out: list[dict] = []
+        for raw_row in tbl[hdr_idx + 1:]:
+            row = list(raw_row)
+            while row and not row[-1]["text"]:
+                row.pop()
+            if len(row) <= col_map["player"]:
+                continue
+            p_cell = row[col_map["player"]]
+            pinfo = parse_player_cell(p_cell)
+            if not pinfo:
+                continue
+            fgm, fga = parse_ratio(row[col_map["fgma"]]["text"]) if "fgma" in col_map and col_map["fgma"] < len(row) else (None, None)
+            ftm, fta = parse_ratio(row[col_map["ftma"]]["text"]) if "ftma" in col_map and col_map["ftma"] < len(row) else (None, None)
+            gp = parse_int(row[col_map["gp"]]["text"]) if "gp" in col_map and col_map["gp"] < len(row) else None
+            val_at = lambda k: parse_float(row[col_map[k]]["text"]) if k in col_map and col_map[k] < len(row) else None
+            rec = {
+                "player": _trim_cell(pinfo["player"], 80),
+                "yahooId": pinfo.get("yahooId"),
+                "nbaTeam": _trim_cell(pinfo.get("nbaTeam", ""), 5),
+                "positions": _trim_cell(pinfo.get("positions", ""), 24),
+                "status": pinfo.get("status"),
+                "gp": gp,
+                "fgm": fgm,
+                "fga": fga,
+                "fgPct": val_at("fgPct"),
+                "ftm": ftm,
+                "fta": fta,
+                "ftPct": val_at("ftPct"),
+                "tpm": val_at("tpm"),
+                "pts": val_at("pts"),
+                "reb": val_at("reb"),
+                "ast": val_at("ast"),
+                "st": val_at("st"),
+                "blk": val_at("blk"),
+                "to": val_at("to"),
+            }
+            if "fpts" in col_map:
+                rec["fpts"] = val_at("fpts")
+            out.append(rec)
+            if len(out) >= 120:
+                break
+        if out:
+            return out
+    return []
+
+
+def parse_team_logs(teams_list: list[dict]) -> dict[str, list[dict]]:
+    logs: dict[str, list[dict]] = {}
+    for t in teams_list:
+        tid = int(t["id"])
+        try:
+            html_text = fetch_html(f"{BASE_URL}/{tid}/teamlog")
+            rows = parse_team_log_table(html_text)
+            if rows:
+                logs[str(tid)] = rows
+            print(f"  [teamlog] team {tid:2d}: {len(rows)} players")
+        except Exception as exc:
+            print(f"[WARN] teamlog {tid} skipped: {exc}")
+        time.sleep(0.4)
+    return logs
+
+
 def main() -> None:
     force_draft = "--force-draft" in sys.argv
+    force_teamlog = "--force-teamlog" in sys.argv
     now_tst = datetime.now(TST).strftime("%Y-%m-%d %H:%M (TST)")
     print(f"[INFO] Starting public Yahoo D-League sync at {now_tst}...")
 
@@ -990,6 +1299,75 @@ def main() -> None:
         print(f"[INFO] Starting roster alerts synced: {len(lineup_alerts)} teams with alerts")
     except Exception as exc:
         print(f"[WARN] startingrosters fetch skipped: {exc}")
+    time.sleep(0.35)
+
+    waiver_wire = prev_extras.get("waiverWire", [])
+    trading_block = prev_extras.get("tradingBlock", [])
+    try:
+        waiver_wire = parse_waiver_wire()
+        print(f"[INFO] Waiver wire synced: {len(waiver_wire)} players")
+    except Exception as exc:
+        print(f"[WARN] waiver wire fetch skipped: {exc}")
+    time.sleep(0.35)
+    try:
+        trading_block = parse_trading_block()
+        print(f"[INFO] Trading block synced: {len(trading_block)} active teams")
+    except Exception as exc:
+        print(f"[WARN] tradingblock fetch skipped: {exc}")
+    time.sleep(0.35)
+
+    DOCS_DATA_DIR.mkdir(parents=True, exist_ok=True)
+    research_path = DATA_DIR / "yahoo-research.json"
+    try:
+        research_obj = parse_research_overview(now_tst)
+        if research_obj.get("hotAdds") or research_obj.get("tradeMarket") or research_obj.get("champOwned"):
+            r_text = json.dumps(research_obj, ensure_ascii=False, indent=2)
+            research_path.write_text(r_text + "\n", encoding="utf-8")
+            r_min = json.dumps(research_obj, ensure_ascii=False, separators=(",", ":"))
+            (DOCS_DATA_DIR / "yahoo-research.json").write_text(r_min + "\n", encoding="utf-8")
+            (DOCS_DATA_DIR / "yahoo-research.js").write_text(
+                "// Auto-generated from Yahoo /research for offline/file:// fallback.\n"
+                f"window.__DLEAGUE_YAHOO_RESEARCH__ = {r_min};\n",
+                encoding="utf-8",
+            )
+            print(f"[INFO] Research synced: hotAdds={len(research_obj['hotAdds'])} trades={len(research_obj['tradeMarket'])} champ={len(research_obj['champOwned'])}")
+    except Exception as exc:
+        print(f"[WARN] /research fetch skipped: {exc}")
+
+    # Heavy /{tid}/teamlog (12 pages) throttled to >=12h unless --force-teamlog
+    tl_path = DATA_DIR / "team-logs.json"
+    now_epoch = int(time.time())
+    prev_tl_teams: dict[str, list[dict]] = {}
+    need_teamlog = force_teamlog or (not tl_path.exists())
+    try:
+        if tl_path.exists():
+            prev_tl = json.loads(tl_path.read_text(encoding="utf-8"))
+            if isinstance(prev_tl.get("teams"), dict):
+                prev_tl_teams = prev_tl["teams"]
+            if not need_teamlog and (now_epoch - int(prev_tl.get("updatedAtEpoch") or 0) >= 12 * 3600 or len(prev_tl_teams) < 6):
+                need_teamlog = True
+    except Exception:
+        need_teamlog = True
+    if need_teamlog:
+        time.sleep(0.35)
+        fresh_tl = parse_team_logs(ld["teams"])
+        tl_map = {**prev_tl_teams, **fresh_tl}
+        if fresh_tl and tl_map:
+            tl_obj = {
+                "updatedAt": now_tst,
+                "updatedAtEpoch": now_epoch,
+                "source": "Yahoo Fantasy Public /{tid}/teamlog",
+                "teams": tl_map,
+            }
+            tl_path.write_text(json.dumps(tl_obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            tl_min = json.dumps(tl_obj, ensure_ascii=False, separators=(",", ":"))
+            (DOCS_DATA_DIR / "team-logs.json").write_text(tl_min + "\n", encoding="utf-8")
+            (DOCS_DATA_DIR / "team-logs.js").write_text(
+                "// Auto-generated from Yahoo /{tid}/teamlog for offline/file:// fallback.\n"
+                f"window.__DLEAGUE_TEAM_LOGS__ = {tl_min};\n",
+                encoding="utf-8",
+            )
+            print(f"[INFO] Team logs synced: {len(fresh_tl)} refreshed / {len(tl_map)} total teams")
 
     extras_obj = {
         "updatedAt": now_tst,
@@ -998,6 +1376,8 @@ def main() -> None:
         "cantCutIds": cant_cut_ids,
         "cantCutNames": cant_cut_names,
         "startingLineupAlerts": lineup_alerts,
+        "waiverWire": waiver_wire,
+        "tradingBlock": trading_block,
     }
     extras_path.write_text(json.dumps(extras_obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 

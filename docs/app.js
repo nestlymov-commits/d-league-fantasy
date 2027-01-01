@@ -112,6 +112,13 @@
     draftSearch: "",
     focusTeamId: null, // null = neutral league-wide; saved locally only
     standingsSort: { col: "rank", dir: "asc" },
+    standingsMode: "live", // "live" | "projected" | "official"
+    yahooResearch: null,
+    teamLogsCache: {},
+    teamLogLoadingKey: null,
+    teamLogError: "",
+    teamPanelMode: "current", // "current" | "teamlog"
+    tradeMarketSearch: "",
     trendFilter: "top6", // "top6" | "bubble" | "all"
     trendFocusId: null,
     matchupWeek: 9,
@@ -516,6 +523,47 @@
     return Math.max(0, Math.ceil((c.refreshCooldownSec * 1000 - elapsedMs) / 1000));
   }
 
+  function getRosMeta(playerObj) {
+    if (!playerObj) return null;
+    if (playerObj.rosRank != null) return { rosRank: playerObj.rosRank, rosGp: playerObj.rosGp ?? null, rank: playerObj.rank ?? null };
+    const pool = state.baseDatasets.allPlayers?.players || state.allPlayers?.players || [];
+    const yid = playerObj.yahooId ? String(playerObj.yahooId) : "";
+    const nm = String(playerObj.player || "").trim().toLowerCase();
+    const hit = (yid && pool.find((x) => x.yahooId && String(x.yahooId) === yid))
+      || (nm && pool.find((x) => String(x.player || "").trim().toLowerCase() === nm));
+    if (!hit || hit.rosRank == null) return null;
+    return { rosRank: hit.rosRank, rosGp: hit.rosGp ?? null, rank: playerObj.rank ?? hit.rank ?? null };
+  }
+
+  function renderRosBadgeForPlayer(playerObj) {
+    const meta = getRosMeta(playerObj);
+    if (!meta || !window.__BASKETHUB__?.formatRosBadge) return "";
+    return window.__BASKETHUB__.formatRosBadge(meta.rosRank, meta.rank, meta.rosGp, esc);
+  }
+
+  function getStandingsComputation(requestedMode = state.standingsMode) {
+    const bh = window.__BASKETHUB__;
+    const { teams, week9Matchups, meta } = state.data || {};
+    const rules = getLeagueRules();
+    if (!bh?.computeLiveStandings || !Array.isArray(teams)) return null;
+    const projMap = new Map();
+    if (requestedMode === "projected" && Array.isArray(week9Matchups) && !rules.isSeasonLong) {
+      for (const m of week9Matchups) {
+        const pr = projectWeekMatchup(m);
+        if (pr) projMap.set(`${m.teamAId}-${m.teamBId}`, pr);
+      }
+    }
+    return bh.computeLiveStandings({
+      teams,
+      liveMatchups: week9Matchups || [],
+      projectedByPair: projMap,
+      rules: { ...rules, catCount: CATS.length },
+      completedWeeks: meta?.completedWeeks ?? 0,
+      currentWeek: meta?.currentWeek ?? 0,
+      mode: requestedMode,
+    });
+  }
+
   function buildExternalLeagueBanner() {
     const rules = getLeagueRules();
     if (rules.isDLeague) return "";
@@ -699,8 +747,9 @@
     const popPlayerObj = state.allPlayers?.players?.find((x) => x.player?.toLowerCase() === String(playerName || "").toLowerCase()) || { player: playerName, nbaTeam, positions: "" };
     const popDvpBadge = renderDvpBadgeForPlayer(nbaTeam, popPlayerObj.positions);
     const popMomBadge = renderMomentumPill(popPlayerObj);
-    const dvpMomHtml = (popDvpBadge || popMomBadge)
-      ? `<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">${popDvpBadge}${popMomBadge}</div>`
+    const popRosBadge = renderRosBadgeForPlayer(popPlayerObj);
+    const dvpMomHtml = (popDvpBadge || popMomBadge || popRosBadge)
+      ? `<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;">${popDvpBadge}${popMomBadge}${popRosBadge}</div>`
       : "";
     const rfHtml = rf && (rf.l7 || rf.l14)
       ? (() => {
@@ -1696,7 +1745,17 @@
         : "";
 
       const ilLbl = rules.ilBadgeLabel;
+      const heroLiveCalc = (!rules.isSeasonLong && !rules.isPreDraft) ? getStandingsComputation("live") : null;
+      const heroProjCalc = (!rules.isSeasonLong && !rules.isPreDraft) ? getStandingsComputation("projected") : null;
+      const heroLivePill = (heroLiveCalc?.liveAvailable && window.__BASKETHUB__?.buildHeroLiveRankPill)
+        ? window.__BASKETHUB__.buildHeroLiveRankPill(
+            heroLiveCalc.byTeamId[String(focusTeam.id)],
+            heroProjCalc?.effectiveMode === "projected" ? heroProjCalc.byTeamId[String(focusTeam.id)] : null,
+            rules
+          )
+        : "";
       const statusBadges = [
+        ...(heroLivePill ? [heroLivePill] : []),
         `<span class="pill pill-blue">🏀 今日出賽 ${playingCount}/${rules.starterSlots}</span>`,
         ...(caps.showIlControls || ilUsed > 0 ? [`<span class="pill pill-slate">${ilLbl} ${ilUsed}/${rules.ilSlots}</span>`] : []),
         ...(rules.naSlots ? [`<span class="pill pill-slate">NA ${naUsed}/${rules.naSlots}</span>`] : []),
@@ -2488,10 +2547,23 @@
       scoredTeams.forEach((st, idx) => pointsPowerRankMap.set(st.id, { rank: idx + 1, val: st.val }));
     }
 
+    const liveCalc = !rules.isSeasonLong ? getStandingsComputation(state.standingsMode) : null;
+    const effMode = liveCalc ? liveCalc.effectiveMode : "official";
+    const canSwitchStandingsMode = Boolean(!rules.isSeasonLong && !rules.isPreDraft && liveCalc?.liveAvailable);
+    const getLiveRec = (t) => (liveCalc?.byTeamId?.[String(t.id)] || null);
+    const viewRank = (t) => (getLiveRec(t)?.liveRank ?? t.rank);
+    const viewWins = (t) => (getLiveRec(t)?.wins ?? t.wins);
+    const viewPct = (t) => (getLiveRec(t)?.pct ?? t.pct);
+    const viewGb = (t) => (getLiveRec(t)?.liveGb ?? t.gb);
+
     const getPowerRank = (t) => (rules.isPoints && pointsPowerRankMap.has(t.id) ? pointsPowerRankMap.get(t.id).rank : safeLuck(t).truePowerRank);
     const sortedTeams = [...teams].sort((a, b) => {
       const { col, dir } = state.standingsSort;
       const mult = dir === "asc" ? 1 : -1;
+      if (col === "rank") return (viewRank(a) - viewRank(b)) * mult;
+      if (col === "wins") return (viewWins(a) - viewWins(b)) * mult;
+      if (col === "pct") return (viewPct(a) - viewPct(b)) * mult;
+      if (col === "gb") return (viewGb(a) - viewGb(b)) * mult;
       if (col === "truePower") return (getPowerRank(a) - getPowerRank(b)) * mult;
       if (col === "luck") return (safeLuck(a).luckDelta - safeLuck(b).luckDelta) * mult;
       if (col === "recent3") return (safeRecent3(a).pct - safeRecent3(b).pct) * mult;
@@ -2500,7 +2572,8 @@
       return ((a[col] ?? 0) - (b[col] ?? 0)) * mult;
     });
 
-    const leader = teams.find((t) => t.rank === 1);
+    const leader = [...teams].sort((a, b) => viewRank(a) - viewRank(b))[0] || teams.find((t) => t.rank === 1);
+    const leaderRec = leader ? getLiveRec(leader) : null;
     const hottest3w = [...teams].sort((a, b) => safeRecent3(b).pct - safeRecent3(a).pct)[0];
     const truePower1 = [...teams].sort((a, b) => getPowerRank(a) - getPowerRank(b))[0];
     const deadlineDays = daysUntil(settings.tradeDeadline);
@@ -2508,11 +2581,29 @@
 
     const sortArrow = (col) => (state.standingsSort.col === col ? (state.standingsSort.dir === "asc" ? " ▲" : " ▼") : "");
     const showCutoffLine = state.standingsSort.col === "rank" && state.standingsSort.dir === "asc";
+    const bhStandings = window.__BASKETHUB__;
 
     const rowsHtml = sortedTeams.map((t) => {
+      const lr = getLiveRec(t);
+      const dispRank = lr ? lr.liveRank : t.rank;
+      const dispW = lr ? lr.wins : t.wins;
+      const dispL = lr ? lr.losses : t.losses;
+      const dispT = lr ? lr.ties : t.ties;
+      const dispPct = lr ? lr.pct : t.pct;
+      const dispGb = lr ? lr.liveGb : t.gb;
+      const dispPF = lr && lr.livePointsFor != null ? lr.livePointsFor : t.pointsFor;
       const lw = parseRecord(t.lastWeek);
       const lwClass = lw.w > lw.l ? "pill-green" : lw.w < lw.l ? "pill-red" : "pill-slate";
-      const rankClass = t.rank <= 3 ? "top3" : t.rank <= rules.playoffTeams ? "playoff" : "";
+      const rankClass = dispRank <= 3 ? "top3" : dispRank <= rules.playoffTeams ? "playoff" : "";
+      const deltaBadge = (effMode !== "official" && lr && bhStandings?.formatRankDeltaBadge)
+        ? ` ${bhStandings.formatRankDeltaBadge(lr.rankDelta)}`
+        : "";
+      const cutBadge = (effMode !== "official" && lr && bhStandings?.formatCutlineBadge)
+        ? ` ${bhStandings.formatCutlineBadge(lr, rules.playoffTeams)}`
+        : "";
+      const weekSubTxt = (effMode !== "official" && lr && lr.weekScoreLabel)
+        ? `<div class="dim-xs">${lr.weekSource === "projected" ? "預估" : "本週"} ${esc(lr.weekScoreLabel)}</div>`
+        : "";
       const sl = safeLuck(t);
       const ptsInfo = pointsPowerRankMap.get(t.id);
       const effPowerRank = rules.isPoints && ptsInfo ? ptsInfo.rank : sl.truePowerRank;
@@ -2523,21 +2614,21 @@
 
       const row = `
         <tr>
-          <td class="align-left"><span class="rank-badge ${rankClass}">${t.rank}</span></td>
+          <td class="align-left" style="white-space:nowrap;"><span class="rank-badge ${rankClass}">${dispRank}</span>${deltaBadge}</td>
           <td class="align-left">
             <div class="team-cell">
               ${avatarImg(t)}
-              <button class="team-name-btn" data-inspect-team="${t.id}" title="查看 ${esc(t.name)} ${rules.isPoints ? "積分" : esc(rules.catLabel)} 診斷">${esc(t.name)}</button>
+              <button class="team-name-btn" data-inspect-team="${t.id}" title="查看 ${esc(t.name)} ${rules.isPoints ? "積分" : esc(rules.catLabel)} 診斷">${esc(t.name)}</button>${cutBadge}
             </div>
           </td>
-          <td class="num"><strong>${t.wins}-${t.losses}-${t.ties}</strong>${rules.isPoints && t.pointsFor != null ? `<div class="dim-xs">PF ${t.pointsFor.toLocaleString()}</div>` : ""}</td>
+          <td class="num"><strong>${dispW}-${dispL}-${dispT}</strong>${weekSubTxt}${rules.isPoints && dispPF != null ? `<div class="dim-xs">PF ${Number(dispPF).toLocaleString()}</div>` : ""}</td>
           <td class="num">
             <div class="pct-bar-wrap">
-              <span>${t.pct.toFixed(3).replace(/^0/, "")}</span>
-              <span class="pct-bar"><span class="pct-bar-fill" style="width:${Math.round(t.pct * 100)}%"></span></span>
+              <span>${dispPct.toFixed(3).replace(/^0/, "")}</span>
+              <span class="pct-bar"><span class="pct-bar-fill" style="width:${Math.round(dispPct * 100)}%"></span></span>
             </div>
           </td>
-          <td class="num">${t.gb === 0 ? "—" : t.gb.toFixed(1)}</td>
+          <td class="num">${dispGb === 0 ? "—" : dispGb.toFixed(1)}</td>
           <td class="num"><span class="pill ${lwClass}">${esc(t.lastWeek)}</span></td>
           <td class="num"><span class="pill ${r3Cls}">${esc(r3.record)}</span></td>
           <td class="num"><span class="pill ${effPowerRank <= rules.playoffTeams ? "pill-blue" : "pill-slate"}">${rules.isPoints && ptsInfo ? `#${ptsInfo.rank} (${ptsInfo.val.toFixed(0)}分)` : `#${sl.truePowerRank} (${(sl.allPlayPct * 100).toFixed(0)}%)`}</span></td>
@@ -2546,7 +2637,7 @@
           <td class="num">${inj.out > 0 ? `<span class="pill pill-red">${inj.out} O${inj.q ? ` · ${inj.q} Q` : ""}</span>` : inj.q > 0 ? `<span class="pill pill-amber">${inj.q} Q</span>` : `<span class="pill pill-green">健康</span>`}</td>
         </tr>`;
 
-      if (showCutoffLine && t.rank === rules.playoffTeams && teams.length > rules.playoffTeams) {
+      if (showCutoffLine && dispRank === rules.playoffTeams && teams.length > rules.playoffTeams) {
         return row + `<tr class="playoff-cutoff-row"><td colspan="11">▲ 季後賽晉級線（前 ${rules.playoffTeams} 名晉級 Week ${rules.playoffWeeks.join("–")}｜${esc(settings.playoffTiebreaker || "高種子平手勝出")}） ▼</td></tr>`;
       }
       return row;
@@ -2647,10 +2738,10 @@
 
     return `
       <section class="kpi-grid">
-        <div class="kpi-card" style="--kpi-color:#fbbf24">
-          <div class="kpi-label"><span>🏆 官方戰績龍頭</span><span>Week ${cw} 結算</span></div>
+        <div class="kpi-card" style="--kpi-color:${effMode === "live" ? "#34d399" : effMode === "projected" ? "#a78bfa" : "#fbbf24"}">
+          <div class="kpi-label"><span>${effMode === "live" ? "⚡ 即時戰績龍頭" : effMode === "projected" ? "🔮 週日預估龍頭" : "🏆 官方戰績龍頭"}</span><span>${effMode === "official" ? `Week ${cw} 結算` : `含 Week ${state.data.meta.currentWeek} ${effMode === "projected" ? "預估" : "即時"}`}</span></div>
           <div class="kpi-value">${esc(leader.name)}</div>
-          <div class="kpi-meta">${leader.wins}-${leader.losses}-${leader.ties}（勝率 ${(leader.pct * 100).toFixed(1)}%）</div>
+          <div class="kpi-meta">${(leaderRec ? `${leaderRec.wins}-${leaderRec.losses}-${leaderRec.ties}` : `${leader.wins}-${leader.losses}-${leader.ties}`)}（勝率 ${(((leaderRec?.pct ?? leader.pct) * 100).toFixed(1))}%）${effMode !== "official" && liveCalc?.movedCount ? ` · ${liveCalc.movedCount} 隊異動` : ""}</div>
         </div>
         <div class="kpi-card" style="--kpi-color:#38bdf8">
           ${rules.isPoints
@@ -2676,10 +2767,18 @@
       <section class="panel" id="standingsTableSec">
         <div class="section-head">
           <div>
-            <h2 class="section-title">聯盟戰績榜（含近 3 週動能、真實實力與運氣值）</h2>
-            <p class="section-sub">點選欄位標題可排序；${rules.isPoints ? "「積分實力」依累積／陣容 FPTS 總分排序" : `「週別實力」係以 Week 1–${cw} 每週獨立 1v${Math.max(1, rules.numTeams - 1)} All-Play 計算`}，「運氣 Δ」＝實際勝場 − 期望勝場。</p>
+            <h2 class="section-title">${effMode === "live" ? "⚡ 即時動態戰績榜" : effMode === "projected" ? "🔮 週日預估戰績榜" : "聯盟戰績榜"}（含近 3 週動能、真實實力與運氣值）</h2>
+            <p class="section-sub">${effMode !== "official" ? `${effMode === "live" ? `即時併入 Week ${state.data.meta.currentWeek} 對戰比分` : `套用 Week ${state.data.meta.currentWeek} 週日結算預測`}；` : ""}點選欄位標題可排序；${rules.isPoints ? "「積分實力」依累積／陣容 FPTS 總分排序" : `「週別實力」係以 Week 1–${cw} 每週獨立 1v${Math.max(1, rules.numTeams - 1)} All-Play 計算`}，「運氣 Δ」＝實際勝場 − 期望勝場。</p>
           </div>
-          <button class="btn" id="resetStandingsSort">重設排名排序</button>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            ${canSwitchStandingsMode ? `
+              <div class="segmented" id="standingsModeSwitch">
+                <button type="button" class="${effMode === "live" ? "active" : ""}" data-stmode="live">⚡ 即時動態</button>
+                <button type="button" class="${effMode === "projected" ? "active" : ""}" data-stmode="projected">🔮 週日預估</button>
+                <button type="button" class="${effMode === "official" ? "active" : ""}" data-stmode="official">📘 官方結算 (W${cw})</button>
+              </div>` : ""}
+            <button class="btn" id="resetStandingsSort">重設排名排序</button>
+          </div>
         </div>
         <div class="table-wrap">
           <table class="data-table">
@@ -5591,6 +5690,7 @@
                 <div style="font-size:0.85rem;font-weight:700;display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
                   ${playerNameLink(p.player, p.yahooId)}
                   ${p.rank ? `<span class="pill pill-slate">#${p.rank}</span>` : ""}
+                  ${renderRosBadgeForPlayer(p)}
                   ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
                   ${isOutStatus(p.status) ? `<span class="pill pill-red">${esc(p.status)}</span>` : isQStatus(p.status) ? `<span class="pill pill-amber">${esc(p.status)}</span>` : p.status ? `<span class="pill pill-slate">${esc(p.status)}</span>` : ""}
                 </div>
@@ -5745,6 +5845,7 @@
         </div>
       </div>
 
+      ${(!rules.isUniversal && window.__BASKETHUB__?.renderTradingBlockCard) ? window.__BASKETHUB__.renderTradingBlockCard({ tradingBlock: state.data?.tradingBlock, teams, esc }) : ""}
       ${tradeFinderHtml}
 
       <div class="trade-grid">
@@ -5825,6 +5926,7 @@
         })()
         : `<p style="color:var(--text-muted);font-size:0.86rem;">${rules.isHighScore ? `從上方勾選球員後，即時重算兩隊最適 ${rules.starterSlots} 先發週高分 Peak 與 5 項計分數據變化。` : rules.isPoints ? "從上方勾選球員後，即時依貴盟積分權重算出兩隊包裹 FPTS/G 淨變化。" : `從上方勾選球員後，這裡會即時算出兩隊加權 FG%、FT% 與其餘 ${Math.max(0, CATS.length - 2)} 項的場均變化。`}</p>`}
       </section>
+      ${window.__BASKETHUB__?.renderTradeMarketPanel ? window.__BASKETHUB__.renderTradeMarketPanel({ research: state.yahooResearch, query: state.tradeMarketSearch, esc }) : ""}
     `;
   }
 
@@ -6355,6 +6457,7 @@
               </table>
             </div>` : `<p style="color:var(--text-muted);text-align:center;padding:18px 0;">目前篩選條件下沒有符合的趨勢球員。</p>`}
         </section>
+        ${window.__BASKETHUB__?.renderResearchTrendsSection ? window.__BASKETHUB__.renderResearchTrendsSection({ research: state.yahooResearch, esc, playerNameLink }) : ""}
       `;
     }
 
@@ -6836,6 +6939,7 @@
             💰 <strong>FAB / FAAB 預算競標聯盟</strong>：剛被釋出進入 Waiver（${esc(settings?.waiverTimeDays ?? 1)} 天）的球員須採盲標出價；建議保留預算給高 ROS%／傷兵回歸的關鍵戰力，日常補場 Streaming 盡量以 <strong>$0</strong> 或自由球員（FA）時段撿取。
           </div>
         </section>` : ""}
+      ${(!rules.isUniversal && window.__BASKETHUB__?.renderWaiverWireBanner) ? window.__BASKETHUB__.renderWaiverWireBanner({ waiverWire: state.data?.waiverWire, esc, playerNameLink }) : ""}
       ${simPanelHtml}
 
       <section class="panel">
@@ -7182,6 +7286,7 @@
                             ${playerNameLink(p.player, p.yahooId)}
                             ${p.isKeeper ? `<span class="pill pill-purple">K</span>` : ""}
                             ${isCantCutPlayer(p) ? `<span class="pill pill-amber" title="Yahoo 官方 Can't Cut 不可釋放名單">🔒</span>` : ""}
+                            ${renderRosBadgeForPlayer(p)}
                             ${statusBadge}
                           </div>
                           <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)}${esc(gpMeta)}${playerExtLinks(p.player, p.yahooId)}</div>
@@ -7251,7 +7356,7 @@
                 ${playerAvatar(p.player, p.nbaTeam, "sm")}
                 <div>
                   <div style="font-weight:700;display:flex;align-items:center;gap:5px;">
-                    ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill ${isOutStatus(p.status) ? "pill-red" : "pill-amber"}">${esc(p.status)}</span>` : ""}
+                    ${playerNameLink(p.player, p.yahooId)}${p.status ? `<span class="pill ${isOutStatus(p.status) ? "pill-red" : "pill-amber"}">${esc(p.status)}</span>` : ""}${renderRosBadgeForPlayer(p)}
                   </div>
                   <div class="muted-xs">${esc(p.nbaTeam)} · ${esc(p.positions)} · #${p.rank || "—"} · ${fmtAvg(p.mpg)}m (${p.priorSeasons} 季資歷)${playerExtLinks(p.player, p.yahooId)}</div>
                 </div>
@@ -7375,12 +7480,25 @@
                 <p class="section-sub">#${team.rank}（${rules.isPointsOnly ? `${(team.pointsFor ?? team.totalPoints ?? 0).toLocaleString()} 分` : rules.isRoto ? `${(team.rotoPoints ?? 0).toFixed(1).replace(/\.0$/, "")} 分` : `${team.wins}-${team.losses}-${team.ties}`}）｜陣中王牌：${topStar ? `${esc(topStar.player)} (#${topStar.rank})` : "—"}｜傷兵 ${inj.out} O / ${inj.q} Q${inj.healthyInIl ? ` <span class="pill pill-amber" style="margin-left:6px;">⚠️ IL 格有 ${inj.healthyInIl} 位健康球員（將鎖住撿人）</span>` : ""}</p>
               </div>
             </div>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <div class="segmented" id="teamLogViewSwitch">
+                <button type="button" class="${state.teamPanelMode === "current" ? "active" : ""}" data-tpanel="current">📋 目前名單</button>
+                <button type="button" class="${state.teamPanelMode === "teamlog" ? "active" : ""}" data-tpanel="teamlog">📜 賽季貢獻履歷</button>
+              </div>
               <button class="btn" data-inspect-team="${team.id}">📊 ${rules.isPoints ? "積分" : rules.catLabel} 分析</button>
               <a class="btn" href="${esc(safeHttpUrl(team.yahooTeamUrl, ALLOWED_YAHOO_HOSTS) || "https://basketball.fantasysports.yahoo.com/nba")}" target="_blank" rel="noopener noreferrer">Yahoo 隊伍頁 ↗</a>
             </div>
           </div>
-          ${filtered.length ? renderPlayerTable(filtered, false, "rsort", state.rosterSort) : `<p class="text-muted">目前篩選條件下無符合球員。</p>`}
+          ${state.teamPanelMode === "teamlog"
+            ? (window.__BASKETHUB__?.renderTeamLogTable?.({
+                teamLog: state.teamLogsCache[`${state.activeLeagueId}:${team.id}`],
+                currentRoster: team.roster || [],
+                loading: state.teamLogLoadingKey === `${state.activeLeagueId}:${team.id}`,
+                error: state.teamLogLoadingKey === null ? state.teamLogError : "",
+                esc,
+                playerNameLink,
+              }) || `<p class="muted-xs">Team Log 模組載入中…</p>`)
+            : (filtered.length ? renderPlayerTable(filtered, false, "rsort", state.rosterSort) : `<p class="text-muted">目前篩選條件下無符合球員。</p>`)}
         </section>`;
     }
 
@@ -8566,9 +8684,62 @@
       });
     });
 
+    root.querySelectorAll("#standingsModeSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.standingsMode = btn.dataset.stmode || "live";
+        render();
+      });
+    });
+
     document.getElementById("resetStandingsSort")?.addEventListener("click", () => {
       state.standingsSort = { col: "rank", dir: "asc" };
       render();
+    });
+
+    root.querySelectorAll("[data-tb-team]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tid = Number(btn.dataset.tbTeam);
+        if (Number.isFinite(tid)) {
+          state.tradeTeamBId = tid;
+          state.tradeSendB.clear();
+          render();
+          showToast("已帶入該掛牌球隊為交易對手");
+        }
+      });
+    });
+
+    const tmInp = document.getElementById("tradeMarketSearchInput");
+    if (tmInp) {
+      let tmComp = false;
+      tmInp.addEventListener("compositionstart", () => { tmComp = true; });
+      tmInp.addEventListener("compositionend", (e) => {
+        tmComp = false;
+        state.tradeMarketSearch = e.target.value;
+        render();
+      });
+      tmInp.addEventListener("input", (e) => {
+        if (tmComp || e.isComposing) return;
+        state.tradeMarketSearch = e.target.value;
+        const pos = e.target.selectionStart;
+        render();
+        const next = document.getElementById("tradeMarketSearchInput");
+        if (next) {
+          next.focus();
+          try { if (pos != null) next.setSelectionRange(pos, pos); } catch {}
+        }
+      });
+    }
+
+    root.querySelectorAll("#teamLogViewSwitch button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const mode = btn.dataset.tpanel || "current";
+        state.teamPanelMode = mode;
+        state.teamLogError = "";
+        if (mode === "teamlog" && state.rosterTeamId != null) {
+          ensureTeamLogLoaded(state.activeLeagueId, state.rosterTeamId);
+        }
+        render();
+      });
     });
 
     // Trend chart filter & focus
@@ -8920,6 +9091,7 @@
         const switchingTab = state.activeTab !== "market" || state.marketSubTab !== "rosters";
         navigateWithSecondary(() => {
           state.rosterTeamId = Number(btn.dataset.rosterTeam);
+          if (state.teamPanelMode === "teamlog") ensureTeamLogLoaded(state.activeLeagueId, state.rosterTeamId);
           state.rosterViewMode = "team";
           state.playerSearch = "";
           state.activeTab = "market";
@@ -9492,6 +9664,48 @@
     return loadJsonWithFallback("./data/recent-form.json", "./data/recent-form.js", "__DLEAGUE_RECENT_FORM__");
   }
 
+  async function loadYahooResearch() {
+    try {
+      return await loadJsonWithFallback("./data/yahoo-research.json", "./data/yahoo-research.js", "__DLEAGUE_YAHOO_RESEARCH__");
+    } catch {
+      return null;
+    }
+  }
+
+  async function ensureTeamLogLoaded(leagueId, teamId) {
+    const lid = String(leagueId || "").trim();
+    const tid = Number(teamId);
+    if (!lid || lid === UNIVERSAL_LEAGUE_ID || !Number.isFinite(tid) || tid < 1) return;
+    const key = `${lid}:${tid}`;
+    if (Array.isArray(state.teamLogsCache[key])) return;
+    if (state.teamLogLoadingKey === key) return;
+    state.teamLogLoadingKey = key;
+    state.teamLogError = "";
+    try {
+      if (lid === DEFAULT_LEAGUE_ID) {
+        const tl = await loadJsonWithFallback("./data/team-logs.json", "./data/team-logs.js", "__DLEAGUE_TEAM_LOGS__");
+        const teamsMap = tl?.teams || {};
+        for (const [k, rows] of Object.entries(teamsMap)) {
+          state.teamLogsCache[`${DEFAULT_LEAGUE_ID}:${k}`] = Array.isArray(rows) ? rows : [];
+        }
+        if (!Array.isArray(state.teamLogsCache[key])) state.teamLogsCache[key] = [];
+      } else {
+        const qs = new URLSearchParams({ id: lid, teamId: String(tid) }).toString();
+        const resp = await fetch(`${PUBLIC_LEAGUE_API_BASE}/api/teamlog?${qs}`, { cache: "no-store" });
+        const json = await resp.json().catch(() => ({}));
+        if (!resp.ok) throw new Error(json.message || `HTTP ${resp.status}`);
+        state.teamLogsCache[key] = Array.isArray(json.players) ? json.players : [];
+      }
+    } catch (err) {
+      state.teamLogError = err.message || "無法讀取賽季貢獻履歷。";
+    } finally {
+      if (state.teamLogLoadingKey === key) state.teamLogLoadingKey = null;
+      if (state.activeTab === "market" && state.marketSubTab === "rosters" && state.teamPanelMode === "teamlog") {
+        render();
+      }
+    }
+  }
+
   function cloneJson(obj) {
     if (obj == null) return obj;
     try { return structuredClone(obj); } catch { return JSON.parse(JSON.stringify(obj)); }
@@ -9745,8 +9959,8 @@
   }
 
   async function hydrateSecondaryData() {
-    const [news, allPlayers, trends, recentForm] = await Promise.all([
-      loadNews(), loadAllPlayers(), loadTrends(), loadRecentForm(),
+    const [news, allPlayers, trends, recentForm, yahooResearch] = await Promise.all([
+      loadNews(), loadAllPlayers(), loadTrends(), loadRecentForm(), loadYahooResearch(),
     ]);
     state.baseDatasets.news = news;
     state.baseDatasets.allPlayers = allPlayers;
@@ -9756,6 +9970,7 @@
     state.allPlayers = allPlayers;
     state.trends = trends;
     state.recentForm = recentForm;
+    state.yahooResearch = yahooResearch;
     state.secondaryLoaded = true;
     if (state.activeLeagueId === UNIVERSAL_LEAGUE_ID) {
       refreshUniversalDataFromBase();
@@ -10071,6 +10286,10 @@
     const caps = getLeagueCapabilities(rules);
     state.todaySubTab = "brief";
     state.keepersSubTab = "rules";
+    state.standingsMode = rules.isSeasonLong ? "official" : "live";
+    state.teamPanelMode = "current";
+    state.teamLogError = "";
+    state.tradeMarketSearch = "";
     state.draftViewMode = "round";
     state.draftRound = 1;
     state.draftTeamId = "ALL";

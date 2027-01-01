@@ -163,10 +163,127 @@ def fetch_all_yahoo_players(ownership: dict[str, dict]) -> list[dict]:
     return players
 
 
+def _csv_safe(val: object) -> object:
+    """Neutralize CSV formula injection including leading spaces and newlines."""
+    if isinstance(val, str) and val:
+        stripped = val.lstrip(" ")
+        if val[0] in ("=", "+", "-", "@", "\t", "\r", "\n") or (stripped and stripped[0] in ("=", "+", "-", "@", "\t", "\r", "\n")):
+            return "'" + val
+    return val
+
+
+def load_prev_ros_map() -> tuple[dict[str, dict], dict[str, dict], str]:
+    """Load previous rosRank/rosGp snapshot so transient fetch errors never erase data."""
+    ap_path = DATA_DIR / "all-nba-players.json"
+    by_yid: dict[str, dict] = {}
+    by_name: dict[str, dict] = {}
+    prev_ts = ""
+    if not ap_path.exists():
+        return by_yid, by_name, prev_ts
+    try:
+        prev = json.loads(ap_path.read_text(encoding="utf-8"))
+        prev_ts = str(prev.get("rosUpdatedAt") or "")
+        for p in prev.get("players", []):
+            if p.get("rosRank") is not None or p.get("rosGp") is not None:
+                rec = {"rosRank": p.get("rosRank"), "rosGp": p.get("rosGp")}
+                if p.get("yahooId"):
+                    by_yid[str(p["yahooId"])] = rec
+                nm = str(p.get("player") or "").strip().lower()
+                if nm:
+                    by_name[nm] = rec
+    except Exception:
+        pass
+    return by_yid, by_name, prev_ts
+
+
+def fetch_yahoo_ros_projections(max_pages: int = 10) -> tuple[dict[str, dict], dict[str, dict]]:
+    """Fetch Yahoo official Remaining Season Projections (stat1=S_PSR, Top 250)."""
+    by_yid: dict[str, dict] = {}
+    by_name: dict[str, dict] = {}
+    for page_idx in range(max_pages):
+        count = page_idx * 25
+        url = f"{BASE_URL}/players?status=ALL&pos=P&stat1=S_PSR&sort=AR&sdir=1&count={count}"
+        html_text = fetch_html(url)
+        tables = extract_tables(html_text)
+        page_added = 0
+        for tbl in tables:
+            if len(tbl) < 3:
+                continue
+            hdr_idx = None
+            col_map: dict[str, int] = {}
+            for i in range(min(3, len(tbl))):
+                cm = find_stat_col_indices(tbl[i])
+                if "player" in cm and "pts" in cm:
+                    hdr_idx = i
+                    col_map = cm
+                    break
+            if hdr_idx is None:
+                continue
+            hdr_row = tbl[hdr_idx]
+            gp_idx = next((i for i, c in enumerate(hdr_row) if re.sub(r"[\ue000-\uf8ff*]", "", c["text"]).strip() == "GP"), None)
+            for raw_row in tbl[hdr_idx + 1:]:
+                row = list(raw_row)
+                while row and not row[-1]["text"]:
+                    row.pop()
+                if len(row) < 12:
+                    continue
+                pinfo = parse_player_cell(row[col_map["player"]])
+                if not pinfo:
+                    continue
+                ros_rank = parse_int(row[col_map["rank"]]["text"]) if "rank" in col_map and col_map["rank"] < len(row) else None
+                ros_gp = parse_float(row[gp_idx]["text"]) if gp_idx is not None and gp_idx < len(row) else None
+                if ros_rank is None and ros_gp is None:
+                    continue
+                rec = {"rosRank": ros_rank, "rosGp": ros_gp}
+                if pinfo.get("yahooId"):
+                    by_yid[str(pinfo["yahooId"])] = rec
+                nm = str(pinfo.get("player") or "").strip().lower()
+                if nm:
+                    by_name[nm] = rec
+                page_added += 1
+            break
+        print(f"  ROS page {page_idx + 1:2d} (count={count:3d}): +{page_added} rows")
+        if page_added < 5:
+            break
+        time.sleep(0.35)
+    return by_yid, by_name
+
+
 def main() -> None:
     now_tst = datetime.now(TST).strftime("%Y-%m-%d %H:%M (TST)")
     ownership = load_league_ownership()
     players = fetch_all_yahoo_players(ownership)
+
+    prev_ros_yid, prev_ros_name, prev_ros_ts = load_prev_ros_map()
+    ros_yid: dict[str, dict] = {}
+    ros_name: dict[str, dict] = {}
+    ros_updated_at = prev_ros_ts
+    try:
+        ros_yid, ros_name = fetch_yahoo_ros_projections(max_pages=10)
+        min_ros = max(50, int(max(len(prev_ros_yid), len(prev_ros_name)) * 0.7))
+        if max(len(ros_yid), len(ros_name)) >= min_ros:
+            ros_updated_at = now_tst
+            print(f"[INFO] ROS projections synced: {max(len(ros_yid), len(ros_name))} players")
+        else:
+            print(f"[WARN] ROS projections shrunk ({len(ros_yid)} < {min_ros}); preserving previous snapshot.")
+            ros_yid, ros_name = prev_ros_yid, prev_ros_name
+    except Exception as exc:
+        print(f"[WARN] ROS projections fetch skipped: {exc}; preserving previous snapshot.")
+        ros_yid, ros_name = prev_ros_yid, prev_ros_name
+
+    ros_matched = 0
+    for p in players:
+        yid = str(p.get("yahooId") or "")
+        nm = str(p.get("player") or "").strip().lower()
+        rrec = (ros_yid.get(yid) if yid else None) or ros_name.get(nm)
+        if rrec:
+            p["rosRank"] = rrec.get("rosRank")
+            p["rosGp"] = rrec.get("rosGp")
+            if p["rosRank"] is not None:
+                ros_matched += 1
+        else:
+            p["rosRank"] = None
+            p["rosGp"] = None
 
     owned_cnt = sum(1 for p in players if not p["isAvailable"])
     avail_cnt = sum(1 for p in players if p["isAvailable"])
@@ -182,10 +299,12 @@ def main() -> None:
 
     payload = {
         "updatedAt": now_tst,
-        "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL)",
+        **({"rosUpdatedAt": ros_updated_at} if ros_updated_at else {}),
+        "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL + S_PSR ROS)",
         "totalCount": len(players),
         "ownedCount": owned_cnt,
         "availableCount": avail_cnt,
+        "rosCount": ros_matched,
         **({"cantCutIds": cant_cut_ids} if cant_cut_ids else {}),
         "players": players,
     }
@@ -206,7 +325,7 @@ def main() -> None:
     # Save CSV
     csv_path = DATA_DIR / "all-nba-players.csv"
     headers = [
-        "Yahoo Rank", "Pre-Rank", "球員姓名", "NBA 球隊", "位置", "傷兵狀態",
+        "Yahoo Rank", "Pre-Rank", "ROS Rank", "ROS GP", "球員姓名", "NBA 球隊", "位置", "傷兵狀態",
         "聯盟歸屬/狀態", "陣容位置", "Keeper", "持有率%", "出賽(GP)", "場均時間(MPG)",
         "FGM", "FGA", "FG%", "FTM", "FTA", "FT%",
         "3PTM", "PTS", "REB", "AST", "ST", "BLK", "TO",
@@ -218,16 +337,18 @@ def main() -> None:
             w.writerow([
                 p["rank"] if p["rank"] is not None else "",
                 p["preRank"] if p["preRank"] is not None else "",
-                p["player"],
-                p["nbaTeam"],
-                p["positions"],
-                p["status"] or "",
-                p["owner"],
-                p["slot"],
+                p["rosRank"] if p.get("rosRank") is not None else "",
+                p["rosGp"] if p.get("rosGp") is not None else "",
+                _csv_safe(p["player"]),
+                _csv_safe(p["nbaTeam"]),
+                _csv_safe(p["positions"]),
+                _csv_safe(p["status"] or ""),
+                _csv_safe(p["owner"]),
+                _csv_safe(p["slot"]),
                 "是" if p["isKeeper"] else "",
                 p["pctRos"] if p["pctRos"] is not None else "",
                 p["gp"] if p["gp"] is not None else "",
-                p["mpg"],
+                _csv_safe(p["mpg"]),
                 p["fgm"] if p["fgm"] is not None else "",
                 p["fga"] if p["fga"] is not None else "",
                 f"{p['fgPct']:.3f}" if p["fgPct"] is not None else "",
@@ -243,7 +364,7 @@ def main() -> None:
                 p["to"] if p["to"] is not None else "",
             ])
 
-    print(f"ALL_NBA_PLAYERS_OK total={len(players)} owned={owned_cnt} available={avail_cnt} at={now_tst}")
+    print(f"ALL_NBA_PLAYERS_OK total={len(players)} owned={owned_cnt} available={avail_cnt} ros={ros_matched} at={now_tst}")
 
 
 if __name__ == "__main__":

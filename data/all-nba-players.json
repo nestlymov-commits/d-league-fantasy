@@ -1,9 +1,11 @@
 {
-  "updatedAt": "2027-01-01 09:31 (TST)",
-  "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL)",
+  "updatedAt": "2027-01-01 09:37 (TST)",
+  "rosUpdatedAt": "2027-01-01 09:37 (TST)",
+  "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL + S_PSR ROS)",
   "totalCount": 744,
   "ownedCount": 179,
   "availableCount": 565,
+  "rosCount": 250,
   "cantCutIds": [
     "10094",
     "10468",
@@ -62,7 +64,9 @@
       "ast": 2.9,
       "st": 1.3,
       "blk": 3.7,
-      "to": 2.4
+      "to": 2.4,
+      "rosRank": 1,
+      "rosGp": 46.5
     },
     {
       "player": "Cooper Flagg",
@@ -93,7 +97,9 @@
       "ast": 8.2,
       "st": 2.1,
       "blk": 1.1,
-      "to": 3.5
+      "to": 3.5,
+      "rosRank": 6,
+      "rosGp": 48.5
     },
     {
       "player": "Luka Dončić",
@@ -124,7 +130,9 @@
       "ast": 7.9,
       "st": 1.7,
       "blk": 0.5,
-      "to": 4.7
+      "to": 4.7,
+      "rosRank": 4,
+      "rosGp": 48.5
     },
     {
       "player": "Stephen Curry",
@@ -155,7 +163,9 @@
       "ast": 3.9,
       "st": 0.8,
       "blk": 0.4,
-      "to": 2.1
+      "to": 2.1,
+      "rosRank": 5,
+      "rosGp": 47.5
     },
     {
       "player": "Jamal Murray",
@@ -186,7 +196,9 @@
       "ast": 5.6,
       "st": 1.4,
       "blk": 1.0,
-      "to": 2.3
+      "to": 2.3,
+      "rosRank": 3,
+      "rosGp": 50.4
     },
     {
       "player": "Nikola Jokić",
@@ -217,7 +229,9 @@
       "ast": 8.9,
       "st": 1.5,
       "blk": 0.7,
-      "to": 3.6
+      "to": 3.6,
+      "rosRank": 2,
+      "rosGp": 50.5
     },
     {
       "player": "Anthony Edwards",
@@ -248,7 +262,9 @@
       "ast": 3.5,
       "st": 2.0,
       "blk": 0.8,
-      "to": 3.5
+      "to": 3.5,
+      "rosRank": 41,
+      "rosGp": 38.6
     },
     {
       "player": "Anthony Davis",
@@ -279,7 +295,9 @@
       "ast": 2.4,
       "st": 1.1,
       "blk": 1.6,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": 17,
+      "rosGp": 38.4
     },
     {
       "player": "Kawhi Leonard",
@@ -310,7 +328,9 @@
       "ast": 1.5,
       "st": 3.5,
       "blk": 0.5,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 164,
+      "rosGp": 22.8
     },
     {
       "player": "Shai Gilgeous-Alexander",
@@ -341,7 +361,9 @@
       "ast": 5.3,
       "st": 1.1,
       "blk": 1.0,
-      "to": 2.1
+      "to": 2.1,
+      "rosRank": 7,
+      "rosGp": 48.5
     },
     {
       "player": "Karl-Anthony Towns",
@@ -372,7 +394,9 @@
       "ast": 4.1,
       "st": 0.8,
       "blk": 0.8,
-      "to": 2.8
+      "to": 2.8,
+      "rosRank": 8,
+      "rosGp": 48.5
     },
     {
       "player": "Scottie Barnes",
@@ -403,7 +427,9 @@
       "ast": 5.6,
       "st": 1.6,
       "blk": 1.2,
-      "to": 2.8
+      "to": 2.8,
+      "rosRank": 15,
+      "rosGp": 46.5
     },
     {
       "player": "Chet Holmgren",
@@ -434,7 +460,9 @@
       "ast": 1.3,
       "st": 0.7,
       "blk": 3.0,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 11,
+      "rosGp": 44.5
     },
     {
       "player": "Tyrese Haliburton",
@@ -465,7 +493,9 @@
       "ast": 7.9,
       "st": 0.8,
       "blk": 0.8,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 13,
+      "rosGp": 43.6
     },
     {
       "player": "Dyson Daniels",
@@ -496,7 +526,9 @@
       "ast": 5.8,
       "st": 3.0,
       "blk": 0.3,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 9,
+      "rosGp": 49.5
     },
     {
       "player": "Tyrese Maxey",
@@ -527,7 +559,9 @@
       "ast": 5.3,
       "st": 1.2,
       "blk": 0.6,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 10,
+      "rosGp": 47.5
     },
     {
       "player": "Cade Cunningham",
@@ -558,7 +592,9 @@
       "ast": 8.3,
       "st": 1.3,
       "blk": 0.9,
-      "to": 3.3
+      "to": 3.3,
+      "rosRank": 21,
+      "rosGp": 43.6
     },
     {
       "player": "Alperen Şengün",
@@ -589,7 +625,9 @@
       "ast": 7.3,
       "st": 0.9,
       "blk": 0.8,
-      "to": 3.0
+      "to": 3.0,
+      "rosRank": 25,
+      "rosGp": 48.5
     },
     {
       "player": "Jayson Tatum",
@@ -620,7 +658,9 @@
       "ast": 7.0,
       "st": 1.1,
       "blk": 0.7,
-      "to": 3.7
+      "to": 3.7,
+      "rosRank": 18,
+      "rosGp": 48.4
     },
     {
       "player": "Donovan Mitchell",
@@ -651,7 +691,9 @@
       "ast": 5.2,
       "st": 1.6,
       "blk": 0.3,
-      "to": 2.8
+      "to": 2.8,
+      "rosRank": 12,
+      "rosGp": 48.5
     },
     {
       "player": "Jaden McDaniels",
@@ -682,7 +724,9 @@
       "ast": 3.8,
       "st": 1.3,
       "blk": 0.8,
-      "to": 2.3
+      "to": 2.3,
+      "rosRank": 31,
+      "rosGp": 47.5
     },
     {
       "player": "Giannis Antetokounmpo",
@@ -713,7 +757,9 @@
       "ast": 5.1,
       "st": 1.0,
       "blk": 1.3,
-      "to": 3.1
+      "to": 3.1,
+      "rosRank": 22,
+      "rosGp": 48.5
     },
     {
       "player": "Franz Wagner",
@@ -744,7 +790,9 @@
       "ast": 7.7,
       "st": 1.1,
       "blk": 0.4,
-      "to": 3.7
+      "to": 3.7,
+      "rosRank": 45,
+      "rosGp": 47.5
     },
     {
       "player": "Paul George",
@@ -775,7 +823,9 @@
       "ast": 3.7,
       "st": 2.0,
       "blk": 0.3,
-      "to": 2.6
+      "to": 2.6,
+      "rosRank": 57,
+      "rosGp": 39.2
     },
     {
       "player": "Donovan Clingan",
@@ -806,7 +856,9 @@
       "ast": 1.9,
       "st": 0.6,
       "blk": 2.1,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 14,
+      "rosGp": 48.5
     },
     {
       "player": "Walker Kessler",
@@ -837,7 +889,9 @@
       "ast": 2.0,
       "st": 0.9,
       "blk": 2.4,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 34,
+      "rosGp": 45.5
     },
     {
       "player": "LeBron James",
@@ -868,7 +922,9 @@
       "ast": 6.7,
       "st": 1.1,
       "blk": 0.5,
-      "to": 2.4
+      "to": 2.4,
+      "rosRank": 38,
+      "rosGp": 47.5
     },
     {
       "player": "Bam Adebayo",
@@ -899,7 +955,9 @@
       "ast": 3.5,
       "st": 1.6,
       "blk": 0.6,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 16,
+      "rosGp": 48.5
     },
     {
       "player": "Ausar Thompson",
@@ -930,7 +988,9 @@
       "ast": 5.8,
       "st": 1.5,
       "blk": 1.2,
-      "to": 2.1
+      "to": 2.1,
+      "rosRank": 19,
+      "rosGp": 48.5
     },
     {
       "player": "Cedric Coward",
@@ -961,7 +1021,9 @@
       "ast": 3.4,
       "st": 1.2,
       "blk": 0.4,
-      "to": 2.4
+      "to": 2.4,
+      "rosRank": 55,
+      "rosGp": 46.5
     },
     {
       "player": "Devin Booker",
@@ -992,7 +1054,9 @@
       "ast": 4.9,
       "st": 1.0,
       "blk": 0.2,
-      "to": 2.6
+      "to": 2.6,
+      "rosRank": 27,
+      "rosGp": 48.5
     },
     {
       "player": "James Harden",
@@ -1023,7 +1087,9 @@
       "ast": 6.6,
       "st": 0.9,
       "blk": 0.5,
-      "to": 3.1
+      "to": 3.1,
+      "rosRank": 28,
+      "rosGp": 48.5
     },
     {
       "player": "Desmond Bane",
@@ -1054,7 +1120,9 @@
       "ast": 3.1,
       "st": 1.0,
       "blk": 0.5,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": 35,
+      "rosGp": 49.5
     },
     {
       "player": "Lauri Markkanen",
@@ -1085,7 +1153,9 @@
       "ast": 1.8,
       "st": 0.8,
       "blk": 0.6,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 20,
+      "rosGp": 47.5
     },
     {
       "player": "VJ Edgecombe",
@@ -1116,7 +1186,9 @@
       "ast": 4.4,
       "st": 1.7,
       "blk": 0.5,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 48,
+      "rosGp": 47.5
     },
     {
       "player": "Austin Reaves",
@@ -1147,7 +1219,9 @@
       "ast": 5.4,
       "st": 0.9,
       "blk": 0.2,
-      "to": 3.3
+      "to": 3.3,
+      "rosRank": 29,
+      "rosGp": 48.5
     },
     {
       "player": "Kyrie Irving",
@@ -1178,7 +1252,9 @@
       "ast": 5.0,
       "st": 1.0,
       "blk": 0.5,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 26,
+      "rosGp": 48.5
     },
     {
       "player": "Onyeka Okongwu",
@@ -1209,7 +1285,9 @@
       "ast": 2.6,
       "st": 0.8,
       "blk": 0.9,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 23,
+      "rosGp": 49.5
     },
     {
       "player": "Joel Embiid",
@@ -1240,7 +1318,9 @@
       "ast": 4.2,
       "st": 1.0,
       "blk": 1.0,
-      "to": 2.7
+      "to": 2.7,
+      "rosRank": 120,
+      "rosGp": 36.0
     },
     {
       "player": "Miles Bridges",
@@ -1271,7 +1351,9 @@
       "ast": 2.8,
       "st": 1.0,
       "blk": 0.5,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": 65,
+      "rosGp": 48.5
     },
     {
       "player": "Cam Spencer",
@@ -1302,7 +1384,9 @@
       "ast": 6.2,
       "st": 1.1,
       "blk": 0.2,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": 141,
+      "rosGp": 46.5
     },
     {
       "player": "Trey Murphy III",
@@ -1333,7 +1417,9 @@
       "ast": 2.5,
       "st": 1.4,
       "blk": 0.3,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 33,
+      "rosGp": 48.5
     },
     {
       "player": "Jabari Smith Jr.",
@@ -1364,7 +1450,9 @@
       "ast": 1.8,
       "st": 0.6,
       "blk": 0.9,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 68,
+      "rosGp": 48.5
     },
     {
       "player": "Kevin Durant",
@@ -1395,7 +1483,9 @@
       "ast": 3.8,
       "st": 0.6,
       "blk": 0.7,
-      "to": 2.5
+      "to": 2.5,
+      "rosRank": 24,
+      "rosGp": 48.5
     },
     {
       "player": "Collin Murray-Boyles",
@@ -1426,7 +1516,9 @@
       "ast": 2.2,
       "st": 1.8,
       "blk": 1.3,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 51,
+      "rosGp": 48.5
     },
     {
       "player": "Ty Jerome",
@@ -1457,7 +1549,9 @@
       "ast": 4.8,
       "st": 1.1,
       "blk": 0.2,
-      "to": 2.5
+      "to": 2.5,
+      "rosRank": 36,
+      "rosGp": 45.5
     },
     {
       "player": "Kyshawn George",
@@ -1488,7 +1582,9 @@
       "ast": 4.3,
       "st": 1.0,
       "blk": 1.2,
-      "to": 2.8
+      "to": 2.8,
+      "rosRank": 59,
+      "rosGp": 46.5
     },
     {
       "player": "Paolo Banchero",
@@ -1519,7 +1615,9 @@
       "ast": 7.5,
       "st": 1.0,
       "blk": 0.0,
-      "to": 4.0
+      "to": 4.0,
+      "rosRank": 135,
+      "rosGp": 46.5
     },
     {
       "player": "Ayo Dosunmu",
@@ -1550,7 +1648,9 @@
       "ast": 3.7,
       "st": 1.2,
       "blk": 0.6,
-      "to": 2.2
+      "to": 2.2,
+      "rosRank": 66,
+      "rosGp": 47.5
     },
     {
       "player": "Zion Williamson",
@@ -1581,7 +1681,9 @@
       "ast": 2.9,
       "st": 1.5,
       "blk": 0.8,
-      "to": 2.4
+      "to": 2.4,
+      "rosRank": 95,
+      "rosGp": 39.1
     },
     {
       "player": "Isaiah Joe",
@@ -1612,7 +1714,9 @@
       "ast": 3.1,
       "st": 1.5,
       "blk": 0.2,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 158,
+      "rosGp": 48.5
     },
     {
       "player": "Immanuel Quickley",
@@ -1643,7 +1747,9 @@
       "ast": 7.1,
       "st": 0.9,
       "blk": 0.0,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 64,
+      "rosGp": 47.5
     },
     {
       "player": "Jalen Smith",
@@ -1674,7 +1780,9 @@
       "ast": 2.4,
       "st": 0.7,
       "blk": 0.9,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 52,
+      "rosGp": 47.5
     },
     {
       "player": "LaMelo Ball",
@@ -1705,7 +1813,9 @@
       "ast": 6.4,
       "st": 1.4,
       "blk": 0.1,
-      "to": 3.3
+      "to": 3.3,
+      "rosRank": 82,
+      "rosGp": 40.8
     },
     {
       "player": "Day'Ron Sharpe",
@@ -1736,7 +1846,9 @@
       "ast": 4.0,
       "st": 1.1,
       "blk": 1.2,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 47,
+      "rosGp": 48.5
     },
     {
       "player": "Nickeil Alexander-Walker",
@@ -1767,7 +1879,9 @@
       "ast": 3.0,
       "st": 1.1,
       "blk": 0.6,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 37,
+      "rosGp": 49.5
     },
     {
       "player": "Fred VanVleet",
@@ -1798,7 +1912,9 @@
       "ast": 5.5,
       "st": 1.4,
       "blk": 0.4,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": 72,
+      "rosGp": 48.5
     },
     {
       "player": "Zach LaVine",
@@ -1829,7 +1945,9 @@
       "ast": 2.5,
       "st": 1.0,
       "blk": 0.5,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 54,
+      "rosGp": 50.5
     },
     {
       "player": "Brandin Podziemski",
@@ -1860,7 +1978,9 @@
       "ast": 3.8,
       "st": 1.1,
       "blk": 0.3,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 121,
+      "rosGp": 41.6
     },
     {
       "player": "Christian Braun",
@@ -1891,7 +2011,9 @@
       "ast": 2.5,
       "st": 1.6,
       "blk": 0.4,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 53,
+      "rosGp": 50.5
     },
     {
       "player": "Derrick White",
@@ -1922,7 +2044,9 @@
       "ast": 5.1,
       "st": 1.2,
       "blk": 0.6,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 58,
+      "rosGp": 48.5
     },
     {
       "player": "Trae Young",
@@ -1953,7 +2077,9 @@
       "ast": 9.1,
       "st": 1.2,
       "blk": 0.1,
-      "to": 2.8
+      "to": 2.8,
+      "rosRank": 60,
+      "rosGp": 47.5
     },
     {
       "player": "Devin Vassell",
@@ -1984,7 +2110,9 @@
       "ast": 3.1,
       "st": 1.5,
       "blk": 0.6,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 104,
+      "rosGp": 46.5
     },
     {
       "player": "Moussa Diabaté",
@@ -2015,7 +2143,9 @@
       "ast": 2.3,
       "st": 1.0,
       "blk": 1.0,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 77,
+      "rosGp": 49.5
     },
     {
       "player": "Michael Porter Jr.",
@@ -2046,7 +2176,9 @@
       "ast": 1.9,
       "st": 1.0,
       "blk": 0.3,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": 50,
+      "rosGp": 45.5
     },
     {
       "player": "Stephon Castle",
@@ -2077,7 +2209,9 @@
       "ast": 6.9,
       "st": 1.2,
       "blk": 0.4,
-      "to": 2.7
+      "to": 2.7,
+      "rosRank": 76,
+      "rosGp": 46.5
     },
     {
       "player": "Pascal Siakam",
@@ -2108,7 +2242,9 @@
       "ast": 3.5,
       "st": 0.7,
       "blk": 0.4,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 44,
+      "rosGp": 48.4
     },
     {
       "player": "OG Anunoby",
@@ -2139,7 +2275,9 @@
       "ast": 2.2,
       "st": 1.1,
       "blk": 0.9,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 46,
+      "rosGp": 47.4
     },
     {
       "player": "Jarrett Allen",
@@ -2170,7 +2308,9 @@
       "ast": 1.9,
       "st": 0.7,
       "blk": 1.2,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 40,
+      "rosGp": 48.5
     },
     {
       "player": "Damian Lillard",
@@ -2201,7 +2341,9 @@
       "ast": 4.2,
       "st": 0.7,
       "blk": 0.2,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 39,
+      "rosGp": 48.5
     },
     {
       "player": "Isaiah Hartenstein",
@@ -2232,7 +2374,9 @@
       "ast": 3.5,
       "st": 1.0,
       "blk": 0.6,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 80,
+      "rosGp": 48.5
     },
     {
       "player": "Jrue Holiday",
@@ -2263,7 +2407,9 @@
       "ast": 4.6,
       "st": 1.5,
       "blk": 0.3,
-      "to": 2.2
+      "to": 2.2,
+      "rosRank": 91,
+      "rosGp": 48.5
     },
     {
       "player": "Jalen Johnson",
@@ -2294,7 +2440,9 @@
       "ast": 6.2,
       "st": 0.8,
       "blk": 0.5,
-      "to": 3.3
+      "to": 3.3,
+      "rosRank": 32,
+      "rosGp": 45.5
     },
     {
       "player": "Paul Reed",
@@ -2325,7 +2473,9 @@
       "ast": 2.0,
       "st": 1.4,
       "blk": 1.0,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 108,
+      "rosGp": 48.5
     },
     {
       "player": "Davion Mitchell",
@@ -2356,7 +2506,9 @@
       "ast": 8.6,
       "st": 1.1,
       "blk": 0.4,
-      "to": 2.6
+      "to": 2.6,
+      "rosRank": 67,
+      "rosGp": 48.5
     },
     {
       "player": "Dylan Harper",
@@ -2387,7 +2539,9 @@
       "ast": 4.8,
       "st": 0.8,
       "blk": 0.1,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 73,
+      "rosGp": 46.5
     },
     {
       "player": "Ace Bailey",
@@ -2418,7 +2572,9 @@
       "ast": 1.9,
       "st": 1.0,
       "blk": 0.8,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 146,
+      "rosGp": 46.5
     },
     {
       "player": "Matisse Thybulle",
@@ -2449,7 +2605,9 @@
       "ast": 1.1,
       "st": 2.3,
       "blk": 0.8,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 71,
+      "rosGp": 48.5
     },
     {
       "player": "Alex Sarr",
@@ -2480,7 +2638,9 @@
       "ast": 1.5,
       "st": 0.7,
       "blk": 1.6,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 61,
+      "rosGp": 47.5
     },
     {
       "player": "Jalen Brunson",
@@ -2511,7 +2671,9 @@
       "ast": 6.1,
       "st": 0.8,
       "blk": 0.3,
-      "to": 2.3
+      "to": 2.3,
+      "rosRank": 70,
+      "rosGp": 48.5
     },
     {
       "player": "Tari Eason",
@@ -2542,7 +2704,9 @@
       "ast": 1.6,
       "st": 1.1,
       "blk": 1.0,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 128,
+      "rosGp": 48.5
     },
     {
       "player": "Tyler Herro",
@@ -2573,7 +2737,9 @@
       "ast": 4.5,
       "st": 0.8,
       "blk": 0.2,
-      "to": 2.8
+      "to": 2.8,
+      "rosRank": 94,
+      "rosGp": 47.5
     },
     {
       "player": "Daniel Gafford",
@@ -2604,7 +2770,9 @@
       "ast": 2.1,
       "st": 0.9,
       "blk": 1.5,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 92,
+      "rosGp": 49.5
     },
     {
       "player": "Matas Buzelis",
@@ -2635,7 +2803,9 @@
       "ast": 2.1,
       "st": 0.5,
       "blk": 1.0,
-      "to": 2.2
+      "to": 2.2,
+      "rosRank": 79,
+      "rosGp": 48.5
     },
     {
       "player": "Amen Thompson",
@@ -2666,7 +2836,9 @@
       "ast": 3.3,
       "st": 0.8,
       "blk": 0.6,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 56,
+      "rosGp": 48.5
     },
     {
       "player": "Kel'el Ware",
@@ -2697,7 +2869,9 @@
       "ast": 1.4,
       "st": 0.8,
       "blk": 1.1,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 49,
+      "rosGp": 47.5
     },
     {
       "player": "Brook Lopez",
@@ -2728,7 +2902,9 @@
       "ast": 1.7,
       "st": 0.6,
       "blk": 1.0,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": 74,
+      "rosGp": 49.5
     },
     {
       "player": "Duncan Robinson",
@@ -2759,7 +2935,9 @@
       "ast": 2.3,
       "st": 1.0,
       "blk": 0.3,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 101,
+      "rosGp": 48.5
     },
     {
       "player": "Domantas Sabonis",
@@ -2790,7 +2968,9 @@
       "ast": 4.4,
       "st": 0.6,
       "blk": 0.2,
-      "to": 3.0
+      "to": 3.0,
+      "rosRank": 42,
+      "rosGp": 50.5
     },
     {
       "player": "Toumani Camara",
@@ -2821,7 +3001,9 @@
       "ast": 1.7,
       "st": 1.0,
       "blk": 0.5,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 81,
+      "rosGp": 48.5
     },
     {
       "player": "Saddiq Bey",
@@ -2852,7 +3034,9 @@
       "ast": 2.3,
       "st": 1.0,
       "blk": 0.3,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 143,
+      "rosGp": 46.5
     },
     {
       "player": "Daniss Jenkins",
@@ -2883,7 +3067,9 @@
       "ast": 4.8,
       "st": 0.9,
       "blk": 0.1,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 167,
+      "rosGp": 48.5
     },
     {
       "player": "Justin Champagnie",
@@ -2914,7 +3100,9 @@
       "ast": 1.3,
       "st": 0.5,
       "blk": 0.5,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "P.J. Washington",
@@ -2945,7 +3133,9 @@
       "ast": 1.2,
       "st": 0.8,
       "blk": 0.9,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 150,
+      "rosGp": 48.5
     },
     {
       "player": "Myles Turner",
@@ -2976,7 +3166,9 @@
       "ast": 2.5,
       "st": 0.5,
       "blk": 2.3,
-      "to": 2.1
+      "to": 2.1,
+      "rosRank": 156,
+      "rosGp": 41.6
     },
     {
       "player": "Grayson Allen",
@@ -3007,7 +3199,9 @@
       "ast": 3.0,
       "st": 1.1,
       "blk": 0.2,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 103,
+      "rosGp": 49.5
     },
     {
       "player": "Yaxel Lendeborg",
@@ -3038,7 +3232,9 @@
       "ast": 4.3,
       "st": 1.0,
       "blk": 0.8,
-      "to": 3.0
+      "to": 3.0,
+      "rosRank": 122,
+      "rosGp": 47.5
     },
     {
       "player": "Darius Acuff Jr.",
@@ -3069,7 +3265,9 @@
       "ast": 7.1,
       "st": 0.8,
       "blk": 0.3,
-      "to": 3.4
+      "to": 3.4,
+      "rosRank": 99,
+      "rosGp": 50.5
     },
     {
       "player": "Jaylen Brown",
@@ -3100,7 +3298,9 @@
       "ast": 3.3,
       "st": 1.3,
       "blk": 0.5,
-      "to": 2.2
+      "to": 2.2,
+      "rosRank": 87,
+      "rosGp": 47.5
     },
     {
       "player": "Klay Thompson",
@@ -3131,7 +3331,9 @@
       "ast": 2.0,
       "st": 0.5,
       "blk": 0.8,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 69,
+      "rosGp": 48.5
     },
     {
       "player": "Julius Randle",
@@ -3162,7 +3364,9 @@
       "ast": 4.2,
       "st": 1.0,
       "blk": 0.1,
-      "to": 3.5
+      "to": 3.5,
+      "rosRank": 98,
+      "rosGp": 48.5
     },
     {
       "player": "Alex Caruso",
@@ -3193,7 +3397,9 @@
       "ast": 3.0,
       "st": 1.3,
       "blk": 0.6,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 43,
+      "rosGp": 48.5
     },
     {
       "player": "Donte DiVincenzo",
@@ -3224,7 +3430,9 @@
       "ast": 3.0,
       "st": 2.0,
       "blk": 1.0,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 232,
+      "rosGp": 47.5
     },
     {
       "player": "Keyonte George",
@@ -3255,7 +3463,9 @@
       "ast": 7.4,
       "st": 1.0,
       "blk": 0.2,
-      "to": 3.8
+      "to": 3.8,
+      "rosRank": 78,
+      "rosGp": 47.5
     },
     {
       "player": "Darryn Peterson",
@@ -3286,7 +3496,9 @@
       "ast": 3.9,
       "st": 1.2,
       "blk": 0.9,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 102,
+      "rosGp": 45.5
     },
     {
       "player": "Cameron Boozer",
@@ -3317,7 +3529,9 @@
       "ast": 4.9,
       "st": 0.6,
       "blk": 0.6,
-      "to": 2.9
+      "to": 2.9,
+      "rosRank": 107,
+      "rosGp": 46.5
     },
     {
       "player": "Julian Champagnie",
@@ -3348,7 +3562,9 @@
       "ast": 1.7,
       "st": 0.8,
       "blk": 0.5,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 194,
+      "rosGp": 46.5
     },
     {
       "player": "Tobias Harris",
@@ -3379,7 +3595,9 @@
       "ast": 1.9,
       "st": 1.1,
       "blk": 0.5,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 139,
+      "rosGp": 46.5
     },
     {
       "player": "Anthony Black",
@@ -3410,7 +3628,9 @@
       "ast": 5.1,
       "st": 1.5,
       "blk": 0.8,
-      "to": 2.7
+      "to": 2.7,
+      "rosRank": 137,
+      "rosGp": 49.5
     },
     {
       "player": "Evan Mobley",
@@ -3441,7 +3661,9 @@
       "ast": 3.4,
       "st": 0.5,
       "blk": 0.9,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 62,
+      "rosGp": 48.5
     },
     {
       "player": "Ajay Mitchell",
@@ -3472,7 +3694,9 @@
       "ast": 4.0,
       "st": 1.0,
       "blk": 0.3,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Brandon Miller",
@@ -3503,7 +3727,9 @@
       "ast": 3.2,
       "st": 0.8,
       "blk": 0.6,
-      "to": 2.3
+      "to": 2.3,
+      "rosRank": 63,
+      "rosGp": 49.5
     },
     {
       "player": "Ja Morant",
@@ -3534,7 +3760,9 @@
       "ast": 5.8,
       "st": 0.9,
       "blk": 0.2,
-      "to": 3.1
+      "to": 3.1,
+      "rosRank": 138,
+      "rosGp": 48.5
     },
     {
       "player": "Kelly Oubre Jr.",
@@ -3565,7 +3793,9 @@
       "ast": 1.0,
       "st": 0.9,
       "blk": 1.0,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 111,
+      "rosGp": 48.5
     },
     {
       "player": "Josh Hart",
@@ -3596,7 +3826,9 @@
       "ast": 4.8,
       "st": 1.3,
       "blk": 0.3,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 93,
+      "rosGp": 48.5
     },
     {
       "player": "Wendell Carter Jr.",
@@ -3627,7 +3859,9 @@
       "ast": 1.7,
       "st": 0.7,
       "blk": 0.8,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 97,
+      "rosGp": 49.5
     },
     {
       "player": "De'Anthony Melton",
@@ -3658,7 +3892,9 @@
       "ast": 3.2,
       "st": 1.5,
       "blk": 0.6,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": 140,
+      "rosGp": 46.5
     },
     {
       "player": "Jakob Poeltl",
@@ -3689,7 +3925,9 @@
       "ast": 1.8,
       "st": 1.0,
       "blk": 0.9,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 115,
+      "rosGp": 48.5
     },
     {
       "player": "Mikal Bridges",
@@ -3720,7 +3958,9 @@
       "ast": 2.9,
       "st": 1.1,
       "blk": 0.6,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 129,
+      "rosGp": 48.5
     },
     {
       "player": "Dominick Barlow",
@@ -3751,7 +3991,9 @@
       "ast": 0.8,
       "st": 0.9,
       "blk": 1.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 204,
+      "rosGp": 47.5
     },
     {
       "player": "Coby White",
@@ -3782,7 +4024,9 @@
       "ast": 4.2,
       "st": 0.8,
       "blk": 0.3,
-      "to": 2.6
+      "to": 2.6,
+      "rosRank": 113,
+      "rosGp": 44.5
     },
     {
       "player": "Collin Gillespie",
@@ -3813,7 +4057,9 @@
       "ast": 3.9,
       "st": 1.4,
       "blk": 0.1,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 134,
+      "rosGp": 48.5
     },
     {
       "player": "Deni Avdija",
@@ -3844,7 +4090,9 @@
       "ast": 6.3,
       "st": 1.1,
       "blk": 0.5,
-      "to": 3.7
+      "to": 3.7,
+      "rosRank": 114,
+      "rosGp": 48.5
     },
     {
       "player": "Jalen Duren",
@@ -3875,7 +4123,9 @@
       "ast": 2.0,
       "st": 0.8,
       "blk": 0.8,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 30,
+      "rosGp": 48.5
     },
     {
       "player": "Kris Dunn",
@@ -3906,7 +4156,9 @@
       "ast": 3.7,
       "st": 2.0,
       "blk": 0.4,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 191,
+      "rosGp": 50.5
     },
     {
       "player": "Aday Mara",
@@ -3937,7 +4189,9 @@
       "ast": 2.2,
       "st": 0.4,
       "blk": 1.8,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 176,
+      "rosGp": 48.5
     },
     {
       "player": "Jalen Williams",
@@ -3968,7 +4222,9 @@
       "ast": 3.3,
       "st": 1.3,
       "blk": 0.7,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Naz Reid",
@@ -3999,7 +4255,9 @@
       "ast": 2.6,
       "st": 1.0,
       "blk": 0.7,
-      "to": 2.9
+      "to": 2.9,
+      "rosRank": 124,
+      "rosGp": 49.5
     },
     {
       "player": "Bones Hyland",
@@ -4030,7 +4288,9 @@
       "ast": 3.4,
       "st": 0.9,
       "blk": 0.3,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 199,
+      "rosGp": 44.5
     },
     {
       "player": "Jaxson Hayes",
@@ -4061,7 +4321,9 @@
       "ast": 1.7,
       "st": 0.7,
       "blk": 1.1,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 180,
+      "rosGp": 46.5
     },
     {
       "player": "Sam Merrill",
@@ -4092,7 +4354,9 @@
       "ast": 2.3,
       "st": 1.0,
       "blk": 0.3,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": 126,
+      "rosGp": 48.5
     },
     {
       "player": "Caleb Martin",
@@ -4123,7 +4387,9 @@
       "ast": 2.8,
       "st": 1.1,
       "blk": 0.3,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 161,
+      "rosGp": 49.5
     },
     {
       "player": "Jared McCain",
@@ -4154,7 +4420,9 @@
       "ast": 1.8,
       "st": 0.8,
       "blk": 0.2,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 90,
+      "rosGp": 48.5
     },
     {
       "player": "Payton Pritchard",
@@ -4185,7 +4453,9 @@
       "ast": 4.2,
       "st": 0.7,
       "blk": 0.1,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 117,
+      "rosGp": 48.5
     },
     {
       "player": "CJ McCollum",
@@ -4216,7 +4486,9 @@
       "ast": 3.7,
       "st": 1.1,
       "blk": 0.5,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 145,
+      "rosGp": 49.5
     },
     {
       "player": "Neemias Queta",
@@ -4247,7 +4519,9 @@
       "ast": 2.1,
       "st": 0.4,
       "blk": 1.2,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 112,
+      "rosGp": 48.5
     },
     {
       "player": "Reed Sheppard",
@@ -4278,7 +4552,9 @@
       "ast": 2.4,
       "st": 1.4,
       "blk": 0.3,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 116,
+      "rosGp": 48.5
     },
     {
       "player": "Norman Powell",
@@ -4309,7 +4585,9 @@
       "ast": 2.0,
       "st": 1.2,
       "blk": 0.2,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 100,
+      "rosGp": 48.5
     },
     {
       "player": "Cameron Johnson",
@@ -4340,7 +4618,9 @@
       "ast": 2.3,
       "st": 1.3,
       "blk": 0.2,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 131,
+      "rosGp": 50.5
     },
     {
       "player": "Darius Garland",
@@ -4371,7 +4651,9 @@
       "ast": 6.8,
       "st": 0.8,
       "blk": 0.2,
-      "to": 3.7
+      "to": 3.7,
+      "rosRank": 75,
+      "rosGp": 49.5
     },
     {
       "player": "Rui Hachimura",
@@ -4402,7 +4684,9 @@
       "ast": 1.5,
       "st": 0.8,
       "blk": 0.2,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 151,
+      "rosGp": 49.5
     },
     {
       "player": "Ryan Rollins",
@@ -4433,7 +4717,9 @@
       "ast": 4.4,
       "st": 1.3,
       "blk": 0.3,
-      "to": 2.3
+      "to": 2.3,
+      "rosRank": 160,
+      "rosGp": 46.5
     },
     {
       "player": "Aaron Nesmith",
@@ -4464,7 +4750,9 @@
       "ast": 2.5,
       "st": 0.8,
       "blk": 0.3,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 125,
+      "rosGp": 48.5
     },
     {
       "player": "Brayden Burries",
@@ -4495,7 +4783,9 @@
       "ast": 2.8,
       "st": 1.2,
       "blk": 0.2,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 106,
+      "rosGp": 47.5
     },
     {
       "player": "Tre Jones",
@@ -4526,7 +4816,9 @@
       "ast": 4.5,
       "st": 1.0,
       "blk": 0.2,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 174,
+      "rosGp": 48.5
     },
     {
       "player": "Tristan da Silva",
@@ -4557,7 +4849,9 @@
       "ast": 1.6,
       "st": 0.6,
       "blk": 0.2,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 147,
+      "rosGp": 49.5
     },
     {
       "player": "De'Aaron Fox",
@@ -4588,7 +4882,9 @@
       "ast": 5.8,
       "st": 0.9,
       "blk": 0.4,
-      "to": 2.5
+      "to": 2.5,
+      "rosRank": 155,
+      "rosGp": 43.6
     },
     {
       "player": "Jalen Suggs",
@@ -4619,7 +4915,9 @@
       "ast": 5.0,
       "st": 1.6,
       "blk": 0.3,
-      "to": 3.1
+      "to": 3.1,
+      "rosRank": 88,
+      "rosGp": 49.5
     },
     {
       "player": "Derrick Jones Jr.",
@@ -4650,7 +4948,9 @@
       "ast": 1.0,
       "st": 1.1,
       "blk": 0.8,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 166,
+      "rosGp": 49.5
     },
     {
       "player": "Quenton Jackson",
@@ -4681,7 +4981,9 @@
       "ast": 2.6,
       "st": 1.5,
       "blk": 0.2,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Buddy Hield",
@@ -4712,7 +5014,9 @@
       "ast": 2.0,
       "st": 0.8,
       "blk": 0.2,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": 227,
+      "rosGp": 48.4
     },
     {
       "player": "Jordan Goodwin",
@@ -4743,7 +5047,9 @@
       "ast": 2.6,
       "st": 1.2,
       "blk": 0.2,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": 195,
+      "rosGp": 48.5
     },
     {
       "player": "Jeremiah Fears",
@@ -4774,7 +5080,9 @@
       "ast": 5.2,
       "st": 1.2,
       "blk": 0.5,
-      "to": 2.7
+      "to": 2.7,
+      "rosRank": 144,
+      "rosGp": 46.5
     },
     {
       "player": "Zach Edey",
@@ -4805,7 +5113,9 @@
       "ast": 0.9,
       "st": 0.3,
       "blk": 1.2,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 84,
+      "rosGp": 46.5
     },
     {
       "player": "Jusuf Nurkić",
@@ -4836,7 +5146,9 @@
       "ast": 6.8,
       "st": 1.2,
       "blk": 0.3,
-      "to": 3.0
+      "to": 3.0,
+      "rosRank": 105,
+      "rosGp": 46.5
     },
     {
       "player": "Dillon Brooks",
@@ -4867,7 +5179,9 @@
       "ast": 2.3,
       "st": 0.6,
       "blk": 0.1,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 168,
+      "rosGp": 44.5
     },
     {
       "player": "Aaron Wiggins",
@@ -4898,7 +5212,9 @@
       "ast": 2.2,
       "st": 0.9,
       "blk": 0.3,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 181,
+      "rosGp": 43.6
     },
     {
       "player": "Zaccharie Risacher",
@@ -4929,7 +5245,9 @@
       "ast": 1.1,
       "st": 1.0,
       "blk": 0.8,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 193,
+      "rosGp": 50.5
     },
     {
       "player": "Nolan Traore",
@@ -4960,7 +5278,9 @@
       "ast": 2.7,
       "st": 1.1,
       "blk": 0.4,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 249,
+      "rosGp": 34.6
     },
     {
       "player": "John Collins",
@@ -4991,7 +5311,9 @@
       "ast": 1.0,
       "st": 0.6,
       "blk": 0.9,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 165,
+      "rosGp": 46.5
     },
     {
       "player": "Cason Wallace",
@@ -5022,7 +5344,9 @@
       "ast": 1.3,
       "st": 2.3,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kevin Huerter",
@@ -5053,7 +5377,9 @@
       "ast": 3.3,
       "st": 0.9,
       "blk": 0.7,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 239,
+      "rosGp": 48.5
     },
     {
       "player": "AJ Dybantsa",
@@ -5084,7 +5410,9 @@
       "ast": 3.2,
       "st": 1.0,
       "blk": 0.5,
-      "to": 2.5
+      "to": 2.5,
+      "rosRank": 149,
+      "rosGp": 47.5
     },
     {
       "player": "Obi Toppin",
@@ -5115,7 +5443,9 @@
       "ast": 1.6,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 159,
+      "rosGp": 48.5
     },
     {
       "player": "Peyton Watson",
@@ -5146,7 +5476,9 @@
       "ast": 2.0,
       "st": 0.9,
       "blk": 1.3,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 110,
+      "rosGp": 48.5
     },
     {
       "player": "Robert Williams III",
@@ -5177,7 +5509,9 @@
       "ast": 0.9,
       "st": 0.5,
       "blk": 1.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 188,
+      "rosGp": 48.5
     },
     {
       "player": "Derik Queen",
@@ -5208,7 +5542,9 @@
       "ast": 2.3,
       "st": 1.0,
       "blk": 1.0,
-      "to": 2.3
+      "to": 2.3,
+      "rosRank": 119,
+      "rosGp": 46.5
     },
     {
       "player": "Jake LaRavia",
@@ -5239,7 +5575,9 @@
       "ast": 1.9,
       "st": 1.3,
       "blk": 0.5,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 177,
+      "rosGp": 48.5
     },
     {
       "player": "Dean Wade",
@@ -5270,7 +5608,9 @@
       "ast": 1.7,
       "st": 1.0,
       "blk": 0.5,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Caleb Wilson",
@@ -5301,7 +5641,9 @@
       "ast": 1.8,
       "st": 1.5,
       "blk": 0.9,
-      "to": 2.4
+      "to": 2.4,
+      "rosRank": 109,
+      "rosGp": 48.5
     },
     {
       "player": "Josh Giddey",
@@ -5332,7 +5674,9 @@
       "ast": 8.9,
       "st": 0.5,
       "blk": 0.5,
-      "to": 3.2
+      "to": 3.2,
+      "rosRank": 133,
+      "rosGp": 48.5
     },
     {
       "player": "Ivica Zubac",
@@ -5363,7 +5707,9 @@
       "ast": 1.8,
       "st": 0.2,
       "blk": 0.4,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": 86,
+      "rosGp": 48.5
     },
     {
       "player": "Pelle Larsson",
@@ -5394,7 +5740,9 @@
       "ast": 2.9,
       "st": 1.0,
       "blk": 0.1,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 132,
+      "rosGp": 48.5
     },
     {
       "player": "Charles Bassey",
@@ -5425,7 +5773,9 @@
       "ast": 1.2,
       "st": 0.4,
       "blk": 0.8,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 171,
+      "rosGp": 47.5
     },
     {
       "player": "Isaiah Stewart",
@@ -5456,7 +5806,9 @@
       "ast": 0.6,
       "st": 0.2,
       "blk": 1.1,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 209,
+      "rosGp": 46.5
     },
     {
       "player": "Ziaire Williams",
@@ -5487,7 +5839,9 @@
       "ast": 1.3,
       "st": 0.9,
       "blk": 0.2,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": 198,
+      "rosGp": 48.5
     },
     {
       "player": "Meleek Thomas",
@@ -5518,7 +5872,9 @@
       "ast": 1.7,
       "st": 1.0,
       "blk": 0.2,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": 215,
+      "rosGp": 48.5
     },
     {
       "player": "Ryan Kalkbrenner",
@@ -5549,7 +5905,9 @@
       "ast": 1.6,
       "st": 0.4,
       "blk": 1.2,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 219,
+      "rosGp": 49.5
     },
     {
       "player": "Isaiah Jackson",
@@ -5580,7 +5938,9 @@
       "ast": 1.5,
       "st": 1.1,
       "blk": 0.8,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 187,
+      "rosGp": 49.5
     },
     {
       "player": "Brice Sensabaugh",
@@ -5611,7 +5971,9 @@
       "ast": 1.6,
       "st": 0.6,
       "blk": 0.3,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 237,
+      "rosGp": 47.5
     },
     {
       "player": "Dejounte Murray",
@@ -5642,7 +6004,9 @@
       "ast": 3.7,
       "st": 1.3,
       "blk": 0.3,
-      "to": 2.4
+      "to": 2.4,
+      "rosRank": 123,
+      "rosGp": 47.5
     },
     {
       "player": "Brandon Ingram",
@@ -5673,7 +6037,9 @@
       "ast": 4.0,
       "st": 0.7,
       "blk": 0.5,
-      "to": 2.9
+      "to": 2.9,
+      "rosRank": 83,
+      "rosGp": 49.5
     },
     {
       "player": "Luguentz Dort",
@@ -5704,7 +6070,9 @@
       "ast": 1.4,
       "st": 1.2,
       "blk": 0.2,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 218,
+      "rosGp": 49.5
     },
     {
       "player": "Naji Marshall",
@@ -5735,7 +6103,9 @@
       "ast": 2.8,
       "st": 1.6,
       "blk": 0.1,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 184,
+      "rosGp": 50.5
     },
     {
       "player": "Nic Claxton",
@@ -5766,7 +6136,9 @@
       "ast": 1.6,
       "st": 0.4,
       "blk": 0.8,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 152,
+      "rosGp": 48.5
     },
     {
       "player": "Jaime Jaquez Jr.",
@@ -5797,7 +6169,9 @@
       "ast": 3.0,
       "st": 0.6,
       "blk": 0.1,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 153,
+      "rosGp": 44.5
     },
     {
       "player": "Landry Shamet",
@@ -5828,7 +6202,9 @@
       "ast": 1.8,
       "st": 0.7,
       "blk": 0.1,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 148,
+      "rosGp": 47.5
     },
     {
       "player": "Bennett Stirtz",
@@ -5859,7 +6235,9 @@
       "ast": 1.9,
       "st": 0.7,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 178,
+      "rosGp": 48.5
     },
     {
       "player": "Mo Bamba",
@@ -5890,7 +6268,9 @@
       "ast": 0.9,
       "st": 0.2,
       "blk": 1.3,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jonathan Kuminga",
@@ -5921,7 +6301,9 @@
       "ast": 2.6,
       "st": 1.0,
       "blk": 0.6,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ja'Kobe Walter",
@@ -5952,7 +6334,9 @@
       "ast": 2.0,
       "st": 1.1,
       "blk": 0.2,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 136,
+      "rosGp": 48.5
     },
     {
       "player": "Aaron Gordon",
@@ -5983,7 +6367,9 @@
       "ast": 2.6,
       "st": 0.7,
       "blk": 0.5,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 130,
+      "rosGp": 49.5
     },
     {
       "player": "Andrew Nembhard",
@@ -6014,7 +6400,9 @@
       "ast": 7.6,
       "st": 0.9,
       "blk": 0.1,
-      "to": 2.5
+      "to": 2.5,
+      "rosRank": 163,
+      "rosGp": 48.5
     },
     {
       "player": "Joan Beringer",
@@ -6045,7 +6433,9 @@
       "ast": 0.6,
       "st": 0.6,
       "blk": 1.4,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 169,
+      "rosGp": 44.5
     },
     {
       "player": "Precious Achiuwa",
@@ -6076,7 +6466,9 @@
       "ast": 1.1,
       "st": 1.0,
       "blk": 0.8,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": 170,
+      "rosGp": 50.5
     },
     {
       "player": "Sam Hauser",
@@ -6107,7 +6499,9 @@
       "ast": 1.3,
       "st": 0.6,
       "blk": 0.2,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": 202,
+      "rosGp": 48.5
     },
     {
       "player": "Mikel Brown Jr.",
@@ -6138,7 +6532,9 @@
       "ast": 3.8,
       "st": 0.8,
       "blk": 0.1,
-      "to": 2.4
+      "to": 2.4,
+      "rosRank": 162,
+      "rosGp": 48.5
     },
     {
       "player": "Khaman Maluach",
@@ -6169,7 +6565,9 @@
       "ast": 0.8,
       "st": 0.4,
       "blk": 1.0,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 200,
+      "rosGp": 48.5
     },
     {
       "player": "Jaylen Wells",
@@ -6200,7 +6598,9 @@
       "ast": 1.3,
       "st": 0.7,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": 157,
+      "rosGp": 46.5
     },
     {
       "player": "Quentin Grimes",
@@ -6231,7 +6631,9 @@
       "ast": 3.1,
       "st": 0.7,
       "blk": 0.2,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": 186,
+      "rosGp": 48.5
     },
     {
       "player": "De'Andre Hunter",
@@ -6262,7 +6664,9 @@
       "ast": 2.0,
       "st": 0.6,
       "blk": 0.2,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 142,
+      "rosGp": 49.5
     },
     {
       "player": "Leaky Black",
@@ -6293,7 +6697,9 @@
       "ast": 1.3,
       "st": 1.3,
       "blk": 0.5,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": 229,
+      "rosGp": 44.5
     },
     {
       "player": "Danny Wolf",
@@ -6324,7 +6730,9 @@
       "ast": 2.2,
       "st": 0.5,
       "blk": 0.4,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 185,
+      "rosGp": 48.5
     },
     {
       "player": "Kenrich Williams",
@@ -6355,7 +6763,9 @@
       "ast": 1.6,
       "st": 0.7,
       "blk": 0.3,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 221,
+      "rosGp": 48.5
     },
     {
       "player": "Keegan Murray",
@@ -6386,7 +6796,9 @@
       "ast": 1.5,
       "st": 0.9,
       "blk": 0.6,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 96,
+      "rosGp": 50.5
     },
     {
       "player": "Jerami Grant",
@@ -6417,7 +6829,9 @@
       "ast": 1.6,
       "st": 0.5,
       "blk": 0.8,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 211,
+      "rosGp": 46.5
     },
     {
       "player": "Kingston Flemings",
@@ -6448,7 +6862,9 @@
       "ast": 5.2,
       "st": 1.0,
       "blk": 0.2,
-      "to": 2.1
+      "to": 2.1,
+      "rosRank": 172,
+      "rosGp": 49.5
     },
     {
       "player": "Julian Strawther",
@@ -6479,7 +6895,9 @@
       "ast": 2.1,
       "st": 0.7,
       "blk": 0.1,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 226,
+      "rosGp": 50.5
     },
     {
       "player": "Mike Conley",
@@ -6510,7 +6928,9 @@
       "ast": 2.6,
       "st": 0.8,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Patrick Williams",
@@ -6541,7 +6961,9 @@
       "ast": 1.5,
       "st": 0.8,
       "blk": 0.5,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "T.J. McConnell",
@@ -6572,7 +6994,9 @@
       "ast": 4.6,
       "st": 1.1,
       "blk": 0.3,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 190,
+      "rosGp": 48.5
     },
     {
       "player": "Baylor Scheierman",
@@ -6603,7 +7027,9 @@
       "ast": 1.6,
       "st": 0.8,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 217,
+      "rosGp": 48.5
     },
     {
       "player": "Max Strus",
@@ -6634,7 +7060,9 @@
       "ast": 2.8,
       "st": 0.8,
       "blk": 0.0,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 127,
+      "rosGp": 49.5
     },
     {
       "player": "Goga Bitadze",
@@ -6665,7 +7093,9 @@
       "ast": 0.9,
       "st": 0.3,
       "blk": 1.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jordan Poole",
@@ -6696,7 +7126,9 @@
       "ast": 2.3,
       "st": 0.6,
       "blk": 0.2,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 243,
+      "rosGp": 48.5
     },
     {
       "player": "Kevin Porter Jr.",
@@ -6727,7 +7159,9 @@
       "ast": 2.4,
       "st": 0.8,
       "blk": 0.1,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 183,
+      "rosGp": 49.5
     },
     {
       "player": "Kentavious Caldwell-Pope",
@@ -6758,7 +7192,9 @@
       "ast": 1.4,
       "st": 0.9,
       "blk": 0.3,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 201,
+      "rosGp": 47.5
     },
     {
       "player": "Jamison Battle",
@@ -6789,7 +7225,9 @@
       "ast": 0.5,
       "st": 0.5,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Sandro Mamukelashvili",
@@ -6820,7 +7258,9 @@
       "ast": 1.4,
       "st": 0.6,
       "blk": 0.5,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 203,
+      "rosGp": 48.5
     },
     {
       "player": "Andrew Wiggins",
@@ -6851,7 +7291,9 @@
       "ast": 1.4,
       "st": 0.6,
       "blk": 0.6,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 154,
+      "rosGp": 48.5
     },
     {
       "player": "Bilal Coulibaly",
@@ -6882,7 +7324,9 @@
       "ast": 0.9,
       "st": 0.9,
       "blk": 0.8,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 214,
+      "rosGp": 47.5
     },
     {
       "player": "Jaylin Sellers",
@@ -6913,7 +7357,9 @@
       "ast": 2.0,
       "st": 1.2,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaren Jackson Jr.",
@@ -6944,7 +7390,9 @@
       "ast": 1.8,
       "st": 0.8,
       "blk": 0.8,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 89,
+      "rosGp": 47.5
     },
     {
       "player": "Jalen Green",
@@ -6975,7 +7423,9 @@
       "ast": 2.9,
       "st": 0.9,
       "blk": 0.4,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "John Ukomadu",
@@ -7006,7 +7456,9 @@
       "ast": 0.8,
       "st": 1.2,
       "blk": 0.8,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Sidy Cissoko",
@@ -7037,7 +7489,9 @@
       "ast": 1.8,
       "st": 0.7,
       "blk": 0.4,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kris Murray",
@@ -7068,7 +7522,9 @@
       "ast": 1.6,
       "st": 1.0,
       "blk": 0.5,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "RJ Barrett",
@@ -7099,7 +7555,9 @@
       "ast": 4.3,
       "st": 0.5,
       "blk": 0.3,
-      "to": 2.5
+      "to": 2.5,
+      "rosRank": 197,
+      "rosGp": 49.0
     },
     {
       "player": "Anfernee Simons",
@@ -7130,7 +7588,9 @@
       "ast": 1.2,
       "st": 0.5,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 224,
+      "rosGp": 47.5
     },
     {
       "player": "Javonte Green",
@@ -7161,7 +7621,9 @@
       "ast": 0.4,
       "st": 0.8,
       "blk": 0.3,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Miles McBride",
@@ -7192,7 +7654,9 @@
       "ast": 1.0,
       "st": 0.7,
       "blk": 0.3,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": 238,
+      "rosGp": 42.6
     },
     {
       "player": "Terrence Shannon Jr.",
@@ -7223,7 +7687,9 @@
       "ast": 3.0,
       "st": 0.5,
       "blk": 0.0,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kasparas Jakučionis",
@@ -7254,7 +7720,9 @@
       "ast": 3.0,
       "st": 0.8,
       "blk": 0.0,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trevon Brazile",
@@ -7285,7 +7753,9 @@
       "ast": 0.3,
       "st": 0.4,
       "blk": 0.6,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bobby Portis Jr.",
@@ -7316,7 +7786,9 @@
       "ast": 1.1,
       "st": 0.6,
       "blk": 0.4,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 206,
+      "rosGp": 48.5
     },
     {
       "player": "Trey Lyles",
@@ -7347,7 +7819,9 @@
       "ast": 1.4,
       "st": 0.4,
       "blk": 0.4,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jamal Shead",
@@ -7378,7 +7852,9 @@
       "ast": 5.9,
       "st": 0.9,
       "blk": 0.2,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 205,
+      "rosGp": 48.5
     },
     {
       "player": "Egor Dëmin",
@@ -7409,7 +7885,9 @@
       "ast": 2.8,
       "st": 0.8,
       "blk": 0.3,
-      "to": 2.2
+      "to": 2.2,
+      "rosRank": 179,
+      "rosGp": 48.5
     },
     {
       "player": "Corey Kispert",
@@ -7440,7 +7918,9 @@
       "ast": 1.3,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Noah Clowney",
@@ -7471,7 +7951,9 @@
       "ast": 1.2,
       "st": 0.4,
       "blk": 0.6,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 246,
+      "rosGp": 48.5
     },
     {
       "player": "Javon Small",
@@ -7502,7 +7984,9 @@
       "ast": 4.1,
       "st": 0.5,
       "blk": 0.1,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jalen Slawson",
@@ -7533,7 +8017,9 @@
       "ast": 1.4,
       "st": 0.7,
       "blk": 0.8,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Allen Graves",
@@ -7564,7 +8050,9 @@
       "ast": 0.7,
       "st": 0.8,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Draymond Green",
@@ -7595,7 +8083,9 @@
       "ast": 5.7,
       "st": 0.9,
       "blk": 0.7,
-      "to": 2.6
+      "to": 2.6,
+      "rosRank": 240,
+      "rosGp": 45.5
     },
     {
       "player": "Isaac Okoro",
@@ -7626,7 +8116,9 @@
       "ast": 1.8,
       "st": 0.8,
       "blk": 0.3,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 189,
+      "rosGp": 48.5
     },
     {
       "player": "Brandon Williams",
@@ -7657,7 +8149,9 @@
       "ast": 2.3,
       "st": 0.7,
       "blk": 0.3,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Gui Santos",
@@ -7688,7 +8182,9 @@
       "ast": 2.4,
       "st": 0.5,
       "blk": 0.4,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jock Landale",
@@ -7719,7 +8215,9 @@
       "ast": 1.8,
       "st": 0.4,
       "blk": 0.5,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Morez Johnson Jr.",
@@ -7750,7 +8248,9 @@
       "ast": 1.6,
       "st": 0.7,
       "blk": 0.4,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 234,
+      "rosGp": 50.5
     },
     {
       "player": "Kyle Kuzma",
@@ -7781,7 +8281,9 @@
       "ast": 2.5,
       "st": 0.7,
       "blk": 0.4,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": 216,
+      "rosGp": 46.5
     },
     {
       "player": "Ronald Holland II",
@@ -7812,7 +8314,9 @@
       "ast": 1.5,
       "st": 0.7,
       "blk": 0.5,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 222,
+      "rosGp": 48.5
     },
     {
       "player": "Mitchell Robinson",
@@ -7843,7 +8347,9 @@
       "ast": 0.8,
       "st": 0.9,
       "blk": 1.0,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 213,
+      "rosGp": 48.5
     },
     {
       "player": "Santi Aldama",
@@ -7874,7 +8380,9 @@
       "ast": 1.5,
       "st": 0.5,
       "blk": 0.2,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Keldon Johnson",
@@ -7905,7 +8413,9 @@
       "ast": 2.2,
       "st": 0.7,
       "blk": 0.0,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Keaton Wagler",
@@ -7936,7 +8446,9 @@
       "ast": 2.4,
       "st": 0.6,
       "blk": 0.1,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 173,
+      "rosGp": 49.5
     },
     {
       "player": "Grant Williams",
@@ -7967,7 +8479,9 @@
       "ast": 0.7,
       "st": 0.5,
       "blk": 0.5,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Yves Missi",
@@ -7998,7 +8512,9 @@
       "ast": 1.2,
       "st": 0.4,
       "blk": 1.1,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 225,
+      "rosGp": 46.5
     },
     {
       "player": "Ryan Conwell",
@@ -8029,7 +8545,9 @@
       "ast": 1.5,
       "st": 0.8,
       "blk": 0.1,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": 175,
+      "rosGp": 48.5
     },
     {
       "player": "Ryan Dunn",
@@ -8060,7 +8578,9 @@
       "ast": 1.2,
       "st": 0.7,
       "blk": 0.4,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": 250,
+      "rosGp": 48.5
     },
     {
       "player": "DeMar DeRozan",
@@ -8091,7 +8611,9 @@
       "ast": 2.2,
       "st": 0.7,
       "blk": 0.2,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tidjane Salaün",
@@ -8122,7 +8644,9 @@
       "ast": 0.4,
       "st": 0.5,
       "blk": 0.4,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cam Thomas",
@@ -8153,7 +8677,9 @@
       "ast": 2.7,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Taylor Hendricks",
@@ -8184,7 +8710,9 @@
       "ast": 0.7,
       "st": 0.4,
       "blk": 0.3,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Svi Mykhailiuk",
@@ -8215,7 +8743,9 @@
       "ast": 1.7,
       "st": 0.5,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Al Horford",
@@ -8246,7 +8776,9 @@
       "ast": 1.9,
       "st": 0.4,
       "blk": 0.9,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": 228,
+      "rosGp": 47.5
     },
     {
       "player": "Jordan Walsh",
@@ -8277,7 +8809,9 @@
       "ast": 0.5,
       "st": 0.6,
       "blk": 0.2,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": 244,
+      "rosGp": 48.5
     },
     {
       "player": "Max Christie",
@@ -8308,7 +8842,9 @@
       "ast": 0.9,
       "st": 0.4,
       "blk": 0.4,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dennis Schröder",
@@ -8339,7 +8875,9 @@
       "ast": 4.2,
       "st": 0.6,
       "blk": 0.0,
-      "to": 1.9
+      "to": 1.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mario Hezonja",
@@ -8370,7 +8908,9 @@
       "ast": 1.5,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Adem Bona",
@@ -8401,7 +8941,9 @@
       "ast": 0.6,
       "st": 0.5,
       "blk": 1.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 196,
+      "rosGp": 47.5
     },
     {
       "player": "Kobe Sanders",
@@ -8432,7 +8974,9 @@
       "ast": 1.6,
       "st": 0.7,
       "blk": 0.1,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": 242,
+      "rosGp": 49.5
     },
     {
       "player": "Maxime Raynaud",
@@ -8463,7 +9007,9 @@
       "ast": 2.6,
       "st": 0.2,
       "blk": 0.2,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyler Bilodeau",
@@ -8494,7 +9040,9 @@
       "ast": 0.6,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nikola Vučević",
@@ -8525,7 +9073,9 @@
       "ast": 1.6,
       "st": 0.3,
       "blk": 0.4,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 182,
+      "rosGp": 49.5
     },
     {
       "player": "Marcus Smart",
@@ -8556,7 +9106,9 @@
       "ast": 2.8,
       "st": 0.9,
       "blk": 0.4,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": 208,
+      "rosGp": 48.5
     },
     {
       "player": "Christian Anderson",
@@ -8587,7 +9139,9 @@
       "ast": 2.5,
       "st": 0.5,
       "blk": 0.2,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Will Richard",
@@ -8618,7 +9172,9 @@
       "ast": 1.1,
       "st": 0.7,
       "blk": 0.3,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Carter Bryant",
@@ -8649,7 +9205,9 @@
       "ast": 0.9,
       "st": 0.6,
       "blk": 0.3,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Leonard Miller",
@@ -8680,7 +9238,9 @@
       "ast": 1.0,
       "st": 0.4,
       "blk": 0.5,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Luke Kornet",
@@ -8711,7 +9271,9 @@
       "ast": 1.1,
       "st": 0.2,
       "blk": 0.5,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": 247,
+      "rosGp": 46.5
     },
     {
       "player": "Jay Huff",
@@ -8742,7 +9304,9 @@
       "ast": 0.6,
       "st": 0.1,
       "blk": 0.5,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Marvin Bagley III",
@@ -8773,7 +9337,9 @@
       "ast": 0.5,
       "st": 0.3,
       "blk": 0.5,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": 230,
+      "rosGp": 50.5
     },
     {
       "player": "Zuby Ejiofor",
@@ -8804,7 +9370,9 @@
       "ast": 1.2,
       "st": 0.4,
       "blk": 0.5,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bryce McGowens",
@@ -8835,7 +9403,9 @@
       "ast": 1.0,
       "st": 1.0,
       "blk": 0.2,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rudy Gobert",
@@ -8866,7 +9436,9 @@
       "ast": 2.3,
       "st": 0.6,
       "blk": 1.0,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 235,
+      "rosGp": 47.5
     },
     {
       "player": "Thomas Bryant",
@@ -8897,7 +9469,9 @@
       "ast": 0.6,
       "st": 0.2,
       "blk": 0.3,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Moritz Wagner",
@@ -8928,7 +9502,9 @@
       "ast": 1.5,
       "st": 0.5,
       "blk": 0.1,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ousmane Dieng",
@@ -8959,7 +9535,9 @@
       "ast": 3.2,
       "st": 0.5,
       "blk": 0.3,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "AJ Green",
@@ -8990,7 +9568,9 @@
       "ast": 1.3,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Gary Payton II",
@@ -9021,7 +9601,9 @@
       "ast": 1.1,
       "st": 0.9,
       "blk": 0.1,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trendon Watford",
@@ -9052,7 +9634,9 @@
       "ast": 1.1,
       "st": 0.5,
       "blk": 0.4,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Norchad Omier",
@@ -9083,7 +9667,9 @@
       "ast": 1.1,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trayce Jackson-Davis",
@@ -9114,7 +9700,9 @@
       "ast": 0.5,
       "st": 0.7,
       "blk": 0.5,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Oso Ighodaro",
@@ -9145,7 +9733,9 @@
       "ast": 2.8,
       "st": 0.7,
       "blk": 0.7,
-      "to": 1.3
+      "to": 1.3,
+      "rosRank": 220,
+      "rosGp": 48.5
     },
     {
       "player": "Baba Miller",
@@ -9176,7 +9766,9 @@
       "ast": 1.2,
       "st": 0.4,
       "blk": 0.7,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Craig Porter Jr.",
@@ -9207,7 +9799,9 @@
       "ast": 2.0,
       "st": 0.7,
       "blk": 0.4,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Andre Drummond",
@@ -9238,7 +9832,9 @@
       "ast": 0.8,
       "st": 0.3,
       "blk": 0.7,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nikola Jović",
@@ -9269,7 +9865,9 @@
       "ast": 2.3,
       "st": 0.2,
       "blk": 0.4,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Grant Nelson",
@@ -9300,7 +9898,9 @@
       "ast": 2.5,
       "st": 0.4,
       "blk": 0.6,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Larry Nance Jr.",
@@ -9331,7 +9931,9 @@
       "ast": 0.6,
       "st": 0.6,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Collin Sexton",
@@ -9362,7 +9964,9 @@
       "ast": 2.3,
       "st": 0.6,
       "blk": 0.3,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": 212,
+      "rosGp": 48.5
     },
     {
       "player": "Gradey Dick",
@@ -9393,7 +9997,9 @@
       "ast": 0.9,
       "st": 0.6,
       "blk": 0.1,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Scotty Pippen Jr.",
@@ -9424,7 +10030,9 @@
       "ast": 1.9,
       "st": 1.0,
       "blk": 0.1,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Keon Ellis",
@@ -9455,7 +10063,9 @@
       "ast": 1.4,
       "st": 0.8,
       "blk": 0.4,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Emanuel Sharp",
@@ -9486,7 +10096,9 @@
       "ast": 0.8,
       "st": 0.9,
       "blk": 0.2,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Herbert Jones",
@@ -9517,7 +10129,9 @@
       "ast": 1.4,
       "st": 1.3,
       "blk": 0.4,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": 223,
+      "rosGp": 45.5
     },
     {
       "player": "Bub Carrington",
@@ -9548,7 +10162,9 @@
       "ast": 1.6,
       "st": 0.5,
       "blk": 0.2,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Clint Capela",
@@ -9579,7 +10195,9 @@
       "ast": 0.9,
       "st": 0.4,
       "blk": 0.6,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Karlo Matković",
@@ -9610,7 +10228,9 @@
       "ast": 0.7,
       "st": 0.5,
       "blk": 0.5,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Pete Nance",
@@ -9641,7 +10261,9 @@
       "ast": 1.4,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Malik Monk",
@@ -9672,7 +10294,9 @@
       "ast": 3.1,
       "st": 0.5,
       "blk": 0.1,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jordan Hawkins",
@@ -9703,7 +10327,9 @@
       "ast": 1.1,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Scoot Henderson",
@@ -9734,7 +10360,9 @@
       "ast": 2.0,
       "st": 0.7,
       "blk": 0.2,
-      "to": 1.8
+      "to": 1.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Luke Kennard",
@@ -9765,7 +10393,9 @@
       "ast": 1.4,
       "st": 0.3,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 231,
+      "rosGp": 48.5
     },
     {
       "player": "Royce O'Neale",
@@ -9796,7 +10426,9 @@
       "ast": 0.7,
       "st": 0.5,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Joshua Jefferson",
@@ -9827,7 +10459,9 @@
       "ast": 0.8,
       "st": 0.5,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Walter Clayton Jr.",
@@ -9858,7 +10492,9 @@
       "ast": 2.7,
       "st": 0.5,
       "blk": 0.1,
-      "to": 1.4
+      "to": 1.4,
+      "rosRank": 245,
+      "rosGp": 50.5
     },
     {
       "player": "Nate Bittle",
@@ -9889,7 +10525,9 @@
       "ast": 0.4,
       "st": 0.3,
       "blk": 0.8,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Blake Wesley",
@@ -9920,7 +10558,9 @@
       "ast": 2.0,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jase Richardson",
@@ -9951,7 +10591,9 @@
       "ast": 1.7,
       "st": 0.7,
       "blk": 0.4,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyler Kolek",
@@ -9982,7 +10624,9 @@
       "ast": 3.3,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyrese Proctor",
@@ -10013,7 +10657,9 @@
       "ast": 1.9,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Drew Peterson",
@@ -10044,7 +10690,9 @@
       "ast": 1.5,
       "st": 1.0,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Braden Smith",
@@ -10075,7 +10723,9 @@
       "ast": 3.0,
       "st": 0.8,
       "blk": 0.2,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jevon Carter",
@@ -10106,7 +10756,9 @@
       "ast": 1.4,
       "st": 0.6,
       "blk": 0.2,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jonathan Mogbo",
@@ -10137,7 +10789,9 @@
       "ast": 0.8,
       "st": 0.8,
       "blk": 0.4,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Y. Konan Niederhäuser",
@@ -10168,7 +10822,9 @@
       "ast": 0.4,
       "st": 0.3,
       "blk": 0.9,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nate Ament",
@@ -10199,7 +10855,9 @@
       "ast": 0.7,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tre Johnson",
@@ -10230,7 +10888,9 @@
       "ast": 1.1,
       "st": 0.5,
       "blk": 0.0,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ja'Kobi Gillespie",
@@ -10261,7 +10921,9 @@
       "ast": 1.2,
       "st": 0.6,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Will Riley",
@@ -10292,7 +10954,9 @@
       "ast": 0.8,
       "st": 0.5,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": 236,
+      "rosGp": 47.5
     },
     {
       "player": "Jose Alvarado",
@@ -10323,7 +10987,9 @@
       "ast": 1.9,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jabari Walker",
@@ -10354,7 +11020,9 @@
       "ast": 0.7,
       "st": 0.3,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "DeAndre Jordan",
@@ -10385,7 +11053,9 @@
       "ast": 0.8,
       "st": 0.4,
       "blk": 0.3,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaylon Tyson",
@@ -10416,7 +11086,9 @@
       "ast": 2.0,
       "st": 0.6,
       "blk": 0.3,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jarred Vanderbilt",
@@ -10447,7 +11119,9 @@
       "ast": 0.9,
       "st": 0.7,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tobe Awaka",
@@ -10478,7 +11152,9 @@
       "ast": 0.6,
       "st": 0.2,
       "blk": 0.8,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Gary Trent Jr.",
@@ -10509,7 +11185,9 @@
       "ast": 0.5,
       "st": 0.8,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Graham Ike",
@@ -10540,7 +11218,9 @@
       "ast": 1.3,
       "st": 0.4,
       "blk": 0.3,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jordan McLaughlin",
@@ -10571,7 +11251,9 @@
       "ast": 1.5,
       "st": 0.8,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Luka Garza",
@@ -10602,7 +11284,9 @@
       "ast": 1.2,
       "st": 0.2,
       "blk": 0.4,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jalen Pickett",
@@ -10633,7 +11317,9 @@
       "ast": 2.8,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Sion James",
@@ -10664,7 +11350,9 @@
       "ast": 2.0,
       "st": 0.6,
       "blk": 0.0,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Josh Green",
@@ -10695,7 +11383,9 @@
       "ast": 1.0,
       "st": 0.5,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Zyon Pullin",
@@ -10726,7 +11416,9 @@
       "ast": 1.9,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Zach Collins",
@@ -10757,7 +11449,9 @@
       "ast": 1.2,
       "st": 0.2,
       "blk": 0.3,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "GG Jackson",
@@ -10788,7 +11482,9 @@
       "ast": 1.0,
       "st": 0.3,
       "blk": 0.4,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dru Smith",
@@ -10819,7 +11515,9 @@
       "ast": 2.1,
       "st": 0.9,
       "blk": 0.1,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Alijah Martin",
@@ -10850,7 +11548,9 @@
       "ast": 0.7,
       "st": 0.5,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Hugo González",
@@ -10881,7 +11581,9 @@
       "ast": 0.7,
       "st": 0.5,
       "blk": 0.4,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Hannes Steinbach",
@@ -10912,7 +11614,9 @@
       "ast": 0.7,
       "st": 0.1,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Josh Okogie",
@@ -10943,7 +11647,9 @@
       "ast": 1.0,
       "st": 0.9,
       "blk": 0.2,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jamaree Bouyea",
@@ -10974,7 +11680,9 @@
       "ast": 1.6,
       "st": 0.3,
       "blk": 0.2,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ebuka Okorie",
@@ -11005,7 +11713,9 @@
       "ast": 1.4,
       "st": 0.6,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Georges Niang",
@@ -11036,7 +11746,9 @@
       "ast": 1.4,
       "st": 0.4,
       "blk": 0.1,
-      "to": 1.2
+      "to": 1.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Micah Peavy",
@@ -11067,7 +11779,9 @@
       "ast": 0.6,
       "st": 0.6,
       "blk": 0.2,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Deandre Ayton",
@@ -11098,7 +11812,9 @@
       "ast": 0.7,
       "st": 0.1,
       "blk": 0.3,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": 241,
+      "rosGp": 47.5
     },
     {
       "player": "Jarace Walker",
@@ -11129,7 +11845,9 @@
       "ast": 1.6,
       "st": 0.4,
       "blk": 0.3,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bogdan Bogdanović",
@@ -11160,7 +11878,9 @@
       "ast": 1.1,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Adou Thiero",
@@ -11191,7 +11911,9 @@
       "ast": 0.6,
       "st": 0.6,
       "blk": 0.6,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "LJ Cryer",
@@ -11222,7 +11944,9 @@
       "ast": 1.6,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Spencer Jones",
@@ -11253,7 +11977,9 @@
       "ast": 0.6,
       "st": 0.2,
       "blk": 0.5,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Myron Gardner",
@@ -11284,7 +12010,9 @@
       "ast": 0.7,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaylen Clark",
@@ -11315,7 +12043,9 @@
       "ast": 0.9,
       "st": 0.8,
       "blk": 0.1,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Elijah Harkless",
@@ -11346,7 +12076,9 @@
       "ast": 2.5,
       "st": 0.7,
       "blk": 0.2,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dylan Cardwell",
@@ -11377,7 +12109,9 @@
       "ast": 0.6,
       "st": 0.3,
       "blk": 0.6,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": 207,
+      "rosGp": 47.5
     },
     {
       "player": "Noa Essengue",
@@ -11408,7 +12142,9 @@
       "ast": 0.6,
       "st": 0.6,
       "blk": 0.2,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jordan Clarkson",
@@ -11439,7 +12175,9 @@
       "ast": 0.4,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jahmai Mashack",
@@ -11470,7 +12208,9 @@
       "ast": 1.2,
       "st": 0.7,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "RayJ Dennis",
@@ -11501,7 +12241,9 @@
       "ast": 2.0,
       "st": 0.3,
       "blk": 0.2,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Malachi Smith",
@@ -11532,7 +12274,9 @@
       "ast": 0.8,
       "st": 0.6,
       "blk": 0.1,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Zack Austin",
@@ -11563,7 +12307,9 @@
       "ast": 0.3,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dillon Mitchell",
@@ -11594,7 +12340,9 @@
       "ast": 0.3,
       "st": 0.7,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jalen Wilson",
@@ -11625,7 +12373,9 @@
       "ast": 0.3,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ben Saraf",
@@ -11656,7 +12406,9 @@
       "ast": 1.0,
       "st": 0.0,
       "blk": 0.5,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chaney Johnson",
@@ -11687,7 +12439,9 @@
       "ast": 0.7,
       "st": 0.4,
       "blk": 0.4,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "James Wiseman",
@@ -11718,7 +12472,9 @@
       "ast": 0.3,
       "st": 0.2,
       "blk": 0.6,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rayan Rupert",
@@ -11749,7 +12505,9 @@
       "ast": 0.7,
       "st": 0.5,
       "blk": 0.0,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Micah Potter",
@@ -11780,7 +12538,9 @@
       "ast": 0.6,
       "st": 0.2,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Simone Fontecchio",
@@ -11811,7 +12571,9 @@
       "ast": 0.5,
       "st": 0.1,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tarris Reed Jr.",
@@ -11842,7 +12604,9 @@
       "ast": 0.4,
       "st": 0.2,
       "blk": 0.4,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Caris LeVert",
@@ -11873,7 +12637,9 @@
       "ast": 0.9,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Julian Phillips",
@@ -11904,7 +12670,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jayson Kent",
@@ -11935,7 +12703,9 @@
       "ast": 0.3,
       "st": 0.5,
       "blk": 0.0,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cormac Ryan",
@@ -11966,7 +12736,9 @@
       "ast": 0.8,
       "st": 0.3,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Malevy Leons",
@@ -11997,7 +12769,9 @@
       "ast": 0.4,
       "st": 0.4,
       "blk": 0.4,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ryan Nembhard",
@@ -12028,7 +12802,9 @@
       "ast": 2.3,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mohamed Diawara",
@@ -12059,7 +12835,9 @@
       "ast": 1.1,
       "st": 0.1,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nique Clifford",
@@ -12090,7 +12868,9 @@
       "ast": 0.6,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaylin Williams",
@@ -12121,7 +12901,9 @@
       "ast": 1.4,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": 248,
+      "rosGp": 48.5
     },
     {
       "player": "Oscar Tshiebwe",
@@ -12152,7 +12934,9 @@
       "ast": 0.7,
       "st": 0.2,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bryce Hopkins",
@@ -12183,7 +12967,9 @@
       "ast": 0.3,
       "st": 0.3,
       "blk": 0.0,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chaz Lanier",
@@ -12214,7 +13000,9 @@
       "ast": 0.3,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Steven Adams",
@@ -12245,7 +13033,9 @@
       "ast": 0.8,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Josh Minott",
@@ -12276,7 +13066,9 @@
       "ast": 0.2,
       "st": 0.5,
       "blk": 0.1,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tacko Fall",
@@ -12307,7 +13099,9 @@
       "ast": 0.1,
       "st": 0.0,
       "blk": 0.7,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dailyn Swain",
@@ -12338,7 +13132,9 @@
       "ast": 1.6,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Quinten Post",
@@ -12369,7 +13165,9 @@
       "ast": 0.3,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Johni Broome",
@@ -12400,7 +13198,9 @@
       "ast": 0.3,
       "st": 0.2,
       "blk": 0.3,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Drew Timme",
@@ -12431,7 +13231,9 @@
       "ast": 0.5,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bennedict Mathurin",
@@ -12462,7 +13264,9 @@
       "ast": 1.1,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Terance Mann",
@@ -12493,7 +13297,9 @@
       "ast": 0.7,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Pacôme Dadiet",
@@ -12524,7 +13330,9 @@
       "ast": 0.6,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ron Harper Jr.",
@@ -12555,7 +13363,9 @@
       "ast": 0.4,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Josh Dix",
@@ -12586,7 +13396,9 @@
       "ast": 0.8,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaron Pierre Jr.",
@@ -12617,7 +13429,9 @@
       "ast": 0.1,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nick Martinelli",
@@ -12648,7 +13462,9 @@
       "ast": 0.5,
       "st": 0.0,
       "blk": 0.1,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Olivier-Maxence Prosper",
@@ -12679,7 +13495,9 @@
       "ast": 0.5,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Khris Middleton",
@@ -12710,7 +13528,9 @@
       "ast": 1.0,
       "st": 0.6,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tim Hardaway Jr.",
@@ -12741,7 +13561,9 @@
       "ast": 0.7,
       "st": 0.3,
       "blk": 0.2,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jamal Cain",
@@ -12772,7 +13594,9 @@
       "ast": 0.3,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.7
+      "to": 0.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kobe Brown",
@@ -12803,7 +13627,9 @@
       "ast": 0.7,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Daeqwon Plowden",
@@ -12834,7 +13660,9 @@
       "ast": 0.5,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kevon Looney",
@@ -12865,7 +13693,9 @@
       "ast": 0.1,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Asa Newell",
@@ -12896,7 +13726,9 @@
       "ast": 1.0,
       "st": 0.2,
       "blk": 0.2,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mason Plumlee",
@@ -12927,7 +13759,9 @@
       "ast": 0.5,
       "st": 0.5,
       "blk": 0.5,
-      "to": 1.5
+      "to": 1.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kam Jones",
@@ -12958,7 +13792,9 @@
       "ast": 1.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cam Whitmore",
@@ -12989,7 +13825,9 @@
       "ast": 0.4,
       "st": 0.2,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Yang Hansen",
@@ -13020,7 +13858,9 @@
       "ast": 0.9,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jericho Sims",
@@ -13051,7 +13891,9 @@
       "ast": 0.8,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Pat Spencer",
@@ -13082,7 +13924,9 @@
       "ast": 0.7,
       "st": 0.4,
       "blk": 0.2,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tolu Smith",
@@ -13113,7 +13957,9 @@
       "ast": 0.7,
       "st": 0.2,
       "blk": 0.5,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Vít Krejčí",
@@ -13144,7 +13990,9 @@
       "ast": 1.1,
       "st": 0.4,
       "blk": 0.0,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Taurean Prince",
@@ -13175,7 +14023,9 @@
       "ast": 0.3,
       "st": 0.7,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Marcus Sasser",
@@ -13206,7 +14056,9 @@
       "ast": 1.2,
       "st": 0.1,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nikola Topić",
@@ -13237,7 +14089,9 @@
       "ast": 1.8,
       "st": 0.6,
       "blk": 0.0,
-      "to": 1.7
+      "to": 1.7,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Julian Reese",
@@ -13268,7 +14122,9 @@
       "ast": 0.2,
       "st": 0.2,
       "blk": 0.3,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Isaiah Crawford",
@@ -13299,7 +14155,9 @@
       "ast": 0.2,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Gabe Vincent",
@@ -13330,7 +14188,9 @@
       "ast": 1.4,
       "st": 0.6,
       "blk": 0.1,
-      "to": 1.1
+      "to": 1.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chris Youngblood",
@@ -13361,7 +14221,9 @@
       "ast": 0.6,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.8
+      "to": 0.8,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyus Jones",
@@ -13392,7 +14254,9 @@
       "ast": 1.5,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ernest Udeh Jr.",
@@ -13423,7 +14287,9 @@
       "ast": 0.0,
       "st": 1.0,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tre Mann",
@@ -13454,7 +14320,9 @@
       "ast": 0.6,
       "st": 0.4,
       "blk": 0.1,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Justin Edwards",
@@ -13485,7 +14353,9 @@
       "ast": 0.2,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Branden Carlson",
@@ -13516,7 +14386,9 @@
       "ast": 0.4,
       "st": 0.0,
       "blk": 0.4,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kyle Filipowski",
@@ -13547,7 +14419,9 @@
       "ast": 0.9,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaden Hardy",
@@ -13578,7 +14452,9 @@
       "ast": 0.6,
       "st": 0.2,
       "blk": 0.0,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Isaiah Collier",
@@ -13609,7 +14485,9 @@
       "ast": 3.8,
       "st": 0.3,
       "blk": 0.0,
-      "to": 1.6
+      "to": 1.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Harrison Barnes",
@@ -13640,7 +14518,9 @@
       "ast": 0.8,
       "st": 0.1,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cam Christie",
@@ -13671,7 +14551,9 @@
       "ast": 0.7,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Karim Lopez",
@@ -13702,7 +14584,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.3,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ben Sheppard",
@@ -13733,7 +14617,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Zeke Nnaji",
@@ -13764,7 +14650,9 @@
       "ast": 0.1,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Colin Castleton",
@@ -13795,7 +14683,9 @@
       "ast": 0.4,
       "st": 0.0,
       "blk": 0.2,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dalton Knecht",
@@ -13826,7 +14716,9 @@
       "ast": 0.2,
       "st": 0.0,
       "blk": 0.2,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dalen Terry",
@@ -13857,7 +14749,9 @@
       "ast": 0.5,
       "st": 0.5,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Alex Morales",
@@ -13888,7 +14782,9 @@
       "ast": 0.5,
       "st": 0.2,
       "blk": 0.0,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tristan Enaruna",
@@ -13919,7 +14815,9 @@
       "ast": 0.3,
       "st": 0.7,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyreke Key",
@@ -13950,7 +14848,9 @@
       "ast": 0.5,
       "st": 1.0,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Koa Peat",
@@ -13981,7 +14881,9 @@
       "ast": 0.1,
       "st": 0.0,
       "blk": 0.1,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "John Tonje",
@@ -14012,7 +14914,9 @@
       "ast": 0.5,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nick Richards",
@@ -14043,7 +14947,9 @@
       "ast": 0.2,
       "st": 0.1,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bruce Thornton",
@@ -14074,7 +14980,9 @@
       "ast": 0.0,
       "st": 0.1,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chris Cenac Jr.",
@@ -14105,7 +15013,9 @@
       "ast": 0.3,
       "st": 0.3,
       "blk": 0.1,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Malik Dia",
@@ -14136,7 +15046,9 @@
       "ast": 0.5,
       "st": 0.0,
       "blk": 0.5,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cameron Carr",
@@ -14167,7 +15079,9 @@
       "ast": 0.3,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Brooks Barnhizer",
@@ -14198,7 +15112,9 @@
       "ast": 0.5,
       "st": 0.2,
       "blk": 0.0,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Labaron Philon Jr.",
@@ -14229,7 +15145,9 @@
       "ast": 1.0,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "PJ Hall",
@@ -14260,7 +15178,9 @@
       "ast": 1.5,
       "st": 0.0,
       "blk": 0.5,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tobi Lawal",
@@ -14291,7 +15211,9 @@
       "ast": 0.4,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Sergio De Larrea",
@@ -14322,7 +15244,9 @@
       "ast": 1.4,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.9
+      "to": 0.9,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaden Bradley",
@@ -14353,7 +15277,9 @@
       "ast": 0.8,
       "st": 0.4,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Isaac Jones",
@@ -14384,7 +15310,9 @@
       "ast": 0.1,
       "st": 0.0,
       "blk": 0.2,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kyle Anderson",
@@ -14415,7 +15343,9 @@
       "ast": 1.3,
       "st": 0.3,
       "blk": 0.3,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Alex Karaban",
@@ -14446,7 +15376,9 @@
       "ast": 0.4,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dorian Finney-Smith",
@@ -14477,7 +15409,9 @@
       "ast": 0.3,
       "st": 0.4,
       "blk": 0.0,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Johnny Furphy",
@@ -14508,7 +15442,9 @@
       "ast": 0.2,
       "st": 0.6,
       "blk": 0.0,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Carson Cooper",
@@ -14539,7 +15475,9 @@
       "ast": 1.3,
       "st": 0.2,
       "blk": 0.2,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bogoljub Marković",
@@ -14570,7 +15508,9 @@
       "ast": 0.5,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Duop Reath",
@@ -14601,7 +15541,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cody Williams",
@@ -14632,7 +15574,9 @@
       "ast": 0.1,
       "st": 0.2,
       "blk": 0.2,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tony Bradley",
@@ -14663,7 +15607,9 @@
       "ast": 0.2,
       "st": 0.1,
       "blk": 0.1,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Riley Minix",
@@ -14694,7 +15640,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bronny James",
@@ -14725,7 +15673,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.1,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rasheer Fleming",
@@ -14756,7 +15706,9 @@
       "ast": 0.1,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Isaiah Evans",
@@ -14787,7 +15739,9 @@
       "ast": 0.5,
       "st": 0.0,
       "blk": 0.2,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Alpha Diallo",
@@ -14818,7 +15772,9 @@
       "ast": 0.4,
       "st": 0.2,
       "blk": 0.2,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "David Jones Garcia",
@@ -14849,7 +15805,9 @@
       "ast": 0.4,
       "st": 0.2,
       "blk": 0.1,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "DaRon Holmes II",
@@ -14880,7 +15838,9 @@
       "ast": 0.2,
       "st": 0.2,
       "blk": 0.0,
-      "to": 0.1
+      "to": 0.1,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jett Howard",
@@ -14911,7 +15871,9 @@
       "ast": 0.1,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Moussa Cisse",
@@ -14942,7 +15904,9 @@
       "ast": 0.1,
       "st": 0.1,
       "blk": 0.2,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Liam McNeeley",
@@ -14973,7 +15937,9 @@
       "ast": 0.4,
       "st": 0.1,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jonas Aidoo",
@@ -15004,7 +15970,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lawson Lovering",
@@ -15035,7 +16003,9 @@
       "ast": 0.3,
       "st": 0.3,
       "blk": 0.3,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Maliq Brown",
@@ -15066,7 +16036,9 @@
       "ast": 0.3,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Felix Okpara",
@@ -15097,7 +16069,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jae'Sean Tate",
@@ -15128,7 +16102,9 @@
       "ast": 0.5,
       "st": 0.2,
       "blk": 0.0,
-      "to": 0.4
+      "to": 0.4,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chris Mañon",
@@ -15159,7 +16135,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Anthony Gill",
@@ -15190,7 +16168,9 @@
       "ast": 0.1,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.2
+      "to": 0.2,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Reece Beekman",
@@ -15221,7 +16201,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Harrison Ingram",
@@ -15252,7 +16234,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kobe Bufkin",
@@ -15283,7 +16267,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyler Nickel",
@@ -15314,7 +16300,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Caleb Love",
@@ -15345,7 +16333,9 @@
       "ast": 0.3,
       "st": 0.2,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Keshad Johnson",
@@ -15376,7 +16366,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rafael Castro",
@@ -15407,7 +16399,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Drake Powell",
@@ -15438,7 +16432,9 @@
       "ast": 1.2,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.6
+      "to": 0.6,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Devin Carter",
@@ -15469,7 +16465,9 @@
       "ast": 1.0,
       "st": 0.3,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "AJ Johnson",
@@ -15500,7 +16498,9 @@
       "ast": 0.6,
       "st": 0.1,
       "blk": 0.1,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaden Akins",
@@ -15531,7 +16531,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.0
+      "to": 0.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Quadir Copeland",
@@ -15562,7 +16564,9 @@
       "ast": 1.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rocco Zikarsky",
@@ -15593,7 +16597,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kon Knueppel",
@@ -15624,7 +16630,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 2.0
+      "to": 2.0,
+      "rosRank": 85,
+      "rosGp": 44.5
     },
     {
       "player": "Khalifa Diop",
@@ -15655,7 +16663,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.3
+      "to": 0.3,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tre Donaldson",
@@ -15686,7 +16696,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 0.5
+      "to": 0.5,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Amari Williams",
@@ -15717,7 +16729,9 @@
       "ast": 0.0,
       "st": 0.0,
       "blk": 0.0,
-      "to": 1.0
+      "to": 1.0,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Adam Flagler",
@@ -15748,7 +16762,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dane Goodwin",
@@ -15779,7 +16795,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jake Stephens",
@@ -15810,7 +16828,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Haywood Highsmith",
@@ -15841,7 +16861,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyler Smith",
@@ -15872,7 +16894,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Malik Williams",
@@ -15903,7 +16927,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rob Dillingham",
@@ -15934,7 +16960,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kelly Olynyk",
@@ -15965,7 +16993,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dillon Jones",
@@ -15996,7 +17026,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kevin McCullar Jr.",
@@ -16027,7 +17059,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Blake Hinson",
@@ -16058,7 +17092,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jalen Bridges",
@@ -16089,7 +17125,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ariel Hukporti",
@@ -16120,7 +17158,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tristen Newton",
@@ -16151,7 +17191,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cody Martin",
@@ -16182,7 +17224,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "KJ Simpson",
@@ -16213,7 +17257,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Enrique Freeman",
@@ -16244,7 +17290,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "N'Faly Dante",
@@ -16275,7 +17323,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bobi Klintman",
@@ -16306,7 +17356,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Antonio Reeves",
@@ -16337,7 +17389,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "John Konchar",
@@ -16368,7 +17422,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Garrison Mathews",
@@ -16399,7 +17455,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Seth Curry",
@@ -16430,7 +17488,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "DaQuan Jeffries",
@@ -16461,7 +17521,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Isaiah Stevens",
@@ -16492,7 +17554,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trey Alexander",
@@ -16523,7 +17587,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jeff Green",
@@ -16554,7 +17620,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jamarion Sharp",
@@ -16585,7 +17653,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trentyn Flowers",
@@ -16616,7 +17686,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nae'Qwan Tomlin",
@@ -16647,7 +17719,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Gabe McGlothan",
@@ -16678,7 +17752,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jahmir Young",
@@ -16709,7 +17785,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kylor Kelley",
@@ -16740,7 +17818,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Emanuel Miller",
@@ -16771,7 +17851,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Amir Coffey",
@@ -16802,7 +17884,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Yuki Kawamura",
@@ -16833,7 +17917,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Josh Oduro",
@@ -16864,7 +17950,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Phillip Wheeler",
@@ -16895,7 +17983,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Elfrid Payton",
@@ -16926,7 +18016,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Doug McDermott",
@@ -16957,7 +18049,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dario Šarić",
@@ -16988,7 +18082,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Gary Harris",
@@ -17019,7 +18115,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Thomas Sorber",
@@ -17050,7 +18148,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Koby Brea",
@@ -17081,7 +18181,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dwight Powell",
@@ -17112,7 +18214,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Noah Penda",
@@ -17143,7 +18247,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lachlan Olbrich",
@@ -17174,7 +18280,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "T. Antetokounmpo",
@@ -17205,7 +18313,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Max Shulga",
@@ -17236,7 +18346,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Alex Toohey",
@@ -17267,7 +18379,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jamir Watkins",
@@ -17298,7 +18412,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Taelon Peter",
@@ -17329,7 +18445,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Killian Hayes",
@@ -17360,7 +18478,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Hunter Sallis",
@@ -17391,7 +18511,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mark Sears",
@@ -17422,7 +18544,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Hunter Dickinson",
@@ -17453,7 +18577,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cole Anthony",
@@ -17484,7 +18610,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Miles Kelly",
@@ -17515,7 +18643,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Vladislav Goldin",
@@ -17546,7 +18676,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chucky Hepburn",
@@ -17577,7 +18709,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tamar Bates",
@@ -17608,7 +18742,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "CJ Huntley",
@@ -17639,7 +18775,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Joe Ingles",
@@ -17670,7 +18808,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Curtis Jones",
@@ -17701,7 +18841,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Arthur Kaluma",
@@ -17732,7 +18874,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "R.J. Davis",
@@ -17763,7 +18907,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Xavier Tillman",
@@ -17794,7 +18940,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyler Burton",
@@ -17825,7 +18973,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Keshon Gilbert",
@@ -17856,7 +19006,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "John Poulakidas",
@@ -17887,7 +19039,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jahmyl Telfort",
@@ -17918,7 +19072,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Russell Westbrook",
@@ -17949,7 +19105,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kevin Love",
@@ -17980,7 +19138,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Igor Milicic",
@@ -18011,7 +19171,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "KJ Martin",
@@ -18042,7 +19204,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Brice Williams",
@@ -18073,7 +19237,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dain Dainja",
@@ -18104,7 +19270,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Gabe Madsen",
@@ -18135,7 +19303,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Deivon Smith",
@@ -18166,7 +19336,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "D'Angelo Russell",
@@ -18197,7 +19369,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kadary Richmond",
@@ -18228,7 +19402,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Steve Settle",
@@ -18259,7 +19435,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Darius Brown",
@@ -18290,7 +19468,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Sean Pedulla",
@@ -18321,7 +19501,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Payton Sandfort",
@@ -18352,7 +19534,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Andersson Garcia",
@@ -18383,7 +19567,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bez Mbeng",
@@ -18414,7 +19600,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Adama Bal",
@@ -18445,7 +19633,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Toby Okani",
@@ -18476,7 +19666,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Hayden Gray",
@@ -18507,7 +19699,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kristaps Porziņģis",
@@ -18538,7 +19732,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cameron Payne",
@@ -18569,7 +19765,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jayden Quaintance",
@@ -18600,7 +19798,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jack Kayil",
@@ -18631,7 +19831,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ömer Yurtseven",
@@ -18662,7 +19864,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Izaiyah Nelson",
@@ -18693,7 +19897,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ugonna Onyenso",
@@ -18724,7 +19930,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Otega Oweh",
@@ -18755,7 +19963,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Eric Gordon",
@@ -18786,7 +19996,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Malique Lewis",
@@ -18817,7 +20029,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lajae Jones",
@@ -18848,7 +20062,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "AK Okereke",
@@ -18879,7 +20095,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Pat Connaughton",
@@ -18910,7 +20128,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Henri Veesaar",
@@ -18941,7 +20161,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Vsevolod Ishchenko",
@@ -18972,7 +20194,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Richie Saunders",
@@ -19003,7 +20227,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trey Kaufman-Renn",
@@ -19034,7 +20260,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nicolas Batum",
@@ -19065,7 +20293,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Peter Suder",
@@ -19096,7 +20326,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Michael Ajayi",
@@ -19127,7 +20359,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kylan Boswell",
@@ -19158,7 +20392,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Terrell Brown Jr",
@@ -19189,7 +20425,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kobe Stewart",
@@ -19220,7 +20458,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trey Townsend",
@@ -19251,7 +20491,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Moses Moody",
@@ -19282,7 +20524,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": 233,
+      "rosGp": 40.6
     },
     {
       "player": "Chance McMillian",
@@ -19313,7 +20557,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Sean McNeil",
@@ -19344,7 +20590,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jayden Nunn",
@@ -19375,7 +20623,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Boopie Miller",
@@ -19406,7 +20656,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Justin Harmon",
@@ -19437,7 +20689,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ibrahima Diallo",
@@ -19468,7 +20722,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rashaun Agee",
@@ -19499,7 +20755,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyrone Marshall",
@@ -19530,7 +20788,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nimari Burnett",
@@ -19561,7 +20821,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "J. Robinson-Earl",
@@ -19592,7 +20854,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ian Schieffelin",
@@ -19623,7 +20887,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaelen House",
@@ -19654,7 +20920,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Marquel Sutton",
@@ -19685,7 +20953,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Fletcher Loyer",
@@ -19716,7 +20986,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "William Kyle",
@@ -19747,7 +21019,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "J'Vonne Hadley",
@@ -19778,7 +21052,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Isaiah Livers",
@@ -19809,7 +21085,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Coleman Hawkins",
@@ -19840,7 +21118,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Robert McCray",
@@ -19871,7 +21151,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Andrew Holifield",
@@ -19902,7 +21184,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dalano Banton",
@@ -19933,7 +21217,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Christoph Tilly",
@@ -19964,7 +21250,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Sharife Cooper",
@@ -19995,7 +21283,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Rienk Mast",
@@ -20026,7 +21316,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Keba Keita",
@@ -20057,7 +21349,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tucker DeVries",
@@ -20088,7 +21382,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Wyatt Fricks",
@@ -20119,7 +21415,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Brandon Boston",
@@ -20150,7 +21448,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ben Humrichous",
@@ -20181,7 +21481,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Milos Uzan",
@@ -20212,7 +21514,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Anthony Pritchard",
@@ -20243,7 +21547,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mohamed Wague",
@@ -20274,7 +21580,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "A.J. Lawson",
@@ -20305,7 +21613,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyson Degenhart",
@@ -20336,7 +21646,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaxson Robinson",
@@ -20367,7 +21679,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Noam Yaacov",
@@ -20398,7 +21712,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jalon Moore",
@@ -20429,7 +21745,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Viktor Lakhin",
@@ -20460,7 +21778,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Zach Cleveland",
@@ -20491,7 +21811,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jorge Diaz Graham",
@@ -20522,7 +21844,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "DeJon Jarreau",
@@ -20553,7 +21877,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ben Simmons",
@@ -20584,7 +21910,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mac McClung",
@@ -20615,7 +21943,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ethan Thompson",
@@ -20646,7 +21976,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "James Johnson",
@@ -20677,7 +22009,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Guerschon Yabusele",
@@ -20708,7 +22042,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Olivier Sarr",
@@ -20739,7 +22075,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Taj Gibson",
@@ -20770,7 +22108,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Skal Labissière",
@@ -20801,7 +22141,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lindy Waters III",
@@ -20832,7 +22174,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaden Ivey",
@@ -20863,7 +22207,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Shaedon Sharpe",
@@ -20894,7 +22240,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jeremy Sochan",
@@ -20925,7 +22273,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Ochai Agbaji",
@@ -20956,7 +22306,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mark Williams",
@@ -20987,7 +22339,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": 192,
+      "rosGp": 32.7
     },
     {
       "player": "Malaki Branham",
@@ -21018,7 +22372,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "David Roddy",
@@ -21049,7 +22405,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "MarJon Beauchamp",
@@ -21080,7 +22438,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Wendell Moore Jr.",
@@ -21111,7 +22471,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Patrick Baldwin Jr.",
@@ -21142,7 +22504,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "TyTy Washington Jr.",
@@ -21173,7 +22537,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Caleb Houstan",
@@ -21204,7 +22570,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Christian Koloko",
@@ -21235,7 +22603,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kennedy Chandler",
@@ -21266,7 +22636,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Garrett Temple",
@@ -21297,7 +22669,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "E.J. Liddell",
@@ -21328,7 +22702,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trevor Keels",
@@ -21359,7 +22735,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Vince Williams Jr.",
@@ -21390,7 +22768,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyrese Martin",
@@ -21421,7 +22801,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "JD Davison",
@@ -21452,7 +22834,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Luke Travers",
@@ -21483,7 +22867,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Alondes Williams",
@@ -21514,7 +22900,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lester Quiñones",
@@ -21545,7 +22933,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Buddy Boeheim",
@@ -21576,7 +22966,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Johnny Juzang",
@@ -21607,7 +22999,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mouhamadou Gueye",
@@ -21638,7 +23032,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Stanley Umude",
@@ -21669,7 +23065,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "John Butler",
@@ -21700,7 +23098,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tyson Etienne",
@@ -21731,7 +23131,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Markelle Fultz",
@@ -21762,7 +23164,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lonzo Ball",
@@ -21793,7 +23197,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jonathan Isaac",
@@ -21824,7 +23230,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lucas Williamson",
@@ -21855,7 +23263,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Cole Swider",
@@ -21886,7 +23296,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Orlando Robinson",
@@ -21917,7 +23329,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nate Williams",
@@ -21948,7 +23362,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jon Elmore",
@@ -21979,7 +23395,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Monté Morris",
@@ -22010,7 +23428,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Maxi Kleber",
@@ -22041,7 +23461,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chris Boucher",
@@ -22072,7 +23494,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nigel Hayes-Davis",
@@ -22103,7 +23527,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jonas Valančiūnas",
@@ -22134,7 +23560,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bismack Biyombo",
@@ -22165,7 +23593,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jimmy Butler III",
@@ -22196,7 +23626,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": 118,
+      "rosGp": 41.6
     },
     {
       "player": "Keaton Wallace",
@@ -22227,7 +23659,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Hunter Tyson",
@@ -22258,7 +23692,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Mouhamed Gueye",
@@ -22289,7 +23725,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Seth Lundy",
@@ -22320,7 +23758,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tristan Vukcevic",
@@ -22351,7 +23791,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Andre Jackson Jr.",
@@ -22382,7 +23824,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jordan Miller",
@@ -22413,7 +23857,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tarik Biberovic",
@@ -22444,7 +23890,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Colby Jones",
@@ -22475,7 +23923,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Chris Livingston",
@@ -22506,7 +23956,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Dereck Lively II",
@@ -22537,7 +23989,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": 210,
+      "rosGp": 48.5
     },
     {
       "player": "Dariq Whitehead",
@@ -22568,7 +24022,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Kevin Knox",
@@ -22599,7 +24055,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Nick Smith Jr.",
@@ -22630,7 +24088,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Zhaire Smith",
@@ -22661,7 +24121,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Lonnie Walker",
@@ -22692,7 +24154,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bradley Beal",
@@ -22723,7 +24187,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jacob Toppin",
@@ -22754,7 +24220,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Aaron Holiday",
@@ -22785,7 +24253,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jaylen Martin",
@@ -22816,7 +24286,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Bruce Brown",
@@ -22847,7 +24319,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Alex Antetokounmpo",
@@ -22878,7 +24352,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Javonte Cooke",
@@ -22909,7 +24385,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Taylor Funk",
@@ -22940,7 +24418,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Tosan Evbuomwan",
@@ -22971,7 +24451,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Drew Eubanks",
@@ -23002,7 +24484,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Jarkel Joiner",
@@ -23033,7 +24517,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Trey Jemison III",
@@ -23064,7 +24550,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "Liam Robbins",
@@ -23095,7 +24583,9 @@
       "ast": null,
       "st": null,
       "blk": null,
-      "to": null
+      "to": null,
+      "rosRank": null,
+      "rosGp": null
     }
   ]
 }
