@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-02 01:41 (TST)",
+    "lastUpdated": "2027-01-02 02:16 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-02 01:41 (TST)",
-    "matchupsUpdatedAt": "2027-01-02 01:41 (TST)"
+    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-02 02:16 (TST)",
+    "matchupsUpdatedAt": "2027-01-02 02:16 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -7494,10 +7494,10 @@ window.__DLEAGUE_DATA__ = {
       "gamesPlayedA": 27,
       "gamesRemA": 18,
       "gamesPlayedB": 22,
-      "gamesRemB": 21,
+      "gamesRemB": 19,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=10&mid1=1&mid2=6",
       "tag": "Week 10",
-      "headline": "#5 會長Jason🔩 對決 #10 MARS｜目前比數 6-3（得分 419 vs 275，剩餘出賽場次 18 vs 21）。",
+      "headline": "#5 會長Jason🔩 對決 #10 MARS｜目前比數 6-3（得分 419 vs 275，剩餘出賽場次 18 vs 19）。",
       "liveStatsA": {
         "fgm": 148,
         "fga": 316,
