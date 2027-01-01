@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 05:46 (TST)",
+  "updatedAt": "2027-01-02 05:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -156,6 +156,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Jarrett Allen: Listed as questionable for Saturday",
+      "summary": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jarrett-allen-4122",
+      "publishedAt": "01/01 09:50",
+      "ts": 1798768200.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Jarrett Allen",
+          "status": "rostered",
+          "teamId": 9,
+          "teamName": "新波瀬輔"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jared McCain: Sinks six triples in victory",
       "summary": "McCain racked up 24 points (8-16 FG, 6-11 3Pt, 2-2 FT), six rebounds and three assists in 35 minutes during Thursday's 114-109 victory over the Heat. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jared-mccain-6266",
@@ -222,24 +240,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 9,
           "teamName": "新波瀬輔"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Josh Giddey: Listed as questionable for Saturday",
-      "summary": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/josh-giddey-5366",
-      "publishedAt": "01/01 09:22",
-      "ts": 1798766520.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Josh Giddey",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"

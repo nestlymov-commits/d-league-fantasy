@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 03:10 (TST)",
+  "updatedAt": "2027-01-02 05:52 (TST)",
   "source": "Yahoo Fantasy Public /research (Platform-Wide)",
   "hotAdds": [
     {
@@ -8,10 +8,10 @@
       "nbaTeam": "DAL",
       "positions": "PF",
       "status": null,
-      "pctRos": 16,
-      "pctStart": 16,
-      "adds": 9215,
-      "total": 9258
+      "pctRos": 19,
+      "pctStart": 19,
+      "adds": 12111,
+      "total": 12167
     },
     {
       "player": "Naji Marshall",
@@ -19,10 +19,21 @@
       "nbaTeam": "DAL",
       "positions": "SG,SF,PF",
       "status": null,
-      "pctRos": 16,
-      "pctStart": 14,
-      "adds": 5256,
-      "total": 5311
+      "pctRos": 17,
+      "pctStart": 16,
+      "adds": 6753,
+      "total": 6815
+    },
+    {
+      "player": "Y. Konan Niederhäuser",
+      "yahooId": "10441",
+      "nbaTeam": "LAC",
+      "positions": "C",
+      "status": null,
+      "pctRos": 7,
+      "pctStart": 6,
+      "adds": 3869,
+      "total": 3896
     },
     {
       "player": "Zaccharie Risacher",
@@ -31,20 +42,9 @@
       "positions": "SF,PF",
       "status": null,
       "pctRos": 20,
-      "pctStart": 18,
-      "adds": 2922,
-      "total": 2972
-    },
-    {
-      "player": "Y. Konan Niederhäuser",
-      "yahooId": "10441",
-      "nbaTeam": "LAC",
-      "positions": "C",
-      "status": null,
-      "pctRos": 6,
-      "pctStart": 5,
-      "adds": 2775,
-      "total": 2793
+      "pctStart": 19,
+      "adds": 3802,
+      "total": 3858
     },
     {
       "player": "Kevin Porter Jr.",
@@ -52,56 +52,56 @@
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
-      "pctRos": 30,
-      "pctStart": 26,
-      "adds": 2625,
-      "total": 2706
+      "pctRos": 31,
+      "pctStart": 27,
+      "adds": 3714,
+      "total": 3810
     }
   ],
   "tradeMarket": [
     {
-      "sideA": "Donovan Clingan POR - C",
-      "sideB": "Stephon Castle SAS - PG,SG,SF",
+      "sideA": "Amen Thompson HOU - PG,SG,SF",
+      "sideB": "Devin Booker PHX - PG,SG",
       "date": "Jan 1",
       "playerIds": [
-        "10285",
-        "10290"
+        "10108",
+        "5473"
       ]
     },
     {
-      "sideA": "Brook Lopez LAC - C",
-      "sideB": "Tre Jones CHI - PG,SG",
+      "sideA": "Dylan Harper SAS - PG,SG,SF 3rd, 10th Round Picks",
+      "sideB": "Devin Booker PHX - PG,SG 9th, 11th Round Picks",
       "date": "Jan 1",
       "playerIds": [
-        "4472",
-        "6433"
+        "10467",
+        "5473"
       ]
     },
     {
-      "sideA": "Isaiah Hartenstein OKC - PF,C",
-      "sideB": "Matas Buzelis CHI - SF,PF",
+      "sideA": "Cameron Boozer MEM - PF,C",
+      "sideB": "Daniss Jenkins DET - PG,SG",
       "date": "Jan 1",
       "playerIds": [
-        "5856",
-        "10265"
+        "10592",
+        "10316"
       ]
     },
     {
-      "sideA": "Duncan Robinson DET - SG,SF",
-      "sideB": "Morez Johnson Jr. DAL - PF,C",
+      "sideA": "Trae Young WAS - PG",
+      "sideB": "Kon Knueppel CHA - SG,SF",
       "date": "Jan 1",
       "playerIds": [
-        "6073",
-        "10572"
+        "6016",
+        "10450"
       ]
     },
     {
-      "sideA": "Aaron Gordon LAC - PF,C",
-      "sideB": "Collin Murray-Boyles TOR - PF,C",
+      "sideA": "Aaron Gordon LAC - PF,C 4th, 6th Round Picks",
+      "sideB": "Nickeil Alexander-Walker ATL - PG,SG 4th, 6th Round Picks",
       "date": "Jan 1",
       "playerIds": [
         "5295",
-        "10443"
+        "6205"
       ]
     }
   ],
