@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 12:18 (TST)",
+  "updatedAt": "2027-01-01 13:12 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 39,
-  "rosteredHits": 28,
+  "rosteredHits": 27,
   "faHits": 6,
   "items": [
     {
@@ -256,6 +256,35 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Luka Doncic: Leads Lakers to another win",
+      "summary": "Doncic ended with 36 points (13-27 FG, 5-13 3Pt, 5-9 FT), eight rebounds, 11 assists and one steal across 37 minutes in Thursday's 116-111 win over the Pelicans. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
+      "publishedAt": "12/31 17:01",
+      "ts": 1798707660.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Luka Dončić",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Trey Murphy: Drains season-high seven triples",
+      "summary": "Murphy ended with 23 points (8-15 FG, 7-12 3Pt), four rebounds and one assist across 31 minutes in Thursday's 129-105 win over Sacramento. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
+      "publishedAt": "12/31 16:34",
+      "ts": 1798706040.0,
+      "category": "lineup",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
+    {
+      "source": "Rotowire",
       "title": "Jamal Murray: Drops 32 points in win",
       "summary": "Murray finished with 32 points (11-24 FG, 3-8 3Pt, 7-8 FT), four rebounds, eight assists and one steal across 37 minutes in Thursday's 123-114 win over Minnesota. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
@@ -363,42 +392,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Domantas Sabonis: Returns to Thursday's contest",
-      "summary": "Sabonis (face) returned to Thursday's game against the Nets, per the broadcast. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
-      "publishedAt": "12/31 13:13",
-      "ts": 1798693980.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Domantas Sabonis",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Domantas Sabonis: Heads to locker room Thursday",
-      "summary": "Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Joshua of KCRA News in Sacramento. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
-      "publishedAt": "12/31 12:56",
-      "ts": 1798692960.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Domantas Sabonis",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
