@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 12:18 (TST)",
+  "updatedAt": "2027-01-01 15:38 (TST)",
   "baselinePoolSize": 180,
   "baselineMinGp": 8,
   "baselineAvg": {
@@ -37952,7 +37952,7 @@
       "yahooId": "10078",
       "nbaTeam": "WAS",
       "positions": "C",
-      "status": "O",
+      "status": "NA",
       "owner": "FA",
       "teamId": null,
       "isAvailable": true,

@@ -9,7 +9,7 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-01 13:41 (TST)",
+    "lastUpdated": "2027-01-01 15:37 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
     "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-01 13:41 (TST)",
     "matchupsUpdatedAt": "2027-01-01 13:41 (TST)"
@@ -247,6 +247,33 @@ window.__DLEAGUE_DATA__ = {
           }
         },
         {
+          "slot": "F",
+          "player": "Cameron Boozer",
+          "yahooId": "10592",
+          "nbaTeam": "MEM",
+          "positions": "PF,C",
+          "status": null,
+          "isKeeper": false,
+          "rank": 106,
+          "preRank": 33,
+          "pctRos": 96,
+          "avg": {
+            "fgm": 4.8,
+            "fga": 11.8,
+            "fgPct": 0.403,
+            "ftm": 3.9,
+            "fta": 4.4,
+            "ftPct": 0.871,
+            "tpm": 1.5,
+            "pts": 14.9,
+            "reb": 8.0,
+            "ast": 4.9,
+            "st": 0.6,
+            "blk": 0.6,
+            "to": 2.9
+          }
+        },
+        {
           "slot": "C",
           "player": "Alex Sarr",
           "yahooId": "10294",
@@ -406,33 +433,6 @@ window.__DLEAGUE_DATA__ = {
             "st": 0.5,
             "blk": 0.3,
             "to": 2.5
-          }
-        },
-        {
-          "slot": "BN",
-          "player": "Cameron Boozer",
-          "yahooId": "10592",
-          "nbaTeam": "MEM",
-          "positions": "PF,C",
-          "status": null,
-          "isKeeper": false,
-          "rank": 106,
-          "preRank": 33,
-          "pctRos": 96,
-          "avg": {
-            "fgm": 4.8,
-            "fga": 11.8,
-            "fgPct": 0.403,
-            "ftm": 3.9,
-            "fta": 4.4,
-            "ftPct": 0.871,
-            "tpm": 1.5,
-            "pts": 14.9,
-            "reb": 8.0,
-            "ast": 4.9,
-            "st": 0.6,
-            "blk": 0.6,
-            "to": 2.9
           }
         },
         {
@@ -10646,7 +10646,7 @@ window.__DLEAGUE_DATA__ = {
     }
   ],
   "faPool": {
-    "updatedAt": "2027-01-01 12:16 (TST)",
+    "updatedAt": "2027-01-01 15:37 (TST)",
     "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
     "count": 75,
     "players": [
@@ -10796,7 +10796,7 @@ window.__DLEAGUE_DATA__ = {
         "status": "O",
         "availability": "FA",
         "rank": 129,
-        "pctRos": 24,
+        "pctRos": 23,
         "fgm": 4.4,
         "fga": 9.6,
         "fgPct": 0.455,
@@ -11256,7 +11256,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 183,
-        "pctRos": 12,
+        "pctRos": 11,
         "fgm": 3.3,
         "fga": 8.6,
         "fgPct": 0.382,
@@ -11532,7 +11532,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 204,
-        "pctRos": 11,
+        "pctRos": 10,
         "fgm": 3.2,
         "fga": 7.1,
         "fgPct": 0.459,
@@ -11831,7 +11831,7 @@ window.__DLEAGUE_DATA__ = {
         "status": null,
         "availability": "FA",
         "rank": 219,
-        "pctRos": 20,
+        "pctRos": 19,
         "fgm": 2.9,
         "fga": 6.7,
         "fgPct": 0.437,

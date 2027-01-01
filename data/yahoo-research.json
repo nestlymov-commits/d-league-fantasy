@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 12:16 (TST)",
+  "updatedAt": "2027-01-01 15:37 (TST)",
   "source": "Yahoo Fantasy Public /research (Platform-Wide)",
   "hotAdds": [
     {
@@ -10,8 +10,8 @@
       "status": null,
       "pctRos": 7,
       "pctStart": 7,
-      "adds": 3877,
-      "total": 4015
+      "adds": 3924,
+      "total": 4089
     },
     {
       "player": "Kevin Porter Jr.",
@@ -21,8 +21,8 @@
       "status": null,
       "pctRos": 27,
       "pctStart": 22,
-      "adds": 3512,
-      "total": 3623
+      "adds": 3676,
+      "total": 3789
     },
     {
       "player": "Max Strus",
@@ -32,8 +32,8 @@
       "status": null,
       "pctRos": 21,
       "pctStart": 20,
-      "adds": 3130,
-      "total": 3355
+      "adds": 3174,
+      "total": 3414
     },
     {
       "player": "Santi Aldama",
@@ -43,64 +43,65 @@
       "status": null,
       "pctRos": 8,
       "pctStart": 2,
-      "adds": 1948,
-      "total": 2001
+      "adds": 2340,
+      "total": 2395
     },
     {
-      "player": "Jake LaRavia",
-      "yahooId": "6709",
-      "nbaTeam": "LAL",
-      "positions": "SF,PF",
+      "player": "Bennedict Mathurin",
+      "yahooId": "6696",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF",
       "status": null,
-      "pctRos": 10,
-      "pctStart": 8,
-      "adds": 1870,
-      "total": 1958
+      "pctRos": 5,
+      "pctStart": 3,
+      "adds": 1909,
+      "total": 1940
     }
   ],
   "tradeMarket": [
     {
-      "sideA": "Lauri Markkanen UTA - SF,PF",
-      "sideB": "Ace Bailey UTA - SF,PF",
-      "date": "Dec 31",
+      "sideA": "Dennis Schröder CHA - PG,SG",
+      "sideB": "Kelly Oubre Jr. IND - SF,PF",
+      "date": "Jan 1",
       "playerIds": [
-        "5769",
-        "10462"
+        "5187",
+        "5475"
       ]
     },
     {
-      "sideA": "VJ Edgecombe PHI - PG,SG",
-      "sideB": "Immanuel Quickley TOR - PG,SG",
-      "date": "Dec 31",
+      "sideA": "Duncan Robinson DET - SG,SF",
+      "sideB": "Moussa Diabaté CHA - PF,C",
+      "date": "Jan 1",
       "playerIds": [
-        "10454",
-        "6417"
+        "6073",
+        "6733"
       ]
     },
     {
-      "sideA": "Mikal Bridges NYK - SF,PF 2nd Round Pick",
-      "sideB": "14th Round Pick",
-      "date": "Dec 31",
+      "sideA": "Jalen Suggs ORL - PG,SG",
+      "sideB": "Jimmy Butler III GSW - SF,PF",
+      "date": "Jan 1",
       "playerIds": [
-        "6021"
+        "6516",
+        "4912"
       ]
     },
     {
-      "sideA": "Kyrie Irving DAL - PG,SG",
-      "sideB": "Darius Garland LAC - PG",
-      "date": "Dec 31",
+      "sideA": "Ausar Thompson DET - SG,SF,PF",
+      "sideB": "Kenrich Williams OKC - PF,C",
+      "date": "Jan 1",
       "playerIds": [
-        "4840",
-        "6167"
+        "10096",
+        "6076"
       ]
     },
     {
-      "sideA": "Jeremiah Fears NOP - PG,SG",
-      "sideB": "Tyrese Haliburton IND - PG,SG",
-      "date": "Dec 31",
+      "sideA": "Jalen Smith CHI - PF,C",
+      "sideB": "Matisse Thybulle LAL - SG,SF",
+      "date": "Jan 1",
       "playerIds": [
-        "10440",
-        "6404"
+        "6402",
+        "6208"
       ]
     }
   ],

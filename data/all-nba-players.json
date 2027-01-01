@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 12:16 (TST)",
-  "rosUpdatedAt": "2027-01-01 12:16 (TST)",
+  "updatedAt": "2027-01-01 15:37 (TST)",
+  "rosUpdatedAt": "2027-01-01 15:37 (TST)",
   "source": "Yahoo Fantasy D-League Full NBA Player Pool (status=ALL + S_PSR ROS)",
   "totalCount": 744,
   "ownedCount": 179,
@@ -263,7 +263,7 @@
       "st": 2.0,
       "blk": 0.8,
       "to": 3.5,
-      "rosRank": 41,
+      "rosRank": 42,
       "rosGp": 38.6
     },
     {
@@ -296,7 +296,7 @@
       "st": 1.1,
       "blk": 1.6,
       "to": 1.9,
-      "rosRank": 17,
+      "rosRank": 16,
       "rosGp": 38.4
     },
     {
@@ -329,7 +329,7 @@
       "st": 3.5,
       "blk": 0.5,
       "to": 2.0,
-      "rosRank": 164,
+      "rosRank": 166,
       "rosGp": 22.8
     },
     {
@@ -461,7 +461,7 @@
       "st": 0.7,
       "blk": 3.0,
       "to": 1.7,
-      "rosRank": 11,
+      "rosRank": 12,
       "rosGp": 44.5
     },
     {
@@ -626,7 +626,7 @@
       "st": 0.9,
       "blk": 0.8,
       "to": 3.0,
-      "rosRank": 25,
+      "rosRank": 24,
       "rosGp": 48.5
     },
     {
@@ -659,7 +659,7 @@
       "st": 1.1,
       "blk": 0.7,
       "to": 3.7,
-      "rosRank": 18,
+      "rosRank": 17,
       "rosGp": 48.4
     },
     {
@@ -692,7 +692,7 @@
       "st": 1.6,
       "blk": 0.3,
       "to": 2.8,
-      "rosRank": 12,
+      "rosRank": 11,
       "rosGp": 48.5
     },
     {
@@ -725,7 +725,7 @@
       "st": 1.3,
       "blk": 0.8,
       "to": 2.3,
-      "rosRank": 31,
+      "rosRank": 33,
       "rosGp": 47.5
     },
     {
@@ -758,7 +758,7 @@
       "st": 1.0,
       "blk": 1.3,
       "to": 3.1,
-      "rosRank": 22,
+      "rosRank": 27,
       "rosGp": 48.5
     },
     {
@@ -824,7 +824,7 @@
       "st": 2.0,
       "blk": 0.3,
       "to": 2.6,
-      "rosRank": 57,
+      "rosRank": 59,
       "rosGp": 39.2
     },
     {
@@ -890,7 +890,7 @@
       "st": 0.9,
       "blk": 2.4,
       "to": 1.7,
-      "rosRank": 34,
+      "rosRank": 35,
       "rosGp": 45.5
     },
     {
@@ -923,7 +923,7 @@
       "st": 1.1,
       "blk": 0.5,
       "to": 2.4,
-      "rosRank": 37,
+      "rosRank": 38,
       "rosGp": 47.5
     },
     {
@@ -956,7 +956,7 @@
       "st": 1.6,
       "blk": 0.6,
       "to": 1.7,
-      "rosRank": 16,
+      "rosRank": 18,
       "rosGp": 48.5
     },
     {
@@ -1022,7 +1022,7 @@
       "st": 1.2,
       "blk": 0.4,
       "to": 2.4,
-      "rosRank": 55,
+      "rosRank": 56,
       "rosGp": 46.5
     },
     {
@@ -1055,7 +1055,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 2.6,
-      "rosRank": 27,
+      "rosRank": 25,
       "rosGp": 48.5
     },
     {
@@ -1088,7 +1088,7 @@
       "st": 0.9,
       "blk": 0.5,
       "to": 3.1,
-      "rosRank": 28,
+      "rosRank": 29,
       "rosGp": 48.5
     },
     {
@@ -1121,7 +1121,7 @@
       "st": 1.0,
       "blk": 0.5,
       "to": 1.9,
-      "rosRank": 35,
+      "rosRank": 36,
       "rosGp": 49.5
     },
     {
@@ -1220,7 +1220,7 @@
       "st": 0.9,
       "blk": 0.2,
       "to": 3.3,
-      "rosRank": 29,
+      "rosRank": 28,
       "rosGp": 48.5
     },
     {
@@ -1319,7 +1319,7 @@
       "st": 1.0,
       "blk": 1.0,
       "to": 2.7,
-      "rosRank": 120,
+      "rosRank": 119,
       "rosGp": 36.0
     },
     {
@@ -1418,7 +1418,7 @@
       "st": 1.4,
       "blk": 0.3,
       "to": 1.6,
-      "rosRank": 33,
+      "rosRank": 31,
       "rosGp": 48.5
     },
     {
@@ -1451,7 +1451,7 @@
       "st": 0.6,
       "blk": 0.9,
       "to": 0.9,
-      "rosRank": 68,
+      "rosRank": 67,
       "rosGp": 48.5
     },
     {
@@ -1484,7 +1484,7 @@
       "st": 0.6,
       "blk": 0.7,
       "to": 2.5,
-      "rosRank": 24,
+      "rosRank": 22,
       "rosGp": 48.5
     },
     {
@@ -1517,7 +1517,7 @@
       "st": 1.8,
       "blk": 1.3,
       "to": 1.8,
-      "rosRank": 51,
+      "rosRank": 55,
       "rosGp": 48.5
     },
     {
@@ -1550,7 +1550,7 @@
       "st": 1.1,
       "blk": 0.2,
       "to": 2.5,
-      "rosRank": 36,
+      "rosRank": 37,
       "rosGp": 45.5
     },
     {
@@ -1583,7 +1583,7 @@
       "st": 1.0,
       "blk": 1.2,
       "to": 2.8,
-      "rosRank": 59,
+      "rosRank": 58,
       "rosGp": 46.5
     },
     {
@@ -1682,7 +1682,7 @@
       "st": 1.5,
       "blk": 0.8,
       "to": 2.4,
-      "rosRank": 94,
+      "rosRank": 95,
       "rosGp": 39.1
     },
     {
@@ -1699,7 +1699,7 @@
       "availability": "新波瀬輔",
       "rank": 51,
       "preRank": 260,
-      "pctRos": 41,
+      "pctRos": 42,
       "gp": 22,
       "mpg": "27:03",
       "fgm": 4.7,
@@ -1781,7 +1781,7 @@
       "st": 0.7,
       "blk": 0.9,
       "to": 1.4,
-      "rosRank": 52,
+      "rosRank": 53,
       "rosGp": 47.5
     },
     {
@@ -1814,7 +1814,7 @@
       "st": 1.4,
       "blk": 0.1,
       "to": 3.3,
-      "rosRank": 82,
+      "rosRank": 80,
       "rosGp": 40.8
     },
     {
@@ -1847,7 +1847,7 @@
       "st": 1.1,
       "blk": 1.2,
       "to": 1.5,
-      "rosRank": 48,
+      "rosRank": 43,
       "rosGp": 48.5
     },
     {
@@ -1880,7 +1880,7 @@
       "st": 1.1,
       "blk": 0.6,
       "to": 1.8,
-      "rosRank": 38,
+      "rosRank": 34,
       "rosGp": 49.5
     },
     {
@@ -1946,7 +1946,7 @@
       "st": 1.0,
       "blk": 0.5,
       "to": 2.0,
-      "rosRank": 54,
+      "rosRank": 52,
       "rosGp": 50.5
     },
     {
@@ -1979,7 +1979,7 @@
       "st": 1.1,
       "blk": 0.3,
       "to": 1.7,
-      "rosRank": 121,
+      "rosRank": 123,
       "rosGp": 41.6
     },
     {
@@ -2012,7 +2012,7 @@
       "st": 1.6,
       "blk": 0.4,
       "to": 1.3,
-      "rosRank": 53,
+      "rosRank": 46,
       "rosGp": 50.5
     },
     {
@@ -2045,7 +2045,7 @@
       "st": 1.2,
       "blk": 0.6,
       "to": 1.5,
-      "rosRank": 58,
+      "rosRank": 60,
       "rosGp": 48.5
     },
     {
@@ -2078,7 +2078,7 @@
       "st": 1.2,
       "blk": 0.1,
       "to": 2.8,
-      "rosRank": 60,
+      "rosRank": 61,
       "rosGp": 47.5
     },
     {
@@ -2111,7 +2111,7 @@
       "st": 1.5,
       "blk": 0.6,
       "to": 0.8,
-      "rosRank": 104,
+      "rosRank": 99,
       "rosGp": 46.5
     },
     {
@@ -2177,7 +2177,7 @@
       "st": 1.0,
       "blk": 0.3,
       "to": 1.9,
-      "rosRank": 49,
+      "rosRank": 51,
       "rosGp": 45.5
     },
     {
@@ -2210,7 +2210,7 @@
       "st": 1.2,
       "blk": 0.4,
       "to": 2.7,
-      "rosRank": 76,
+      "rosRank": 74,
       "rosGp": 46.5
     },
     {
@@ -2243,7 +2243,7 @@
       "st": 0.7,
       "blk": 0.4,
       "to": 1.7,
-      "rosRank": 44,
+      "rosRank": 49,
       "rosGp": 48.4
     },
     {
@@ -2276,7 +2276,7 @@
       "st": 1.1,
       "blk": 0.9,
       "to": 1.8,
-      "rosRank": 46,
+      "rosRank": 48,
       "rosGp": 47.4
     },
     {
@@ -2309,7 +2309,7 @@
       "st": 0.7,
       "blk": 1.2,
       "to": 1.2,
-      "rosRank": 40,
+      "rosRank": 41,
       "rosGp": 48.5
     },
     {
@@ -2342,7 +2342,7 @@
       "st": 0.7,
       "blk": 0.2,
       "to": 2.0,
-      "rosRank": 39,
+      "rosRank": 40,
       "rosGp": 48.5
     },
     {
@@ -2375,7 +2375,7 @@
       "st": 1.0,
       "blk": 0.6,
       "to": 1.8,
-      "rosRank": 80,
+      "rosRank": 81,
       "rosGp": 48.5
     },
     {
@@ -2507,7 +2507,7 @@
       "st": 1.1,
       "blk": 0.4,
       "to": 2.6,
-      "rosRank": 67,
+      "rosRank": 63,
       "rosGp": 48.5
     },
     {
@@ -2540,7 +2540,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 1.8,
-      "rosRank": 74,
+      "rosRank": 75,
       "rosGp": 46.5
     },
     {
@@ -2573,7 +2573,7 @@
       "st": 1.0,
       "blk": 0.8,
       "to": 1.6,
-      "rosRank": 146,
+      "rosRank": 145,
       "rosGp": 46.5
     },
     {
@@ -2606,7 +2606,7 @@
       "st": 2.3,
       "blk": 0.8,
       "to": 1.0,
-      "rosRank": 71,
+      "rosRank": 68,
       "rosGp": 48.5
     },
     {
@@ -2639,7 +2639,7 @@
       "st": 0.7,
       "blk": 1.6,
       "to": 1.0,
-      "rosRank": 61,
+      "rosRank": 62,
       "rosGp": 47.5
     },
     {
@@ -2672,7 +2672,7 @@
       "st": 0.8,
       "blk": 0.3,
       "to": 2.3,
-      "rosRank": 70,
+      "rosRank": 76,
       "rosGp": 48.5
     },
     {
@@ -2738,7 +2738,7 @@
       "st": 0.8,
       "blk": 0.2,
       "to": 2.8,
-      "rosRank": 95,
+      "rosRank": 98,
       "rosGp": 47.5
     },
     {
@@ -2771,7 +2771,7 @@
       "st": 0.9,
       "blk": 1.5,
       "to": 1.5,
-      "rosRank": 92,
+      "rosRank": 90,
       "rosGp": 49.5
     },
     {
@@ -2804,7 +2804,7 @@
       "st": 0.5,
       "blk": 1.0,
       "to": 2.2,
-      "rosRank": 79,
+      "rosRank": 78,
       "rosGp": 48.5
     },
     {
@@ -2837,7 +2837,7 @@
       "st": 0.8,
       "blk": 0.6,
       "to": 1.6,
-      "rosRank": 56,
+      "rosRank": 57,
       "rosGp": 48.5
     },
     {
@@ -2870,7 +2870,7 @@
       "st": 0.8,
       "blk": 1.1,
       "to": 1.3,
-      "rosRank": 50,
+      "rosRank": 44,
       "rosGp": 47.5
     },
     {
@@ -2903,7 +2903,7 @@
       "st": 0.6,
       "blk": 1.0,
       "to": 1.1,
-      "rosRank": 73,
+      "rosRank": 70,
       "rosGp": 49.5
     },
     {
@@ -2936,7 +2936,7 @@
       "st": 1.0,
       "blk": 0.3,
       "to": 1.2,
-      "rosRank": 101,
+      "rosRank": 102,
       "rosGp": 48.5
     },
     {
@@ -2969,7 +2969,7 @@
       "st": 0.6,
       "blk": 0.2,
       "to": 3.0,
-      "rosRank": 42,
+      "rosRank": 39,
       "rosGp": 50.5
     },
     {
@@ -3002,7 +3002,7 @@
       "st": 1.0,
       "blk": 0.5,
       "to": 1.4,
-      "rosRank": 81,
+      "rosRank": 82,
       "rosGp": 48.5
     },
     {
@@ -3035,7 +3035,7 @@
       "st": 1.0,
       "blk": 0.3,
       "to": 0.8,
-      "rosRank": 143,
+      "rosRank": 144,
       "rosGp": 46.5
     },
     {
@@ -3167,7 +3167,7 @@
       "st": 0.5,
       "blk": 2.3,
       "to": 2.1,
-      "rosRank": 156,
+      "rosRank": 155,
       "rosGp": 41.6
     },
     {
@@ -3233,7 +3233,7 @@
       "st": 1.0,
       "blk": 0.8,
       "to": 3.0,
-      "rosRank": 122,
+      "rosRank": 124,
       "rosGp": 47.5
     },
     {
@@ -3266,7 +3266,7 @@
       "st": 0.8,
       "blk": 0.3,
       "to": 3.4,
-      "rosRank": 99,
+      "rosRank": 106,
       "rosGp": 50.5
     },
     {
@@ -3299,7 +3299,7 @@
       "st": 1.3,
       "blk": 0.5,
       "to": 2.2,
-      "rosRank": 87,
+      "rosRank": 86,
       "rosGp": 47.5
     },
     {
@@ -3332,7 +3332,7 @@
       "st": 0.5,
       "blk": 0.8,
       "to": 0.8,
-      "rosRank": 69,
+      "rosRank": 71,
       "rosGp": 48.5
     },
     {
@@ -3365,7 +3365,7 @@
       "st": 1.0,
       "blk": 0.1,
       "to": 3.5,
-      "rosRank": 98,
+      "rosRank": 92,
       "rosGp": 48.5
     },
     {
@@ -3398,7 +3398,7 @@
       "st": 1.3,
       "blk": 0.6,
       "to": 1.4,
-      "rosRank": 43,
+      "rosRank": 50,
       "rosGp": 48.5
     },
     {
@@ -3431,7 +3431,7 @@
       "st": 2.0,
       "blk": 1.0,
       "to": 2.0,
-      "rosRank": 232,
+      "rosRank": 240,
       "rosGp": 47.5
     },
     {
@@ -3464,7 +3464,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 3.8,
-      "rosRank": 78,
+      "rosRank": 79,
       "rosGp": 47.5
     },
     {
@@ -3497,7 +3497,7 @@
       "st": 1.2,
       "blk": 0.9,
       "to": 2.0,
-      "rosRank": 102,
+      "rosRank": 101,
       "rosGp": 45.5
     },
     {
@@ -3508,7 +3508,7 @@
       "status": null,
       "owner": "JANE DOE",
       "teamId": 4,
-      "slot": "BN",
+      "slot": "F",
       "isKeeper": false,
       "isAvailable": false,
       "availability": "JANE DOE",
@@ -3530,7 +3530,7 @@
       "st": 0.6,
       "blk": 0.6,
       "to": 2.9,
-      "rosRank": 106,
+      "rosRank": 107,
       "rosGp": 46.5
     },
     {
@@ -3563,7 +3563,7 @@
       "st": 0.8,
       "blk": 0.5,
       "to": 0.7,
-      "rosRank": 194,
+      "rosRank": 197,
       "rosGp": 46.5
     },
     {
@@ -3596,7 +3596,7 @@
       "st": 1.1,
       "blk": 0.5,
       "to": 1.3,
-      "rosRank": 139,
+      "rosRank": 136,
       "rosGp": 46.5
     },
     {
@@ -3629,7 +3629,7 @@
       "st": 1.5,
       "blk": 0.8,
       "to": 2.7,
-      "rosRank": 137,
+      "rosRank": 133,
       "rosGp": 49.5
     },
     {
@@ -3662,7 +3662,7 @@
       "st": 0.5,
       "blk": 0.9,
       "to": 1.5,
-      "rosRank": 62,
+      "rosRank": 54,
       "rosGp": 48.5
     },
     {
@@ -3728,7 +3728,7 @@
       "st": 0.8,
       "blk": 0.6,
       "to": 2.3,
-      "rosRank": 63,
+      "rosRank": 69,
       "rosGp": 49.5
     },
     {
@@ -3860,7 +3860,7 @@
       "st": 0.7,
       "blk": 0.8,
       "to": 1.4,
-      "rosRank": 97,
+      "rosRank": 94,
       "rosGp": 49.5
     },
     {
@@ -3893,7 +3893,7 @@
       "st": 1.5,
       "blk": 0.6,
       "to": 1.9,
-      "rosRank": 140,
+      "rosRank": 141,
       "rosGp": 46.5
     },
     {
@@ -3959,7 +3959,7 @@
       "st": 1.1,
       "blk": 0.6,
       "to": 1.3,
-      "rosRank": 129,
+      "rosRank": 131,
       "rosGp": 48.5
     },
     {
@@ -4058,7 +4058,7 @@
       "st": 1.4,
       "blk": 0.1,
       "to": 1.6,
-      "rosRank": 135,
+      "rosRank": 139,
       "rosGp": 48.5
     },
     {
@@ -4091,7 +4091,7 @@
       "st": 1.1,
       "blk": 0.5,
       "to": 3.7,
-      "rosRank": 114,
+      "rosRank": 118,
       "rosGp": 48.5
     },
     {
@@ -4157,7 +4157,7 @@
       "st": 2.0,
       "blk": 0.4,
       "to": 1.4,
-      "rosRank": 191,
+      "rosRank": 186,
       "rosGp": 50.5
     },
     {
@@ -4190,7 +4190,7 @@
       "st": 0.4,
       "blk": 1.8,
       "to": 1.7,
-      "rosRank": 176,
+      "rosRank": 184,
       "rosGp": 48.5
     },
     {
@@ -4223,8 +4223,8 @@
       "st": 1.3,
       "blk": 0.7,
       "to": 1.3,
-      "rosRank": null,
-      "rosGp": null
+      "rosRank": 250,
+      "rosGp": 20.8
     },
     {
       "player": "Naz Reid",
@@ -4256,7 +4256,7 @@
       "st": 1.0,
       "blk": 0.7,
       "to": 2.9,
-      "rosRank": 124,
+      "rosRank": 129,
       "rosGp": 49.5
     },
     {
@@ -4273,7 +4273,7 @@
       "availability": "FA",
       "rank": 129,
       "preRank": 151,
-      "pctRos": 24,
+      "pctRos": 23,
       "gp": 29,
       "mpg": "17:54",
       "fgm": 4.4,
@@ -4289,7 +4289,7 @@
       "st": 0.9,
       "blk": 0.3,
       "to": 1.4,
-      "rosRank": 199,
+      "rosRank": 198,
       "rosGp": 44.5
     },
     {
@@ -4322,7 +4322,7 @@
       "st": 0.7,
       "blk": 1.1,
       "to": 1.3,
-      "rosRank": 180,
+      "rosRank": 178,
       "rosGp": 46.5
     },
     {
@@ -4355,7 +4355,7 @@
       "st": 1.0,
       "blk": 0.3,
       "to": 0.6,
-      "rosRank": 126,
+      "rosRank": 128,
       "rosGp": 48.5
     },
     {
@@ -4421,7 +4421,7 @@
       "st": 0.8,
       "blk": 0.2,
       "to": 1.4,
-      "rosRank": 90,
+      "rosRank": 83,
       "rosGp": 48.5
     },
     {
@@ -4454,7 +4454,7 @@
       "st": 0.7,
       "blk": 0.1,
       "to": 1.5,
-      "rosRank": 117,
+      "rosRank": 120,
       "rosGp": 48.5
     },
     {
@@ -4487,7 +4487,7 @@
       "st": 1.1,
       "blk": 0.5,
       "to": 2.0,
-      "rosRank": 145,
+      "rosRank": 148,
       "rosGp": 49.5
     },
     {
@@ -4553,7 +4553,7 @@
       "st": 1.4,
       "blk": 0.3,
       "to": 0.9,
-      "rosRank": 116,
+      "rosRank": 122,
       "rosGp": 48.5
     },
     {
@@ -4619,7 +4619,7 @@
       "st": 1.3,
       "blk": 0.2,
       "to": 1.2,
-      "rosRank": 131,
+      "rosRank": 114,
       "rosGp": 50.5
     },
     {
@@ -4652,7 +4652,7 @@
       "st": 0.8,
       "blk": 0.2,
       "to": 3.7,
-      "rosRank": 75,
+      "rosRank": 73,
       "rosGp": 49.5
     },
     {
@@ -4685,7 +4685,7 @@
       "st": 0.8,
       "blk": 0.2,
       "to": 1.2,
-      "rosRank": 151,
+      "rosRank": 152,
       "rosGp": 49.5
     },
     {
@@ -4718,7 +4718,7 @@
       "st": 1.3,
       "blk": 0.3,
       "to": 2.3,
-      "rosRank": 160,
+      "rosRank": 162,
       "rosGp": 46.5
     },
     {
@@ -4751,7 +4751,7 @@
       "st": 0.8,
       "blk": 0.3,
       "to": 1.3,
-      "rosRank": 125,
+      "rosRank": 126,
       "rosGp": 48.5
     },
     {
@@ -4784,7 +4784,7 @@
       "st": 1.2,
       "blk": 0.2,
       "to": 1.5,
-      "rosRank": 107,
+      "rosRank": 110,
       "rosGp": 47.5
     },
     {
@@ -4817,7 +4817,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 1.5,
-      "rosRank": 174,
+      "rosRank": 175,
       "rosGp": 48.5
     },
     {
@@ -4850,7 +4850,7 @@
       "st": 0.6,
       "blk": 0.2,
       "to": 1.2,
-      "rosRank": 147,
+      "rosRank": 151,
       "rosGp": 49.5
     },
     {
@@ -4883,7 +4883,7 @@
       "st": 0.9,
       "blk": 0.4,
       "to": 2.5,
-      "rosRank": 155,
+      "rosRank": 157,
       "rosGp": 43.6
     },
     {
@@ -4916,7 +4916,7 @@
       "st": 1.6,
       "blk": 0.3,
       "to": 3.1,
-      "rosRank": 88,
+      "rosRank": 89,
       "rosGp": 49.5
     },
     {
@@ -4949,7 +4949,7 @@
       "st": 1.1,
       "blk": 0.8,
       "to": 1.0,
-      "rosRank": 166,
+      "rosRank": 165,
       "rosGp": 49.5
     },
     {
@@ -5015,7 +5015,7 @@
       "st": 0.8,
       "blk": 0.2,
       "to": 1.1,
-      "rosRank": 227,
+      "rosRank": 226,
       "rosGp": 48.4
     },
     {
@@ -5048,7 +5048,7 @@
       "st": 1.2,
       "blk": 0.2,
       "to": 0.6,
-      "rosRank": 195,
+      "rosRank": 194,
       "rosGp": 48.5
     },
     {
@@ -5081,7 +5081,7 @@
       "st": 1.2,
       "blk": 0.5,
       "to": 2.7,
-      "rosRank": 144,
+      "rosRank": 137,
       "rosGp": 46.5
     },
     {
@@ -5114,7 +5114,7 @@
       "st": 0.3,
       "blk": 1.2,
       "to": 1.2,
-      "rosRank": 84,
+      "rosRank": 85,
       "rosGp": 46.5
     },
     {
@@ -5147,7 +5147,7 @@
       "st": 1.2,
       "blk": 0.3,
       "to": 3.0,
-      "rosRank": 105,
+      "rosRank": 104,
       "rosGp": 46.5
     },
     {
@@ -5180,7 +5180,7 @@
       "st": 0.6,
       "blk": 0.1,
       "to": 1.7,
-      "rosRank": 168,
+      "rosRank": 164,
       "rosGp": 44.5
     },
     {
@@ -5213,7 +5213,7 @@
       "st": 0.9,
       "blk": 0.3,
       "to": 1.6,
-      "rosRank": 181,
+      "rosRank": 185,
       "rosGp": 43.6
     },
     {
@@ -5312,7 +5312,7 @@
       "st": 0.6,
       "blk": 0.9,
       "to": 1.5,
-      "rosRank": 165,
+      "rosRank": 163,
       "rosGp": 46.5
     },
     {
@@ -5378,7 +5378,7 @@
       "st": 0.9,
       "blk": 0.7,
       "to": 1.6,
-      "rosRank": 240,
+      "rosRank": 239,
       "rosGp": 48.5
     },
     {
@@ -5411,7 +5411,7 @@
       "st": 1.0,
       "blk": 0.5,
       "to": 2.5,
-      "rosRank": 149,
+      "rosRank": 153,
       "rosGp": 47.5
     },
     {
@@ -5444,7 +5444,7 @@
       "st": 0.4,
       "blk": 0.2,
       "to": 0.9,
-      "rosRank": 159,
+      "rosRank": 160,
       "rosGp": 48.5
     },
     {
@@ -5477,7 +5477,7 @@
       "st": 0.9,
       "blk": 1.3,
       "to": 1.5,
-      "rosRank": 110,
+      "rosRank": 105,
       "rosGp": 48.5
     },
     {
@@ -5543,7 +5543,7 @@
       "st": 1.0,
       "blk": 1.0,
       "to": 2.3,
-      "rosRank": 119,
+      "rosRank": 116,
       "rosGp": 46.5
     },
     {
@@ -5675,7 +5675,7 @@
       "st": 0.5,
       "blk": 0.5,
       "to": 3.2,
-      "rosRank": 133,
+      "rosRank": 132,
       "rosGp": 48.5
     },
     {
@@ -5708,7 +5708,7 @@
       "st": 0.2,
       "blk": 0.4,
       "to": 1.7,
-      "rosRank": 86,
+      "rosRank": 84,
       "rosGp": 48.5
     },
     {
@@ -5741,7 +5741,7 @@
       "st": 1.0,
       "blk": 0.1,
       "to": 1.8,
-      "rosRank": 132,
+      "rosRank": 140,
       "rosGp": 48.5
     },
     {
@@ -5807,7 +5807,7 @@
       "st": 0.2,
       "blk": 1.1,
       "to": 1.0,
-      "rosRank": 209,
+      "rosRank": 207,
       "rosGp": 46.5
     },
     {
@@ -5840,7 +5840,7 @@
       "st": 0.9,
       "blk": 0.2,
       "to": 0.6,
-      "rosRank": 198,
+      "rosRank": 201,
       "rosGp": 48.5
     },
     {
@@ -5873,7 +5873,7 @@
       "st": 1.0,
       "blk": 0.2,
       "to": 1.1,
-      "rosRank": 216,
+      "rosRank": 213,
       "rosGp": 48.5
     },
     {
@@ -5906,7 +5906,7 @@
       "st": 0.4,
       "blk": 1.2,
       "to": 0.9,
-      "rosRank": 219,
+      "rosRank": 221,
       "rosGp": 49.5
     },
     {
@@ -5939,7 +5939,7 @@
       "st": 1.1,
       "blk": 0.8,
       "to": 1.0,
-      "rosRank": 187,
+      "rosRank": 189,
       "rosGp": 49.5
     },
     {
@@ -5972,7 +5972,7 @@
       "st": 0.6,
       "blk": 0.3,
       "to": 1.4,
-      "rosRank": 237,
+      "rosRank": 236,
       "rosGp": 47.5
     },
     {
@@ -6005,7 +6005,7 @@
       "st": 1.3,
       "blk": 0.3,
       "to": 2.4,
-      "rosRank": 123,
+      "rosRank": 117,
       "rosGp": 47.5
     },
     {
@@ -6038,7 +6038,7 @@
       "st": 0.7,
       "blk": 0.5,
       "to": 2.9,
-      "rosRank": 83,
+      "rosRank": 96,
       "rosGp": 49.5
     },
     {
@@ -6055,7 +6055,7 @@
       "availability": "FA",
       "rank": 183,
       "preRank": 232,
-      "pctRos": 12,
+      "pctRos": 11,
       "gp": 30,
       "mpg": "25:52",
       "fgm": 3.3,
@@ -6104,7 +6104,7 @@
       "st": 1.6,
       "blk": 0.1,
       "to": 1.5,
-      "rosRank": 183,
+      "rosRank": 190,
       "rosGp": 50.5
     },
     {
@@ -6137,7 +6137,7 @@
       "st": 0.4,
       "blk": 0.8,
       "to": 0.9,
-      "rosRank": 152,
+      "rosRank": 146,
       "rosGp": 48.5
     },
     {
@@ -6170,7 +6170,7 @@
       "st": 0.6,
       "blk": 0.1,
       "to": 1.8,
-      "rosRank": 153,
+      "rosRank": 149,
       "rosGp": 44.5
     },
     {
@@ -6203,7 +6203,7 @@
       "st": 0.7,
       "blk": 0.1,
       "to": 0.9,
-      "rosRank": 148,
+      "rosRank": 147,
       "rosGp": 47.5
     },
     {
@@ -6236,7 +6236,7 @@
       "st": 0.7,
       "blk": 0.2,
       "to": 0.5,
-      "rosRank": 178,
+      "rosRank": 181,
       "rosGp": 48.5
     },
     {
@@ -6335,7 +6335,7 @@
       "st": 1.1,
       "blk": 0.2,
       "to": 0.9,
-      "rosRank": 136,
+      "rosRank": 135,
       "rosGp": 48.5
     },
     {
@@ -6401,7 +6401,7 @@
       "st": 0.9,
       "blk": 0.1,
       "to": 2.5,
-      "rosRank": 163,
+      "rosRank": 168,
       "rosGp": 48.5
     },
     {
@@ -6451,7 +6451,7 @@
       "availability": "Safe Chess",
       "rank": 195,
       "preRank": 215,
-      "pctRos": 25,
+      "pctRos": 24,
       "gp": 28,
       "mpg": "24:38",
       "fgm": 3.9,
@@ -6467,7 +6467,7 @@
       "st": 1.0,
       "blk": 0.8,
       "to": 1.1,
-      "rosRank": 170,
+      "rosRank": 180,
       "rosGp": 50.5
     },
     {
@@ -6533,7 +6533,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 2.4,
-      "rosRank": 162,
+      "rosRank": 159,
       "rosGp": 48.5
     },
     {
@@ -6566,7 +6566,7 @@
       "st": 0.4,
       "blk": 1.0,
       "to": 1.2,
-      "rosRank": 200,
+      "rosRank": 199,
       "rosGp": 48.5
     },
     {
@@ -6599,7 +6599,7 @@
       "st": 0.7,
       "blk": 0.1,
       "to": 0.6,
-      "rosRank": 157,
+      "rosRank": 156,
       "rosGp": 46.5
     },
     {
@@ -6632,7 +6632,7 @@
       "st": 0.7,
       "blk": 0.2,
       "to": 1.9,
-      "rosRank": 186,
+      "rosRank": 187,
       "rosGp": 48.5
     },
     {
@@ -6665,7 +6665,7 @@
       "st": 0.6,
       "blk": 0.2,
       "to": 1.6,
-      "rosRank": 141,
+      "rosRank": 143,
       "rosGp": 49.5
     },
     {
@@ -6731,7 +6731,7 @@
       "st": 0.5,
       "blk": 0.4,
       "to": 1.4,
-      "rosRank": 184,
+      "rosRank": 182,
       "rosGp": 48.5
     },
     {
@@ -6748,7 +6748,7 @@
       "availability": "FA",
       "rank": 204,
       "preRank": 280,
-      "pctRos": 11,
+      "pctRos": 10,
       "gp": 33,
       "mpg": "23:25",
       "fgm": 3.2,
@@ -6764,7 +6764,7 @@
       "st": 0.7,
       "blk": 0.3,
       "to": 0.5,
-      "rosRank": 221,
+      "rosRank": 222,
       "rosGp": 48.5
     },
     {
@@ -6797,7 +6797,7 @@
       "st": 0.9,
       "blk": 0.6,
       "to": 1.2,
-      "rosRank": 96,
+      "rosRank": 97,
       "rosGp": 50.5
     },
     {
@@ -6896,7 +6896,7 @@
       "st": 0.7,
       "blk": 0.1,
       "to": 1.3,
-      "rosRank": 226,
+      "rosRank": 220,
       "rosGp": 50.5
     },
     {
@@ -6995,7 +6995,7 @@
       "st": 1.1,
       "blk": 0.3,
       "to": 1.3,
-      "rosRank": 190,
+      "rosRank": 179,
       "rosGp": 48.5
     },
     {
@@ -7061,7 +7061,7 @@
       "st": 0.8,
       "blk": 0.0,
       "to": 1.2,
-      "rosRank": 128,
+      "rosRank": 125,
       "rosGp": 49.5
     },
     {
@@ -7127,7 +7127,7 @@
       "st": 0.6,
       "blk": 0.2,
       "to": 1.3,
-      "rosRank": 243,
+      "rosRank": 244,
       "rosGp": 48.5
     },
     {
@@ -7160,7 +7160,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 1.8,
-      "rosRank": 182,
+      "rosRank": 183,
       "rosGp": 49.5
     },
     {
@@ -7193,7 +7193,7 @@
       "st": 0.9,
       "blk": 0.3,
       "to": 0.5,
-      "rosRank": 201,
+      "rosRank": 200,
       "rosGp": 47.5
     },
     {
@@ -7243,7 +7243,7 @@
       "availability": "FA",
       "rank": 219,
       "preRank": 180,
-      "pctRos": 20,
+      "pctRos": 19,
       "gp": 33,
       "mpg": "19:52",
       "fgm": 2.9,
@@ -7325,7 +7325,7 @@
       "st": 0.9,
       "blk": 0.8,
       "to": 0.7,
-      "rosRank": 214,
+      "rosRank": 216,
       "rosGp": 47.5
     },
     {
@@ -7391,7 +7391,7 @@
       "st": 0.8,
       "blk": 0.8,
       "to": 1.8,
-      "rosRank": 89,
+      "rosRank": 88,
       "rosGp": 47.5
     },
     {
@@ -7556,7 +7556,7 @@
       "st": 0.5,
       "blk": 0.3,
       "to": 2.5,
-      "rosRank": 197,
+      "rosRank": 196,
       "rosGp": 49.0
     },
     {
@@ -7655,7 +7655,7 @@
       "st": 0.7,
       "blk": 0.3,
       "to": 0.3,
-      "rosRank": 238,
+      "rosRank": 237,
       "rosGp": 42.6
     },
     {
@@ -7787,7 +7787,7 @@
       "st": 0.6,
       "blk": 0.4,
       "to": 0.7,
-      "rosRank": 205,
+      "rosRank": 206,
       "rosGp": 48.5
     },
     {
@@ -7853,7 +7853,7 @@
       "st": 0.9,
       "blk": 0.2,
       "to": 1.8,
-      "rosRank": 206,
+      "rosRank": 205,
       "rosGp": 48.5
     },
     {
@@ -7886,7 +7886,7 @@
       "st": 0.8,
       "blk": 0.3,
       "to": 2.2,
-      "rosRank": 179,
+      "rosRank": 174,
       "rosGp": 48.5
     },
     {
@@ -7952,7 +7952,7 @@
       "st": 0.4,
       "blk": 0.6,
       "to": 0.7,
-      "rosRank": 245,
+      "rosRank": 246,
       "rosGp": 48.5
     },
     {
@@ -8084,7 +8084,7 @@
       "st": 0.9,
       "blk": 0.7,
       "to": 2.6,
-      "rosRank": 239,
+      "rosRank": 238,
       "rosGp": 45.5
     },
     {
@@ -8117,7 +8117,7 @@
       "st": 0.8,
       "blk": 0.3,
       "to": 0.8,
-      "rosRank": 189,
+      "rosRank": 191,
       "rosGp": 48.5
     },
     {
@@ -8282,7 +8282,7 @@
       "st": 0.7,
       "blk": 0.4,
       "to": 1.6,
-      "rosRank": 217,
+      "rosRank": 219,
       "rosGp": 46.5
     },
     {
@@ -8315,7 +8315,7 @@
       "st": 0.7,
       "blk": 0.5,
       "to": 0.7,
-      "rosRank": 222,
+      "rosRank": 223,
       "rosGp": 48.5
     },
     {
@@ -8348,7 +8348,7 @@
       "st": 0.9,
       "blk": 1.0,
       "to": 0.8,
-      "rosRank": 213,
+      "rosRank": 214,
       "rosGp": 48.5
     },
     {
@@ -8431,7 +8431,7 @@
       "availability": "會長Jason🔩",
       "rank": 255,
       "preRank": 196,
-      "pctRos": 23,
+      "pctRos": 24,
       "gp": 31,
       "mpg": "21:46",
       "fgm": 3.0,
@@ -8513,7 +8513,7 @@
       "st": 0.4,
       "blk": 1.1,
       "to": 0.7,
-      "rosRank": 224,
+      "rosRank": 228,
       "rosGp": 46.5
     },
     {
@@ -8546,7 +8546,7 @@
       "st": 0.8,
       "blk": 0.1,
       "to": 1.0,
-      "rosRank": 175,
+      "rosRank": 170,
       "rosGp": 48.5
     },
     {
@@ -8579,8 +8579,8 @@
       "st": 0.7,
       "blk": 0.4,
       "to": 0.4,
-      "rosRank": 250,
-      "rosGp": 48.5
+      "rosRank": null,
+      "rosGp": null
     },
     {
       "player": "DeMar DeRozan",
@@ -8777,7 +8777,7 @@
       "st": 0.4,
       "blk": 0.9,
       "to": 0.6,
-      "rosRank": 228,
+      "rosRank": 227,
       "rosGp": 47.5
     },
     {
@@ -8810,7 +8810,7 @@
       "st": 0.6,
       "blk": 0.2,
       "to": 0.4,
-      "rosRank": 244,
+      "rosRank": 242,
       "rosGp": 48.5
     },
     {
@@ -8942,7 +8942,7 @@
       "st": 0.5,
       "blk": 1.0,
       "to": 0.5,
-      "rosRank": 196,
+      "rosRank": 195,
       "rosGp": 47.5
     },
     {
@@ -8975,7 +8975,7 @@
       "st": 0.7,
       "blk": 0.1,
       "to": 0.9,
-      "rosRank": 242,
+      "rosRank": 243,
       "rosGp": 49.5
     },
     {
@@ -9074,7 +9074,7 @@
       "st": 0.3,
       "blk": 0.4,
       "to": 0.5,
-      "rosRank": 185,
+      "rosRank": 176,
       "rosGp": 49.5
     },
     {
@@ -9272,7 +9272,7 @@
       "st": 0.2,
       "blk": 0.5,
       "to": 0.3,
-      "rosRank": 247,
+      "rosRank": 245,
       "rosGp": 46.5
     },
     {
@@ -9338,7 +9338,7 @@
       "st": 0.3,
       "blk": 0.5,
       "to": 0.3,
-      "rosRank": 230,
+      "rosRank": 231,
       "rosGp": 50.5
     },
     {
@@ -9437,7 +9437,7 @@
       "st": 0.6,
       "blk": 1.0,
       "to": 1.3,
-      "rosRank": 235,
+      "rosRank": 230,
       "rosGp": 47.5
     },
     {
@@ -9734,7 +9734,7 @@
       "st": 0.7,
       "blk": 0.7,
       "to": 1.3,
-      "rosRank": 220,
+      "rosRank": 217,
       "rosGp": 48.5
     },
     {
@@ -10130,7 +10130,7 @@
       "st": 1.3,
       "blk": 0.4,
       "to": 1.2,
-      "rosRank": 223,
+      "rosRank": 224,
       "rosGp": 45.5
     },
     {
@@ -10394,7 +10394,7 @@
       "st": 0.3,
       "blk": 0.0,
       "to": 0.5,
-      "rosRank": 231,
+      "rosRank": 233,
       "rosGp": 48.5
     },
     {
@@ -10493,7 +10493,7 @@
       "st": 0.5,
       "blk": 0.1,
       "to": 1.4,
-      "rosRank": 246,
+      "rosRank": 247,
       "rosGp": 50.5
     },
     {
@@ -10955,7 +10955,7 @@
       "st": 0.5,
       "blk": 0.2,
       "to": 0.5,
-      "rosRank": 236,
+      "rosRank": 235,
       "rosGp": 47.5
     },
     {
@@ -12110,7 +12110,7 @@
       "st": 0.3,
       "blk": 0.6,
       "to": 0.7,
-      "rosRank": 207,
+      "rosRank": 210,
       "rosGp": 47.5
     },
     {
@@ -16631,7 +16631,7 @@
       "st": 0.0,
       "blk": 0.0,
       "to": 2.0,
-      "rosRank": 85,
+      "rosRank": 87,
       "rosGp": 44.5
     },
     {
@@ -20525,7 +20525,7 @@
       "st": null,
       "blk": null,
       "to": null,
-      "rosRank": 233,
+      "rosRank": 232,
       "rosGp": 40.6
     },
     {
@@ -23627,7 +23627,7 @@
       "st": null,
       "blk": null,
       "to": null,
-      "rosRank": 118,
+      "rosRank": 121,
       "rosGp": 41.6
     },
     {
@@ -23767,7 +23767,7 @@
       "yahooId": "10078",
       "nbaTeam": "WAS",
       "positions": "C",
-      "status": "O",
+      "status": "NA",
       "owner": "FA",
       "teamId": null,
       "slot": "FA",
@@ -23990,7 +23990,7 @@
       "st": null,
       "blk": null,
       "to": null,
-      "rosRank": 210,
+      "rosRank": 209,
       "rosGp": 48.5
     },
     {
