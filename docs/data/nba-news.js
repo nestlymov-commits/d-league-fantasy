@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-01 09:32 (TST)",
+  "updatedAt": "2027-01-01 11:00 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -12,11 +12,11 @@ window.__DLEAGUE_NEWS__ = {
   "items": [
     {
       "source": "CBS Sports",
-      "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-      "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
-      "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
-      "publishedAt": "01/01 08:54",
-      "ts": 1798764896.0,
+      "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+      "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
+      "publishedAt": "01/01 10:25",
+      "ts": 1798770352.0,
       "category": "transaction",
       "matchedPlayers": [
         {
@@ -35,11 +35,11 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "CBS Sports",
-      "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
-      "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
-      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
-      "publishedAt": "01/01 08:51",
-      "ts": 1798764704.0,
+      "title": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
+      "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
+      "publishedAt": "01/01 08:54",
+      "ts": 1798764896.0,
       "category": "transaction",
       "matchedPlayers": [
         {
@@ -315,6 +315,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Zach LaVine: Pours in game-high 29 points Thursday",
+      "summary": "LaVine posted 29 points (11-16 FG, 3-7 3Pt, 4-4 FT), six rebounds, one assist and one steal across 36 minutes during Thursday's 129-105 loss to the Nets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
+      "publishedAt": "12/31 13:57",
+      "ts": 1798696620.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Zach LaVine",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Dejounte Murray: Ruled out versus Knicks",
       "summary": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
@@ -381,24 +399,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Aday Mara: Starting versus Heat",
-      "summary": "Mara will start Thursday's game against Miami, Clemente Almanza of USA Today reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aday-mara-6932",
-      "publishedAt": "12/31 12:45",
-      "ts": 1798692300.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Aday Mara",
-          "status": "rostered",
-          "teamId": 5,
-          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
