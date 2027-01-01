@@ -10538,7 +10538,14 @@
         try {
           const ext = await fetchExternalLeague(urlLeagueId, false);
           data = ext.data;
-          cacheInfo = { cached: Boolean(ext.cached), cacheAgeSec: ext.cacheAgeSec || 0 };
+          cacheInfo = {
+            cached: Boolean(ext.cached),
+            cacheAgeSec: ext.cacheAgeSec || 0,
+            ttlSec: ext.ttlSec || 900,
+            isGameHours: Boolean(ext.isGameHours),
+            refreshCooldownSec: ext.refreshCooldownSec || 0,
+            fetchedAtMs: Date.now(),
+          };
         } catch (extErr) {
           loadedLeagueId = UNIVERSAL_LEAGUE_ID;
           data = buildUniversalNbaLeagueData();
