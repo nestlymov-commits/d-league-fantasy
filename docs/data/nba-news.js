@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 13:53 (TST)",
+  "updatedAt": "2027-01-02 15:10 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -157,6 +157,24 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Paul George: Arm feels 'fine'",
+      "summary": "George stated his arm feels \"fine\" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
+      "publishedAt": "01/01 18:01",
+      "ts": 1798797660.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Paul George",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Lauri Markkanen: Connects on three triples in loss",
       "summary": "Markkanen recorded 12 points (4-13 FG, 3-11 3Pt, 1-1 FT), two assists, two rebounds and one steal over 34 minutes during Utah's 121-107 loss to Boston on Friday. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
@@ -223,24 +241,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 3,
           "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "LeBron James: Tallies back-to-back triple-doubles",
-      "summary": "James recorded 17 points (6-16 FG, 1-5 3Pt, 4-4 FT), 11 rebounds and 11 assists across 37 minutes during Friday's 113-100 win over Milwaukee. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
-      "publishedAt": "01/01 15:47",
-      "ts": 1798789620.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "LeBron James",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
