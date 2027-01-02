@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 21:54 (TST)",
+  "updatedAt": "2027-01-02 22:47 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -106,15 +106,69 @@
     },
     {
       "source": "Rotowire",
-      "title": "AJ Dybantsa: Leads Washington with 23 points",
-      "summary": "Dybantsa amassed 23 points (6-12 FG, 0-3 3Pt, 11-12 FT), eight rebounds, four assists and one steal over 36 minutes during Friday's 120-101 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
-      "publishedAt": "01/02 13:40",
-      "ts": 1798868400.0,
+      "title": "Desmond Bane: Scores 20 despite poor shooting",
+      "summary": "Bane closed with 20 points (6-16 FG, 1-9 3Pt, 7-9 FT), seven rebounds and three assists in 31 minutes during Friday's 119-104 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
+      "publishedAt": "01/02 14:38",
+      "ts": 1798871880.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "AJ Dybantsa",
+          "player": "Desmond Bane",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Jalen Suggs: Shooting struggles continue",
+      "summary": "Suggs totaled 12 points (3-9 FG, 2-4 3Pt, 4-4 FT), four rebounds and six assists over 24 minutes during Friday's 119-104 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
+      "publishedAt": "01/02 14:30",
+      "ts": 1798871400.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jalen Suggs",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Immanuel Quickley: Strong showing in return",
+      "summary": "Quickley chipped in 19 points (5-13 FG, 3-9 3Pt, 6-6 FT), three rebounds, eight assists and three steals in 29 minutes during Friday's 130-95 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
+      "publishedAt": "01/02 14:13",
+      "ts": 1798870380.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Immanuel Quickley",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "RJ Barrett: Continues impressive scoring stretch",
+      "summary": "Barrett contributed 25 points (9-16 FG, 1-4 3Pt, 6-9 FT), five rebounds and five assists in 26 minutes during Friday's 130-95 victory over the Clippers. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/rj-barrett-4767",
+      "publishedAt": "01/02 14:07",
+      "ts": 1798870020.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "RJ Barrett",
           "status": "rostered",
           "teamId": 4,
           "teamName": "JANE DOE"
@@ -124,36 +178,18 @@
     },
     {
       "source": "Rotowire",
-      "title": "Trae Young: Shooting woes continue in loss",
-      "summary": "Young registered 14 points (5-15 FG, 1-9 3Pt, 3-3 FT), three rebounds, eight assists and two steals in 33 minutes during Friday's 120-101 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/trae-young-4369",
-      "publishedAt": "01/02 13:30",
-      "ts": 1798867800.0,
+      "title": "Brandon Ingram: Struggles in blowout loss",
+      "summary": "Ingram ended with eight points (4-8 FG, 0-1 3Pt, 0-1 FT), two rebounds and one steal across 21 minutes during Friday's 130-95 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
+      "publishedAt": "01/02 14:01",
+      "ts": 1798869660.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Trae Young",
+          "player": "Brandon Ingram",
           "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Victor Wembanyama: Posts double-double in limited minutes",
-      "summary": "Wembanyama amassed 24 points (9-19 FG, 1-6 3Pt, 5-5 FT), 10 rebounds, one assist, two blocks and two steals in 28 minutes during Friday's 120-101 victory over the Wizards. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
-      "publishedAt": "01/02 13:15",
-      "ts": 1798866900.0,
-      "category": "lineup",
-      "matchedPlayers": [
-        {
-          "player": "Victor Wembanyama",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -299,42 +335,6 @@
           "status": "rostered",
           "teamId": 10,
           "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Paul George: Arm feels 'fine'",
-      "summary": "George stated his arm feels \"fine\" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
-      "publishedAt": "01/01 18:01",
-      "ts": 1798797660.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Paul George",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Lauri Markkanen: Connects on three triples in loss",
-      "summary": "Markkanen recorded 12 points (4-13 FG, 3-11 3Pt, 1-1 FT), two assists, two rebounds and one steal over 34 minutes during Utah's 121-107 loss to Boston on Friday. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
-      "publishedAt": "01/01 17:49",
-      "ts": 1798796940.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Lauri Markkanen",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
         }
       ],
       "scope": "rostered"
