@@ -226,17 +226,38 @@ def collect_workflows() -> dict[str, Any]:
     }
 
 
+def _line_indicates_monthly_failure(line: str) -> bool:
+    if re.search(r"(?:⚠️|❌)", line):
+        return True
+    cleaned_budget = re.sub(r"\b(?:0|NO|NOT)\s+OVER\s+BUDGET\b", "", line, flags=re.IGNORECASE)
+    if re.search(r"\bOVER\s+BUDGET\b", cleaned_budget, re.IGNORECASE):
+        return True
+    cleaned = re.sub(
+        r"\b(?:0\s+FAIL(?:S|ED|URES?)?|FAIL(?:S|ED|URES?)?\s*[:=]\s*0|NO\s+FAIL(?:S|ED|URES?)?)\b",
+        "",
+        line,
+        flags=re.IGNORECASE,
+    )
+    return bool(re.search(r"(?:^|[\s（(\[:：*|`、；;])FAIL(?:ED)?(?:$|[\s）)\],.*:：|;`。！!])", cleaned, re.IGNORECASE))
+
+
 def collect_monthly_health() -> dict[str, Any]:
     report_path = ROOT / "reports" / "monthly-health.md"
     if not report_path.is_file():
         return {"present": False, "ok": True, "summary": "reports/monthly-health.md 尚未產出（每月 1 號執行）"}
     text = report_path.read_text(encoding="utf-8", errors="ignore")
-    over_budget = "OVER BUDGET" in text or "FAIL" in text
+    lines = text.splitlines()
+    over_budget = any(_line_indicates_monthly_failure(ln) for ln in lines)
     budget_line = ""
-    for line in text.splitlines():
-        if "Gzip 體積" in line or "Owen" in line:
+    for line in lines:
+        if "Gzip 體積" in line:
             budget_line = line.strip()
             break
+    if not budget_line:
+        for line in lines:
+            if "Owen" in line and not line.lstrip().startswith("#"):
+                budget_line = line.strip()
+                break
     return {
         "present": True,
         "ok": not over_budget,
