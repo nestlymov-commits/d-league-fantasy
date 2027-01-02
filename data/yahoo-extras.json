@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 21:10 (TST)",
+  "updatedAt": "2027-01-02 23:50 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -264,6 +264,20 @@
     }
   ],
   "waiverWire": [
+    {
+      "player": "Jalen Smith",
+      "yahooId": "6402",
+      "nbaTeam": "CHI",
+      "positions": "PF,C",
+      "status": "O",
+      "clearDate": "W (Jan 4)",
+      "rank": 58,
+      "preRank": 81,
+      "pctRos": 57,
+      "pts": 12.8,
+      "reb": 7.5,
+      "ast": 2.4
+    },
     {
       "player": "Klay Thompson",
       "yahooId": "4892",
