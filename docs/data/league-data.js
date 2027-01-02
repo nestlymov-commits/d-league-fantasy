@@ -9,10 +9,10 @@ window.__DLEAGUE_DATA__ = {
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-02 07:30 (TST)",
+    "lastUpdated": "2027-01-02 08:01 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-02 07:30 (TST)",
-    "matchupsUpdatedAt": "2027-01-02 07:30 (TST)"
+    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-02 08:01 (TST)",
+    "matchupsUpdatedAt": "2027-01-02 08:01 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -7497,7 +7497,7 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=10&mid1=1&mid2=6",
       "tag": "Week 10",
-      "headline": "#5 會長Jason🔩 對決 #10 MARS｜目前比數 6-3（得分 435 vs 296）。",
+      "headline": "#5 會長Jason🔩 對決 #10 MARS｜目前比數 6-3（得分 438 vs 307）。",
       "liveStatsA": {
         "fgm": 0,
         "fga": 0,
@@ -7505,8 +7505,8 @@ window.__DLEAGUE_DATA__ = {
         "ftm": 0,
         "fta": 0,
         "ftPct": 0.779,
-        "tpm": 46,
-        "pts": 435,
+        "tpm": 47,
+        "pts": 438,
         "reb": 132,
         "ast": 101,
         "st": 37,
@@ -7516,17 +7516,17 @@ window.__DLEAGUE_DATA__ = {
       "liveStatsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.495,
+        "fgPct": 0.491,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.857,
-        "tpm": 34,
-        "pts": 296,
-        "reb": 97,
-        "ast": 68,
-        "st": 12,
+        "ftPct": 0.861,
+        "tpm": 35,
+        "pts": 307,
+        "reb": 99,
+        "ast": 71,
+        "st": 13,
         "blk": 15,
-        "to": 36
+        "to": 37
       }
     },
     {
@@ -7543,7 +7543,7 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=10&mid1=2&mid2=4",
       "tag": "Week 10",
-      "headline": "#4 Ball don’t lie 對決 #1 JANE DOE｜目前比數 6-3（得分 377 vs 442）。",
+      "headline": "#4 Ball don’t lie 對決 #1 JANE DOE｜目前比數 6-3（得分 377 vs 448）。",
       "liveStatsA": {
         "fgm": 0,
         "fga": 0,
@@ -7562,17 +7562,17 @@ window.__DLEAGUE_DATA__ = {
       "liveStatsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.502,
+        "fgPct": 0.503,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.706,
+        "ftPct": 0.712,
         "tpm": 51,
-        "pts": 442,
-        "reb": 132,
-        "ast": 86,
-        "st": 22,
+        "pts": 448,
+        "reb": 134,
+        "ast": 87,
+        "st": 24,
         "blk": 11,
-        "to": 39
+        "to": 40
       }
     },
     {
@@ -7589,7 +7589,7 @@ window.__DLEAGUE_DATA__ = {
       "gamesRemB": 0,
       "matchupUrl": "https://basketball.fantasysports.yahoo.com/nba/1116/matchup?week=10&mid1=3&mid2=12",
       "tag": "Week 10",
-      "headline": "#11 Booker能吧 對決 #3 鵝城縣長馬邦德｜目前比數 4-5（得分 346 vs 380）。",
+      "headline": "#11 Booker能吧 對決 #3 鵝城縣長馬邦德｜目前比數 4-5（得分 346 vs 388）。",
       "liveStatsA": {
         "fgm": 0,
         "fga": 0,
@@ -7608,14 +7608,14 @@ window.__DLEAGUE_DATA__ = {
       "liveStatsB": {
         "fgm": 0,
         "fga": 0,
-        "fgPct": 0.443,
+        "fgPct": 0.447,
         "ftm": 0,
         "fta": 0,
-        "ftPct": 0.827,
+        "ftPct": 0.831,
         "tpm": 43,
-        "pts": 380,
-        "reb": 120,
-        "ast": 94,
+        "pts": 388,
+        "reb": 123,
+        "ast": 97,
         "st": 15,
         "blk": 17,
         "to": 48
