@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 09:24 (TST)",
+  "updatedAt": "2027-01-02 12:05 (TST)",
   "source": "Yahoo Fantasy Public /research (Platform-Wide)",
   "hotAdds": [
     {
@@ -10,8 +10,8 @@
       "status": null,
       "pctRos": 19,
       "pctStart": 18,
-      "adds": 9194,
-      "total": 9274
+      "adds": 9423,
+      "total": 9551
     },
     {
       "player": "Y. Konan Niederhäuser",
@@ -21,8 +21,8 @@
       "status": null,
       "pctRos": 8,
       "pctStart": 7,
-      "adds": 5101,
-      "total": 5156
+      "adds": 5170,
+      "total": 5253
     },
     {
       "player": "Zaccharie Risacher",
@@ -32,8 +32,8 @@
       "status": null,
       "pctRos": 22,
       "pctStart": 21,
-      "adds": 4999,
-      "total": 5078
+      "adds": 5142,
+      "total": 5231
     },
     {
       "player": "Kevin Porter Jr.",
@@ -43,8 +43,8 @@
       "status": null,
       "pctRos": 32,
       "pctStart": 28,
-      "adds": 4869,
-      "total": 5015
+      "adds": 5142,
+      "total": 5296
     },
     {
       "player": "Reed Sheppard",
@@ -52,56 +52,56 @@
       "nbaTeam": "HOU",
       "positions": "PG,SG",
       "status": null,
-      "pctRos": 27,
+      "pctRos": 26,
       "pctStart": 24,
-      "adds": 3836,
-      "total": 4422
+      "adds": 3919,
+      "total": 4622
     }
   ],
   "tradeMarket": [
     {
-      "sideA": "Cam Spencer MEM - PG,SG",
-      "sideB": "Amen Thompson HOU - PG,SG,SF",
+      "sideA": "Julian Strawther DEN - SG,SF",
+      "sideB": "Kris Dunn DEN - PG,SG",
       "date": "Jan 1",
       "playerIds": [
-        "10327",
-        "10108"
+        "10112",
+        "5636"
       ]
     },
     {
-      "sideA": "Ty Jerome MEM - PG,SG 4th Round Pick",
-      "sideB": "Ayo Dosunmu MIN - PG,SG 10th Round Pick",
+      "sideA": "Precious Achiuwa SAC - PF,C",
+      "sideB": "Brandon Williams GSW - PG",
       "date": "Jan 1",
       "playerIds": [
-        "6212",
-        "6580"
+        "6412",
+        "6679"
       ]
     },
     {
-      "sideA": "Yaxel Lendeborg GSW - SF,PF",
-      "sideB": "James Harden CLE - PG,SG",
+      "sideA": "Caleb Martin DAL - SF,PF",
+      "sideB": "Kelly Oubre Jr. IND - SF,PF",
       "date": "Jan 1",
       "playerIds": [
-        "10571",
-        "4563"
+        "6275",
+        "5475"
       ]
     },
     {
-      "sideA": "Moussa Diabaté CHA - PF,C",
-      "sideB": "Isaiah Hartenstein OKC - PF,C",
+      "sideA": "Anthony Davis GSW - PF,C 8th Round Pick",
+      "sideB": "Deni Avdija POR - SG,SF,PF 5th Round Pick",
       "date": "Jan 1",
       "playerIds": [
-        "6733",
-        "5856"
+        "5007",
+        "6401"
       ]
     },
     {
-      "sideA": "Lauri Markkanen UTA - SF,PF",
-      "sideB": "Donovan Mitchell CLE - PG,SG",
+      "sideA": "Cedric Coward MEM - SG,SF",
+      "sideB": "Jalen Brunson NYK - PG",
       "date": "Jan 1",
       "playerIds": [
-        "5769",
-        "5826"
+        "10465",
+        "6044"
       ]
     }
   ],
@@ -143,7 +143,7 @@
       "yahooId": "4612",
       "nbaTeam": "GSW",
       "positions": "PG",
-      "status": "Q",
+      "status": "P",
       "pct": 14.4
     }
   ]

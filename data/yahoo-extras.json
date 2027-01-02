@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 09:24 (TST)",
+  "updatedAt": "2027-01-02 12:05 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -275,6 +275,13 @@
       "teamId": 10,
       "teamName": "結束バンド",
       "outInStarter": [
+        {
+          "slot": "PG",
+          "player": "Kris Dunn",
+          "yahooId": "5636",
+          "nbaTeam": "DEN",
+          "status": "O"
+        },
         {
           "slot": "G",
           "player": "Ryan Rollins",

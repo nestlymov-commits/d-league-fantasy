@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 09:24 (TST)",
+  "updatedAt": "2027-01-02 12:05 (TST)",
   "source": "Yahoo Fantasy Public Pages (FA + Waivers)",
   "count": 75,
   "players": [
@@ -172,7 +172,7 @@
       "status": null,
       "availability": "FA",
       "rank": 137,
-      "pctRos": 27,
+      "pctRos": 26,
       "fgm": 3.3,
       "fga": 8.0,
       "fgPct": 0.407,
@@ -1253,7 +1253,7 @@
       "status": null,
       "availability": "FA",
       "rank": 224,
-      "pctRos": 15,
+      "pctRos": 14,
       "fgm": 3.4,
       "fga": 9.4,
       "fgPct": 0.36,
@@ -1667,7 +1667,7 @@
       "status": "O",
       "availability": "FA",
       "rank": 244,
-      "pctRos": 19,
+      "pctRos": 18,
       "fgm": 1.6,
       "fga": 4.1,
       "fgPct": 0.388,
