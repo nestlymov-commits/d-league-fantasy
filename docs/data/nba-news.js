@@ -1,13 +1,13 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 23:51 (TST)",
+  "updatedAt": "2027-01-03 00:49 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
-  "totalItems": 42,
-  "rosteredHits": 31,
+  "totalItems": 43,
+  "rosteredHits": 32,
   "faHits": 7,
   "items": [
     {
@@ -888,6 +888,24 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "CBS Sports",
+      "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
+      "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
+      "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/",
+      "publishedAt": "12/30 02:02",
+      "ts": 1798567347.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Damian Lillard",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
