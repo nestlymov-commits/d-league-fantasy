@@ -10492,7 +10492,7 @@
               <li><strong>找 League ID</strong>：打開 Yahoo 聯盟首頁，網址 <code>/nba/<strong>123456</strong></code> 最後那串純數字就是 ID。</li>
               <li><strong>公開設定</strong>：私人聯盟目前無法讀取，需由盟主至 <code>League → Settings → Edit League Settings</code> 開啟 <strong>Make League Publicly Viewable</strong>。 <button type="button" class="btn btn-xs" id="copyCommishGuideBtn" style="margin-left:4px;">📋 複製給盟主的設定步驟</button></li>
               <li><strong>支援賽制</strong>：支援 <strong>H2H Categories</strong>（自動適應 8～12 項與 <code>One Win</code>）、<strong>H2H Points</strong>、<strong>High Score</strong>、<strong>Points Only</strong> 與 <strong>Rotisserie</strong>（Roto 積分矩陣），亦適配 <code>IL/IL+</code>、<code>NA</code>、<code>Daily - Today / Tomorrow</code>、<code>Weekly Lock</code> 與 <code>maxMoves=0</code>。</li>
-              <li><strong>快取與隱私</strong>：後端快取 15 分鐘避免對 Yahoo 過度請求，個人「聚焦隊伍」設定只存在你的瀏覽器（<code>localStorage</code>），依聯盟分開記錄。</li>
+              <li><strong>快取與隱私</strong>：後端採動態快取（台灣比賽時段 07:00–15:30 5 分鐘、其餘時段 15 分鐘，手動強制刷新冷卻 3 分鐘）避免對 Yahoo 過度請求，個人「聚焦隊伍」設定只存在你的瀏覽器（<code>localStorage</code>），依聯盟分開記錄。</li>
             </ul>
           </details>
         </div>
