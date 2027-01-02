@@ -1,15 +1,68 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 21:12 (TST)",
+  "updatedAt": "2027-01-02 21:54 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 42,
-  "rosteredHits": 30,
-  "faHits": 8,
+  "rosteredHits": 31,
+  "faHits": 7,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
+      "summary": "Kevin Durant called for the Houston Rockets to play with more urgency after they lost their fourth straight game on Friday. The Rockets fell 114-104 at home to a Dallas Mavericks team that was missing eight players, including Cooper Flagg and Kyrie Irving. Dur",
+      "url": "https://basketball.realgm.com/wiretap/289188/Kevin-Durant-On-Rockets-Losing-Streak-I-Hate-Where-We-Are-Right-Now",
+      "publishedAt": "01/02 20:36",
+      "ts": 1798893412.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Kyrie Irving",
+          "status": "rostered",
+          "teamId": 12,
+          "teamName": "鵝城縣長馬邦德"
+        },
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        },
+        {
+          "player": "Kevin Durant",
+          "status": "rostered",
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Stephen Curry Says He Was Not Involved In Draymond Green Trade",
+      "summary": "Stephen Curry was not involved in the Golden State Warriors' decision to trade Draymond Green and said on Friday that those choices belong to general manager Mike Dunleavy. Curry spoke publicly for the first time since Green was sent to the Washington Wizards ",
+      "url": "https://basketball.realgm.com/wiretap/289187/Stephen-Curry-Says-He-Was-Not-Involved-In-Draymond-Green-Trade",
+      "publishedAt": "01/02 20:32",
+      "ts": 1798893158.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        },
+        {
+          "player": "Draymond Green",
+          "status": "fa",
+          "rank": 249
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Kris Dunn Suspended 1 Game For 'Forcibly Shoving' Rudy Gobert",
@@ -48,6 +101,60 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 2,
           "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "AJ Dybantsa: Leads Washington with 23 points",
+      "summary": "Dybantsa amassed 23 points (6-12 FG, 0-3 3Pt, 11-12 FT), eight rebounds, four assists and one steal over 36 minutes during Friday's 120-101 loss to San Antonio. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/aj-dybantsa-6925",
+      "publishedAt": "01/02 13:40",
+      "ts": 1798868400.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "AJ Dybantsa",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Trae Young: Shooting woes continue in loss",
+      "summary": "Young registered 14 points (5-15 FG, 1-9 3Pt, 3-3 FT), three rebounds, eight assists and two steals in 33 minutes during Friday's 120-101 loss to the Spurs. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/trae-young-4369",
+      "publishedAt": "01/02 13:30",
+      "ts": 1798867800.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Trae Young",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Victor Wembanyama: Posts double-double in limited minutes",
+      "summary": "Wembanyama amassed 24 points (9-19 FG, 1-6 3Pt, 5-5 FT), 10 rebounds, one assist, two blocks and two steals in 28 minutes during Friday's 120-101 victory over the Wizards. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/victor-wembanyama-5809",
+      "publishedAt": "01/02 13:15",
+      "ts": 1798866900.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Victor Wembanyama",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
         }
       ],
       "scope": "rostered"
@@ -229,60 +336,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Derrick White: Shines in win over Utah",
-      "summary": "White finished with 28 points (9-20 FG, 3-9 FT, 7-7 FT), nine rebounds, seven assists, one steal and one block across 37 minutes in Friday's 121-107 win over Utah. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
-      "publishedAt": "01/01 17:16",
-      "ts": 1798794960.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Derrick White",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Paul George: Does not return Friday",
-      "summary": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
-      "publishedAt": "01/01 17:04",
-      "ts": 1798794240.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Paul George",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Alperen Sengun: Scores team-high 21 points",
-      "summary": "Sengun finished with 21 points (9-18 FG, 0-1 3Pt, 3-4 FT), seven rebounds, three assists and one block across 34 minutes in Friday's 114-104 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
-      "publishedAt": "01/01 16:33",
-      "ts": 1798792380.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Alperen Şengün",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
@@ -538,41 +591,6 @@ window.__DLEAGUE_NEWS__ = {
       "category": "news",
       "matchedPlayers": [],
       "scope": "nba"
-    },
-    {
-      "source": "RealGM",
-      "title": "Thunder Apply For Disabled Player Exception For Ajay Mitchell",
-      "summary": "The Oklahoma City Thunder have applied for a Disabled Player Exception for Ajay Mitchell. The Thunder lost Mitchell for the season when he tore his left ACL in a game on December 18. If approved, Oklahoma City will get a DPE worth $1.4 million, which is half o",
-      "url": "https://basketball.realgm.com/wiretap/289168/Thunder-Apply-For-Disabled-Player-Exception-For-Ajay-Mitchell",
-      "publishedAt": "12/31 21:55",
-      "ts": 1798725311.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Ajay Mitchell",
-          "status": "fa",
-          "rank": 110
-        }
-      ],
-      "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Cam Spencer Says He's 'Pretty Aware' Of 52 Players Drafted Ahead Of Him",
-      "summary": "Cam Spencer has not forgotten about the 52 players selected before him in the 2024 NBA Draft. The Memphis Grizzlies guard told Sam Yip of HoopsHype that his draft position continues to drive him in his third season. \"Yeah, I'm pretty aware of who was ahead of ",
-      "url": "https://basketball.realgm.com/wiretap/289167/Cam-Spencer-Says-Hes-Pretty-Aware-Of-52-Players-Drafted-Ahead-Of-Him",
-      "publishedAt": "12/31 21:49",
-      "ts": 1798724943.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Cam Spencer",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
