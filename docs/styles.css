@@ -1956,7 +1956,7 @@ table.box-table td.tie-cell { color: #cbd5e1; background: rgba(148, 163, 184, 0.
 }
 @media (max-width: 640px) {
   .league-switch-btn { min-height: 44px; }
-  .external-league-banner-actions .btn { min-height: 40px; }
+  .external-league-banner-actions .btn { min-height: 44px; }
 }
 
 /* Phase 2 Visual Declutter: compact stat chips, verdict meter, single-line injury comment */
