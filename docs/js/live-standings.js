@@ -138,8 +138,11 @@
       : [];
 
     // Guard against Monday rollover where Yahoo already rolled week N into official W-L-T
-    const looksAlreadyRolled = !isSingleWin && catCount > 0 && curWkNum > 0
-      && safeTeams.some((t) => (safeNum(t.wins) + safeNum(t.losses) + safeNum(t.ties)) >= curWkNum * catCount);
+    const looksAlreadyRolled = curWkNum > 0 && (
+      isSingleWin
+        ? safeTeams.some((t) => (safeNum(t.wins) + safeNum(t.losses) + safeNum(t.ties)) >= curWkNum)
+        : (catCount > 0 && safeTeams.some((t) => (safeNum(t.wins) + safeNum(t.losses) + safeNum(t.ties)) >= curWkNum * catCount))
+    );
 
     const isEligible = !rules.isSeasonLong
       && !rules.isPreDraft
