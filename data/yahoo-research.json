@@ -1,107 +1,107 @@
 {
-  "updatedAt": "2027-01-02 15:20 (TST)",
+  "updatedAt": "2027-01-02 17:56 (TST)",
   "source": "Yahoo Fantasy Public /research (Platform-Wide)",
   "hotAdds": [
     {
-      "player": "Naji Marshall",
-      "yahooId": "6499",
-      "nbaTeam": "DAL",
-      "positions": "SG,SF,PF",
-      "status": null,
-      "pctRos": 19,
-      "pctStart": 18,
-      "adds": 9495,
-      "total": 9640
-    },
-    {
-      "player": "Zaccharie Risacher",
-      "yahooId": "10296",
-      "nbaTeam": "DAL",
-      "positions": "SF,PF",
-      "status": null,
-      "pctRos": 22,
-      "pctStart": 21,
-      "adds": 5241,
-      "total": 5334
-    },
-    {
-      "player": "Y. Konan Niederhäuser",
-      "yahooId": "10441",
-      "nbaTeam": "LAC",
-      "positions": "C",
+      "player": "Bennedict Mathurin",
+      "yahooId": "6696",
+      "nbaTeam": "NOP",
+      "positions": "SG,SF",
       "status": null,
       "pctRos": 8,
-      "pctStart": 7,
-      "adds": 5206,
-      "total": 5305
-    },
-    {
-      "player": "Reed Sheppard",
-      "yahooId": "10288",
-      "nbaTeam": "HOU",
-      "positions": "PG,SG",
-      "status": null,
-      "pctRos": 26,
-      "pctStart": 24,
-      "adds": 3928,
-      "total": 4769
-    },
-    {
-      "player": "Mo Bamba",
-      "yahooId": "6017",
-      "nbaTeam": "UTA",
-      "positions": "C",
-      "status": null,
-      "pctRos": 6,
       "pctStart": 6,
-      "adds": 3774,
-      "total": 3835
+      "adds": 1403,
+      "total": 1416
+    },
+    {
+      "player": "Jake LaRavia",
+      "yahooId": "6709",
+      "nbaTeam": "LAL",
+      "positions": "SF,PF",
+      "status": null,
+      "pctRos": 10,
+      "pctStart": 8,
+      "adds": 559,
+      "total": 566
+    },
+    {
+      "player": "Cody Williams",
+      "yahooId": "10283",
+      "nbaTeam": "MIN",
+      "positions": "SG,SF",
+      "status": null,
+      "pctRos": 1,
+      "pctStart": 1,
+      "adds": 492,
+      "total": 493
+    },
+    {
+      "player": "Julian Strawther",
+      "yahooId": "10112",
+      "nbaTeam": "DEN",
+      "positions": "SG,SF",
+      "status": null,
+      "pctRos": 11,
+      "pctStart": 10,
+      "adds": 460,
+      "total": 472
+    },
+    {
+      "player": "Danny Wolf",
+      "yahooId": "10456",
+      "nbaTeam": "BKN",
+      "positions": "PF,C",
+      "status": null,
+      "pctRos": 14,
+      "pctStart": 12,
+      "adds": 424,
+      "total": 440
     }
   ],
   "tradeMarket": [
     {
-      "sideA": "Mikel Brown Jr. BKN - PG",
-      "sideB": "Nic Claxton CHI - C",
+      "sideA": "Zach LaVine SAC - PG,SG,SF",
+      "sideB": "Desmond Bane ORL - SG,SF",
       "date": "Jan 2",
       "playerIds": [
-        "10588",
-        "6219"
+        "5324",
+        "6422"
       ]
     },
     {
-      "sideA": "Dyson Daniels ATL - SG,SF",
-      "sideB": "Scottie Barnes TOR - SF,PF,C",
+      "sideA": "Joel Embiid PHI - C",
+      "sideB": "Stephon Castle SAS - PG,SG,SF",
       "date": "Jan 2",
       "playerIds": [
-        "6698",
-        "6515"
+        "5294",
+        "10290"
       ]
     },
     {
-      "sideA": "Amen Thompson HOU - PG,SG,SF",
-      "sideB": "VJ Edgecombe PHI - PG,SG",
+      "sideA": "Jabari Smith Jr. HOU - PF,C",
+      "sideB": "Rudy Gobert MIN - C",
       "date": "Jan 2",
       "playerIds": [
-        "10108",
-        "10454"
+        "6693",
+        "5197"
       ]
     },
     {
-      "sideA": "OG Anunoby NYK - SF,PF",
-      "sideB": "Jaren Jackson Jr. UTA - PF,C",
+      "sideA": "Darius Acuff Jr. SAC - PG",
+      "sideB": "Jaylen Brown PHI - SG,SF,PF",
       "date": "Jan 2",
       "playerIds": [
-        "5836",
-        "6015"
+        "10582",
+        "5602"
       ]
     },
     {
-      "sideA": "Danny Wolf BKN - PF,C",
-      "sideB": "Myles Turner MIL - C",
-      "date": "Jan 1",
+      "sideA": "Josh Hart NYK - SG,SF,PF",
+      "sideB": "Norman Powell CHI - SG,SF",
+      "date": "Jan 2",
       "playerIds": [
-        "10456",
-        "5471"
+        "5843",
+        "5506"
       ]
     }
   ],

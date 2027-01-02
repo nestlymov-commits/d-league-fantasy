@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 17:50 (TST)",
+  "updatedAt": "2027-01-02 17:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -92,7 +92,7 @@
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         }
       ],
       "scope": "fa"
@@ -109,7 +109,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -132,12 +132,12 @@
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         },
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -304,17 +304,17 @@
         {
           "player": "Tristan Vukcevic",
           "status": "fa",
-          "rank": 720
+          "rank": 721
         },
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         },
         {
           "player": "Anthony Gill",
           "status": "fa",
-          "rank": 489
+          "rank": 490
         }
       ],
       "scope": "rostered"
@@ -331,7 +331,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -348,7 +348,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -371,7 +371,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -394,7 +394,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -435,7 +435,7 @@
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         }
       ],
       "scope": "fa"
@@ -522,7 +522,7 @@
         {
           "player": "Ömer Yurtseven",
           "status": "fa",
-          "rank": 601
+          "rank": 602
         }
       ],
       "scope": "fa"
@@ -550,7 +550,7 @@
         {
           "player": "Ajay Mitchell",
           "status": "fa",
-          "rank": 106
+          "rank": 110
         }
       ],
       "scope": "fa"
@@ -627,7 +627,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -674,7 +674,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -745,7 +745,7 @@
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -810,17 +810,17 @@
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         },
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         },
         {
           "player": "Moses Moody",
           "status": "fa",
-          "rank": 621
+          "rank": 622
         }
       ],
       "scope": "rostered"

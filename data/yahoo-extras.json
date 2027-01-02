@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 15:20 (TST)",
+  "updatedAt": "2027-01-02 17:56 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -88,9 +88,15 @@
       "outInStarter": [],
       "benchedActive": [
         {
-          "player": "Mikel Brown Jr.",
-          "yahooId": "10588",
-          "nbaTeam": "BKN",
+          "player": "Keaton Wagler",
+          "yahooId": "10585",
+          "nbaTeam": "LAC",
+          "status": null
+        },
+        {
+          "player": "Devin Vassell",
+          "yahooId": "6403",
+          "nbaTeam": "SAS",
           "status": null
         }
       ]
@@ -98,21 +104,13 @@
     {
       "teamId": 2,
       "teamName": "Ball don’t lie",
-      "outInStarter": [
+      "outInStarter": [],
+      "benchedActive": [
         {
-          "slot": "SG",
           "player": "Stephon Castle",
           "yahooId": "10290",
           "nbaTeam": "SAS",
-          "status": "O"
-        }
-      ],
-      "benchedActive": [
-        {
-          "player": "Alex Caruso",
-          "yahooId": "5754",
-          "nbaTeam": "OKC",
-          "status": null
+          "status": "Q"
         }
       ]
     },
@@ -121,75 +119,14 @@
       "teamName": "Booker能吧",
       "outInStarter": [
         {
-          "slot": "G",
+          "slot": "F",
           "player": "Kon Knueppel",
           "yahooId": "10450",
           "nbaTeam": "CHA",
           "status": "O"
         }
       ],
-      "benchedActive": [
-        {
-          "player": "Jalen Green",
-          "yahooId": "6513",
-          "nbaTeam": "NOP",
-          "status": null
-        }
-      ]
-    },
-    {
-      "teamId": 4,
-      "teamName": "JANE DOE",
-      "outInStarter": [
-        {
-          "slot": "SF",
-          "player": "Julian Champagnie",
-          "yahooId": "6754",
-          "nbaTeam": "SAS",
-          "status": "O"
-        }
-      ],
-      "benchedActive": [
-        {
-          "player": "Luka Dončić",
-          "yahooId": "6014",
-          "nbaTeam": "LAL",
-          "status": null
-        },
-        {
-          "player": "Aaron Nesmith",
-          "yahooId": "6406",
-          "nbaTeam": "IND",
-          "status": null
-        }
-      ]
-    },
-    {
-      "teamId": 5,
-      "teamName": "Safe Chess",
-      "outInStarter": [
-        {
-          "slot": "G",
-          "player": "De'Aaron Fox",
-          "yahooId": "5767",
-          "nbaTeam": "SAS",
-          "status": "O"
-        }
-      ],
-      "benchedActive": [
-        {
-          "player": "Andrew Wiggins",
-          "yahooId": "5292",
-          "nbaTeam": "MIA",
-          "status": null
-        },
-        {
-          "player": "Precious Achiuwa",
-          "yahooId": "6412",
-          "nbaTeam": "SAC",
-          "status": null
-        }
-      ]
+      "benchedActive": []
     },
     {
       "teamId": 6,
@@ -205,9 +142,15 @@
       ],
       "benchedActive": [
         {
-          "player": "Peyton Watson",
-          "yahooId": "6720",
-          "nbaTeam": "CLE",
+          "player": "Tobias Harris",
+          "yahooId": "4901",
+          "nbaTeam": "SAS",
+          "status": null
+        },
+        {
+          "player": "Aaron Gordon",
+          "yahooId": "5295",
+          "nbaTeam": "LAC",
           "status": null
         }
       ]
@@ -226,9 +169,9 @@
       ],
       "benchedActive": [
         {
-          "player": "Keegan Murray",
-          "yahooId": "6694",
-          "nbaTeam": "SAC",
+          "player": "Jalen Suggs",
+          "yahooId": "6516",
+          "nbaTeam": "ORL",
           "status": null
         }
       ]
@@ -238,12 +181,6 @@
       "teamName": "我只有七塊錢",
       "outInStarter": [],
       "benchedActive": [
-        {
-          "player": "Kelly Oubre Jr.",
-          "yahooId": "5475",
-          "nbaTeam": "IND",
-          "status": null
-        },
         {
           "player": "Victor Wembanyama",
           "yahooId": "10094",
@@ -258,15 +195,9 @@
       "outInStarter": [],
       "benchedActive": [
         {
-          "player": "Michael Porter Jr.",
-          "yahooId": "6025",
-          "nbaTeam": "NOP",
-          "status": "Q"
-        },
-        {
-          "player": "CJ McCollum",
-          "yahooId": "5161",
-          "nbaTeam": "ATL",
+          "player": "Nikola Vučević",
+          "yahooId": "4897",
+          "nbaTeam": "ORL",
           "status": null
         }
       ]
@@ -283,14 +214,7 @@
           "status": "O"
         },
         {
-          "slot": "G",
-          "player": "Ryan Rollins",
-          "yahooId": "6734",
-          "nbaTeam": "MIL",
-          "status": "O"
-        },
-        {
-          "slot": "SF",
+          "slot": "UTIL",
           "player": "Dillon Brooks",
           "yahooId": "5858",
           "nbaTeam": "PHX",
@@ -299,9 +223,9 @@
       ],
       "benchedActive": [
         {
-          "player": "Trey Murphy III",
-          "yahooId": "6559",
-          "nbaTeam": "BKN",
+          "player": "Tyler Herro",
+          "yahooId": "6175",
+          "nbaTeam": "MIL",
           "status": null
         }
       ]
@@ -325,9 +249,9 @@
       "outInStarter": [],
       "benchedActive": [
         {
-          "player": "Jared McCain",
-          "yahooId": "10276",
-          "nbaTeam": "OKC",
+          "player": "Dylan Harper",
+          "yahooId": "10467",
+          "nbaTeam": "SAS",
           "status": null
         },
         {
@@ -347,7 +271,7 @@
       "positions": "SG,SF",
       "status": null,
       "clearDate": "W (Jan 3)",
-      "rank": 108,
+      "rank": 109,
       "preRank": 139,
       "pctRos": 51,
       "pts": 13.7,
@@ -355,46 +279,18 @@
       "ast": 2.0
     },
     {
-      "player": "Coby White",
-      "yahooId": "6169",
-      "nbaTeam": "CHA",
-      "positions": "PG,SG",
-      "status": "O",
-      "clearDate": "W (Jan 2)",
-      "rank": 120,
-      "preRank": 80,
-      "pctRos": 81,
-      "pts": 18.1,
-      "reb": 2.5,
-      "ast": 4.2
-    },
-    {
       "player": "Caleb Martin",
       "yahooId": "6275",
       "nbaTeam": "DAL",
       "positions": "SF,PF",
-      "status": "O",
+      "status": "Q",
       "clearDate": "W (Jan 3)",
       "rank": 132,
       "preRank": 289,
-      "pctRos": 9,
+      "pctRos": 8,
       "pts": 7.8,
       "reb": 3.5,
       "ast": 2.8
-    },
-    {
-      "player": "De'Andre Hunter",
-      "yahooId": "6166",
-      "nbaTeam": "SAC",
-      "positions": "SF,PF",
-      "status": "Q",
-      "clearDate": "W (Jan 2)",
-      "rank": 199,
-      "preRank": 216,
-      "pctRos": 35,
-      "pts": 14.1,
-      "reb": 4.6,
-      "ast": 2.0
     }
   ],
   "tradingBlock": []

@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 17:50 (TST)",
+  "updatedAt": "2027-01-02 17:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -93,7 +93,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         }
       ],
       "scope": "fa"
@@ -110,7 +110,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -133,12 +133,12 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         },
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -305,17 +305,17 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Tristan Vukcevic",
           "status": "fa",
-          "rank": 720
+          "rank": 721
         },
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         },
         {
           "player": "Anthony Gill",
           "status": "fa",
-          "rank": 489
+          "rank": 490
         }
       ],
       "scope": "rostered"
@@ -332,7 +332,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -349,7 +349,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -372,7 +372,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -395,7 +395,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -436,7 +436,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         }
       ],
       "scope": "fa"
@@ -523,7 +523,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Ömer Yurtseven",
           "status": "fa",
-          "rank": 601
+          "rank": 602
         }
       ],
       "scope": "fa"
@@ -551,7 +551,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Ajay Mitchell",
           "status": "fa",
-          "rank": 106
+          "rank": 110
         }
       ],
       "scope": "fa"
@@ -628,7 +628,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "fa"
@@ -675,7 +675,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -746,7 +746,7 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         }
       ],
       "scope": "rostered"
@@ -811,17 +811,17 @@ window.__DLEAGUE_NEWS__ = {
         {
           "player": "Kristaps Porziņģis",
           "status": "fa",
-          "rank": 597
+          "rank": 598
         },
         {
           "player": "Draymond Green",
           "status": "fa",
-          "rank": 244
+          "rank": 249
         },
         {
           "player": "Moses Moody",
           "status": "fa",
-          "rank": 621
+          "rank": 622
         }
       ],
       "scope": "rostered"
