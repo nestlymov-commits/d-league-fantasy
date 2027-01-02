@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 22:47 (TST)",
+  "updatedAt": "2027-01-02 23:44 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -9,6 +9,24 @@
   "rosteredHits": 31,
   "faHits": 7,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "LeBron James records another triple-double, breaks his own record in first game as 42-year-old",
+      "summary": "James posted 17 points, 11 rebounds and 11 assists in a 76ers win over the Bucks on Friday night",
+      "url": "https://www.cbssports.com/nba/news/lebron-james-triple-double-record-76ers-bucks/",
+      "publishedAt": "01/02 22:48",
+      "ts": 1798901335.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "LeBron James",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Kevin Durant On Rockets' Losing Streak: 'I Hate Where We Are Right Now'",
@@ -63,6 +81,24 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Kel'el Ware: Fifth consecutive double-double",
+      "summary": "Ware supplied 17 points (7-14 FG, 1-4 3Pt, 2-2 FT), 11 rebounds, one assist, one block and one steal over 29 minutes during Friday's 113-101 loss to Philadelphia. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
+      "publishedAt": "01/02 15:29",
+      "ts": 1798874940.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Kel'el Ware",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Kris Dunn Suspended 1 Game For 'Forcibly Shoving' Rudy Gobert",
       "summary": "Kris Dunn was suspended one game without pay for \"forcibly shoving\" Rudy Gobert in the face during the Denver Nuggets' win over the Minnesota Timberwolves on Thursday night. Dunn was originally called for a flagrant foul 1 for the incident. Dunn will sit out S",
@@ -87,6 +123,24 @@
       "scope": "rostered"
     },
     {
+      "source": "Rotowire",
+      "title": "Jaylen Brown: Records another 30-point effort",
+      "summary": "Brown amassed 30 points (13-22 FG, 4-6 3Pt, 0-1 FT), four rebounds, three assists and one steal in 39 minutes during Friday's 113-101 win over Milwaukee. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jaylen-brown-3894",
+      "publishedAt": "01/02 15:10",
+      "ts": 1798873800.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Jaylen Brown",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
       "source": "RealGM",
       "title": "Cooper Flagg Sits Mavs' Win Over Rockets With Arm Contusion",
       "summary": "Cooper Flagg missed the Dallas Mavericks' 114-104 win over the Houston Rockets on Friday night with a right arm contusion. Flagg initially suffered the injury on Tuesday against the Heat. Flagg averaged 34.2 points, 8.2 rebounds, and 10.9 assists in December w",
@@ -106,90 +160,54 @@
     },
     {
       "source": "Rotowire",
-      "title": "Desmond Bane: Scores 20 despite poor shooting",
-      "summary": "Bane closed with 20 points (6-16 FG, 1-9 3Pt, 7-9 FT), seven rebounds and three assists in 31 minutes during Friday's 119-104 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
-      "publishedAt": "01/02 14:38",
-      "ts": 1798871880.0,
+      "title": "Tyrese Maxey: Continues torrid scoring stretch",
+      "summary": "Maxey provided 28 points (8-14 FG, 3-9 3Pt, 9-9 FT), four rebounds, five assists, one block and two steals over 35 minutes during Friday's 113-101 win over the Bucks. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/tyrese-maxey-5158",
+      "publishedAt": "01/02 15:06",
+      "ts": 1798873560.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Desmond Bane",
+          "player": "Tyrese Maxey",
           "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
+          "teamId": 5,
+          "teamName": "Safe Chess"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Jalen Suggs: Shooting struggles continue",
-      "summary": "Suggs totaled 12 points (3-9 FG, 2-4 3Pt, 4-4 FT), four rebounds and six assists over 24 minutes during Friday's 119-104 loss to the Pistons. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/jalen-suggs-5379",
-      "publishedAt": "01/02 14:30",
-      "ts": 1798871400.0,
+      "title": "Jalen Duren: Swats four shots in limited minutes",
+      "summary": "Duren chipped in 13 points (6-11 FG, 1-2 FT), seven rebounds, three assists and four blocks over 17 minutes during Friday's 119-104 win over Orlando. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/jalen-duren-5703",
+      "publishedAt": "01/02 14:59",
+      "ts": 1798873140.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Jalen Suggs",
+          "player": "Jalen Duren",
+          "status": "rostered",
+          "teamId": 5,
+          "teamName": "Safe Chess"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Ausar Thompson: Double-double in victory",
+      "summary": "Thompson totaled 14 points (6-8 FG, 2-4 FT), 10 rebounds, six assists, one block and one steal over 31 minutes during Friday's 119-104 victory over the Magic. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/ausar-thompson-5932",
+      "publishedAt": "01/02 14:52",
+      "ts": 1798872720.0,
+      "category": "lineup",
+      "matchedPlayers": [
+        {
+          "player": "Ausar Thompson",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Immanuel Quickley: Strong showing in return",
-      "summary": "Quickley chipped in 19 points (5-13 FG, 3-9 3Pt, 6-6 FT), three rebounds, eight assists and three steals in 29 minutes during Friday's 130-95 win over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "01/02 14:13",
-      "ts": 1798870380.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Immanuel Quickley",
-          "status": "rostered",
-          "teamId": 7,
-          "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "RJ Barrett: Continues impressive scoring stretch",
-      "summary": "Barrett contributed 25 points (9-16 FG, 1-4 3Pt, 6-9 FT), five rebounds and five assists in 26 minutes during Friday's 130-95 victory over the Clippers. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/rj-barrett-4767",
-      "publishedAt": "01/02 14:07",
-      "ts": 1798870020.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "RJ Barrett",
-          "status": "rostered",
-          "teamId": 4,
-          "teamName": "JANE DOE"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Brandon Ingram: Struggles in blowout loss",
-      "summary": "Ingram ended with eight points (4-8 FG, 0-1 3Pt, 0-1 FT), two rebounds and one steal across 21 minutes during Friday's 130-95 loss to the Raptors. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/brandon-ingram-3861",
-      "publishedAt": "01/02 14:01",
-      "ts": 1798869660.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Brandon Ingram",
-          "status": "rostered",
-          "teamId": 12,
-          "teamName": "鵝城縣長馬邦德"
         }
       ],
       "scope": "rostered"
@@ -869,24 +887,6 @@
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "Trail Blazers' Damian Lillard cleared to play after concerns about possible blood clot",
-      "summary": "Lillard has been sidelined since Nov. 25 due to renewed health concerns",
-      "url": "https://www.cbssports.com/nba/news/trail-blazers-damian-lillard-blood-clot-return/",
-      "publishedAt": "12/30 02:02",
-      "ts": 1798567347.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Damian Lillard",
-          "status": "rostered",
-          "teamId": 11,
-          "teamName": "謙卑的鐵匠"
         }
       ],
       "scope": "rostered"
