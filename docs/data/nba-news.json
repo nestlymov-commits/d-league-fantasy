@@ -1,14 +1,31 @@
 {
-  "updatedAt": "2027-01-02 07:45 (TST)",
+  "updatedAt": "2027-01-02 09:13 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 41,
-  "rosteredHits": 28,
-  "faHits": 8,
+  "rosteredHits": 29,
+  "faHits": 9,
   "items": [
+    {
+      "source": "CBS Sports",
+      "title": "Warriors GM Mike Dunleavy goes scorched earth on Kristaps Porziņģis: 'He left us high and dry'",
+      "summary": "Porziņģis signed a $40 million contract extension with the Warriors before stepping away to focus on his health",
+      "url": "https://www.cbssports.com/nba/news/warriors-mike-dunleavy-kristaps-porzingis/",
+      "publishedAt": "01/02 08:06",
+      "ts": 1798848386.0,
+      "category": "transaction",
+      "matchedPlayers": [
+        {
+          "player": "Kristaps Porziņģis",
+          "status": "fa",
+          "rank": 597
+        }
+      ],
+      "scope": "fa"
+    },
     {
       "source": "RealGM",
       "title": "Wizards' Adam Caporn Has Not Spoken With Draymond Green Since Trade",
@@ -177,69 +194,33 @@
     },
     {
       "source": "Rotowire",
-      "title": "VJ Edgecombe: Ruled out Friday",
-      "summary": "Edgecombe (back) is listed as out for Friday's game in Milwaukee. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "publishedAt": "01/01 11:37",
-      "ts": 1798774620.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "VJ Edgecombe",
-          "status": "rostered",
-          "teamId": 6,
-          "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Walker Kessler: Questionable for Saturday",
-      "summary": "Kessler (illness) is listed as questionable for Saturday's game in Chicago. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/walker-kessler-5644",
-      "publishedAt": "01/01 11:05",
-      "ts": 1798772700.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Walker Kessler",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Zion Williamson: Upgraded to probable for Saturday",
-      "summary": "Williamson (back) is listed as probable for Saturday's game against the Heat. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/zion-williamson-4777",
-      "publishedAt": "01/01 10:56",
-      "ts": 1798772160.0,
+      "title": "Anthony Davis: Will play versus Brooklyn",
+      "summary": "Davis will play in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
+      "publishedAt": "01/01 13:04",
+      "ts": 1798779840.0,
       "category": "news",
       "matchedPlayers": [
         {
-          "player": "Zion Williamson",
+          "player": "Anthony Davis",
           "status": "rostered",
-          "teamId": 9,
-          "teamName": "新波瀬輔"
+          "teamId": 1,
+          "teamName": "會長Jason🔩"
         }
       ],
       "scope": "rostered"
     },
     {
       "source": "Rotowire",
-      "title": "Immanuel Quickley: Will play Friday",
-      "summary": "Quickley (finger) is available for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/immanuel-quickley-5201",
-      "publishedAt": "01/01 10:52",
-      "ts": 1798771920.0,
+      "title": "Dejounte Murray: Off injury report for Saturday",
+      "summary": "Murray (illness) is not listed on the injury report for Saturday's game against the Kings. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
+      "publishedAt": "01/01 12:36",
+      "ts": 1798778160.0,
       "category": "injury",
       "matchedPlayers": [
         {
-          "player": "Immanuel Quickley",
+          "player": "Dejounte Murray",
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
@@ -249,14 +230,57 @@
     },
     {
       "source": "Rotowire",
-      "title": "Michael Porter: Questionable for Saturday",
-      "summary": "Porter (illness) is listed as questionable for Saturday's game against Miami. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
-      "publishedAt": "01/01 10:50",
-      "ts": 1798771800.0,
+      "title": "Domantas Sabonis: Off injury report for Saturday",
+      "summary": "Sabonis (mouth laceration) is not listed on the injury report for Saturday's game against the Suns. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/domantas-sabonis-3865",
+      "publishedAt": "01/01 12:27",
+      "ts": 1798777620.0,
       "category": "injury",
-      "matchedPlayers": [],
-      "scope": "nba"
+      "matchedPlayers": [
+        {
+          "player": "Domantas Sabonis",
+          "status": "rostered",
+          "teamId": 11,
+          "teamName": "謙卑的鐵匠"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Daniel Gafford: Sidelined versus Houston",
+      "summary": "Gafford (knee) is listed as out for Friday's game against the Rockets. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/daniel-gafford-4824",
+      "publishedAt": "01/01 12:03",
+      "ts": 1798776180.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Daniel Gafford",
+          "status": "rostered",
+          "teamId": 6,
+          "teamName": "MARS"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Cooper Flagg: Ruled out Friday",
+      "summary": "Flagg (arm) won't play in Friday's game against Houston. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "publishedAt": "01/01 12:00",
+      "ts": 1798776000.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
@@ -836,17 +860,6 @@
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "CBS Sports",
-      "title": "NBA rumors: 'Annoyed' Knicks sending message to players with trade buzz? Plus latest on Pacers, Magic, more",
-      "summary": "The Knicks have struggled after winning the title and may have been trying to light a fire under their own players",
-      "url": "https://www.cbssports.com/nba/news/nba-trade-rumors-knicks-pacers-magic-aaron-gordon/",
-      "publishedAt": "12/30 01:50",
-      "ts": 1798566642.0,
-      "category": "transaction",
-      "matchedPlayers": [],
-      "scope": "nba"
     }
   ]
 }
