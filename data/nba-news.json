@@ -1,14 +1,25 @@
 {
-  "updatedAt": "2027-01-02 12:06 (TST)",
+  "updatedAt": "2027-01-02 12:57 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 42,
-  "rosteredHits": 30,
+  "rosteredHits": 29,
   "faHits": 9,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Jimmy Butler Return Expected In Next Few Weeks, Warriors Plan To Keep Him Past Deadline",
+      "summary": "Jimmy Butler is expected to stay with the Golden State Warriors through at least the Feb. 11 trade deadline, general manager Mike Dunleavy said on Friday. Butler has been out since tearing his ACL last January and is projected to return within the next few wee",
+      "url": "https://basketball.realgm.com/wiretap/289184/Jimmy-Butler-Return-Expected-In-Next-Few-Weeks-Warriors-Plan-To-Keep-Him-Past-Deadline",
+      "publishedAt": "01/02 11:58",
+      "ts": 1798862327.0,
+      "category": "transaction",
+      "matchedPlayers": [],
+      "scope": "nba"
+    },
     {
       "source": "RealGM",
       "title": "Anthony Davis Open To Playing Center, Wants To Stay With Warriors Long-Term",
@@ -145,6 +156,24 @@
     },
     {
       "source": "Rotowire",
+      "title": "Alperen Sengun: Scores team-high 21 points",
+      "summary": "Sengun finished with 21 points (9-18 FG, 0-1 3Pt, 3-4 FT), seven rebounds, three assists and one block across 34 minutes in Friday's 114-104 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+      "publishedAt": "01/01 16:33",
+      "ts": 1798792380.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Alperen Şengün",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "LeBron James: Tallies back-to-back triple-doubles",
       "summary": "James recorded 17 points (6-16 FG, 1-5 3Pt, 4-4 FT), 11 rebounds and 11 assists across 37 minutes during Friday's 113-100 win over Milwaukee. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/lebron-james-2344",
@@ -200,29 +229,11 @@
     {
       "source": "Rotowire",
       "title": "Collin Murray-Boyles: Returns to Friday's contest",
-      "summary": "Murray-Boyles (hand) returned to the bench and is back in the game for Toronto, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
+      "summary": "Murray-Boyles (hand) returned to the bench during Friday's game against the Clippers, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
       "publishedAt": "01/01 14:39",
       "ts": 1798785540.0,
       "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Collin Murray-Boyles",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Murray-Boyles: Exits to locker room Friday",
-      "summary": "Murray-Boyles exited to the locker room due to a right hand injury during Friday's game against the Clippers, per Zulfi Sheikh of Sportsnet. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "publishedAt": "01/01 14:28",
-      "ts": 1798784880.0,
-      "category": "injury",
       "matchedPlayers": [
         {
           "player": "Collin Murray-Boyles",
@@ -584,24 +595,6 @@
         }
       ],
       "scope": "fa"
-    },
-    {
-      "source": "RealGM",
-      "title": "Anthony Davis Expected To Make Warriors Debut On Saturday",
-      "summary": "Anthony Davis is aiming to make his debut for the Golden State Warriors on Saturday against the Brooklyn Nets. With the Wizards given a Thursday deadline to expand the original deal , Davis will be able to practice with the Warriors on Friday. Davis has alread",
-      "url": "https://basketball.realgm.com/wiretap/289164/Anthony-Davis-Expected-To-Make-Warriors-Debut-On-Saturday",
-      "publishedAt": "12/31 14:26",
-      "ts": 1798698414.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Anthony Davis",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
     },
     {
       "source": "CBS Sports",
