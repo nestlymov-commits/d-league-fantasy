@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2027-01-02 13:26 (TST)",
+  "capturedAt": "2027-01-02 14:10 (TST)",
   "standingsTimestamp": "Mon Dec 21 03:46am EST",
   "movesUpdates": {
     "4": 23,
@@ -127,7 +127,7 @@
         "tpm": 52,
         "pts": 443,
         "reb": 140,
-        "ast": 108,
+        "ast": 109,
         "st": 17,
         "blk": 17,
         "to": 56
@@ -2339,5 +2339,5 @@
     }
   ],
   "currentWeek": 10,
-  "matchupsUpdatedAt": "2027-01-02 13:26 (TST)"
+  "matchupsUpdatedAt": "2027-01-02 14:10 (TST)"
 }

@@ -8,10 +8,10 @@
     "customUrl": "https://basketball.fantasysports.yahoo.com/league/doggytw",
     "currentWeek": 10,
     "completedWeeks": 9,
-    "lastUpdated": "2027-01-02 13:26 (TST)",
+    "lastUpdated": "2027-01-02 14:10 (TST)",
     "yahooTimestamp": "Mon Dec 21 03:46am EST",
-    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-02 13:26 (TST)",
-    "matchupsUpdatedAt": "2027-01-02 13:26 (TST)"
+    "statusNote": "Week 10 進行中｜對戰比分同步：2027-01-02 14:10 (TST)",
+    "matchupsUpdatedAt": "2027-01-02 14:10 (TST)"
   },
   "settings": {
     "scoringType": "Head-to-Head - Categories (9-Cat)",
@@ -7614,7 +7614,7 @@
         "tpm": 52,
         "pts": 443,
         "reb": 140,
-        "ast": 108,
+        "ast": 109,
         "st": 17,
         "blk": 17,
         "to": 56
