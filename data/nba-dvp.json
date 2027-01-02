@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-02 12:06 (TST)",
+  "updatedAt": "2027-01-02 15:22 (TST)",
   "windowDays": 21,
-  "windowStart": "2026-12-11",
-  "windowEnd": "2026-12-31",
-  "eventCount": 142,
+  "windowStart": "2026-12-12",
+  "windowEnd": "2027-01-01",
+  "eventCount": 141,
   "positions": [
     "PG",
     "SG",
@@ -25,8 +25,8 @@
           "blk": 0.29,
           "to": 2.04,
           "fgPct": 0.478,
-          "rank": 26,
-          "toughness": -3.45,
+          "rank": 25,
+          "toughness": -3.46,
           "tier": "soft"
         },
         "SG": {
@@ -41,7 +41,7 @@
           "to": 1.31,
           "fgPct": 0.451,
           "rank": 17,
-          "toughness": -1.31,
+          "toughness": -1.34,
           "tier": "neutral"
         },
         "SF": {
@@ -56,7 +56,7 @@
           "to": 0.86,
           "fgPct": 0.432,
           "rank": 13,
-          "toughness": 0.88,
+          "toughness": 0.81,
           "tier": "neutral"
         },
         "PF": {
@@ -70,8 +70,8 @@
           "blk": 0.73,
           "to": 1.2,
           "fgPct": 0.487,
-          "rank": 11,
-          "toughness": 1.3,
+          "rank": 10,
+          "toughness": 1.35,
           "tier": "neutral"
         },
         "C": {
@@ -86,7 +86,7 @@
           "to": 1.87,
           "fgPct": 0.523,
           "rank": 12,
-          "toughness": 1.91,
+          "toughness": 1.82,
           "tier": "neutral"
         }
       },
@@ -95,78 +95,78 @@
     "BOS": {
       "positions": {
         "PG": {
-          "games": 10,
-          "samples": 25.0,
-          "pts": 11.7,
-          "tpm": 1.64,
-          "reb": 2.8,
-          "ast": 3.9,
-          "stl": 0.6,
-          "blk": 0.2,
-          "to": 2.36,
-          "fgPct": 0.384,
+          "games": 9,
+          "samples": 22.0,
+          "pts": 12.0,
+          "tpm": 1.68,
+          "reb": 2.5,
+          "ast": 3.6,
+          "stl": 0.68,
+          "blk": 0.23,
+          "to": 2.41,
+          "fgPct": 0.4,
           "rank": 1,
-          "toughness": 7.86,
+          "toughness": 8.04,
           "tier": "hard"
         },
         "SG": {
-          "games": 10,
-          "samples": 24.0,
-          "pts": 9.5,
-          "tpm": 1.5,
-          "reb": 3.5,
+          "games": 9,
+          "samples": 23.0,
+          "pts": 9.4,
+          "tpm": 1.43,
+          "reb": 3.4,
           "ast": 2.3,
-          "stl": 1.04,
-          "blk": 0.12,
-          "to": 1.42,
-          "fgPct": 0.409,
+          "stl": 1.09,
+          "blk": 0.13,
+          "to": 1.43,
+          "fgPct": 0.408,
           "rank": 6,
-          "toughness": 3.45,
+          "toughness": 3.61,
           "tier": "hard"
         },
         "SF": {
-          "games": 8,
-          "samples": 16.0,
-          "pts": 11.3,
-          "tpm": 2.0,
-          "reb": 3.4,
+          "games": 7,
+          "samples": 14.0,
+          "pts": 12.1,
+          "tpm": 2.14,
+          "reb": 3.3,
           "ast": 2.1,
-          "stl": 0.56,
-          "blk": 0.5,
-          "to": 0.88,
-          "fgPct": 0.463,
-          "rank": 11,
-          "toughness": 1.36,
+          "stl": 0.64,
+          "blk": 0.36,
+          "to": 0.93,
+          "fgPct": 0.457,
+          "rank": 10,
+          "toughness": 1.44,
           "tier": "neutral"
         },
         "PF": {
-          "games": 10,
-          "samples": 17.0,
-          "pts": 13.1,
-          "tpm": 1.29,
-          "reb": 5.9,
-          "ast": 1.9,
-          "stl": 0.41,
-          "blk": 0.41,
-          "to": 1.53,
+          "games": 9,
+          "samples": 16.0,
+          "pts": 13.9,
+          "tpm": 1.38,
+          "reb": 6.2,
+          "ast": 2.0,
+          "stl": 0.44,
+          "blk": 0.44,
+          "to": 1.62,
           "fgPct": 0.424,
-          "rank": 10,
-          "toughness": 2.3,
+          "rank": 11,
+          "toughness": 1.13,
           "tier": "neutral"
         },
         "C": {
-          "games": 8,
-          "samples": 11.0,
-          "pts": 9.6,
-          "tpm": 0.73,
-          "reb": 7.7,
-          "ast": 1.9,
-          "stl": 0.64,
-          "blk": 0.82,
-          "to": 0.91,
-          "fgPct": 0.532,
-          "rank": 18,
-          "toughness": -1.0,
+          "games": 7,
+          "samples": 10.0,
+          "pts": 7.6,
+          "tpm": 0.6,
+          "reb": 7.1,
+          "ast": 2.0,
+          "stl": 0.6,
+          "blk": 0.9,
+          "to": 0.9,
+          "fgPct": 0.526,
+          "rank": 13,
+          "toughness": 1.18,
           "tier": "neutral"
         }
       },
@@ -186,7 +186,7 @@
           "to": 1.46,
           "fgPct": 0.446,
           "rank": 8,
-          "toughness": 2.35,
+          "toughness": 2.24,
           "tier": "neutral"
         },
         "SG": {
@@ -201,7 +201,7 @@
           "to": 1.57,
           "fgPct": 0.429,
           "rank": 13,
-          "toughness": 0.88,
+          "toughness": 0.82,
           "tier": "neutral"
         },
         "SF": {
@@ -215,8 +215,8 @@
           "blk": 0.38,
           "to": 1.19,
           "fgPct": 0.467,
-          "rank": 8,
-          "toughness": 2.15,
+          "rank": 7,
+          "toughness": 2.06,
           "tier": "neutral"
         },
         "PF": {
@@ -231,7 +231,7 @@
           "to": 1.62,
           "fgPct": 0.53,
           "rank": 26,
-          "toughness": -4.62,
+          "toughness": -4.58,
           "tier": "soft"
         },
         "C": {
@@ -245,12 +245,12 @@
           "blk": 1.12,
           "to": 0.94,
           "fgPct": 0.538,
-          "rank": 5,
-          "toughness": 4.06,
+          "rank": 4,
+          "toughness": 3.97,
           "tier": "hard"
         }
       },
-      "overallRank": 8
+      "overallRank": 7
     },
     "CHA": {
       "positions": {
@@ -266,7 +266,7 @@
           "to": 1.53,
           "fgPct": 0.397,
           "rank": 5,
-          "toughness": 4.3,
+          "toughness": 4.27,
           "tier": "hard"
         },
         "SG": {
@@ -281,7 +281,7 @@
           "to": 1.32,
           "fgPct": 0.409,
           "rank": 14,
-          "toughness": 0.81,
+          "toughness": 0.75,
           "tier": "neutral"
         },
         "SF": {
@@ -296,7 +296,7 @@
           "to": 1.13,
           "fgPct": 0.429,
           "rank": 16,
-          "toughness": 0.35,
+          "toughness": 0.25,
           "tier": "neutral"
         },
         "PF": {
@@ -311,7 +311,7 @@
           "to": 0.69,
           "fgPct": 0.563,
           "rank": 22,
-          "toughness": -2.16,
+          "toughness": -2.12,
           "tier": "neutral"
         },
         "C": {
@@ -325,12 +325,12 @@
           "blk": 0.87,
           "to": 0.93,
           "fgPct": 0.514,
-          "rank": 8,
-          "toughness": 3.49,
+          "rank": 7,
+          "toughness": 3.45,
           "tier": "neutral"
         }
       },
-      "overallRank": 10
+      "overallRank": 9
     },
     "CHI": {
       "positions": {
@@ -346,7 +346,7 @@
           "to": 1.68,
           "fgPct": 0.413,
           "rank": 11,
-          "toughness": 1.32,
+          "toughness": 1.3,
           "tier": "neutral"
         },
         "SG": {
@@ -361,7 +361,7 @@
           "to": 1.03,
           "fgPct": 0.494,
           "rank": 23,
-          "toughness": -2.78,
+          "toughness": -2.83,
           "tier": "neutral"
         },
         "SF": {
@@ -376,7 +376,7 @@
           "to": 1.3,
           "fgPct": 0.476,
           "rank": 26,
-          "toughness": -3.64,
+          "toughness": -3.7,
           "tier": "soft"
         },
         "PF": {
@@ -391,7 +391,7 @@
           "to": 1.55,
           "fgPct": 0.49,
           "rank": 29,
-          "toughness": -5.68,
+          "toughness": -5.63,
           "tier": "soft"
         },
         "C": {
@@ -405,8 +405,8 @@
           "blk": 0.82,
           "to": 1.45,
           "fgPct": 0.443,
-          "rank": 6,
-          "toughness": 3.63,
+          "rank": 5,
+          "toughness": 3.56,
           "tier": "hard"
         }
       },
@@ -426,7 +426,7 @@
           "to": 2.08,
           "fgPct": 0.446,
           "rank": 17,
-          "toughness": -0.05,
+          "toughness": -0.09,
           "tier": "neutral"
         },
         "SG": {
@@ -441,7 +441,7 @@
           "to": 1.0,
           "fgPct": 0.468,
           "rank": 24,
-          "toughness": -2.93,
+          "toughness": -2.97,
           "tier": "neutral"
         },
         "SF": {
@@ -456,7 +456,7 @@
           "to": 1.47,
           "fgPct": 0.436,
           "rank": 21,
-          "toughness": -1.99,
+          "toughness": -2.06,
           "tier": "neutral"
         },
         "PF": {
@@ -471,7 +471,7 @@
           "to": 2.0,
           "fgPct": 0.48,
           "rank": 19,
-          "toughness": -0.76,
+          "toughness": -0.69,
           "tier": "neutral"
         },
         "C": {
@@ -485,8 +485,8 @@
           "blk": 0.73,
           "to": 0.8,
           "fgPct": 0.579,
-          "rank": 17,
-          "toughness": -0.74,
+          "rank": 18,
+          "toughness": -0.75,
           "tier": "neutral"
         }
       },
@@ -506,7 +506,7 @@
           "to": 1.57,
           "fgPct": 0.474,
           "rank": 21,
-          "toughness": -1.57,
+          "toughness": -1.67,
           "tier": "neutral"
         },
         "SG": {
@@ -521,7 +521,7 @@
           "to": 1.06,
           "fgPct": 0.397,
           "rank": 1,
-          "toughness": 7.02,
+          "toughness": 6.98,
           "tier": "hard"
         },
         "SF": {
@@ -536,7 +536,7 @@
           "to": 1.33,
           "fgPct": 0.49,
           "rank": 28,
-          "toughness": -5.08,
+          "toughness": -5.15,
           "tier": "soft"
         },
         "PF": {
@@ -551,7 +551,7 @@
           "to": 2.0,
           "fgPct": 0.504,
           "rank": 8,
-          "toughness": 2.45,
+          "toughness": 2.46,
           "tier": "neutral"
         },
         "C": {
@@ -566,7 +566,7 @@
           "to": 1.56,
           "fgPct": 0.515,
           "rank": 9,
-          "toughness": 2.83,
+          "toughness": 2.82,
           "tier": "neutral"
         }
       },
@@ -586,7 +586,7 @@
           "to": 2.78,
           "fgPct": 0.398,
           "rank": 3,
-          "toughness": 5.13,
+          "toughness": 5.11,
           "tier": "hard"
         },
         "SG": {
@@ -601,7 +601,7 @@
           "to": 1.39,
           "fgPct": 0.387,
           "rank": 9,
-          "toughness": 2.89,
+          "toughness": 2.84,
           "tier": "neutral"
         },
         "SF": {
@@ -616,7 +616,7 @@
           "to": 1.41,
           "fgPct": 0.46,
           "rank": 3,
-          "toughness": 5.49,
+          "toughness": 5.33,
           "tier": "hard"
         },
         "PF": {
@@ -631,7 +631,7 @@
           "to": 1.55,
           "fgPct": 0.394,
           "rank": 1,
-          "toughness": 7.7,
+          "toughness": 7.69,
           "tier": "hard"
         },
         "C": {
@@ -646,7 +646,7 @@
           "to": 1.43,
           "fgPct": 0.626,
           "rank": 23,
-          "toughness": -3.02,
+          "toughness": -3.05,
           "tier": "neutral"
         }
       },
@@ -666,7 +666,7 @@
           "to": 1.89,
           "fgPct": 0.436,
           "rank": 23,
-          "toughness": -2.93,
+          "toughness": -2.89,
           "tier": "neutral"
         },
         "SG": {
@@ -680,8 +680,8 @@
           "blk": 0.11,
           "to": 1.32,
           "fgPct": 0.441,
-          "rank": 10,
-          "toughness": 2.07,
+          "rank": 11,
+          "toughness": 2.0,
           "tier": "neutral"
         },
         "SF": {
@@ -696,7 +696,7 @@
           "to": 1.62,
           "fgPct": 0.474,
           "rank": 24,
-          "toughness": -2.57,
+          "toughness": -2.64,
           "tier": "neutral"
         },
         "PF": {
@@ -711,7 +711,7 @@
           "to": 1.71,
           "fgPct": 0.507,
           "rank": 9,
-          "toughness": 2.34,
+          "toughness": 2.38,
           "tier": "neutral"
         },
         "C": {
@@ -726,11 +726,11 @@
           "to": 1.4,
           "fgPct": 0.73,
           "rank": 26,
-          "toughness": -3.8,
+          "toughness": -3.81,
           "tier": "soft"
         }
       },
-      "overallRank": 21
+      "overallRank": 22
     },
     "GSW": {
       "positions": {
@@ -746,7 +746,7 @@
           "to": 1.55,
           "fgPct": 0.425,
           "rank": 19,
-          "toughness": -0.36,
+          "toughness": -0.42,
           "tier": "neutral"
         },
         "SG": {
@@ -761,7 +761,7 @@
           "to": 1.65,
           "fgPct": 0.487,
           "rank": 19,
-          "toughness": -2.17,
+          "toughness": -2.21,
           "tier": "neutral"
         },
         "SF": {
@@ -776,7 +776,7 @@
           "to": 1.28,
           "fgPct": 0.497,
           "rank": 29,
-          "toughness": -6.07,
+          "toughness": -6.15,
           "tier": "soft"
         },
         "PF": {
@@ -791,7 +791,7 @@
           "to": 1.06,
           "fgPct": 0.506,
           "rank": 28,
-          "toughness": -5.56,
+          "toughness": -5.5,
           "tier": "soft"
         },
         "C": {
@@ -805,8 +805,8 @@
           "blk": 0.53,
           "to": 1.27,
           "fgPct": 0.606,
-          "rank": 14,
-          "toughness": 0.44,
+          "rank": 15,
+          "toughness": 0.4,
           "tier": "neutral"
         }
       },
@@ -826,7 +826,7 @@
           "to": 1.81,
           "fgPct": 0.444,
           "rank": 18,
-          "toughness": -0.33,
+          "toughness": -0.38,
           "tier": "neutral"
         },
         "SG": {
@@ -841,7 +841,7 @@
           "to": 1.42,
           "fgPct": 0.404,
           "rank": 8,
-          "toughness": 2.99,
+          "toughness": 2.93,
           "tier": "neutral"
         },
         "SF": {
@@ -856,7 +856,7 @@
           "to": 1.79,
           "fgPct": 0.5,
           "rank": 14,
-          "toughness": 0.87,
+          "toughness": 0.76,
           "tier": "neutral"
         },
         "PF": {
@@ -871,7 +871,7 @@
           "to": 1.2,
           "fgPct": 0.433,
           "rank": 3,
-          "toughness": 5.2,
+          "toughness": 5.18,
           "tier": "hard"
         },
         "C": {
@@ -885,9 +885,9 @@
           "blk": 1.4,
           "to": 1.1,
           "fgPct": 0.507,
-          "rank": 7,
-          "toughness": 3.6,
-          "tier": "neutral"
+          "rank": 6,
+          "toughness": 3.54,
+          "tier": "hard"
         }
       },
       "overallRank": 4
@@ -906,7 +906,7 @@
           "to": 2.0,
           "fgPct": 0.445,
           "rank": 14,
-          "toughness": 1.13,
+          "toughness": 1.09,
           "tier": "neutral"
         },
         "SG": {
@@ -921,7 +921,7 @@
           "to": 1.29,
           "fgPct": 0.406,
           "rank": 5,
-          "toughness": 4.25,
+          "toughness": 4.21,
           "tier": "hard"
         },
         "SF": {
@@ -935,8 +935,8 @@
           "blk": 0.13,
           "to": 1.4,
           "fgPct": 0.467,
-          "rank": 7,
-          "toughness": 2.16,
+          "rank": 8,
+          "toughness": 2.02,
           "tier": "neutral"
         },
         "PF": {
@@ -951,7 +951,7 @@
           "to": 0.92,
           "fgPct": 0.495,
           "rank": 4,
-          "toughness": 3.87,
+          "toughness": 3.89,
           "tier": "hard"
         },
         "C": {
@@ -966,7 +966,7 @@
           "to": 1.0,
           "fgPct": 0.542,
           "rank": 20,
-          "toughness": -2.08,
+          "toughness": -2.14,
           "tier": "neutral"
         }
       },
@@ -986,7 +986,7 @@
           "to": 1.42,
           "fgPct": 0.5,
           "rank": 29,
-          "toughness": -8.51,
+          "toughness": -8.54,
           "tier": "soft"
         },
         "SG": {
@@ -1001,7 +1001,7 @@
           "to": 1.28,
           "fgPct": 0.429,
           "rank": 4,
-          "toughness": 4.54,
+          "toughness": 4.47,
           "tier": "hard"
         },
         "SF": {
@@ -1016,7 +1016,7 @@
           "to": 0.47,
           "fgPct": 0.452,
           "rank": 25,
-          "toughness": -3.06,
+          "toughness": -3.1,
           "tier": "soft"
         },
         "PF": {
@@ -1031,7 +1031,7 @@
           "to": 1.57,
           "fgPct": 0.497,
           "rank": 5,
-          "toughness": 3.78,
+          "toughness": 3.81,
           "tier": "hard"
         },
         "C": {
@@ -1046,7 +1046,7 @@
           "to": 1.2,
           "fgPct": 0.547,
           "rank": 25,
-          "toughness": -3.28,
+          "toughness": -3.27,
           "tier": "soft"
         }
       },
@@ -1066,7 +1066,7 @@
           "to": 1.87,
           "fgPct": 0.496,
           "rank": 30,
-          "toughness": -9.09,
+          "toughness": -9.1,
           "tier": "soft"
         },
         "SG": {
@@ -1081,7 +1081,7 @@
           "to": 1.38,
           "fgPct": 0.384,
           "rank": 3,
-          "toughness": 5.68,
+          "toughness": 5.62,
           "tier": "hard"
         },
         "SF": {
@@ -1096,7 +1096,7 @@
           "to": 1.0,
           "fgPct": 0.5,
           "rank": 15,
-          "toughness": 0.6,
+          "toughness": 0.47,
           "tier": "neutral"
         },
         "PF": {
@@ -1111,7 +1111,7 @@
           "to": 1.43,
           "fgPct": 0.508,
           "rank": 18,
-          "toughness": -0.7,
+          "toughness": -0.63,
           "tier": "neutral"
         },
         "C": {
@@ -1126,7 +1126,7 @@
           "to": 1.5,
           "fgPct": 0.516,
           "rank": 1,
-          "toughness": 5.06,
+          "toughness": 5.0,
           "tier": "hard"
         }
       },
@@ -1145,8 +1145,8 @@
           "blk": 0.4,
           "to": 1.43,
           "fgPct": 0.475,
-          "rank": 25,
-          "toughness": -3.41,
+          "rank": 26,
+          "toughness": -3.49,
           "tier": "soft"
         },
         "SG": {
@@ -1161,7 +1161,7 @@
           "to": 1.43,
           "fgPct": 0.374,
           "rank": 7,
-          "toughness": 3.02,
+          "toughness": 2.98,
           "tier": "neutral"
         },
         "SF": {
@@ -1175,8 +1175,8 @@
           "blk": 0.31,
           "to": 1.08,
           "fgPct": 0.425,
-          "rank": 1,
-          "toughness": 7.19,
+          "rank": 2,
+          "toughness": 7.08,
           "tier": "hard"
         },
         "PF": {
@@ -1191,7 +1191,7 @@
           "to": 1.53,
           "fgPct": 0.52,
           "rank": 16,
-          "toughness": -0.23,
+          "toughness": -0.19,
           "tier": "neutral"
         },
         "C": {
@@ -1206,11 +1206,11 @@
           "to": 1.08,
           "fgPct": 0.506,
           "rank": 10,
-          "toughness": 2.46,
+          "toughness": 2.39,
           "tier": "neutral"
         }
       },
-      "overallRank": 7
+      "overallRank": 8
     },
     "MIA": {
       "positions": {
@@ -1226,7 +1226,7 @@
           "to": 1.64,
           "fgPct": 0.484,
           "rank": 24,
-          "toughness": -3.09,
+          "toughness": -3.05,
           "tier": "neutral"
         },
         "SG": {
@@ -1241,7 +1241,7 @@
           "to": 0.93,
           "fgPct": 0.447,
           "rank": 21,
-          "toughness": -2.57,
+          "toughness": -2.62,
           "tier": "neutral"
         },
         "SF": {
@@ -1256,7 +1256,7 @@
           "to": 1.25,
           "fgPct": 0.444,
           "rank": 20,
-          "toughness": -1.54,
+          "toughness": -1.57,
           "tier": "neutral"
         },
         "PF": {
@@ -1271,7 +1271,7 @@
           "to": 1.13,
           "fgPct": 0.488,
           "rank": 17,
-          "toughness": -0.26,
+          "toughness": -0.2,
           "tier": "neutral"
         },
         "C": {
@@ -1286,7 +1286,7 @@
           "to": 1.0,
           "fgPct": 0.542,
           "rank": 3,
-          "toughness": 4.62,
+          "toughness": 4.54,
           "tier": "hard"
         }
       },
@@ -1306,7 +1306,7 @@
           "to": 1.94,
           "fgPct": 0.479,
           "rank": 20,
-          "toughness": -1.04,
+          "toughness": -1.1,
           "tier": "neutral"
         },
         "SG": {
@@ -1321,7 +1321,7 @@
           "to": 1.44,
           "fgPct": 0.5,
           "rank": 22,
-          "toughness": -2.57,
+          "toughness": -2.63,
           "tier": "neutral"
         },
         "SF": {
@@ -1336,7 +1336,7 @@
           "to": 1.18,
           "fgPct": 0.482,
           "rank": 23,
-          "toughness": -2.42,
+          "toughness": -2.56,
           "tier": "neutral"
         },
         "PF": {
@@ -1351,7 +1351,7 @@
           "to": 0.93,
           "fgPct": 0.496,
           "rank": 13,
-          "toughness": 0.74,
+          "toughness": 0.77,
           "tier": "neutral"
         },
         "C": {
@@ -1366,7 +1366,7 @@
           "to": 1.0,
           "fgPct": 0.631,
           "rank": 28,
-          "toughness": -5.09,
+          "toughness": -5.13,
           "tier": "soft"
         }
       },
@@ -1386,7 +1386,7 @@
           "to": 1.79,
           "fgPct": 0.414,
           "rank": 28,
-          "toughness": -7.79,
+          "toughness": -7.71,
           "tier": "soft"
         },
         "SG": {
@@ -1401,7 +1401,7 @@
           "to": 1.15,
           "fgPct": 0.392,
           "rank": 2,
-          "toughness": 6.04,
+          "toughness": 5.99,
           "tier": "hard"
         },
         "SF": {
@@ -1416,7 +1416,7 @@
           "to": 1.12,
           "fgPct": 0.488,
           "rank": 9,
-          "toughness": 1.67,
+          "toughness": 1.53,
           "tier": "neutral"
         },
         "PF": {
@@ -1446,7 +1446,7 @@
           "to": 1.55,
           "fgPct": 0.536,
           "rank": 24,
-          "toughness": -3.14,
+          "toughness": -3.21,
           "tier": "neutral"
         }
       },
@@ -1466,7 +1466,7 @@
           "to": 2.48,
           "fgPct": 0.426,
           "rank": 15,
-          "toughness": 0.54,
+          "toughness": 0.56,
           "tier": "neutral"
         },
         "SG": {
@@ -1481,7 +1481,7 @@
           "to": 1.75,
           "fgPct": 0.521,
           "rank": 28,
-          "toughness": -4.61,
+          "toughness": -4.63,
           "tier": "soft"
         },
         "SF": {
@@ -1496,7 +1496,7 @@
           "to": 0.86,
           "fgPct": 0.375,
           "rank": 6,
-          "toughness": 2.51,
+          "toughness": 2.47,
           "tier": "hard"
         },
         "PF": {
@@ -1511,7 +1511,7 @@
           "to": 1.0,
           "fgPct": 0.466,
           "rank": 21,
-          "toughness": -1.55,
+          "toughness": -1.53,
           "tier": "neutral"
         },
         "C": {
@@ -1526,11 +1526,11 @@
           "to": 1.08,
           "fgPct": 0.663,
           "rank": 22,
-          "toughness": -2.76,
+          "toughness": -2.78,
           "tier": "neutral"
         }
       },
-      "overallRank": 22
+      "overallRank": 21
     },
     "NYK": {
       "positions": {
@@ -1546,7 +1546,7 @@
           "to": 2.27,
           "fgPct": 0.312,
           "rank": 2,
-          "toughness": 7.31,
+          "toughness": 7.42,
           "tier": "hard"
         },
         "SG": {
@@ -1561,7 +1561,7 @@
           "to": 0.77,
           "fgPct": 0.421,
           "rank": 30,
-          "toughness": -5.78,
+          "toughness": -5.8,
           "tier": "soft"
         },
         "SF": {
@@ -1576,7 +1576,7 @@
           "to": 1.1,
           "fgPct": 0.49,
           "rank": 22,
-          "toughness": -2.15,
+          "toughness": -2.21,
           "tier": "neutral"
         },
         "PF": {
@@ -1591,7 +1591,7 @@
           "to": 1.59,
           "fgPct": 0.442,
           "rank": 14,
-          "toughness": 0.68,
+          "toughness": 0.77,
           "tier": "neutral"
         },
         "C": {
@@ -1606,7 +1606,7 @@
           "to": 1.08,
           "fgPct": 0.564,
           "rank": 19,
-          "toughness": -1.51,
+          "toughness": -1.53,
           "tier": "neutral"
         }
       },
@@ -1641,7 +1641,7 @@
           "to": 1.21,
           "fgPct": 0.467,
           "rank": 18,
-          "toughness": -2.0,
+          "toughness": -2.05,
           "tier": "neutral"
         },
         "SF": {
@@ -1655,8 +1655,8 @@
           "blk": 0.36,
           "to": 0.91,
           "fgPct": 0.405,
-          "rank": 10,
-          "toughness": 1.43,
+          "rank": 11,
+          "toughness": 1.36,
           "tier": "neutral"
         },
         "PF": {
@@ -1671,7 +1671,7 @@
           "to": 2.0,
           "fgPct": 0.508,
           "rank": 20,
-          "toughness": -1.35,
+          "toughness": -1.3,
           "tier": "neutral"
         },
         "C": {
@@ -1685,8 +1685,8 @@
           "blk": 0.78,
           "to": 2.22,
           "fgPct": 0.513,
-          "rank": 13,
-          "toughness": 1.01,
+          "rank": 14,
+          "toughness": 0.97,
           "tier": "neutral"
         }
       },
@@ -1706,7 +1706,7 @@
           "to": 1.59,
           "fgPct": 0.388,
           "rank": 4,
-          "toughness": 4.65,
+          "toughness": 4.57,
           "tier": "hard"
         },
         "SG": {
@@ -1721,7 +1721,7 @@
           "to": 1.13,
           "fgPct": 0.443,
           "rank": 15,
-          "toughness": -0.06,
+          "toughness": -0.11,
           "tier": "neutral"
         },
         "SF": {
@@ -1736,7 +1736,7 @@
           "to": 1.5,
           "fgPct": 0.512,
           "rank": 12,
-          "toughness": 1.21,
+          "toughness": 1.12,
           "tier": "neutral"
         },
         "PF": {
@@ -1751,7 +1751,7 @@
           "to": 0.86,
           "fgPct": 0.509,
           "rank": 23,
-          "toughness": -2.87,
+          "toughness": -2.81,
           "tier": "neutral"
         },
         "C": {
@@ -1766,7 +1766,7 @@
           "to": 1.08,
           "fgPct": 0.446,
           "rank": 11,
-          "toughness": 2.35,
+          "toughness": 2.31,
           "tier": "neutral"
         }
       },
@@ -1786,7 +1786,7 @@
           "to": 2.19,
           "fgPct": 0.45,
           "rank": 10,
-          "toughness": 1.51,
+          "toughness": 1.56,
           "tier": "neutral"
         },
         "SG": {
@@ -1801,7 +1801,7 @@
           "to": 1.76,
           "fgPct": 0.449,
           "rank": 26,
-          "toughness": -3.72,
+          "toughness": -3.75,
           "tier": "soft"
         },
         "SF": {
@@ -1816,7 +1816,7 @@
           "to": 1.36,
           "fgPct": 0.419,
           "rank": 4,
-          "toughness": 3.23,
+          "toughness": 3.12,
           "tier": "hard"
         },
         "PF": {
@@ -1831,7 +1831,7 @@
           "to": 1.77,
           "fgPct": 0.5,
           "rank": 15,
-          "toughness": 0.04,
+          "toughness": 0.12,
           "tier": "neutral"
         },
         "C": {
@@ -1846,7 +1846,7 @@
           "to": 1.12,
           "fgPct": 0.56,
           "rank": 2,
-          "toughness": 4.85,
+          "toughness": 4.77,
           "tier": "hard"
         }
       },
@@ -1866,7 +1866,7 @@
           "to": 1.88,
           "fgPct": 0.475,
           "rank": 16,
-          "toughness": 0.2,
+          "toughness": 0.18,
           "tier": "neutral"
         },
         "SG": {
@@ -1881,7 +1881,7 @@
           "to": 1.74,
           "fgPct": 0.512,
           "rank": 25,
-          "toughness": -3.33,
+          "toughness": -3.37,
           "tier": "soft"
         },
         "SF": {
@@ -1896,7 +1896,7 @@
           "to": 1.19,
           "fgPct": 0.436,
           "rank": 5,
-          "toughness": 2.97,
+          "toughness": 2.91,
           "tier": "hard"
         },
         "PF": {
@@ -1911,7 +1911,7 @@
           "to": 1.33,
           "fgPct": 0.505,
           "rank": 2,
-          "toughness": 7.6,
+          "toughness": 7.62,
           "tier": "hard"
         },
         "C": {
@@ -1925,12 +1925,12 @@
           "blk": 1.38,
           "to": 1.08,
           "fgPct": 0.505,
-          "rank": 15,
-          "toughness": 0.15,
+          "rank": 16,
+          "toughness": 0.1,
           "tier": "neutral"
         }
       },
-      "overallRank": 9
+      "overallRank": 10
     },
     "POR": {
       "positions": {
@@ -1946,7 +1946,7 @@
           "to": 1.57,
           "fgPct": 0.358,
           "rank": 13,
-          "toughness": 1.31,
+          "toughness": 1.27,
           "tier": "neutral"
         },
         "SG": {
@@ -1961,7 +1961,7 @@
           "to": 1.53,
           "fgPct": 0.363,
           "rank": 27,
-          "toughness": -4.58,
+          "toughness": -4.62,
           "tier": "soft"
         },
         "SF": {
@@ -1976,7 +1976,7 @@
           "to": 1.86,
           "fgPct": 0.43,
           "rank": 18,
-          "toughness": 0.24,
+          "toughness": 0.15,
           "tier": "neutral"
         },
         "PF": {
@@ -1991,7 +1991,7 @@
           "to": 1.2,
           "fgPct": 0.529,
           "rank": 27,
-          "toughness": -4.65,
+          "toughness": -4.58,
           "tier": "soft"
         },
         "C": {
@@ -2006,7 +2006,7 @@
           "to": 1.46,
           "fgPct": 0.504,
           "rank": 29,
-          "toughness": -5.26,
+          "toughness": -5.27,
           "tier": "soft"
         }
       },
@@ -2026,7 +2026,7 @@
           "to": 1.57,
           "fgPct": 0.396,
           "rank": 7,
-          "toughness": 3.2,
+          "toughness": 3.21,
           "tier": "neutral"
         },
         "SG": {
@@ -2041,7 +2041,7 @@
           "to": 0.89,
           "fgPct": 0.455,
           "rank": 20,
-          "toughness": -2.43,
+          "toughness": -2.47,
           "tier": "neutral"
         },
         "SF": {
@@ -2056,7 +2056,7 @@
           "to": 1.0,
           "fgPct": 0.519,
           "rank": 30,
-          "toughness": -8.17,
+          "toughness": -8.22,
           "tier": "soft"
         },
         "PF": {
@@ -2071,7 +2071,7 @@
           "to": 1.44,
           "fgPct": 0.49,
           "rank": 24,
-          "toughness": -2.88,
+          "toughness": -2.85,
           "tier": "neutral"
         },
         "C": {
@@ -2095,48 +2095,48 @@
     "SAS": {
       "positions": {
         "PG": {
-          "games": 11,
-          "samples": 26.0,
+          "games": 10,
+          "samples": 24.0,
           "pts": 13.0,
-          "tpm": 1.46,
-          "reb": 3.6,
-          "ast": 3.9,
+          "tpm": 1.38,
+          "reb": 3.7,
+          "ast": 4.0,
           "stl": 1.0,
-          "blk": 0.12,
-          "to": 1.73,
-          "fgPct": 0.359,
+          "blk": 0.08,
+          "to": 1.83,
+          "fgPct": 0.364,
           "rank": 6,
-          "toughness": 3.38,
+          "toughness": 3.72,
           "tier": "hard"
         },
         "SG": {
-          "games": 11,
-          "samples": 25.0,
-          "pts": 11.2,
-          "tpm": 1.64,
-          "reb": 4.0,
+          "games": 10,
+          "samples": 24.0,
+          "pts": 11.1,
+          "tpm": 1.54,
+          "reb": 3.8,
           "ast": 2.0,
           "stl": 0.88,
-          "blk": 0.12,
-          "to": 1.16,
-          "fgPct": 0.432,
-          "rank": 12,
-          "toughness": 1.17,
+          "blk": 0.08,
+          "to": 1.21,
+          "fgPct": 0.431,
+          "rank": 10,
+          "toughness": 2.27,
           "tier": "neutral"
         },
         "SF": {
-          "games": 10,
-          "samples": 18.0,
-          "pts": 9.5,
-          "tpm": 1.06,
-          "reb": 4.9,
-          "ast": 2.3,
-          "stl": 0.44,
-          "blk": 0.56,
-          "to": 1.67,
-          "fgPct": 0.356,
-          "rank": 2,
-          "toughness": 6.9,
+          "games": 9,
+          "samples": 15.0,
+          "pts": 8.9,
+          "tpm": 1.0,
+          "reb": 4.1,
+          "ast": 2.0,
+          "stl": 0.4,
+          "blk": 0.67,
+          "to": 1.8,
+          "fgPct": 0.37,
+          "rank": 1,
+          "toughness": 9.24,
           "tier": "hard"
         },
         "PF": {
@@ -2151,23 +2151,23 @@
           "to": 1.12,
           "fgPct": 0.464,
           "rank": 6,
-          "toughness": 3.49,
+          "toughness": 3.52,
           "tier": "hard"
         },
         "C": {
-          "games": 11,
-          "samples": 15.0,
-          "pts": 8.9,
-          "tpm": 0.33,
-          "reb": 5.9,
+          "games": 10,
+          "samples": 13.0,
+          "pts": 9.3,
+          "tpm": 0.31,
+          "reb": 6.0,
           "ast": 1.5,
-          "stl": 0.53,
-          "blk": 0.33,
-          "to": 0.67,
-          "fgPct": 0.542,
-          "rank": 4,
-          "toughness": 4.18,
-          "tier": "hard"
+          "stl": 0.62,
+          "blk": 0.38,
+          "to": 0.69,
+          "fgPct": 0.553,
+          "rank": 8,
+          "toughness": 3.23,
+          "tier": "neutral"
         }
       },
       "overallRank": 1
@@ -2186,7 +2186,7 @@
           "to": 2.19,
           "fgPct": 0.42,
           "rank": 12,
-          "toughness": 1.32,
+          "toughness": 1.29,
           "tier": "neutral"
         },
         "SG": {
@@ -2216,7 +2216,7 @@
           "to": 1.92,
           "fgPct": 0.492,
           "rank": 19,
-          "toughness": 0.08,
+          "toughness": -0.03,
           "tier": "neutral"
         },
         "PF": {
@@ -2231,7 +2231,7 @@
           "to": 1.39,
           "fgPct": 0.476,
           "rank": 7,
-          "toughness": 3.11,
+          "toughness": 3.13,
           "tier": "neutral"
         },
         "C": {
@@ -2245,8 +2245,8 @@
           "blk": 2.0,
           "to": 1.54,
           "fgPct": 0.575,
-          "rank": 16,
-          "toughness": -0.1,
+          "rank": 17,
+          "toughness": -0.18,
           "tier": "neutral"
         }
       },
@@ -2266,7 +2266,7 @@
           "to": 1.52,
           "fgPct": 0.454,
           "rank": 27,
-          "toughness": -3.65,
+          "toughness": -3.66,
           "tier": "soft"
         },
         "SG": {
@@ -2281,7 +2281,7 @@
           "to": 1.0,
           "fgPct": 0.517,
           "rank": 16,
-          "toughness": -0.66,
+          "toughness": -0.71,
           "tier": "neutral"
         },
         "SF": {
@@ -2296,7 +2296,7 @@
           "to": 1.3,
           "fgPct": 0.505,
           "rank": 27,
-          "toughness": -4.88,
+          "toughness": -4.92,
           "tier": "soft"
         },
         "PF": {
@@ -2311,7 +2311,7 @@
           "to": 1.58,
           "fgPct": 0.519,
           "rank": 30,
-          "toughness": -8.4,
+          "toughness": -8.33,
           "tier": "soft"
         },
         "C": {
@@ -2326,7 +2326,7 @@
           "to": 0.9,
           "fgPct": 0.609,
           "rank": 21,
-          "toughness": -2.31,
+          "toughness": -2.36,
           "tier": "neutral"
         }
       },
@@ -2346,7 +2346,7 @@
           "to": 2.03,
           "fgPct": 0.448,
           "rank": 22,
-          "toughness": -1.98,
+          "toughness": -2.01,
           "tier": "neutral"
         },
         "SG": {
@@ -2360,8 +2360,8 @@
           "blk": 0.24,
           "to": 1.94,
           "fgPct": 0.417,
-          "rank": 11,
-          "toughness": 2.06,
+          "rank": 12,
+          "toughness": 2.0,
           "tier": "neutral"
         },
         "SF": {
@@ -2376,7 +2376,7 @@
           "to": 1.28,
           "fgPct": 0.461,
           "rank": 17,
-          "toughness": 0.26,
+          "toughness": 0.19,
           "tier": "neutral"
         },
         "PF": {
@@ -2391,7 +2391,7 @@
           "to": 1.58,
           "fgPct": 0.427,
           "rank": 25,
-          "toughness": -3.85,
+          "toughness": -3.82,
           "tier": "soft"
         },
         "C": {
@@ -2406,7 +2406,7 @@
           "to": 0.4,
           "fgPct": 0.605,
           "rank": 27,
-          "toughness": -4.57,
+          "toughness": -4.59,
           "tier": "soft"
         }
       },

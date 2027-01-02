@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 12:05 (TST)",
+  "updatedAt": "2027-01-02 15:20 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -329,11 +329,31 @@
           "yahooId": "10276",
           "nbaTeam": "OKC",
           "status": null
+        },
+        {
+          "player": "Kevin Porter Jr.",
+          "yahooId": "6218",
+          "nbaTeam": "ORL",
+          "status": null
         }
       ]
     }
   ],
   "waiverWire": [
+    {
+      "player": "Klay Thompson",
+      "yahooId": "4892",
+      "nbaTeam": "MIA",
+      "positions": "SG,SF",
+      "status": null,
+      "clearDate": "W (Jan 3)",
+      "rank": 108,
+      "preRank": 139,
+      "pctRos": 51,
+      "pts": 13.7,
+      "reb": 1.9,
+      "ast": 2.0
+    },
     {
       "player": "Coby White",
       "yahooId": "6169",

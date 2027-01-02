@@ -1,15 +1,57 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 15:10 (TST)",
+  "updatedAt": "2027-01-02 15:22 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
     "RealGM"
   ],
   "totalItems": 42,
-  "rosteredHits": 29,
-  "faHits": 9,
+  "rosteredHits": 30,
+  "faHits": 8,
   "items": [
+    {
+      "source": "RealGM",
+      "title": "Kris Dunn Suspended 1 Game For 'Forcibly Shoving' Rudy Gobert",
+      "summary": "Kris Dunn was suspended one game without pay for \"forcibly shoving\" Rudy Gobert in the face during the Denver Nuggets' win over the Minnesota Timberwolves on Thursday night. Dunn was originally called for a flagrant foul 1 for the incident. Dunn will sit out S",
+      "url": "https://basketball.realgm.com/wiretap/289186/Kris-Dunn-Suspended-1-Game-For-Forcibly-Shoving-Rudy-Gobert",
+      "publishedAt": "01/02 15:13",
+      "ts": 1798874009.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Rudy Gobert",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        },
+        {
+          "player": "Kris Dunn",
+          "status": "rostered",
+          "teamId": 10,
+          "teamName": "結束バンド"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "RealGM",
+      "title": "Cooper Flagg Sits Mavs' Win Over Rockets With Arm Contusion",
+      "summary": "Cooper Flagg missed the Dallas Mavericks' 114-104 win over the Houston Rockets on Friday night with a right arm contusion. Flagg initially suffered the injury on Tuesday against the Heat. Flagg averaged 34.2 points, 8.2 rebounds, and 10.9 assists in December w",
+      "url": "https://basketball.realgm.com/wiretap/289185/Cooper-Flagg-Sits-Mavs-Win-Over-Rockets-With-Arm-Contusion",
+      "publishedAt": "01/02 15:08",
+      "ts": 1798873714.0,
+      "category": "injury",
+      "matchedPlayers": [
+        {
+          "player": "Cooper Flagg",
+          "status": "rostered",
+          "teamId": 2,
+          "teamName": "Ball don’t lie"
+        }
+      ],
+      "scope": "rostered"
+    },
     {
       "source": "RealGM",
       "title": "Jimmy Butler Return Expected In Next Few Weeks, Warriors Plan To Keep Him Past Deadline",
@@ -555,47 +597,6 @@ window.__DLEAGUE_NEWS__ = {
         }
       ],
       "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Kevin Durant, Fred VanVleet Miss Rockets' Loss To Warriors On Wednesday Night",
-      "summary": "Kevin Durant and Fred VanVleet sat the Houston Rockets' 106-105 loss to the Golden State Warriors on Wednesday night. Durant was ruled out due to rest, with VanVleet out with right knee injury management. Both players played in Tuesday night's road loss to the",
-      "url": "https://basketball.realgm.com/wiretap/289166/Kevin-Durant-Fred-VanVleet-Miss-Rockets-Loss-To-Warriors-On-Wednesday-Night",
-      "publishedAt": "12/31 14:45",
-      "ts": 1798699540.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Fred VanVleet",
-          "status": "rostered",
-          "teamId": 8,
-          "teamName": "我只有七塊錢"
-        },
-        {
-          "player": "Kevin Durant",
-          "status": "rostered",
-          "teamId": 1,
-          "teamName": "會長Jason🔩"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "RealGM",
-      "title": "Suns Not Interested In Draymond Green If Bought Out By Wizards",
-      "summary": "The Phoenix Suns wouldn't be interested in signing Draymond Green if he were to get bought out by the Washington Wizards, according to Duane Rankin of The Arizona Republic. Green is expected to receive interest from several teams , including the Lakers, Piston",
-      "url": "https://basketball.realgm.com/wiretap/289165/Suns-Not-Interested-In-Draymond-Green-If-Bought-Out-By-Wizards",
-      "publishedAt": "12/31 14:32",
-      "ts": 1798698755.0,
-      "category": "transaction",
-      "matchedPlayers": [
-        {
-          "player": "Draymond Green",
-          "status": "fa",
-          "rank": 244
-        }
-      ],
-      "scope": "fa"
     },
     {
       "source": "CBS Sports",
