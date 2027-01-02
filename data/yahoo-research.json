@@ -1,28 +1,17 @@
 {
-  "updatedAt": "2027-01-02 05:52 (TST)",
+  "updatedAt": "2027-01-02 09:24 (TST)",
   "source": "Yahoo Fantasy Public /research (Platform-Wide)",
   "hotAdds": [
-    {
-      "player": "Santi Aldama",
-      "yahooId": "6572",
-      "nbaTeam": "DAL",
-      "positions": "PF",
-      "status": null,
-      "pctRos": 19,
-      "pctStart": 19,
-      "adds": 12111,
-      "total": 12167
-    },
     {
       "player": "Naji Marshall",
       "yahooId": "6499",
       "nbaTeam": "DAL",
       "positions": "SG,SF,PF",
       "status": null,
-      "pctRos": 17,
-      "pctStart": 16,
-      "adds": 6753,
-      "total": 6815
+      "pctRos": 19,
+      "pctStart": 18,
+      "adds": 9194,
+      "total": 9274
     },
     {
       "player": "Y. Konan Niederhäuser",
@@ -30,10 +19,10 @@
       "nbaTeam": "LAC",
       "positions": "C",
       "status": null,
-      "pctRos": 7,
-      "pctStart": 6,
-      "adds": 3869,
-      "total": 3896
+      "pctRos": 8,
+      "pctStart": 7,
+      "adds": 5101,
+      "total": 5156
     },
     {
       "player": "Zaccharie Risacher",
@@ -41,10 +30,10 @@
       "nbaTeam": "DAL",
       "positions": "SF,PF",
       "status": null,
-      "pctRos": 20,
-      "pctStart": 19,
-      "adds": 3802,
-      "total": 3858
+      "pctRos": 22,
+      "pctStart": 21,
+      "adds": 4999,
+      "total": 5078
     },
     {
       "player": "Kevin Porter Jr.",
@@ -52,56 +41,67 @@
       "nbaTeam": "ORL",
       "positions": "PG,SG",
       "status": null,
-      "pctRos": 31,
-      "pctStart": 27,
-      "adds": 3714,
-      "total": 3810
+      "pctRos": 32,
+      "pctStart": 28,
+      "adds": 4869,
+      "total": 5015
+    },
+    {
+      "player": "Reed Sheppard",
+      "yahooId": "10288",
+      "nbaTeam": "HOU",
+      "positions": "PG,SG",
+      "status": null,
+      "pctRos": 27,
+      "pctStart": 24,
+      "adds": 3836,
+      "total": 4422
     }
   ],
   "tradeMarket": [
     {
-      "sideA": "Amen Thompson HOU - PG,SG,SF",
-      "sideB": "Devin Booker PHX - PG,SG",
+      "sideA": "Cam Spencer MEM - PG,SG",
+      "sideB": "Amen Thompson HOU - PG,SG,SF",
       "date": "Jan 1",
       "playerIds": [
-        "10108",
-        "5473"
+        "10327",
+        "10108"
       ]
     },
     {
-      "sideA": "Dylan Harper SAS - PG,SG,SF 3rd, 10th Round Picks",
-      "sideB": "Devin Booker PHX - PG,SG 9th, 11th Round Picks",
+      "sideA": "Ty Jerome MEM - PG,SG 4th Round Pick",
+      "sideB": "Ayo Dosunmu MIN - PG,SG 10th Round Pick",
       "date": "Jan 1",
       "playerIds": [
-        "10467",
-        "5473"
+        "6212",
+        "6580"
       ]
     },
     {
-      "sideA": "Cameron Boozer MEM - PF,C",
-      "sideB": "Daniss Jenkins DET - PG,SG",
+      "sideA": "Yaxel Lendeborg GSW - SF,PF",
+      "sideB": "James Harden CLE - PG,SG",
       "date": "Jan 1",
       "playerIds": [
-        "10592",
-        "10316"
+        "10571",
+        "4563"
       ]
     },
     {
-      "sideA": "Trae Young WAS - PG",
-      "sideB": "Kon Knueppel CHA - SG,SF",
+      "sideA": "Moussa Diabaté CHA - PF,C",
+      "sideB": "Isaiah Hartenstein OKC - PF,C",
       "date": "Jan 1",
       "playerIds": [
-        "6016",
-        "10450"
+        "6733",
+        "5856"
       ]
     },
     {
-      "sideA": "Aaron Gordon LAC - PF,C 4th, 6th Round Picks",
-      "sideB": "Nickeil Alexander-Walker ATL - PG,SG 4th, 6th Round Picks",
+      "sideA": "Lauri Markkanen UTA - SF,PF",
+      "sideB": "Donovan Mitchell CLE - PG,SG",
       "date": "Jan 1",
       "playerIds": [
-        "5295",
-        "6205"
+        "5769",
+        "5826"
       ]
     }
   ],

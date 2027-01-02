@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 05:52 (TST)",
+  "updatedAt": "2027-01-02 09:24 (TST)",
   "draftMeta": {
     "draftType": "Live Standard Draft",
     "draftTime": "Sat Oct 17 10:00am EDT",
@@ -104,13 +104,6 @@
           "player": "Stephon Castle",
           "yahooId": "10290",
           "nbaTeam": "SAS",
-          "status": "O"
-        },
-        {
-          "slot": "UTIL",
-          "player": "Walker Kessler",
-          "yahooId": "6712",
-          "nbaTeam": "LAL",
           "status": "O"
         }
       ],
@@ -283,7 +276,14 @@
       "teamName": "結束バンド",
       "outInStarter": [
         {
-          "slot": "PF",
+          "slot": "G",
+          "player": "Ryan Rollins",
+          "yahooId": "6734",
+          "nbaTeam": "MIL",
+          "status": "O"
+        },
+        {
+          "slot": "SF",
           "player": "Dillon Brooks",
           "yahooId": "5858",
           "nbaTeam": "PHX",
@@ -342,6 +342,20 @@
       "ast": 4.2
     },
     {
+      "player": "Caleb Martin",
+      "yahooId": "6275",
+      "nbaTeam": "DAL",
+      "positions": "SF,PF",
+      "status": "O",
+      "clearDate": "W (Jan 3)",
+      "rank": 132,
+      "preRank": 289,
+      "pctRos": 9,
+      "pts": 7.8,
+      "reb": 3.5,
+      "ast": 2.8
+    },
+    {
       "player": "De'Andre Hunter",
       "yahooId": "6166",
       "nbaTeam": "SAC",
@@ -350,7 +364,7 @@
       "clearDate": "W (Jan 2)",
       "rank": 199,
       "preRank": 216,
-      "pctRos": 36,
+      "pctRos": 35,
       "pts": 14.1,
       "reb": 4.6,
       "ast": 2.0

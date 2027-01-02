@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 09:13 (TST)",
+  "updatedAt": "2027-01-02 09:25 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -194,6 +194,24 @@
     },
     {
       "source": "Rotowire",
+      "title": "Stephen Curry: Expected to play Saturday",
+      "summary": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
+      "publishedAt": "01/01 13:24",
+      "ts": 1798781040.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Stephen Curry",
+          "status": "rostered",
+          "teamId": 4,
+          "teamName": "JANE DOE"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Anthony Davis: Will play versus Brooklyn",
       "summary": "Davis will play in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/anthony-davis-3297",
@@ -260,24 +278,6 @@
           "status": "rostered",
           "teamId": 6,
           "teamName": "MARS"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Cooper Flagg: Ruled out Friday",
-      "summary": "Flagg (arm) won't play in Friday's game against Houston. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
-      "publishedAt": "01/01 12:00",
-      "ts": 1798776000.0,
-      "category": "injury",
-      "matchedPlayers": [
-        {
-          "player": "Cooper Flagg",
-          "status": "rostered",
-          "teamId": 2,
-          "teamName": "Ball don’t lie"
         }
       ],
       "scope": "rostered"
