@@ -1,6 +1,6 @@
 // Auto-generated NBA news feed for offline/file:// fallback.
 window.__DLEAGUE_NEWS__ = {
-  "updatedAt": "2027-01-02 12:57 (TST)",
+  "updatedAt": "2027-01-02 13:53 (TST)",
   "sources": [
     "Rotowire",
     "CBS Sports",
@@ -157,6 +157,60 @@ window.__DLEAGUE_NEWS__ = {
     },
     {
       "source": "Rotowire",
+      "title": "Lauri Markkanen: Connects on three triples in loss",
+      "summary": "Markkanen recorded 12 points (4-13 FG, 3-11 3Pt, 1-1 FT), two assists, two rebounds and one steal over 34 minutes during Utah's 121-107 loss to Boston on Friday. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
+      "publishedAt": "01/01 17:49",
+      "ts": 1798796940.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Lauri Markkanen",
+          "status": "rostered",
+          "teamId": 7,
+          "teamName": "一哭二鬧三上優雅"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Derrick White: Shines in win over Utah",
+      "summary": "White finished with 28 points (9-20 FG, 3-9 FT, 7-7 FT), nine rebounds, seven assists, one steal and one block across 37 minutes in Friday's 121-107 win over Utah. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
+      "publishedAt": "01/01 17:16",
+      "ts": 1798794960.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Derrick White",
+          "status": "rostered",
+          "teamId": 3,
+          "teamName": "Booker能吧"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
+      "title": "Paul George: Does not return Friday",
+      "summary": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes. Visit RotoWire.com for more analysis on this update.",
+      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
+      "publishedAt": "01/01 17:04",
+      "ts": 1798794240.0,
+      "category": "news",
+      "matchedPlayers": [
+        {
+          "player": "Paul George",
+          "status": "rostered",
+          "teamId": 8,
+          "teamName": "我只有七塊錢"
+        }
+      ],
+      "scope": "rostered"
+    },
+    {
+      "source": "Rotowire",
       "title": "Alperen Sengun: Scores team-high 21 points",
       "summary": "Sengun finished with 21 points (9-18 FG, 0-1 3Pt, 3-4 FT), seven rebounds, three assists and one block across 34 minutes in Friday's 114-104 loss to Dallas. Visit RotoWire.com for more analysis on this update.",
       "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
@@ -187,60 +241,6 @@ window.__DLEAGUE_NEWS__ = {
           "status": "rostered",
           "teamId": 7,
           "teamName": "一哭二鬧三上優雅"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Tyler Herro: Gets back on track Friday",
-      "summary": "Herro ended with 35 points (13-19 FG, 6-9 3Pt, 3-4 FT), four rebounds and one assist over 37 minutes in Friday's 113-101 loss to Philadelphia. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/tyler-herro-4780",
-      "publishedAt": "01/01 15:42",
-      "ts": 1798789320.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Tyler Herro",
-          "status": "rostered",
-          "teamId": 10,
-          "teamName": "結束バンド"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Murray-Boyles: Career-best effort in win",
-      "summary": "Murray-Boyles finished Friday's 130-95 win over the Clippers with 28 points (11-15 FG, 2-2 3Pt, 4-4 FT), five rebounds, two assists and nine steals in 29 minutes. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "publishedAt": "01/01 15:33",
-      "ts": 1798788780.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Collin Murray-Boyles",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
-        }
-      ],
-      "scope": "rostered"
-    },
-    {
-      "source": "Rotowire",
-      "title": "Collin Murray-Boyles: Returns to Friday's contest",
-      "summary": "Murray-Boyles (hand) returned to the bench during Friday's game against the Clippers, Zulfi Sheikh of Sportsnet reports. Visit RotoWire.com for more analysis on this update.",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
-      "publishedAt": "01/01 14:39",
-      "ts": 1798785540.0,
-      "category": "news",
-      "matchedPlayers": [
-        {
-          "player": "Collin Murray-Boyles",
-          "status": "rostered",
-          "teamId": 3,
-          "teamName": "Booker能吧"
         }
       ],
       "scope": "rostered"
